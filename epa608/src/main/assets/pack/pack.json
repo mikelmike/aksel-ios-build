@@ -1,0 +1,71 @@
+{
+ "id": "epa608",
+ "name": "EPA 608 Prep",
+ "evalSize": 15,
+ "passPct": 70,
+ "milesGoal": 100,
+ "mock": {
+  "size": 100,
+  "minutes": 120
+ },
+ "sections": [
+  {
+   "id": "core",
+   "label": "Core rules",
+   "core": true,
+   "exam": 3,
+   "color": "58A6FF"
+  },
+  {
+   "id": "types",
+   "label": "Certification types",
+   "core": true,
+   "exam": 3,
+   "color": "9B8AFB"
+  },
+  {
+   "id": "service",
+   "label": "Recovery & service",
+   "core": true,
+   "exam": 4,
+   "color": "4ECDC4"
+  },
+  {
+   "id": "leak",
+   "label": "Leak repair",
+   "core": true,
+   "exam": 5,
+   "color": "FF8C5A"
+  }
+ ],
+ "books": [
+  {
+   "id": "text",
+   "label": "Source text",
+   "default": true,
+   "prefix": "EPA §"
+  }
+ ],
+ "strings": {
+  "exam_name": "the EPA 608 certification exam",
+  "unit": "pts",
+  "unit_long": "points",
+  "mascot": "❄️",
+  "setup_title": "Aksel",
+  "setup_tagline": "Every answer shows the public source it comes from.",
+  "setup_sub": "Study offline for Section 608 technician certification. Right or wrong, every answer shows the exact Clean Air Act rule it comes from — and if the regulation doesn't say it, the app tells you straight.",
+  "setup_coverage": "40 CFR Part 82, Subpart F — venting, recovery levels, leak-repair thresholds, certification types, and recordkeeping.",
+  "scope_prompt": "What are you testing for? — tap off what you don't need",
+  "scope_label": "Topics",
+  "doc_desc": "40 CFR Part 82, Subpart F",
+  "share_pitch": "Offline EPA 608 prep. Every answer shows the exact regulation quote it came from. No account, no ads, works fully offline.",
+  "terms": "This app is an independent study aid and does NOT represent a government entity. It is not affiliated with, endorsed by, or sponsored by the U.S. Environmental Protection Agency (EPA) or any certifying organization.\n\nOfficial Sources:\n40 CFR Part 82 Subpart F Refrigerant Regulations (eCFR): https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F\nEPA Section 608 Technician Certification: https://www.epa.gov/section608",
+  "pass_sub": "that's the real bar — 70%. One step closer.",
+  "goal_line": "$goal cards today — the certification gets closer",
+  "manual_prompt": "The regulation itself — the source behind every answer",
+  "manual_hint": "or search the regulation",
+  "disclaimer": "This app is an independent study aid and does NOT represent a government entity. It is not affiliated with, endorsed by, or sponsored by the U.S. Environmental Protection Agency (EPA) or any certifying organization.",
+  "sources": "40 CFR Part 82 Subpart F Refrigerant Regulations (eCFR): https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F\nEPA Section 608 Technician Certification: https://www.epa.gov/section608",
+  "footer_disclaimer": "Independent EPA 608 study aid · Does not represent the EPA or any government entity"
+ }
+}

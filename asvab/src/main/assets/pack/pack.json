@@ -1,0 +1,293 @@
+{
+ "id": "asvab",
+ "name": "ASVAB Prep",
+ "evalSize": 24,
+ "passPct": 70,
+ "milesGoal": 400,
+ "ui": "tabs",
+ "accent": "2E6F40",
+ "mock": {
+  "size": 80,
+  "minutes": 90,
+  "weights": {
+   "ar": 12,
+   "mk": 12,
+   "wk": 12,
+   "pc": 10,
+   "gs": 9,
+   "ei": 8,
+   "as": 8,
+   "mc": 9
+  }
+ },
+ "sections": [
+  {
+   "id": "ar",
+   "label": "Arithmetic Reasoning",
+   "core": true,
+   "exam": 12,
+   "color": "2E6F40"
+  },
+  {
+   "id": "mk",
+   "label": "Mathematics Knowledge",
+   "core": true,
+   "exam": 12,
+   "color": "2563EB"
+  },
+  {
+   "id": "wk",
+   "label": "Word Knowledge",
+   "core": true,
+   "exam": 12,
+   "color": "7C3AED"
+  },
+  {
+   "id": "pc",
+   "label": "Paragraph Comprehension",
+   "core": true,
+   "exam": 10,
+   "color": "0D9488"
+  },
+  {
+   "id": "gs",
+   "label": "General Science",
+   "core": true,
+   "exam": 9,
+   "color": "0284C7"
+  },
+  {
+   "id": "ei",
+   "label": "Electronics Information",
+   "core": true,
+   "exam": 8,
+   "color": "D97706"
+  },
+  {
+   "id": "as",
+   "label": "Auto & Shop Information",
+   "core": true,
+   "exam": 8,
+   "color": "B45309"
+  },
+  {
+   "id": "mc",
+   "label": "Mechanical Comprehension",
+   "core": true,
+   "exam": 9,
+   "color": "4F46E5"
+  }
+ ],
+ "books": [
+  {
+   "id": "text",
+   "label": "ASVAB Reference",
+   "default": true,
+   "prefix": "ASVAB §"
+  }
+ ],
+ "focus": {
+  "buckets": [
+   {
+    "id": "afqt_ar",
+    "label": "AFQT · Arithmetic Reasoning",
+    "sections": [
+     "ar"
+    ],
+    "units": [
+     "ASVAB § 101 Distance, Rate, and Time",
+     "ASVAB § 102 Ratios, Proportions, and Scale",
+     "ASVAB § 103 Percentages, Tax, Discount, and Interest",
+     "ASVAB § 104 Combined Work Rates and Flow",
+     "ASVAB § 105 Averages, Weighted Means, and Fuel Economy",
+     "ASVAB § 106 Practical Geometry, Area, and Volume"
+    ]
+   },
+   {
+    "id": "afqt_mk",
+    "label": "AFQT · Mathematics Knowledge",
+    "sections": [
+     "mk"
+    ],
+    "units": [
+     "ASVAB § 107 Linear Equations and Inequalities",
+     "ASVAB § 108 Systems of Linear Equations",
+     "ASVAB § 109 Factoring and Quadratic Equations",
+     "ASVAB § 110 Exponents, Radicals, and Scientific Notation",
+     "ASVAB § 111 Coordinate Geometry and Linear Functions",
+     "ASVAB § 112 Plane Geometry, Solids, and Probability"
+    ]
+   },
+   {
+    "id": "afqt_wk",
+    "label": "AFQT · Word Knowledge",
+    "sections": [
+     "wk"
+    ],
+    "units": [
+     "ASVAB § 113 Context Clues and Sentence Structure",
+     "ASVAB § 114 Common Latin and Greek Prefixes",
+     "ASVAB § 115 High-Frequency Roots and Suffixes",
+     "ASVAB § 116 Formal, Operational, and Military Lexicon",
+     "ASVAB § 117 Connotation, Register, and Precision",
+     "ASVAB § 118 Commonly Confused Words and Antonyms"
+    ]
+   },
+   {
+    "id": "afqt_pc",
+    "label": "AFQT · Paragraph Comprehension",
+    "sections": [
+     "pc"
+    ],
+    "units": [
+     "ASVAB § 119 Main Idea and Primary Purpose",
+     "ASVAB § 120 Stated Details and Factual Retrieval",
+     "ASVAB § 121 Logical Inference and Conclusions",
+     "ASVAB § 122 Cause, Effect, and Procedural Sequence",
+     "ASVAB § 123 Vocabulary in Passage Context",
+     "ASVAB § 124 Author Tone, Perspective, and Evidence"
+    ]
+   },
+   {
+    "id": "tech_gs",
+    "label": "Technical · General Science",
+    "sections": [
+     "gs"
+    ],
+    "units": [
+     "ASVAB § 125 Cell Biology, Genetics, and Ecology",
+     "ASVAB § 126 Human Anatomy, Physiology, and Nutrition",
+     "ASVAB § 127 Atomic Structure, Bonding, and the Periodic Table",
+     "ASVAB § 128 Chemical Reactions, Solutions, and pH",
+     "ASVAB § 129 Earth Science, Weather, and Astronomy",
+     "ASVAB § 130 Classical Physics, Waves, and Thermodynamics"
+    ]
+   },
+   {
+    "id": "tech_ei",
+    "label": "Technical · Electronics Information",
+    "sections": [
+     "ei"
+    ],
+    "units": [
+     "ASVAB § 131 Electrical Fundamentals and Ohm's Law",
+     "ASVAB § 132 Electrical Power, Energy, and Efficiency",
+     "ASVAB § 133 Series, Parallel, and Combination Circuits",
+     "ASVAB § 134 Alternating Current, Transformers, and Reactance",
+     "ASVAB § 135 Electronic Components, Semiconductors, and Logic",
+     "ASVAB § 136 Circuit Protection, Grounding, and Test Instruments"
+    ]
+   },
+   {
+    "id": "tech_as",
+    "label": "Technical · Auto & Shop",
+    "sections": [
+     "as"
+    ],
+    "units": [
+     "ASVAB § 137 Internal Combustion Engine Fundamentals",
+     "ASVAB § 138 Cooling, Lubrication, Fuel, and Exhaust Systems",
+     "ASVAB § 139 Automotive Electrical, Brakes, Drivetrain, and Chassis",
+     "ASVAB § 140 Hand Tools: Wrenches, Pliers, Hammers, and Saws",
+     "ASVAB § 141 Measuring, Layout, Fasteners, and Joining",
+     "ASVAB § 142 Metalworking, Welding, Power Tools, and Shop Safety"
+    ]
+   },
+   {
+    "id": "tech_mc",
+    "label": "Technical · Mechanical Comprehension",
+    "sections": [
+     "mc"
+    ],
+    "units": [
+     "ASVAB § 143 Levers, Torque, and Rotational Equilibrium",
+     "ASVAB § 144 Pulleys, Gears, and Belt Drives",
+     "ASVAB § 145 Inclined Planes, Wedges, Screws, and Wheel-and-Axle",
+     "ASVAB § 146 Work, Power, Energy, Friction, and Springs",
+     "ASVAB § 147 Hydraulics, Fluid Pressure, and Buoyancy",
+     "ASVAB § 148 Structural Forces, Materials, and Thermal Mechanics"
+    ]
+   }
+  ]
+ },
+ "scaled": {
+  "mode": "avg",
+  "sections": [
+   "ar",
+   "mk",
+   "wk",
+   "pc"
+  ],
+  "bands": [
+   [
+    0,
+    1
+   ],
+   [
+    25,
+    12
+   ],
+   [
+    40,
+    26
+   ],
+   [
+    50,
+    38
+   ],
+   [
+    60,
+    52
+   ],
+   [
+    70,
+    66
+   ],
+   [
+    80,
+    79
+   ],
+   [
+    90,
+    91
+   ],
+   [
+    96,
+    97
+   ],
+   [
+    100,
+    99
+   ]
+  ],
+  "note": "Practice AFQT percentile estimate (1–99) — not official DoD adaptive scoring. Official AFQT and line scores are determined solely by DoD ASVAB testing."
+ },
+ "strings": {
+  "exam_name": "the ASVAB",
+  "unit": "pts",
+  "unit_long": "points",
+  "mascot": "🎖️",
+  "setup_title": "Aksel",
+  "setup_tagline": "A little practice, every day.",
+  "setup_sub": "Offline, private, and account-free — all 8 core ASVAB subtests for AFQT qualification and military career line scores.",
+  "settings_sub": "ASVAB settings — goal, build info, reset",
+  "goal_unit": "questions",
+  "setup_coverage": "4 AFQT core subtests (Arithmetic Reasoning, Math Knowledge, Word Knowledge, Paragraph Comprehension) plus General Science, Electronics, Auto & Shop, and Mechanical Comprehension. Every answer carries a reference receipt and worked explanation.",
+  "scope_prompt": "What are you testing for? — tap off what you don't need",
+  "scope_label": "Subtests",
+  "doc_desc": "48-section ASVAB Reference Compendium",
+  "share_pitch": "Offline ASVAB prep across all 8 subtests. Every answer carries a reference receipt and worked explanation — no account, no ads, no internet.",
+  "pass_sub": "that's strong readiness. Keep the streak alive.",
+  "goal_line": "$goal cards today — keep the streak alive",
+  "manual_prompt": "ASVAB reference compendium — formulas, rules, and principles",
+  "manual_hint": "or search the reference compendium",
+  "explain_title": "Worked explanation:",
+  "wrong_says": "The answer:",
+  "flashcards": "Flashcards",
+  "ask": "Ask",
+  "disclaimer": "This app is an independent study aid and does NOT represent a government entity or the U.S. Department of Defense (DoD). It is not affiliated with, endorsed by, or sponsored by the DoD, any branch of the U.S. Armed Forces, or the ASVAB Career Exploration Program. Practice questions are original works and AFQT percentile estimates are for study readiness only.",
+  "sources": "U.S. Department of Defense ASVAB Program Overview: https://www.officialasvab.com/\nToday's Military — ASVAB Test & Eligibility Guide: https://www.todaysmilitary.com/joining-eligibility/asvab-test",
+  "footer_disclaimer": "Independent ASVAB study aid · Does not represent the DoD or any government entity",
+  "terms": "This app is an independent study aid and does NOT represent a government entity or the U.S. Department of Defense (DoD). It is not affiliated with, endorsed by, or sponsored by the DoD, any branch of the U.S. Armed Forces, or the ASVAB Career Exploration Program. Practice questions are original works and AFQT percentile estimates are for study readiness only.\n\nPublic Reference Sources:\nU.S. Department of Defense ASVAB Program Overview: https://www.officialasvab.com/\nToday's Military — ASVAB Test & Eligibility Guide: https://www.todaysmilitary.com/joining-eligibility/asvab-test"
+ }
+}

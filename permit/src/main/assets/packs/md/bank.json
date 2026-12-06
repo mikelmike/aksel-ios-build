@@ -1,0 +1,1152 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "md_driver_handbook",
+ "sections": {
+  "conditions": 19,
+  "license": 13,
+  "rules": 25,
+  "signs": 5,
+  "laws": 5
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "MD § 6.6",
+   "kind": "recall",
+   "prompt": "When driving in reduced visibility conditions, what should a driver use as a guide to help stay in the correct lane?",
+   "options": [
+    "The road signs and signals ahead of you",
+    "The yellow pavement markings on the right side of the road",
+    "The lines on the edge of the road or the right side of the road",
+    "The white lines dividing lanes in the center of the road"
+   ],
+   "correct_idx": 2,
+   "answer": "The lines on the edge of the road or the right side of the road",
+   "quote": "Use the lines on the edge of the road or the\nright side of the road as a guide.",
+   "chip": "MD § 6.6 Windshield & Visibility",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "MD § 1.1",
+   "kind": "recall",
+   "prompt": "What is the minimum time you must hold a Type 2 Learner's Instructional Permit before you can take the driving test for a full license?",
+   "options": [
+    "14 days",
+    "16 days",
+    "13 days",
+    "15 days"
+   ],
+   "correct_idx": 0,
+   "answer": "14 days",
+   "quote": "You can take the driving test for a full license\nonce you have had this Permit for at least 14 days.\nThe amount of time you must have a Learner's",
+   "chip": "MD § 1.1 Instructional Permit The Permit lasts up to 2",
+   "section": "license"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "MD § 1.1",
+   "kind": "recall",
+   "prompt": "What must a person under the age of 16 do before being eligible for a provisional license in Maryland?",
+   "options": [
+    "Have a sibling who has already obtained a provisional license.",
+    "Complete a driver's education program at a school not approved by the MVA.",
+    "Submit a form proving they have completed a driver's education program at an approved school.",
+    "Provide a completed Learner's Permit School Attendance Certification form (DL-300)."
+   ],
+   "correct_idx": 3,
+   "answer": "Provide a completed Learner's Permit School Attendance Certification form (DL-300).",
+   "quote": "If under age 16, you must provide a\ncompleted Learner's Permit School\nAttendance Certification form (DL-300).\nWhile you have your Learner's Instructional\nPermit, you must:",
+   "chip": "MD § 1.1 Instructional Permit The Permit lasts up to 2",
+   "section": "license"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "MD § 1.0",
+   "kind": "recall",
+   "prompt": "When applying for a driver's license in Maryland, which type of document is acceptable to bring to the MVA?",
+   "options": [
+    "A scanned version of a document sent by email",
+    "A copy of a document certified by the agency that provided it",
+    "A notarized copy of a document with original signatures",
+    "A photocopy of a document with no changes or erasures"
+   ],
+   "correct_idx": 1,
+   "answer": "A copy of a document certified by the agency that provided it",
+   "quote": "You must bring original documents or copies certified\nby the agency that provided them to you. The MVA\nwill not accept photocopies, notarized copies, or\ndocuments with changed or erased information.",
+   "chip": "MD § 1.0 Reportable Medical Conditions",
+   "section": "license"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "MD § 3.5",
+   "kind": "recall",
+   "prompt": "You approach an intersection with a flashing red arrow signal. What must you do before proceeding in the direction of the arrow?",
+   "options": [
+    "You must wait for the signal to change to green before you can move forward.",
+    "You may proceed without stopping if there are no vehicles or pedestrians in the intersection.",
+    "Come to a complete stop before reaching the stop line, crosswalk, or intersection.",
+    "You should slow down and continue through the intersection as long as the way is clear."
+   ],
+   "correct_idx": 2,
+   "answer": "Come to a complete stop before reaching the stop line, crosswalk, or intersection.",
+   "quote": "If you want to go in the direction the arrow\nis pointing to, come to a complete stop\nbefore reaching the stop line, crosswalk, or\nintersection. Remain stopped as long as the\narrow signal is red.",
+   "chip": "MD § 3.5 Railroad Crossings",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "MD § 3.5",
+   "kind": "recall",
+   "prompt": "You approach an intersection with a steady red arrow signal pointing to the left. You want to turn left. What should you do?",
+   "options": [
+    "Stop only if there is a stop line; otherwise, continue through the intersection, assuming there are no pedestrians or vehicles present.",
+    "Come to a complete stop before reaching the stop line, crosswalk, or intersection and remain stopped until the signal changes.",
+    "Proceed directly through the intersection without stopping, as the arrow is not flashing, and you believe it is safe to do so.",
+    "Slow down and proceed with caution immediately, as the arrow is about to turn green, even though the signal is currently red."
+   ],
+   "correct_idx": 1,
+   "answer": "Come to a complete stop before reaching the stop line, crosswalk, or intersection and remain stopped until the signal changes.",
+   "quote": "If you want to go in the direction the arrow\nis pointing to, come to a complete stop\nbefore reaching the stop line, crosswalk, or\nintersection. Remain stopped as long as the\narrow signal is red.",
+   "chip": "MD § 3.5 Railroad Crossings",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "MD § 2.0",
+   "kind": "recall",
+   "prompt": "You are driving in a lane with a steady red arrow signal. What should you do?",
+   "options": [
+    "Move out of the lane as soon as you safely can.",
+    "Wait for a green arrow before moving.",
+    "Continue driving in the lane until the signal changes.",
+    "Signal other drivers to let you pass."
+   ],
+   "correct_idx": 0,
+   "answer": "Move out of the lane as soon as you safely can.",
+   "quote": "A steady yellow \"X\" signal means you\nshould move out of the lane as soon as you\nsafely can.\nA flashing yellow \"X\" signal or two-way\nleft-turn arrows mean you can use the lane\nfor a left turn.",
+   "chip": "MD § 2.0 Traffic Arrows",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "MD § 6.17",
+   "kind": "recall",
+   "prompt": "According to Maryland law, what is a requirement for all bicycles when ridden at night or during low-light conditions?",
+   "options": [
+    "A white beam headlight that can be seen 500 feet away and a red rear reflector that can be seen 600 feet away.",
+    "A safety seat or trailer, firmly attached to the bicycle, if traveling with a small child.",
+    "A bicycle basket, rack, or bag when carrying small things so both hands can be kept on the handlebars.",
+    "Brakes that can stop the bicycle within 15 feet when it is going 10 miles per hour on dry, level, clean pavement."
+   ],
+   "correct_idx": 0,
+   "answer": "A white beam headlight that can be seen 500 feet away and a red rear reflector that can be seen 600 feet away.",
+   "quote": "A white beam headlight that can be seen\n500 feet away and a red rear reflector that\ncan be seen 600 feet away, when ridden at\nnight or during low-light conditions.",
+   "chip": "MD § 6.17 Be Visible",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "MD § 3.11",
+   "kind": "recall",
+   "prompt": "When driving in a funeral procession in Maryland, what must you do to ensure other vehicles give you the right-of-way?",
+   "options": [
+    "Drive through the intersection without using any lights.",
+    "Honk your horn repeatedly to signal your presence.",
+    "Use your vehicle's emergency flashers only if traffic is stopped.",
+    "Turn on your headlights and flashing hazard lights."
+   ],
+   "correct_idx": 3,
+   "answer": "Turn on your headlights and flashing hazard lights.",
+   "quote": "When you drive in a funeral procession you must\nturn on your headlights and flashing hazard lights\nso other vehicles give you the right-of-way.",
+   "chip": "MD § 3.11 Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "MD § 5.0",
+   "kind": "recall",
+   "prompt": "What is the minimum blood alcohol concentration (BAC) that Maryland considers as driving under the influence of alcohol?",
+   "options": [
+    "A blood alcohol concentration of .05 or higher",
+    "A blood alcohol concentration of .02 or higher",
+    "A blood alcohol concentration of .08 or higher",
+    "A blood alcohol concentration of .10 or higher"
+   ],
+   "correct_idx": 2,
+   "answer": "A blood alcohol concentration of .08 or higher",
+   "quote": "Maryland considers drivers to be driving\nunder the influence of alcohol when their blood\nalcohol concentration is .08 or higher.\nEven though Maryland's limit for drunk driving\nis .08, any amount of alcohol can affect your\nability to safely drive a vehicle.",
+   "chip": "MD § 5.0 Blood alcohol concentration (BAC) is a",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "MD § 3.11",
+   "kind": "recall",
+   "prompt": "When following a slow-moving vehicle in a funeral procession and waiting for a safe time to pass, what should you do to warn others behind you?",
+   "options": [
+    "Slow down to the speed limit and wait for the vehicle to move.",
+    "Use your emergency flashers to help warn others coming up behind you.",
+    "Turn on your hazard lights only if traffic comes to a complete stop.",
+    "Honk your horn repeatedly to signal your intention to pass."
+   ],
+   "correct_idx": 1,
+   "answer": "Use your emergency flashers to help warn others coming up behind you.",
+   "quote": "If you must follow the slower moving vehicle\nwaiting for a safe time to pass, use your\nemergency flashers to help warn others coming\nup behind you.",
+   "chip": "MD § 3.11 Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "MD § 1.3",
+   "kind": "recall",
+   "prompt": "Under what condition can a restricted driver's license be issued by the MVA in Maryland?",
+   "options": [
+    "To allow driving for any reason as long as the driver is under 18 years old",
+    "To allow driving for specific purposes such as getting to and from work and school",
+    "To allow driving only for medical emergencies when the license is revoked",
+    "To allow driving only during nighttime hours when the license is suspended"
+   ],
+   "correct_idx": 1,
+   "answer": "To allow driving for specific purposes such as getting to and from work and school",
+   "quote": "A restricted license\nallows the you to only drive for a specific\npurpose, like getting to and from work and\nschool.\nRevocation of Driver's License\nThe revocation of a Maryland driver's license is\nmore severe than a suspension.",
+   "chip": "MD § 1.3 Learner's Instructional Permit or driver's license,",
+   "section": "license"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "MD § 3.0",
+   "kind": "recall",
+   "prompt": "You are approaching an intersection with a yield sign facing you. Who must you yield to?",
+   "options": [
+    "Drivers already on the road as you stop at a 'T' intersection and must be given the right of way.",
+    "Other drivers, if you are approaching an intersection with a yield sign facing you.",
+    "The driver on your right at a four-way intersection with stop signs and has the right of way.",
+    "Drivers in the opposing traffic lane, when you are making a left turn and are not required to yield to them."
+   ],
+   "correct_idx": 1,
+   "answer": "Other drivers, if you are approaching an intersection with a yield sign facing you.",
+   "quote": "Other drivers, if you are approaching an\nintersection with a yield sign facing you.",
+   "chip": "MD § 3.0 Visual SearchDriver Awareness",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "MD § 3.0",
+   "kind": "recall",
+   "prompt": "When approaching an intersection with no traffic signals, what should a driver do to ensure safety and proper right-of-way?",
+   "options": [
+    "Speed up to reach the intersection before other drivers arrive.",
+    "Always be careful and never assume you automatically have the right-of-way.",
+    "Assume you have the right-of-way if no other vehicles are visible.",
+    "Ignore other drivers and proceed as quickly as possible."
+   ],
+   "correct_idx": 1,
+   "answer": "Always be careful and never assume you automatically have the right-of-way.",
+   "quote": "Although the rules state who should yield the\nright-of-way in different situations, never assume\nyou automatically have the right-of-way (the right\nto go first). You must always consider the situation\nand circumstances.\nYou should yield the right-of-way to:",
+   "chip": "MD § 3.0 Visual SearchDriver Awareness",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "MD § 3.1",
+   "kind": "recall",
+   "prompt": "When driving on a road with a posted speed limit, what should you do to ensure safety according to the rules?",
+   "options": [
+    "Drive at the posted speed limit regardless of how other traffic is moving.",
+    "Always drive slightly slower than the posted speed limit to be extra cautious.",
+    "Drive as fast as possible as long as you stay within the posted speed limit.",
+    "Drive at the same speed as most traffic, but never exceed the posted speed limit."
+   ],
+   "correct_idx": 3,
+   "answer": "Drive at the same speed as most traffic, but never exceed the posted speed limit.",
+   "quote": "It is safest to drive at the same speed that most\ntraffic is moving, up to the maximum speed\nlimit. Driving at a speed lower than other traffic\nencourages other vehicles to constantly pass\nyou.",
+   "chip": "MD § 3.1 Following Distance",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "MD § 3.6",
+   "kind": "recall",
+   "prompt": "You see a sign with a pentagon shape. What does this sign warn you about?",
+   "options": [
+    "A one-way street is indicated by a black sign with changing messages",
+    "A no passing zone begins at the start of this road",
+    "A railroad crossing ahead is marked by a crossbuck sign",
+    "A school zone or a school crossing ahead"
+   ],
+   "correct_idx": 3,
+   "answer": "A school zone or a school crossing ahead",
+   "quote": "Pentagon: School Zone and School Crossing\nThe pentagon (five-sided) shape warns you of school\nzones and marks school crossings.\nRound: Railroad Warning\nUsed to warn that there is a railroad crossing ahead.",
+   "chip": "MD § 3.6 Pentagon School Zone and School Crossing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "MD § 3.6",
+   "kind": "recall",
+   "prompt": "When driving in Maryland, what should you do to quickly identify the type of information a traffic sign is communicating?",
+   "options": [
+    "Check the number of symbols on the sign.",
+    "Memorize the shape of the sign before driving.",
+    "Count how many letters are on the sign.",
+    "Look at the main background color of the sign."
+   ],
+   "correct_idx": 3,
+   "answer": "Look at the main background color of the sign.",
+   "quote": "The main background color of\na traffic sign can quickly tell you what kind of information it has.",
+   "chip": "MD § 3.6 Pentagon School Zone and School Crossing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "MD § 2.0",
+   "kind": "recall",
+   "prompt": "You are waiting to cross a street at a signalized intersection where the light is red. A vehicle begins to move forward. What should you do?",
+   "options": [
+    "Quickly cross the street while the vehicle is still moving.",
+    "Start crossing immediately since the vehicle is already moving.",
+    "Signal to the vehicle to stop and continue crossing as soon as possible.",
+    "Stop and wait until the vehicle has completely passed before continuing to cross."
+   ],
+   "correct_idx": 3,
+   "answer": "Stop and wait until the vehicle has completely passed before continuing to cross.",
+   "quote": "Stop. Traffic has\nstarted moving.",
+   "chip": "MD § 2.0 Traffic Arrows",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "MD § 6.3",
+   "kind": "recall",
+   "prompt": "How can a driver in Maryland schedule a driver's skills test?",
+   "options": [
+    "By sending a formal letter to the Maryland Motor Vehicle Administration requesting an appointment in writing",
+    "By visiting the Maryland Motor Vehicle Administration website and clicking on 'Make an Appointment'",
+    "By contacting a Maryland law enforcement agency to schedule an appointment for the driver's skills test",
+    "By visiting a local Maryland county office and requesting an appointment in person from a county employee"
+   ],
+   "correct_idx": 1,
+   "answer": "By visiting the Maryland Motor Vehicle Administration website and clicking on 'Make an Appointment'",
+   "quote": "To make an appointment, you can:\nVisit mva.maryland.gov and click on \"Make\nan Appointment,\" or\nCall 410-768- 7000 or 1-800-492-4575\n(TTY for the deaf and hard of hearing).\nSECTION 1: Driving Tests Requirements",
+   "chip": "MD § 6.3 There is additional information on the MVA",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "MD § 5.0",
+   "kind": "recall",
+   "prompt": "What is a reason why someone under 21 should not assume they can safely drive after drinking any alcohol?",
+   "options": [
+    "Because it is against the law for anyone under 21 to drink any alcohol, and doing so can result in license suspension or revocation.",
+    "Because drinking alcohol can improve reaction time and coordination for young drivers.",
+    "Because underage drivers are allowed to drink alcohol in private settings as long as they do not operate a vehicle.",
+    "Because the legal drinking age is 21, but it is allowed for underage drivers to drink if they are accompanied by a parent."
+   ],
+   "correct_idx": 0,
+   "answer": "Because it is against the law for anyone under 21 to drink any alcohol, and doing so can result in license suspension or revocation.",
+   "quote": "Under 21 - Alcohol Not Allowed\nIf you are not yet 21 years old, it is against\nthe law for you to drink any alcohol. If law\nenforcement stops you and you have been\ndrinking, your license will be suspended or\nrevoked.",
+   "chip": "MD § 5.0 Blood alcohol concentration (BAC) is a",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "MD § 5.0",
+   "kind": "recall",
+   "prompt": "Under Maryland law, where is it illegal to have an open container of alcohol in a vehicle?",
+   "options": [
+    "Only in the trunk of the vehicle if it is sealed, but not if it is open or partially open.",
+    "In any area of the vehicle that the driver or passengers can easily reach from their seats.",
+    "On the floor of the vehicle if it is not visible, but only if it is placed in a locked compartment and not within reach.",
+    "In the back seat if no one is sitting there, but only if the container is completely hidden and not accessible."
+   ],
+   "correct_idx": 1,
+   "answer": "In any area of the vehicle that the driver or passengers can easily reach from their seats.",
+   "quote": "The passenger area of a vehicle includes:\nThe driver and passenger seats.\n\nAny place the driver or passengers can\neasily reach from where they are sitting.",
+   "chip": "MD § 5.0 Blood alcohol concentration (BAC) is a",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "MD § 5.1",
+   "kind": "recall",
+   "prompt": "If a medication label warns you not to drive, what should you do to avoid legal consequences?",
+   "options": [
+    "Ignore the warning if you have experience driving while on medication.",
+    "Avoid driving while taking the medication as instructed by the label.",
+    "Only drive short distances if the medication has no effect on you.",
+    "Drive carefully if you feel alert enough to do so."
+   ],
+   "correct_idx": 1,
+   "answer": "Avoid driving while taking the medication as instructed by the label.",
+   "quote": "If you drive after taking a medication\nthat tells you not to and it impairs your ability\nto drive safely, you could be charged with a\ncriminal offense.\nSECTION 6: Dangerous Driving\nBehaviors",
+   "chip": "MD § 5.1 Distracted Driving",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "MD § 1.4",
+   "kind": "recall",
+   "prompt": "If a minor with a provisional license is convicted of a moving violation for the second time, what penalty will they face?",
+   "options": [
+    "A 60-day suspension followed by a 60-day restriction for employment and education only",
+    "A 30-day suspension followed by a 90-day restriction for employment and education only",
+    "A 90-day suspension followed by a 30-day restriction for employment and education only",
+    "A 180-day suspension followed by a 180-day restriction for employment and education only"
+   ],
+   "correct_idx": 1,
+   "answer": "A 30-day suspension followed by a 90-day restriction for employment and education only",
+   "quote": "A SECOND offense will result in a 30-day\nsuspension of your driver's license followed\nby a 90-day restriction that limits your driving\nto employment and educational purposes\nonly.\nA THIRD offense will result in a 180-\nday suspension of your license, require\nattendance at a driver improvement program\nfor young drivers, and an employment and\neducation only restriction for 180 days.",
+   "chip": "MD § 1.4 Penalties",
+   "section": "license"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "MD § 1.4",
+   "kind": "recall",
+   "prompt": "What penalty applies if an adult with a provisional license is convicted of a moving violation for the third time?",
+   "options": [
+    "A requirement to complete a driver improvement program",
+    "A 30-day suspension of your license",
+    "A 90-day suspension of your license",
+    "Up to an 180-day suspension or revocation of your license"
+   ],
+   "correct_idx": 3,
+   "answer": "Up to an 180-day suspension or revocation of your license",
+   "quote": "A THIRD or MORE offenses will result in up\nto a 180-day suspension or revocation of\nyour license.",
+   "chip": "MD § 1.4 Penalties",
+   "section": "license"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "MD § 1.4",
+   "kind": "recall",
+   "prompt": "Under Maryland law, when is it illegal to park in a disability parking space?",
+   "options": [
+    "When you have a valid disability placard but are parked more than 10 feet away from the curb and are not using the space for a medical emergency, and you are not blocking a curb cut.",
+    "When you are parked in a disability space for less than 30 minutes and have a valid medical certificate but are not accompanied by a person with a disability and are not using the space for a medical emergency.",
+    "When you are a passenger in a vehicle with a disability license plate but are not the owner of the plate and are not the person who qualified for the plate and are not using the space for a medical emergency.",
+    "When you do not have a disability license plate or placard issued by the MVA, and the person who qualified for the plate or placard is not the driver or a passenger in the vehicle."
+   ],
+   "correct_idx": 3,
+   "answer": "When you do not have a disability license plate or placard issued by the MVA, and the person who qualified for the plate or placard is not the driver or a passenger in the vehicle.",
+   "quote": "Parking in disability parking spaces unless\nyou have a disability license plate or placard\nissued by the MVA and the person who\nqualified for the plate or placard is either the\ndriver or a passenger in the vehicle.",
+   "chip": "MD § 1.4 Penalties",
+   "section": "license"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "MD § 1.0",
+   "kind": "recall",
+   "prompt": "What should a driver do if they have a medical condition that could affect their ability to drive?",
+   "options": [
+    "Inform the MVA about the medical condition immediately.",
+    "Continue with the driving skills test without mentioning it.",
+    "Wait until the next appointment to report the condition.",
+    "Ignore the condition if it does not seem serious."
+   ],
+   "correct_idx": 0,
+   "answer": "Inform the MVA about the medical condition immediately.",
+   "quote": "You must let the MVA know if you have a\nmedical condition that could affect your ability to\ndrive. State law requires this.",
+   "chip": "MD § 1.0 Reportable Medical Conditions",
+   "section": "license"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "MD § 6.3",
+   "kind": "recall",
+   "prompt": "Which of the following must be true about the vehicle you bring to the driving skills test in Maryland?",
+   "options": [
+    "The vehicle must have up-to-date license plates and be driven by the applicant alone during the test.",
+    "The vehicle must have a full tank of gas and be driven by a licensed instructor during the test.",
+    "The vehicle must be registered and insured, but it can have a cracked windshield as long as it is not in the driver's line of sight.",
+    "The vehicle must be safe to drive and have no cracks on the windshield that could affect your vision."
+   ],
+   "correct_idx": 3,
+   "answer": "The vehicle must be safe to drive and have no cracks on the windshield that could affect your vision.",
+   "quote": "The vehicle must be:\nSafe to drive.\n\nHave no cracks or other things on the\nwindshield that could affect your ability to see.\nHave at least a half tank of gas.",
+   "chip": "MD § 6.3 There is additional information on the MVA",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "MD § 1.0",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in Maryland, which of the following is required to prove your identity and age?",
+   "options": [
+    "A document that proves you are a resident of another state, such as a driver's license from a different state.",
+    "A document that proves your lawful status in the United States, such as a green card or visa documentation.",
+    "A document that proves your age and includes your full name, such as a birth certificate or passport.",
+    "A document that proves you have completed a driver's education course, such as a certificate from an approved school."
+   ],
+   "correct_idx": 2,
+   "answer": "A document that proves your age and includes your full name, such as a birth certificate or passport.",
+   "quote": "When you apply, you must bring:\nA document (record) that proves your age. This\nmust include your full name. Examples are your birth\ncertificate or passport.\nA document that proves your lawful status (for\nanyone born outside of the United States).",
+   "chip": "MD § 1.0 Reportable Medical Conditions",
+   "section": "license"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "MD § 6.13",
+   "kind": "recall",
+   "prompt": "What should a driver do immediately after being involved in a crash where no one is injured and their vehicle can still move?",
+   "options": [
+    "Leave the scene immediately to avoid being involved in further incidents.",
+    "Call 911 and wait for police to arrive before moving the vehicle.",
+    "Move the vehicle off the road as close as possible to where the crash occurred.",
+    "Try to quickly clear the scene to avoid traffic delays."
+   ],
+   "correct_idx": 2,
+   "answer": "Move the vehicle off the road as close as possible to where the crash occurred.",
+   "quote": "Move your vehicle off the road as close as\npossible to where the crash occurred. This\nwill help keep you and others safe, and\nprevent traffic backups.",
+   "chip": "MD § 6.13 Manual excerpt 14",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "MD § 6.16",
+   "kind": "recall",
+   "prompt": "Under Maryland law, when must a driver with a medical condition that could affect their ability to drive notify the MVA?",
+   "options": [
+    "Only when applying for a driver's license for the first time, and not when renewing or if diagnosed later.",
+    "When applying for or renewing a driver's license, or when the condition is diagnosed after receiving a license.",
+    "Only if the condition causes a loss of consciousness within the past year, regardless of when it is diagnosed.",
+    "Only if the condition is diagnosed by a doctor outside of Maryland, and not by a Maryland-based physician."
+   ],
+   "correct_idx": 1,
+   "answer": "When applying for or renewing a driver's license, or when the condition is diagnosed after receiving a license.",
+   "quote": "If you have one or more of the medical conditions\nlisted below, you must notify the MVA when you\napply for or renew your driver's license. If the\ncondition is diagnosed after you receive your\nlicense, notify the MVA when it is diagnosed.",
+   "chip": "MD § 6.16 Fatigue & Sleep",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "MD § 6.16",
+   "kind": "recall",
+   "prompt": "Under Maryland law, which of the following is a violation related to the use of disability parking spaces?",
+   "options": [
+    "Parking on any part of an access aisle next to a disability parking space.",
+    "Using a disability placard before its expiration date.",
+    "Keeping a disability placard in your vehicle when not in use.",
+    "Parking in a disability space if you have a valid disability placard."
+   ],
+   "correct_idx": 0,
+   "answer": "Parking on any part of an access aisle next to a disability parking space.",
+   "quote": "Parking on any part of an access aisle next to\na disability parking space (even if you have\na disability license plate or placard). An\naccess aisle is the area people in\nwheelchairs or other mobility devices use to\nget in and out of their vehicle.",
+   "chip": "MD § 6.16 Fatigue & Sleep",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "MD § 3.2",
+   "kind": "recall",
+   "prompt": "You are following a bus that stops frequently. How should you adjust your following distance to stay safe?",
+   "options": [
+    "Increase your following distance to four or five seconds, and possibly more if needed.",
+    "Keep your following distance the same as when following a car that does not stop often.",
+    "Decrease your following distance to two seconds because the bus will stop often.",
+    "Maintain your usual following distance of three seconds at all times."
+   ],
+   "correct_idx": 0,
+   "answer": "Increase your following distance to four or five seconds, and possibly more if needed.",
+   "quote": "When following vehicles that stop often (buses,\ndelivery vans), you should increase the distance\nbetween your vehicle and the one ahead of you to\nfour or five seconds, and possibly more if needed.",
+   "chip": "MD § 3.2 Manual excerpt 3",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "MD § 3.3",
+   "kind": "recall",
+   "prompt": "When making a U-turn in Maryland, what must a driver do before turning into the outside or right-hand lane?",
+   "options": [
+    "Stop and yield for traffic coming toward you.",
+    "Signal with your right turn indicator.",
+    "Drive straight through the intersection without stopping.",
+    "Check for pedestrians only on the left side."
+   ],
+   "correct_idx": 0,
+   "answer": "Stop and yield for traffic coming toward you.",
+   "quote": "If you must make a U-turn, first\ncheck to see if U-turns are allowed. If they are,\nturn on your left turn signal and stop and yield\nfor traffic coming toward you. When the way\nis clear, turn into the outside or right-hand lane\ntraveling in the opposite direction.",
+   "chip": "MD § 3.3 U-turns can be extremely dangerous and are not",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "MD § 3.2",
+   "kind": "recall",
+   "prompt": "When making a turn, what should a driver do to ensure it is safe to proceed?",
+   "options": [
+    "Speed up to complete the turn quickly and avoid blocking traffic, even if it means reducing visibility.",
+    "Check your mirrors and signal after beginning the turn, assuming other drivers will yield.",
+    "Assume other drivers will yield and proceed without checking, relying on experience rather than observation.",
+    "Look in front, behind, and to both sides of your vehicle to make sure it is safe to turn."
+   ],
+   "correct_idx": 3,
+   "answer": "Look in front, behind, and to both sides of your vehicle to make sure it is safe to turn.",
+   "quote": "Look in front, behind, and to both sides of\nyour vehicle to make sure it is safe to turn.\nAdjust your speed for the turn.",
+   "chip": "MD § 3.2 Manual excerpt 3",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "MD § 1.1",
+   "kind": "recall",
+   "prompt": "What is a requirement for applicants 25 years old and older who hold a Learner's Instructional Permit in Maryland?",
+   "options": [
+    "Complete 14 practice hours with a supervising driver and keep a Practice and Skills Log.",
+    "Complete 14 practice hours with a supervising driver and submit a written report to the MVA.",
+    "Complete 60 practice hours with a supervising driver and keep a Practice and Skills Log.",
+    "Complete the Maryland Driver Education Program and keep a Practice and Skills Log."
+   ],
+   "correct_idx": 3,
+   "answer": "Complete the Maryland Driver Education Program and keep a Practice and Skills Log.",
+   "quote": "Complete the Maryland Driver Education\nProgram. AND\nComplete at least 14 practice hours with a\nsupervising driver. At least 3 practice hours\nmust occur during the period beginning 30\nminutes before sunset and ending 30 minutes\nafter sunrise.",
+   "chip": "MD § 1.1 Instructional Permit The Permit lasts up to 2",
+   "section": "license"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "MD § 1.2",
+   "kind": "recall",
+   "prompt": "If a 17-year-old in Maryland has not been convicted of a moving violation, how long must they hold their Learner's Instructional Permit before being eligible for a Provisional License?",
+   "options": [
+    "At least 12 months without a violation",
+    "At least 3 months without a violation",
+    "At least 9 months without a violation",
+    "At least 6 months without a violation"
+   ],
+   "correct_idx": 2,
+   "answer": "At least 9 months without a violation",
+   "quote": "If you are under age 18, you must hold the\nPermit for at least 9 months without a violation\nbefore being eligible for a Provisional License.\nIf you are age 18 with a high school diploma\nor GED, or age 19 to 24, you must hold the\nPermit for at least 3 months without a violation\nbefore being eligible for a Provisional License.",
+   "chip": "MD § 1.2 Learner's Instructional Permit at least 9 months",
+   "section": "license"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "MD § 1.5",
+   "kind": "recall",
+   "prompt": "When driving a motor vehicle in Maryland, what must you have with you at all times?",
+   "options": [
+    "A valid driver's license and registration",
+    "A copy of the vehicle's maintenance records",
+    "A signed rental agreement for the vehicle",
+    "A valid insurance identification card"
+   ],
+   "correct_idx": 3,
+   "answer": "A valid insurance identification card",
+   "quote": "You must always have a valid insurance\nidentification card with you when driving a motor\nvehicle. This card may be in electronic format.",
+   "chip": "MD § 1.5 Schizophrenia",
+   "section": "license"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "MD § 1.5",
+   "kind": "recall",
+   "prompt": "Under Maryland law, which of the following is a requirement for someone applying for a driver's permit?",
+   "options": [
+    "Having completed a driver education course within the past five years is not a requirement for a driver's permit in Maryland.",
+    "Currently licensed for at least three years in Maryland or another state to drive the same class of vehicles that you are driving.",
+    "Being at least 21 years old and having no prior traffic violations is not a requirement for obtaining a driver's permit.",
+    "Providing proof of organ donor registration at the time of application is not a requirement for applying for a driver's permit."
+   ],
+   "correct_idx": 1,
+   "answer": "Currently licensed for at least three years in Maryland or another state to drive the same class of vehicles that you are driving.",
+   "quote": "Currently licensed for at least three years in\n\nMaryland or another state to drive the same\nclass of vehicles that you are driving.",
+   "chip": "MD § 1.5 Schizophrenia",
+   "section": "license"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "MD § 3.3",
+   "kind": "recall",
+   "prompt": "Under what condition is it not allowed to pass another vehicle?",
+   "options": [
+    "When you are on a straight, clear road with no oncoming traffic and the road has no passing restrictions.",
+    "When your view is obstructed as you come within 100 feet of a bridge, elevated road, or tunnel.",
+    "When there is a dashed yellow line on your side of the road and it is not marked as a passing lane.",
+    "When the road has a wide, open shoulder available for passing, but it is not designated for use by vehicles."
+   ],
+   "correct_idx": 1,
+   "answer": "When your view is obstructed as you come within 100 feet of a bridge, elevated road, or tunnel.",
+   "quote": "When your view is obstructed as you come\nwithin 100 feet of a bridge, elevated road, or\ntunnel.\nWhen crossing or within 100 feet of an\nintersection or railroad grade crossing.",
+   "chip": "MD § 3.3 U-turns can be extremely dangerous and are not",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "MD § 3.4",
+   "kind": "recall",
+   "prompt": "When preparing to exit a vehicle, what should a driver do immediately after getting out?",
+   "options": [
+    "Leave the door slightly ajar for safety.",
+    "Place the car keys on the dashboard before exiting.",
+    "Shut the door as soon as you can after getting out.",
+    "Check the engine before closing the door."
+   ],
+   "correct_idx": 2,
+   "answer": "Shut the door as soon as you can after getting out.",
+   "quote": "Shut the door as soon as\nyou can after getting out.\nTake your car keys with you.",
+   "chip": "MD § 3.4 Place the vehicle in gear if",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "MD § 6.4",
+   "kind": "recall",
+   "prompt": "If you are under 18 and applying for a driver's license in Maryland, who can legally co-sign your application?",
+   "options": [
+    "A teacher who provides proof of their employment at a local school and a letter stating they are willing to co-sign the application.",
+    "A friend who is 21 or older and provides proof of their age and a letter stating they are willing to take responsibility for the applicant.",
+    "A sibling who is 18 or older and provides proof of their age and relationship to the applicant.",
+    "A parent or legal guardian who signs the application and provides proof of their relationship."
+   ],
+   "correct_idx": 3,
+   "answer": "A parent or legal guardian who signs the application and provides proof of their relationship.",
+   "quote": "Minors must have a parent or legal guardian\nco-sign their application. That means you both sign\nit. You must provide proof that they are your parent\nor guardian. Examples of proof are:",
+   "chip": "MD § 6.4 License to a Driver's License",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "MD § 3.5",
+   "kind": "recall",
+   "prompt": "You are driving through an intersection where the traffic signal is not working. What must you do first?",
+   "options": [
+    "Continue through the intersection if no vehicles are present.",
+    "Drive across private property to avoid stopping.",
+    "Stop at a clearly marked stop line before entering the intersection.",
+    "Stop before entering a crosswalk if there is no stop line."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop at a clearly marked stop line before entering the intersection.",
+   "quote": "When a traffic signal is not working:\nYou must stop at a clearly marked stop line. A\nstop line is a wide white line painted across\nthe road that shows where you must stop at\nan intersection.",
+   "chip": "MD § 3.5 Railroad Crossings",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "MD § 3.4",
+   "kind": "recall",
+   "prompt": "When the traffic signal is red and there is no stop line, where must a driver come to a complete stop?",
+   "options": [
+    "After the crosswalk but before the stop line",
+    "Inside the intersection if no crosswalk is visible",
+    "At the stop line if it is present",
+    "Before the crosswalk and before entering the intersection"
+   ],
+   "correct_idx": 3,
+   "answer": "Before the crosswalk and before entering the intersection",
+   "quote": "If there is no stop line, stop before\nthe crosswalk and before entering the\nintersection. Remain stopped as long as the\nsignal is red.",
+   "chip": "MD § 3.4 Place the vehicle in gear if",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "MD § 3.4",
+   "kind": "recall",
+   "prompt": "When may a driver enter an intersection after coming to a complete stop at a stop sign?",
+   "options": [
+    "When it is safe to proceed and no other vehicles are in the intersection.",
+    "After yielding only to vehicles coming from the left.",
+    "As soon as the driver comes to a complete stop, regardless of other traffic.",
+    "When the traffic light turns green, even if there are vehicles in the intersection."
+   ],
+   "correct_idx": 0,
+   "answer": "When it is safe to proceed and no other vehicles are in the intersection.",
+   "quote": "Proceed with caution after you have checked\nfirst to see that no other vehicles are in the\nintersection. This means be careful and pay\nclose attention.",
+   "chip": "MD § 3.4 Place the vehicle in gear if",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "MD § 6.4",
+   "kind": "recall",
+   "prompt": "If a minor in Maryland has their license canceled by a co-signer, under what condition can the license be reinstated before the minor turns 18?",
+   "options": [
+    "A co-signer co-signs a new application for the minor.",
+    "The minor completes a driver education course.",
+    "The minor provides proof of emancipation.",
+    "The minor turns 16 and passes a knowledge test."
+   ],
+   "correct_idx": 0,
+   "answer": "A co-signer co-signs a new application for the minor.",
+   "quote": "Your license\nremains canceled until you reach the age of 18,\nunless a co-signer co-signs a new application for\nyou. They must meet the qualifications described\nabove.",
+   "chip": "MD § 6.4 License to a Driver's License",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "MD § 6.5",
+   "kind": "recall",
+   "prompt": "If you need an interpreter when visiting the MVA for a test, what must they show before providing services?",
+   "options": [
+    "Proof of English language proficiency",
+    "A certificate of interpretation training from an approved institution",
+    "A valid photo identification card, such as a state driver's license or ID card",
+    "A letter from the MVA approving their interpretation services"
+   ],
+   "correct_idx": 2,
+   "answer": "A valid photo identification card, such as a state driver's license or ID card",
+   "quote": "If you have an interpreter and/or translator when\nyou visit the MVA, they must show a valid photo\nidentification card (either a state driver's license\nor identification card) before providing on-site\ninterpretation and/or translation services.",
+   "chip": "MD § 6.5 Knowledge Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "MD § 3.6",
+   "kind": "recall",
+   "prompt": "When approaching a stop sign, where must a driver come to a complete stop?",
+   "options": [
+    "Only if there are pedestrians present in the intersection",
+    "At the stop line if there is one, otherwise before the crosswalk",
+    "After yielding to vehicles already in the intersection",
+    "Before entering the intersection if there is no stop line or crosswalk"
+   ],
+   "correct_idx": 3,
+   "answer": "Before entering the intersection if there is no stop line or crosswalk",
+   "quote": "If there is no stop line or crosswalk, stop before entering the intersection.\nYou must yield to vehicles and pedestrians in the intersection; and remain stopped until it is safe\nto enter and continue through the intersection.",
+   "chip": "MD § 3.6 Pentagon School Zone and School Crossing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "MD § 3.6",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Two-way Left.' What does this sign mean?",
+   "options": [
+    "Vehicles must turn right only in this lane, and left turns are prohibited in all other lanes.",
+    "Vehicles traveling in either direction can use the center lane to turn left.",
+    "This lane is reserved for emergency vehicles only and is not available for regular traffic use.",
+    "This lane is for pedestrians only and is not accessible to motor vehicles at any time."
+   ],
+   "correct_idx": 1,
+   "answer": "Vehicles traveling in either direction can use the center lane to turn left.",
+   "quote": "Vehicles traveling in either\ndirection can use the center\nlane to turn left.\nOne Way",
+   "chip": "MD § 3.6 Pentagon School Zone and School Crossing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "MD § 6.5",
+   "kind": "recall",
+   "prompt": "When preparing to drive, what must a driver ensure before starting the vehicle?",
+   "options": [
+    "Make sure you and all passengers are wearing a seat belt.",
+    "Ensure the vehicle's windows are fully rolled down.",
+    "Check the radio to ensure it is working properly.",
+    "Verify that the vehicle's air conditioning is functioning."
+   ],
+   "correct_idx": 0,
+   "answer": "Make sure you and all passengers are wearing a seat belt.",
+   "quote": "You should make sure you and all\npassengers are wearing a seat belt.\nA.",
+   "chip": "MD § 6.5 Knowledge Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "MD § 6.5",
+   "kind": "recall",
+   "prompt": "What is a requirement for someone with a developmental disability who wants to carry a Disclosure Card in Maryland?",
+   "options": [
+    "The card is voluntary and you decide if you want one.",
+    "The card must be carried at all times when driving.",
+    "The card must be shown to law enforcement during every traffic stop.",
+    "The card is required for all drivers with developmental disabilities."
+   ],
+   "correct_idx": 0,
+   "answer": "The card is voluntary and you decide if you want one.",
+   "quote": "Carrying a Developmental Disability Disclosure\nCard is voluntary - you decide if you want one.",
+   "chip": "MD § 6.5 Knowledge Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "MD § 3.7",
+   "kind": "recall",
+   "prompt": "You see a single solid yellow line on the road. What does this line indicate?",
+   "options": [
+    "It separates lanes where all traffic is going in the same direction, and crossing from one lane to the other is permitted.",
+    "It marks the left edge of the road and is used on roads with more than one lane.",
+    "It separates lanes where vehicles are traveling in opposite directions, and passing with care is permitted in either direction.",
+    "It marks the right edge of the road and is used on two-lane, two-way roads."
+   ],
+   "correct_idx": 2,
+   "answer": "It separates lanes where vehicles are traveling in opposite directions, and passing with care is permitted in either direction.",
+   "quote": "Single Broken - Yellow\n\n\nSeparates lanes where vehicles are\ntraveling in opposite directions, and\npassing with care is permitted in either\ndirection. Used as the center line on\n2-lane, 2-way roads.",
+   "chip": "MD § 3.7 Warning Signs",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "MD § 6.6",
+   "kind": "recall",
+   "prompt": "When must you turn on your headlights according to Maryland law?",
+   "options": [
+    "Whenever you are driving slower than 30 mph in urban areas with limited lighting",
+    "When there is not enough light to clearly see at least 1,000 feet in front of your vehicle",
+    "When you are parked on the side of the road during the day but in an area with poor visibility",
+    "Only when driving in heavy traffic during the day and visibility is extremely low"
+   ],
+   "correct_idx": 1,
+   "answer": "When there is not enough light to clearly see at least 1,000 feet in front of your vehicle",
+   "quote": "When driving, you must turn\non your headlights anytime\nthere is not enough light to\nclearly see at least 1,000\nfeet in front of your vehicle.",
+   "chip": "MD § 6.6 Windshield & Visibility",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "MD § 6.7",
+   "kind": "recall",
+   "prompt": "When driving at night, what should you do if you are looking at oncoming traffic headlights?",
+   "options": [
+    "Look at the road ahead or slightly to the right of your lane",
+    "Look at the left edge of your lane to stay alert",
+    "Focus on the center line of the road to avoid distractions",
+    "Stare directly into the oncoming headlights to ensure you can see clearly"
+   ],
+   "correct_idx": 0,
+   "answer": "Look at the road ahead or slightly to the right of your lane",
+   "quote": "Do not stare into the headlights of traffic\ncoming toward you in the opposite lane.\nThis will make it hard for you to see. Instead,\nlook at the road in front of you, or slightly to\nthe right of the lane you are traveling in (you\ncan look at the right edge of your lane or the\nedge of the road).",
+   "chip": "MD § 6.7 Tires",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "MD § 3.8",
+   "kind": "recall",
+   "prompt": "What does a white, solid line on the pavement indicate that a driver must do?",
+   "options": [
+    "Slow down but continue through the intersection",
+    "Merge into the adjacent lane immediately",
+    "Stop for a STOP sign or red traffic signal",
+    "Yield to oncoming traffic at a four-way stop"
+   ],
+   "correct_idx": 2,
+   "answer": "Stop for a STOP sign or red traffic signal",
+   "quote": "They include:\nStop Line\n\n\nWhite, solid line that shows where a\nvehicle must stop for a STOP sign or\nred traffic signal.\nYield Lines",
+   "chip": "MD § 3.8 Single Solid",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "MD § 3.9",
+   "kind": "recall",
+   "prompt": "When encountering a road with a bike lane marked by solid or broken white lines, what should a driver do?",
+   "options": [
+    "Assume bicyclists are not using the lane and drive normally.",
+    "Signal to bicyclists to move into the motor vehicle lane.",
+    "Ignore the markings since they are only for decorative purposes.",
+    "Be aware that bicyclists may be using the lane and give them space."
+   ],
+   "correct_idx": 3,
+   "answer": "Be aware that bicyclists may be using the lane and give them space.",
+   "quote": "Alert drivers that bicyclists may be on the\nroad,",
+   "chip": "MD § 3.9 Pedestrian and Bicycle Pavement Markings",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "MD § 3.8",
+   "kind": "recall",
+   "prompt": "When may a driver legally cross a double solid yellow line?",
+   "options": [
+    "To overtake a slow-moving vehicle in the opposite lane",
+    "To make a left turn into a driveway",
+    "To pass another vehicle on a two-way road",
+    "To change lanes when merging with traffic ahead"
+   ],
+   "correct_idx": 1,
+   "answer": "To make a left turn into a driveway",
+   "quote": "You may make\na left turn across a double solid yellow line.\nFor example, when turning into a driveway.",
+   "chip": "MD § 3.8 Single Solid",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "MD § 6.8",
+   "kind": "recall",
+   "prompt": "When driving on wet roads, what should a driver do to stay safe?",
+   "options": [
+    "Ignore changes in road conditions and maintain normal driving habits.",
+    "Keep a greater distance between your vehicle and the vehicle ahead.",
+    "Follow the vehicle ahead closely to save road space.",
+    "Drive at the same speed as you would on dry roads."
+   ],
+   "correct_idx": 1,
+   "answer": "Keep a greater distance between your vehicle and the vehicle ahead.",
+   "quote": "Keep a safe distance - the space needed\nbetween you and the car in front of you is\nmuch greater on wet roads than in dry roads.",
+   "chip": "MD § 6.8 Litter & Unsecured Loads",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "MD § 6.8",
+   "kind": "recall",
+   "prompt": "What should a driver do to prevent skidding when driving on a road with no anti-lock braking system?",
+   "options": [
+    "Pump the brakes to prevent skidding.",
+    "Slam the brakes hard to stop quickly.",
+    "Tap the brakes lightly and steadily.",
+    "Hold the brakes firmly without releasing them."
+   ],
+   "correct_idx": 0,
+   "answer": "Pump the brakes to prevent skidding.",
+   "quote": "If your\nvehicle does not have an anti-lock braking\nsystem, pump the brakes to prevent skidding.",
+   "chip": "MD § 6.8 Litter & Unsecured Loads",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "MD § 2.1",
+   "kind": "recall",
+   "prompt": "What should a driver do when seeing flashing lights in a work zone?",
+   "options": [
+    "Change lanes immediately to avoid delays",
+    "Slow down and watch for workers",
+    "Ignore the lights and continue at the same speed",
+    "Speed up to clear the area quickly"
+   ],
+   "correct_idx": 1,
+   "answer": "Slow down and watch for workers",
+   "quote": "Flashing lights in a work zone means there\nare workers present. Pay close attention\n- obey work zone signs, slow down and\nwatch for workers.",
+   "chip": "MD § 2.1 Traffic Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "MD § 6.8",
+   "kind": "recall",
+   "prompt": "When driving on snow or ice, what should a driver be especially aware of?",
+   "options": [
+    "The need to drive at a speed that is always considered completely safe",
+    "The necessity to avoid using headlights unless visibility is extremely low",
+    "The possibility of a thin layer of ice on blacktop roads that is hard to see",
+    "The requirement to use windshield wipers only when visibility is poor"
+   ],
+   "correct_idx": 2,
+   "answer": "The possibility of a thin layer of ice on blacktop roads that is hard to see",
+   "quote": "It can\nbe very hard or impossible to see a thin layer of\nice on blacktop (asphalt) roads. This is sometimes\ncalled black ice.",
+   "chip": "MD § 6.8 Litter & Unsecured Loads",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "MD § 6.9",
+   "kind": "recall",
+   "prompt": "If your vehicle begins to skid, what should you do first to regain control?",
+   "options": [
+    "Increase speed to regain traction quickly.",
+    "Release the accelerator or brake pedal you are using.",
+    "Press the brake pedal immediately to stop the vehicle.",
+    "Steer in the opposite direction of the skid."
+   ],
+   "correct_idx": 1,
+   "answer": "Release the accelerator or brake pedal you are using.",
+   "quote": "Basic rules include:\nRelease the accelerator (gas pedal) or brake\npedal, whichever one you are using, to\nregain control of your vehicle.\nSteer in the direction you are skidding.",
+   "chip": "MD § 6.9 Railroad Crossings",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "MD § 6.8",
+   "kind": "recall",
+   "prompt": "When driving on snow or ice, what should a driver do to ensure they can stop safely?",
+   "options": [
+    "Accelerate quickly to gain traction before braking, then apply the brakes forcefully once speed is achieved.",
+    "Ignore the condition of the road and maintain normal braking habits, assuming your vehicle is fully equipped for winter driving.",
+    "Start very slowly, then test your brakes gently to find out how well you can stop.",
+    "Apply the brakes firmly as soon as you feel any loss of control, even if it means skidding."
+   ],
+   "correct_idx": 2,
+   "answer": "Start very slowly, then test your brakes gently to find out how well you can stop.",
+   "quote": "Start very slowly, then test your brakes gently\nto find out how well you can stop.",
+   "chip": "MD § 6.8 Litter & Unsecured Loads",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "MD § 2.1",
+   "kind": "recall",
+   "prompt": "When entering an interstate highway, what should a driver do if they are driving slower than the speed of traffic on the highway?",
+   "options": [
+    "Drive in the right lane whenever possible.",
+    "Stop in the acceleration lane to let traffic pass.",
+    "Cross the solid lines to change lanes quickly.",
+    "Merge into the left lane immediately after entering the highway."
+   ],
+   "correct_idx": 0,
+   "answer": "Drive in the right lane whenever possible.",
+   "quote": "If you are driving\nslower than the speed of traffic on the highway,\nyou must drive in the right lane whenever possible.\nFor Vehicles Exiting",
+   "chip": "MD § 2.1 Traffic Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "MD § 3.11",
+   "kind": "recall",
+   "prompt": "You are driving on an interstate and need to exit at the next ramp. What should you do as you approach the exit?",
+   "options": [
+    "Move to the right lane well before the exit and begin slowing down in the deceleration lane.",
+    "Stop in the travel lane to check for traffic before entering the deceleration lane.",
+    "Speed up to pass other vehicles before slowing down for the exit.",
+    "Stay in the left lane and slow down only after reaching the exit ramp."
+   ],
+   "correct_idx": 0,
+   "answer": "Move to the right lane well before the exit and begin slowing down in the deceleration lane.",
+   "quote": "Move to the right lane well\nbefore you reach the exit you\nplan to take. Start slowing\ndown as soon as you enter\nthe deceleration lane. The\ndeceleration lane leads you to\nthe exit ramp and gives you time\nto start slowing down to a safe\nspeed.",
+   "chip": "MD § 3.11 Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "MD § 2.1",
+   "kind": "recall",
+   "prompt": "You see flashing blue lights in a work zone. What does this indicate?",
+   "options": [
+    "Workers are about to begin their shift.",
+    "The work zone is temporarily closed.",
+    "The speed cameras are active.",
+    "A highway maintenance vehicle is nearby."
+   ],
+   "correct_idx": 2,
+   "answer": "The speed cameras are active.",
+   "quote": "Flashing blue lights\nmean the speed cameras are active.",
+   "chip": "MD § 2.1 Traffic Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "MD § 3.10",
+   "kind": "recall",
+   "prompt": "What should a driver do if they notice a safety problem at a railroad crossing with a blue and white Emergency Notification System (ENS) sign?",
+   "options": [
+    "Attempt to fix the problem themselves before contacting anyone, despite the fact that the blue and white Emergency Notification System (ENS) sign is designed to guide drivers on how to report such issues.",
+    "Call a local business for assistance with the problem, even though the blue and white Emergency Notification System (ENS) sign provides specific contact information.",
+    "Ignore the sign and continue driving without taking action, assuming the problem will be resolved by someone else.",
+    "Report the issue using the information provided on the blue and white Emergency Notification System (ENS) sign."
+   ],
+   "correct_idx": 3,
+   "answer": "Report the issue using the information provided on the blue and white Emergency Notification System (ENS) sign.",
+   "quote": "Report emergencies and safety problems at\nrailroad crossings using the information on\nthe blue and white Emergency Notification\nSystem (ENS) sign.\nH.",
+   "chip": "MD § 3.10 If you have an emergency on",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "MD § 5.1",
+   "kind": "recall",
+   "prompt": "What should a driver do to help avoid becoming involved in an aggressive driving incident?",
+   "options": [
+    "Yell at other drivers to make them move out of the way.",
+    "Speed to avoid delays caused by road construction.",
+    "Ignore traffic signals and make quick lane changes.",
+    "Allow extra time to travel and be patient."
+   ],
+   "correct_idx": 3,
+   "answer": "Allow extra time to travel and be patient.",
+   "quote": "Some tips to reduce the possibility of becoming\ninvolved in an aggressive driving incident are:\nAllow extra time to travel.\nBe patient.\nBe courteous.",
+   "chip": "MD § 5.1 Distracted Driving",
+   "section": "laws"
+  }
+ ]
+}

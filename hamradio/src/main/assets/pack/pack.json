@@ -1,0 +1,124 @@
+{
+ "id": "hamradio",
+ "name": "Ham Radio Prep",
+ "evalSize": 10,
+ "passPct": 74,
+ "milesGoal": 409,
+ "mock": {
+  "size": 35,
+  "minutes": 0
+ },
+ "sections": [
+  {
+   "id": "T1",
+   "label": "FCC rules",
+   "core": true,
+   "exam": 6,
+   "color": "58A6FF"
+  },
+  {
+   "id": "T2",
+   "label": "Operating procedures",
+   "core": true,
+   "exam": 3,
+   "color": "4ECDC4"
+  },
+  {
+   "id": "T3",
+   "label": "Propagation",
+   "core": true,
+   "exam": 3,
+   "color": "C77DFF"
+  },
+  {
+   "id": "T4",
+   "label": "Station setup",
+   "core": true,
+   "exam": 2,
+   "color": "FF8C5A"
+  },
+  {
+   "id": "T5",
+   "label": "Electrical principles",
+   "core": true,
+   "exam": 4,
+   "color": "7FD4F2"
+  },
+  {
+   "id": "T6",
+   "label": "Components & circuits",
+   "core": true,
+   "exam": 4,
+   "color": "9B8AFB"
+  },
+  {
+   "id": "T7",
+   "label": "Station equipment",
+   "core": true,
+   "exam": 4,
+   "color": "66D9A3"
+  },
+  {
+   "id": "T8",
+   "label": "Signals & modes",
+   "core": true,
+   "exam": 4,
+   "color": "F48FB1"
+  },
+  {
+   "id": "T9",
+   "label": "Antennas & feed lines",
+   "core": false,
+   "exam": 2,
+   "color": "FFD166"
+  },
+  {
+   "id": "T0",
+   "label": "Safety",
+   "core": true,
+   "exam": 3,
+   "color": "FF6B6B"
+  }
+ ],
+ "books": [
+  {
+   "id": "pool",
+   "label": "Question pool",
+   "title": "NCVEC Technician Pool 2026-2030",
+   "sub": "official NCVEC · 79 pages",
+   "asset": "pack/manuals/ncvec_technician_pool.pdf",
+   "prefix": "FCC §"
+  },
+  {
+   "id": "text",
+   "label": "Pool text",
+   "default": true,
+   "prefix": "FCC §"
+  }
+ ],
+ "strings": {
+  "exam_name": "the VE exam",
+  "unit": "W",
+  "unit_long": "watts",
+  "mascot": "📻",
+  "setup_title": "Aksel",
+  "setup_tagline": "Every answer shows its official pool entry.",
+  "setup_sub": "Study offline for the Technician-class amateur radio license. Right or wrong, every answer shows the exact official question-pool entry, FCC citation included.",
+  "setup_coverage": "The complete official 2026-2030 Technician pool — all 409 questions, verbatim.",
+  "scope_prompt": "What are you testing for? — tap off what you don't need",
+  "scope_label": "Subelements",
+  "doc_desc": "Official question-pool text",
+  "share_pitch": "Offline ham-radio Technician prep. Every answer is the verbatim official pool question — answer letter and FCC citation included. No account, no ads, works fully offline.",
+  "terms": "This app is an independent study aid and does NOT represent a government entity. It is not affiliated with, endorsed by, or sponsored by the Federal Communications Commission (FCC) or the National Conference of Volunteer Examiner Coordinators (NCVEC).\n\nOfficial Sources:\n47 CFR Part 97 Amateur Radio Service (eCFR): https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97\nFCC Amateur Radio Service: https://www.fcc.gov/wireless/bureau-divisions/mobility-division/amateur-radio-service\nNCVEC Public Question Pools: https://www.ncvec.org",
+  "pass_sub": "that's the real bar — 26 of 35. One step closer to your call sign.",
+  "goal_line": "$goal cards today — the airwaves are waiting",
+  "manual_prompt": "The official pool itself — the source behind every answer",
+  "manual_hint": "or search the pool text",
+  "disclaimer": "This app is an independent study aid and does NOT represent a government entity. It is not affiliated with, endorsed by, or sponsored by the Federal Communications Commission (FCC) or the National Conference of Volunteer Examiner Coordinators (NCVEC).",
+  "sources": "47 CFR Part 97 Amateur Radio Service (eCFR): https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97\nFCC Amateur Radio Service: https://www.fcc.gov/wireless/bureau-divisions/mobility-division/amateur-radio-service\nNCVEC Public Question Pools: https://www.ncvec.org",
+  "footer_disclaimer": "Independent amateur radio study aid · Does not represent the FCC or NCVEC",
+  "pick_title": "Pick your license class",
+  "pick_sub": "Choose the FCC amateur radio exam you're preparing for — Technician, General, or Amateur Extra. Switch classes anytime in Settings.",
+  "track_type": "License class"
+ }
+}

@@ -1,0 +1,22 @@
+[
+ {
+  "dir": "pack",
+  "label": "National only"
+ },
+ {
+  "dir": "ca",
+  "label": "California"
+ },
+ {
+  "dir": "tx",
+  "label": "Texas"
+ },
+ {
+  "dir": "fl",
+  "label": "Florida"
+ },
+ {
+  "dir": "ny",
+  "label": "New York"
+ }
+]

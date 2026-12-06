@@ -1,0 +1,1903 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "la_driver_handbook",
+ "sections": {
+  "conditions": 20,
+  "freeway": 9,
+  "laws": 16,
+  "license": 13,
+  "rules": 25,
+  "signs": 11,
+  "vehicle": 13,
+  "driver": 4
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "LA § 6.0",
+   "kind": "recall",
+   "prompt": "Under Louisiana law, who must have a driver's license to operate a motor vehicle on public streets and highways?",
+   "options": [
+    "Only people who are employed as professional drivers and operate vehicles as part of their job",
+    "Only individuals who have never held a driver's license before and are new to driving",
+    "Anyone who drives a vehicle for pleasure, regardless of where they live and even if they are not a Louisiana resident",
+    "Residents of Louisiana who want to drive a motor vehicle on public streets and highways"
+   ],
+   "correct_idx": 3,
+   "answer": "Residents of Louisiana who want to drive a motor vehicle on public streets and highways",
+   "quote": "You must have a Louisiana driver's license if you are a resident of Louisiana and want to drive a motor\nvehicle on public streets and highways. Always carry your license with you when driving.",
+   "chip": "LA § 6.0 Class D & E Driver's Guide",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "LA § 7.0",
+   "kind": "recall",
+   "prompt": "In Louisiana, which type of highway is regulated by the state and includes examples such as LA 1?",
+   "options": [
+    "Parish Road",
+    "State Highway",
+    "Interstate Highway",
+    "U.S. Highway"
+   ],
+   "correct_idx": 1,
+   "answer": "State Highway",
+   "quote": "State Highway: A highway that is regulated by the state. Example - LA 1.\nU.S.",
+   "chip": "LA § 7.0 NUMBER AND TYPES OF HIGHWAYS",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "LA § 7.0",
+   "kind": "recall",
+   "prompt": "What is a key design feature of newer highways aimed at reducing the severity of injuries in crashes?",
+   "options": [
+    "Reduction of roadside obstacles",
+    "Construction of narrower shoulders",
+    "Installation of speed bumps",
+    "Use of older trail routes"
+   ],
+   "correct_idx": 0,
+   "answer": "Reduction of roadside obstacles",
+   "quote": "Reduction of roadside obstacles is\nnecessary to reduce the severity of the injury if a vehicle leaves the highway.",
+   "chip": "LA § 7.0 NUMBER AND TYPES OF HIGHWAYS",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "LA § 5.0",
+   "kind": "recall",
+   "prompt": "According to the Louisiana Highway Safety Research Group, which of the following was identified as a leading cause of motor vehicle fatalities in Louisiana in 2017?",
+   "options": [
+    "Failure to yield",
+    "Alcohol use",
+    "Excessive speeding",
+    "Driving without headlights"
+   ],
+   "correct_idx": 1,
+   "answer": "Alcohol use",
+   "quote": "The Louisiana Highway Safety Research Group has identified the four leading causes of fatalities\nrelating to motor vehicles in Louisiana (2017) as:\n1. Alcohol",
+   "chip": "LA § 5.0 Braking & ABS",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "LA § 5.0",
+   "kind": "recall",
+   "prompt": "When driving on Louisiana highways, what should a driver primarily consider when anticipating the actions of other road users?",
+   "options": [
+    "The varying abilities and conditions of other vehicles and their operators.",
+    "The exact speed limit posted on the nearest road sign and how it applies to different types of vehicles.",
+    "The specific color and placement of traffic signals and road signs at intersections.",
+    "The total number of vehicles on the road during peak hours and their potential impact on traffic flow."
+   ],
+   "correct_idx": 0,
+   "answer": "The varying abilities and conditions of other vehicles and their operators.",
+   "quote": "Each driver, pedestrian and bicyclist will all have different\nperspectives, needs and emotions as they operate on the roadways and use this system. With all\nof this traffic, it is inevitable for drivers and pedestrians to make mistakes and drive recklessly.",
+   "chip": "LA § 5.0 Braking & ABS",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "LA § 1.0",
+   "kind": "recall",
+   "prompt": "Under what condition can a driver with a Class 'D' license legally operate a vehicle and trailer combination?",
+   "options": [
+    "When the combined gross vehicle weight rating of the truck and trailer is less than 26,001 pounds",
+    "When the combined gross vehicle weight rating of the truck and trailer is less than 10,001 pounds",
+    "When the combined gross vehicle weight rating of the truck and trailer is more than 26,001 pounds",
+    "When the combined gross vehicle weight rating of the truck and trailer is exactly 26,001 pounds"
+   ],
+   "correct_idx": 0,
+   "answer": "When the combined gross vehicle weight rating of the truck and trailer is less than 26,001 pounds",
+   "quote": "NOTE: As long as the combined gross vehicle weight rating\n(truck and trailer) is less than 26,001 pounds, you can operate with Class \"D\". A class \"D\" license\nmay be used for transportation of passengers for hire or fee provided the usage thereof does not",
+   "chip": "LA § 1.0 CLASSES OF LICENSE",
+   "section": "license"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "LA § 3.0",
+   "kind": "recall",
+   "prompt": "Before taking the road skills test in Louisiana, what must a driver do if using their own vehicle?",
+   "options": [
+    "Obtain a special permit for the test vehicle.",
+    "Install additional safety mirrors on the vehicle.",
+    "Provide proof of ownership of the vehicle.",
+    "Perform a safety equipment check of the vehicle."
+   ],
+   "correct_idx": 3,
+   "answer": "Perform a safety equipment check of the vehicle.",
+   "quote": "If you will be using your own vehicle,\nyou will be asked to perform a safety equipment check of your vehicle before you can begin the road\ntest. It must have all the necessary equipment and be in safe working condition.",
+   "chip": "LA § 3.0 INSPECTED AND IS LEGALLY EQUIPPED",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "LA § 3.0",
+   "kind": "recall",
+   "prompt": "When approaching an intersection, what is the most important skill the examiner will evaluate?",
+   "options": [
+    "Your speed when driving on highways",
+    "Your use of the radio during the test",
+    "Your observation skills at intersections",
+    "Your ability to parallel park quickly"
+   ],
+   "correct_idx": 2,
+   "answer": "Your observation skills at intersections",
+   "quote": "You will be evaluated on your observation skills at intersections, when changing lanes, and in other\nsituations. You will not be asked to do anything illegal during the test.",
+   "chip": "LA § 3.0 INSPECTED AND IS LEGALLY EQUIPPED",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "LA § 3.0",
+   "kind": "recall",
+   "prompt": "During the driver's permit skills test, what will happen if you make a driving error that violates a traffic law?",
+   "options": [
+    "You will be given extra time to correct the error without penalty, and no points will be deducted.",
+    "Points will be deducted for the error, and you may fail the test if the violation is serious.",
+    "The examiner will ignore the error and continue with the test, even if it results in a serious violation.",
+    "You will automatically pass the test regardless of the error, and no points will be deducted for any mistakes made."
+   ],
+   "correct_idx": 1,
+   "answer": "Points will be deducted for the error, and you may fail the test if the violation is serious.",
+   "quote": "Points will be deducted for driving errors\nmade during the test.\nYou will fail the skills test for any of the following:",
+   "chip": "LA § 3.0 INSPECTED AND IS LEGALLY EQUIPPED",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "LA § 2.0",
+   "kind": "recall",
+   "prompt": "Which sign shape is used exclusively for railroad advance warning signs in Louisiana?",
+   "options": [
+    "A blue octagonal sign with white letters",
+    "A white rectangular sign with a red circle",
+    "A green triangular sign with a white arrow",
+    "A yellow sign with a black 'RR' symbol"
+   ],
+   "correct_idx": 3,
+   "answer": "A yellow sign with a black 'RR' symbol",
+   "quote": "These two sign shapes are used exclusively for railroad advance\nwarning signs. The yellow sign is an AWS-Advance Warning sign.\nThe white cross buck is a regulatory sign has the same meaning\nas a yield sign.",
+   "chip": "LA § 2.0 SIGNS, TRAFFIC LIGHTS, AND PAVEMENT MARKINGS",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "LA § 2.0",
+   "kind": "recall",
+   "prompt": "You see a sign that is shaped like a triangle with the point facing down. What should you do?",
+   "options": [
+    "Ignore the sign and continue at the same speed.",
+    "Increase your speed to pass quickly.",
+    "Slow down and watch for oncoming traffic.",
+    "Come to a complete stop and wait for traffic to clear."
+   ],
+   "correct_idx": 2,
+   "answer": "Slow down and watch for oncoming traffic.",
+   "quote": "The triangle shaped sign with the point down is used exclusively\nfor yield signs. Slow down and watch for oncoming traffic. Be\nprepared to stop if the traffic flow requires it.",
+   "chip": "LA § 2.0 SIGNS, TRAFFIC LIGHTS, AND PAVEMENT MARKINGS",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "LA § 8.0",
+   "kind": "recall",
+   "prompt": "What is a direct consequence of roadside litter, as described in the manual?",
+   "options": [
+    "It is quickly removed by local governments.",
+    "It is mostly found in urban areas.",
+    "It can be carried by wind and rain into waterways.",
+    "It is only a problem during heavy storms."
+   ],
+   "correct_idx": 2,
+   "answer": "It can be carried by wind and rain into waterways.",
+   "quote": "Because it is often small and lightweight, it is easily carried by wind and\nrain to our waterways and the surrounding environment. Eighty percent (80%) of litter on land eventually finds its way\nto a waterway, such as a canal, or bayou, and eventually, the Gulf of Mexico.",
+   "chip": "LA § 8.0 Types of Litter",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "LA § 8.0",
+   "kind": "recall",
+   "prompt": "According to a study, which item is most commonly found as visible litter on Louisiana roadways?",
+   "options": [
+    "Cigarette butts",
+    "Broken glass bottles",
+    "Fast food wrappers",
+    "Plastic water bottles"
+   ],
+   "correct_idx": 3,
+   "answer": "Plastic water bottles",
+   "quote": "Over 61.9 million plastic items were found on\nLouisiana roadways, and plastic water bottles were found at eighty percent of surveyed sites.",
+   "chip": "LA § 8.0 Types of Litter",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "LA § 6.1",
+   "kind": "recall",
+   "prompt": "When applying for a Louisiana driver's license as a new resident, which of the following is required to complete the application process?",
+   "options": [
+    "Submit a copy of your Louisiana vehicle registration.",
+    "Surrender your out-of-state picture license.",
+    "Provide a letter of clearance if your out-of-state license is still valid.",
+    "Bring a notarized statement confirming your Louisiana residency."
+   ],
+   "correct_idx": 1,
+   "answer": "Surrender your out-of-state picture license.",
+   "quote": "If you have a valid/expired out-of-state picture license, you must:\nsurrender the out-of-state picture license. It is unlawful in Louisiana to have more than one\ndriver's license.",
+   "chip": "LA § 6.1 OUT-OF-STATE TRANSFERS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "LA § 6.1",
+   "kind": "recall",
+   "prompt": "When applying for a Louisiana driver's permit through an out-of-state transfer, what information must be included in the required letter?",
+   "options": [
+    "Your personal information, including your name, social security number, and Louisiana driver's license number.",
+    "Your personal information, including your name, date of birth, and current vehicle registration number.",
+    "Your personal information, including your name, date of birth, and driver's license number from the previous state.",
+    "Your personal information, including your name, date of birth, and Louisiana driver's license number."
+   ],
+   "correct_idx": 2,
+   "answer": "Your personal information, including your name, date of birth, and driver's license number from the previous state.",
+   "quote": "This letter must include your\npersonal information (name, date of birth, social security number, if applicable) as well as your driver's\nlicense number for that state. You must also meet all identification and social security requirements.",
+   "chip": "LA § 6.1 OUT-OF-STATE TRANSFERS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "LA § 4.1",
+   "kind": "recall",
+   "prompt": "What should a driver do if confronted by an aggressive driver on the road?",
+   "options": [
+    "Speed up to show the aggressive driver you are not intimidated.",
+    "Try to hold your position in the traffic lane to assert dominance.",
+    "Avoid eye contact and steer clear, giving drivers plenty of room.",
+    "Return the aggressive driver's gestures to show you are not afraid."
+   ],
+   "correct_idx": 2,
+   "answer": "Avoid eye contact and steer clear, giving drivers plenty of room.",
+   "quote": "When confronted by an aggressive driver, you should.........\nAvoid eye contact and steer clear, giving drivers plenty of room.\nStay calm and relaxed.",
+   "chip": "LA § 4.1 AGGRESSIVE DRIVINGROAD RAGE",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "LA § 4.1",
+   "kind": "recall",
+   "prompt": "What should a driver do to help maintain control of their driving and reduce the risk of aggressive behavior on the road?",
+   "options": [
+    "Drive at a speed that is faster than the posted limit to avoid delays and show confidence on the road.",
+    "Make frequent lane changes to keep other drivers on edge and assert dominance in traffic.",
+    "Allow plenty of time for trips. Understand that you cannot control traffic, only react to it.",
+    "Ignore traffic signals and signs to show dominance on the road and challenge authority."
+   ],
+   "correct_idx": 2,
+   "answer": "Allow plenty of time for trips. Understand that you cannot control traffic, only react to it.",
+   "quote": "Allow plenty of time for trips.\nUnderstand that you cannot control traffic, only react to it.\nBe polite and courteous.",
+   "chip": "LA § 4.1 AGGRESSIVE DRIVINGROAD RAGE",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "LA § 7.1",
+   "kind": "recall",
+   "prompt": "When merging onto an interstate, what should a driver do to ensure a safe entry?",
+   "options": [
+    "Signal early, check for a gap in traffic, and adjust speed to match the flow of traffic.",
+    "Stop on the entrance ramp and wait for traffic to come to a complete stop before merging.",
+    "Drive slowly to the end of the entrance ramp and stop before merging.",
+    "Ignore the speed of traffic and merge at a slower speed to avoid speeding."
+   ],
+   "correct_idx": 0,
+   "answer": "Signal early, check for a gap in traffic, and adjust speed to match the flow of traffic.",
+   "quote": "Enter the interstate at or near the speed of traffic. Remember that the maximum speed allowed is\n70 miles per hour unless otherwise posted.",
+   "chip": "LA § 7.1 PLANNING AHEAD",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "LA § 7.1",
+   "kind": "recall",
+   "prompt": "When planning to enter traffic, what should a driver be prepared for?",
+   "options": [
+    "Other drivers will always stop to let you merge safely.",
+    "Other drivers will signal their intentions clearly before changing lanes.",
+    "Other drivers will adjust their speed to make room for you automatically.",
+    "Other drivers may not see you or move over to give you space."
+   ],
+   "correct_idx": 3,
+   "answer": "Other drivers may not see you or move over to give you space.",
+   "quote": "You can't always count on other drivers either\nseeing you or moving over to give you space to enter.",
+   "chip": "LA § 7.1 PLANNING AHEAD",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "LA § 7.1",
+   "kind": "recall",
+   "prompt": "Before starting a long trip on an interstate highway, what should a driver do to prepare for possible service station shortages?",
+   "options": [
+    "Plan to stop at every service station along the way to restock supplies.",
+    "Only check the gas level, as other vehicle fluids are not important for long trips.",
+    "Check the gas, water, oil, and tires, including the spare tire, before leaving.",
+    "Assume that service stations are always available on interstate highways."
+   ],
+   "correct_idx": 2,
+   "answer": "Check the gas, water, oil, and tires, including the spare tire, before leaving.",
+   "quote": "Since there are few service stations along some remote stretches along\ninterstate highways, you may find yourself in serious trouble if you run out of gas or have a breakdown.\nBefore you leave, check your gas, water, oil and tires. Don't forget to check your spare tire.",
+   "chip": "LA § 7.1 PLANNING AHEAD",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "LA § 7.1",
+   "kind": "recall",
+   "prompt": "When driving on an interstate, what should a driver do to be prepared for unexpected changes in traffic flow?",
+   "options": [
+    "Always drive in the left lane to avoid traffic congestion.",
+    "Leave enough space between you and the vehicle ahead for safe stops.",
+    "Ignore traffic signals from other drivers to maintain your speed.",
+    "Assume that merging vehicles will always yield to you at on-ramps."
+   ],
+   "correct_idx": 1,
+   "answer": "Leave enough space between you and the vehicle ahead for safe stops.",
+   "quote": "Leave enough space between you and\nthe vehicle ahead for safe stops. Always leave yourself an out.",
+   "chip": "LA § 7.1 PLANNING AHEAD",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "LA § 5.1",
+   "kind": "recall",
+   "prompt": "What happens to the force of a crash after a car has come to a stop in a collision?",
+   "options": [
+    "The force is completely absorbed by the car's frame and does not affect the occupants.",
+    "The force is neutralized by the car's airbags before reaching the occupants.",
+    "The force of the crash is transferred to the people inside the car.",
+    "The force is redirected through the car's suspension system and exits the vehicle."
+   ],
+   "correct_idx": 2,
+   "answer": "The force of the crash is transferred to the people inside the car.",
+   "quote": "After your car stops, the force of the crash has to go somewhere. Next, it\nhits you and anybody else in the car. If you are not wearing a safety belt, your body will be\nthrown forward until you're stopped by something, like the windshield, the dashboard, or the\nsteering wheel.",
+   "chip": "LA § 5.1 Anatomy of a crash",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "LA § 1.1",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit for the first time in Louisiana, which of the following is a requirement for applicants seventeen years old or younger?",
+   "options": [
+    "The signature of the custodial parent or legal guardian is required.",
+    "The applicant must be accompanied by a non-custodial parent.",
+    "The applicant must provide a birth certificate from another state.",
+    "The applicant must provide three primary documents."
+   ],
+   "correct_idx": 0,
+   "answer": "The signature of the custodial parent or legal guardian is required.",
+   "quote": "ADDITIONAL REQUIREMENTS FOR APPLICANTS SEVENTEEN AND UNDER\nThe signature of the custodial parent or legal guardian is required for the issuance of any\nlicense (including first time applications, duplicates and changing restrictions).\nIdentification must be presented by the minor and the parent or guardian.",
+   "chip": "LA § 1.1 Manual excerpt 2",
+   "section": "license"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "LA § 3.1",
+   "kind": "recall",
+   "prompt": "You are driving on a road where a sign shows 'Lane Ends' and indicates that traffic must merge. What should you do when approaching this sign?",
+   "options": [
+    "Merge into the adjacent lane when it is safe to do so.",
+    "Signal other drivers to stop before merging.",
+    "Stop immediately and wait for traffic to clear.",
+    "Continue in your current lane until the next intersection."
+   ],
+   "correct_idx": 0,
+   "answer": "Merge into the adjacent lane when it is safe to do so.",
+   "quote": "Lane Ends\nMerging Traffic Road Entering Curve Angled Side Road Do Not Stop\nAdded Lane",
+   "chip": "LA § 3.1 Lane Ends",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "LA § 2.1",
+   "kind": "recall",
+   "prompt": "You see a warning sign that is yellow with black lettering and shaped like a diamond. What type of information is this sign most likely providing?",
+   "options": [
+    "Information about the nearest hospital or emergency services",
+    "Information about the location of nearby gas stations",
+    "Information about the speed limit for the next 10 miles",
+    "Information about a potential hazard or special situation ahead"
+   ],
+   "correct_idx": 3,
+   "answer": "Information about a potential hazard or special situation ahead",
+   "quote": "Warning Signs - These signs tell a driver of possible danger that might be ahead, such as warning\nyou to slow down and be prepared to stop if necessary, or a hazard or special situation on the\nroadway that is ahead.",
+   "chip": "LA § 2.1 Red",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "LA § 8.1",
+   "kind": "recall",
+   "prompt": "What should a driver do to help prevent roadside litter while transporting large items in a truck?",
+   "options": [
+    "Never allow passengers to throw trash out of the window.",
+    "Make sure the load is covered and secured so nothing can fly out onto the roadway.",
+    "Use a trash bag to collect loose items before reaching a trash receptacle.",
+    "Keep a portable ashtray in the vehicle if smoking."
+   ],
+   "correct_idx": 1,
+   "answer": "Make sure the load is covered and secured so nothing can fly out onto the roadway.",
+   "quote": "Making sure your load is covered and secured so nothing can fly out onto the roadway when\ntransporting large items in a truck.\nKeeping a small portable ashtray in your vehicle if you smoke, instead of throwing the butts\nout of your window.",
+   "chip": "LA § 8.1 Litter is Preventable",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "LA § 6.2",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in Louisiana, which of the following documents is required for a refugee applying for the first time?",
+   "options": [
+    "Form I-94 and a Social Security card only for non-refugee aliens",
+    "Form I-551 and one secondary document for non-refugee applicants",
+    "Form I-94 indicating refugee status and two secondary documents",
+    "Form I-765 and a birth certificate for employment authorization purposes"
+   ],
+   "correct_idx": 2,
+   "answer": "Form I-94 indicating refugee status and two secondary documents",
+   "quote": "REFUGEES\nYou must present the Form I-94 indicating the refugee status and two secondary documents (see\npages 6 & 7).",
+   "chip": "LA § 6.2 DRIVER EDUCATION",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "LA § 6.2",
+   "kind": "recall",
+   "prompt": "What must an applicant do before taking the knowledge or skill test for their first driver's license in Louisiana?",
+   "options": [
+    "Take the knowledge or skill test without any prior permits or training.",
+    "Submit proof of driver education training only after receiving the driver's license.",
+    "Complete a driver education course after passing the knowledge or skill test.",
+    "Obtain a Temporary Instruction Permit (TIP) before taking the knowledge or skill test."
+   ],
+   "correct_idx": 3,
+   "answer": "Obtain a Temporary Instruction Permit (TIP) before taking the knowledge or skill test.",
+   "quote": "Prior to the administration of the knowledge or the skill test or any behind the wheel\ninstruction, a Temporary Instruction Permit (TIP) must be obtained.",
+   "chip": "LA § 6.2 DRIVER EDUCATION",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "LA § 4.2",
+   "kind": "recall",
+   "prompt": "If another driver is being aggressive and you want to avoid escalating the situation, what should you do?",
+   "options": [
+    "Flash your headlights to warn them of their behavior",
+    "Speed up to show you are not intimidated",
+    "Cut them off to force them to slow down",
+    "Keep a good distance from the aggressive driver"
+   ],
+   "correct_idx": 3,
+   "answer": "Keep a good distance from the aggressive driver",
+   "quote": "Cutting off or swerving in front of another\nvehicle\nHow to Avoid Road Rage\n\nBe calm\n\nKeep a good distance",
+   "chip": "LA § 4.2 Braking & ABS",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "LA § 4.2",
+   "kind": "recall",
+   "prompt": "You are driving and notice a driver tailgating you. What should you do to help avoid a crash?",
+   "options": [
+    "Move to the right lane and let the faster driver pass.",
+    "Honk your horn repeatedly to warn the tailgater.",
+    "Speed up to increase the distance between you and the tailgater.",
+    "Follow the tailgater closely to force them to slow down."
+   ],
+   "correct_idx": 0,
+   "answer": "Move to the right lane and let the faster driver pass.",
+   "quote": "Tailgating is a very common cause of crashes and can be avoided by simply moving to the right lane and\nletting the faster driver pass. Try to avoid following other cars closely because you never know when the\ndriver in front of you will slam on the brakes and stop.",
+   "chip": "LA § 4.2 Braking & ABS",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "LA § 7.2",
+   "kind": "recall",
+   "prompt": "If your vehicle enters water, what should you do immediately to increase your chances of escaping?",
+   "options": [
+    "Attempt to open the door and exit the vehicle immediately.",
+    "Unbuckle your seat belt and roll the window down.",
+    "Try to start the engine to keep the water out.",
+    "Stay inside the vehicle and wait for help to arrive."
+   ],
+   "correct_idx": 1,
+   "answer": "Unbuckle your seat belt and roll the window down.",
+   "quote": "If your vehicle enters water, it will only float on the surface for 30 to 60 seconds\nso make every attempt to get out of the vehicle immediately. Do not stay and\nwait for the car to fill with water. Immediately unbuckle your seat belt and roll\nthe window down. Even the electronic windows keep working for some\nseconds if the key remains in the ignition and the engine is engaged.",
+   "chip": "LA § 7.2 BECOMING SUBMERGED IN WATER",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "LA § 7.2",
+   "kind": "recall",
+   "prompt": "If a car becomes submerged in water and there are children inside, what is the first step in helping them escape?",
+   "options": [
+    "Wait for help to arrive before attempting to unbuckle anyone.",
+    "Unbuckle all children at the same time to save time.",
+    "Unbuckle the youngest child first, as they are easier to handle.",
+    "Unbuckle the oldest child first, as they may require less assistance."
+   ],
+   "correct_idx": 3,
+   "answer": "Unbuckle the oldest child first, as they may require less assistance.",
+   "quote": "If there are children in the car,\nunbuckle the oldest child first and then the smaller younger ones.\nThe older children should require less assistance to safety than\nthe smaller ones. Don't panic and stay calm.",
+   "chip": "LA § 7.2 BECOMING SUBMERGED IN WATER",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "LA § 5.2",
+   "kind": "recall",
+   "prompt": "Why is it important for a driver to wear a safety belt during a crash?",
+   "options": [
+    "Safety belts reduce the chance of being knocked unconscious by allowing you to move freely.",
+    "Safety belts keep you in a position so you can control the car.",
+    "Safety belts are only necessary for front seat passengers, not backseat passengers.",
+    "Safety belts help you escape the car faster by loosening your seat."
+   ],
+   "correct_idx": 1,
+   "answer": "Safety belts keep you in a position so you can control the car.",
+   "quote": "* Safety belts keep you in a position so you can control the car. The first impact in a crash\nfrequently throws the driver from behind the wheel and the vehicle is out of control.",
+   "chip": "LA § 5.2 Manual excerpt 3",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "LA § 1.2",
+   "kind": "recall",
+   "prompt": "What is a requirement for a student non-immigrant (F-1, J-1, or M-1) applying for a driver's license in Louisiana?",
+   "options": [
+    "Providing a valid U.S. passport with at least 60 days remaining and proof of Louisiana residency.",
+    "Submitting a letter of recommendation from a school official and a completed application for a learner's permit.",
+    "Showing a Louisiana state tax return for the past two years and a valid visa with 30 days remaining.",
+    "Presenting an I-20 form that includes the school, program length, and contact information for the student representative."
+   ],
+   "correct_idx": 3,
+   "answer": "Presenting an I-20 form that includes the school, program length, and contact information for the student representative.",
+   "quote": "Secondary document\nStudent non-immigrants (F-1, J-1, and M-1) must present the I-20 (lists the school, length of the\nprogram, a contact person and phone number of the student representative at the school).\nSome non-immigrant aliens or refugees may be denied issuance of a driver's license or\nidentification card based on USCIS status and duration of status.",
+   "chip": "LA § 1.2 Manual excerpt 3",
+   "section": "license"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "LA § 3.2",
+   "kind": "recall",
+   "prompt": "When approaching a stop sign that has a 4-WAY sign, what must a driver do before entering the intersection?",
+   "options": [
+    "Stop behind the stop line or crosswalk, if one is present, and yield the right-of-way.",
+    "You must stop only if there are pedestrians present, not for vehicles.",
+    "Stop only if there is a stop line, but you may proceed without yielding.",
+    "You may proceed immediately without stopping if all other traffic has a stop sign."
+   ],
+   "correct_idx": 0,
+   "answer": "Stop behind the stop line or crosswalk, if one is present, and yield the right-of-way.",
+   "quote": "You\nmust stop behind the stop line or crosswalk, if one is present. Look for\ncrossing vehicles and pedestrians in all directions and yield the right-of-way.\nWhen it is safe to do so, you may enter the intersection.",
+   "chip": "LA § 3.2 Speed Limit Signs",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "LA § 3.2",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Shared Center Lane Left Turn Only.' What must you do if you are using this lane to make a left turn?",
+   "options": [
+    "You can drive as far as needed to complete your turn safely.",
+    "You can drive through this lane as long as you are going straight.",
+    "You may use this lane to pass other vehicles if no one is turning.",
+    "You must not drive more than 200 feet in this lane when making a left turn."
+   ],
+   "correct_idx": 3,
+   "answer": "You must not drive more than 200 feet in this lane when making a left turn.",
+   "quote": "You must not drive\nmore than 200 feet in this lane when making a left turn from this lane.",
+   "chip": "LA § 3.2 Speed Limit Signs",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "LA § 3.2",
+   "kind": "recall",
+   "prompt": "When driving near a school, under what condition must you obey the reduced speed limit shown on the flashing sign?",
+   "options": [
+    "Only when the road is closed",
+    "Only when the sign is flashing",
+    "Only when the school is in session",
+    "Only when children are present"
+   ],
+   "correct_idx": 1,
+   "answer": "Only when the sign is flashing",
+   "quote": "The speed limit is required\nonly when flashing; otherwise obey the roadways speed limit.\nLane Use Control Signs - These black and white signs tell you where you can go,\nwhere you can turn and often use an arrow symbol.",
+   "chip": "LA § 3.2 Speed Limit Signs",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "LA § 2.2",
+   "kind": "recall",
+   "prompt": "You see a guide sign with the word 'Exit' written on the left side. Which direction should you expect the exit ramp to be?",
+   "options": [
+    "To the right",
+    "Behind you",
+    "To the left",
+    "Straight ahead"
+   ],
+   "correct_idx": 2,
+   "answer": "To the left",
+   "quote": "If the word \"Exit\" is written on the left side of an exit sign, the\nexit lane or ramp is to the left and if the word \"Exit\" is written on the right side of an exit sign, the\nexit lane or ramp is to the right.",
+   "chip": "LA § 2.2 Slower Traffic Keep Right",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "LA § 8.2",
+   "kind": "recall",
+   "prompt": "Which of the following systems is designed to alert a driver to objects in their path when reversing?",
+   "options": [
+    "Lane departure warning systems",
+    "Reverse backup sensors",
+    "Tire pressure monitoring systems",
+    "Adaptive cruise control"
+   ],
+   "correct_idx": 1,
+   "answer": "Reverse backup sensors",
+   "quote": "Infrared night vision systems to increase seeing distance beyond headlamp range\nAdaptive headlamps control the direction and range of the headlight beams to light the\ndriver's way through curves and maximize seeing distance without glaring other drivers\nReverse backup sensors, which alert drivers to difficult-to-see objects in their path when\nreversing\nBackup camera",
+   "chip": "LA § 8.2 Braking & ABS",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "LA § 6.3",
+   "kind": "recall",
+   "prompt": "According to the R.Y.A.N ACT in Louisiana, what is the primary purpose of the Graduated Licensing Program for teenage drivers?",
+   "options": [
+    "To allow teenagers to drive without any restrictions after obtaining a learner's permit",
+    "To increase the number of teenage drivers on the road within the first year of licensing",
+    "To reduce the number of traffic accidents and fatalities involving teenage drivers",
+    "To eliminate all driving restrictions for teenagers who complete a driver education course"
+   ],
+   "correct_idx": 2,
+   "answer": "To reduce the number of traffic accidents and fatalities involving teenage drivers",
+   "quote": "Statistics indicate this program for teenage drivers has served\nto decrease the number of traffic deaths and injuries in the teenage driving group.\nWhile teen driver crashes and casualties have decreased in the past decade, and in spite of attention\nto the issue, teens are still considered high risk drivers.",
+   "chip": "LA § 6.3 Identify",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "LA § 6.3",
+   "kind": "recall",
+   "prompt": "Under Louisiana's Graduated Licensing Program, which requirement applies to someone holding a learner's permit?",
+   "options": [
+    "The holder may drive with any number of passengers as long as they are over 18.",
+    "The holder may drive only while supervised by a fully licensed driver.",
+    "The holder may drive at any time as long as they have completed a driver education course.",
+    "The holder may drive unsupervised during daylight hours only."
+   ],
+   "correct_idx": 1,
+   "answer": "The holder may drive only while supervised by a fully licensed driver.",
+   "quote": "A learner's permit that allows the holder to drive only while supervised by a fully licensed driver.",
+   "chip": "LA § 6.3 Identify",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "LA § 1.3",
+   "kind": "recall",
+   "prompt": "Which of the following documents is acceptable as a secondary document for a driver's permit application in Louisiana?",
+   "options": [
+    "A vehicle registration or certificate of title of the vehicle in the applicant's name",
+    "A utility bill showing the applicant's name and address from two different providers",
+    "A baptismal certificate from a religious institution",
+    "A copy of the applicant's birth certificate"
+   ],
+   "correct_idx": 0,
+   "answer": "A vehicle registration or certificate of title of the vehicle in the applicant's name",
+   "quote": "Baptismal certificate\nOfficial deed or title to property in Louisiana, including burial plots\nVehicle registration or certificate of title of vehicle in applicant's name",
+   "chip": "LA § 1.3 SECONDARY DOCUMENTS",
+   "section": "license"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "LA § 1.3",
+   "kind": "recall",
+   "prompt": "When applying for a Louisiana driver's permit, which of the following is required if an applicant has lost their out-of-state driver's license?",
+   "options": [
+    "A copy of the applicant's birth certificate",
+    "An official driving record from the last state of issuance",
+    "A letter from the applicant's employer",
+    "A notarized statement explaining the loss of the license"
+   ],
+   "correct_idx": 1,
+   "answer": "An official driving record from the last state of issuance",
+   "quote": "An official driving record from the last state of issuance is required if the applicant has lost his\nout-of-state license.\nA foreign driver's license must be accompanied by proper immigration documents.",
+   "chip": "LA § 1.3 SECONDARY DOCUMENTS",
+   "section": "license"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "LA § 3.3",
+   "kind": "recall",
+   "prompt": "You approach a traffic light with a 'No Turn on Red' sign posted. What must you do if the light turns red?",
+   "options": [
+    "Turn right immediately after stopping.",
+    "Wait for the traffic signal to turn green before turning.",
+    "Turn left after stopping if no vehicles are present.",
+    "Proceed through the intersection as long as the way is clear."
+   ],
+   "correct_idx": 1,
+   "answer": "Wait for the traffic signal to turn green before turning.",
+   "quote": "No Turn on Red - When you see this sign posted, it means that you may\nnot turn right during the red light. You must wait for the traffic signal to turn\ngreen before turning.\nStop Here on Red - This sign tells you where you must stop if the traffic\nlight is red.",
+   "chip": "LA § 3.3 No Turn on Red",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "LA § 3.3",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Pass with Care.' What does this sign mean?",
+   "options": [
+    "You are entering a no passing zone.",
+    "You must stop and wait for the next traffic light.",
+    "You may pass only when it is safe to do so.",
+    "You must drive to the right of the road's center line."
+   ],
+   "correct_idx": 2,
+   "answer": "You may pass only when it is safe to do so.",
+   "quote": "Pass with Care - This sign tells you that you are at the end of a no passing\nzone. You may pass only when it is safe to do so.\nKeep Right - These signs indicate when traffic must stay to the right of a\nroadway feature or obstruction, such as an upcoming median, island or lane\ndivider.",
+   "chip": "LA § 3.3 No Turn on Red",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "LA § 2.3",
+   "kind": "recall",
+   "prompt": "When approaching a temporary sign that is fluorescent pink with black lettering, what should a driver do according to Louisiana law?",
+   "options": [
+    "Ignore the sign unless there is visible construction ahead.",
+    "Speed up to pass the sign quickly.",
+    "Honk the horn to alert others of the sign.",
+    "Slow down and change lanes if it is safe to do so."
+   ],
+   "correct_idx": 3,
+   "answer": "Slow down and change lanes if it is safe to do so.",
+   "quote": "Louisiana \"move over\" law requires you to slow down and change lanes when\napproaching a roadside incident.\nBe\nPrepared to\nStop",
+   "chip": "LA § 2.3 Hospital Food Lodging Telephone Fuel",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "LA § 2.3",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Flagger Ahead' while driving in a construction zone. What should you do?",
+   "options": [
+    "Continue at the same speed.",
+    "Change lanes immediately.",
+    "Slow down and be prepared to stop.",
+    "Speed up to pass the flagger quickly."
+   ],
+   "correct_idx": 2,
+   "answer": "Slow down and be prepared to stop.",
+   "quote": "Indicates a flagperson is ahead to\ncontrol traffic. Slow\ndown and be\nprepared to stop.",
+   "chip": "LA § 2.3 Hospital Food Lodging Telephone Fuel",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "LA § 8.3",
+   "kind": "recall",
+   "prompt": "If you find that your vehicle needs a minor repair during a pre-trip inspection, what should you do first?",
+   "options": [
+    "Check with local regulations regarding the proper disposal of items like used oil or batteries.",
+    "Immediately abandon the vehicle if it stops running.",
+    "Drive the vehicle to the nearest repair shop without checking any other systems.",
+    "Ignore the issue and continue driving as long as the vehicle seems to operate normally."
+   ],
+   "correct_idx": 0,
+   "answer": "Check with local regulations regarding the proper disposal of items like used oil or batteries.",
+   "quote": "If you\nchange the oil or battery, check with your local regulations regarding disposals of these items. It is\nnot environmentally safe to just discard these items.",
+   "chip": "LA § 8.3 Other Factors",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "LA § 6.4",
+   "kind": "recall",
+   "prompt": "What must a driver do if they fail the vision screening during a license application or renewal?",
+   "options": [
+    "They must immediately apply for a restricted license with an '01' designation.",
+    "They must schedule a medical exam with a licensed ophthalmologist.",
+    "They must retake the vision screening within 30 days without corrective lenses.",
+    "They must obtain a vision report completed by a vision specialist of their choice."
+   ],
+   "correct_idx": 3,
+   "answer": "They must obtain a vision report completed by a vision specialist of their choice.",
+   "quote": "If you fail the eye exam, you will be given a vision report which\nis to be completed by a vision specialist of your choice. If you need corrective lenses in order to\npass the vision exam, your license will indicate that you are required to wear them while driving.",
+   "chip": "LA § 6.4 PROOF OF INSURANCE",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "LA § 6.4",
+   "kind": "recall",
+   "prompt": "What is a requirement for all first-time applicants taking the Louisiana driver's permit knowledge test?",
+   "options": [
+    "They must bring a printed copy of the driver's manual to the test.",
+    "They must complete a practice test before taking the official exam.",
+    "They must correctly answer 80 percent of the questions on the test.",
+    "They must have a parent or guardian present during the test."
+   ],
+   "correct_idx": 2,
+   "answer": "They must correctly answer 80 percent of the questions on the test.",
+   "quote": "The exam is given on a computer in most offices and you must correctly answer 80 percent of these\nquestions to receive a passing score. Proper identification is required each time the test is taken.",
+   "chip": "LA § 6.4 PROOF OF INSURANCE",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "LA § 6.4",
+   "kind": "recall",
+   "prompt": "When must a driver keep proof of insurance in the vehicle according to Louisiana law?",
+   "options": [
+    "When the vehicle is registered in Louisiana",
+    "Only when stopped by law enforcement",
+    "When the insurance policy is renewed",
+    "At all times as evidence of insurance"
+   ],
+   "correct_idx": 3,
+   "answer": "At all times as evidence of insurance",
+   "quote": "(The NAIC number indicates to law enforcement\nthe company is authorized to conduct business in Louisiana.) By law, your insurance card must be in\nthe vehicle at all times as evidence of insurance.",
+   "chip": "LA § 6.4 PROOF OF INSURANCE",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "LA § 5.4",
+   "kind": "recall",
+   "prompt": "According to Louisiana law, when must a child ride in the rear seat of a vehicle?",
+   "options": [
+    "When the child is younger than 13 years and the rear seat is available and the child is properly restrained",
+    "When the child is 4 years old and using a booster seat but is not wearing a seat belt while riding in the front seat",
+    "When the child is 2 years old and using a rear-facing car seat but is allowed to ride in the front seat if no rear seats are available",
+    "When the child is 9 years old and using a lap shoulder seat belt and is seated in the front seat of the vehicle"
+   ],
+   "correct_idx": 0,
+   "answer": "When the child is younger than 13 years and the rear seat is available and the child is properly restrained",
+   "quote": "The law requiring safety seat belts for children is determined by weight and age as follows:\nBirth to at least 2 years - rear facing, federally approved car seat\n2-4 years - forward facing, federally approved car seat\n4-9 years - booster seat with restraints\n9 years- ride restrained with a lap shoulder seat belt secured correctly on the vehicle seat\nYounger than 13 years - ride in the rear seat of a vehicle, when available and properly\nrestrained",
+   "chip": "LA § 5.4 SAFETY BELTS SAVE LIVES",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "LA § 1.4",
+   "kind": "recall",
+   "prompt": "What is a requirement for obtaining a learner's permit in Louisiana?",
+   "options": [
+    "The applicant must be at least 17 years of age.",
+    "The applicant must be at least 18 years of age.",
+    "The applicant must be at least 16 years of age.",
+    "The applicant must be at least 15 years of age."
+   ],
+   "correct_idx": 3,
+   "answer": "The applicant must be at least 15 years of age.",
+   "quote": "Must be a minimum of fifteen (15) years of age.",
+   "chip": "LA § 1.4 STAGE 1 LEARNER'S PERMIT",
+   "section": "license"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "LA § 3.4",
+   "kind": "recall",
+   "prompt": "When the traffic light is steady green, what must a driver do before turning left?",
+   "options": [
+    "Turn left immediately without checking for other traffic.",
+    "Stop completely and wait for a red light before turning left.",
+    "Wait until the intersection is clear before turning left.",
+    "Signal other drivers before turning left, even if the intersection is not clear."
+   ],
+   "correct_idx": 2,
+   "answer": "Wait until the intersection is clear before turning left.",
+   "quote": "You must yield to emergency vehicles and other roadway users as required by law. If you are\nstopped at the intersection and the light turns green, you must allow crossing traffic to clear the\nintersection before you go ahead. Turning left at a steady green traffic light means you may turn but\nonly when the intersection is clear to do so.",
+   "chip": "LA § 3.4 TRAFFIC SIGNALS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "LA § 3.4",
+   "kind": "recall",
+   "prompt": "You approach an intersection with a steady yellow traffic light. What should you do?",
+   "options": [
+    "Slow down and come to a complete stop if possible before the stop bar.",
+    "Continue through the intersection without slowing down.",
+    "Make a quick right turn without checking for pedestrians.",
+    "Speed up to clear the intersection before the light turns red."
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down and come to a complete stop if possible before the stop bar.",
+   "quote": "Steady YELLOW Traffic Light - This is a warning the traffic signal is about to change to red. You\nshould slow down and come to a complete stop, if you can do so before the stop bar. If you are\nalready in the intersection when the yellow light comes on, you may continue safely through the\nintersection.",
+   "chip": "LA § 3.4 TRAFFIC SIGNALS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "LA § 2.4",
+   "kind": "recall",
+   "prompt": "When approaching a crosswalk where a pedestrian is crossing, what should a driver do?",
+   "options": [
+    "Signal to the pedestrian to hurry and cross quickly.",
+    "Stop and wait until the pedestrian has completely crossed the roadway.",
+    "Pass the stopped vehicle at the crosswalk if no pedestrians are visible.",
+    "Continue driving slowly through the crosswalk if no other vehicles are present."
+   ],
+   "correct_idx": 1,
+   "answer": "Stop and wait until the pedestrian has completely crossed the roadway.",
+   "quote": "You must yield to pedestrians at all times. Even if they\nare not in a crosswalk and crossing the street where they should not be (also known as jaywalking),\nwhich is illegal, you must stop for them.",
+   "chip": "LA § 2.4 PEDESTRIAN SAFETY",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "LA § 2.4",
+   "kind": "recall",
+   "prompt": "You see a steady 'DON'T WALK' signal at a crosswalk. What should pedestrians do?",
+   "options": [
+    "Pedestrians must not enter the roadway towards the signal.",
+    "Pedestrians may begin crossing the roadway immediately.",
+    "Pedestrians should wait until the signal turns green.",
+    "Pedestrians may cross if no vehicles are in sight."
+   ],
+   "correct_idx": 0,
+   "answer": "Pedestrians must not enter the roadway towards the signal.",
+   "quote": "A steady signal means the\npedestrians must not enter the roadway towards\nthe signal. Flashing \"DON'T WALK\" signals\nmeans that pedestrians may not start to cross the\nroadway but those already crossing may\ncontinue to the nearest sidewalk, traffic island or\nsafety zone.",
+   "chip": "LA § 2.4 PEDESTRIAN SAFETY",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "LA § 2.4",
+   "kind": "recall",
+   "prompt": "When approaching a roadway where children are playing near the edge, what should a driver do?",
+   "options": [
+    "Ignore the children since they are not in the street.",
+    "Speed up to clear the area quickly.",
+    "Assume children will stay out of the way.",
+    "Slow down and be prepared to stop if needed."
+   ],
+   "correct_idx": 3,
+   "answer": "Slow down and be prepared to stop if needed.",
+   "quote": "When you see people walking or standing along a road, or children playing near a roadway, you\nshould slow down. Always allow pedestrians as much room as safely possible, and be alert for\nsudden movement by pedestrians into the path of your vehicle.",
+   "chip": "LA § 2.4 PEDESTRIAN SAFETY",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "LA § 8.4",
+   "kind": "recall",
+   "prompt": "When checking your vehicle's tires before a trip, what should you ensure about the tire pressure?",
+   "options": [
+    "Check tire pressure to ensure it is at least 1/16 of an inch deep between all treads.",
+    "Check tire pressure to ensure it is within the pressure range listed on the tire.",
+    "Check tire pressure to ensure it is within the vehicle's operating range listed on the dipstick.",
+    "Check tire pressure to ensure it is even on all tires and check for dry rot or bulges."
+   ],
+   "correct_idx": 1,
+   "answer": "Check tire pressure to ensure it is within the pressure range listed on the tire.",
+   "quote": "Check tire pressure to ensure it is within the pressure\nrange listed on the tire.\nEnsure tires have adequate tread - at least 1/16 of an inch\ndepth between all treads.",
+   "chip": "LA § 8.4 Windshield & Visibility",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "LA § 8.4",
+   "kind": "recall",
+   "prompt": "Before checking under the hood of your vehicle, what should you ensure first to maintain safety?",
+   "options": [
+    "Ensure the parking brake is applied.",
+    "Verify that the battery is fully charged.",
+    "Check the tire pressure using the owner's manual.",
+    "Make sure your vehicle's engine has cooled down."
+   ],
+   "correct_idx": 3,
+   "answer": "Make sure your vehicle's engine has cooled down.",
+   "quote": "Make sure your vehicle's engine has cooled down before checking under the hood and ensure the\nparking brake is applied while making all suggested checks.",
+   "chip": "LA § 8.4 Windshield & Visibility",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "LA § 6.5",
+   "kind": "recall",
+   "prompt": "What must a driver ensure about their vehicle before taking the road skills test at the Office of Motor Vehicles?",
+   "options": [
+    "The vehicle must be in safe driving condition and have a valid inspection sticker.",
+    "The vehicle must be insured for at least $100,000 in liability coverage.",
+    "The vehicle must be driven by a licensed instructor during the test.",
+    "The vehicle must be no older than 10 years and have a valid inspection sticker."
+   ],
+   "correct_idx": 0,
+   "answer": "The vehicle must be in safe driving condition and have a valid inspection sticker.",
+   "quote": "The vehicle must be in safe driving condition, pass a safety inspection, and have a valid inspection\nsticker, current license plate and registration document.\nTHE EXAMINER CANNOT GIVE THE DRIVING TEST UNLESS YOUR VEHICLE IS SAFETY",
+   "chip": "LA § 6.5 Manual excerpt 6",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "LA § 6.5",
+   "kind": "recall",
+   "prompt": "When preparing for your driver's permit test, how much time should you arrive early at the licensing office to ensure you can focus on each question?",
+   "options": [
+    "Arrive only if you are running late",
+    "Arrive at least an hour before the last test can be given",
+    "Arrive exactly when the office opens",
+    "Arrive 15 minutes before the scheduled test time"
+   ],
+   "correct_idx": 1,
+   "answer": "Arrive at least an hour before the last test can be given",
+   "quote": "Arrive at the licensing office for your test at\nleast an hour prior to the time the last test can\nbe given.",
+   "chip": "LA § 6.5 Manual excerpt 6",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "LA § 5.5",
+   "kind": "recall",
+   "prompt": "What should a driver do to ensure proper protection in the event of a crash when driving a vehicle equipped with air bags?",
+   "options": [
+    "Avoid adjusting the headrest as it may interfere with air bag deployment.",
+    "Adjust the headrest to the proper position before driving.",
+    "Install additional air bags in the vehicle for extra safety.",
+    "Ensure the air bags are turned on before starting the vehicle."
+   ],
+   "correct_idx": 1,
+   "answer": "Adjust the headrest to the proper position before driving.",
+   "quote": "Adjusting your headrest is an important step before\ndriving. Steering wheels are being designed to absorb\nthe impact of the driver being thrown against it rather than\nremaining rigid.",
+   "chip": "LA § 5.5 Backing",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "LA § 1.5",
+   "kind": "recall",
+   "prompt": "When must a member of the armed forces renew their Louisiana driver's license after being discharged from service?",
+   "options": [
+    "They must renew it by the 30th day after discharge, as the license remains valid for 30 days after discharge.",
+    "They must renew it by the 120th day after discharge, as the license remains valid for 120 days after discharge.",
+    "They must renew it by the 60th day after discharge, as the license remains valid for 60 days after discharge.",
+    "They must renew it by the 90th day after discharge, as the license remains valid for 90 days after discharge."
+   ],
+   "correct_idx": 2,
+   "answer": "They must renew it by the 60th day after discharge, as the license remains valid for 60 days after discharge.",
+   "quote": "The Louisiana driver's license of members of the armed forces/peace corps and their\ndependents who serve outside the state of Louisiana shall remain valid for sixty (60) days after\ndischarge, provided the license was valid (not expired, suspended or revoked) upon entrance to\nservice.",
+   "chip": "LA § 1.5 Manual excerpt 6",
+   "section": "license"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "LA § 1.5",
+   "kind": "recall",
+   "prompt": "If a Louisiana resident under 70 with a class 'D' or 'E' license is selected to renew by mail or internet, what happens if they choose this method?",
+   "options": [
+    "They will be required to renew in person every other cycle.",
+    "A reconstructed driver's license will be mailed to their address.",
+    "They will receive a new license in person at the Office of Motor Vehicles.",
+    "They will not be allowed to renew by mail or internet again for two cycles."
+   ],
+   "correct_idx": 1,
+   "answer": "A reconstructed driver's license will be mailed to their address.",
+   "quote": "If you choose to renew by mail or internet, a reconstructed\ndriver's license will be mailed to your address. You will not receive an invitation to renew by mail or\ninternet two consecutive renewal cycles.",
+   "chip": "LA § 1.5 Manual excerpt 6",
+   "section": "license"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "LA § 3.5",
+   "kind": "recall",
+   "prompt": "What type of line separates two lanes of traffic moving in the same direction and must not be crossed?",
+   "options": [
+    "Single solid yellow lines",
+    "Double solid red lines",
+    "Broken white lines",
+    "Double solid white lines"
+   ],
+   "correct_idx": 3,
+   "answer": "Double solid white lines",
+   "quote": "Double solid white lines separate two\nlanes of traffic going in the same\ndirection. Crossing a double solid line\nis prohibited. Most commonly seen on\ninterstates.",
+   "chip": "LA § 3.5 Steady RED Traffic Light",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "LA § 3.5",
+   "kind": "recall",
+   "prompt": "You are driving on a two-lane road with a single solid yellow line on your side of the road. Under what condition is it allowed to cross this line?",
+   "options": [
+    "To overtake another vehicle when the road is clear",
+    "To make a turn if it is safe to do so",
+    "To change lanes when traffic is heavy",
+    "To pass a slower vehicle if there is no oncoming traffic"
+   ],
+   "correct_idx": 1,
+   "answer": "To make a turn if it is safe to do so",
+   "quote": "You may cross this line to\nmake a turn or if the dashed line is\npresent on your side of travel.",
+   "chip": "LA § 3.5 Steady RED Traffic Light",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "LA § 2.5",
+   "kind": "recall",
+   "prompt": "If a deer suddenly runs in front of your vehicle, what should you do to avoid a more serious crash?",
+   "options": [
+    "Stay focused on controlling your vehicle and avoid swerving into oncoming traffic or off the roadway.",
+    "Immediately brake hard and stop your vehicle, even if it means blocking the road.",
+    "Speed up to try to jump over the deer and minimize damage to your vehicle.",
+    "Swerve sharply to the right to avoid hitting the deer, even if it means crossing into oncoming traffic."
+   ],
+   "correct_idx": 0,
+   "answer": "Stay focused on controlling your vehicle and avoid swerving into oncoming traffic or off the roadway.",
+   "quote": "Do not swerve into oncoming traffic or off\nthe roadway to avoid hitting the animal. Big game animals,\nmostly deer, are large enough to cause damage to a motor\nvehicle.",
+   "chip": "LA § 2.5 Manual excerpt 6",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "LA § 8.5",
+   "kind": "recall",
+   "prompt": "When adjusting your driver's seat for safe driving, what should you ensure about the position of your elbows?",
+   "options": [
+    "Your elbows should be slightly bent when holding the steering wheel.",
+    "Your elbows should be fully extended to reach the steering wheel easily.",
+    "Your elbows should be positioned directly under the steering wheel.",
+    "Your elbows should be bent at a 90-degree angle when not holding the wheel."
+   ],
+   "correct_idx": 0,
+   "answer": "Your elbows should be slightly bent when holding the steering wheel.",
+   "quote": "In your normal driving position, your elbows should\nalways be slightly bent when you're holding the steering wheel. This will prevent your arms\nfrom becoming overextended during turns so that they don't tire as quickly.",
+   "chip": "LA § 8.5 Manual excerpt 6",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "LA § 6.6",
+   "kind": "recall",
+   "prompt": "Under Louisiana law, which group is required to submit a detailed medical report from a physician or vision specialist when applying for a driver's license for the first time?",
+   "options": [
+    "Drivers under the age of 18 applying for the first time",
+    "All first-time applicants regardless of age or physical condition",
+    "Only individuals with a history of traffic violations",
+    "Persons over the age of 60 and physically impaired individuals"
+   ],
+   "correct_idx": 3,
+   "answer": "Persons over the age of 60 and physically impaired individuals",
+   "quote": "MEDICAL REPORTS REQUIRED\nEvery physically impaired person and persons over the age of 60 applying for a license for the first\ntime must submit a detailed report from a physician and/or vision specialist. The required form must\nbe obtained from the Office of Motor Vehicles.",
+   "chip": "LA § 6.6 CHANGE OF ADDRESS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "LA § 6.6",
+   "kind": "recall",
+   "prompt": "When applying for a duplicate driver's license in Louisiana because your original was lost, which of the following is required?",
+   "options": [
+    "A custodial or domiciliary parent, tutor, or legal guardian must be present to sign the application if the applicant is a minor.",
+    "A minor may apply alone without any adult present, as long as they provide proof of identification and custodial documents.",
+    "Proof of current liability insurance is not required for a duplicate license application, even if the applicant owns a registered vehicle.",
+    "Only the custodial parent may apply for a duplicate license on behalf of a minor, and no other guardian is allowed to sign the application."
+   ],
+   "correct_idx": 0,
+   "answer": "A custodial or domiciliary parent, tutor, or legal guardian must be present to sign the application if the applicant is a minor.",
+   "quote": "A minor applying for a duplicate\nmust have a custodial or domiciliary parent, tutor, or legal guardian physically appear with proper\nidentification and custodial documents to sign the application.",
+   "chip": "LA § 6.6 CHANGE OF ADDRESS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "LA § 6.6",
+   "kind": "recall",
+   "prompt": "Under Louisiana law, how long do you have to update your address on your driver's license after moving?",
+   "options": [
+    "You must update your address within 10 days after moving.",
+    "You must update your address within 30 days after moving.",
+    "You must update your address within 60 days after moving.",
+    "You must update your address within 90 days after moving."
+   ],
+   "correct_idx": 0,
+   "answer": "You must update your address within 10 days after moving.",
+   "quote": "CHANGE OF ADDRESS\nLouisiana law requires you to correct the address on your license within 10 days after a move.\nFailure to change your address may result in a violation if you are stopped by law enforcement.",
+   "chip": "LA § 6.6 CHANGE OF ADDRESS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "LA § 5.6",
+   "kind": "recall",
+   "prompt": "What is the primary function of laminated windshields in a vehicle during a crash?",
+   "options": [
+    "To remain intact and prevent unbelted occupants' heads from passing through while maintaining transparency for control after a collision",
+    "To stretch and slow down the deceleration of occupants during impact by absorbing some of the force from the collision",
+    "To inflate rapidly and cushion the impact of occupants against the vehicle's interior by deploying in response to sudden deceleration",
+    "To break into sharp fragments to increase the risk of injury during a crash by creating dangerous edges that can cause lacerations or puncture wounds"
+   ],
+   "correct_idx": 0,
+   "answer": "To remain intact and prevent unbelted occupants' heads from passing through while maintaining transparency for control after a collision",
+   "quote": "Laminated windshields remain in one piece when impacted, preventing passage of\nunbelted occupants' heads and maintaining a minimal but adequate transparency for\ncontrol of the car immediately following a collision.",
+   "chip": "LA § 5.6 Windshield & Visibility",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "LA § 5.6",
+   "kind": "recall",
+   "prompt": "What is a primary function of crumple zones in a vehicle during a collision?",
+   "options": [
+    "To provide additional storage space for emergency equipment by utilizing unused areas of the vehicle.",
+    "To absorb and dissipate the force of a collision, reducing impact on occupants.",
+    "To lock the doors and prevent them from opening during a collision by reinforcing the frame.",
+    "To increase the speed of the vehicle during a crash by altering the direction of force."
+   ],
+   "correct_idx": 1,
+   "answer": "To absorb and dissipate the force of a collision, reducing impact on occupants.",
+   "quote": "Crumple zones absorb and dissipate the force of a collision, displacing and diverting it away\nfrom the passenger compartment and reducing the impact force on the vehicle occupants.\nVehicles will include a front, rear and sometimes side crumple zones too.",
+   "chip": "LA § 5.6 Windshield & Visibility",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "LA § 1.6",
+   "kind": "recall",
+   "prompt": "Under Louisiana law, which of the following actions can result in the loss of your driving privilege?",
+   "options": [
+    "Driving with expired vehicle registration for an extended period of time without attempting to renew it.",
+    "Using a mobile phone while driving in a manner that involves holding the device or typing while operating the vehicle.",
+    "Failure to stop and render assistance at a collision in which you were involved that results in the injury or death of a person.",
+    "Failing to signal before changing lanes in a manner that could reasonably be expected to cause another driver to take evasive action."
+   ],
+   "correct_idx": 2,
+   "answer": "Failure to stop and render assistance at a collision in which you were involved that results in the injury or death of a person.",
+   "quote": "o Failure to stop and render assistance at a collision in which you were involved that results in\nthe injury or death of a person.\no Conviction of driving while intoxicated (DWI).",
+   "chip": "LA § 1.6 PERSONAL IDENTIFICATION CARDS",
+   "section": "license"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "LA § 1.6",
+   "kind": "recall",
+   "prompt": "Under what condition would a Louisiana resident NOT be eligible to apply for a personal identification card?",
+   "options": [
+    "They are 18 years old and have passed all required tests for a driver's license.",
+    "They have a valid Louisiana residence address but have not passed a driver's education course.",
+    "They have not met the identification requirements and do not have a valid Louisiana residence address.",
+    "They have successfully completed the written and skills tests for a driver's license."
+   ],
+   "correct_idx": 2,
+   "answer": "They have not met the identification requirements and do not have a valid Louisiana residence address.",
+   "quote": "To get a personal ID card, you must meet the identification\nrequirements (see pages 5-6) and have a valid Louisiana residence address.",
+   "chip": "LA § 1.6 PERSONAL IDENTIFICATION CARDS",
+   "section": "license"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "LA § 3.6",
+   "kind": "recall",
+   "prompt": "You are approaching a railroad crossing with diagonal white lines painted across the traffic lane. A pedestrian begins to cross the road. What must you do?",
+   "options": [
+    "You may proceed slowly if the pedestrian is far away.",
+    "You may continue through the crossing if no vehicles are coming.",
+    "You should honk your horn to alert the pedestrian.",
+    "You must stop and wait for the pedestrian to finish crossing."
+   ],
+   "correct_idx": 3,
+   "answer": "You must stop and wait for the pedestrian to finish crossing.",
+   "quote": "When pedestrians are in these\ncrosswalks, they have the right of way over motor\nvehicles. You must stop for pedestrians in\ncrosswalks. Crosswalks are sometimes located in\nthe middle of the block.",
+   "chip": "LA § 3.6 Railroad Crossing markings are",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "LA § 3.6",
+   "kind": "recall",
+   "prompt": "What must a driver do when approaching a railroad crossing marked with a large 'X' and two 'R's?",
+   "options": [
+    "Stop at the white stop line before entering the railroad crossing.",
+    "Drive slowly through the crossing while staying in the right lane.",
+    "Merge into the left lane to prepare for a left turn at the crossing.",
+    "Continue through the crossing without stopping if the way is clear."
+   ],
+   "correct_idx": 0,
+   "answer": "Stop at the white stop line before entering the railroad crossing.",
+   "quote": "A solid yellow center line\nextends the entire distance to prevent\npassing, and a white stop line is\npainted across the traffic lane.",
+   "chip": "LA § 3.6 Railroad Crossing markings are",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "LA § 3.6",
+   "kind": "recall",
+   "prompt": "When approaching a railroad crossing marked with stop lines, where should a driver stop?",
+   "options": [
+    "At the edge of the roadway nearest the tracks.",
+    "Before the railroad tracks if the stop line is not visible.",
+    "At the nearest intersection ahead of the railroad crossing.",
+    "At the stop line painted across the traffic lane."
+   ],
+   "correct_idx": 3,
+   "answer": "At the stop line painted across the traffic lane.",
+   "quote": "Stop Lines are solid white lines painted across the\ntraffic lanes at intersections and pedestrian crosswalks indicating the exact place at which to stop.",
+   "chip": "LA § 3.6 Railroad Crossing markings are",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0079",
+   "unit_id": "LA § 6.7",
+   "kind": "recall",
+   "prompt": "Which of the following is an example of simple littering as described in the Louisiana driver's manual?",
+   "options": [
+    "Leaving a beverage can on the dashboard of your vehicle after a trip.",
+    "Throwing a fast food wrapper out of a car window onto the road.",
+    "Trash flying out the back of a pickup truck due to not securing it properly.",
+    "Storing trash in a sealed bag inside your car until you reach a disposal bin."
+   ],
+   "correct_idx": 2,
+   "answer": "Trash flying out the back of a pickup truck due to not securing it properly.",
+   "quote": "Simple littering: Simple littering is unintentional littering, such as trash flying out the back of a pickup truck.\nIntentional littering: Deliberately throwing your trash on the ground.",
+   "chip": "LA § 6.7 Be a Driving Force for a Litter-Free Louisiana",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0080",
+   "unit_id": "LA § 5.7",
+   "kind": "recall",
+   "prompt": "What is one action a careful, responsible driver should take to help lower the nation's crash rate?",
+   "options": [
+    "Ignore traffic laws when no one is watching.",
+    "Focus only on the vehicle directly in front of them.",
+    "Maintain road discipline and avoid distractions while driving.",
+    "Drive aggressively to clear traffic quickly."
+   ],
+   "correct_idx": 2,
+   "answer": "Maintain road discipline and avoid distractions while driving.",
+   "quote": "A careful, responsible driver that obeys the laws and regulations\nof the road will do more to lower the nation's crash rate than any\nsafety feature of a car.",
+   "chip": "LA § 5.7 Skill",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0081",
+   "unit_id": "LA § 1.7",
+   "kind": "recall",
+   "prompt": "What happens if a driver is convicted of driving under suspension in Louisiana?",
+   "options": [
+    "The driver will receive a warning and no additional penalties.",
+    "The suspension period will be extended by one year.",
+    "The driver will be required to attend a driver's education course.",
+    "The suspension period will be reduced by six months."
+   ],
+   "correct_idx": 1,
+   "answer": "The suspension period will be extended by one year.",
+   "quote": "EACH conviction of driving under suspension will cause your suspension period to be extended for\none year. Driving while your license is suspended will be cause for arrest, a court fine and/or time\nin jail.",
+   "chip": "LA § 1.7 Unlawful use of a driver's license",
+   "section": "license"
+  },
+  {
+   "id": "pm.0082",
+   "unit_id": "LA § 3.7",
+   "kind": "recall",
+   "prompt": "When entering a roundabout in Louisiana, what should a driver do first?",
+   "options": [
+    "Accelerate to maintain speed through the roundabout.",
+    "Yield to traffic already in the roundabout.",
+    "Signal other drivers to stop before entering.",
+    "Take the first exit immediately after entering."
+   ],
+   "correct_idx": 1,
+   "answer": "Yield to traffic already in the roundabout.",
+   "quote": "BASIC DRIVING AND SAFETY\nThere are an increasing number of new drivers and vehicles on the road. Add to that statistic, the\n\"baby boomer\" population is aging causing larger number of older drivers to be on the road.",
+   "chip": "LA § 3.7 ROUNDABOUTS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0083",
+   "unit_id": "LA § 3.7",
+   "kind": "recall",
+   "prompt": "When entering a roundabout in Louisiana, what must a driver do before entering?",
+   "options": [
+    "Signal left before entering the roundabout.",
+    "Stop completely before entering the roundabout.",
+    "Yield to traffic already in the roundabout.",
+    "Accelerate to at least 20 mph before entering."
+   ],
+   "correct_idx": 2,
+   "answer": "Yield to traffic already in the roundabout.",
+   "quote": "Yield: Vehicles must yield to the left before entering a roundabout.\nDon't Stop: Never stop once inside the roundabout.",
+   "chip": "LA § 3.7 ROUNDABOUTS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0084",
+   "unit_id": "LA § 8.7",
+   "kind": "recall",
+   "prompt": "Where can a driver find the correct tire pressure for their vehicle?",
+   "options": [
+    "On a sticker located on the driver side door jam",
+    "On the tire's sidewall in the manufacturer's specifications section",
+    "In the vehicle's radio manual under the maintenance subsection",
+    "In the vehicle's fuel tank compartment near the gas cap"
+   ],
+   "correct_idx": 0,
+   "answer": "On a sticker located on the driver side door jam",
+   "quote": "The correct tire pressure for your vehicle is usually found on a sticker\nlocated on the driver side door jam. You can also check your owner's manual.",
+   "chip": "LA § 8.7 Tires",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0085",
+   "unit_id": "LA § 6.8",
+   "kind": "recall",
+   "prompt": "If you witness someone littering while driving, what should you do immediately to report it responsibly?",
+   "options": [
+    "Call the authorities while parked, and provide details such as the license plate, vehicle description, and the time and location of the littering.",
+    "Call the authorities while driving and immediately describe the vehicle, its color, and the type of litter you observed, but do not take notes or record the incident.",
+    "Ignore the littering and hope someone else reports it, but keep an eye on the vehicle in case it causes any other issues later.",
+    "Take a photo of the litter and share it on social media to raise awareness, but do not attempt to contact law enforcement or provide any specific details about the vehicle or incident."
+   ],
+   "correct_idx": 0,
+   "answer": "Call the authorities while parked, and provide details such as the license plate, vehicle description, and the time and location of the littering.",
+   "quote": "Remember to dial responsibly. Call while parked, not while driving.",
+   "chip": "LA § 6.8 Litter is Illegal",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0086",
+   "unit_id": "LA § 5.8",
+   "kind": "recall",
+   "prompt": "What should a driver do if they feel their senses are becoming dulled during a long trip on an interstate highway?",
+   "options": [
+    "Drive faster to stay awake and avoid falling asleep at the wheel.",
+    "Continue driving and try to stay focused by listening to loud music.",
+    "Take a short nap off the highway if nothing else helps to stay awake.",
+    "Increase the volume of the radio to keep themselves alert."
+   ],
+   "correct_idx": 2,
+   "answer": "Take a short nap off the highway if nothing else helps to stay awake.",
+   "quote": "If nothing helps you stay awake, get off the highway and take a short nap. This could save your life.",
+   "chip": "LA § 5.8 DRIVER FATIGUE",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0087",
+   "unit_id": "LA § 5.8",
+   "kind": "recall",
+   "prompt": "Which of the following is a factor that increases the likelihood of a serious crash occurring late at night or early in the morning?",
+   "options": [
+    "The driver is driving with a passenger who is asleep",
+    "The driver is listening to loud music at high volume",
+    "The driver is using a hands-free phone to make a call",
+    "The crash involves a single vehicle which leaves the roadway"
+   ],
+   "correct_idx": 3,
+   "answer": "The crash involves a single vehicle which leaves the roadway",
+   "quote": "The crash involves a single vehicle which leaves the roadway",
+   "chip": "LA § 5.8 DRIVER FATIGUE",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0088",
+   "unit_id": "LA § 5.8",
+   "kind": "recall",
+   "prompt": "What should a driver do if they begin to feel fatigued while driving on a long trip?",
+   "options": [
+    "Listen to loud music to stay alert and focused.",
+    "Open the windows to let in fresh air and chew gum.",
+    "Take a break at a rest area and have a cup of coffee.",
+    "Continue driving but reduce the speed significantly."
+   ],
+   "correct_idx": 2,
+   "answer": "Take a break at a rest area and have a cup of coffee.",
+   "quote": "You have many ways of fighting fatigue. Take\na break (at a rest area if on the interstate). Have a cup of coffee. Chew gum.",
+   "chip": "LA § 5.8 DRIVER FATIGUE",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0089",
+   "unit_id": "LA § 8.8",
+   "kind": "recall",
+   "prompt": "What happens if a car oversteers and no correction is made?",
+   "options": [
+    "The car gradually slows down and comes to a stop without losing control.",
+    "The car remains stable and continues on the intended path.",
+    "The car turns more sharply than intended but regains control quickly.",
+    "The car spins and all directional control is lost."
+   ],
+   "correct_idx": 3,
+   "answer": "The car spins and all directional control is lost.",
+   "quote": "The situation\nwill worsen until the rear wheels lose total grip; the car spins and all directional control is lost. Under\nsteer is when the car turns lesser than expected.",
+   "chip": "LA § 8.8 STEERING",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0090",
+   "unit_id": "LA § 8.8",
+   "kind": "recall",
+   "prompt": "What should a driver do if their rear-wheel-drive vehicle begins to over steer while taking a corner?",
+   "options": [
+    "Increase the steering angle to counteract the slide.",
+    "Reduce the steering angle gently and ease off the accelerator.",
+    "Accelerate harder to stabilize the vehicle.",
+    "Slam on the brakes to regain control immediately."
+   ],
+   "correct_idx": 1,
+   "answer": "Reduce the steering angle gently and ease off the accelerator.",
+   "quote": "The correct reaction\nis to reduce the steering angle gently and ease off the accelerator.\nIf the front tire approaches the traction limit more rapidly, the effect is that\nthe front of the car takes a wider radius curve than the driver intended.",
+   "chip": "LA § 8.8 STEERING",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0091",
+   "unit_id": "LA § 8.8",
+   "kind": "recall",
+   "prompt": "What happens when the rear tires lose traction before the front tires during cornering?",
+   "options": [
+    "The car straightens its path and becomes more stable.",
+    "The car turns more sharply than intended, a condition known as oversteer.",
+    "The car's speed increases rapidly due to reduced friction.",
+    "The front tires begin to slide first, causing the car to understeer."
+   ],
+   "correct_idx": 1,
+   "answer": "The car turns more sharply than intended, a condition known as oversteer.",
+   "quote": "Over steer is when the car turns more than\nexpected. It is a phenomenon whereby the rear tires lose its traction\nbefore the front wheel during cornering. This causes the rear of the\nvehicle to slide towards the outside of the corner, thereby creating a\nfeeling that the car is trying to spin.",
+   "chip": "LA § 8.8 STEERING",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0092",
+   "unit_id": "LA § 6.9",
+   "kind": "recall",
+   "prompt": "What does the Louisiana driver's manual say about the medical care received by someone who registers as an organ, eye, and tissue donor?",
+   "options": [
+    "Registering as a donor does not affect the level of medical care a person receives in any hospital.",
+    "Registering as a donor may affect the level of medical care a person receives in some hospitals.",
+    "Registering as a donor guarantees faster access to medical treatments.",
+    "Registering as a donor may result in receiving lower quality medical care."
+   ],
+   "correct_idx": 0,
+   "answer": "Registering as a donor does not affect the level of medical care a person receives in any hospital.",
+   "quote": "The level of medical care you receive in any hospital is not affected by your choice to register\nas an organ, eye and tissue donor. The recovery team is only called in after all attempts have\nbeen made to save your life.",
+   "chip": "LA § 6.9 ORGAN DONATION",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0093",
+   "unit_id": "LA § 6.9",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in Louisiana, what happens if you choose to register as an organ, eye, and tissue donor?",
+   "options": [
+    "Your designation will be marked on the front of your license or ID card with a red heart.",
+    "Your designation will be marked on the front of your license or ID card with a blue star.",
+    "Your designation will be marked on the front of your license or ID card with a green checkmark.",
+    "Your designation will be marked on the back of your license or ID card with a red heart."
+   ],
+   "correct_idx": 0,
+   "answer": "Your designation will be marked on the front of your license or ID card with a red heart.",
+   "quote": "Your\ndesignation will be marked on the front of your license or ID card with\na red heart.\nIf you register through the OMV in person, your wishes will be\nindicated in the registry.",
+   "chip": "LA § 6.9 ORGAN DONATION",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0094",
+   "unit_id": "LA § 5.9",
+   "kind": "recall",
+   "prompt": "Which of the following is a sign that a driver may be experiencing drowsy driving?",
+   "options": [
+    "Keeping a steady speed without sudden changes",
+    "Drifting from the lane in which you are driving",
+    "Responding quickly to traffic signals",
+    "Maintaining consistent eye contact with the road"
+   ],
+   "correct_idx": 1,
+   "answer": "Drifting from the lane in which you are driving",
+   "quote": "Drifting from the lane in which you are\ndriving\nYawning repeatedly",
+   "chip": "LA § 5.9 HOW TO PREVENT DROWSY DRIVING",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0095",
+   "unit_id": "LA § 3.9",
+   "kind": "recall",
+   "prompt": "When steering a vehicle equipped with a driver-side air bag, which hand position is recommended for safe control of the steering wheel?",
+   "options": [
+    "The left hand should be between 10 and 12 o'clock, and the right hand between 2 and 4 o'clock.",
+    "The left hand should be between 8 and 9 o'clock, and the right hand between 3 and 4 o'clock.",
+    "The left hand should be between 11 and 8 o'clock, and the right hand between 1 and 8 o'clock.",
+    "The left hand should be between 9 and 12 o'clock, and the right hand between 3 and 6 o'clock."
+   ],
+   "correct_idx": 2,
+   "answer": "The left hand should be between 11 and 8 o'clock, and the right hand between 1 and 8 o'clock.",
+   "quote": "You should use the area on the wheel between 11\nand 8 o'clock with the left hand and the area on the wheel between 1 and 8 o'clock with the right hand\nregardless of the direction of the turn.",
+   "chip": "LA § 3.9 STEERING METHODS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0096",
+   "unit_id": "LA § 3.9",
+   "kind": "recall",
+   "prompt": "When evading a hazard on the roadway with anti-lock brakes engaged, how much steering input should a driver limit themselves to in order to avoid unnecessary lane changes?",
+   "options": [
+    "Use full steering input to quickly move out of the way.",
+    "Make sharp, sudden turns to avoid the hazard immediately.",
+    "Limit steering input to no more than 180 degrees of steering.",
+    "Steer only 90 degrees to the left or right as needed."
+   ],
+   "correct_idx": 2,
+   "answer": "Limit steering input to no more than 180 degrees of steering.",
+   "quote": "It is critical to limit the steering to not more than 180 degrees of\nsteering when trying to evade a problem on the roadway. When more than 180 degrees of input is\nused, traction loss occurs and the vehicle often moves across the roadway in the path of oncoming\nvehicles.",
+   "chip": "LA § 3.9 STEERING METHODS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0097",
+   "unit_id": "LA § 3.9",
+   "kind": "recall",
+   "prompt": "When using hand-to-hand steering during normal driving above 10-15 mph, where should the left hand be positioned on the steering wheel?",
+   "options": [
+    "Between 10 and 11 o'clock",
+    "Between 5 and 6 o'clock",
+    "Between 7 and 8 o'clock",
+    "Between 8 and 9 o'clock"
+   ],
+   "correct_idx": 2,
+   "answer": "Between 7 and 8 o'clock",
+   "quote": "When using hand-to-hand steering your left hand grasps the wheel between 7 and 8 o'clock and your right hand grasps\nthe wheel between 4 and 5 o'clock. Depending on the direction of the turn, your right or left hand\npushes the wheel up and the opposite hand slides up, grasping the wheel and pulls down to continue\nthe turn.",
+   "chip": "LA § 3.9 STEERING METHODS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0098",
+   "unit_id": "LA § 8.9",
+   "kind": "recall",
+   "prompt": "If your front-wheel-drive vehicle begins to under steer while cornering, what should you do to regain control?",
+   "options": [
+    "Lift off the accelerator and apply the brakes.",
+    "Shift weight to the rear by pressing the accelerator.",
+    "Increase the steering angle to improve cornering force.",
+    "Accelerate harder to push the vehicle through the turn."
+   ],
+   "correct_idx": 0,
+   "answer": "Lift off the accelerator and apply the brakes.",
+   "quote": "The correct reaction is to lift off the\naccelerator and apply the brakes. By doing that, more weight is transferred to the front tires to give\nthem grip.",
+   "chip": "LA § 8.9 Tires",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0099",
+   "unit_id": "LA § 7.0",
+   "kind": "recall",
+   "prompt": "Which term refers to a divided highway that typically has many trees and plants around it, often making it very scenic?",
+   "options": [
+    "Toll way",
+    "Freeway",
+    "Divided Highway",
+    "Parkway"
+   ],
+   "correct_idx": 3,
+   "answer": "Parkway",
+   "quote": "Parkway: A divided highway that has lots of trees and plants around, usually very beautiful\nand scenic highways.\nDivided Highways: Highways with lanes going in the opposite directions divided by a median\nor some sort of barrier between them.",
+   "chip": "LA § 7.0 NUMBER AND TYPES OF HIGHWAYS",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0100",
+   "unit_id": "LA § 5.1",
+   "kind": "recall",
+   "prompt": "What does the manual say about the relationship between speed and injury risk during a crash?",
+   "options": [
+    "Higher speeds reduce the force of impact, lowering injury risk.",
+    "Speed limits are designed to be ignored in emergencies.",
+    "Speed has no direct relationship with the severity of injuries.",
+    "With greater speed comes the risk of greater injury."
+   ],
+   "correct_idx": 3,
+   "answer": "With greater speed comes the risk of greater injury.",
+   "quote": "With greater speed comes the risk of\ngreater injury.\nCrashes can be life-altering or life-ending experiences.",
+   "chip": "LA § 5.1 Anatomy of a crash",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0101",
+   "unit_id": "LA § 1.2",
+   "kind": "recall",
+   "prompt": "What document is an acceptable primary document for proving age when applying for a Class A, B, or C driver's permit in Louisiana?",
+   "options": [
+    "Copy of a driver's license from another state",
+    "Original certificate of birth",
+    "School transcript showing birth date",
+    "Letter from a family member stating the applicant's age"
+   ],
+   "correct_idx": 1,
+   "answer": "Original certificate of birth",
+   "quote": "ACCEPTABLE PRIMARY DOCUMENTS (ONLY ORIGINAL DOCUMENTS ARE\nACCEPTED):\nBirth Certificate",
+   "chip": "LA § 1.2 Manual excerpt 3",
+   "section": "license"
+  },
+  {
+   "id": "pm.0102",
+   "unit_id": "LA § 2.3",
+   "kind": "recall",
+   "prompt": "You see a sign indicating sharp drop from the pavement edge to the shoulder. What should you do if you must leave the pavement?",
+   "options": [
+    "Maintain normal speed and position.",
+    "Signal other drivers before leaving the pavement.",
+    "Slow down and steer firmly.",
+    "Increase speed to clear the shoulder quickly."
+   ],
+   "correct_idx": 2,
+   "answer": "Slow down and steer firmly.",
+   "quote": "Indicates sharp drop from\nthe pavement edge to the\nshoulder. If you must leave\nthe pavement, slow down\nand steer firmly.",
+   "chip": "LA § 2.3 Hospital Food Lodging Telephone Fuel",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0103",
+   "unit_id": "LA § 5.4",
+   "kind": "recall",
+   "prompt": "According to the information provided, which statement best explains why wearing a safety belt is crucial during a crash?",
+   "options": [
+    "Wearing a safety belt increases the chance of being trapped in a burning or submerged car.",
+    "The force of impact at 10 mph is less than the force of a 200-pound bag of cement dropped from a first story window.",
+    "Most fatalities occur in crashes that happen more than 25 miles away from home.",
+    "Wearing a safety belt significantly reduces the risk of being thrown from the car, which is a major cause of death in crashes."
+   ],
+   "correct_idx": 3,
+   "answer": "Wearing a safety belt significantly reduces the risk of being thrown from the car, which is a major cause of death in crashes.",
+   "quote": "Your chances of being killed are 25 times greater if you're thrown from\nthe car.\nNon-belted fatalities have been recorded at speeds as low as 12 mph.",
+   "chip": "LA § 5.4 SAFETY BELTS SAVE LIVES",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0104",
+   "unit_id": "LA § 3.4",
+   "kind": "recall",
+   "prompt": "You approach an intersection with a steady yellow arrow. What should you do next?",
+   "options": [
+    "Continue through the intersection without stopping, even if pedestrians are crossing.",
+    "Prepare to stop and yield the right-of-way to oncoming traffic or pedestrians.",
+    "Signal other drivers to stop before proceeding, ignoring the traffic signal's indication.",
+    "Accelerate through the intersection before the light changes, assuming no traffic is present."
+   ],
+   "correct_idx": 1,
+   "answer": "Prepare to stop and yield the right-of-way to oncoming traffic or pedestrians.",
+   "quote": "Steady YELLOW Arrow - This means that the green arrow is ending; you should prepare to stop\nand yield the right-of-way to oncoming traffic or pedestrians.",
+   "chip": "LA § 3.4 TRAFFIC SIGNALS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0105",
+   "unit_id": "LA § 5.5",
+   "kind": "recall",
+   "prompt": "When driving a vehicle equipped with an air bag, what should a driver do to ensure maximum safety?",
+   "options": [
+    "Sit at least 10 inches away from the steering wheel equipped with an air bag.",
+    "Sit as close to the steering wheel as possible for better control.",
+    "Place your hands on the top of the steering wheel for better grip.",
+    "Adjust the seat so that the air bag is directly in front of your face."
+   ],
+   "correct_idx": 0,
+   "answer": "Sit at least 10 inches away from the steering wheel equipped with an air bag.",
+   "quote": "Vehicles now equipped with air bags require drivers to do the\nfollowing:\n1. Sit at least 10 inches away from the steering wheel equipped with\nan air bag - otherwise the bag can explode into you, causing serious\nharm.",
+   "chip": "LA § 5.5 Backing",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0106",
+   "unit_id": "LA § 3.5",
+   "kind": "recall",
+   "prompt": "When facing a steady red traffic light, which of the following is correct?",
+   "options": [
+    "You must stop and wait for the light to turn green before moving in any direction, even if there is no traffic in the intersection.",
+    "You may turn left onto a one-way street without stopping if there are no pedestrians nearby, as long as there is a sign allowing the turn.",
+    "You may turn right after stopping and yielding to traffic and pedestrians if there is no sign prohibiting the turn.",
+    "You may proceed immediately if there is no traffic in the intersection, but only after coming to a complete stop first."
+   ],
+   "correct_idx": 2,
+   "answer": "You may turn right after stopping and yielding to traffic and pedestrians if there is no sign prohibiting the turn.",
+   "quote": "When turning right at an intersection, if there is no sign prohibiting a right\nturn on red, you may turn after stopping and yielding to traffic, including pedestrians. Some left\nturns may be permitted on red when moving from a one-way street onto another one-way street.",
+   "chip": "LA § 3.5 Steady RED Traffic Light",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0107",
+   "unit_id": "LA § 3.6",
+   "kind": "recall",
+   "prompt": "You are in a lane that requires you to turn, but you want to go straight. What should you do according to the rules?",
+   "options": [
+    "Stop and wait for a chance to change lanes, even if it blocks traffic and causes delays for other drivers.",
+    "Signal to other drivers and change lanes suddenly to go straight, even if it may startle them.",
+    "Make the turn as required and then find a safe way to return to your intended route.",
+    "Ignore the turn and continue straight, even if it creates a hazard for other vehicles and pedestrians."
+   ],
+   "correct_idx": 2,
+   "answer": "Make the turn as required and then find a safe way to return to your intended route.",
+   "quote": "You must go\nahead and make the turn.\nDrive around the block and return to the street you want.",
+   "chip": "LA § 3.6 Railroad Crossing markings are",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0108",
+   "unit_id": "LA § 6.8",
+   "kind": "recall",
+   "prompt": "Under Louisiana law, who is legally responsible for litter that falls from a vehicle or truck bed?",
+   "options": [
+    "The local government is responsible for cleaning up litter from vehicles.",
+    "The driver is responsible for all litter that leaves their vehicle or truck bed.",
+    "The person who picked up the litter is responsible for removing it from the road.",
+    "The passenger who threw the item is solely responsible for the litter."
+   ],
+   "correct_idx": 1,
+   "answer": "The driver is responsible for all litter that leaves their vehicle or truck bed.",
+   "quote": "As a driver, you are liable for all litter that leaves your vehicle or truck bed. Whether you or your passenger litter,\nyou are responsible for the actions of everyone in your vehicle and can be cited.",
+   "chip": "LA § 6.8 Litter is Illegal",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0109",
+   "unit_id": "LA § 3.8",
+   "kind": "recall",
+   "prompt": "When backing up your vehicle, what should you do to ensure safety?",
+   "options": [
+    "Turn your head and look back to check for obstacles or pedestrians.",
+    "Signal your intention to back up before looking around.",
+    "Adjust your mirror position only if it is broken or damaged.",
+    "Rely only on the rearview mirror to monitor your surroundings."
+   ],
+   "correct_idx": 0,
+   "answer": "Turn your head and look back to check for obstacles or pedestrians.",
+   "quote": "When you back up, turn your head and look back. Don't just look into the rear view mirror. Check to\nmake sure your mirror is in the correct position.",
+   "chip": "LA § 3.8 STARTING AND STOPPING",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0110",
+   "unit_id": "LA § 1.7",
+   "kind": "recall",
+   "prompt": "Under Louisiana law, which of the following actions can result in the suspension or revocation of a driver's license?",
+   "options": [
+    "Failing to signal before changing lanes in a manner that could cause another driver to change course or speed",
+    "Exceeding the speed limit by 15 mph or more in a residential area where posted speed limits are typically lower",
+    "Driving without a valid insurance policy when required by law to maintain coverage",
+    "Failure to stop and render assistance at a crash that results in the injury or death of a person"
+   ],
+   "correct_idx": 3,
+   "answer": "Failure to stop and render assistance at a crash that results in the injury or death of a person",
+   "quote": "Any felony committed while operating a motor vehicle\nFailure to stop and render assistance at a crash, in which you were involved, that results in the\ninjury or death of a person\nThree convictions of reckless driving committed within a 12-month period\nUnlawful use of a driver's license\nMaking a false statement or concealing a material fact on an application for a driver's license",
+   "chip": "LA § 1.7 Unlawful use of a driver's license",
+   "section": "license"
+  }
+ ]
+}

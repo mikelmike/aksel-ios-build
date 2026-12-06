@@ -1,0 +1,1258 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "sd_driver_handbook",
+ "sections": {
+  "license": 14,
+  "driver": 2,
+  "freeway": 3,
+  "conditions": 13,
+  "signs": 10,
+  "vehicle": 8,
+  "laws": 11,
+  "rules": 12
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "SD § 1.0",
+   "kind": "recall",
+   "prompt": "Under South Dakota law, when must a person who holds a commercial driver's license (CDL) from another state apply for a South Dakota driver license?",
+   "options": [
+    "Within 60 days of establishing residency in South Dakota",
+    "Within 90 days of establishing residency in South Dakota",
+    "Only after their out-of-state CDL expires",
+    "Within 30 days of establishing residency in South Dakota"
+   ],
+   "correct_idx": 3,
+   "answer": "Within 30 days of establishing residency in South Dakota",
+   "quote": "If you are a CDL holder, you must apply for a South Dakota license within 30 days of\nestablishing residency in South Dakota. South Dakota law states that every licensee shall always have their driver license in their\nimmediate possession when operating a motor vehicle.",
+   "chip": "SD § 1.0 The Driver License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "SD § 4.0",
+   "kind": "recall",
+   "prompt": "You are driving on a two-lane street and see oncoming cars to your left and a child riding a bike to your right. What should you do to manage the risks?",
+   "options": [
+    "Move closer to the center line to create a larger space cushion to the right.",
+    "Speed up to pass the child before the oncoming cars reach the bike lane.",
+    "Signal to the child to move out of the way and continue driving normally.",
+    "Stay in your lane and maintain the same distance from both the oncoming cars and the child."
+   ],
+   "correct_idx": 0,
+   "answer": "Move closer to the center line to create a larger space cushion to the right.",
+   "quote": "When you cannot separate risks and must deal with two or more at the same\ntime, compromise by giving the most room to the worst danger. For example, suppose you are on a two-lane street and there are\noncoming cars to the left and a child riding a bike to the right.",
+   "chip": "SD § 4.0 Separate Risks",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "SD § 4.0",
+   "kind": "recall",
+   "prompt": "You see joggers on the edge of the road and an oncoming truck. How should you handle the situation to separate risks?",
+   "options": [
+    "Immediately brake to stop and let the truck and joggers pass first.",
+    "Signal to the joggers to move out of the way before continuing.",
+    "Speed up or slow down to pass the joggers before or after the truck.",
+    "Stay in your lane and wait for both the joggers and the truck to pass."
+   ],
+   "correct_idx": 2,
+   "answer": "Speed up or slow down to pass the joggers before or after the truck.",
+   "quote": "You predict that you, the oncoming vehicle, and the\njoggers will all meet at about the same time. To separate risks, decide to speed up or slowdown in order to pass the joggers before\nor after the truck. Finally, perform your decision and pass the truck and the joggers one at a time.",
+   "chip": "SD § 4.0 Separate Risks",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "SD § 7.0",
+   "kind": "recall",
+   "prompt": "What should a driver do if they see smoke coming from the brakes of a truck or bus on a mountain road?",
+   "options": [
+    "Stop and attempt to assist the driver of the truck or bus.",
+    "Signal the truck or bus to pull over immediately.",
+    "Get out of the way and avoid getting in front of the vehicle.",
+    "Slow down and follow the truck or bus closely to monitor the situation."
+   ],
+   "correct_idx": 2,
+   "answer": "Get out of the way and avoid getting in front of the vehicle.",
+   "quote": "One indication of a runaway truck or bus is smoke coming from the brakes. So, if you see a truck\nor bus with smoke coming from their brakes, get out of the way and/or do not get in front of the vehicle.",
+   "chip": "SD § 7.0 Merging",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "SD § 7.0",
+   "kind": "recall",
+   "prompt": "When merging onto a highway, what should a driver do to help large vehicles like trucks and buses enter smoothly?",
+   "options": [
+    "Stop briefly to let trucks and buses merge ahead of you, even if it causes a temporary slowdown in traffic.",
+    "Maintain the proper speed for the flow of traffic to allow trucks and buses to merge smoothly.",
+    "Merge in front of a truck or bus and then slow down, which can cause sudden braking and traffic disruptions.",
+    "Speed up to create space for trucks and buses to merge quickly, even if it disrupts the traffic flow."
+   ],
+   "correct_idx": 1,
+   "answer": "Maintain the proper speed for the flow of traffic to allow trucks and buses to merge smoothly.",
+   "quote": "Automobile drivers can assist the truck\nand bus drivers who are entering a freeway (interstate) by maintaining the proper speed for the flow of traffic. This enables trucks\nand buses to smoothly enter the freeway.",
+   "chip": "SD § 7.0 Merging",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "SD § 7.0",
+   "kind": "recall",
+   "prompt": "When driving in a construction area, what should a driver do to ensure safety?",
+   "options": [
+    "Assume all signs and lane markings are clearly visible.",
+    "Drive at the same speed as in regular traffic conditions.",
+    "Pull in front of large vehicles if there is no traffic.",
+    "Exercise extreme caution and courtesy in construction areas."
+   ],
+   "correct_idx": 3,
+   "answer": "Exercise extreme caution and courtesy in construction areas.",
+   "quote": "Construction Areas\nExercise extreme caution and courtesy in construction areas. Under normal conditions, highways are sign posted and the lanes are\nclearly marked.",
+   "chip": "SD § 7.0 Merging",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "SD § 6.0",
+   "kind": "recall",
+   "prompt": "When approaching a stopped emergency vehicle on a South Dakota highway with multiple lanes in the same direction, what must drivers do?",
+   "options": [
+    "Merge into the nearest lane to the vehicle and proceed with caution, even if it is not three hundred feet away from the emergency vehicle.",
+    "Merge into the lane farthest from the vehicle at least three hundred feet before the vehicle and proceed with caution.",
+    "Continue driving without changing lanes and proceed with caution, even though there are multiple lanes available in the same direction.",
+    "Come to a complete stop and wait for the vehicle to move, regardless of the number of lanes available on the highway."
+   ],
+   "correct_idx": 1,
+   "answer": "Merge into the lane farthest from the vehicle at least three hundred feet before the vehicle and proceed with caution.",
+   "quote": "South Dakota law also requires all motorists from any direction approaching any stopped vehicle making use of amber, yellow or\nblue warning lights to do the following:\nWhen motorists are travelling on South Dakota interstates or highways with two or more lanes travelling in the same direction\nas the authorized emergency vehicle, merge into the lane farthest from the vehicle at least three hundred feet before the\nvehicle and proceed with caution, unless otherwise directed.",
+   "chip": "SD § 6.0 Attention",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "SD § 1.1",
+   "kind": "recall",
+   "prompt": "When applying for a South Dakota driver license, if your current full legal name is different from the name on your identity document, what must you do?",
+   "options": [
+    "Provide a document proving your name change.",
+    "Show a valid foreign passport with an I-551 stamp.",
+    "Submit a certified copy of your birth certificate.",
+    "Provide a permit to reenter the United States (I-327)."
+   ],
+   "correct_idx": 0,
+   "answer": "Provide a document proving your name change.",
+   "quote": "Were you previously issued a South Dakota driver license or ID card with a name different from that listed on the\nidentity document in step 1? If you answered yes to one or both questions above, you must provide a document proving your\nname change. If not, go to number 3.",
+   "chip": "SD § 1.1 Department of State (Form FS-240, DS-1350 or FS-545)",
+   "section": "license"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "SD § 1.1",
+   "kind": "recall",
+   "prompt": "Which document can a driver use to prove a name change when applying for a new permit in South Dakota?",
+   "options": [
+    "Court Order under petition for name change",
+    "Original birth certificate with original name only",
+    "Employment verification letter showing the new name",
+    "Driver's license from another state with the new name"
+   ],
+   "correct_idx": 0,
+   "answer": "Court Order under petition for name change",
+   "quote": "To prove your name change, bring documents that connect the name on the identity document you selected to your current full\nlegal name. Select the documents you will use (this can be more than one if needed to connect the name listed on your identity\ndocument to your current name).",
+   "chip": "SD § 1.1 Department of State (Form FS-240, DS-1350 or FS-545)",
+   "section": "license"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "SD § 2.0",
+   "kind": "recall",
+   "prompt": "What should a driver do if a traffic control signal is not functioning properly and they are facing a green signal?",
+   "options": [
+    "Proceed with caution as indicated in South Dakota Codified Law (SDCL) 32-28-2",
+    "Ignore the signal and proceed as if it were not present",
+    "Assume the signal is malfunctioning and proceed as if it were a red light",
+    "Stop immediately and wait for the signal to return to normal"
+   ],
+   "correct_idx": 0,
+   "answer": "Proceed with caution as indicated in South Dakota Codified Law (SDCL) 32-28-2",
+   "quote": "There should be no oncoming or\ncrossing traffic while the arrow is green\nIf a traffic control signal is out of operation or is not functioning properly, the vehicle facing a:\n1. Green signal may proceed with caution as indicated in South Dakota Codified Law (SDCL) 32-28-2;",
+   "chip": "SD § 2.0 GREEN",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "SD § 2.0",
+   "kind": "recall",
+   "prompt": "What should a driver do when approaching a red or completely unlighted traffic signal?",
+   "options": [
+    "Yield to vehicles already in the intersection.",
+    "Stop as if the vehicle were at a stop sign.",
+    "Slow down but do not come to a complete stop.",
+    "Continue through the intersection without stopping."
+   ],
+   "correct_idx": 1,
+   "answer": "Stop as if the vehicle were at a stop sign.",
+   "quote": "Red or completely unlighted traffic signal shall stop in the same manner as if the vehicle were at a stop sign.",
+   "chip": "SD § 2.0 GREEN",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "SD § 8.0",
+   "kind": "recall",
+   "prompt": "Which document can be used to prove your Social Security number if it contains your current name and full SSN?",
+   "options": [
+    "Passport",
+    "Social Security Card",
+    "Birth Certificate",
+    "Driver's License"
+   ],
+   "correct_idx": 1,
+   "answer": "Social Security Card",
+   "quote": "Select one document from the list below that contains your current name\nand full SSN.",
+   "chip": "SD § 8.0 Manual excerpt 1",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "SD § 8.0",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in South Dakota, which of the following is an acceptable document to prove your physical address if you are a minor and accompanied by a parent?",
+   "options": [
+    "A photocopy of a friend's rental agreement that is two years old",
+    "A utility bill in the parent's name that is less than one year old",
+    "A letter from a local church stating your residence",
+    "A school transcript that does not include an address"
+   ],
+   "correct_idx": 1,
+   "answer": "A utility bill in the parent's name that is less than one year old",
+   "quote": "Two documents proving physical address in South Dakota (less than one year old). A parent's proof of address is acceptable for\na minor child. The parent's name who is accompanying the minor must be on the address documents.",
+   "chip": "SD § 8.0 Manual excerpt 1",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "SD § 6.1",
+   "kind": "recall",
+   "prompt": "When applying for a driver license renewal in South Dakota, which document is required to prove lawful status in the U.S. for non-U.S. citizens?",
+   "options": [
+    "A letter from a local employer",
+    "A school transcript from a South Dakota high school",
+    "A U.S. Certified Birth Certificate",
+    "A utility bill showing a South Dakota address"
+   ],
+   "correct_idx": 2,
+   "answer": "A U.S. Certified Birth Certificate",
+   "quote": "citizens and transfers from other states must provide proof of lawful status in the U.S. (such as U.S. Certified Birth\nCertificate, U.S. Passport/Passport Card, Certificate of Citizenship/Naturalization, Permanent Resident Card, Employment\nAuthorization Card, or foreign Passport with a Visa/I-94)",
+   "chip": "SD § 6.1 DOCUMENT REQUIREMENTS (photocopies are not acceptable)",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "SD § 6.1",
+   "kind": "recall",
+   "prompt": "When replacing a South Dakota driver license with a star on the front due to a name change, which document is required to prove the name change?",
+   "options": [
+    "A valid U.S. Passport or Employment Authorization Card",
+    "A utility bill showing the current South Dakota address",
+    "A notarized statement confirming the name change",
+    "A marriage certificate, divorce decree, or court order"
+   ],
+   "correct_idx": 3,
+   "answer": "A marriage certificate, divorce decree, or court order",
+   "quote": "If your name has changed you will need to provide proof of the name change (marriage certificate, divorce decree, or court\norder)",
+   "chip": "SD § 6.1 DOCUMENT REQUIREMENTS (photocopies are not acceptable)",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "SD § 5.0",
+   "kind": "recall",
+   "prompt": "When selling a vehicle in South Dakota, which of the following must be done to legally transfer ownership?",
+   "options": [
+    "The registration certificate must be kept in a safe place, not in the vehicle.",
+    "The registration certificate must be kept in the vehicle's glove compartment.",
+    "A Certificate of Title is required to sell or transfer any vehicle.",
+    "The Certificate of Title must always be carried in the vehicle."
+   ],
+   "correct_idx": 2,
+   "answer": "A Certificate of Title is required to sell or transfer any vehicle.",
+   "quote": "August P, Q, R September S November T, U, V, W, X, Y, Z\nA Certificate of Title is required to sell or transfer any vehicle. The Title should be kept in a safe place, not in the vehicle.",
+   "chip": "SD § 5.0 Financial Responsibility",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "SD § 1.2",
+   "kind": "recall",
+   "prompt": "What is the maximum fee a third-party tester can charge for conducting a skill test in South Dakota?",
+   "options": [
+    "Up to $95 plus tax for testing.",
+    "Up to $90 plus tax for testing.",
+    "Up to $100 plus tax for testing.",
+    "Up to $80 plus tax for testing."
+   ],
+   "correct_idx": 1,
+   "answer": "Up to $90 plus tax for testing.",
+   "quote": "The skill test must be conducted by a third-party tester\nand the tester may charge up to $90 plus tax for testing.\nFor testing purposes, the fee allows you three attempts to pass a test within a 6-month period.",
+   "chip": "SD § 1.2 Selective Service Requirements",
+   "section": "license"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "SD § 3.1",
+   "kind": "recall",
+   "prompt": "When backing up a vehicle, where should the driver place their left hand on the steering wheel?",
+   "options": [
+    "At the 12 o'clock position",
+    "At the 9 o'clock position",
+    "At the 6 o'clock position",
+    "At the 3 o'clock position"
+   ],
+   "correct_idx": 0,
+   "answer": "At the 12 o'clock position",
+   "quote": "Grasp the steering wheel at the 12 o'clock position\nwith your left hand. Place your right arm on the back of the passenger seat and look directly through\nthe rear window.",
+   "chip": "SD § 3.1 Hand Position",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "SD § 3.1",
+   "kind": "recall",
+   "prompt": "What should a driver do to avoid speeding in different driving conditions?",
+   "options": [
+    "Check the speedometer often to know your actual speed.",
+    "Ignore speed limit signs since they are not always accurate.",
+    "Rely on your ability to judge your speed without looking at the speedometer.",
+    "Increase your speed when moving from high-speed roads to local roads."
+   ],
+   "correct_idx": 0,
+   "answer": "Check the speedometer often to know your actual speed.",
+   "quote": "Controlling Speed\nThe best way not to speed is to know how fast you are going. Check the speedometer often. People are not very good at judging\nhow fast they are going.",
+   "chip": "SD § 3.1 Hand Position",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "SD § 2.1",
+   "kind": "recall",
+   "prompt": "What should a driver do when they see a round yellow warning sign with an 'X' symbol and black 'RR' letters near a railroad crossing?",
+   "options": [
+    "Turn around and find an alternate route, assuming the railroad crossing is blocked and cannot be safely navigated.",
+    "Stop immediately behind the stop line or before the intersection is clear, even if no train is visible or audible.",
+    "Continue driving at the same speed without changing course, ignoring any potential signs of an approaching train.",
+    "Slow down, look, and listen for a train or railroad vehicle, and be prepared to stop if a train is approaching."
+   ],
+   "correct_idx": 3,
+   "answer": "Slow down, look, and listen for a train or railroad vehicle, and be prepared to stop if a train is approaching.",
+   "quote": "A round yellow warning sign with an \"X\" symbol and black \"RR\" letters is placed along the road before a highway-railroad grade crossing. The sign cautions to slow down, look, and listen for a train or railroad vehicle, and to be\nprepared to stop if a train is approaching.\nA white, X-shaped sign with \"Railroad Crossing\" printed on it is located at the highway-railroad\ngrade crossing.",
+   "chip": "SD § 2.1 Railroad Crossing Warning Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "SD § 6.2",
+   "kind": "recall",
+   "prompt": "What document can a South Dakota veteran present to add the word 'Veteran' to their driver license or ID?",
+   "options": [
+    "A certificate from a local government official verifying current employment",
+    "A letter from a family member confirming military service",
+    "A DD-214 Form showing honorable discharge status from active duty",
+    "A birth certificate with a military service notation"
+   ],
+   "correct_idx": 2,
+   "answer": "A DD-214 Form showing honorable discharge status from active duty",
+   "quote": "Veterans\nVeterans who have been honorably discharged from the military have the option of adding the word \"Veteran\" to the front of their\nSouth Dakota driver license or ID. In addition to the documents listed previously, they will need to present one of the following:\nDD-214 Form which shows honorable discharge status from active duty\nPresent a certificate signed by a county or tribal veteran's service officer verifying honorable status\nDD Form 2 (Retired)\nDD Form 2A (Reserve Retired)\nNGB Form 22\nIf you are unable to obtain any of the required documents, please contact our office at DPSLicensingInfo@state.sd.us or\nat 605-773-6883 to see if exceptions are available:",
+   "chip": "SD § 6.2 People Who Travel Full Time",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "SD § 6.2",
+   "kind": "recall",
+   "prompt": "What must a full-time traveler using a South Dakota mail forwarding address provide to prove residency?",
+   "options": [
+    "A receipt from a South Dakota hotel/motel, campground or RV park to prove one night of stay within the last year.",
+    "A letter from a friend in South Dakota confirming they will allow the traveler to use their address and a copy of a rental agreement.",
+    "A copy of a driver's license from another state issued within the last year and proof of employment in South Dakota.",
+    "A utility bill from a South Dakota address dated within the last six months and a letter from a landlord confirming residency."
+   ],
+   "correct_idx": 0,
+   "answer": "A receipt from a South Dakota hotel/motel, campground or RV park to prove one night of stay within the last year.",
+   "quote": "You will also need to provide a\nreceipt from a South Dakota hotel/motel, campground or RV park to prove one night of stay within the last year, South Dakota\npersonal mailbox contract/agreement as well as ONE DOCUMENT (no more than ONE year old) proving your personal mailbox (PMB)\nservice address (receipt from the PMB business or a piece of mail with your PMB address on it).",
+   "chip": "SD § 6.2 People Who Travel Full Time",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "SD § 5.1",
+   "kind": "recall",
+   "prompt": "Under South Dakota law, what is the legal consequence if a driver under 21 is found to have a blood alcohol concentration (BAC) of 0.02% or higher while having physical control of a vehicle?",
+   "options": [
+    "They are only required to take a chemical test if they are actively driving the vehicle.",
+    "They may be arrested and asked to take a chemical test to determine their BAC.",
+    "They are not subject to any legal action if their BAC is below 0.08%.",
+    "They can refuse a chemical test without legal consequences."
+   ],
+   "correct_idx": 1,
+   "answer": "They may be arrested and asked to take a chemical test to determine their BAC.",
+   "quote": "If you are arrested for drinking and driving, the penalties are severe. If you are placed under arrest for DWI or,\nif under 21, for Zero Tolerance (0.02% to 0.08% BAC) by the police, you may be asked to take a chemical test to determine your BAC.",
+   "chip": "SD § 5.1 Aggressive Driving",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "SD § 1.3",
+   "kind": "recall",
+   "prompt": "What is a requirement for a minor who is at least 14 years old but less than 18 years old to upgrade their Instruction Permit to a Restricted Minor's Permit or Operator's License?",
+   "options": [
+    "Complete a driver education course with a score of 70% or better on both written and driving portions, but this does not reduce the required permit holding period.",
+    "Be at least 16 years old and have no traffic violations on their record, which is not a condition for upgrading the permit.",
+    "Hold the valid permit continuously for 275 days (180 days if successful completion of an approved driver education course).",
+    "Have a parent or legal guardian drive with them for at least 100 hours, which is not a requirement for upgrading the permit."
+   ],
+   "correct_idx": 2,
+   "answer": "Hold the valid permit continuously for 275 days (180 days if successful completion of an approved driver education course).",
+   "quote": "Minors at least 14 years of age, but less than 18 years of age,\nmust hold the valid permit continuously for 275 days (180 days if successful completion [score of 80% or better on both written and\ndriving portions of driver education] of an approved Department of Education driver education course) prior to upgrading the permit\nto a Restricted Minor's Permit or Operator's License.",
+   "chip": "SD § 1.3 Types of Driver's Licenses and Driver's Permits",
+   "section": "license"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "SD § 1.3",
+   "kind": "recall",
+   "prompt": "What condition allows a minor with a Restricted Permit to drive alone after 10 p.m. in South Dakota?",
+   "options": [
+    "If a parent is in the car and traveling to a friend's house on the most direct route.",
+    "If traveling to or from school or a school event on the most direct route.",
+    "If no passengers are present and traveling to a job interview on the most direct route.",
+    "If traveling to or from a family event on the most direct route."
+   ],
+   "correct_idx": 1,
+   "answer": "If traveling to or from school or a school event on the most direct route.",
+   "quote": "You may drive alone after 10 p.m. if you are taking the most direct route and traveling to or from:\nSchool or school event",
+   "chip": "SD § 1.3 Types of Driver's Licenses and Driver's Permits",
+   "section": "license"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "SD § 3.2",
+   "kind": "recall",
+   "prompt": "You are entering a public highway from a private road. Which situation requires you to yield the right-of-way?",
+   "options": [
+    "You must yield to pedestrians who are walking on the private road.",
+    "You must yield to vehicles that are following you on the private road.",
+    "You must yield to drivers already on the public highway.",
+    "You must yield to vehicles that are parked on the public highway."
+   ],
+   "correct_idx": 2,
+   "answer": "You must yield to drivers already on the public highway.",
+   "quote": "You should yield the right-of-way to:\nThe driver who is at or arrives before you at the intersection\nDrivers in the opposing traffic lane when you are making a left turn\nThe driver on your right at an all-way stop intersection if both of you arrive at the intersection at\nthe same time\nDrivers on a public highway if you are entering the highway from a driveway or a private road\nDrivers already on a limited access or interstate highway if you are on the entrance or\nacceleration ramp\nPedestrians, bicyclists, and other drivers who are still in the intersection",
+   "chip": "SD § 3.2 Yielding Right-of-Way",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "SD § 3.2",
+   "kind": "recall",
+   "prompt": "When approaching an intersection with other vehicles and pedestrians, what should a driver consider before deciding who has the right-of-way?",
+   "options": [
+    "The driver who arrived first at the intersection always has the right-of-way.",
+    "The specific situation and circumstances at the intersection must always be considered.",
+    "The driver with the largest vehicle automatically has the right-of-way.",
+    "The driver who is closest to the intersection has the right-of-way."
+   ],
+   "correct_idx": 1,
+   "answer": "The specific situation and circumstances at the intersection must always be considered.",
+   "quote": "The situation and circumstances\nat the intersection must always be considered.\nYou should yield the right-of-way to:\nThe driver who is at or arrives before you at the intersection\nDrivers in the opposing traffic lane when you are making a left turn\nThe driver on your right at an all-way stop intersection if both of you arrive at the intersection at\nthe same time\nDrivers on a public highway if you are entering the highway from a driveway or a private road\nDrivers already on a limited access or interstate highway if you are on the entrance or\nacceleration ramp\nPedestrians, bicyclists, and other drivers who are still in the intersection",
+   "chip": "SD § 3.2 Yielding Right-of-Way",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "SD § 3.2",
+   "kind": "recall",
+   "prompt": "When a pedestrian pushes the call button on a pedestrian hybrid beacon (PHB), what happens next according to the traffic control device rules?",
+   "options": [
+    "The beacon activates a green light for pedestrians and turns red for vehicles without any intermediate signals.",
+    "The beacon emits a loud siren to alert drivers before changing signals, but no lights are activated.",
+    "The beacon begins a yellow to red lighting sequence that directs motorists to slow and come to a stop.",
+    "The beacon immediately turns red and halts all traffic movement in both directions without any warning lights."
+   ],
+   "correct_idx": 2,
+   "answer": "The beacon begins a yellow to red lighting sequence that directs motorists to slow and come to a stop.",
+   "quote": "The signal\nthen initiates a yellow to red lighting sequence consisting of steady and flashing lights that direct motorists to slow and come to a\nstop. The pedestrian signal then flashes a `WALK' display to the pedestrian.",
+   "chip": "SD § 3.2 Yielding Right-of-Way",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "SD § 2.2",
+   "kind": "recall",
+   "prompt": "What does this regulatory sign mean?",
+   "options": [
+    "It prohibits making a left turn.",
+    "It requires you to make a left turn if possible.",
+    "It warns of a sharp left turn ahead.",
+    "It allows turning left only when the light is green."
+   ],
+   "correct_idx": 0,
+   "answer": "It prohibits making a left turn.",
+   "quote": "Some regulatory signs have a red circle with a red slash over a symbol, which prohibits certain actions.\nSome common types of regulatory signs are shown below:",
+   "chip": "SD § 2.2 Drum Cone Tube Baricade Road Closed",
+   "section": "signs",
+   "image": "sign_no_left_turn.png"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "SD § 8.2",
+   "kind": "recall",
+   "prompt": "What should a driver do if their vehicle's brakes are making a lot of noise or the brake pedal goes to the floor?",
+   "options": [
+    "Try adjusting the brake pedal yourself to fix the issue.",
+    "Have a qualified mechanic check them out immediately.",
+    "Use the vehicle's emergency brake to compensate for the problem.",
+    "Ignore the noise and continue driving as usual."
+   ],
+   "correct_idx": 1,
+   "answer": "Have a qualified mechanic check them out immediately.",
+   "quote": "If they do not seem to\nbe working properly, are making a lot of noise, smell funny, or the brake pedal goes to the floor, have a mechanic check them out.\nLights - Make sure that turn signals, brake lights, taillights and headlights are operating properly.",
+   "chip": "SD § 8.2 Vehicle Maintenance",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "SD § 8.2",
+   "kind": "recall",
+   "prompt": "When checking your vehicle's lights, what should you do to ensure they are working properly?",
+   "options": [
+    "Have a mechanic check them only if they are completely out.",
+    "Inspect them using a smartphone camera.",
+    "Test them only when driving at high speeds.",
+    "Check them from the outside of the vehicle."
+   ],
+   "correct_idx": 3,
+   "answer": "Check them from the outside of the vehicle.",
+   "quote": "Lights - Make sure that turn signals, brake lights, taillights and headlights are operating properly. These should be checked from the\noutside of the vehicle. Brake lights tell other road users that you are stopping and turn signals tell them you are turning.",
+   "chip": "SD § 8.2 Vehicle Maintenance",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "SD § 6.3",
+   "kind": "recall",
+   "prompt": "According to South Dakota law, what is the rule regarding the use of wireless communication devices by a Restricted Minor's Permit holder while operating a motor vehicle on public roadways?",
+   "options": [
+    "A Restricted Minor's Permit holder may not use any type of wireless communication device while operating a motor vehicle upon public roadways.",
+    "A Restricted Minor's Permit holder may use a wireless communication device if it is not used for voice communication and is only used for sending text messages to family members.",
+    "A Restricted Minor's Permit holder may use a wireless communication device if it is used for navigation purposes only and is mounted on the dashboard.",
+    "A Restricted Minor's Permit holder may use a wireless communication device as long as it is hands-free and only for making emergency calls to law enforcement."
+   ],
+   "correct_idx": 0,
+   "answer": "A Restricted Minor's Permit holder may not use any type of wireless communication device while operating a motor vehicle upon public roadways.",
+   "quote": "Church or church event\nWork\nDriving ag machinery (not subject to registration) or doing farm related work\nA Restricted Minor's Permit holder may not use any type of wireless communication device while operating a motor vehicle upon\npublic roadways. A `wireless communication device' is defined as any wireless electronic communication device that provides for\nvoice or data communication between two or more parties, including a mobile or cellular telephone, text messaging device, a\npersonal digital assistant that sends/receives messages, an audio-video player that sends/receives messages or a laptop\ncomputer.",
+   "chip": "SD § 6.3 Work",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "SD § 5.2",
+   "kind": "recall",
+   "prompt": "What must a person do if they are convicted of driving while impaired in South Dakota?",
+   "options": [
+    "Present an SR22 insurance filing to the Department of Public Safety and maintain it for 3 years from the eligibility date.",
+    "Pay a fine of $500 and complete a 40-hour community service program as part of a court-ordered rehabilitation plan.",
+    "Surrender their driver's license for 1 year and retake the driving exam after completing a 6-month ignition interlock device installation period.",
+    "Attend a mandatory alcohol education program for 6 months and complete a 12-month probation period under court supervision."
+   ],
+   "correct_idx": 0,
+   "answer": "Present an SR22 insurance filing to the Department of Public Safety and maintain it for 3 years from the eligibility date.",
+   "quote": "UPON CONVICTION OF DWI, YOU\nMUST PRESENT AN SR22 \"INSURANCE FILING\" TO THE DEPARTMENT OF PUBLIC SAFETY AND MAINTAIN THIS INSURANCE FOR 3\nYEARS FROM THE ELIGIBILITY DATE.",
+   "chip": "SD § 5.2 Effects of Alcohol and Other Impairing Drugs",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "SD § 5.2",
+   "kind": "recall",
+   "prompt": "At what blood alcohol content (BAC) does the manual state that vision is impacted for all drivers?",
+   "options": [
+    "At 0.15% BAC",
+    "At 0.02% BAC",
+    "At 0.10% BAC",
+    "At 0.05% BAC"
+   ],
+   "correct_idx": 1,
+   "answer": "At 0.02% BAC",
+   "quote": "Vision is impacted at 0.02% blood alcohol content (BAC) for all drivers. The most important sense\nused while driving is vision.",
+   "chip": "SD § 5.2 Effects of Alcohol and Other Impairing Drugs",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "SD § 5.2",
+   "kind": "recall",
+   "prompt": "What should a person do if a friend has been drinking and is planning to drive?",
+   "options": [
+    "Allow the friend to drive if they have only had one drink.",
+    "Never let the friend drive if they have been drinking.",
+    "Offer to drive if the friend is too drunk to operate the vehicle.",
+    "Encourage the friend to drive carefully if they feel sober."
+   ],
+   "correct_idx": 1,
+   "answer": "Never let the friend drive if they have been drinking.",
+   "quote": "Never let a friend or\nrelative drive if they have been drinking.",
+   "chip": "SD § 5.2 Effects of Alcohol and Other Impairing Drugs",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "SD § 1.4",
+   "kind": "recall",
+   "prompt": "What is the minimum number of days a minor must hold a Motorcycle Instruction Permit before upgrading to a Motorcycle Restricted Minor's Permit if they complete an approved driver education course?",
+   "options": [
+    "180 days",
+    "275 days",
+    "150 days",
+    "300 days"
+   ],
+   "correct_idx": 0,
+   "answer": "180 days",
+   "quote": "Minors at least 14 years of age, but less than 18 years of\nage, must hold the valid permit continuously for 275 days (180 days if applicant completes a driver education course) prior to the\nupgrade of the permit to a Motorcycle Restricted Minor's Permit.",
+   "chip": "SD § 1.4 Motorcycles",
+   "section": "license"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "SD § 1.4",
+   "kind": "recall",
+   "prompt": "What happens if a minor under 18 years of age allows their Motorcycle Instruction Permit to expire?",
+   "options": [
+    "They may transfer the remaining time from their car Instruction Permit to the motorcycle permit.",
+    "They can continue driving with the same permit for an additional 30 days.",
+    "They are automatically issued a full motorcycle license upon expiration.",
+    "They must obtain another Instruction Permit for the required length of time."
+   ],
+   "correct_idx": 3,
+   "answer": "They must obtain another Instruction Permit for the required length of time.",
+   "quote": "If\nless than 18 years of age and the Motorcycle Instruction Permit expires, the minor would be required to obtain another Instruction\nPermit for the required length of time.\nMotorcycle Instruction Permit (Over 18 years of age) - To obtain a Motorcycle Instruction Permit, you must pass the vision and\nknowledge (car/truck and motorcycle) tests.",
+   "chip": "SD § 1.4 Motorcycles",
+   "section": "license"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "SD § 1.4",
+   "kind": "recall",
+   "prompt": "Under what condition is a minor allowed to operate a motorcycle between 6 a.m. and 8 p.m. with a restricted permit?",
+   "options": [
+    "If the motorcycle has a speed limit of 30 mph or less",
+    "When accompanied by a licensed motorcycle rider who is at least 21 years old",
+    "With the permission of the minor's parent or legal guardian",
+    "After completing a motorcycle safety course"
+   ],
+   "correct_idx": 2,
+   "answer": "With the permission of the minor's parent or legal guardian",
+   "quote": "Restrictions: Entitles the holder, while having the permit in their immediate possession, to operate a motorcycle during the hours\nof 6 a.m. to 8 p.m. if the motorcycle is being operated with the permission of the minor's parent/legal guardian. Drive on the\nRestricted Permit for a minimum of 6 months immediately preceding the application for a motorcycle operator's license.",
+   "chip": "SD § 1.4 Motorcycles",
+   "section": "license"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "SD § 1.4",
+   "kind": "recall",
+   "prompt": "If a person under 21 years of age applies for an identification card, when will the card expire?",
+   "options": [
+    "30 days after the individual's 21st birthday",
+    "Five years after the application date",
+    "When the individual turns 18 years old",
+    "On the individual's 21st birthday"
+   ],
+   "correct_idx": 0,
+   "answer": "30 days after the individual's 21st birthday",
+   "quote": "Note to all applicants: Any driver license or non-driver ID issued to any individual under 21 years of age with five years or less\nremaining until the applicant's 21st birthday will expire 30 days after the individual's 21st birthday.",
+   "chip": "SD § 1.4 Motorcycles",
+   "section": "license"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "SD § 1.4",
+   "kind": "recall",
+   "prompt": "When obtaining a duplicate driver's license in South Dakota, which of the following is a requirement?",
+   "options": [
+    "Providing a valid driver's license from another state.",
+    "Submitting a completed application form and a birth certificate.",
+    "Paying a fee of $50 for the duplicate license.",
+    "Providing two proofs of physical address in South Dakota."
+   ],
+   "correct_idx": 3,
+   "answer": "Providing two proofs of physical address in South Dakota.",
+   "quote": "To obtain a\nduplicate license you must provide 2 proofs of physical address in South Dakota. Our examiners may question any documents and\nrequest additional information for verification of identity.",
+   "chip": "SD § 1.4 Motorcycles",
+   "section": "license"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "SD § 3.3",
+   "kind": "recall",
+   "prompt": "When approaching a traffic signal with a flashing red light, what must a driver do before proceeding?",
+   "options": [
+    "Come to a complete stop and then proceed when it is safe to do so.",
+    "Proceed immediately as long as the way is clear.",
+    "Slow down and proceed cautiously without stopping.",
+    "Turn right without stopping if no pedestrians are present."
+   ],
+   "correct_idx": 0,
+   "answer": "Come to a complete stop and then proceed when it is safe to do so.",
+   "quote": "A flashing RED traffic light means the same as a stop sign. You must come to a\ncomplete stop and then may go when it is safe to do so.\nA RED arrow means you must stop and that you cannot go in the direction of the arrow.",
+   "chip": "SD § 3.3 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "SD § 3.3",
+   "kind": "recall",
+   "prompt": "You are turning left at an intersection where a flashing yellow arrow is showing. What should you do before making the turn?",
+   "options": [
+    "Ignore the arrow and follow the regular traffic light signal, treating it as a standard green light for all directions.",
+    "Yield to oncoming traffic and pedestrians, then cautiously enter the intersection when it is safe to do so.",
+    "Stop immediately and wait for the light to turn green, even if the intersection is clear and no traffic is approaching.",
+    "Proceed through the intersection without yielding to oncoming traffic, assuming they will stop for you."
+   ],
+   "correct_idx": 1,
+   "answer": "Yield to oncoming traffic and pedestrians, then cautiously enter the intersection when it is safe to do so.",
+   "quote": "If\nyou are turning left, a flashing YELLOW arrow traffic light means you may cautiously enter the\nintersection to make the turn indicated by the arrow when it is safe to do so after yielding to\noncoming traffic and pedestrians. Oncoming traffic will have a green light.",
+   "chip": "SD § 3.3 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "SD § 2.3",
+   "kind": "recall",
+   "prompt": "You see a reflective orange triangle on the rear of a vehicle. What does this indicate about the vehicle's speed?",
+   "options": [
+    "The vehicle is traveling less than 25 mph.",
+    "The vehicle is traveling more than 45 mph.",
+    "The vehicle is traveling at a speed that is not specified by the sign.",
+    "The vehicle is traveling between 25 and 45 mph."
+   ],
+   "correct_idx": 0,
+   "answer": "The vehicle is traveling less than 25 mph.",
+   "quote": "Slow Moving Vehicle\nA reflective orange triangle on the rear of a vehicle means it is travelling less than 25 mph. You may see this decal\non construction equipment and in rural areas on farm vehicles or horse drawn wagons or carriages.",
+   "chip": "SD § 2.3 Yield Sign",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "SD § 2.3",
+   "kind": "recall",
+   "prompt": "You are approaching an intersection with a yield sign. What must you do?",
+   "options": [
+    "Ignore the sign and proceed as if it were not there, assuming no vehicles are present.",
+    "Stop completely and wait for all traffic to clear before entering the intersection.",
+    "Speed up to clear the intersection quickly and avoid delaying traffic.",
+    "Slow down and yield the right-of-way to traffic in the intersection."
+   ],
+   "correct_idx": 3,
+   "answer": "Slow down and yield the right-of-way to traffic in the intersection.",
+   "quote": "Yield Sign\nA yield sign is a red and white downward-pointing triangle with red letters. It means you must slow down and yield\nthe right-of-way to traffic in the intersection you are crossing or the roadway you are entering.",
+   "chip": "SD § 2.3 Yield Sign",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "SD § 8.3",
+   "kind": "recall",
+   "prompt": "What should a driver do if their windshield wipers are not clearing water effectively?",
+   "options": [
+    "Use a glass cleaner to improve visibility.",
+    "Replace the wiper blades immediately.",
+    "Adjust the wiper arms to a higher position.",
+    "Ignore the issue unless it starts to snow."
+   ],
+   "correct_idx": 1,
+   "answer": "Replace the wiper blades immediately.",
+   "quote": "If the blades are not clearing water well, replace them.\nTires - Worn or bald tires can increase the stopping distance and make turning more difficult when the road is wet.",
+   "chip": "SD § 8.3 Windshield and wipers",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "SD § 6.4",
+   "kind": "recall",
+   "prompt": "What must a person do if they are caught cheating during a driving test in South Dakota?",
+   "options": [
+    "Wait a minimum of two weeks before being allowed to test again.",
+    "Pay a fine and retake the test the same day.",
+    "Receive a warning and take a practice test before retaking the exam.",
+    "Reschedule the test immediately after being caught."
+   ],
+   "correct_idx": 0,
+   "answer": "Wait a minimum of two weeks before being allowed to test again.",
+   "quote": "If someone is caught cheating\nyou will not be allowed to re-test the following day, you will be required to wait a minimum of two weeks before being allowed to\ntest again.\n4.Driving Test: This test will provide an opportunity to demonstrate your ability to safely operate a motor vehicle.",
+   "chip": "SD § 6.4 Examination Procedures",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "SD § 6.4",
+   "kind": "recall",
+   "prompt": "Under South Dakota law, what must an examiner do if an applicant appears to be physically impaired?",
+   "options": [
+    "The examiner may require the applicant to take a test to determine their ability to drive.",
+    "The examiner must immediately issue the driver license without further testing.",
+    "The examiner should inform the applicant that they are not eligible for a license.",
+    "The examiner must refer the applicant to a medical professional for evaluation."
+   ],
+   "correct_idx": 0,
+   "answer": "The examiner may require the applicant to take a test to determine their ability to drive.",
+   "quote": "Note: According to State law, examiners are prohibited from issuing a driver license to anyone who is physically incapable to drive. If\nan applicant appears to be physically impaired the examiner may require them to test. (SDCL 32-12-32)\n1.Photo: Your photograph will be taken every time you come in.",
+   "chip": "SD § 6.4 Examination Procedures",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "SD § 5.3",
+   "kind": "recall",
+   "prompt": "What is the penalty for a second offense of driving under the influence (DWI) with a blood alcohol concentration (BAC) of 0.08% or more in South Dakota?",
+   "options": [
+    "A fine, imprisonment up to one year, or both, and loss of driver license for a minimum of one year.",
+    "A fine, imprisonment up to one year, or both, and loss of driver license for a minimum of 30 days.",
+    "A fine and a 30-day loss of driver license.",
+    "A fine and a 180-day loss of driver license."
+   ],
+   "correct_idx": 0,
+   "answer": "A fine, imprisonment up to one year, or both, and loss of driver license for a minimum of one year.",
+   "quote": "Second offense is a Class 1 misdemeanor which is punishable by a fine, imprisonment up to one year, or both, and loss of driver\nlicense for a minimum of one year. If such person is convicted of driving without a license during that period, they shall be\nsentenced to the county jail for not less than three days, which may not be suspended.",
+   "chip": "SD § 5.3 Alcohol and the Law",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "SD § 5.3",
+   "kind": "recall",
+   "prompt": "Under South Dakota law, at what blood alcohol concentration (BAC) can a person under 21 be arrested for alcohol impairment?",
+   "options": [
+    "0.05%",
+    "0.10%",
+    "0.08%",
+    "0.02%"
+   ],
+   "correct_idx": 3,
+   "answer": "0.02%",
+   "quote": "In South Dakota, if you are under 21, you can also be arrested for alcohol impairment at 0.02%. A\nBAC is the percentage of alcohol in relation to the amount of blood in your body.",
+   "chip": "SD § 5.3 Alcohol and the Law",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "SD § 5.3",
+   "kind": "recall",
+   "prompt": "If a driver is arrested in South Dakota for impaired driving and refuses to take a BAC test, what is the potential consequence?",
+   "options": [
+    "The driver could be fined between $1,000 and $2,000.",
+    "The driver could lose their driver's license for one year.",
+    "The driver could be required to attend a mandatory alcohol education program.",
+    "The driver could be sentenced to 1 to 5 years in prison."
+   ],
+   "correct_idx": 1,
+   "answer": "The driver could lose their driver's license for one year.",
+   "quote": "You can lose your driver's license for one year if you refuse to take a BAC test.\nAlthough implied consent laws vary by state, the law applies to the state where you were arrested, not the state where you got your\nlicense.",
+   "chip": "SD § 5.3 Alcohol and the Law",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "SD § 5.3",
+   "kind": "recall",
+   "prompt": "What is the legal consequence for a third alcohol-related offense under South Dakota law?",
+   "options": [
+    "It is a Class 4 felony, which may result in imprisonment up to ten years and a license suspension of at least two years.",
+    "It is a Class 3 felony, which may result in imprisonment up to five years and a license suspension of at least three years.",
+    "It is a Class 6 felony, which may result in imprisonment up to two years and a license suspension of at least one year.",
+    "It is a Class 2 felony, which may result in imprisonment up to fifteen years and a license suspension of at least five years."
+   ],
+   "correct_idx": 2,
+   "answer": "It is a Class 6 felony, which may result in imprisonment up to two years and a license suspension of at least one year.",
+   "quote": "Third offense is a Class 6 felony which is punishable by a fine, imprisonment up to two years, and loss of driver license for no\nless than one year (after release from incarceration). If such person is convicted of driving without a license during that period,\nthey shall be sentenced to the county jail for not less than ten days, which may not be suspended.",
+   "chip": "SD § 5.3 Alcohol and the Law",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "SD § 3.4",
+   "kind": "recall",
+   "prompt": "When must you stop behind a stop line or crosswalk according to the rules?",
+   "options": [
+    "When you see a pedestrian waiting outside the crosswalk",
+    "When you are required to stop because of a sign or signal",
+    "When the crosswalk is marked with yellow paint",
+    "When there is no stop line present at the intersection"
+   ],
+   "correct_idx": 1,
+   "answer": "When you are required to stop because of a sign or signal",
+   "quote": "When required to stop because of a sign or signal, you must\nstop behind the stop line, crosswalk, stop sign, or traffic signal. You must yield to pedestrians entering or in a crosswalk.",
+   "chip": "SD § 3.4 Pavement Markings",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "SD § 3.4",
+   "kind": "recall",
+   "prompt": "You see a double yellow line on the road. What does this indicate about passing?",
+   "options": [
+    "Passing is prohibited in both directions.",
+    "Passing is allowed for all vehicles.",
+    "Passing is permitted only when the line is dashed.",
+    "Passing is permitted only on the left side."
+   ],
+   "correct_idx": 0,
+   "answer": "Passing is prohibited in both directions.",
+   "quote": "Two-direction roadway - indicated by a\ndouble yellow line - passing prohibited\nin both directions",
+   "chip": "SD § 3.4 Pavement Markings",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "SD § 3.4",
+   "kind": "recall",
+   "prompt": "When making a right turn, which action should a driver take to ensure proper positioning in the lane?",
+   "options": [
+    "Turn right from the right-most portion of the lane.",
+    "Turn right from the middle of the lane.",
+    "Turn right from the shoulder of the road.",
+    "Turn right from the left-most portion of the lane."
+   ],
+   "correct_idx": 0,
+   "answer": "Turn right from the right-most portion of the lane.",
+   "quote": "Always turn right from the right-most portion of the lane.",
+   "chip": "SD § 3.4 Pavement Markings",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "SD § 2.4",
+   "kind": "recall",
+   "prompt": "What should a driver do when approaching a work zone with digital signs warning of slow or stopped traffic ahead?",
+   "options": [
+    "Change lanes without checking for construction vehicles.",
+    "Ignore the signs if no workers are visible.",
+    "Reduce speed and increase following distance.",
+    "Increase speed to pass through quickly."
+   ],
+   "correct_idx": 2,
+   "answer": "Reduce speed and increase following distance.",
+   "quote": "As a driver in a work zone:\nReduce your speed and increase the following distance.\nWatch the traffic around you and be prepared to stop.",
+   "chip": "SD § 2.4 Work Zones",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "SD § 8.4",
+   "kind": "recall",
+   "prompt": "Which of the following is a requirement for maintaining clear visibility through the windshield according to South Dakota law?",
+   "options": [
+    "Sun screening devices may be placed on the windshield as long as they are limited to the area above the driver's head.",
+    "Sun screening devices may be placed on the windshield as long as they are fully transparent and do not reduce light transmission below 50%.",
+    "No sun screening devices may be placed on or affixed to a windshield so as to obstruct or reduce the driver's clear view through the windshield.",
+    "Sun screening devices may be placed anywhere on the windshield as long as they do not block the driver's side mirror."
+   ],
+   "correct_idx": 2,
+   "answer": "No sun screening devices may be placed on or affixed to a windshield so as to obstruct or reduce the driver's clear view through the windshield.",
+   "quote": "No sun screening devices may be place on or affixed to a windshield so as to obstruct or reduce the\ndriver's clear view through the windshield. No film may be extended downward beyond the AS-1 line or more than the lowest point\nof the sun visor of the motor vehicle.",
+   "chip": "SD § 8.4 Windshield & Windows",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "SD § 6.5",
+   "kind": "recall",
+   "prompt": "Which document is acceptable as proof of honorable service for a driver's permit examination in South Dakota?",
+   "options": [
+    "A certificate signed by a local Veteran Service Officer indicating honorable character of service",
+    "A letter from a military commander stating service dates only and not addressing the character of service",
+    "A DD-214 form from a civilian employer indicating employment history rather than military service status",
+    "A DD-2 form issued by a state government office that does not confirm honorable discharge or character of service"
+   ],
+   "correct_idx": 0,
+   "answer": "A certificate signed by a local Veteran Service Officer indicating honorable character of service",
+   "quote": "Military DD-214 form (Certificate of Release or Discharge from Active Duty), DD form 2 (retired), DD for 2A (reserved retired), NGB22\n(National Guard DD-214) form or a certificate signed by your local Veteran Service Officer indicating a honorable character of\nservice.",
+   "chip": "SD § 6.5 Unsuccessful Examinations",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "SD § 5.4",
+   "kind": "recall",
+   "prompt": "Which statement correctly explains how certain drugs can affect a driver's ability?",
+   "options": [
+    "Only illegal drugs can impair driving ability, not prescription or over-the-counter drugs.",
+    "Alcohol is the only substance that can impair driving ability, not any other drugs.",
+    "Prescription drugs are always safe to use while driving, even when taken as directed.",
+    "Many over-the-counter drugs can impair driving ability as much as or worse than alcohol."
+   ],
+   "correct_idx": 3,
+   "answer": "Many over-the-counter drugs can impair driving ability as much as or worse than alcohol.",
+   "quote": "These drugs can have effects like those of alcohol or even\nworse. This is true of many prescription drugs and even many of the drugs bought over the counter without a prescription.",
+   "chip": "SD § 5.4 Along South Dakota's Roadsides",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "SD § 5.4",
+   "kind": "recall",
+   "prompt": "Under what condition would a 'Think' sign along a South Dakota roadway be removed and not replaced?",
+   "options": [
+    "An immediate family member of the crash victim objects to the sign.",
+    "A local government official requests the sign's removal.",
+    "The sign is moved to a different location on the same roadway.",
+    "The sign is painted with new information about the crash."
+   ],
+   "correct_idx": 0,
+   "answer": "An immediate family member of the crash victim objects to the sign.",
+   "quote": "These signs remain in place until:\nAn immediate family member of the crash victim objects to the sign, at which time the sign will be expeditiously removed.\nThe sign is no longer in a satisfactory condition because of damage or deterioration.",
+   "chip": "SD § 5.4 Along South Dakota's Roadsides",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "SD § 1.6",
+   "kind": "recall",
+   "prompt": "When can a South Dakota driver renew their license before it expires, assuming they are not turning 21?",
+   "options": [
+    "Up to 90 days before the license expires",
+    "Up to 180 days before the license expires",
+    "Up to 30 days before the license expires",
+    "Up to 60 days before the license expires"
+   ],
+   "correct_idx": 1,
+   "answer": "Up to 180 days before the license expires",
+   "quote": "You may\nrenew the license anytime up to 180 days before it expires (unless you will be turning 21). You will be required to take a vision test\nwhen renewing.",
+   "chip": "SD § 1.6 Codified Law Chapter 34-26",
+   "section": "license"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "SD § 3.5",
+   "kind": "recall",
+   "prompt": "When performing a two-point turnabout in South Dakota, what should a driver do immediately after turning hard right and stopping?",
+   "options": [
+    "Place the vehicle in drive, activate the left turn signal, and check traffic and blind spots.",
+    "Place the vehicle in drive, activate the right turn signal, and check traffic and blind spots.",
+    "Place the vehicle in drive, activate the left turn signal, and continue driving without checking traffic.",
+    "Place the vehicle in reverse, check traffic, and check blind spots on both sides by looking over your shoulders."
+   ],
+   "correct_idx": 0,
+   "answer": "Place the vehicle in drive, activate the left turn signal, and check traffic and blind spots.",
+   "quote": "Place the vehicle in drive, activate the left turn signal, and check traffic and\nblind spots. Wen traffic is clear, turn hard left and drive forward into the\nright lane of traffic heading in the new direction.",
+   "chip": "SD § 3.5 Two-Point Turnabout",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "SD § 3.5",
+   "kind": "recall",
+   "prompt": "When performing a reverse two-point turnabout, what should a driver do after moving back until the rear bumper reaches the near edge of the driveway?",
+   "options": [
+    "Shift to drive and check traffic only to the front.",
+    "Signal and turn left into the proper lane immediately.",
+    "Straighten the wheels and stop before shifting to drive.",
+    "While backing slowly, steer all the way to the right."
+   ],
+   "correct_idx": 3,
+   "answer": "While backing slowly, steer all the way to the right.",
+   "quote": "While backing\nslowly, steer all the way to the right. As the vehicle enters the driveway, straighten the wheels and\nstop.",
+   "chip": "SD § 3.5 Two-Point Turnabout",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "SD § 8.5",
+   "kind": "recall",
+   "prompt": "Before starting the engine, what must a driver do to ensure the vehicle is in the correct position for safe operation?",
+   "options": [
+    "Place the key in the ignition and start the engine immediately.",
+    "Make sure the parking brake is on before you start the vehicle.",
+    "Turn the ignition switch to the off position and check the fuel level.",
+    "Ensure the vehicle is in gear and the clutch is released."
+   ],
+   "correct_idx": 1,
+   "answer": "Make sure the parking brake is on before you start the vehicle.",
+   "quote": "Make sure the parking brake is on before you start the vehicle. If the vehicle\nhas a manual transmission, it must not be in gear and in some vehicles the clutch must be depressed.",
+   "chip": "SD § 8.5 Secure Your Load",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "SD § 8.5",
+   "kind": "recall",
+   "prompt": "What is a recommended strategy for reducing the number of trips you take and saving on fuel costs?",
+   "options": [
+    "Make a list of places to go, but avoid visiting more than one place per trip.",
+    "Plan your trips to combine errands and reduce the number of trips you take.",
+    "Take public transportation only when it is not available in your area.",
+    "Drive during heavy traffic to ensure you get the most out of your vehicle."
+   ],
+   "correct_idx": 1,
+   "answer": "Plan your trips to combine errands and reduce the number of trips you take.",
+   "quote": "Plan, and then combine your trips. Make a list of the things you need and the places you need to go. Go to as many places as\npossible on any one trip. Try to reduce the number of places you need to go.",
+   "chip": "SD § 8.5 Secure Your Load",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "SD § 2.0",
+   "kind": "recall",
+   "prompt": "You see a warning sign that is yellow with black lettering and shaped like a diamond. What does this sign indicate?",
+   "options": [
+    "It indicates the presence of a stop sign ahead, which is typically a red octagonal sign.",
+    "It warns of a possible danger ahead, such as a hazard or special situation on the roadway.",
+    "It shows the speed limit for the upcoming road, which is usually displayed on a circular sign with black numbers on a white background.",
+    "It tells drivers to merge into another lane immediately, which is typically indicated by a sign with an arrow pointing to the lane change."
+   ],
+   "correct_idx": 1,
+   "answer": "It warns of a possible danger ahead, such as a hazard or special situation on the roadway.",
+   "quote": "Warning Signs\nThese signs tell a driver of possible danger that may be ahead, such as warning to slow down and be prepared to stop if necessary or\nthat a hazard or special situation is on the roadway ahead. These signs are usually yellow with black lettering or symbols and are\ndiamond shaped.",
+   "chip": "SD § 2.0 GREEN",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "SD § 2.2",
+   "kind": "recall",
+   "prompt": "You see a work zone with barriers, cones, and a sign that says 'Road Closed.' What should you do?",
+   "options": [
+    "Follow the instructions of any flagger or sign and do not enter the closed road.",
+    "Tailgate the vehicle in front of you to stay alert in the work zone.",
+    "Ignore the barriers and continue driving through the work zone at the same speed.",
+    "Speed up to get through the work zone quickly and avoid delays."
+   ],
+   "correct_idx": 0,
+   "answer": "Follow the instructions of any flagger or sign and do not enter the closed road.",
+   "quote": "Barriers may be used to keep drivers from entering closed roads or other\nareas where it is dangerous to drive. Temporary traffic signals may be used in work zones.",
+   "chip": "SD § 2.2 Drum Cone Tube Baricade Road Closed",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "SD § 6.3",
+   "kind": "recall",
+   "prompt": "What is a requirement for a minor who is at least 16 years old but under 18 years old to obtain an Operator's License in South Dakota?",
+   "options": [
+    "They must complete a driver education course and pass a vision test, and also be at least 17 years old before applying for the Operator's License, and must have a valid learner's permit for at least six months.",
+    "They must be at least 18 years old and have no prior traffic violations, and also provide proof of residency in South Dakota for at least one year, and must pass a written driving test before applying for the Operator's License.",
+    "They must complete the requirements of the Instruction Permit and/or Restricted Minors Permit and not have been convicted of a traffic violation during the past six months prior to obtaining the Operator's License.",
+    "They must have a valid passport and be a U.S. citizen, and also complete a state-approved driving course before applying for the Operator's License, and must provide proof of insurance for the vehicle they will be operating."
+   ],
+   "correct_idx": 2,
+   "answer": "They must complete the requirements of the Instruction Permit and/or Restricted Minors Permit and not have been convicted of a traffic violation during the past six months prior to obtaining the Operator's License.",
+   "quote": "If a minor is at least 16 years of age, but under 18 years of age, they must complete the requirements\nof the Instruction Permit and/or Restricted Minors Permit and not have been convicted of a traffic violation during the past six\nmonths prior to obtaining the Operator's License.",
+   "chip": "SD § 6.3 Work",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "SD § 1.4",
+   "kind": "recall",
+   "prompt": "Under what condition may a Motorcycle Instruction Permit holder operate a motorcycle between 6 a.m. and 8 p.m.?",
+   "options": [
+    "If the permit holder is riding with a licensed driver who is at least 16 years old and has one year of experience.",
+    "If the permit holder is riding alone and has completed a motorcycle safety course.",
+    "If the permit holder is under the supervision of a parent or legal guardian in a passenger seat.",
+    "If accompanied by a licensed driver who is at least 18 years old and is riding another motorcycle."
+   ],
+   "correct_idx": 3,
+   "answer": "If accompanied by a licensed driver who is at least 18 years old and is riding another motorcycle.",
+   "quote": "if\naccompanied by a driver with a valid motorcycle license who is at least eighteen years of age, who has at least one year of driving\nexperience and who is driving another motorcycle along with the permit holder.",
+   "chip": "SD § 1.4 Motorcycles",
+   "section": "license"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "SD § 6.4",
+   "kind": "recall",
+   "prompt": "Under what condition would a person applying for a South Dakota driver license be required to take a test when transferring an out-of-state license?",
+   "options": [
+    "If the applicant is applying for a motorcycle endorsement and has no prior motorcycle experience",
+    "If the applicant is under the age of 18 and applying for a standard driver license",
+    "If the applicant has a hazardous materials endorsement on their current license",
+    "If the applicant is applying for a commercial driver's license but does not have prior experience"
+   ],
+   "correct_idx": 2,
+   "answer": "If the applicant has a hazardous materials endorsement on their current license",
+   "quote": "If you are currently holding a valid out-of-state driver license, no testing will be required for the transfer\nof that license unless you have a hazardous materials endorsement. Previous states will be notified and your credential(s) from that\nstate will become invalid.",
+   "chip": "SD § 6.4 Examination Procedures",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "SD § 2.4",
+   "kind": "recall",
+   "prompt": "What should a driver do when entering a work zone, even if there are no workers present?",
+   "options": [
+    "Ignore speed limits since they are often temporary and not enforced.",
+    "Only slow down if workers are visible near the road.",
+    "Increase speed to avoid delays caused by construction.",
+    "Reduce speed because work zones may have narrower lanes and rough pavement."
+   ],
+   "correct_idx": 3,
+   "answer": "Reduce speed because work zones may have narrower lanes and rough pavement.",
+   "quote": "Always reduce your speed in a work zone, even if there are no workers present. The\nnarrower lanes and rough pavement can create a hazardous condition.\nSpeed limits may be reduced in work zones for the safety of the traveling public and workers.",
+   "chip": "SD § 2.4 Work Zones",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "SD § 6.5",
+   "kind": "recall",
+   "prompt": "What is the rule regarding re-testing after failing a driver's examination in South Dakota?",
+   "options": [
+    "They are allowed to re-test immediately after failing.",
+    "They may not re-test before the next working day.",
+    "They can re-test the same day if they pay an additional fee.",
+    "They must wait at least two days before re-testing."
+   ],
+   "correct_idx": 1,
+   "answer": "They may not re-test before the next working day.",
+   "quote": "Unsuccessful Examinations\nIf you fail any of the tests, you may not re-test before the next working day. You may wait longer if you want more time to study the\nmanual or to practice driving.",
+   "chip": "SD § 6.5 Unsuccessful Examinations",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "SD § 6.5",
+   "kind": "recall",
+   "prompt": "Which of the following must a person provide to have 'Veteran' designated on their South Dakota driver license or ID card?",
+   "options": [
+    "A certificate of completion from a veteran's support program that does not verify honorable discharge",
+    "A copy of their military service record that does not include discharge information",
+    "A letter from a military commander confirming their service but not their discharge status",
+    "A U.S. Department of Veterans Affairs discharge document or other proof of honorable discharge"
+   ],
+   "correct_idx": 3,
+   "answer": "A U.S. Department of Veterans Affairs discharge document or other proof of honorable discharge",
+   "quote": "To have this designation placed on your license or ID card, you must present either a U.S.\nMilitary DD-214 form (Certificate of Release or Discharge from Active Duty), DD form 2 (retired), DD for 2A (reserved retired), NGB22\n(National Guard DD-214) form or a certificate signed by your local Veteran Service Officer indicating a honorable character of\nservice.",
+   "chip": "SD § 6.5 Unsuccessful Examinations",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "SD § 1.3",
+   "kind": "recall",
+   "prompt": "What must an Instruction Permit holder do while driving on public roadways according to the rules?",
+   "options": [
+    "Use a wireless communication device with adult supervision",
+    "Not use any type of wireless communication device",
+    "Use a wireless communication device only during inclement weather",
+    "Use a wireless communication device only after dark"
+   ],
+   "correct_idx": 1,
+   "answer": "Not use any type of wireless communication device",
+   "quote": "Instruction Permit holders may not use any type of wireless communication device while operating a motor vehicle upon public\nroadways. A `wireless communication device' is defined as any wireless electronic communication device that provides for voice or\ndata communication between two or more parties, including a mobile or cellular telephone, text messaging device, a personal\ndigital assistant that sends/receives messages, an audio-video player that sends/receives messages or a laptop computer.",
+   "chip": "SD § 1.3 Types of Driver's Licenses and Driver's Permits",
+   "section": "license"
+  }
+ ]
+}

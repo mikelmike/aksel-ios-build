@@ -1,0 +1,107 @@
+{
+ "id": "food",
+ "name": "Food Handler Prep",
+ "evalSize": 20,
+ "passPct": 75,
+ "milesGoal": 100,
+ "mock": {
+  "size": 40,
+  "minutes": 0
+ },
+ "sections": [
+  {
+   "id": "people",
+   "label": "Hygiene & health",
+   "core": true,
+   "exam": 4,
+   "color": "FF8C5A"
+  },
+  {
+   "id": "terms",
+   "label": "Key definitions",
+   "core": true,
+   "exam": 4,
+   "color": "9B8AFB"
+  },
+  {
+   "id": "food",
+   "label": "Time, temp & safety",
+   "core": true,
+   "exam": 7,
+   "color": "58A6FF"
+  },
+  {
+   "id": "equipment",
+   "label": "Cleaning & sanitizing",
+   "core": true,
+   "exam": 3,
+   "color": "4ECDC4"
+  },
+  {
+   "id": "premises",
+   "label": "Facility & pests",
+   "core": false,
+   "exam": 1,
+   "color": "66D9A3"
+  },
+  {
+   "id": "toxic",
+   "label": "Chemicals",
+   "core": false,
+   "exam": 1,
+   "color": "FFD166"
+  },
+  {
+   "id": "facilities",
+   "label": "Water & plumbing",
+   "core": false,
+   "exam": 2,
+   "color": "66D9A3"
+  },
+  {
+   "id": "compliance",
+   "label": "Compliance & enforcement",
+   "core": false,
+   "exam": 2,
+   "color": "F48FB1"
+  }
+ ],
+ "books": [
+  {
+   "id": "foodcode",
+   "label": "FDA Food Code",
+   "title": "FDA Food Code 2022",
+   "sub": "official FDA · 668 pages",
+   "asset": "pack/manuals/foodcode.pdf",
+   "prefix": "FDA §"
+  },
+  {
+   "id": "text",
+   "label": "Source text",
+   "default": true,
+   "prefix": "FDA §"
+  }
+ ],
+ "strings": {
+  "exam_name": "the food handler card exam",
+  "unit": "pts",
+  "unit_long": "points",
+  "mascot": "🍔",
+  "setup_title": "Aksel",
+  "setup_tagline": "Every answer shows the public source it comes from.",
+  "setup_sub": "Study offline for your food handler card. Right or wrong, every answer shows the exact FDA Food Code rule it comes from — and if the public source material doesn't say it, the app tells you straight.",
+  "setup_coverage": "FDA Food Code 2022 — hygiene, employee health, time and temperature control, cleaning and sanitizing, facilities, and chemicals.",
+  "scope_prompt": "What are you testing for? — tap off what you don't need",
+  "scope_label": "Topics",
+  "doc_desc": "FDA Food Code 2022",
+  "share_pitch": "Offline food handler prep. Every answer shows the exact FDA Food Code quote it came from. No account, no ads, works fully offline.",
+  "terms": "This app is an independent study aid and does NOT represent a government entity. It is not affiliated with, endorsed by, or sponsored by the U.S. Food and Drug Administration (FDA), the U.S. Department of Health and Human Services, or any state or local health department.\n\nOfficial Sources:\nFDA Food Code 2022 (Public Source): https://www.fda.gov/food/fda-food-code/food-code-2022",
+  "pass_sub": "that's the real bar — keep the kitchen safe.",
+  "goal_line": "$goal cards today — the card gets closer",
+  "manual_prompt": "The Food Code itself — the source behind every answer",
+  "manual_hint": "or search the Food Code",
+  "disclaimer": "This app is an independent study aid and does NOT represent a government entity. It is not affiliated with, endorsed by, or sponsored by the U.S. Food and Drug Administration (FDA), the U.S. Department of Health and Human Services, or any state or local health department.",
+  "sources": "FDA Food Code 2022 (Public Source): https://www.fda.gov/food/fda-food-code/food-code-2022",
+  "footer_disclaimer": "Independent food safety study aid · Does not represent the FDA or any government entity"
+ }
+}

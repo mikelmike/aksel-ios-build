@@ -1,0 +1,112 @@
+{
+ "id": "ptce",
+ "name": "Pharmacy Tech Prep",
+ "evalSize": 20,
+ "passPct": 75,
+ "milesGoal": 150,
+ "accent": "0F766E",
+ "mock": {
+  "size": 90,
+  "minutes": 110,
+  "weights": {
+   "meds": 36,
+   "fed": 14,
+   "safety": 22,
+   "order": 18
+  }
+ },
+ "scaled": {
+  "mode": "avg",
+  "bands": [
+   [
+    0,
+    1000
+   ],
+   [
+    40,
+    1200
+   ],
+   [
+    60,
+    1320
+   ],
+   [
+    75,
+    1400
+   ],
+   [
+    90,
+    1500
+   ],
+   [
+    100,
+    1600
+   ]
+  ],
+  "note": "Practice estimate on PTCB's 1000-1600 scale — 1400 is the published passing mark. Not PTCB's official equating; real scores come only from the real PTCE."
+ },
+ "sections": [
+  {
+   "id": "meds",
+   "label": "Medications",
+   "core": true,
+   "exam": 36,
+   "color": "0F766E"
+  },
+  {
+   "id": "fed",
+   "label": "Federal Requirements",
+   "core": true,
+   "exam": 14,
+   "color": "0369A1"
+  },
+  {
+   "id": "safety",
+   "label": "Patient Safety & QA",
+   "core": true,
+   "exam": 22,
+   "color": "B45309"
+  },
+  {
+   "id": "order",
+   "label": "Order Entry & Math",
+   "core": true,
+   "exam": 18,
+   "color": "4F46E5"
+  }
+ ],
+ "books": [
+  {
+   "id": "text",
+   "label": "21 CFR & Clinical Reference",
+   "default": true,
+   "prefix": "RX §"
+  }
+ ],
+ "strings": {
+  "exam_name": "the Pharmacy Technician Certification Exam (PTCE)",
+  "unit": "pts",
+  "unit_long": "points",
+  "mascot": "⚕️",
+  "setup_title": "Aksel",
+  "setup_tagline": "Every answer shows the regulation or pharmacy rule behind it.",
+  "setup_sub": "Offline, private, and account-free — PTCE pharmacy technician exam prep with verbatim 21 CFR Controlled Substances Act receipts, USP compounding rules, Top-200 drug facts, and step-by-step pharmacy math.",
+  "settings_sub": "PTCE settings — goal, build info, reset",
+  "goal_unit": "questions",
+  "setup_coverage": "All 4 PTCE knowledge domains: Medications, Federal Requirements (21 CFR Parts 1301–1317), Patient Safety & Quality Assurance (ISMP & USP <795>/<797>/<800>), and Order Entry & Pharmacy Math. Every answer carries a verbatim receipt and worked explanation.",
+  "scope_prompt": "What are you testing for? — tap off what you don't need",
+  "scope_label": "PTCE Domains",
+  "doc_desc": "21 CFR Chapter II & Clinical Pharmacy Reference",
+  "share_pitch": "Offline PTCE pharmacy tech prep. Every answer shows the verbatim 21 CFR regulation or clinical rule plus worked pharmacy math. No account, no ads, works completely offline.",
+  "pass_sub": "that's the PTCE target bar — 75%. One step closer to CPhT.",
+  "goal_line": "$goal cards today — certification gets closer",
+  "manual_prompt": "21 CFR & Clinical Reference — the source behind every answer",
+  "manual_hint": "or search 21 CFR, Top-200 drugs, USP, or formulas",
+  "disclaimer": "This app is an independent educational study aid and does NOT represent a government entity, the DEA, FDA, or PTCB. Educational exam-prep content only — not medical or pharmacy advice.",
+  "sources": "21 CFR Chapter II — DEA Controlled Substances Regulations (eCFR): https://www.ecfr.gov/current/title-21/chapter-II\nU.S. Food and Drug Administration — Drugs Information: https://www.fda.gov/drugs",
+  "footer_disclaimer": "Independent PTCE study aid · Does not represent the DEA, FDA, or PTCB",
+  "terms": "This app is an independent educational study aid and does NOT represent a government entity, the DEA, FDA, or PTCB. Educational exam-prep content only — not medical or pharmacy advice.\n\nPublic Federal Sources:\n21 CFR Chapter II — DEA Controlled Substances Regulations (eCFR): https://www.ecfr.gov/current/title-21/chapter-II\nU.S. Food and Drug Administration — Drugs Information: https://www.fda.gov/drugs",
+  "flashcards": "Flashcards",
+  "ask": "Ask"
+ }
+}

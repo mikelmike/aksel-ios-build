@@ -1,0 +1,1000 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "ne_driver_handbook",
+ "sections": {
+  "conditions": 10,
+  "license": 16,
+  "rules": 15,
+  "signs": 5,
+  "vehicle": 4,
+  "laws": 8
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "NE § 6.0",
+   "kind": "recall",
+   "prompt": "According to the Nebraska DMV's mission statement, what is one key goal of their services?",
+   "options": [
+    "To reduce the number of DMV service locations across the state.",
+    "To require all new drivers to take a vision test before obtaining a permit.",
+    "To ensure all drivers complete a minimum of 10 hours of practice driving.",
+    "To provide accurate, secure, and innovative services for all customers."
+   ],
+   "correct_idx": 3,
+   "answer": "To provide accurate, secure, and innovative services for all customers.",
+   "quote": "Exceptional employees deliver accurate,\nsecure and innovative services.",
+   "chip": "NE § 6.0 Manual excerpt 1",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "NE § 1.0",
+   "kind": "recall",
+   "prompt": "Under Nebraska's licensing rules, who is required to have a Nebraska license?",
+   "options": [
+    "Only those who apply for a license within 30 days of moving to Nebraska",
+    "Only people who have never held a license in another state",
+    "Only individuals who are employed in Nebraska and drive for work",
+    "Anyone who resides in Nebraska and operates a motor vehicle on Nebraska roads"
+   ],
+   "correct_idx": 3,
+   "answer": "Anyone who resides in Nebraska and operates a motor vehicle on Nebraska roads",
+   "quote": "Nebraska License to Drive\n1A Who Must Have a Nebraska License\nAny Nebraska resident who operates a motor vehicle on the streets and highways of\nNebraska must have a license.",
+   "chip": "NE § 1.0 Nebraska License to Drive",
+   "section": "license"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "NE § 3.0",
+   "kind": "recall",
+   "prompt": "What test must an individual under the age of 18 take when applying for a driver's permit in an unincorporated village if they have held a valid Provisional Operator's Permit for at least 12 months?",
+   "options": [
+    "A vision test",
+    "A road skills test",
+    "A written knowledge test",
+    "A hearing test"
+   ],
+   "correct_idx": 0,
+   "answer": "A vision test",
+   "quote": "Testing:\n1) Individuals under the age of 18 that have been issued a POP meeting the\nPOP criteria listed above: vision test. The POP must be a Class M POP\nor have the motorcycle endorsement on it.",
+   "chip": "NE § 3.0 Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "NE § 3.0",
+   "kind": "recall",
+   "prompt": "When operating an ATV/UTV on a public roadway within an unincorporated village in Nebraska, which of the following must the operator do?",
+   "options": [
+    "Operate only between sunrise and sunset at speeds lower than 30 mph.",
+    "Operate only between sunset and sunrise at speeds higher than 30 mph.",
+    "Operate only between sunset and sunrise at speeds lower than 30 mph.",
+    "Operate only between sunrise and sunset at speeds higher than 30 mph."
+   ],
+   "correct_idx": 0,
+   "answer": "Operate only between sunrise and sunset at speeds lower than 30 mph.",
+   "quote": "Any authorized ATV/UTV operation on public roadways must:\nOccur only between sunrise and sunset at speeds lower than 30 mph.\nSuch operation must NOT be on a controlled access highway with more\nthan two marked traffic lanes.",
+   "chip": "NE § 3.0 Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "NE § 2.0",
+   "kind": "recall",
+   "prompt": "Which situation would indicate a potential human trafficking concern based on observable signs?",
+   "options": [
+    "An employee takes regular breaks and appears happy at work.",
+    "A person is being watched or followed and is not allowed to speak for themselves.",
+    "A worker lives near the workplace but has normal working hours.",
+    "A business has standard security measures like locked doors and cameras."
+   ],
+   "correct_idx": 1,
+   "answer": "A person is being watched or followed and is not allowed to speak for themselves.",
+   "quote": "People whose communication is being\nrestricted or controlled; the person is not\nallowed to speak for self; being watched or\nfollowed",
+   "chip": "NE § 2.0 Manual excerpt 1",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "NE § 8.0",
+   "kind": "recall",
+   "prompt": "What is the minimum light transmission requirement for the front side windows of a vehicle in Nebraska according to the law?",
+   "options": [
+    "The front side windows must have a light transmission of less than 35%.",
+    "The front side windows must have a light transmission of more than 35%.",
+    "The front side windows must have a light transmission of less than 20%.",
+    "The front side windows must have a light transmission of more than 20%."
+   ],
+   "correct_idx": 1,
+   "answer": "The front side windows must have a light transmission of more than 35%.",
+   "quote": "Nebraska Law provides restrictions for sunscreening or tinting that limits:\nThe front side windows to luminous reectance of more than 35% or has light\ntransmission of less than 35%.\nThe rear or back windows to luminous reectance of more than 35% or has light\ntransmission of less than 20%.",
+   "chip": "NE § 8.0 Windshield & Visibility",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "NE § 8.0",
+   "kind": "recall",
+   "prompt": "When driving, what should you avoid doing with the ignition key to ensure you can still control your vehicle?",
+   "options": [
+    "Turn the ignition to the 'lock' position when the engine is off.",
+    "Turn the ignition to the 'lock' position only when parked.",
+    "Turn the ignition to the 'lock' position after stopping the vehicle.",
+    "Never turn the ignition to the 'lock' position while the vehicle is in motion."
+   ],
+   "correct_idx": 3,
+   "answer": "Never turn the ignition to the 'lock' position while the vehicle is in motion.",
+   "quote": "Never turn your vehicle's ignition to the \"lock\" position when the vehicle is in motion.\nYou will be unable to control the vehicle.\nAs part of your vehicle's routine maintenance, an inspection of the steering wheel\nlock is recommended.",
+   "chip": "NE § 8.0 Windshield & Visibility",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "NE § 6.1",
+   "kind": "recall",
+   "prompt": "What must a first-time applicant bring to a driver licensing office in Nebraska when applying for a permit?",
+   "options": [
+    "Proof of U.S. citizenship or lawful status and identification documents.",
+    "A valid driver's license from another state and a rental agreement.",
+    "A completed paper data form and a copy of their birth certificate.",
+    "A notarized statement confirming their address and a passport."
+   ],
+   "correct_idx": 0,
+   "answer": "Proof of U.S. citizenship or lawful status and identification documents.",
+   "quote": "Proof of social security number or a valid U.S. Citizenship and Immigration Services I-94\nor I-94A document (in a valid foreign passport) is required for all first time and renewal\napplicants (refer to Section 1D-1 of this manual).",
+   "chip": "NE § 6.1 D M V T I P S",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "NE § 1.0",
+   "kind": "recall",
+   "prompt": "Under Nebraska law, what must a driver under 21 do if they accumulate six or more points within one year?",
+   "options": [
+    "Pay a fine of $200 and retake the written exam.",
+    "Take a driver improvement course within three months.",
+    "Attend a mandatory traffic school session within six months.",
+    "Surrender their license and reapply after one year."
+   ],
+   "correct_idx": 1,
+   "answer": "Take a driver improvement course within three months.",
+   "quote": "Individuals under 21 accumulating six or more points within one year are\nrequired to take a driver improvement course within three months.\n1C Types of Permits and Licenses\n1C-1 Farm Husbandry Permit\nA Farm Husbandry Permit authorizes the operation of minitrucks and farm\nhusbandry equipment.",
+   "chip": "NE § 1.0 Nebraska License to Drive",
+   "section": "license"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "NE § 1.0",
+   "kind": "recall",
+   "prompt": "What is the passenger restriction for someone with a Provisional Operator's Permit (POP) in Nebraska during the first 6 months?",
+   "options": [
+    "They may only have one passenger under 19 who is not an immediate family member.",
+    "They may have up to two passengers under 19 who are not immediate family members.",
+    "They may have any number of passengers under 19 who are not immediate family members.",
+    "They may not have any passengers under 19 who are not immediate family members."
+   ],
+   "correct_idx": 0,
+   "answer": "They may only have one passenger under 19 who is not an immediate family member.",
+   "quote": "A\nholder of a Provisional Operator's Permit (POP) is limited to one passenger younger than 19 who is not an immediate family member, for the first\n6 months. Violation carries a one-point assessment on driving record.",
+   "chip": "NE § 1.0 Nebraska License to Drive",
+   "section": "license"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "NE § 1.0",
+   "kind": "recall",
+   "prompt": "What must a new Nebraska resident do if they move to the state and already have a valid driver's license from another state?",
+   "options": [
+    "Renew their out-of-state license immediately",
+    "Obtain a Nebraska license within 30 days",
+    "Take a driving test within 60 days of moving",
+    "Register their vehicle with the Nebraska DMV within 10 days"
+   ],
+   "correct_idx": 1,
+   "answer": "Obtain a Nebraska license within 30 days",
+   "quote": "Any new resident with a valid license from another state must obtain a Nebraska\nlicense within 30 days.\n1B Graduated Driver Licensing (GDL) Driving Restrictions\nGDL laws are in place for your teen's safety.",
+   "chip": "NE § 1.0 Nebraska License to Drive",
+   "section": "license"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "NE § 3.1",
+   "kind": "recall",
+   "prompt": "When approaching a red arrow signal at an intersection, what must a driver do before turning?",
+   "options": [
+    "Come to a complete stop before turning.",
+    "Check for traffic signs and proceed if clear.",
+    "Signal other drivers and proceed with caution.",
+    "Turn right immediately if no pedestrians are present."
+   ],
+   "correct_idx": 0,
+   "answer": "Come to a complete stop before turning.",
+   "quote": "Turning on a red arrow is prohibited.\nYellow Arrow.",
+   "chip": "NE § 3.1 Red Arrow",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "NE § 3.1",
+   "kind": "recall",
+   "prompt": "You are approaching an intersection with a red arrow signal. What must you do before entering the intersection?",
+   "options": [
+    "You may turn right if there is no oncoming traffic, but only after coming to a complete stop and ensuring it is legal to do so.",
+    "You may proceed slowly into the intersection if no other vehicles are present, but you must stop if the arrow turns green before you clear the intersection.",
+    "You may enter the intersection as long as you are in the correct lane, but only if the red arrow has already been showing for more than 30 seconds.",
+    "Come to a complete stop before reaching the intersection, stop line, or crosswalk and remain stopped as long as the arrow is red."
+   ],
+   "correct_idx": 3,
+   "answer": "Come to a complete stop before reaching the intersection, stop line, or crosswalk and remain stopped as long as the arrow is red.",
+   "quote": "Red Arrow. Come to a complete stop before reaching the intersection,\nstop line or crosswalk, and remain stopped as long as the arrow is red.\nTurning on a red arrow is prohibited.",
+   "chip": "NE § 3.1 Red Arrow",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "NE § 3.1",
+   "kind": "recall",
+   "prompt": "What should a driver do when a steady yellow 'X' signal is displayed on a traffic signal?",
+   "options": [
+    "Continue driving through the lane without changing lanes.",
+    "Move out of the lane as soon as safely possible.",
+    "Wait for the signal to turn green before moving.",
+    "Come to a complete stop before reaching the intersection."
+   ],
+   "correct_idx": 1,
+   "answer": "Move out of the lane as soon as safely possible.",
+   "quote": "A steady yellow \"X\" signal means the driver should move out of the lane\nas soon as safely possible as a red \"X\" will soon appear.\nIt is permitted to drive in a lane under a downward green arrow symbol.",
+   "chip": "NE § 3.1 Red Arrow",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "NE § 2.1",
+   "kind": "recall",
+   "prompt": "You are approaching an intersection with a flashing red light. What must you do before proceeding?",
+   "options": [
+    "Slow down and look for signs or warnings near the intersection, but do not stop unless there is an immediate hazard ahead.",
+    "Come to a complete stop and yield to oncoming traffic or pedestrians before moving when the way is clear.",
+    "Speed up to clear the intersection quickly before the light changes, even if there are pedestrians or oncoming traffic present.",
+    "Proceed immediately as long as the road is clear, without stopping or checking for oncoming traffic or pedestrians."
+   ],
+   "correct_idx": 1,
+   "answer": "Come to a complete stop and yield to oncoming traffic or pedestrians before moving when the way is clear.",
+   "quote": "Flashing Red Light. A complete stop is required, yielding to oncoming\ntraffic or pedestrians, before proceeding when the way is clear. A flashing\nred light at a railroad crossing requires a complete stop even if a train is\nnot visible.",
+   "chip": "NE § 2.1 Signs, Signals and Markings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "NE § 8.1",
+   "kind": "recall",
+   "prompt": "When checking tire pressure, when should you measure the pressure to ensure the most accurate reading?",
+   "options": [
+    "Before you've driven or at least three hours after you've driven",
+    "While the tires are still warm from driving",
+    "Right after parking your vehicle following a short drive",
+    "Immediately after driving on a long trip"
+   ],
+   "correct_idx": 0,
+   "answer": "Before you've driven or at least three hours after you've driven",
+   "quote": "Check your tires \"cold\" - before you've driven or at least three hours after you've\ndriven.",
+   "chip": "NE § 8.1 Tires",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "NE § 1.1",
+   "kind": "recall",
+   "prompt": "What is a requirement for obtaining a tractor permit in Nebraska if the applicant does not drive a mini-truck?",
+   "options": [
+    "A county extension course completion certificate is required.",
+    "A 'Z - no minitruck' restriction will be placed on the FHP.",
+    "The applicant must complete a tractor drive test.",
+    "The applicant must be at least 16 years old."
+   ],
+   "correct_idx": 1,
+   "answer": "A 'Z - no minitruck' restriction will be placed on the FHP.",
+   "quote": "If not driving a mini-truck, a \"Z - no minitruck\" restriction will be placed on the FHP. A county\nextension course completion certificate will waive the tractor written and\ndrive tests.",
+   "chip": "NE § 1.1 Knowledge Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "NE § 1.1",
+   "kind": "recall",
+   "prompt": "What is the minimum age requirement for a person to be eligible for a School Learner's Permit (LPE) in Nebraska?",
+   "options": [
+    "The minimum age is 15 years old.",
+    "The minimum age is 13 years old.",
+    "The minimum age is 14 years old.",
+    "The minimum age is 16 years old."
+   ],
+   "correct_idx": 2,
+   "answer": "The minimum age is 14 years old.",
+   "quote": "Minimum Age: 14. May not apply before the 14th birthday.\nMust be accompanied by a licensed motor vehicle driver who occupies the\nseat beside the driver.",
+   "chip": "NE § 1.1 Knowledge Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "NE § 1.1",
+   "kind": "recall",
+   "prompt": "What must an autocycle permit holder do when operating an autocycle?",
+   "options": [
+    "Ride without a seatbelt if the vehicle does not have one",
+    "Sit in the rear seat if available",
+    "Occupy the seat beside or in front of the licensed operator",
+    "Stand on the footrest while the vehicle is in motion"
+   ],
+   "correct_idx": 2,
+   "answer": "Occupy the seat beside or in front of the licensed operator",
+   "quote": "In the case of an autocycle operator, the permit holder must be occupying the seat beside or in front of the\nlicensed operator.\nMinimum Age: 14 years and two months.",
+   "chip": "NE § 1.1 Knowledge Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "NE § 3.2",
+   "kind": "recall",
+   "prompt": "You see a sign with a pentagon shape. What does this sign indicate?",
+   "options": [
+    "It warns of a railroad crossing ahead with a crossbuck or circle sign.",
+    "It indicates a no passing zone that is clearly marked with a pennant shape.",
+    "It marks a school zone and warns of school children crosswalks.",
+    "It gives directions or information through a rectangular sign when placed horizontally."
+   ],
+   "correct_idx": 2,
+   "answer": "It marks a school zone and warns of school children crosswalks.",
+   "quote": "Pentagon: SCHOOL AND SCHOOL CROSSING\nThe pentagon (five-sided) shape marks school zones and warns of school\nchildren crosswalks.\nPennant: NO PASSING ZONE\nSigns indicate a no passing zone.",
+   "chip": "NE § 3.2 Octagon STOP",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "NE § 3.2",
+   "kind": "recall",
+   "prompt": "You are approaching a railroad crossing with flashing lights and gates. What should you do when the lights begin to flash?",
+   "options": [
+    "Drive slowly through the crossing and be alert for trains from either direction.",
+    "Continue through the crossing as long as you can see no train approaching.",
+    "Stop immediately and wait until the lights stop flashing and the gates rise.",
+    "Wait until the gates lower before stopping, then proceed when they rise."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop immediately and wait until the lights stop flashing and the gates rise.",
+   "quote": "Stop when\nthe lights start to flash before the gate goes down. Remain stopped\nuntil the gates go up and the lights stop flashing.",
+   "chip": "NE § 3.2 Octagon STOP",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "NE § 2.2",
+   "kind": "recall",
+   "prompt": "When approaching a pedestrian hybrid beacon with red flashing beacons, what must a driver do before proceeding?",
+   "options": [
+    "Stop only if a pedestrian is already crossing the street, but otherwise continue through the intersection.",
+    "Ignore the beacon if it is not at a traffic signal intersection, as it is not governed by the same rules as traffic signals.",
+    "Stop and check that no pedestrian is in their lane or any adjacent lane before proceeding.",
+    "Continue driving as long as the beacon is flashing red, even if a pedestrian is present in the lane."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop and check that no pedestrian is in their lane or any adjacent lane before proceeding.",
+   "quote": "Drivers approaching the red flashing beacons must stop and verify\nthat no pedestrian is in their lane nor in any adjacent lane before proceeding.",
+   "chip": "NE § 2.2 Traffic Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "NE § 8.2",
+   "kind": "recall",
+   "prompt": "When driving on an open highway at night, what should a driver do to ensure maximum visibility for other drivers?",
+   "options": [
+    "Switch to parking lights only when no other vehicles are nearby.",
+    "Use high beams to improve visibility for other drivers on the road.",
+    "Keep low beams on even on open highways to avoid blinding others.",
+    "Turn off headlights entirely to reduce glare for oncoming vehicles."
+   ],
+   "correct_idx": 1,
+   "answer": "Use high beams to improve visibility for other drivers on the road.",
+   "quote": "Use high beams on open highways. Dim headlights when following within 200 feet of\nanother vehicle, and when meeting oncoming vehicles.",
+   "chip": "NE § 8.2 Windshield & Visibility",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "NE § 6.2",
+   "kind": "recall",
+   "prompt": "Under what condition is a person who is 18 years old and has never held a POP exempt from taking the written test when applying for an operator's license for the first time?",
+   "options": [
+    "If they have completed a driver education course and passed a vision test but have never held a POP",
+    "If they have held a POP for at least 12 months and have no points on their record during the previous 12 months",
+    "If they are between the ages of 18 and 21 and have held a POP for at least six months and have no points on their record",
+    "If they have been issued a Learner's Permit (LPD) that is valid or expired for no more than one year"
+   ],
+   "correct_idx": 3,
+   "answer": "If they have been issued a Learner's Permit (LPD) that is valid or expired for no more than one year",
+   "quote": "Written test will be waived\nfor individuals who have been issued a Learner's Permit (LPD) that is\nvalid or expired for no more than one year.\n4) Individuals under the age of 18 surrendering a valid out-of-state permit\nor license must meet POP requirements outlined in Section 1C-5.",
+   "chip": "NE § 6.2 Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "NE § 6.2",
+   "kind": "recall",
+   "prompt": "What is the maximum speed a moped may reach according to the definition provided?",
+   "options": [
+    "A maximum design speed of no more than 35 miles per hour",
+    "A maximum design speed of no more than 30 miles per hour",
+    "A maximum design speed of no more than 40 miles per hour",
+    "A maximum design speed of no more than 25 miles per hour"
+   ],
+   "correct_idx": 1,
+   "answer": "A maximum design speed of no more than 30 miles per hour",
+   "quote": "Mopeds\nA moped is defined as a bicycle with fully operative pedals for propulsion by\nhuman power, an automatic transmission and a motor not exceeding\n50 ccs that produces no more than two brake horsepower at a maximum design\nspeed of no more than 30 miles per hour.",
+   "chip": "NE § 6.2 Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "NE § 5.3",
+   "kind": "recall",
+   "prompt": "What is the minimum Blood Alcohol Concentration (BAC) that makes it unlawful for a driver to operate a motor vehicle on Nebraska roadways if the driver is under 21?",
+   "options": [
+    "A Blood Alcohol Concentration (BAC) of .10% or higher",
+    "A Blood Alcohol Concentration (BAC) of .02% or higher",
+    "A Blood Alcohol Concentration (BAC) of .08% or higher",
+    "A Blood Alcohol Concentration (BAC) of .04% or higher"
+   ],
+   "correct_idx": 1,
+   "answer": "A Blood Alcohol Concentration (BAC) of .02% or higher",
+   "quote": "It is unlawful to operate a motor vehicle on Nebraska roadways if the driver has a\nBlood Alcohol Concentration (BAC) of:\n.02% or higher and the driver is under 21.\n.04% or higher when operating a commercial motor vehicle.",
+   "chip": "NE § 5.3 Important Driver Information",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "NE § 5.3",
+   "kind": "recall",
+   "prompt": "Under Nebraska law, what is the legal consequence for a driver under the age of 21 who operates a motor vehicle with any alcohol in their system?",
+   "options": [
+    "It is only a violation if the driver is over the legal blood alcohol limit.",
+    "It is only a violation if the driver is caught consuming alcohol while driving.",
+    "It is only a violation if the driver is visibly impaired.",
+    "It is a violation to operate a motor vehicle with alcohol in your system."
+   ],
+   "correct_idx": 3,
+   "answer": "It is a violation to operate a motor vehicle with alcohol in your system.",
+   "quote": "Nebraska has a \"zero tolerance\" law for drivers under the age of 21. This means that\nit is a violation to operate a motor vehicle with alcohol in your system.\nIt is unlawful to provide alcohol to a minor and any such person may be held liable\nfor damages suffered.",
+   "chip": "NE § 5.3 Important Driver Information",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "NE § 1.2",
+   "kind": "recall",
+   "prompt": "At what earliest age can a person apply for a driver's permit in Nebraska, and when must it be issued?",
+   "options": [
+    "A person may apply 60 days before their 15th birthday, but the permit must be issued on or after their 15th birthday.",
+    "A person may apply 30 days before their 15th birthday, but the permit must be issued on or after their 15th birthday.",
+    "A person may apply on their 15th birthday, and the permit must be issued on the same day.",
+    "A person may apply 60 days before their 16th birthday, but the permit must be issued on or after their 16th birthday."
+   ],
+   "correct_idx": 0,
+   "answer": "A person may apply 60 days before their 15th birthday, but the permit must be issued on or after their 15th birthday.",
+   "quote": "May apply 60 days before 15th birthday, issuance\nmust be on or after 15th birthday.",
+   "chip": "NE § 1.2 Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "NE § 1.2",
+   "kind": "recall",
+   "prompt": "If an individual has a valid or expired for no more than one year School Learner's Permit (LPE) or Learner's Permit (LPD), and is applying for a motorcycle endorsement with an approved motorcycle safety course completion card, which test is required?",
+   "options": [
+    "Motorcycle drive test only",
+    "Vision, motorcycle written, and motorcycle drive tests",
+    "Vision and motorcycle written tests",
+    "Vision test only"
+   ],
+   "correct_idx": 3,
+   "answer": "Vision test only",
+   "quote": "3) Individuals applying for a motorcycle endorsement or Class M SCP with\napproved motorcycle safety course completion card: vision test.\n4) Individuals applying for a motorcycle endorsement without approved\nmotorcycle safety course completion card: vision, motorcycle written\nand motorcycle drive tests.",
+   "chip": "NE § 1.2 Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "NE § 3.3",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Lane Ends' with an arrow pointing to the right. What should you do?",
+   "options": [
+    "Speed up to clear the lane before it ends.",
+    "Continue in the current lane until it ends, then stop immediately.",
+    "Merge into the lane to your left as soon as it is safe to do so.",
+    "Signal other drivers that you are leaving the road."
+   ],
+   "correct_idx": 2,
+   "answer": "Merge into the lane to your left as soon as it is safe to do so.",
+   "quote": "Lane Ends - The lane ends soon and a merging maneuver will be required.\nThe sign shown is a right lane end sign.",
+   "chip": "NE § 3.3 Wrong Way & Do Not Enter",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "NE § 3.3",
+   "kind": "recall",
+   "prompt": "What is the purpose of a sign that says 'Horse-Drawn Vehicle' on a roadway?",
+   "options": [
+    "To inform drivers that horse-drawn vehicles may be sharing the roadway and may move slowly",
+    "To indicate that the road is closed to all vehicles except motorcycles, and only motorcycles are permitted",
+    "To warn drivers of an upcoming stop sign ahead, which requires coming to a complete stop",
+    "To signal that the speed limit is reduced to 15 mph in this area due to construction or other hazards"
+   ],
+   "correct_idx": 0,
+   "answer": "To inform drivers that horse-drawn vehicles may be sharing the roadway and may move slowly",
+   "quote": "Horse-Drawn Vehicle - this sign is posted in areas where slow moving,\nhorse-drawn vehicles often cross or share the roadway with motorized\nvehicles.",
+   "chip": "NE § 3.3 Wrong Way & Do Not Enter",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "NE § 6.3",
+   "kind": "recall",
+   "prompt": "Under what condition may an ATV/UTV be used on public roadways outside the corporate limits of a city or village?",
+   "options": [
+    "If it is being driven by a licensed driver over 21 years old",
+    "If it is registered with the Nebraska Department of Transportation",
+    "If it is traveling at a speed no greater than 25 miles per hour",
+    "If it is incidental to the vehicle's use for agricultural purpose"
+   ],
+   "correct_idx": 3,
+   "answer": "If it is incidental to the vehicle's use for agricultural purpose",
+   "quote": "An ATV/UTV may be used on public roadways if:\nOutside the corporate limits of a city, village or unincorporated village\nif incidental to the vehicle's use for agricultural purpose;\nWithin the corporate limits of a city or village if authorized by the city\nor village by ordinance; or,",
+   "chip": "NE § 6.3 Autocycles",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "NE § 5.4",
+   "kind": "recall",
+   "prompt": "Under Nebraska's Implied Consent Law, what happens if a driver refuses to take a chemical test for alcohol or drugs when requested by a law enforcement officer?",
+   "options": [
+    "The driver will be allowed to leave the scene without any action taken.",
+    "The driver may face a one-year administrative license revocation.",
+    "The driver will receive a warning and no legal consequences.",
+    "The driver will be fined $50 and required to attend a traffic school."
+   ],
+   "correct_idx": 1,
+   "answer": "The driver may face a one-year administrative license revocation.",
+   "quote": "The administrative sanction for refusal is one year of license revocation. Criminal penalties for refusal are the same as criminal penalties for a DUI BAC .15 or over\nconviction.",
+   "chip": "NE § 5.4 Implied Consent Law",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "NE § 1.3",
+   "kind": "recall",
+   "prompt": "According to Nebraska's Permit of Privilege (POP) rules, how many non-immediate family members under 19 can a POP holder have as passengers during the first six months of holding the permit?",
+   "options": [
+    "A holder may not have any passengers under the age of 18 during the first six months.",
+    "A holder may only have one passenger who is not an immediate family member and is under 19 years old.",
+    "A holder may have any number of passengers as long as they are all immediate family members.",
+    "A holder may have up to three passengers who are not immediate family members and are under 19 years old."
+   ],
+   "correct_idx": 1,
+   "answer": "A holder may only have one passenger who is not an immediate family member and is under 19 years old.",
+   "quote": "During the first six months of the POP, the holder can only operate a motor\nvehicle with no more than one passenger who is not an immediate family\nmember and who is under nineteen years of age.",
+   "chip": "NE § 1.3 Knowledge Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "NE § 1.3",
+   "kind": "recall",
+   "prompt": "Under what condition can a permit holder operate a motor vehicle unsupervised between 12 midnight and 6 a.m. in Nebraska?",
+   "options": [
+    "If they are driving with a licensed driver who is at least 21 years old.",
+    "If they have passed the vision and written tests within the last year.",
+    "If they are driving to or from home to work or a school activity.",
+    "If they are operating an autocycle with a licensed operator in front of them."
+   ],
+   "correct_idx": 2,
+   "answer": "If they are driving to or from home to work or a school activity.",
+   "quote": "Individual may\nonly drive unsupervised between 12 midnight and 6 a.m. if they are driving\nto or from home to work or a school activity. Individual may drive anytime\nif they are accompanied by a parent, guardian or licensed driver who is at\nleast 21.",
+   "chip": "NE § 1.3 Knowledge Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "NE § 3.4",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Roundabout - A roundabout intersection is ahead.' What should you do when approaching the roundabout?",
+   "options": [
+    "Stop completely before entering the roundabout unless a vehicle is already inside, even if the way is clear.",
+    "Speed up to maintain traffic flow through the roundabout, assuming other drivers will yield to you.",
+    "Slow down and yield at the roundabout, yielding to all vehicles approaching on your left already in the roundabout.",
+    "Ignore the sign and proceed as you would through a regular intersection, treating the roundabout like a standard four-way stop."
+   ],
+   "correct_idx": 2,
+   "answer": "Slow down and yield at the roundabout, yielding to all vehicles approaching on your left already in the roundabout.",
+   "quote": "Roundabout - A roundabout intersection is ahead. Slow down and\nYIELD at the roundabout. Yield to all vehicles approaching on your left\nalready in the roundabout.\nTraffic Merging From Right - Adjust speed and lane position to allow\ntraffic to merge safely.",
+   "chip": "NE § 3.4 Pedestrian Crossing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "NE § 3.4",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'School Advance Crossing - A crosswalk where school children cross the roadway is ahead.' What should you do next?",
+   "options": [
+    "Slow down and be prepared to yield to school children who may be crossing ahead.",
+    "Speed up to clear the area quickly before children arrive.",
+    "Ignore the sign unless you see children actively crossing.",
+    "Continue at the same speed since the sign only warns of a crosswalk ahead."
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down and be prepared to yield to school children who may be crossing ahead.",
+   "quote": "School Advance Crossing - A crosswalk where school children cross the\nroadway is ahead.\nSchool Crossing - placed at the location where school children cross the\nroadway.",
+   "chip": "NE § 3.4 Pedestrian Crossing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "NE § 2.4",
+   "kind": "recall",
+   "prompt": "When you see a 'Flagger' sign in a work zone, what should you do?",
+   "options": [
+    "Speed up to clear the area quickly.",
+    "Stay alert and be prepared to stop.",
+    "Change lanes immediately to avoid the flagger.",
+    "Continue driving at the same speed."
+   ],
+   "correct_idx": 1,
+   "answer": "Stay alert and be prepared to stop.",
+   "quote": "When you see the \"Flagger\"\nsign, STAY ALERT and be prepared to stop. If you are required to stop-remain stopped until you are directed by the agger to proceed.",
+   "chip": "NE § 2.4 Work Zones",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "NE § 2.4",
+   "kind": "recall",
+   "prompt": "What is the primary purpose of channelizing devices such as barricades, vertical panels, drums, and cones in a work zone?",
+   "options": [
+    "To provide lighting in low-visibility areas",
+    "To mark the boundaries of the road for pedestrians",
+    "To guide drivers safely through the work zone",
+    "To indicate the speed limit in the work zone"
+   ],
+   "correct_idx": 2,
+   "answer": "To guide drivers safely through the work zone",
+   "quote": "Channelizing Devices - Barricades, vertical panels, drums and\ncones are the most commonly used devices to guide drivers\nsafely through the work zone.",
+   "chip": "NE § 2.4 Work Zones",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "NE § 6.2",
+   "kind": "recall",
+   "prompt": "Under what condition is a vision test required for an individual 18 or older applying for a first-time license who has never held a POP?",
+   "options": [
+    "If they have a Nebraska Learner's Permit (LPD) that is valid or expired for no more than one year.",
+    "If they are a new resident surrendering a valid out-of-state license with a motorcycle endorsement.",
+    "If they have never held a POP and are applying for a first-time license.",
+    "If they are under 18 and surrendering a valid out-of-state license."
+   ],
+   "correct_idx": 2,
+   "answer": "If they have never held a POP and are applying for a first-time license.",
+   "quote": "3) Individuals 18 or older applying for a first time license, who have never\nheld a POP: vision, written and drive tests. Written test will be waived\nfor individuals who have been issued a Learner's Permit (LPD) that is\nvalid or expired for no more than one year.",
+   "chip": "NE § 6.2 Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "NE § 6.4",
+   "kind": "recall",
+   "prompt": "Under Nebraska law, which of the following is a requirement for obtaining a Commercial Driver's License (CDL)?",
+   "options": [
+    "A driver must be at least 21 years old and hold a valid non-commercial permit before applying for a CDL.",
+    "A driver must complete a traffic diversion program for a speeding citation in order to obtain a CDL.",
+    "A driver must have no prior traffic violations within the past five years to be eligible for a CDL.",
+    "The vehicle being driven must have a Gross Combination Weight Rating (GCWR) of more than 26,000 pounds."
+   ],
+   "correct_idx": 3,
+   "answer": "The vehicle being driven must have a Gross Combination Weight Rating (GCWR) of more than 26,000 pounds.",
+   "quote": "1C-8 Commercial License (Class A, B, or C)\nA Commercial Driver's License (CDL) is required for anyone driving a vehicle\nthat has a Gross Combination Weight Rating (GCWR) or Gross Vehicle\nWeight Rating (GVWR) of more than 26,000 pounds, carries 16 or more persons (including the driver), or transports placarded amounts of hazardous\nmaterials.",
+   "chip": "NE § 6.4 Knowledge Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "NE § 5.5",
+   "kind": "recall",
+   "prompt": "At what blood alcohol concentration (BAC) does the ability to track a single object begin to be impaired?",
+   "options": [
+    "At a BAC of .08%",
+    "At a BAC of .15%",
+    "At a BAC of .05%",
+    "At a BAC of .10%"
+   ],
+   "correct_idx": 2,
+   "answer": "At a BAC of .05%",
+   "quote": "The ability to track a single object is impaired at .05% BAC. If two or\nmore objects must be tracked at once, performance is reduced at even lower BAC's.",
+   "chip": "NE § 5.5 TRACKING",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "NE § 5.5",
+   "kind": "recall",
+   "prompt": "Under Nebraska law, which of the following violations can result in a driver being stopped and ticketed solely for that violation?",
+   "options": [
+    "Failing to signal before changing lanes",
+    "Exceeding the speed limit by 10 mph or more",
+    "Not wearing a seat belt",
+    "Driving while under the influence of alcohol or drugs"
+   ],
+   "correct_idx": 3,
+   "answer": "Driving while under the influence of alcohol or drugs",
+   "quote": "Nebraska averages over 8,000 arrests annually for driving violations involving alcohol or drugs.\nDRINKING and DRIVING is dangerous.",
+   "chip": "NE § 5.5 TRACKING",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "NE § 1.4",
+   "kind": "recall",
+   "prompt": "If a person has completed a 50-hour certification form signed by a parent or licensed driver over 21, which test will they be required to take?",
+   "options": [
+    "Only a written test",
+    "A written test and a vision test",
+    "A vision test and a drive test",
+    "A written test and a drive test"
+   ],
+   "correct_idx": 2,
+   "answer": "A vision test and a drive test",
+   "quote": "2) Individuals presenting a 50 hour certification form: vision and drive tests\nrequired, written test will be waived if individual has been issued a\nLearner's Permit (LPD) that is valid or expired for no more than one\nyear.\n3) Individuals applying for a motorcycle endorsement or Class M POP with\napproved motorcycle safety course completion card: vision test.",
+   "chip": "NE § 1.4 Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "NE § 3.5",
+   "kind": "recall",
+   "prompt": "You are driving in a lane marked with both a curved and straight arrow. What must you do?",
+   "options": [
+    "You must continue straight ahead and are not allowed to make any turns in this lane.",
+    "You must turn only in the direction of the curved arrow and cannot proceed straight ahead.",
+    "You must stop before entering the intersection and wait for a signal to proceed.",
+    "You may turn in the direction of the curved arrow or continue straight ahead."
+   ],
+   "correct_idx": 3,
+   "answer": "You may turn in the direction of the curved arrow or continue straight ahead.",
+   "quote": "When a lane\nis marked with both a curved and straight\narrow, turning or proceeding straight\nahead is allowed.",
+   "chip": "NE § 3.5 Broken",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "NE § 3.5",
+   "kind": "recall",
+   "prompt": "You see a broken yellow line and a solid yellow line side by side on the road. Which statement is correct about passing in this situation?",
+   "options": [
+    "Passing is only allowed on the solid line side when there is no oncoming traffic.",
+    "Passing is allowed on the side of the broken line, but not on the side of the solid line.",
+    "Passing is not allowed on either side of the lines unless there is an obstruction.",
+    "Passing is allowed on both sides of the lines if the way ahead is clear."
+   ],
+   "correct_idx": 1,
+   "answer": "Passing is allowed on the side of the broken line, but not on the side of the solid line.",
+   "quote": "Solid and Broken\nA broken yellow line alongside a solid yellow line indicates that passing is\npermitted on the side of the broken line, but not on the side of the solid line.",
+   "chip": "NE § 3.5 Broken",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "NE § 6.5",
+   "kind": "recall",
+   "prompt": "Which of the following is an acceptable form of documentation for obtaining a State ID Card in Nebraska?",
+   "options": [
+    "A valid U.S. Citizenship or Proof of Lawful Status and U.S. Based document that is not marked 'NOT TO BE USED FOR PROOF OF IDENTIFICATION'",
+    "A faxed document that has been reviewed and approved by the Department on the same day but was marked 'NOT TO BE USED FOR PROOF OF IDENTIFICATION'",
+    "A document that was previously rejected by the Department but is now resubmitted without changes and still contains the same disqualifying mark",
+    "A photocopied document that states 'NOT TO BE USED FOR PROOF OF IDENTIFICATION' and was submitted without departmental review"
+   ],
+   "correct_idx": 0,
+   "answer": "A valid U.S. Citizenship or Proof of Lawful Status and U.S. Based document that is not marked 'NOT TO BE USED FOR PROOF OF IDENTIFICATION'",
+   "quote": "Any document which states \"NOT TO BE USED FOR PROOF OF IDEN-\nTIFICATION\" will not be accepted for identity verification purposes.\nThe Department may retain copies of any document presented.",
+   "chip": "NE § 6.5 State ID Card",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "NE § 5.6",
+   "kind": "recall",
+   "prompt": "When driving a vehicle equipped with an air bag, what is the correct position for the driver's seat?",
+   "options": [
+    "Place the seat in the middle of the vehicle's seating area for optimal visibility.",
+    "Move the seat forward so that your chest is within 6 inches of the steering wheel.",
+    "Adjust the seat so that your hands are positioned at the 9 o'clock and 3 o'clock positions on the wheel.",
+    "Slide the seat as far back as possible, keeping at least 10 inches between yourself and the steering wheel."
+   ],
+   "correct_idx": 3,
+   "answer": "Slide the seat as far back as possible, keeping at least 10 inches between yourself and the steering wheel.",
+   "quote": "slide the vehicle seat as far back as possible, out of the air bag's path.\nDrivers of air bag-equipped vehicles should allow at least 10 inches of space between\nthemselves and the steering wheel.\nQuestions concerning air bags can be directed to the DOT Vehicle Safety Hotline\n(Toll Free: 1-888-327-4236/Hard of Hearing (TTY): 1-800-424-9153) or\nnhtsa.gov/recall.",
+   "chip": "NE § 5.6 Air Bags",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "NE § 5.6",
+   "kind": "recall",
+   "prompt": "Under Nebraska law, what is the requirement for children up to age eight when riding in a vehicle?",
+   "options": [
+    "They must ride in the front seat if available.",
+    "They are allowed to ride in the cargo area if no other seats are available.",
+    "They may ride unrestrained if the vehicle has airbags.",
+    "They must ride correctly secured in a federally approved child safety seat."
+   ],
+   "correct_idx": 3,
+   "answer": "They must ride correctly secured in a federally approved child safety seat.",
+   "quote": "Children up to age eight must ride correctly secured in a federally approved child\nsafety seat. and occupy a seat or seats, other than a front seat, if such seat or seats are\nequipped with a passenger restraint system and such seat or seats are not already occupied by a child or children under eight years of age.",
+   "chip": "NE § 5.6 Air Bags",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "NE § 5.6",
+   "kind": "recall",
+   "prompt": "What must childcare providers do when transporting children according to the rules?",
+   "options": [
+    "Allow children to sit in the front seat without a safety seat if the vehicle has airbags.",
+    "Ensure all children are securely transported in an appropriate safety seat or seat belt.",
+    "Transport children without restraints if they are under the age of 2.",
+    "Use only car seats for children over the age of 8."
+   ],
+   "correct_idx": 1,
+   "answer": "Ensure all children are securely transported in an appropriate safety seat or seat belt.",
+   "quote": "Childcare providers must transport all children securely in an appropriate safety seat\nor seat belt. Violation may include revocation of childcare license.",
+   "chip": "NE § 5.6 Air Bags",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "NE § 1.5",
+   "kind": "recall",
+   "prompt": "What must an individual without a motorcycle safety course completion card do to obtain a motorcycle endorsement?",
+   "options": [
+    "Submit a motorcycle safety course completion card and pass a vision test only, even if the card is not approved and no permit is required.",
+    "Pass vision, motorcycle written, and motorcycle drive tests, unless they have a valid or expired School Permit (SCP) or Learner's Permit (LPD) within one year.",
+    "Pass a vision test and a motorcycle written test, but not a drive test, and a permit is only required if it is valid and not expired within one year.",
+    "Pass only a motorcycle drive test and submit a 50-hour certification form, but not a vision or written test, and no permit is required regardless of its status."
+   ],
+   "correct_idx": 1,
+   "answer": "Pass vision, motorcycle written, and motorcycle drive tests, unless they have a valid or expired School Permit (SCP) or Learner's Permit (LPD) within one year.",
+   "quote": "Written test will be waived if individual has\nbeen issued a School Permit (SCP) or Learner's Permit (LPD) that is\nvalid or expired for no more than one year. SCP or LPD must be class\nM or Class O with motorcycle endorsement on it.",
+   "chip": "NE § 1.5 Knowledge Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "NE § 1.5",
+   "kind": "recall",
+   "prompt": "What is the minimum age requirement for an individual applying for a Class O Operator's License?",
+   "options": [
+    "16 years old",
+    "17 years old",
+    "21 years old",
+    "18 years old"
+   ],
+   "correct_idx": 1,
+   "answer": "17 years old",
+   "quote": "Minimum Age: 17.",
+   "chip": "NE § 1.5 Knowledge Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "NE § 3.6",
+   "kind": "recall",
+   "prompt": "What is the purpose of the white letters 'RxR' found on the pavement near a railroad crossing?",
+   "options": [
+    "To advise, warn, or guide traffic.",
+    "To signal the start of a divided highway.",
+    "To indicate the presence of a school zone.",
+    "To mark the location of a construction zone."
+   ],
+   "correct_idx": 0,
+   "answer": "To advise, warn, or guide traffic.",
+   "quote": "Railroad Crossing Markings\nIn advance of a railroad crossing, the white letters \"RxR\" is set into the surface\nof, or applied to or attached to, the pavement, which is for the purpose of advising, warning or guiding traffic.",
+   "chip": "NE § 3.6 Railroad Crossing Markings",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "NE § 3.6",
+   "kind": "recall",
+   "prompt": "When approaching a shared lane marking at a railroad crossing, what should a motorist do when passing a bicyclist?",
+   "options": [
+    "Pass only if the bicyclist is moving slowly.",
+    "Signal the bicyclist before passing without checking distance.",
+    "Pass immediately as long as the bicyclist is visible.",
+    "Avoid passing until there is at least three feet of clearance."
+   ],
+   "correct_idx": 3,
+   "answer": "Avoid passing until there is at least three feet of clearance.",
+   "quote": "Motorists should avoid passing\nbicyclists until a safe distance of no less than three feet clearance exists.\nS E C T I O N 4",
+   "chip": "NE § 3.6 Railroad Crossing Markings",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "NE § 6.6",
+   "kind": "recall",
+   "prompt": "Which of the following documents can be used as proof of principal address for a driver under 21 if they cannot provide their own proof?",
+   "options": [
+    "A utility bill dated more than 90 days ago",
+    "A copy of a birth certificate issued more than 90 days ago",
+    "A valid Nebraska vehicle registration",
+    "A personal letter from a friend dated within the last 90 days"
+   ],
+   "correct_idx": 2,
+   "answer": "A valid Nebraska vehicle registration",
+   "quote": "Valid Nebraska vehicle registration.",
+   "chip": "NE § 6.6 A valid, unexpired Permanent Resident Card (I-551)",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "NE § 6.6",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in Nebraska, which document is required to prove a social security number?",
+   "options": [
+    "A Nebraska DMV Renewal Notice",
+    "A Social Security Card",
+    "A mortgage or lease agreement",
+    "A blank check or deposit slip"
+   ],
+   "correct_idx": 1,
+   "answer": "A Social Security Card",
+   "quote": "Social Security Number or Exemption\nProof of social security number may be required and must include complete\nsocial security number. Proof of exemption will be required.",
+   "chip": "NE § 6.6 A valid, unexpired Permanent Resident Card (I-551)",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "NE § 1.6",
+   "kind": "recall",
+   "prompt": "Which document is required for someone with an F1 visa status when applying for a driver's permit in Nebraska?",
+   "options": [
+    "A Form I-151 or I-94W for visa verification",
+    "An I-20 and/or DS-2019 to provide SEVIS information",
+    "An I-797 only if the I-94 is stamped 'Refugee'",
+    "A valid foreign passport with a non-Refugee I-94 stamp"
+   ],
+   "correct_idx": 1,
+   "answer": "An I-20 and/or DS-2019 to provide SEVIS information",
+   "quote": "If status is F1, F2, J1, J2, M1 or M2, an I-20\nand/or DS-2019 will also be required to provide SEVIS information. If\nthe I-94 or I-94A is stamped \"Refugee\" or the place of origin is Canada,\nthe valid foreign passport is not required.",
+   "chip": "NE § 1.6 Identity Verification",
+   "section": "license"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "NE § 1.6",
+   "kind": "recall",
+   "prompt": "Which of the following documents can be used to establish proof of U.S. citizenship or lawful status and identity when applying for a driver's permit in Nebraska?",
+   "options": [
+    "A hospital-issued birth certificate.",
+    "A certified marriage license that links a new name to the name on the permit.",
+    "A photocopy of a valid U.S. passport.",
+    "A certified birth certificate issued by a state government office."
+   ],
+   "correct_idx": 3,
+   "answer": "A certified birth certificate issued by a state government office.",
+   "quote": "A certified birth certificate issued by a state government office. Individuals presenting city or county birth certificate may be asked to provide additional identification documents.",
+   "chip": "NE § 1.6 Identity Verification",
+   "section": "license"
+  }
+ ]
+}

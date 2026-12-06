@@ -1,0 +1,204 @@
+{
+ "id": "sat",
+ "name": "SAT Prep",
+ "evalSize": 20,
+ "passPct": 65,
+ "milesGoal": 400,
+ "mock": {
+  "size": 98,
+  "minutes": 134,
+  "weights": {
+   "rw": 54,
+   "math": 44
+  }
+ },
+ "sections": [
+  {
+   "id": "rw",
+   "label": "Reading & Writing",
+   "core": true,
+   "exam": 54,
+   "color": "C77DFF"
+  },
+  {
+   "id": "math",
+   "label": "Math",
+   "core": true,
+   "exam": 44,
+   "color": "58A6FF"
+  }
+ ],
+ "books": [
+  {
+   "id": "text",
+   "label": "Reference text",
+   "default": true,
+   "prefix": "SAT §"
+  }
+ ],
+ "strings": {
+  "exam_name": "the SAT",
+  "unit": "pts",
+  "unit_long": "points",
+  "mascot": "🎯",
+  "setup_title": "Aksel",
+  "setup_tagline": "A little practice, every day.",
+  "setup_sub": "Offline, private, and account-free — Reading & Writing and Math, in the real digital-SAT format.",
+  "settings_sub": "SAT settings — goal, build info, reset",
+  "goal_unit": "questions",
+  "setup_coverage": "Reading and Writing across craft, ideas, expression, and conventions — plus Math across algebra, advanced topics, data, and geometry. Every answer carries a worked explanation.",
+  "scope_prompt": "What are you testing for? — tap off what you don't need",
+  "scope_label": "Sections",
+  "doc_desc": "Reference text",
+  "share_pitch": "Offline SAT prep. Every answer carries a worked explanation — the steps and why each wrong option fails. No account, no ads, no internet.",
+  "terms": "This app is an independent educational study aid and does NOT represent a government entity. SAT® is a trademark registered and owned by the College Board, which was not involved in the production of, and does not endorse, this product. Practice questions are original works and score estimates are for study readiness only.",
+  "pass_sub": "that's real progress. Keep the streak alive.",
+  "goal_line": "$goal cards today — keep the streak alive",
+  "manual_prompt": "Reference reading — rules, formulas, and strategy",
+  "manual_hint": "or search the reference text",
+  "explain_title": "The reasoning:",
+  "wrong_says": "The answer:",
+  "flashcards": "Flashcards",
+  "ask": "Ask",
+  "disclaimer": "This app is an independent educational study aid and does NOT represent a government entity. SAT® is a trademark registered and owned by the College Board, which was not involved in the production of, and does not endorse, this product. Practice questions are original works and score estimates are for study readiness only.",
+  "footer_disclaimer": "Independent study aid · Not affiliated with the College Board"
+ },
+ "ui": "tabs",
+ "accent": "2563EB",
+ "focus": {
+  "buckets": [
+   {
+    "id": "craft",
+    "label": "Reading · craft & structure",
+    "sections": [
+     "rw"
+    ],
+    "units": [
+     "SAT § rw · Cross-Text Connections",
+     "SAT § rw · Text Structure and Purpose",
+     "SAT § rw · Words in Context"
+    ]
+   },
+   {
+    "id": "info",
+    "label": "Reading · information & ideas",
+    "sections": [
+     "rw"
+    ],
+    "units": [
+     "SAT § rw · Central Ideas and Details",
+     "SAT § rw · Command of Evidence",
+     "SAT § rw · Inferences"
+    ]
+   },
+   {
+    "id": "sec",
+    "label": "Writing · standard english",
+    "sections": [
+     "rw"
+    ],
+    "units": [
+     "SAT § rw · Boundaries",
+     "SAT § rw · Form, Structure, and Sense"
+    ]
+   },
+   {
+    "id": "eoi",
+    "label": "Writing · expression of ideas",
+    "sections": [
+     "rw"
+    ],
+    "units": [
+     "SAT § rw · Rhetorical Synthesis",
+     "SAT § rw · Transitions"
+    ]
+   },
+   {
+    "id": "algebra",
+    "label": "Math · algebra",
+    "sections": [
+     "math"
+    ],
+    "units": [
+     "SAT § math · Linear Equations",
+     "SAT § math · Linear Functions",
+     "SAT § math · Linear Inequalities",
+     "SAT § math · Systems of Equations"
+    ]
+   },
+   {
+    "id": "advanced",
+    "label": "Math · advanced math",
+    "sections": [
+     "math"
+    ],
+    "units": [
+     "SAT § math · Equivalent Expressions",
+     "SAT § math · Nonlinear Equations",
+     "SAT § math · Nonlinear Functions"
+    ]
+   },
+   {
+    "id": "psda",
+    "label": "Math · problem solving & data",
+    "sections": [
+     "math"
+    ],
+    "units": [
+     "SAT § math · Inference and Margin of Error",
+     "SAT § math · One-Variable Data",
+     "SAT § math · Percents",
+     "SAT § math · Probability",
+     "SAT § math · Ratios and Rates",
+     "SAT § math · Two-Variable Data"
+    ]
+   },
+   {
+    "id": "geo",
+    "label": "Math · geometry & trig",
+    "sections": [
+     "math"
+    ],
+    "units": [
+     "SAT § math · Area and Volume",
+     "SAT § math · Circles",
+     "SAT § math · Lines, Angles, and Triangles",
+     "SAT § math · Right Triangles and Trigonometry"
+    ]
+   }
+  ]
+ },
+ "scaled": {
+  "bands": [
+   [
+    0,
+    200
+   ],
+   [
+    40,
+    390
+   ],
+   [
+    55,
+    500
+   ],
+   [
+    70,
+    580
+   ],
+   [
+    85,
+    665
+   ],
+   [
+    95,
+    740
+   ],
+   [
+    100,
+    800
+   ]
+  ],
+  "note": "Practice estimate — not official adaptive scoring. Real scores come from the College Board's own Bluebook app."
+ }
+}

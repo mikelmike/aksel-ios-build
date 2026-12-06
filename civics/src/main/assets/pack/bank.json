@@ -1,0 +1,2152 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "uscis_2025_128q_and_study_guide",
+ "sections": {
+  "principles": 15,
+  "government": 47,
+  "rights": 10,
+  "colonial": 17,
+  "1800s": 10,
+  "recent": 19,
+  "symbols": 6,
+  "holidays": 4
+ },
+ "items": [
+  {
+   "id": "cv.0001",
+   "unit_id": "USCIS § 1",
+   "kind": "recall",
+   "prompt": "What is the form of government of the United States?",
+   "options": [
+    "A single-party dictatorship",
+    "An absolute monarchy",
+    "Direct rule by state governments without a federal government",
+    "Republic"
+   ],
+   "correct_idx": 3,
+   "answer": "Republic",
+   "quote": "Q1: What is the form of government of the United States?\n- Republic",
+   "chip": "USCIS § 1",
+   "section": "principles"
+  },
+  {
+   "id": "cv.0002",
+   "unit_id": "USCIS § 2",
+   "kind": "recall",
+   "prompt": "What is the supreme law of the land?",
+   "options": [
+    "The Bill of Rights",
+    "U.S. Constitution",
+    "The Declaration of Independence",
+    "The Preamble to the Constitution"
+   ],
+   "correct_idx": 1,
+   "answer": "U.S. Constitution",
+   "quote": "Q2: What is the supreme law of the land?\n- (U.S.) Constitution",
+   "chip": "USCIS § 2",
+   "section": "principles"
+  },
+  {
+   "id": "cv.0003",
+   "unit_id": "USCIS § 3",
+   "kind": "recall",
+   "prompt": "Name one thing the U.S. Constitution does.",
+   "options": [
+    "Appoints every state governor",
+    "Controls all local school districts",
+    "Elects the president every year",
+    "Forms the government"
+   ],
+   "correct_idx": 3,
+   "answer": "Forms the government",
+   "quote": "Q3: Name one thing the U.S. Constitution does.\n- Forms the government",
+   "chip": "USCIS § 3",
+   "section": "principles"
+  },
+  {
+   "id": "cv.0004",
+   "unit_id": "USCIS § 4",
+   "kind": "recall",
+   "prompt": "The U.S. Constitution starts with the words “We the People.” What does “We the People” mean?",
+   "options": [
+    "Control by Congress without voters",
+    "Rule by judges alone",
+    "Power of state governments over the people",
+    "Self-government"
+   ],
+   "correct_idx": 3,
+   "answer": "Self-government",
+   "quote": "Q4: The U.S. Constitution starts with the words “We the People.” What does “We the People” mean?\n- Self-government",
+   "chip": "USCIS § 4",
+   "section": "principles"
+  },
+  {
+   "id": "cv.0005",
+   "unit_id": "USCIS § 5",
+   "kind": "recall",
+   "prompt": "How are changes made to the U.S. Constitution?",
+   "options": [
+    "By presidential veto",
+    "Amendments",
+    "By executive order",
+    "By state court opinion"
+   ],
+   "correct_idx": 1,
+   "answer": "Amendments",
+   "quote": "Q5: How are changes made to the U.S. Constitution?\n- Amendments",
+   "chip": "USCIS § 5",
+   "section": "principles"
+  },
+  {
+   "id": "cv.0006",
+   "unit_id": "USCIS § 6",
+   "kind": "recall",
+   "prompt": "What does the Bill of Rights protect?",
+   "options": [
+    "The powers of federal agencies",
+    "The procedural rules of courts",
+    "The salaries of elected officials",
+    "The basic rights of Americans"
+   ],
+   "correct_idx": 3,
+   "answer": "The basic rights of Americans",
+   "quote": "Q6: What does the Bill of Rights protect?\n- (The basic) rights of Americans",
+   "chip": "USCIS § 6",
+   "section": "principles"
+  },
+  {
+   "id": "cv.0007",
+   "unit_id": "USCIS § 7",
+   "kind": "recall",
+   "prompt": "How many amendments does the U.S. Constitution have?",
+   "options": [
+    "Twenty-eight (28)",
+    "Thirty (30)",
+    "Twenty-six (26)",
+    "Twenty-seven (27)"
+   ],
+   "correct_idx": 3,
+   "answer": "Twenty-seven (27)",
+   "quote": "Q7: How many amendments does the U.S. Constitution have?\n- Twenty-seven (27)",
+   "chip": "USCIS § 7",
+   "section": "principles"
+  },
+  {
+   "id": "cv.0008",
+   "unit_id": "USCIS § 8",
+   "kind": "recall",
+   "prompt": "Why is the Declaration of Independence important?",
+   "options": [
+    "Ended the Revolutionary War",
+    "Established the Bill of Rights",
+    "It says America is free from British control.",
+    "Created a national bank"
+   ],
+   "correct_idx": 2,
+   "answer": "It says America is free from British control.",
+   "quote": "Q8: Why is the Declaration of Independence important?\n- It says America is free from British control.",
+   "chip": "USCIS § 8",
+   "section": "principles"
+  },
+  {
+   "id": "cv.0009",
+   "unit_id": "USCIS § 9",
+   "kind": "recall",
+   "prompt": "What founding document said the American colonies were free from Britain?",
+   "options": [
+    "Declaration of Independence",
+    "The Federalist Papers",
+    "The Articles of Confederation",
+    "The U.S. Constitution"
+   ],
+   "correct_idx": 0,
+   "answer": "Declaration of Independence",
+   "quote": "Q9: What founding document said the American colonies were free from Britain?\n- Declaration of Independence",
+   "chip": "USCIS § 9",
+   "section": "principles"
+  },
+  {
+   "id": "cv.0010",
+   "unit_id": "USCIS § 10",
+   "kind": "recall",
+   "prompt": "Which is one important idea from the Declaration of Independence and the U.S. Constitution?",
+   "options": [
+    "Government control of all speech",
+    "Rule by one monarch",
+    "Equality",
+    "Unlimited government power"
+   ],
+   "correct_idx": 2,
+   "answer": "Equality",
+   "quote": "Q10: Name two important ideas from the Declaration of Independence and the U.S. Constitution.\n- Equality",
+   "chip": "USCIS § 10",
+   "section": "principles"
+  },
+  {
+   "id": "cv.0011",
+   "unit_id": "USCIS § 11",
+   "kind": "recall",
+   "prompt": "The words “Life, Liberty, and the pursuit of Happiness” are in what founding document?",
+   "options": [
+    "The U.S. Constitution",
+    "The Federalist Papers",
+    "Declaration of Independence",
+    "The Articles of Confederation"
+   ],
+   "correct_idx": 2,
+   "answer": "Declaration of Independence",
+   "quote": "Q11: The words “Life, Liberty, and the pursuit of Happiness” are in what founding document?\n- Declaration of Independence",
+   "chip": "USCIS § 11",
+   "section": "principles"
+  },
+  {
+   "id": "cv.0012",
+   "unit_id": "USCIS § 12",
+   "kind": "recall",
+   "prompt": "What is the economic system of the United States?",
+   "options": [
+    "Centrally planned economy",
+    "Command economy",
+    "Socialist economy",
+    "Capitalism"
+   ],
+   "correct_idx": 3,
+   "answer": "Capitalism",
+   "quote": "Q12: What is the economic system of the United States?\n- Capitalism",
+   "chip": "USCIS § 12",
+   "section": "principles"
+  },
+  {
+   "id": "cv.0013",
+   "unit_id": "USCIS § 13",
+   "kind": "recall",
+   "prompt": "What is the rule of law?",
+   "options": [
+    "The president has absolute authority over the courts",
+    "Everyone must follow the law.",
+    "All laws are automatically constitutional",
+    "The government can pass laws without public input"
+   ],
+   "correct_idx": 1,
+   "answer": "Everyone must follow the law.",
+   "quote": "Q13: What is the rule of law?\n- Everyone must follow the law.",
+   "chip": "USCIS § 13",
+   "section": "principles"
+  },
+  {
+   "id": "cv.0014",
+   "unit_id": "USCIS § 14",
+   "kind": "recall",
+   "prompt": "Many documents influenced the U.S. Constitution. Name one.",
+   "options": [
+    "The Pledge of Allegiance",
+    "The Gettysburg Address",
+    "The Emancipation Proclamation",
+    "Declaration of Independence"
+   ],
+   "correct_idx": 3,
+   "answer": "Declaration of Independence",
+   "quote": "Q14: Many documents influenced the U.S. Constitution. Name one.\n- Declaration of Independence",
+   "chip": "USCIS § 14",
+   "section": "principles"
+  },
+  {
+   "id": "cv.0015",
+   "unit_id": "USCIS § 15",
+   "kind": "recall",
+   "prompt": "There are three branches of government. Why?",
+   "options": [
+    "To concentrate power in the president",
+    "So one part does not become too powerful",
+    "To eliminate state governments",
+    "To let one branch control the others"
+   ],
+   "correct_idx": 1,
+   "answer": "So one part does not become too powerful",
+   "quote": "Q15: There are three branches of government. Why?\n- So one part does not become too powerful",
+   "chip": "USCIS § 15",
+   "section": "principles"
+  },
+  {
+   "id": "cv.0016",
+   "unit_id": "USCIS § 16",
+   "kind": "recall",
+   "prompt": "Name the three branches of government.",
+   "options": [
+    "President, governors, and mayors",
+    "Legislative, executive, and judicial",
+    "Legislative, state, and local",
+    "Executive, judicial, and military"
+   ],
+   "correct_idx": 1,
+   "answer": "Legislative, executive, and judicial",
+   "quote": "Q16: Name the three branches of government.\n- Legislative, executive, and judicial",
+   "chip": "USCIS § 16",
+   "section": "government"
+  },
+  {
+   "id": "cv.0017",
+   "unit_id": "USCIS § 17",
+   "kind": "recall",
+   "prompt": "The President of the United States is in charge of which branch of government?",
+   "options": [
+    "Executive branch",
+    "The Secretary of State",
+    "The Vice President",
+    "The Speaker of the House"
+   ],
+   "correct_idx": 0,
+   "answer": "Executive branch",
+   "quote": "Q17: The President of the United States is in charge of which branch of government?\n- Executive branch",
+   "chip": "USCIS § 17",
+   "section": "government"
+  },
+  {
+   "id": "cv.0018",
+   "unit_id": "USCIS § 18",
+   "kind": "recall",
+   "prompt": "What part of the federal government writes laws?",
+   "options": [
+    "The president",
+    "The Supreme Court",
+    "U.S. Congress",
+    "The executive branch"
+   ],
+   "correct_idx": 2,
+   "answer": "U.S. Congress",
+   "quote": "Q18: What part of the federal government writes laws?\n- (U.S.) Congress",
+   "chip": "USCIS § 18",
+   "section": "government"
+  },
+  {
+   "id": "cv.0019",
+   "unit_id": "USCIS § 19",
+   "kind": "recall",
+   "prompt": "What are the two parts of the U.S. Congress?",
+   "options": [
+    "Senate and House of Representatives",
+    "The Federal Bureau of Investigation and the Department of State",
+    "The President and the Vice President",
+    "The Executive Branch and the Judicial Branch"
+   ],
+   "correct_idx": 0,
+   "answer": "Senate and House of Representatives",
+   "quote": "Q19: What are the two parts of the U.S. Congress?\n- Senate and House (of Representatives)",
+   "chip": "USCIS § 19",
+   "section": "government"
+  },
+  {
+   "id": "cv.0020",
+   "unit_id": "USCIS § 20",
+   "kind": "recall",
+   "prompt": "Name one power of the U.S. Congress.",
+   "options": [
+    "Commands the military",
+    "Appoints federal judges",
+    "Reviews laws for constitutionality",
+    "Writes laws"
+   ],
+   "correct_idx": 3,
+   "answer": "Writes laws",
+   "quote": "Q20: Name one power of the U.S. Congress.\n- Writes laws",
+   "chip": "USCIS § 20",
+   "section": "government"
+  },
+  {
+   "id": "cv.0021",
+   "unit_id": "USCIS § 21",
+   "kind": "recall",
+   "prompt": "How many U.S. senators are there?",
+   "options": [
+    "One hundred and fifty (150)",
+    "Two hundred (200)",
+    "One hundred (100)",
+    "Three hundred (300)"
+   ],
+   "correct_idx": 2,
+   "answer": "One hundred (100)",
+   "quote": "Q21: How many U.S. senators are there?\n- One hundred (100)",
+   "chip": "USCIS § 21",
+   "section": "government"
+  },
+  {
+   "id": "cv.0022",
+   "unit_id": "USCIS § 22",
+   "kind": "recall",
+   "prompt": "How long is a term for a U.S. senator?",
+   "options": [
+    "Four (4)",
+    "Six (6) years",
+    "Eight (8)",
+    "Ten (10)"
+   ],
+   "correct_idx": 1,
+   "answer": "Six (6) years",
+   "quote": "Q22: How long is a term for a U.S. senator?\n- Six (6) years",
+   "chip": "USCIS § 22",
+   "section": "government"
+  },
+  {
+   "id": "cv.0023",
+   "unit_id": "USCIS § 23",
+   "kind": "recall",
+   "prompt": "Who is one of your state’s U.S. senators now?",
+   "options": [],
+   "correct_idx": 0,
+   "answer": "Answers will vary. [District of Columbia residents and residents of U.S. territories should answer that D.C. (or the territory where the applicant lives) has no U.S. senators.]",
+   "quote": "Q23: Who is one of your state’s U.S. senators now?\n- Answers will vary. [District of Columbia residents and residents of U.S. territories should answer that D.C. (or the territory where the applicant lives) has no U.S. senators.]",
+   "chip": "USCIS § 23",
+   "section": "government"
+  },
+  {
+   "id": "cv.0024",
+   "unit_id": "USCIS § 24",
+   "kind": "recall",
+   "prompt": "How many voting members are in the House of Representatives?",
+   "options": [
+    "Four hundred thirty-five (435)",
+    "Four hundred forty (440)",
+    "Four hundred fifty (450)",
+    "Four hundred thirty (430)"
+   ],
+   "correct_idx": 0,
+   "answer": "Four hundred thirty-five (435)",
+   "quote": "Q24: How many voting members are in the House of Representatives?\n- Four hundred thirty-five (435)",
+   "chip": "USCIS § 24",
+   "section": "government"
+  },
+  {
+   "id": "cv.0025",
+   "unit_id": "USCIS § 25",
+   "kind": "recall",
+   "prompt": "How long is a term for a member of the House of Representatives?",
+   "options": [
+    "Four (4)",
+    "Eight (8)",
+    "Six (6)",
+    "Two (2) years"
+   ],
+   "correct_idx": 3,
+   "answer": "Two (2) years",
+   "quote": "Q25: How long is a term for a member of the House of Representatives?\n- Two (2) years",
+   "chip": "USCIS § 25",
+   "section": "government"
+  },
+  {
+   "id": "cv.0026",
+   "unit_id": "USCIS § 26",
+   "kind": "recall",
+   "prompt": "Why do U.S. representatives serve shorter terms than U.S. senators?",
+   "options": [
+    "To reduce the number of elections",
+    "To give them more power than senators",
+    "To more closely follow public opinion",
+    "To make them less responsive to voters"
+   ],
+   "correct_idx": 2,
+   "answer": "To more closely follow public opinion",
+   "quote": "Q26: Why do U.S. representatives serve shorter terms than U.S. senators?\n- To more closely follow public opinion",
+   "chip": "USCIS § 26",
+   "section": "government"
+  },
+  {
+   "id": "cv.0027",
+   "unit_id": "USCIS § 27",
+   "kind": "recall",
+   "prompt": "How many senators does each state have?",
+   "options": [
+    "Two (2)",
+    "Each state has one U.S. Senator",
+    "Only states with large populations have U.S. Senators",
+    "Each state has four U.S. Senators"
+   ],
+   "correct_idx": 0,
+   "answer": "Two (2)",
+   "quote": "Q27: How many senators does each state have?\n- Two (2)",
+   "chip": "USCIS § 27",
+   "section": "government"
+  },
+  {
+   "id": "cv.0028",
+   "unit_id": "USCIS § 28",
+   "kind": "recall",
+   "prompt": "Why does each state have two senators?",
+   "options": [
+    "Because large states demanded more senators",
+    "Because of each state's land area",
+    "Because representation is based only on population",
+    "Equal representation for small states"
+   ],
+   "correct_idx": 3,
+   "answer": "Equal representation for small states",
+   "quote": "Q28: Why does each state have two senators?\n- Equal representation (for small states)",
+   "chip": "USCIS § 28",
+   "section": "government"
+  },
+  {
+   "id": "cv.0029",
+   "unit_id": "USCIS § 29",
+   "kind": "recall",
+   "prompt": "Name your U.S. representative.",
+   "options": [],
+   "correct_idx": 0,
+   "answer": "Answers will vary. [Residents of territories with nonvoting Delegates or Resident Commissioners may provide the name of that Delegate or Commissioner. Also acceptable is any statement that the territory has no (voting) representatives in Congress.]",
+   "quote": "Q29: Name your U.S. representative.\n- Answers will vary. [Residents of territories with nonvoting Delegates or Resident Commissioners may provide the name of that Delegate or Commissioner. Also acceptable is any statement that the territory has no (voting) representatives in Congress.]",
+   "chip": "USCIS § 29",
+   "section": "government"
+  },
+  {
+   "id": "cv.0030",
+   "unit_id": "USCIS § 30",
+   "kind": "recall",
+   "prompt": "What is the name of the Speaker of the House of Representatives now?",
+   "options": [],
+   "correct_idx": 0,
+   "answer": "Visit uscis.gov/citizenship/testupdates for the name of the Speaker of the House of Representatives.",
+   "quote": "Q30: What is the name of the Speaker of the House of Representatives now?\n- Visit uscis.gov/citizenship/testupdates for the name of the Speaker of the House of Representatives.",
+   "chip": "USCIS § 30",
+   "section": "government"
+  },
+  {
+   "id": "cv.0031",
+   "unit_id": "USCIS § 31",
+   "kind": "recall",
+   "prompt": "Who does a U.S. senator represent?",
+   "options": [
+    "The state's largest city",
+    "The people of the district",
+    "The capital city",
+    "Citizens of their state"
+   ],
+   "correct_idx": 3,
+   "answer": "Citizens of their state",
+   "quote": "Q31: Who does a U.S. senator represent?\n- Citizens of their state",
+   "chip": "USCIS § 31",
+   "section": "government"
+  },
+  {
+   "id": "cv.0032",
+   "unit_id": "USCIS § 32",
+   "kind": "recall",
+   "prompt": "Who elects U.S. senators?",
+   "options": [
+    "State legislatures",
+    "Citizens from their state",
+    "The Electoral College",
+    "State governors"
+   ],
+   "correct_idx": 1,
+   "answer": "Citizens from their state",
+   "quote": "Q32: Who elects U.S. senators?\n- Citizens from their state",
+   "chip": "USCIS § 32",
+   "section": "government"
+  },
+  {
+   "id": "cv.0033",
+   "unit_id": "USCIS § 33",
+   "kind": "recall",
+   "prompt": "Who does a member of the House of Representatives represent?",
+   "options": [
+    "Only registered members of their political party",
+    "All citizens of the entire state",
+    "The state legislature",
+    "Citizens in their congressional district"
+   ],
+   "correct_idx": 3,
+   "answer": "Citizens in their congressional district",
+   "quote": "Q33: Who does a member of the House of Representatives represent?\n- Citizens in their (congressional) district",
+   "chip": "USCIS § 33",
+   "section": "government"
+  },
+  {
+   "id": "cv.0034",
+   "unit_id": "USCIS § 34",
+   "kind": "recall",
+   "prompt": "Who elects members of the House of Representatives?",
+   "options": [
+    "The Speaker of the House",
+    "State governors",
+    "Citizens from their congressional district",
+    "The Electoral College"
+   ],
+   "correct_idx": 2,
+   "answer": "Citizens from their congressional district",
+   "quote": "Q34: Who elects members of the House of Representatives?\n- Citizens from their (congressional) district",
+   "chip": "USCIS § 34",
+   "section": "government"
+  },
+  {
+   "id": "cv.0035",
+   "unit_id": "USCIS § 35",
+   "kind": "recall",
+   "prompt": "Some states have more representatives than other states. Why?",
+   "options": [
+    "Because they were admitted to the Union earlier",
+    "Because they have more state capitals",
+    "Because of the state’s size in square miles",
+    "Because of the state’s population"
+   ],
+   "correct_idx": 3,
+   "answer": "Because of the state’s population",
+   "quote": "Q35: Some states have more representatives than other states. Why?\n- (Because of) the state’s population",
+   "chip": "USCIS § 35",
+   "section": "government"
+  },
+  {
+   "id": "cv.0036",
+   "unit_id": "USCIS § 36",
+   "kind": "recall",
+   "prompt": "The President of the United States is elected for how many years?",
+   "options": [
+    "Four (4) years",
+    "Two years",
+    "Eight years",
+    "Six years"
+   ],
+   "correct_idx": 0,
+   "answer": "Four (4) years",
+   "quote": "Q36: The President of the United States is elected for how many years?\n- Four (4) years",
+   "chip": "USCIS § 36",
+   "section": "government"
+  },
+  {
+   "id": "cv.0037",
+   "unit_id": "USCIS § 37",
+   "kind": "recall",
+   "prompt": "The President of the United States can serve only two terms. Why?",
+   "options": [
+    "Because of the 22nd Amendment",
+    "Because of the First Amendment",
+    "Because of the Fourteenth Amendment",
+    "Because of the Fifth Amendment"
+   ],
+   "correct_idx": 0,
+   "answer": "Because of the 22nd Amendment",
+   "quote": "Q37: The President of the United States can serve only two terms. Why?\n- (Because of) the 22nd Amendment",
+   "chip": "USCIS § 37",
+   "section": "government"
+  },
+  {
+   "id": "cv.0038",
+   "unit_id": "USCIS § 38",
+   "kind": "recall",
+   "prompt": "What is the name of the President of the United States now?",
+   "options": [],
+   "correct_idx": 0,
+   "answer": "Visit uscis.gov/citizenship/testupdates for the name of the President of the United States.",
+   "quote": "Q38: What is the name of the President of the United States now?\n- Visit uscis.gov/citizenship/testupdates for the name of the President of the United States.",
+   "chip": "USCIS § 38",
+   "section": "government"
+  },
+  {
+   "id": "cv.0039",
+   "unit_id": "USCIS § 39",
+   "kind": "recall",
+   "prompt": "What is the name of the Vice President of the United States now?",
+   "options": [],
+   "correct_idx": 0,
+   "answer": "Visit uscis.gov/citizenship/testupdates for the name of the Vice President of the United States.",
+   "quote": "Q39: What is the name of the Vice President of the United States now?\n- Visit uscis.gov/citizenship/testupdates for the name of the Vice President of the United States.",
+   "chip": "USCIS § 39",
+   "section": "government"
+  },
+  {
+   "id": "cv.0040",
+   "unit_id": "USCIS § 40",
+   "kind": "recall",
+   "prompt": "If the president can no longer serve, who becomes president?",
+   "options": [
+    "The Speaker of the House",
+    "The Chief Justice of the Supreme Court",
+    "The Vice President of the United States",
+    "The Secretary of State"
+   ],
+   "correct_idx": 2,
+   "answer": "The Vice President of the United States",
+   "quote": "Q40: If the president can no longer serve, who becomes president?\n- The Vice President (of the United States)",
+   "chip": "USCIS § 40",
+   "section": "government"
+  },
+  {
+   "id": "cv.0041",
+   "unit_id": "USCIS § 41",
+   "kind": "recall",
+   "prompt": "Name one power of the president.",
+   "options": [
+    "Writes federal laws",
+    "Signs bills into law",
+    "Appoints U.S. senators",
+    "Reviews laws for constitutionality"
+   ],
+   "correct_idx": 1,
+   "answer": "Signs bills into law",
+   "quote": "Q41: Name one power of the president.\n- Signs bills into law",
+   "chip": "USCIS § 41",
+   "section": "government"
+  },
+  {
+   "id": "cv.0042",
+   "unit_id": "USCIS § 42",
+   "kind": "recall",
+   "prompt": "Who is Commander in Chief of the U.S. military?",
+   "options": [
+    "The National Security Advisor",
+    "The President of the United States",
+    "The Congress",
+    "The Secretary of Defense"
+   ],
+   "correct_idx": 1,
+   "answer": "The President of the United States",
+   "quote": "Q42: Who is Commander in Chief of the U.S. military?\n- The President (of the United States)",
+   "chip": "USCIS § 42",
+   "section": "government"
+  },
+  {
+   "id": "cv.0043",
+   "unit_id": "USCIS § 43",
+   "kind": "recall",
+   "prompt": "Who signs bills to become laws?",
+   "options": [
+    "The Senate",
+    "The President of the United States",
+    "Congress",
+    "The Speaker of the House"
+   ],
+   "correct_idx": 1,
+   "answer": "The President of the United States",
+   "quote": "Q43: Who signs bills to become laws?\n- The President (of the United States)",
+   "chip": "USCIS § 43",
+   "section": "government"
+  },
+  {
+   "id": "cv.0044",
+   "unit_id": "USCIS § 44",
+   "kind": "recall",
+   "prompt": "Who vetoes bills?",
+   "options": [
+    "The President of the United States",
+    "The Judiciary",
+    "The Speaker of the House",
+    "The Senate"
+   ],
+   "correct_idx": 0,
+   "answer": "The President of the United States",
+   "quote": "Q44: Who vetoes bills?\n- The President (of the United States)",
+   "chip": "USCIS § 44",
+   "section": "government"
+  },
+  {
+   "id": "cv.0045",
+   "unit_id": "USCIS § 45",
+   "kind": "recall",
+   "prompt": "Who appoints federal judges?",
+   "options": [
+    "The President of the United States",
+    "State governors",
+    "Congress",
+    "The Supreme Court"
+   ],
+   "correct_idx": 0,
+   "answer": "The President of the United States",
+   "quote": "Q45: Who appoints federal judges?\n- The President (of the United States)",
+   "chip": "USCIS § 45",
+   "section": "government"
+  },
+  {
+   "id": "cv.0046",
+   "unit_id": "USCIS § 46",
+   "kind": "recall",
+   "prompt": "The executive branch has many parts. Name one.",
+   "options": [
+    "The Supreme Court",
+    "State legislatures",
+    "Congress",
+    "President of the United States"
+   ],
+   "correct_idx": 3,
+   "answer": "President of the United States",
+   "quote": "Q46: The executive branch has many parts. Name one.\n- President (of the United States)",
+   "chip": "USCIS § 46",
+   "section": "government"
+  },
+  {
+   "id": "cv.0047",
+   "unit_id": "USCIS § 47",
+   "kind": "recall",
+   "prompt": "What does the President’s Cabinet do?",
+   "options": [
+    "Votes on presidential appointments",
+    "Advises the President of the United States",
+    "Controls the legislative branch",
+    "Enforces federal laws"
+   ],
+   "correct_idx": 1,
+   "answer": "Advises the President of the United States",
+   "quote": "Q47: What does the President’s Cabinet do?\n- Advises the President (of the United States)",
+   "chip": "USCIS § 47",
+   "section": "government"
+  },
+  {
+   "id": "cv.0048",
+   "unit_id": "USCIS § 48",
+   "kind": "recall",
+   "prompt": "Which is one Cabinet-level position?",
+   "options": [
+    "Attorney General",
+    "Senate majority leader",
+    "Chief Justice of the Supreme Court",
+    "Speaker of the House"
+   ],
+   "correct_idx": 0,
+   "answer": "Attorney General",
+   "quote": "Q48: What are two Cabinet-level positions?\n- Attorney General",
+   "chip": "USCIS § 48",
+   "section": "government"
+  },
+  {
+   "id": "cv.0049",
+   "unit_id": "USCIS § 49",
+   "kind": "recall",
+   "prompt": "Why is the Electoral College important?",
+   "options": [
+    "It decides who is elected president.",
+    "It appoints federal judges",
+    "It ratifies constitutional amendments",
+    "It counts the national census"
+   ],
+   "correct_idx": 0,
+   "answer": "It decides who is elected president.",
+   "quote": "Q49: Why is the Electoral College important?\n- It decides who is elected president.",
+   "chip": "USCIS § 49",
+   "section": "government"
+  },
+  {
+   "id": "cv.0050",
+   "unit_id": "USCIS § 50",
+   "kind": "recall",
+   "prompt": "What is one part of the judicial branch?",
+   "options": [
+    "The Cabinet",
+    "The Department of State",
+    "The Senate",
+    "Supreme Court"
+   ],
+   "correct_idx": 3,
+   "answer": "Supreme Court",
+   "quote": "Q50: What is one part of the judicial branch?\n- Supreme Court",
+   "chip": "USCIS § 50",
+   "section": "government"
+  },
+  {
+   "id": "cv.0051",
+   "unit_id": "USCIS § 51",
+   "kind": "recall",
+   "prompt": "What does the judicial branch do?",
+   "options": [
+    "Reviews laws",
+    "Conducts foreign diplomacy",
+    "Enacts new laws",
+    "Approves presidential nominations"
+   ],
+   "correct_idx": 0,
+   "answer": "Reviews laws",
+   "quote": "Q51: What does the judicial branch do?\n- Reviews laws",
+   "chip": "USCIS § 51",
+   "section": "government"
+  },
+  {
+   "id": "cv.0052",
+   "unit_id": "USCIS § 52",
+   "kind": "recall",
+   "prompt": "What is the highest court in the United States?",
+   "options": [
+    "The Federal Tax Court",
+    "Supreme Court",
+    "The U.S. District Court",
+    "The Court of Appeals"
+   ],
+   "correct_idx": 1,
+   "answer": "Supreme Court",
+   "quote": "Q52: What is the highest court in the United States?\n- Supreme Court",
+   "chip": "USCIS § 52",
+   "section": "government"
+  },
+  {
+   "id": "cv.0053",
+   "unit_id": "USCIS § 53",
+   "kind": "recall",
+   "prompt": "How many seats are on the Supreme Court?",
+   "options": [
+    "Eleven (11)",
+    "Eight (8)",
+    "Nine (9)",
+    "Ten (10)"
+   ],
+   "correct_idx": 2,
+   "answer": "Nine (9)",
+   "quote": "Q53: How many seats are on the Supreme Court?\n- Nine (9)",
+   "chip": "USCIS § 53",
+   "section": "government"
+  },
+  {
+   "id": "cv.0054",
+   "unit_id": "USCIS § 54",
+   "kind": "recall",
+   "prompt": "How many Supreme Court justices are usually needed to decide a case?",
+   "options": [
+    "Five (5)",
+    "Six (6)",
+    "Nine (9)",
+    "Four (4)"
+   ],
+   "correct_idx": 0,
+   "answer": "Five (5)",
+   "quote": "Q54: How many Supreme Court justices are usually needed to decide a case?\n- Five (5)",
+   "chip": "USCIS § 54",
+   "section": "government"
+  },
+  {
+   "id": "cv.0055",
+   "unit_id": "USCIS § 55",
+   "kind": "recall",
+   "prompt": "How long do Supreme Court justices serve?",
+   "options": [
+    "Twenty (20) years",
+    "Four (4) years",
+    "Ten (10) years",
+    "For life"
+   ],
+   "correct_idx": 3,
+   "answer": "For life",
+   "quote": "Q55: How long do Supreme Court justices serve?\n- (For) life",
+   "chip": "USCIS § 55",
+   "section": "government"
+  },
+  {
+   "id": "cv.0056",
+   "unit_id": "USCIS § 56",
+   "kind": "recall",
+   "prompt": "Supreme Court justices serve for life. Why?",
+   "options": [
+    "To avoid reading the Constitution",
+    "To increase their salaries",
+    "To be independent of politics",
+    "To control Congress"
+   ],
+   "correct_idx": 2,
+   "answer": "To be independent of politics",
+   "quote": "Q56: Supreme Court justices serve for life. Why?\n- To be independent (of politics)",
+   "chip": "USCIS § 56",
+   "section": "government"
+  },
+  {
+   "id": "cv.0057",
+   "unit_id": "USCIS § 57",
+   "kind": "recall",
+   "prompt": "Who is the Chief Justice of the United States now?",
+   "options": [],
+   "correct_idx": 0,
+   "answer": "Visit uscis.gov/citizenship/testupdates for the name of the Chief Justice of the United States.",
+   "quote": "Q57: Who is the Chief Justice of the United States now?\n- Visit uscis.gov/citizenship/testupdates for the name of the Chief Justice of the United States.",
+   "chip": "USCIS § 57",
+   "section": "government"
+  },
+  {
+   "id": "cv.0058",
+   "unit_id": "USCIS § 58",
+   "kind": "recall",
+   "prompt": "Name one power that is only for the federal government.",
+   "options": [
+    "To set municipal parking fines",
+    "To issue ordinary state driver licenses",
+    "To manage local school districts",
+    "Print paper money"
+   ],
+   "correct_idx": 3,
+   "answer": "Print paper money",
+   "quote": "Q58: Name one power that is only for the federal government.\n- Print paper money",
+   "chip": "USCIS § 58",
+   "section": "government"
+  },
+  {
+   "id": "cv.0059",
+   "unit_id": "USCIS § 59",
+   "kind": "recall",
+   "prompt": "Name one power that is only for the states.",
+   "options": [
+    "To declare war",
+    "Provide schooling and education",
+    "To issue executive orders",
+    "To create a national bank"
+   ],
+   "correct_idx": 1,
+   "answer": "Provide schooling and education",
+   "quote": "Q59: Name one power that is only for the states.\n- Provide schooling and education",
+   "chip": "USCIS § 59",
+   "section": "government"
+  },
+  {
+   "id": "cv.0060",
+   "unit_id": "USCIS § 60",
+   "kind": "recall",
+   "prompt": "What is the purpose of the 10th Amendment?",
+   "options": [
+    "It states that the powers not given to the federal government belong to the states or to the people.",
+    "It creates the Electoral College",
+    "It gives the president unlimited emergency powers",
+    "It establishes the federal income tax"
+   ],
+   "correct_idx": 0,
+   "answer": "It states that the powers not given to the federal government belong to the states or to the people.",
+   "quote": "Q60: What is the purpose of the 10th Amendment?\n- (It states that the) powers not given to the federal government belong to the states or to the people.",
+   "chip": "USCIS § 60",
+   "section": "government"
+  },
+  {
+   "id": "cv.0061",
+   "unit_id": "USCIS § 61",
+   "kind": "recall",
+   "prompt": "Who is the governor of your state now?",
+   "options": [],
+   "correct_idx": 0,
+   "answer": "Answers will vary. [District of Columbia residents should answer that D.C. does not have a governor.]",
+   "quote": "Q61: Who is the governor of your state now?\n- Answers will vary. [District of Columbia residents should answer that D.C. does not have a governor.]",
+   "chip": "USCIS § 61",
+   "section": "government"
+  },
+  {
+   "id": "cv.0062",
+   "unit_id": "USCIS § 62",
+   "kind": "recall",
+   "prompt": "What is the capital of your state?",
+   "options": [],
+   "correct_idx": 0,
+   "answer": "Answers will vary. [District of Columbia residents should answer that D.C. is not a state and does not have a capital. Residents of U.S. territories should name the capital of the territory.]",
+   "quote": "Q62: What is the capital of your state?\n- Answers will vary. [District of Columbia residents should answer that D.C. is not a state and does not have a capital. Residents of U.S. territories should name the capital of the territory.]",
+   "chip": "USCIS § 62",
+   "section": "government"
+  },
+  {
+   "id": "cv.0063",
+   "unit_id": "USCIS § 63",
+   "kind": "recall",
+   "prompt": "There are four amendments to the U.S. Constitution about who can vote. Describe one of them.",
+   "options": [
+    "Citizens must pay a poll tax to vote",
+    "Only men of African descent can vote",
+    "Citizens eighteen (18) and older can vote.",
+    "Voting rights are limited to those with a college degree"
+   ],
+   "correct_idx": 2,
+   "answer": "Citizens eighteen (18) and older can vote.",
+   "quote": "Q63: There are four amendments to the U.S. Constitution about who can vote. Describe one of them.\n- Citizens eighteen (18) and older (can vote).",
+   "chip": "USCIS § 63",
+   "section": "rights"
+  },
+  {
+   "id": "cv.0064",
+   "unit_id": "USCIS § 64",
+   "kind": "recall",
+   "prompt": "Who can vote in federal elections, run for federal office, and serve on a jury in the United States?",
+   "options": [
+    "Permanent residents only",
+    "Citizens",
+    "Temporary visitors",
+    "Anyone over sixteen regardless of citizenship"
+   ],
+   "correct_idx": 1,
+   "answer": "Citizens",
+   "quote": "Q64: Who can vote in federal elections, run for federal office, and serve on a jury in the United States?\n- Citizens",
+   "chip": "USCIS § 64",
+   "section": "rights"
+  },
+  {
+   "id": "cv.0065",
+   "unit_id": "USCIS § 65",
+   "kind": "recall",
+   "prompt": "Which is one right of everyone living in the United States?",
+   "options": [
+    "Freedom of expression",
+    "The right to refuse all jury summonses",
+    "The right to vote in every federal election regardless of citizenship",
+    "The right to ignore all federal laws"
+   ],
+   "correct_idx": 0,
+   "answer": "Freedom of expression",
+   "quote": "Q65: What are three rights of everyone living in the United States?\n- Freedom of expression",
+   "chip": "USCIS § 65",
+   "section": "rights"
+  },
+  {
+   "id": "cv.0066",
+   "unit_id": "USCIS § 66",
+   "kind": "recall",
+   "prompt": "What do we show loyalty to when we say the Pledge of Allegiance?",
+   "options": [
+    "Only one political party",
+    "A foreign government",
+    "Only the current President",
+    "The United States"
+   ],
+   "correct_idx": 3,
+   "answer": "The United States",
+   "quote": "Q66: What do we show loyalty to when we say the Pledge of Allegiance?\n- The United States",
+   "chip": "USCIS § 66",
+   "section": "rights"
+  },
+  {
+   "id": "cv.0067",
+   "unit_id": "USCIS § 67",
+   "kind": "recall",
+   "prompt": "Which is one promise that new citizens make in the Oath of Allegiance?",
+   "options": [
+    "Serve in the U.S. military for life",
+    "Abide by international law",
+    "Renounce the right to protest",
+    "Give up loyalty to other countries"
+   ],
+   "correct_idx": 3,
+   "answer": "Give up loyalty to other countries",
+   "quote": "Q67: Name two promises that new citizens make in the Oath of Allegiance.\n- Give up loyalty to other countries",
+   "chip": "USCIS § 67",
+   "section": "rights"
+  },
+  {
+   "id": "cv.0068",
+   "unit_id": "USCIS § 68",
+   "kind": "recall",
+   "prompt": "How can people become United States citizens?",
+   "options": [
+    "By owning property in the United States",
+    "Be born in the United States, under the conditions set by the 14th Amendment",
+    "By passing a state driving test",
+    "By paying a one-time fee only"
+   ],
+   "correct_idx": 1,
+   "answer": "Be born in the United States, under the conditions set by the 14th Amendment",
+   "quote": "Q68: How can people become United States citizens?\n- Be born in the United States, under the conditions set by the 14th Amendment",
+   "chip": "USCIS § 68",
+   "section": "rights"
+  },
+  {
+   "id": "cv.0069",
+   "unit_id": "USCIS § 69",
+   "kind": "recall",
+   "prompt": "Which is one example of civic participation in the United States?",
+   "options": [
+    "Preventing others from registering to vote",
+    "Refusing to recognize all elections",
+    "Vote",
+    "Blocking lawful public meetings"
+   ],
+   "correct_idx": 2,
+   "answer": "Vote",
+   "quote": "Q69: What are two examples of civic participation in the United States?\n- Vote",
+   "chip": "USCIS § 69",
+   "section": "rights"
+  },
+  {
+   "id": "cv.0070",
+   "unit_id": "USCIS § 70",
+   "kind": "recall",
+   "prompt": "What is one way Americans can serve their country?",
+   "options": [
+    "Vote",
+    "Preventing others from registering to vote",
+    "Refusing to recognize all elections",
+    "Blocking lawful public meetings"
+   ],
+   "correct_idx": 0,
+   "answer": "Vote",
+   "quote": "Q70: What is one way Americans can serve their country?\n- Vote",
+   "chip": "USCIS § 70",
+   "section": "rights"
+  },
+  {
+   "id": "cv.0071",
+   "unit_id": "USCIS § 71",
+   "kind": "recall",
+   "prompt": "Why is it important to pay federal taxes?",
+   "options": [
+    "It is only a voluntary tradition",
+    "It replaces the need for elections",
+    "Required by law",
+    "It excuses citizens from jury duty"
+   ],
+   "correct_idx": 2,
+   "answer": "Required by law",
+   "quote": "Q71: Why is it important to pay federal taxes?\n- Required by law",
+   "chip": "USCIS § 71",
+   "section": "rights"
+  },
+  {
+   "id": "cv.0072",
+   "unit_id": "USCIS § 72",
+   "kind": "recall",
+   "prompt": "It is important for all men age 18 through 25 to register for the Selective Service. Name one reason why.",
+   "options": [
+    "To qualify for a driver's license",
+    "To join a political party",
+    "Required by law",
+    "To avoid jury service"
+   ],
+   "correct_idx": 2,
+   "answer": "Required by law",
+   "quote": "Q72: It is important for all men age 18 through 25 to register for the Selective Service. Name one reason why.\n- Required by law",
+   "chip": "USCIS § 72",
+   "section": "rights"
+  },
+  {
+   "id": "cv.0073",
+   "unit_id": "USCIS § 73",
+   "kind": "recall",
+   "prompt": "The colonists came to America for many reasons. Name one.",
+   "options": [
+    "To serve in the modern U.S. Air Force",
+    "Freedom",
+    "To establish the United Nations",
+    "To abolish the U.S. Constitution"
+   ],
+   "correct_idx": 1,
+   "answer": "Freedom",
+   "quote": "Q73: The colonists came to America for many reasons. Name one.\n- Freedom",
+   "chip": "USCIS § 73",
+   "section": "colonial"
+  },
+  {
+   "id": "cv.0074",
+   "unit_id": "USCIS § 74",
+   "kind": "recall",
+   "prompt": "Who lived in America before the Europeans arrived?",
+   "options": [
+    "American Indians",
+    "European tourists in the 1900s",
+    "Residents of the modern European Union",
+    "British colonists from the 1800s"
+   ],
+   "correct_idx": 0,
+   "answer": "American Indians",
+   "quote": "Q74: Who lived in America before the Europeans arrived?\n- American Indians",
+   "chip": "USCIS § 74",
+   "section": "colonial"
+  },
+  {
+   "id": "cv.0075",
+   "unit_id": "USCIS § 75",
+   "kind": "recall",
+   "prompt": "What group of people was taken and sold as slaves?",
+   "options": [
+    "Africans",
+    "European diplomats serving their governments",
+    "European merchants trading in colonial ports",
+    "European tourists visiting for leisure"
+   ],
+   "correct_idx": 0,
+   "answer": "Africans",
+   "quote": "Q75: What group of people was taken and sold as slaves?\n- Africans",
+   "chip": "USCIS § 75",
+   "section": "colonial"
+  },
+  {
+   "id": "cv.0076",
+   "unit_id": "USCIS § 76",
+   "kind": "recall",
+   "prompt": "What war did the Americans fight to win independence from Britain?",
+   "options": [
+    "The French and Indian War",
+    "The Civil War",
+    "American Revolution",
+    "The War of 1812"
+   ],
+   "correct_idx": 2,
+   "answer": "American Revolution",
+   "quote": "Q76: What war did the Americans fight to win independence from Britain?\n- American Revolution",
+   "chip": "USCIS § 76",
+   "section": "colonial"
+  },
+  {
+   "id": "cv.0077",
+   "unit_id": "USCIS § 77",
+   "kind": "recall",
+   "prompt": "Name one reason why the Americans declared independence from Britain.",
+   "options": [
+    "All colonial governments elected their own king",
+    "Britain granted the colonies complete independence in 1750",
+    "High taxes",
+    "The British monarch refused to take any taxes at all"
+   ],
+   "correct_idx": 2,
+   "answer": "High taxes",
+   "quote": "Q77: Name one reason why the Americans declared independence from Britain.\n- High taxes",
+   "chip": "USCIS § 77",
+   "section": "colonial"
+  },
+  {
+   "id": "cv.0078",
+   "unit_id": "USCIS § 78",
+   "kind": "recall",
+   "prompt": "Who wrote the Declaration of Independence?",
+   "options": [
+    "George Washington",
+    "Benjamin Franklin",
+    "John Adams",
+    "Thomas Jefferson"
+   ],
+   "correct_idx": 3,
+   "answer": "Thomas Jefferson",
+   "quote": "Q78: Who wrote the Declaration of Independence?\n- (Thomas) Jefferson",
+   "chip": "USCIS § 78",
+   "section": "colonial"
+  },
+  {
+   "id": "cv.0079",
+   "unit_id": "USCIS § 79",
+   "kind": "recall",
+   "prompt": "When was the Declaration of Independence adopted?",
+   "options": [
+    "July 4, 1776",
+    "January 1, 1776",
+    "July 4, 1777",
+    "July 2, 1775"
+   ],
+   "correct_idx": 0,
+   "answer": "July 4, 1776",
+   "quote": "Q79: When was the Declaration of Independence adopted?\n- July 4, 1776",
+   "chip": "USCIS § 79",
+   "section": "colonial"
+  },
+  {
+   "id": "cv.0080",
+   "unit_id": "USCIS § 80",
+   "kind": "recall",
+   "prompt": "The American Revolution had many important events. Name one.",
+   "options": [
+    "The attack on Pearl Harbor",
+    "The Battle of Gettysburg",
+    "The Normandy invasion",
+    "Battle of Bunker Hill"
+   ],
+   "correct_idx": 3,
+   "answer": "Battle of Bunker Hill",
+   "quote": "Q80: The American Revolution had many important events. Name one.\n- (Battle of) Bunker Hill",
+   "chip": "USCIS § 80",
+   "section": "colonial"
+  },
+  {
+   "id": "cv.0081",
+   "unit_id": "USCIS § 81",
+   "kind": "recall",
+   "prompt": "Which of the following was one of the 13 original U.S. states?",
+   "options": [
+    "Texas",
+    "Oklahoma",
+    "California",
+    "New Hampshire"
+   ],
+   "correct_idx": 3,
+   "answer": "New Hampshire",
+   "quote": "Q81: There were 13 original states. Name five.\n- New Hampshire",
+   "chip": "USCIS § 81",
+   "section": "colonial"
+  },
+  {
+   "id": "cv.0082",
+   "unit_id": "USCIS § 82",
+   "kind": "recall",
+   "prompt": "What founding document was written in 1787?",
+   "options": [
+    "The Articles of Confederation",
+    "U.S. Constitution",
+    "The Declaration of Independence",
+    "The Bill of Rights"
+   ],
+   "correct_idx": 1,
+   "answer": "U.S. Constitution",
+   "quote": "Q82: What founding document was written in 1787?\n- (U.S.) Constitution",
+   "chip": "USCIS § 82",
+   "section": "colonial"
+  },
+  {
+   "id": "cv.0083",
+   "unit_id": "USCIS § 83",
+   "kind": "recall",
+   "prompt": "The Federalist Papers supported the passage of the U.S. Constitution. Name one of the writers.",
+   "options": [
+    "John Adams",
+    "Thomas Jefferson",
+    "Abraham Lincoln",
+    "James Madison"
+   ],
+   "correct_idx": 3,
+   "answer": "James Madison",
+   "quote": "Q83: The Federalist Papers supported the passage of the U.S. Constitution. Name one of the writers.\n- (James) Madison",
+   "chip": "USCIS § 83",
+   "section": "colonial"
+  },
+  {
+   "id": "cv.0084",
+   "unit_id": "USCIS § 84",
+   "kind": "recall",
+   "prompt": "Why were the Federalist Papers important?",
+   "options": [
+    "They created the Bill of Rights",
+    "They helped people understand the U.S. Constitution.",
+    "They ended the Revolutionary War",
+    "They declared independence from Britain"
+   ],
+   "correct_idx": 1,
+   "answer": "They helped people understand the U.S. Constitution.",
+   "quote": "Q84: Why were the Federalist Papers important?\n- They helped people understand the (U.S.) Constitution.",
+   "chip": "USCIS § 84",
+   "section": "colonial"
+  },
+  {
+   "id": "cv.0085",
+   "unit_id": "USCIS § 85",
+   "kind": "recall",
+   "prompt": "Benjamin Franklin is famous for many things. Name one.",
+   "options": [
+    "Founded the first free public libraries",
+    "Inventor of the lightbulb",
+    "President of the United States",
+    "Inventor of the telephone"
+   ],
+   "correct_idx": 0,
+   "answer": "Founded the first free public libraries",
+   "quote": "Q85: Benjamin Franklin is famous for many things. Name one.\n- Founded the first free public libraries",
+   "chip": "USCIS § 85",
+   "section": "colonial"
+  },
+  {
+   "id": "cv.0086",
+   "unit_id": "USCIS § 86",
+   "kind": "recall",
+   "prompt": "George Washington is famous for many things. Name one.",
+   "options": [
+    "“Father of Our Country”",
+    "Wrote the Declaration of Independence",
+    "Invented the telephone",
+    "Signed the Emancipation Proclamation"
+   ],
+   "correct_idx": 0,
+   "answer": "“Father of Our Country”",
+   "quote": "Q86: George Washington is famous for many things. Name one.\n- “Father of Our Country”",
+   "chip": "USCIS § 86",
+   "section": "colonial"
+  },
+  {
+   "id": "cv.0087",
+   "unit_id": "USCIS § 87",
+   "kind": "recall",
+   "prompt": "Thomas Jefferson is famous for many things. Name one.",
+   "options": [
+    "Writer of the Declaration of Independence",
+    "Led U.S. forces in World War II",
+    "Wrote the national anthem",
+    "Was the first President"
+   ],
+   "correct_idx": 0,
+   "answer": "Writer of the Declaration of Independence",
+   "quote": "Q87: Thomas Jefferson is famous for many things. Name one.\n- Writer of the Declaration of Independence",
+   "chip": "USCIS § 87",
+   "section": "colonial"
+  },
+  {
+   "id": "cv.0088",
+   "unit_id": "USCIS § 88",
+   "kind": "recall",
+   "prompt": "James Madison is famous for many things. Name one.",
+   "options": [
+    "Purchased the Louisiana Territory",
+    "Was the first Chief Justice",
+    "Wrote the national anthem",
+    "“Father of the Constitution”"
+   ],
+   "correct_idx": 3,
+   "answer": "“Father of the Constitution”",
+   "quote": "Q88: James Madison is famous for many things. Name one.\n- “Father of the Constitution”",
+   "chip": "USCIS § 88",
+   "section": "colonial"
+  },
+  {
+   "id": "cv.0089",
+   "unit_id": "USCIS § 89",
+   "kind": "recall",
+   "prompt": "Alexander Hamilton is famous for many things. Name one.",
+   "options": [
+    "First Secretary of the Treasury",
+    "Invented the light bulb",
+    "Wrote the Declaration of Independence",
+    "Was the first President"
+   ],
+   "correct_idx": 0,
+   "answer": "First Secretary of the Treasury",
+   "quote": "Q89: Alexander Hamilton is famous for many things. Name one.\n- First Secretary of the Treasury",
+   "chip": "USCIS § 89",
+   "section": "colonial"
+  },
+  {
+   "id": "cv.0090",
+   "unit_id": "USCIS § 90",
+   "kind": "recall",
+   "prompt": "What territory did the United States buy from France in 1803?",
+   "options": [
+    "The Texas Territory",
+    "The Florida Territory",
+    "The Northwest Territory",
+    "Louisiana Territory"
+   ],
+   "correct_idx": 3,
+   "answer": "Louisiana Territory",
+   "quote": "Q90: What territory did the United States buy from France in 1803?\n- Louisiana Territory",
+   "chip": "USCIS § 90",
+   "section": "1800s"
+  },
+  {
+   "id": "cv.0091",
+   "unit_id": "USCIS § 91",
+   "kind": "recall",
+   "prompt": "Name one war fought by the United States in the 1800s.",
+   "options": [
+    "World War I",
+    "Korean War",
+    "War of 1812",
+    "The American Revolution (1775–1783)"
+   ],
+   "correct_idx": 2,
+   "answer": "War of 1812",
+   "quote": "Q91: Name one war fought by the United States in the 1800s.\n- War of 1812",
+   "chip": "USCIS § 91",
+   "section": "1800s"
+  },
+  {
+   "id": "cv.0092",
+   "unit_id": "USCIS § 92",
+   "kind": "recall",
+   "prompt": "Name the U.S. war between the North and the South.",
+   "options": [
+    "The Mexican-American War",
+    "World War I",
+    "The Civil War",
+    "The War of 1812"
+   ],
+   "correct_idx": 2,
+   "answer": "The Civil War",
+   "quote": "Q92: Name the U.S. war between the North and the South.\n- The Civil War",
+   "chip": "USCIS § 92",
+   "section": "1800s"
+  },
+  {
+   "id": "cv.0093",
+   "unit_id": "USCIS § 93",
+   "kind": "recall",
+   "prompt": "The Civil War had many important events. Name one.",
+   "options": [
+    "The attack on Pearl Harbor",
+    "The Boston Tea Party",
+    "The D-Day invasion",
+    "Battle of Fort Sumter"
+   ],
+   "correct_idx": 3,
+   "answer": "Battle of Fort Sumter",
+   "quote": "Q93: The Civil War had many important events. Name one.\n- (Battle of) Fort Sumter",
+   "chip": "USCIS § 93",
+   "section": "1800s"
+  },
+  {
+   "id": "cv.0094",
+   "unit_id": "USCIS § 94",
+   "kind": "recall",
+   "prompt": "Abraham Lincoln is famous for many things. Name one.",
+   "options": [
+    "Served as commander in World War I",
+    "Signed the Constitution in 1787",
+    "Signed the Louisiana Purchase agreement",
+    "Freed the slaves Emancipation Proclamation"
+   ],
+   "correct_idx": 3,
+   "answer": "Freed the slaves Emancipation Proclamation",
+   "quote": "Q94: Abraham Lincoln is famous for many things. Name one.\n- Freed the slaves (Emancipation Proclamation)",
+   "chip": "USCIS § 94",
+   "section": "1800s"
+  },
+  {
+   "id": "cv.0095",
+   "unit_id": "USCIS § 95",
+   "kind": "recall",
+   "prompt": "What did the Emancipation Proclamation do?",
+   "options": [
+    "Freed the slaves",
+    "Created the Freedmen's Bureau",
+    "Ended the Civil War",
+    "Freed slaves in the border states"
+   ],
+   "correct_idx": 0,
+   "answer": "Freed the slaves",
+   "quote": "Q95: What did the Emancipation Proclamation do?\n- Freed the slaves",
+   "chip": "USCIS § 95",
+   "section": "1800s"
+  },
+  {
+   "id": "cv.0096",
+   "unit_id": "USCIS § 96",
+   "kind": "recall",
+   "prompt": "What U.S. war ended slavery?",
+   "options": [
+    "The Mexican-American War",
+    "The Civil War",
+    "World War I",
+    "The War of 1812"
+   ],
+   "correct_idx": 1,
+   "answer": "The Civil War",
+   "quote": "Q96: What U.S. war ended slavery?\n- The Civil War",
+   "chip": "USCIS § 96",
+   "section": "1800s"
+  },
+  {
+   "id": "cv.0097",
+   "unit_id": "USCIS § 97",
+   "kind": "recall",
+   "prompt": "What amendment says all persons born or naturalized in the United States, and subject to the jurisdiction thereof, are U.S. citizens?",
+   "options": [
+    "10th Amendment",
+    "14th Amendment",
+    "5th Amendment",
+    "1st Amendment"
+   ],
+   "correct_idx": 1,
+   "answer": "14th Amendment",
+   "quote": "Q97: What amendment says all persons born or naturalized in the United States, and subject to the jurisdiction thereof, are U.S. citizens?\n- 14th Amendment",
+   "chip": "USCIS § 97",
+   "section": "1800s"
+  },
+  {
+   "id": "cv.0098",
+   "unit_id": "USCIS § 98",
+   "kind": "recall",
+   "prompt": "When did all men get the right to vote?",
+   "options": [
+    "After the Civil War",
+    "In 1776",
+    "In 1803",
+    "In 1920"
+   ],
+   "correct_idx": 0,
+   "answer": "After the Civil War",
+   "quote": "Q98: When did all men get the right to vote?\n- After the Civil War",
+   "chip": "USCIS § 98",
+   "section": "1800s"
+  },
+  {
+   "id": "cv.0099",
+   "unit_id": "USCIS § 99",
+   "kind": "recall",
+   "prompt": "Name one leader of the women’s rights movement in the 1800s.",
+   "options": [
+    "Eleanor Roosevelt",
+    "Amelia Earhart",
+    "Rosa Parks",
+    "Susan B. Anthony"
+   ],
+   "correct_idx": 3,
+   "answer": "Susan B. Anthony",
+   "quote": "Q99: Name one leader of the women’s rights movement in the 1800s.\n- Susan B. Anthony",
+   "chip": "USCIS § 99",
+   "section": "1800s"
+  },
+  {
+   "id": "cv.0100",
+   "unit_id": "USCIS § 100",
+   "kind": "recall",
+   "prompt": "Name one war fought by the United States in the 1900s.",
+   "options": [
+    "World War I",
+    "The War of 1812",
+    "The Cuban Missile Crisis",
+    "The American Revolution"
+   ],
+   "correct_idx": 0,
+   "answer": "World War I",
+   "quote": "Q100: Name one war fought by the United States in the 1900s.\n- World War I",
+   "chip": "USCIS § 100",
+   "section": "recent"
+  },
+  {
+   "id": "cv.0101",
+   "unit_id": "USCIS § 101",
+   "kind": "recall",
+   "prompt": "Why did the United States enter World War I?",
+   "options": [
+    "Because of the attack on Pearl Harbor",
+    "Because Soviet missiles were placed in Cuba",
+    "Because Germany attacked U.S. civilian ships",
+    "Because Iraq invaded Kuwait"
+   ],
+   "correct_idx": 2,
+   "answer": "Because Germany attacked U.S. civilian ships",
+   "quote": "Q101: Why did the United States enter World War I?\n- Because Germany attacked U.S. (civilian) ships",
+   "chip": "USCIS § 101",
+   "section": "recent"
+  },
+  {
+   "id": "cv.0102",
+   "unit_id": "USCIS § 102",
+   "kind": "recall",
+   "prompt": "When did all women get the right to vote?",
+   "options": [
+    "1865",
+    "1920",
+    "1898",
+    "1965"
+   ],
+   "correct_idx": 1,
+   "answer": "1920",
+   "quote": "Q102: When did all women get the right to vote?\n- 1920",
+   "chip": "USCIS § 102",
+   "section": "recent"
+  },
+  {
+   "id": "cv.0103",
+   "unit_id": "USCIS § 103",
+   "kind": "recall",
+   "prompt": "What was the Great Depression?",
+   "options": [
+    "A drought-only agricultural disaster",
+    "A short stock-market correction",
+    "Longest economic recession in modern history",
+    "A postwar economic boom"
+   ],
+   "correct_idx": 2,
+   "answer": "Longest economic recession in modern history",
+   "quote": "Q103: What was the Great Depression?\n- Longest economic recession in modern history",
+   "chip": "USCIS § 103",
+   "section": "recent"
+  },
+  {
+   "id": "cv.0104",
+   "unit_id": "USCIS § 104",
+   "kind": "recall",
+   "prompt": "When did the Great Depression start?",
+   "options": [
+    "1945",
+    "The Great Crash (1929)",
+    "1939",
+    "1919"
+   ],
+   "correct_idx": 1,
+   "answer": "The Great Crash (1929)",
+   "quote": "Q104: When did the Great Depression start?\n- The Great Crash (1929)",
+   "chip": "USCIS § 104",
+   "section": "recent"
+  },
+  {
+   "id": "cv.0105",
+   "unit_id": "USCIS § 105",
+   "kind": "recall",
+   "prompt": "Who was president during the Great Depression and World War II?",
+   "options": [
+    "Richard Nixon",
+    "Ronald Reagan",
+    "Barack Obama",
+    "Franklin Roosevelt"
+   ],
+   "correct_idx": 3,
+   "answer": "Franklin Roosevelt",
+   "quote": "Q105: Who was president during the Great Depression and World War II?\n- (Franklin) Roosevelt",
+   "chip": "USCIS § 105",
+   "section": "recent"
+  },
+  {
+   "id": "cv.0106",
+   "unit_id": "USCIS § 106",
+   "kind": "recall",
+   "prompt": "Why did the United States enter World War II?",
+   "options": [
+    "Germany invaded France",
+    "Soviet missiles were placed in Cuba",
+    "Bombing of Pearl Harbor",
+    "Iraq invaded Kuwait"
+   ],
+   "correct_idx": 2,
+   "answer": "Bombing of Pearl Harbor",
+   "quote": "Q106: Why did the United States enter World War II?\n- (Bombing of) Pearl Harbor",
+   "chip": "USCIS § 106",
+   "section": "recent"
+  },
+  {
+   "id": "cv.0107",
+   "unit_id": "USCIS § 107",
+   "kind": "recall",
+   "prompt": "Dwight Eisenhower is famous for many things. Name one.",
+   "options": [
+    "General during World War II",
+    "Commanded the Union army in the Civil War",
+    "Wrote the Declaration of Independence",
+    "Invented the assembly line"
+   ],
+   "correct_idx": 0,
+   "answer": "General during World War II",
+   "quote": "Q107: Dwight Eisenhower is famous for many things. Name one.\n- General during World War II",
+   "chip": "USCIS § 107",
+   "section": "recent"
+  },
+  {
+   "id": "cv.0108",
+   "unit_id": "USCIS § 108",
+   "kind": "recall",
+   "prompt": "Who was the United States’ main rival during the Cold War?",
+   "options": [
+    "Spain",
+    "Soviet Union",
+    "Imperial Japan",
+    "Nazi Germany"
+   ],
+   "correct_idx": 1,
+   "answer": "Soviet Union",
+   "quote": "Q108: Who was the United States’ main rival during the Cold War?\n- Soviet Union",
+   "chip": "USCIS § 108",
+   "section": "recent"
+  },
+  {
+   "id": "cv.0109",
+   "unit_id": "USCIS § 109",
+   "kind": "recall",
+   "prompt": "During the Cold War, what was one main concern of the United States?",
+   "options": [
+    "Fascism",
+    "Communism",
+    "Monarchy",
+    "Feudalism"
+   ],
+   "correct_idx": 1,
+   "answer": "Communism",
+   "quote": "Q109: During the Cold War, what was one main concern of the United States?\n- Communism",
+   "chip": "USCIS § 109",
+   "section": "recent"
+  },
+  {
+   "id": "cv.0110",
+   "unit_id": "USCIS § 110",
+   "kind": "recall",
+   "prompt": "Why did the United States enter the Korean War?",
+   "options": [
+    "To end slavery in the South",
+    "To respond to the Pearl Harbor attack",
+    "To stop the spread of communism",
+    "To force the Iraqi military from Kuwait"
+   ],
+   "correct_idx": 2,
+   "answer": "To stop the spread of communism",
+   "quote": "Q110: Why did the United States enter the Korean War?\n- To stop the spread of communism",
+   "chip": "USCIS § 110",
+   "section": "recent"
+  },
+  {
+   "id": "cv.0111",
+   "unit_id": "USCIS § 111",
+   "kind": "recall",
+   "prompt": "Why did the United States enter the Vietnam War?",
+   "options": [
+    "To stop the spread of communism",
+    "To force the Iraqi military from Kuwait",
+    "To respond to the Pearl Harbor attack",
+    "To end slavery in the South"
+   ],
+   "correct_idx": 0,
+   "answer": "To stop the spread of communism",
+   "quote": "Q111: Why did the United States enter the Vietnam War?\n- To stop the spread of communism",
+   "chip": "USCIS § 111",
+   "section": "recent"
+  },
+  {
+   "id": "cv.0112",
+   "unit_id": "USCIS § 112",
+   "kind": "recall",
+   "prompt": "What did the civil rights movement do?",
+   "options": [
+    "Created the two-party system",
+    "Expanded slavery into new states",
+    "Established a national religion",
+    "Fought to end racial discrimination"
+   ],
+   "correct_idx": 3,
+   "answer": "Fought to end racial discrimination",
+   "quote": "Q112: What did the civil rights movement do?\n- Fought to end racial discrimination",
+   "chip": "USCIS § 112",
+   "section": "recent"
+  },
+  {
+   "id": "cv.0113",
+   "unit_id": "USCIS § 113",
+   "kind": "recall",
+   "prompt": "Martin Luther King, Jr. is famous for many things. Name one.",
+   "options": [
+    "Fought for civil rights",
+    "Founded the United Nations",
+    "Founded the National Rifle Association",
+    "Led the Space Race"
+   ],
+   "correct_idx": 0,
+   "answer": "Fought for civil rights",
+   "quote": "Q113: Martin Luther King, Jr. is famous for many things. Name one.\n- Fought for civil rights",
+   "chip": "USCIS § 113",
+   "section": "recent"
+  },
+  {
+   "id": "cv.0114",
+   "unit_id": "USCIS § 114",
+   "kind": "recall",
+   "prompt": "Why did the United States enter the Persian Gulf War?",
+   "options": [
+    "To respond to the Pearl Harbor attack",
+    "To force the Iraqi military from Kuwait",
+    "To end the Civil War",
+    "To stop the spread of communism in Vietnam"
+   ],
+   "correct_idx": 1,
+   "answer": "To force the Iraqi military from Kuwait",
+   "quote": "Q114: Why did the United States enter the Persian Gulf War?\n- To force the Iraqi military from Kuwait",
+   "chip": "USCIS § 114",
+   "section": "recent"
+  },
+  {
+   "id": "cv.0115",
+   "unit_id": "USCIS § 115",
+   "kind": "recall",
+   "prompt": "What major event happened on September 11, 2001 in the United States?",
+   "options": [
+    "Terrorists attacked the United States",
+    "A hurricane hit the East Coast",
+    "A major stock market crash occurred",
+    "The United States declared war on Canada"
+   ],
+   "correct_idx": 0,
+   "answer": "Terrorists attacked the United States",
+   "quote": "Q115: What major event happened on September 11, 2001 in the United States?\n- Terrorists attacked the United States",
+   "chip": "USCIS § 115",
+   "section": "recent"
+  },
+  {
+   "id": "cv.0116",
+   "unit_id": "USCIS § 116",
+   "kind": "recall",
+   "prompt": "Name one U.S. military conflict after the September 11, 2001 attacks.",
+   "options": [
+    "The War of 1812",
+    "Global War on Terror",
+    "The Civil War",
+    "The Spanish-American War"
+   ],
+   "correct_idx": 1,
+   "answer": "Global War on Terror",
+   "quote": "Q116: Name one U.S. military conflict after the September 11, 2001 attacks.\n- (Global) War on Terror",
+   "chip": "USCIS § 116",
+   "section": "recent"
+  },
+  {
+   "id": "cv.0117",
+   "unit_id": "USCIS § 117",
+   "kind": "recall",
+   "prompt": "Name one American Indian tribe in the United States.",
+   "options": [
+    "Apache",
+    "Maori",
+    "Celt",
+    "Inca"
+   ],
+   "correct_idx": 0,
+   "answer": "Apache",
+   "quote": "Q117: Name one American Indian tribe in the United States.\n- Apache",
+   "chip": "USCIS § 117",
+   "section": "recent"
+  },
+  {
+   "id": "cv.0118",
+   "unit_id": "USCIS § 118",
+   "kind": "recall",
+   "prompt": "Name one example of an American innovation.",
+   "options": [
+    "Paper",
+    "The wheel",
+    "Gunpowder",
+    "Light bulb"
+   ],
+   "correct_idx": 3,
+   "answer": "Light bulb",
+   "quote": "Q118: Name one example of an American innovation.\n- Light bulb",
+   "chip": "USCIS § 118",
+   "section": "recent"
+  },
+  {
+   "id": "cv.0119",
+   "unit_id": "USCIS § 119",
+   "kind": "recall",
+   "prompt": "What is the capital of the United States?",
+   "options": [
+    "Chicago, Illinois",
+    "Los Angeles, California",
+    "Washington, D.C.",
+    "Philadelphia, Pennsylvania"
+   ],
+   "correct_idx": 2,
+   "answer": "Washington, D.C.",
+   "quote": "Q119: What is the capital of the United States?\n- Washington, D.C.",
+   "chip": "USCIS § 119",
+   "section": "symbols"
+  },
+  {
+   "id": "cv.0120",
+   "unit_id": "USCIS § 120",
+   "kind": "recall",
+   "prompt": "Where is the Statue of Liberty?",
+   "options": [
+    "Boston, Massachusetts",
+    "Lake Michigan",
+    "New York Harbor",
+    "Washington, D.C."
+   ],
+   "correct_idx": 2,
+   "answer": "New York Harbor",
+   "quote": "Q120: Where is the Statue of Liberty?\n- New York (Harbor)",
+   "chip": "USCIS § 120",
+   "section": "symbols"
+  },
+  {
+   "id": "cv.0121",
+   "unit_id": "USCIS § 121",
+   "kind": "recall",
+   "prompt": "Why does the flag have 13 stripes?",
+   "options": [
+    "Because the stripes represent the founding of the United States",
+    "Because the stripes were added to honor the 13th Amendment",
+    "Because there were 13 battles during the Revolutionary War",
+    "Because there were 13 original colonies"
+   ],
+   "correct_idx": 3,
+   "answer": "Because there were 13 original colonies",
+   "quote": "Q121: Why does the flag have 13 stripes?\n- (Because there were) 13 original colonies",
+   "chip": "USCIS § 121",
+   "section": "symbols"
+  },
+  {
+   "id": "cv.0122",
+   "unit_id": "USCIS § 122",
+   "kind": "recall",
+   "prompt": "Why does the flag have 50 stars?",
+   "options": [
+    "Because there is one star for each continent",
+    "Because there is one star for each state",
+    "Because the stars represent the original 13 colonies",
+    "Because there are 50 states and each star represents a major city"
+   ],
+   "correct_idx": 1,
+   "answer": "Because there is one star for each state",
+   "quote": "Q122: Why does the flag have 50 stars?\n- (Because there is) one star for each state",
+   "chip": "USCIS § 122",
+   "section": "symbols"
+  },
+  {
+   "id": "cv.0123",
+   "unit_id": "USCIS § 123",
+   "kind": "recall",
+   "prompt": "What is the name of the national anthem?",
+   "options": [
+    "The American Anthem",
+    "Hail to the Chief",
+    "America the Beautiful",
+    "The Star-Spangled Banner"
+   ],
+   "correct_idx": 3,
+   "answer": "The Star-Spangled Banner",
+   "quote": "Q123: What is the name of the national anthem?\n- The Star-Spangled Banner",
+   "chip": "USCIS § 123",
+   "section": "symbols"
+  },
+  {
+   "id": "cv.0124",
+   "unit_id": "USCIS § 124",
+   "kind": "recall",
+   "prompt": "The Nation’s first motto was “E Pluribus Unum.” What does that mean?",
+   "options": [
+    "Out of many, one",
+    "Out of one, many",
+    "Many laws for one state",
+    "One ruler for many people"
+   ],
+   "correct_idx": 0,
+   "answer": "Out of many, one",
+   "quote": "Q124: The Nation’s first motto was “E Pluribus Unum.” What does that mean?\n- Out of many, one",
+   "chip": "USCIS § 124",
+   "section": "symbols"
+  },
+  {
+   "id": "cv.0125",
+   "unit_id": "USCIS § 125",
+   "kind": "recall",
+   "prompt": "What is Independence Day?",
+   "options": [
+    "A holiday marking the end of the Civil War",
+    "A holiday to celebrate U.S. independence from Britain",
+    "A holiday to honor military service",
+    "A holiday celebrating the first moon landing"
+   ],
+   "correct_idx": 1,
+   "answer": "A holiday to celebrate U.S. independence from Britain",
+   "quote": "Q125: What is Independence Day?\n- A holiday to celebrate U.S. independence (from Britain)",
+   "chip": "USCIS § 125",
+   "section": "holidays"
+  },
+  {
+   "id": "cv.0126",
+   "unit_id": "USCIS § 126",
+   "kind": "recall",
+   "prompt": "Which is a national U.S. holiday?",
+   "options": [
+    "Easter Sunday",
+    "National Day of Service",
+    "New Year’s Day",
+    "Earth Day"
+   ],
+   "correct_idx": 2,
+   "answer": "New Year’s Day",
+   "quote": "Q126: Name three national U.S. holidays.\n- New Year’s Day",
+   "chip": "USCIS § 126",
+   "section": "holidays"
+  },
+  {
+   "id": "cv.0127",
+   "unit_id": "USCIS § 127",
+   "kind": "recall",
+   "prompt": "What is Memorial Day?",
+   "options": [
+    "A holiday to celebrate U.S. independence",
+    "A holiday marking the first moon landing",
+    "A holiday to honor soldiers who died in military service",
+    "A holiday to honor all workers"
+   ],
+   "correct_idx": 2,
+   "answer": "A holiday to honor soldiers who died in military service",
+   "quote": "Q127: What is Memorial Day?\n- A holiday to honor soldiers who died in military service",
+   "chip": "USCIS § 127",
+   "section": "holidays"
+  },
+  {
+   "id": "cv.0128",
+   "unit_id": "USCIS § 128",
+   "kind": "recall",
+   "prompt": "What is Veterans Day?",
+   "options": [
+    "A holiday to celebrate U.S. independence",
+    "A holiday marking the end of the Civil War",
+    "A holiday to honor all workers",
+    "A holiday to honor people in the U.S. military"
+   ],
+   "correct_idx": 3,
+   "answer": "A holiday to honor people in the U.S. military",
+   "quote": "Q128: What is Veterans Day?\n- A holiday to honor people in the (U.S.) military",
+   "chip": "USCIS § 128",
+   "section": "holidays"
+  }
+ ]
+}

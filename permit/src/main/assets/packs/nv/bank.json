@@ -1,0 +1,1052 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "nv_driver_handbook",
+ "sections": {
+  "conditions": 9,
+  "freeway": 2,
+  "laws": 15,
+  "rules": 11,
+  "vehicle": 11,
+  "license": 9,
+  "signs": 4
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "NV § 6.0",
+   "kind": "recall",
+   "prompt": "How long is a first-time Nevada driver license valid for if the applicant is under age 65 and does not present limited-term immigration documents?",
+   "options": [
+    "Six years, expiring on the applicant's birthday.",
+    "Four years, expiring on the applicant's birthday.",
+    "Eight years, expiring on the applicant's birthday.",
+    "Ten years, expiring on the applicant's birthday."
+   ],
+   "correct_idx": 2,
+   "answer": "Eight years, expiring on the applicant's birthday.",
+   "quote": "A first-time Nevada driver license issued to persons under age 65 will be valid for eight years and\nexpires on your birthday unless limited-term immigration documents are presented as evidence of\nyour name and date of birth.",
+   "chip": "NV § 6.0 DRIVER'S LICENSE",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "NV § 7.0",
+   "kind": "recall",
+   "prompt": "When planning a trip on a freeway, what should a driver do before starting the journey?",
+   "options": [
+    "Speed to save time and avoid traffic delays.",
+    "Ignore the gas gauge and assume there will be gas stations along the way.",
+    "Check the map to know the entrances and exits and check the gas gauge.",
+    "Focus only on the destination and not on the route or road conditions."
+   ],
+   "correct_idx": 2,
+   "answer": "Check the map to know the entrances and exits and check the gas gauge.",
+   "quote": "Before drivers start, they should plan their route. If you're unsure of how to get where you're going,\nreference a map before driving. Know the entrances and exits and check the gas gauge!\nEntering a Freeway",
+   "chip": "NV § 7.0 Vehicle Control",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "NV § 7.0",
+   "kind": "recall",
+   "prompt": "When merging onto a freeway from an on-ramp, what should a driver do to safely join traffic?",
+   "options": [
+    "Merge immediately without signaling or adjusting speed to avoid delaying other drivers.",
+    "Look for an opening in traffic, use a turn signal, and accelerate to near the speed of freeway traffic.",
+    "Stop completely before merging to ensure there is no oncoming traffic.",
+    "Drive slowly in the merge lane until reaching the end of the ramp before entering the freeway."
+   ],
+   "correct_idx": 1,
+   "answer": "Look for an opening in traffic, use a turn signal, and accelerate to near the speed of freeway traffic.",
+   "quote": "Use your turn signal and accelerate to - or near - the\nspeed of freeway traffic. Do not stop before merging unless\nnecessary; a stop can mean a slow and dangerous start into\nfast-moving traffic and can affect traffic behind the driver.",
+   "chip": "NV § 7.0 Vehicle Control",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "NV § 5.0",
+   "kind": "recall",
+   "prompt": "Where can a driver find the exact wording of Nevada's traffic laws?",
+   "options": [
+    "On the Nevada Department of Motor Vehicles website under the 'Contact Us' section.",
+    "In the appendix of the driver's permit exam study guide.",
+    "In the Nevada Revised Statutes (NRS), which are available in public libraries and online.",
+    "In the back of the official driver handbook provided by the DMV."
+   ],
+   "correct_idx": 2,
+   "answer": "In the Nevada Revised Statutes (NRS), which are available in public libraries and online.",
+   "quote": "For specific laws, please refer to the Nevada Revised Statutes (NRS). NRS copies are available in the\npublic libraries and online at leg.state.nv.us/law1.html.\nIf you have any comments or suggestions regarding this publication, please contact us at (775) 684-4368\nor dmv.nv.gov/contact.htm.",
+   "chip": "NV § 5.0 DMV 700 March 2024",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "NV § 3.0",
+   "kind": "recall",
+   "prompt": "What must a driver do during a road test if they are asked to stop on a grade?",
+   "options": [
+    "Park the vehicle and wait for further instructions.",
+    "Ignore the request and continue driving forward.",
+    "Signal other drivers and proceed slowly up the grade.",
+    "Demonstrate stopping on a grade as requested by the examiner."
+   ],
+   "correct_idx": 3,
+   "answer": "Demonstrate stopping on a grade as requested by the examiner.",
+   "quote": "You may\nbe requested to demonstrate stopping on a grade. You will not be asked to violate any traffic laws, and\nyou will be penalized if you do.",
+   "chip": "NV § 3.0 Backing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "NV § 3.0",
+   "kind": "recall",
+   "prompt": "During a driving test in Nevada, what is the rule regarding the use of certain safety features in the vehicle?",
+   "options": [
+    "You may use safety features only if the examiner approves them beforehand.",
+    "You can use all safety features, including parking assist and cruise control, during the test.",
+    "You are not allowed to use certain safety features such as parking assist or cruise control.",
+    "You are required to use all available safety features during the test."
+   ],
+   "correct_idx": 2,
+   "answer": "You are not allowed to use certain safety features such as parking assist or cruise control.",
+   "quote": "-- When taking your driving test, you will not be allowed to use certain safety features\nsuch as parking assist, cruise control, etc.",
+   "chip": "NV § 3.0 Backing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "NV § 8.0",
+   "kind": "recall",
+   "prompt": "When is it safe for an older child to ride in the front seat of a vehicle?",
+   "options": [
+    "When the child is sitting close to the dashboard for better visibility.",
+    "When the child is wearing only a lap belt.",
+    "When the vehicle seat is moved back as far as possible.",
+    "When the airbag is disabled and the child is under 1 year old."
+   ],
+   "correct_idx": 2,
+   "answer": "When the vehicle seat is moved back as far as possible.",
+   "quote": "Older children\nmay ride in the front if necessary, but the vehicle seat should be moved\nback as far as possible. To protect the head from contact with a rapidly\ninflating airbag, use a child restraint with a complete harness system\nor a properly fitted vehicle shoulder/lap belt.",
+   "chip": "NV § 8.0 Traveling with Babies and Children",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "NV § 8.0",
+   "kind": "recall",
+   "prompt": "When traveling with a child under 2 years old in a rear-facing child safety seat, where must the child be placed in the vehicle?",
+   "options": [
+    "In the back seat with the seat belt only.",
+    "In the front passenger seat with the airbag on.",
+    "In a booster seat in the front seat.",
+    "In the back seat of the vehicle."
+   ],
+   "correct_idx": 3,
+   "answer": "In the back seat of the vehicle.",
+   "quote": "Children under 2 must ride in a rear-facing child safety seat in the back\nseat of the vehicle. The rear-facing safety seat supports a baby's head,\nprotecting the neck and spine from injury in most crashes.",
+   "chip": "NV § 8.0 Traveling with Babies and Children",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "NV § 8.0",
+   "kind": "recall",
+   "prompt": "Before starting the engine, what should a driver do to ensure they can comfortably reach all vehicle controls?",
+   "options": [
+    "Ensure all passengers are wearing their seat belts and that they are properly secured.",
+    "Check the rear and side mirrors for any obstructions and ensure they are properly adjusted.",
+    "Adjust the driver's seat to improve visibility and so all controls can be comfortably reached.",
+    "Make sure the windshield and windows are clean and free of any dirt or debris."
+   ],
+   "correct_idx": 2,
+   "answer": "Adjust the driver's seat to improve visibility and so all controls can be comfortably reached.",
+   "quote": "Before you start the engine\nAdjust the driver's seat to improve visibility and so all controls can be comfortably reached.\nMake sure the windshield and windows are clean.",
+   "chip": "NV § 8.0 Traveling with Babies and Children",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "NV § 6.1",
+   "kind": "recall",
+   "prompt": "How can a parent or guardian of an underage applicant prove the applicant's Nevada residency when applying for a driver's permit?",
+   "options": [
+    "By submitting a school enrollment form from a Nevada school along with a letter from a local business verifying the applicant's residence.",
+    "By presenting two original or certified documents listed in the residency certification section of the DMV manual.",
+    "By showing a utility bill in the applicant's name from a Nevada address and a school enrollment form from a Nevada school.",
+    "By providing a notarized statement from a neighbor confirming the applicant's residence and a utility bill from a Nevada address."
+   ],
+   "correct_idx": 1,
+   "answer": "By presenting two original or certified documents listed in the residency certification section of the DMV manual.",
+   "quote": "DMV 005 - Certification of Nevada Residency\nDMV 115 - Relief Agency or Shelter Certification\nDMV 116 - Property Owner Residency Affidavit\nA parent or guardian of an applicant under the age of 18 years may prove the applicant's residence by:\nPresenting original or certified copies of any two documents listed above, OR\nSigning a DMV-approved form verifying the applicant resides at the same address as the parent\nor legal guardian.",
+   "chip": "NV § 6.1 DMV 005",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "NV § 5.1",
+   "kind": "recall",
+   "prompt": "What is the minimum amount of liability insurance coverage required in Nevada for bodily injury or death of one person in any one crash?",
+   "options": [
+    "The minimum coverage is $20,000 for bodily injury or death of one person in any one crash.",
+    "The minimum coverage is $10,000 for bodily injury or death of one person in any one crash.",
+    "The minimum coverage is $50,000 for bodily injury or death of one person in any one crash.",
+    "The minimum coverage is $25,000 for bodily injury or death of one person in any one crash."
+   ],
+   "correct_idx": 3,
+   "answer": "The minimum coverage is $25,000 for bodily injury or death of one person in any one crash.",
+   "quote": "The minimum coverage is $25,000 for bodily injury or death of one person in any one crash; $50,000\nfor bodily injury or death of two or more persons in any one crash; and $20,000 for injury to or\ndestruction of property of others in any one crash.",
+   "chip": "NV § 5.1 RESPONSIBILITY",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "NV § 5.1",
+   "kind": "recall",
+   "prompt": "What must a driver do if their vehicle registration is suspended due to a lapse in insurance coverage and no new coverage was obtained during that time?",
+   "options": [
+    "Attend a defensive driving course and provide proof of completion, though this is not a requirement for reinstating registration.",
+    "Submit a new insurance application and wait for approval before driving, but this does not eliminate the need to pay reinstatement fees or fines.",
+    "File a notarized statement explaining the lapse in coverage, which may be requested but does not replace the need to pay reinstatement fees or fines.",
+    "Pay a reinstatement fee and applicable fines, which start at $250 and can total up to $1,750 for each registered vehicle."
+   ],
+   "correct_idx": 3,
+   "answer": "Pay a reinstatement fee and applicable fines, which start at $250 and can total up to $1,750 for each registered vehicle.",
+   "quote": "If a registration is suspended for a lapse of insurance and no new coverage for that time frame has\nbeen obtained, the driver will be required to pay a reinstatement fee and applicable fines (starting\nat $250 and totaling up to $1,750) for each registered vehicle covered by that insurance. Additional\npenalties may include an SR-22 and/or a 30-day suspension of a driver's license.",
+   "chip": "NV § 5.1 RESPONSIBILITY",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "NV § 1.1",
+   "kind": "recall",
+   "prompt": "Which of the following documents can be used as proof of full legal name and date of birth when applying for a Nevada driver's license?",
+   "options": [
+    "A valid, unexpired United States Passport",
+    "A driver's license from another state without a Real ID marking",
+    "A Nevada Department of Corrections identification card",
+    "A Real ID card marked as 'limited term'"
+   ],
+   "correct_idx": 0,
+   "answer": "A valid, unexpired United States Passport",
+   "quote": "A valid, unexpired United States Passport or United States Passport Card",
+   "chip": "NV § 1.1 Consular Report of Birth Abroad (FS-240)",
+   "section": "license"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "NV § 3.1",
+   "kind": "recall",
+   "prompt": "Before starting to move your vehicle, what should a driver do first?",
+   "options": [
+    "Check the fuel level and warning lights.",
+    "Stop, look, and listen for traffic, bicyclists, and pedestrians.",
+    "Adjust the stereo volume to ensure traffic sounds can be heard.",
+    "Turn on the headlights and windshield wipers."
+   ],
+   "correct_idx": 1,
+   "answer": "Stop, look, and listen for traffic, bicyclists, and pedestrians.",
+   "quote": "Before you move your vehicle\nStop, look and listen for traffic, bicyclists and pedestrians.",
+   "chip": "NV § 3.1 When you turn on the engine",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "NV § 3.1",
+   "kind": "recall",
+   "prompt": "You see a yellow and black sign with a diagonal stripe. What does this sign indicate?",
+   "options": [
+    "It shows a no passing zone ahead.",
+    "It warns of a general warning ahead.",
+    "It signals the start of a school zone.",
+    "It indicates a stop is required immediately."
+   ],
+   "correct_idx": 1,
+   "answer": "It warns of a general warning ahead.",
+   "quote": "Green -- direction or guidance\nYellow or yellow green -- general warning REGULATORY NO PASSING GUIDE",
+   "chip": "NV § 3.1 When you turn on the engine",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "NV § 2.1",
+   "kind": "recall",
+   "prompt": "When the WALK or Walking Person Symbol is illuminated at a pedestrian signal, what must drivers do?",
+   "options": [
+    "Give the right-of-way to pedestrians facing the signal who are crossing the roadway.",
+    "Stop immediately and wait for the signal to change to DON'T WALK.",
+    "Proceed through the intersection as long as the countdown timer is visible.",
+    "Ignore the signal and continue driving unless pedestrians are already in the roadway."
+   ],
+   "correct_idx": 0,
+   "answer": "Give the right-of-way to pedestrians facing the signal who are crossing the roadway.",
+   "quote": "WALK or Walking Person Symbol: If illuminated, it means\npedestrians facing the signal may proceed to cross the\nroadway in the direction of the signal and must be given the\nright-of-way by the drivers of all vehicles.",
+   "chip": "NV § 2.1 Pedestrian Crossing",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "NV § 8.1",
+   "kind": "recall",
+   "prompt": "What should a driver do if their vehicle is equipped with a four-wheel anti-lock braking system (ABS) during an emergency stop?",
+   "options": [
+    "Brake firmly and steer in the direction you want the car to go.",
+    "Tap the brake pedal rapidly while keeping the steering wheel still.",
+    "Hold the brake pedal partially pressed and avoid steering.",
+    "Release the brake pedal completely and steer slowly."
+   ],
+   "correct_idx": 0,
+   "answer": "Brake firmly and steer in the direction you want the car to go.",
+   "quote": "In simple terms, all drivers must do is brake\nand steer: push the brake pedal down hard, hold it down firmly and steer in the direction you want\nthe car to go.\nMany drivers have been instructed that the correct way to stop in an emergency situation where\ntraction is lost and the vehicle slides is to pump the brakes.",
+   "chip": "NV § 8.1 Anti-Lock Braking Systems",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "NV § 8.1",
+   "kind": "recall",
+   "prompt": "What should a driver do when using a vehicle with four-wheel ABS during an emergency stop?",
+   "options": [
+    "Pump the brakes rapidly and steer sharply to the side.",
+    "Hold the brake pedal steady and avoid steering until the vehicle stops.",
+    "Press hard on the brake pedal and hold it down while steering to avoid the hazard.",
+    "Release the brake pedal completely and steer directly away from the hazard."
+   ],
+   "correct_idx": 2,
+   "answer": "Press hard on the brake pedal and hold it down while steering to avoid the hazard.",
+   "quote": "The driver needs to press hard on the brake\npedal, hold it down and steer out of danger.\nDrivers should not:\nTurn the steering wheel hard or jerk it in one direction.",
+   "chip": "NV § 8.1 Anti-Lock Braking Systems",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "NV § 6.2",
+   "kind": "recall",
+   "prompt": "What document must a Nevada driver under the age of 18 provide to the DMV to prove they are meeting school attendance requirements when applying for an instruction permit?",
+   "options": [
+    "A letter from a teacher confirming attendance for the past year and stating it meets legal requirements",
+    "A transcript showing at least 90% attendance over the last academic term as proof of compliance",
+    "A signed statement from a parent confirming school attendance and attesting to the student's compliance with state law",
+    "A DMV-301 Certification of Attendance form signed by a school official within the past 60 days"
+   ],
+   "correct_idx": 3,
+   "answer": "A DMV-301 Certification of Attendance form signed by a school official within the past 60 days",
+   "quote": "Copy of High School diploma\nCopy of High School Equivalency (GED, HiSET or TASC)\nThe DMV-301 form must be signed and dated within the previous 60 days from which the form is\nbeing submitted.\nm\n131:: J.\\ 21::1~()\n- .",
+   "chip": "NV § 6.2 School Attendance",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "NV § 6.2",
+   "kind": "recall",
+   "prompt": "Under what condition must a minor complete 100 hours of behind-the-wheel driving experience, with 10 hours at night, to meet driver's education requirements in Nevada?",
+   "options": [
+    "If they are under 16 years of age and have not completed a driver's education course.",
+    "If they are not within 30 miles of a DMV-approved school and cannot access the internet for driver's education.",
+    "If they are applying for a motorcycle license and live more than 30 miles from a DMV-approved school.",
+    "If they have a prior at-fault crash within the past six months."
+   ],
+   "correct_idx": 1,
+   "answer": "If they are not within 30 miles of a DMV-approved school and cannot access the internet for driver's education.",
+   "quote": "If you are not within 30 miles of a DMV-approved school and it is not possible for you to access\nthe internet for a driver's education class, you need to complete 100 hours of behind-the-wheel\ndriving experience, 10 hours of which must be completed in the dark.",
+   "chip": "NV § 6.2 School Attendance",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "NV § 6.2",
+   "kind": "recall",
+   "prompt": "What is the required amount of supervised driving experience for Nevada teens living within 30 miles of a DMV-approved driver's education school?",
+   "options": [
+    "50 hours total, with 10 of those hours completed at night",
+    "30 hours total, with 10 of those hours completed at night",
+    "60 hours total, with 15 of those hours completed at night",
+    "20 hours total, with 5 of those hours completed at night"
+   ],
+   "correct_idx": 0,
+   "answer": "50 hours total, with 10 of those hours completed at night",
+   "quote": "Behind the Wheel Experience\nNevada teens within a 30 miles of a DMV-approved driver's education school are required to complete\n50 hours of supervised experience behind the wheel, 10 of which must be completed at night.\nYou must document this on the official DMV form.",
+   "chip": "NV § 6.2 School Attendance",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "NV § 5.2",
+   "kind": "recall",
+   "prompt": "Under Nevada law, who is required to complete the crash report form (SR-1)?",
+   "options": [
+    "Any witness to the crash who is not involved in the crash",
+    "Only the driver of the vehicle involved in the crash",
+    "Only the registered owner of the vehicle involved in the crash",
+    "The driver or the registered owner of the vehicle"
+   ],
+   "correct_idx": 3,
+   "answer": "The driver or the registered owner of the vehicle",
+   "quote": "Central Services Division -- Financial Responsibility Section\n555 Wright Way\nCarson City, NV 89711-0400\nYou must complete the crash report form (SR-1) if you are either the driver or the registered\nowner of the vehicle.\nYou can get a report form from any DMV office, the Nevada Highway Patrol, a local law\nenforcement agency or the DMV website at dmv.nv.gov.",
+   "chip": "NV § 5.2 Central Services Division -",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "NV § 5.2",
+   "kind": "recall",
+   "prompt": "What must a driver at fault in a crash do if they do not have liability insurance?",
+   "options": [
+    "They may have their driver license and/or vehicle registration suspended.",
+    "They must report the crash to the insurance company within 24 hours.",
+    "They are required to file an SR-22 form immediately.",
+    "They can avoid consequences by paying the damages in cash."
+   ],
+   "correct_idx": 0,
+   "answer": "They may have their driver license and/or vehicle registration suspended.",
+   "quote": "For any crash, the DMV Financial Responsibility Section determines:\n-- Who was at fault\n-- If all vehicles or drivers were insured\n-- The total amount of liability\nIf you are at fault and do not have liability insurance:\n-- Your driver license and/or vehicle registration may be suspended;\n-- You will have to post a deposit with the DMV to cover the costs of the crash; or\n-- You must make arrangements with the other parties to pay for damages or injuries.",
+   "chip": "NV § 5.2 Central Services Division -",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "NV § 5.2",
+   "kind": "recall",
+   "prompt": "When must a driver purchase SR-22 coverage according to the financial responsibility requirements?",
+   "options": [
+    "At the same time as applying for a new driver's license without fulfilling other reinstatement conditions",
+    "As soon as the insurance policy is first issued even if other reinstatement requirements are not met",
+    "Before completing any reinstatement requirements and attempting to obtain a license",
+    "After meeting all other reinstatement requirements and being ready to apply for a license"
+   ],
+   "correct_idx": 3,
+   "answer": "After meeting all other reinstatement requirements and being ready to apply for a license",
+   "quote": "Do\nnot purchase SR-22 coverage until you have met all other reinstatement requirements and are ready\nto apply for your license.\nFor more information regarding financial responsibility laws, please call or email the DMV.",
+   "chip": "NV § 5.2 Central Services Division -",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "NV § 5.2",
+   "kind": "recall",
+   "prompt": "After a minor crash with no injuries and a vehicle that can be moved safely, what should a driver do first?",
+   "options": [
+    "Ignore the crash and continue driving as if nothing happened.",
+    "Leave the scene to avoid being photographed by law enforcement.",
+    "Call a tow truck immediately and wait for assistance.",
+    "Move the vehicle to the shoulder and then return to the scene."
+   ],
+   "correct_idx": 3,
+   "answer": "Move the vehicle to the shoulder and then return to the scene.",
+   "quote": "If there is only damage to a vehicle or other property (no\ninjuries) and the vehicle can be moved safely, move to a location that does not obstruct traffic\nand return to the scene.\nExchange your name, address, driver license number, registration, and insurance information\nwith other drivers involved.",
+   "chip": "NV § 5.2 Central Services Division -",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "NV § 1.2",
+   "kind": "recall",
+   "prompt": "Which document is acceptable as proof of Social Security Number when applying for a driver's permit in Nevada?",
+   "options": [
+    "An IRS Form 1099 without the full Social Security Number",
+    "A paystub with full legal name and complete Social Security Number",
+    "A handwritten paystub with full legal name and Social Security Number",
+    "A photocopy of a Social Security Card with the full number redacted"
+   ],
+   "correct_idx": 1,
+   "answer": "A paystub with full legal name and complete Social Security Number",
+   "quote": "Social Security Card\nW-2 (with full SSN)\nIRS Form 1099\nPaystub with full legal name. Handwritten paystubs are not acceptable.\nAll documents must be originals and must contain the complete Social Security Number.",
+   "chip": "NV § 1.2 Foreign Birth Certificate",
+   "section": "license"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "NV § 3.2",
+   "kind": "recall",
+   "prompt": "When approaching a railroad crossing with a crossbuck sign, what should a driver do?",
+   "options": [
+    "Stop immediately and wait for the train to pass before proceeding, even if no train is visible or approaching.",
+    "Ignore the crossbuck sign and proceed with caution, believing it is not necessary to check for trains.",
+    "Accelerate through the crossing quickly to avoid delaying traffic, assuming there is no train nearby.",
+    "Look both ways when approaching the crossing and always stay clear of the tracks when a train is approaching."
+   ],
+   "correct_idx": 3,
+   "answer": "Look both ways when approaching the crossing and always stay clear of the tracks when a train is approaching.",
+   "quote": "Drivers should look both ways when approaching the crossing and always stay\nclear of the tracks when a train is approaching.\nRoute signs and markers are usually shaped like a shield, but there are different\nshapes and colors.",
+   "chip": "NV § 3.2 Pennant -",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "NV § 2.2",
+   "kind": "recall",
+   "prompt": "You are approaching a railroad crossing where the signal lights are flashing. What should you do?",
+   "options": [
+    "Drive through quickly before the lights stop flashing.",
+    "Proceed slowly if no train is visible.",
+    "Stop and wait until it is safe to proceed.",
+    "Honk your horn and continue through the crossing."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop and wait until it is safe to proceed.",
+   "quote": "If the signal lights are flashing, drivers must stop. They may proceed if\nno train is visible or it is safe to cross.\nIf a driver gets stuck on the tracks, they should leave the vehicle\nimmediately, locate the Blue Emergency Notification System sign at\nthe railroad crossing and notify the railroad and local law enforcement.",
+   "chip": "NV § 2.2 Railroad Crossings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "NV § 2.2",
+   "kind": "recall",
+   "prompt": "When approaching a railroad crossing with a round railway crossing sign, what should a driver do first?",
+   "options": [
+    "Stop immediately, even if no train is visible.",
+    "Proceed slowly without checking for trains.",
+    "Slow down, be ready to stop, and look both ways.",
+    "Shift gears quickly to prepare for crossing."
+   ],
+   "correct_idx": 2,
+   "answer": "Slow down, be ready to stop, and look both ways.",
+   "quote": "When\ndrivers see the round railway crossing sign, they should slow down, be ready to stop, and remember:\nTo look both ways, even if there is no stop sign or signal that a train is coming.",
+   "chip": "NV § 2.2 Railroad Crossings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "NV § 2.2",
+   "kind": "recall",
+   "prompt": "When are the speed limits at railroad crossings in effect on school days?",
+   "options": [
+    "From 7:00 AM to 3:00 PM on school days, regardless of the school schedule, and even when students are not in class.",
+    "From a half hour before school begins to a half hour after school ends, unless otherwise posted.",
+    "Only when flashing yellow lights are on, and only during school hours, even if students are not in class.",
+    "Only during the actual school hours when students are in class, and only if the flashing yellow lights are active."
+   ],
+   "correct_idx": 1,
+   "answer": "From a half hour before school begins to a half hour after school ends, unless otherwise posted.",
+   "quote": "These speed limits are in effect on school days from a half\nhour before school begins to a half hour after school ends,\nunless otherwise posted.",
+   "chip": "NV § 2.2 Railroad Crossings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "NV § 8.2",
+   "kind": "recall",
+   "prompt": "What should a driver do immediately if smoke begins coming from under the hood while driving?",
+   "options": [
+    "Slow down, pull off the road, and turn off the ignition immediately.",
+    "Use water to put out the fire and keep the engine running.",
+    "Open the hood and inspect the engine without turning off the ignition.",
+    "Continue driving and check the engine once you reach your destination."
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down, pull off the road, and turn off the ignition immediately.",
+   "quote": "Fire\nIf smoke comes from under the hood, slow down, pull off the road and turn off the ignition\nimmediately. Use extreme caution when opening the engine hood.",
+   "chip": "NV § 8.2 Driving Emergencies",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "NV § 8.2",
+   "kind": "recall",
+   "prompt": "You are driving through deep water and notice your brakes are not working properly. What should you do to dry them?",
+   "options": [
+    "Apply the brakes hard and quickly to force them to dry.",
+    "Drive at normal speed and continue using the brakes as usual.",
+    "Put your car in low gear, drive slowly, and lightly apply the brakes.",
+    "Turn off the engine and wait for the brakes to dry on their own."
+   ],
+   "correct_idx": 2,
+   "answer": "Put your car in low gear, drive slowly, and lightly apply the brakes.",
+   "quote": "To dry the brakes, put your car in low gear, drive slowly and lightly apply the brakes. Test them\nabout every 200 feet, continuing until braking action returns to normal.",
+   "chip": "NV § 8.2 Driving Emergencies",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "NV § 6.3",
+   "kind": "recall",
+   "prompt": "Which of the following best describes the type of vehicle that requires a Class B driver license?",
+   "options": [
+    "A motorcycle or moped with a GVWR under 10,000 pounds",
+    "A vehicle that may tow a trailer weighing 10,000 pounds or more",
+    "A single vehicle with a Gross Vehicle Weight Rating (GVWR) over 26,000 pounds",
+    "A combination vehicle with a Gross Combination Weight Rating (GCWR) over 26,000 pounds"
+   ],
+   "correct_idx": 2,
+   "answer": "A single vehicle with a Gross Vehicle Weight Rating (GVWR) over 26,000 pounds",
+   "quote": "Class A - Combination vehicles - Gross Combination Weight Rating (GCWR) over 26,000 pounds,\ntrailer over 10,000 pounds\nClass B - Single vehicle - Gross Vehicle Weight Rating (GVWR) over 26,000 pounds;\nmay tow a vehicle under 10,000 pounds\nClass C - Cars, vans, pickups; may tow a vehicle 10,000 pounds or less\nCombination of vehicles may not exceed 70 feet",
+   "chip": "NV § 6.3 Driver License Classifications",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "NV § 5.3",
+   "kind": "recall",
+   "prompt": "What happens if a driver accumulates 12 or more demerit points within a 12-month period in Nevada?",
+   "options": [
+    "You can request a hearing to dispute the points.",
+    "You will receive a warning letter from the DMV.",
+    "Your driver's license will be suspended.",
+    "You may attend traffic school to remove all points."
+   ],
+   "correct_idx": 2,
+   "answer": "Your driver's license will be suspended.",
+   "quote": "If you receive 12 or more points in any 12-month period, your license will be suspended.\nIf you have accumulated between three and 11 points, you may have three points removed\nby completing a traffic safety course at a school approved by the DMV.",
+   "chip": "NV § 5.3 Manual excerpt 4",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "NV § 5.3",
+   "kind": "recall",
+   "prompt": "How long does a conviction related to DUI (Driving Under the Influence) stay on a driver's record in Nevada?",
+   "options": [
+    "Seven years",
+    "Three years",
+    "Five years",
+    "Ten years"
+   ],
+   "correct_idx": 0,
+   "answer": "Seven years",
+   "quote": "Convictions related to DUI\n(Driving Under the Influence) stay on your record for seven years.",
+   "chip": "NV § 5.3 Manual excerpt 4",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "NV § 5.3",
+   "kind": "recall",
+   "prompt": "What happens to a driver's license in Nevada if they are convicted of causing substantial bodily harm?",
+   "options": [
+    "The license will be revoked, and no demerit points will be assigned.",
+    "The license will be suspended for 6 months, and 12 demerit points will be assigned.",
+    "The license will be suspended for 30 days, and 6 demerit points will be assigned.",
+    "The license will be revoked, and 8 demerit points will be assigned."
+   ],
+   "correct_idx": 0,
+   "answer": "The license will be revoked, and no demerit points will be assigned.",
+   "quote": "A conviction of a major traffic offense, such as DUI or causing substantial bodily harm, will\nresult in your license being revoked. These offenses are not assigned demerit points.\nThe DMV will notify you if your license status is in jeopardy due to unsafe driving habits.",
+   "chip": "NV § 5.3 Manual excerpt 4",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "NV § 1.3",
+   "kind": "recall",
+   "prompt": "What feature indicates a Nevada driver's license meets federal identification standards for use at federal buildings or airports?",
+   "options": [
+    "A red border with the word 'Standard'",
+    "A gold Nevada outline and a star cutout",
+    "A blue background with the phrase 'NOT FOR REAL ID PURPOSES'",
+    "A silver star and the word 'Federal'"
+   ],
+   "correct_idx": 1,
+   "answer": "A gold Nevada outline and a star cutout",
+   "quote": "Real ID licenses or ID cards are marked with a gold Nevada outline\nand a star cutout, indicating the card meets federal identification standards. Standard licenses or ID\ncards are marked with the phrase \"NOT FOR REAL ID PURPOSES\" indicating the card does not meet\nfederal identification standards.",
+   "chip": "NV § 1.3 Real ID",
+   "section": "license"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "NV § 1.3",
+   "kind": "recall",
+   "prompt": "What must an applicant provide to prove Nevada residency when upgrading to a Real ID?",
+   "options": [
+    "A single document with their Social Security number and date of birth",
+    "A copy of their current Nevada driver license and a birth certificate",
+    "A letter from a local government official confirming residency",
+    "Two documents showing their correct residential address in Nevada"
+   ],
+   "correct_idx": 3,
+   "answer": "Two documents showing their correct residential address in Nevada",
+   "quote": "To meet the new requirements, applicants must present two documents proving Nevada residency.\nExamples of acceptable documents are utility bills, mortgage statements, rental agreements, and bank\nstatements.",
+   "chip": "NV § 1.3 Real ID",
+   "section": "license"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "NV § 3.3",
+   "kind": "recall",
+   "prompt": "What should a driver do if they are already in an intersection when the light turns yellow?",
+   "options": [
+    "Continue moving and clear the intersection safely.",
+    "Speed up to beat the light before it turns red.",
+    "Turn around and leave the intersection quickly.",
+    "Stop immediately and wait for the light to turn green."
+   ],
+   "correct_idx": 0,
+   "answer": "Continue moving and clear the intersection safely.",
+   "quote": "If they are\nalready in the intersection, they should continue moving and clear it safely. DO NOT\nspeed up to \"beat the light.\"\nA green light means drivers may go straight ahead, turn right or turn left unless a sign forbids the\nturn.",
+   "chip": "NV § 3.3 Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "NV § 3.3",
+   "kind": "recall",
+   "prompt": "When approaching an intersection with a red traffic light, what must a driver do before proceeding through the intersection?",
+   "options": [
+    "Make a right turn without stopping if no pedestrians are nearby.",
+    "Signal left and proceed through the intersection immediately.",
+    "Come to a complete stop before entering the intersection.",
+    "Proceed slowly if no other vehicles are present."
+   ],
+   "correct_idx": 2,
+   "answer": "Come to a complete stop before entering the intersection.",
+   "quote": "Drivers must come to a complete stop before they reach the\nintersection. Stop your vehicle behind the crosswalk or stop line.",
+   "chip": "NV § 3.3 Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "NV § 8.3",
+   "kind": "recall",
+   "prompt": "What is the maximum gross vehicle weight rating (GVWR) that a non-commercial Class C driver may tow in Nevada?",
+   "options": [
+    "A single vehicle or combination of vehicles with a GVWR of 8,000 pounds or less",
+    "A single vehicle or combination of vehicles with a GVWR of 15,000 pounds or less",
+    "A single vehicle or combination of vehicles with a GVWR of 12,000 pounds or less",
+    "A single vehicle or combination of vehicles with a GVWR of 10,000 pounds or less"
+   ],
+   "correct_idx": 3,
+   "answer": "A single vehicle or combination of vehicles with a GVWR of 10,000 pounds or less",
+   "quote": "7 TOWING\nNon-commercial Class C drivers may tow a single vehicle or a combination of vehicles with a gross\nvehicle weight rating (GVWR) of 10,000 pounds or less and a total length of no more than 70 feet.",
+   "chip": "NV § 8.3 Loading and Securing a Trailer",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "NV § 8.3",
+   "kind": "recall",
+   "prompt": "When determining the maximum weight a coupling device can handle, what should a driver primarily consider?",
+   "options": [
+    "The weight capacity rating of the vehicle's suspension system only.",
+    "The manufacturer's rating for the coupling device's maximum pulling and carrying capacity.",
+    "The combined weight of the trailer and the vehicle being pulled.",
+    "The total weight of the cargo being transported, regardless of the coupling device's rating."
+   ],
+   "correct_idx": 1,
+   "answer": "The manufacturer's rating for the coupling device's maximum pulling and carrying capacity.",
+   "quote": "Coupling device capacity -- Coupling devices are rated for the maximum weight they can pull\nand/or carry.",
+   "chip": "NV § 8.3 Loading and Securing a Trailer",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "NV § 8.3",
+   "kind": "recall",
+   "prompt": "What is the total weight of a powered unit plus trailer(s) plus the load called?",
+   "options": [
+    "Gross combination weight (GCW)",
+    "Gross vehicle weight (GVW)",
+    "Axle weight",
+    "Gross combination weight rating (GCWR)"
+   ],
+   "correct_idx": 0,
+   "answer": "Gross combination weight (GCW)",
+   "quote": "Gross combination weight (GCW) -- The total weight of a powered unit plus trailer(s) plus the\nload.\nGross combination weight rating (GCWR) -- The weight specified by the manufacturer of a\nvehicle as the combined loaded weight of that vehicle and a trailing vehicle.",
+   "chip": "NV § 8.3 Loading and Securing a Trailer",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "NV § 6.4",
+   "kind": "recall",
+   "prompt": "What is a requirement for obtaining an instruction permit to drive a motorcycle in Nevada?",
+   "options": [
+    "Be at least 16 years old.",
+    "Complete a motorcycle safety course.",
+    "Pass the motorcycle knowledge test.",
+    "Have a valid driver's license for at least one year."
+   ],
+   "correct_idx": 2,
+   "answer": "Pass the motorcycle knowledge test.",
+   "quote": "Motorcycle Instruction Permit and License\nIf you want an instruction permit for driving a motorcycle, you\nmust:\nBe at least 15 years old;\nPass a vision test;\nPass a general driver license knowledge test; and\nPass the motorcycle knowledge test.",
+   "chip": "NV § 6.4 Endorsements",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "NV § 6.4",
+   "kind": "recall",
+   "prompt": "Under Nevada law, which of the following individuals is exempt from needing a Commercial Driver License (CDL) when operating a commercial motor vehicle?",
+   "options": [
+    "A firefighter operating fire equipment during an emergency response as part of a fire department's routine duties",
+    "A military personnel driving a military vehicle on active military duty while performing non-combat training exercises",
+    "A commercial truck driver transporting hazardous materials across state lines and working for a common carrier",
+    "A farmer transporting supplies within 150 miles to and from the farm, not employed as a common or contract motor carrier"
+   ],
+   "correct_idx": 3,
+   "answer": "A farmer transporting supplies within 150 miles to and from the farm, not employed as a common or contract motor carrier",
+   "quote": "Firefighters while operating fire equipment\nFarmers -- employees or family members while transporting supplies within 150 miles to and\nfrom the farm, if not:\n-- Employed as a common or contract motor carrier, or\n-- Transporting placarded amounts of hazardous materials\nMilitary -- if driving military vehicles on active military duty\nCommercial Driver License (CDL)\nDrivers of commercial motor vehicles have to meet strict licensing requirements and pass additional\nknowledge and skills tests.",
+   "chip": "NV § 6.4 Endorsements",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "NV § 5.4",
+   "kind": "recall",
+   "prompt": "Under Nevada law, what is a key reason drivers should avoid operating a vehicle after consuming alcohol or certain drugs?",
+   "options": [
+    "Because alcohol and drugs are only dangerous when combined with other substances.",
+    "Because alcohol and drugs are illegal to use in Nevada.",
+    "Because alcohol and drugs can impair a driver's ability to think and react.",
+    "Because alcohol and drugs are only a concern for drivers under the age of 21."
+   ],
+   "correct_idx": 2,
+   "answer": "Because alcohol and drugs can impair a driver's ability to think and react.",
+   "quote": "Both types of drugs can greatly affect motor skills and impair a\ndriver's ability to think and react. Drivers should not attempt to drive if under the influence of such\ndrugs.",
+   "chip": "NV § 5.4 Manual excerpt 5",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "NV § 5.4",
+   "kind": "recall",
+   "prompt": "Under Nevada law, what is the legal limit for marijuana in a driver's blood when operating a vehicle?",
+   "options": [
+    "Five nanograms per milliliter of blood.",
+    "Four nanograms per milliliter of blood.",
+    "Three nanograms per milliliter of blood.",
+    "Two nanograms per milliliter of blood."
+   ],
+   "correct_idx": 3,
+   "answer": "Two nanograms per milliliter of blood.",
+   "quote": "With the legalization of marijuana in Nevada, it is still unlawful for any person to drive or be in\nactual physical control of a vehicle on a highway or on premises to which the public has access with\nan amount of marijuana or in their system greater than two nanograms per milliliter of blood (five\nnanograms per milliliter of blood for marijuana metabolite).",
+   "chip": "NV § 5.4 Manual excerpt 5",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "NV § 5.4",
+   "kind": "recall",
+   "prompt": "Under Nevada law, what happens if a driver refuses to submit to chemical tests after a traffic stop?",
+   "options": [
+    "The driver's license will be revoked for one year for a first offense.",
+    "The driver will receive a warning and no penalty.",
+    "The driver will be required to attend a driver's education course.",
+    "The driver will be fined $50 and allowed to keep their license."
+   ],
+   "correct_idx": 0,
+   "answer": "The driver's license will be revoked for one year for a first offense.",
+   "quote": "If you fail to submit to these tests, your license,\npermit or privilege to drive will be revoked pursuant to NRS 484C.220 and you will not be eligible for a\nlicense, permit or privilege to drive for a period of one year for first offense or three years if your driving\nprivilege has been revoked in the prior seven years for failure to submit to the officer-directed tests.",
+   "chip": "NV § 5.4 Manual excerpt 5",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "NV § 5.4",
+   "kind": "recall",
+   "prompt": "Under Nevada law, what must a driver do if they lose their license due to a DUI conviction?",
+   "options": [
+    "They can only appeal the decision in court, not through the DMV.",
+    "They must immediately surrender their license to a local police department.",
+    "They can request an administrative hearing through the DMV.",
+    "They are required to attend a mandatory alcohol education program before applying for a new license."
+   ],
+   "correct_idx": 2,
+   "answer": "They can request an administrative hearing through the DMV.",
+   "quote": "Anytime you lose your license, you can ask for an administrative hearing through the DMV.\na\n~",
+   "chip": "NV § 5.4 Manual excerpt 5",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "NV § 1.4",
+   "kind": "recall",
+   "prompt": "When submitting a document in a foreign language to the DMV, what must be included with the translation?",
+   "options": [
+    "A translation completed without a specific date that lacks the required completion date information",
+    "A typed or electronically-printed full and complete translation of the entire document",
+    "A certified translation from a government official that is not DMV-approved and may not be fully accurate",
+    "A handwritten summary of the document's main points that is not fully detailed or complete"
+   ],
+   "correct_idx": 1,
+   "answer": "A typed or electronically-printed full and complete translation of the entire document",
+   "quote": "Translated documents\nmust include all of the following:\nA typed or electronically-printed full and complete translation of the entire document",
+   "chip": "NV § 1.4 Documents You Will Need",
+   "section": "license"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "NV § 1.4",
+   "kind": "recall",
+   "prompt": "What is true about the rules that apply to a Driver Authorization Card in Nevada?",
+   "options": [
+    "Only the rules about driving speed apply to a Driver Authorization Card, not other rules, and it is not subject to any other regulations in Nevada.",
+    "The same rules and regulations that apply to a license or instruction permit also apply to a Driver Authorization Card, except as otherwise provided in the handbook.",
+    "The rules for a Driver Authorization Card are completely different from those for a license or instruction permit, and no exceptions are mentioned in the handbook.",
+    "A Driver Authorization Card is not subject to any rules or regulations in Nevada, and it is treated as a completely separate document from a license or permit."
+   ],
+   "correct_idx": 1,
+   "answer": "The same rules and regulations that apply to a license or instruction permit also apply to a Driver Authorization Card, except as otherwise provided in the handbook.",
+   "quote": "All rules and regulations pertaining to a license or instruction permit also pertain to a Driver\nAuthorization Card, except as otherwise provided in this handbook.",
+   "chip": "NV § 1.4 Documents You Will Need",
+   "section": "license"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "NV § 3.4",
+   "kind": "recall",
+   "prompt": "When the 'Don't Walk' or 'Wait' signal is flashing but not accompanied by a countdown timer, what must a pedestrian do?",
+   "options": [
+    "A pedestrian may cross the roadway at any time as long as they are not near an intersection and are not within 20 feet of a crosswalk.",
+    "A pedestrian may not proceed across the roadway, but if already in the roadway, they must continue to a safe place before the signal becomes steady.",
+    "A pedestrian may proceed across the roadway as long as they stay within the crosswalk and do not obstruct traffic flow.",
+    "A pedestrian may begin crossing the roadway even if the signal is flashing, provided they do not enter the crosswalk until the signal stops flashing."
+   ],
+   "correct_idx": 1,
+   "answer": "A pedestrian may not proceed across the roadway, but if already in the roadway, they must continue to a safe place before the signal becomes steady.",
+   "quote": "DON'T WALK: While the Don't Walk or wait indication or an upraised hand symbol is\nilluminated and flashing but is not accompanied by a countdown timer, a pedestrian may not\nproceed across the roadway. A pedestrian who entered the roadway lawfully may continue to\ncross the roadway, but must proceed to a curb, sidewalk, safety zone (if one is provided), or\nother place of safety before the Don't Walk or Wait indication and/or upraised hand symbol is\nilluminated and steady.",
+   "chip": "NV § 3.4 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "NV § 3.4",
+   "kind": "recall",
+   "prompt": "When driving on a multi-lane divided highway, what does a solid yellow line on the left edge indicate?",
+   "options": [
+    "It marks the left edge of the highway and should not be crossed.",
+    "It indicates a passing zone for vehicles.",
+    "It allows drivers to move into the left lane for faster travel.",
+    "You may cross it to change lanes safely."
+   ],
+   "correct_idx": 0,
+   "answer": "It marks the left edge of the highway and should not be crossed.",
+   "quote": "Solid yellow lines indicate that you are not YES\nNO\nto cross over or pass. A solid yellow line is\nalso used to mark the left edge on multi-lane\ndivided highways.\nNO",
+   "chip": "NV § 3.4 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "NV § 3.4",
+   "kind": "recall",
+   "prompt": "When driving on a road with multiple lanes moving in the same direction, what should a driver do when encountering broken or dashed white lines?",
+   "options": [
+    "Straddle the lines to check for oncoming traffic.",
+    "Drive within the lanes and pass when it is safe to do so.",
+    "Never pass, even if the road is clear and safe.",
+    "Change lanes only if there is no solid white line present."
+   ],
+   "correct_idx": 1,
+   "answer": "Drive within the lanes and pass when it is safe to do so.",
+   "quote": "Broken or dashed white lines are used to mark traffic lanes on roads which have more than\none lane moving in the same direction. You should drive within these lanes and not straddle\nthe lines. Passing is permitted when it is safe to do so [see picture (A) below].",
+   "chip": "NV § 3.4 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "NV § 5.5",
+   "kind": "recall",
+   "prompt": "Under Nevada law, what is the consequence for a driver with a detectable amount of a controlled substance in their blood?",
+   "options": [
+    "The driver is fined $500 and given a warning.",
+    "The driver must complete a 30-day alcohol education course.",
+    "The driver is required to attend a drug rehabilitation program.",
+    "The driver's license is revoked for 185 days."
+   ],
+   "correct_idx": 3,
+   "answer": "The driver's license is revoked for 185 days.",
+   "quote": "Administrative - Illegal Per Se Action\n.08% alcohol concentration or detectable amount of controlled substance in your blood (or .04% or\nmore but less than .08% if you hold a commercial driver license):\n-- Driver license is revoked for 185 days\n-- May be required to file an SR-22 Proof of Financial Responsibility (see Chapter 6)\n-- Criminal penalties may be imposed\n.02% alcohol concentration for drivers under 21 years of age\n-- Driver license is revoked for 185 days\n-- May be required to file an SR-22 Proof of Financial Responsibility (see Chapter 6)\n-- Criminal penalties may be imposed",
+   "chip": "NV § 5.5 Administrative",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "NV § 1.5",
+   "kind": "recall",
+   "prompt": "Which of the following documents can be used as proof of Nevada residency for a driver's permit application?",
+   "options": [
+    "A notarized statement from the owner of a residence indicating that the applicant physically resides at the residence",
+    "A copy of the applicant's out-of-state driver's license which shows the applicant's current address in another state",
+    "A letter from a friend in Nevada stating the applicant lives with them and that the friend is willing to vouch for their residency",
+    "A utility bill from a neighboring state showing the applicant's address and indicating that the applicant resides there"
+   ],
+   "correct_idx": 0,
+   "answer": "A notarized statement from the owner of a residence indicating that the applicant physically resides at the residence",
+   "quote": "Notarized statement from the owner of a residence\nindicating that the applicant physically resides at the\nresidence",
+   "chip": "NV § 1.5 Proof of Nevada Residency",
+   "section": "license"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "NV § 3.5",
+   "kind": "recall",
+   "prompt": "You are in a center turn lane and need to make a left-hand turn. How far can you travel in the center turn lane before making the turn?",
+   "options": [
+    "You may not travel more than 200 feet in a center turn lane before making a left-hand turn.",
+    "You may travel up to 250 feet in a center turn lane before making a left-hand turn.",
+    "You may travel up to 150 feet in a center turn lane before making a left-hand turn.",
+    "You may travel up to 300 feet in a center turn lane before making a left-hand turn."
+   ],
+   "correct_idx": 0,
+   "answer": "You may not travel more than 200 feet in a center turn lane before making a left-hand turn.",
+   "quote": "Drivers may not travel more than 200 feet in\na center turn lane before making a left-hand turn and\nthey may not travel more than 50 feet in a center lane\nafter making a left-hand turn onto the highway before\nmerging with traffic per NRS 484B.223 (3).",
+   "chip": "NV § 3.5 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "NV § 8.5",
+   "kind": "recall",
+   "prompt": "Why might an empty truck require a longer stopping distance compared to a fully loaded truck?",
+   "options": [
+    "Because it has more traction and can stop more quickly, which increases the risk of skidding",
+    "Because the design of the truck allows it to stop faster when it is not carrying a heavy load",
+    "Because the brakes are more efficient when the truck is empty and not carrying any cargo",
+    "Because it has less traction and can bounce, making it harder for the brakes to work"
+   ],
+   "correct_idx": 3,
+   "answer": "Because it has less traction and can bounce, making it harder for the brakes to work",
+   "quote": "Empty trucks actually require greater stopping distances because\nthey have less traction. Also, an empty truck can bounce and lock up its wheels, making it harder for\nthe brakes to work.",
+   "chip": "NV § 8.5 Effect of Vehicle Weight on Stopping Distance",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "NV § 6.6",
+   "kind": "recall",
+   "prompt": "According to Nevada law, which of the following is a requirement for drivers and passengers in a vehicle equipped with seat belts?",
+   "options": [
+    "Children under age six must be secured in an approved child restraint system if the vehicle is equipped with them.",
+    "The driver and any passengers age six and older must wear safety belts if the vehicle is equipped with them.",
+    "Only the driver is required to wear a safety belt if the vehicle is equipped with them.",
+    "All passengers, regardless of age, must wear safety belts if the vehicle is equipped with them."
+   ],
+   "correct_idx": 1,
+   "answer": "The driver and any passengers age six and older must wear safety belts if the vehicle is equipped with them.",
+   "quote": "The driver and any passengers age six and older must wear safety belts if the vehicle is\nequipped with them.\nChildren under age six and those who measure less than 57 inches tall must be in an approved\nchild restraint system pursuant per NRS 484B.157.",
+   "chip": "NV § 6.6 Manual excerpt 7",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "NV § 1.6",
+   "kind": "recall",
+   "prompt": "Under what condition can a young driver's license be revoked for 185 days according to Nevada's rules?",
+   "options": [
+    "If a young driver is caught driving at a speed exceeding 100 miles per hour on a highway",
+    "If a young driver is involved in a minor fender-bender accident that results in no injuries or property damage",
+    "If a young driver is found to have used a mobile phone while operating a vehicle in a school zone",
+    "If a blood, breath, or urine test shows at least 0.02% but less than 0.08% alcohol in the blood"
+   ],
+   "correct_idx": 3,
+   "answer": "If a blood, breath, or urine test shows at least 0.02% but less than 0.08% alcohol in the blood",
+   "quote": "You will need to sign an\naffidavit stating that you understand the following:\nYour license may be:\nRevoked for 185 days if a blood, breath or urine test indicates at least 0.02% but less than\n0.08% by weight of alcohol in your blood.\nRevoked for 185 days for any court finding of driving under the influence of alcohol or a\ncontrolled substance.",
+   "chip": "NV § 1.6 Young Drivers",
+   "section": "license"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "NV § 1.6",
+   "kind": "recall",
+   "prompt": "What is the penalty for a young driver found guilty of participating in an unauthorized trick driving display in Nevada?",
+   "options": [
+    "Suspended for a period of not less than two years but not more than five years",
+    "Suspended for a period of not less than one year but not more than three years",
+    "Suspended for a period of not less than six months but not more than two years",
+    "Suspended for a period of not less than three months but not more than one year"
+   ],
+   "correct_idx": 2,
+   "answer": "Suspended for a period of not less than six months but not more than two years",
+   "quote": "Suspended for a period of not less than six months but not more than two years if found guilty\nof driving a vehicle in, or facilitating, an unauthorized trick driving display. (NRS 484B.653)\nYoung drivers who become first-time DUI offenders will become subject to the same penalties as\ndrivers over the age of 21.",
+   "chip": "NV § 1.6 Young Drivers",
+   "section": "license"
+  }
+ ]
+}

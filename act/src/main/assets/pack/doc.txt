@@ -1,0 +1,143 @@
+ACT Prep — Reference Text
+==========================
+
+Original study reference for Aksel ACT Prep. Written to support the
+enhanced ACT format: English, Math, and Reading make up the 1–36
+composite; Science is reported separately.
+
+This app is a study aid. It is not affiliated with or endorsed by
+ACT, Inc., and its questions are original works written to the same
+specifications — they are not official ACT questions.
+
+
+=== ACT § 1 The enhanced ACT at a glance ===
+
+English: 50 questions in 35 minutes. Passage-based items test two
+things — Conventions of Standard English (sentence boundaries,
+punctuation, usage) and rhetorical skills (topic development,
+organization, style and tone). Every question asks you to revise a
+real sentence in context, not to recite a rule.
+
+Math: 45 questions in 50 minutes, all four-option multiple choice,
+calculator permitted throughout. The domain runs wider than most
+students expect: pre-algebra and elementary algebra, intermediate
+algebra and functions, coordinate and plane geometry, trigonometry
+(sin/cos/tan, the unit circle, laws of sines and cosines), plus
+matrices, vectors, complex numbers, sequences, and probability.
+
+Reading: 36 questions in 40 minutes. Four passage genres rotate —
+literary narrative, social science, humanities, and natural science —
+including paired passages that ask you to compare two authors'
+positions. Questions test main ideas, details, inference, word-in-
+context, tone, and structure.
+
+Science: 40 questions in 40 minutes. No outside science knowledge is
+needed — the section measures interpretation of data (tables and
+figures), scientific investigation (variables, controls, design), and
+evaluation of competing models (Scientist 1 vs Scientist 2 style
+viewpoints). Read the data, not your memory.
+
+Composite: English + Math + Reading averaged on the 1–36 scale.
+Science (and the optional Writing test) are reported separately.
+
+
+=== ACT § 2 English — the rules that actually get tested ===
+
+Sentence boundaries. A complete sentence needs a subject and a verb
+and cannot end in a dependent clause left hanging. Two complete
+clauses joined by only a comma is a comma splice — fix it with a
+period, a semicolon, a comma plus a coordinating conjunction (and,
+but, or, so, yet), or by making one clause dependent.
+
+Subordination. Words like although, because, when, if, while, since
+make a clause dependent — it cannot stand alone. "Although the team
+won." is a fragment; "Although the team won, they celebrated." is
+correct.
+
+Punctuation. Use a colon only after a complete clause, to introduce
+an explanation or list. A semicolon joins two complete clauses or
+separates complex list items. An em-dash pair sets off an interrupting
+phrase — and a single dash can introduce a dramatic conclusion, but
+never splits a compound verb from its subject randomly. Apostrophes
+mark possession (the committee's findings) and contraction (it's =
+it is); possessive pronouns (its, theirs, whose) take none.
+
+Usage. A verb agrees with its true subject, not the nearest noun:
+"The box of chocolates WAS on the table." Pronouns must match their
+antecedents in number and case — "my brother and I" as subjects,
+"my brother and me" as objects. Keep tense consistent unless the
+timeline demands a shift, and keep comparisons parallel.
+
+Rhetoric. When a question states a goal ("the writer wants to
+emphasize the danger"), judge every option against that goal only —
+an option can be perfectly grammatical and still fail the purpose.
+Sentence-placement questions reward sentences that continue the
+paragraph's topic and set up the next sentence's reference.
+
+
+=== ACT § 3 Math — the formulas worth memorizing ===
+
+Linear: slope m = (y2 − y1)/(x2 − x1); slope-intercept y = mx + b;
+point-slope y − y1 = m(x − x1). Perpendicular slopes multiply to -1.
+
+Quadratics: x = [−b ± √(b² − 4ac)] / 2a. Discriminant positive gives
+two real roots, zero gives one, negative gives two complex roots.
+Vertex at x = −b/2a.
+
+Geometry: triangle area = bh/2; circle A = πr², C = 2πr; cylinder
+V = πr²h; Pythagorean theorem a² + b² = c² and the distance formula
+it produces. A 30-60-90 triangle has sides 1 : √3 : 2; a 45-45-90
+has 1 : 1 : √2. Inscribed angles are half the central angle that
+intercepts the same arc.
+
+Trigonometry: SOH-CAH-TOA — sin = opposite/hypotenuse, cos =
+adjacent/hypotenuse, tan = opposite/adjacent. Law of sines:
+a/sin A = b/sin B = c/sin C. Law of cosines: c² = a² + b² − 2ab·cos C.
+On the unit circle, (cos θ, sin θ) is the point at angle θ; the
+reference angle folds every angle into the first quadrant.
+
+Advanced topics: log_b(x) = y means b^y = x; log(xy) = log x + log y.
+A matrix stores rows of numbers; matrix addition is entry-by-entry
+and multiplication is row-by-column. i² = −1, so (3 + 2i)(1 − i) is
+ordinary FOIL plus one substitution. Arithmetic sequences add the
+same step; geometric sequences multiply by the same ratio.
+
+Statistics: mean = sum/count; median is the middle value of an
+ordered list. The probability of independent events multiplies;
+the probability of "at least one" is usually fastest as
+1 − P(none). Combinations C(n,k) = n!/(k!(n−k)!) count unordered
+groups; permutations count ordered arrangements.
+
+
+=== ACT § 4 Reading and Science — method ===
+
+Reading. Read for the argument, not the details: what is the author
+claiming, and how does each paragraph serve that claim? Inference
+questions want the smallest step beyond the text — the option that
+leaps furthest is usually wrong. Word-in-context questions test the
+rare secondary meaning, so replace the word and check the sentence
+still means the same thing. On paired passages, mark each author's
+position in one phrase before reading the options.
+
+Science. The passage is the lab report; the questions are the data
+audit. Find the relevant table or figure first, then answer — most
+wrong options describe a trend the data doesn't show. Trend
+questions: pick two x-values, compute the y-change, and compare —
+do not trust a visual impression. For conflicting-viewpoints
+passages, one line summarizing each scientist's mechanism kills
+half the distractors before you read them.
+
+Pacing. English ~42s/question, Math ~66s, Reading ~66s, Science 60s.
+In the enhanced format unanswered questions cost the same as wrong
+ones — never leave blanks; flag and return.
+
+
+=== ACT § 5 Honest limits ===
+
+This app's score readouts are practice readiness, not predicted ACT
+scores — official score conversion tables are not public and the
+real exam's field-test sections change every administration. Full
+mocks here run the real enhanced-ACT section counts and timings,
+but practice stamina and test-center conditions are different from
+a phone screen. For an official score estimate, take one of ACT's
+free released practice tests under real timing.

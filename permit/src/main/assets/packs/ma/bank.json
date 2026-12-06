@@ -1,0 +1,1036 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "ma_driver_handbook",
+ "sections": {
+  "license": 6,
+  "signs": 10,
+  "rules": 12,
+  "driver": 8,
+  "laws": 6,
+  "conditions": 6,
+  "freeway": 7,
+  "vehicle": 5
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "MA § 1.1",
+   "kind": "recall",
+   "prompt": "What is required for a permanent resident of Massachusetts who is in active military service when driving in the state?",
+   "options": [
+    "You are not required to have a license if on active duty.",
+    "You must have a valid Massachusetts driver's license.",
+    "You can use an expired Massachusetts license for 90 days after discharge.",
+    "You may drive with a foreign military license for up to 30 days."
+   ],
+   "correct_idx": 1,
+   "answer": "You must have a valid Massachusetts driver's license.",
+   "quote": "If you are a permanent resident of the Commonwealth, you must have a valid Massachusetts license. Following are exceptions:",
+   "chip": "MA § 1.1 Eligibility, REAL ID, License Classes & Restrictions",
+   "section": "license"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "MA § 1.3",
+   "kind": "recall",
+   "prompt": "When converting a driver's permit from another country, what is a requirement for the driving record?",
+   "options": [
+    "Driving records must be at least 60 days old",
+    "Driving records must be no more than 30 days old",
+    "Driving records must be submitted in electronic format",
+    "Driving records must be translated by the RMV"
+   ],
+   "correct_idx": 1,
+   "answer": "Driving records must be no more than 30 days old",
+   "quote": "Driving records must be no more than 30 days old. See Mass.Gov/RMV for the translation policy for foreign language documents.",
+   "chip": "MA § 1.3 Taking the Road Test & License Conversion",
+   "section": "license"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "MA § 1.4",
+   "kind": "recall",
+   "prompt": "If you request a hearing, what must you do?",
+   "options": [
+    "The reflectors must be visible up to 600 feet from all sides",
+    "You will avoid being sideswiped or shaken by air turbulence",
+    "Pay a $25 filing fee to the RMV",
+    "If you request a hearing, you must pay a $15 filing fee to the RMV"
+   ],
+   "correct_idx": 2,
+   "answer": "Pay a $25 filing fee to the RMV",
+   "quote": "If you request a hearing, you must pay a $25 filing fee to the RMV.",
+   "chip": "MA § 1.4 Motor Vehicle Violations, Surchargeable Events & Driver Retraining",
+   "section": "license"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "MA § 1.5",
+   "kind": "recall",
+   "prompt": "What must a driver do immediately if their license is suspended or revoked by the RMV?",
+   "options": [
+    "Continue driving until the suspension is lifted",
+    "Drive only during daylight hours",
+    "Stop driving immediately and do not operate any motor vehicle",
+    "Contact the RMV to request a hearing before stopping"
+   ],
+   "correct_idx": 2,
+   "answer": "Stop driving immediately and do not operate any motor vehicle",
+   "quote": "If the RMV suspends or revokes your driver’s license, you must stop driving immediately. You have lost your driving privileges. It is illegal for you to operate any motor vehicle.",
+   "chip": "MA § 1.5 License Suspension, Revocation & Nonrenewal",
+   "section": "license"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "MA § 2.1",
+   "kind": "recall",
+   "prompt": "What should a driver do when the bottom yellow light of a Pedestrian Hybrid Beacon is flashing?",
+   "options": [
+    "proceed with caution",
+    "ignore the signal",
+    "slow down",
+    "stop immediately"
+   ],
+   "correct_idx": 2,
+   "answer": "slow down",
+   "quote": "When the bottom yellow light is flashing, you must slow down. When the bottom yellow light is solid, you must prepare to stop.",
+   "chip": "MA § 2.1 Traffic Signals & Pedestrian Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "MA § 3.1",
+   "kind": "recall",
+   "prompt": "If you have a truck and plow for compensation, what must you do?",
+   "options": [
+    "Glass tinting is allowed on passenger vehicles, but there are restrictions",
+    "Even if you win the case, it will not change the requirement for you to take an alcohol education course",
+    "The lines may be solid or broken (long dashes), single or double",
+    "Have commercial plates"
+   ],
+   "correct_idx": 3,
+   "answer": "Have commercial plates",
+   "quote": "If you have a truck and plow for compensation, you must have commercial plates.",
+   "chip": "MA § 3.1 Vulnerable Road Users, Pedestrians, Bicycles & Motorcycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "MA § 3.3",
+   "kind": "recall",
+   "prompt": "When you see an emergency vehicle stopped on the side of the road, what should you do?",
+   "options": [
+    "Speed up to get past the emergency vehicle quickly",
+    "Drive as close as possible to the emergency vehicle to warn other drivers",
+    "Stay in your current lane and ignore the emergency vehicle",
+    "Move over to a lane that is not next to the emergency vehicle if possible"
+   ],
+   "correct_idx": 3,
+   "answer": "Move over to a lane that is not next to the emergency vehicle if possible",
+   "quote": "If you are on a highway with at least four lanes (at least two of which allow travel in the same direction you are heading), yield the right-ofway by safely “moving over” to a lane that is not next to the lane the emergency, highway, or recovery vehicle is occupying.",
+   "chip": "MA § 3.3 Right-of-Way & Passing Rules",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "MA § 4.1",
+   "kind": "recall",
+   "prompt": "When driving near playgrounds or schoolyards, what should a defensive driver be especially aware of?",
+   "options": [
+    "Children, pedestrians, and bicyclists may be hidden from sight.",
+    "Other drivers may always follow traffic signals correctly.",
+    "Right-of-way is something you take, not something you give.",
+    "You should never look at crosswalks because they are unreliable."
+   ],
+   "correct_idx": 0,
+   "answer": "Children, pedestrians, and bicyclists may be hidden from sight.",
+   "quote": "• Always pay close attention near playgrounds, schoolyards, and shopping centers. Children, pedestrians, and bicyclists may be hidden from sight.",
+   "chip": "MA § 4.1 Distracted Driving, Hands-Free Law & Defensive Driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "MA § 4.2",
+   "kind": "recall",
+   "prompt": "What must a person do to reinstate a suspended or revoked license in Massachusetts after an OUI conviction?",
+   "options": [
+    "You must complete a driver education course before paying any fees",
+    "You must attend a public hearing before the Department of Transportation",
+    "You must pay a fee to reinstate a suspended or revoked license",
+    "You must file an appeal with the Massachusetts Supreme Court"
+   ],
+   "correct_idx": 2,
+   "answer": "You must pay a fee to reinstate a suspended or revoked license",
+   "quote": "You must pay a fee to reinstate a suspended or revoked license. Most fees are $100.",
+   "chip": "MA § 4.2 Alcohol, Drugs, OUI Penalties & Ignition Interlock",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "MA § 5.3",
+   "kind": "recall",
+   "prompt": "What must a driver do if they are involved in a crash that causes injury or $1,000 or more in property damage?",
+   "options": [
+    "Call the police but do not file a report with the RMV.",
+    "File a written report with the RMV within five days of the crash.",
+    "Move all vehicles to the side of the road and leave the scene immediately.",
+    "Report the crash only to the insurance company within 10 days."
+   ],
+   "correct_idx": 1,
+   "answer": "File a written report with the RMV within five days of the crash.",
+   "quote": "You must file a written report with the RMV within five days of the crash. If you are required to file a crash report, but you do not, you can be fined and your license can be suspended or revoked.",
+   "chip": "MA § 5.3 Traffic Crashes, Hit-and-Run & Crash Reporting",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "MA § 6.2",
+   "kind": "recall",
+   "prompt": "What does a sign with a red circle and a diagonal slash indicate?",
+   "options": [
+    "It warns of a school zone ahead.",
+    "It shows the speed limit for the area.",
+    "It directs you to a gas station nearby.",
+    "It means that something is prohibited."
+   ],
+   "correct_idx": 3,
+   "answer": "It means that something is prohibited.",
+   "quote": "Signs that use a red circle with a diagonal slash mean that something is prohibited.",
+   "chip": "MA § 6.2 Rain, Fog, Winter Driving & Railroad Crossings",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "MA § 7.1",
+   "kind": "recall",
+   "prompt": "When following another vehicle on the road, how much space should you keep between your car and the vehicle in front of you under good road conditions?",
+   "options": [
+    "Keep at least four seconds behind a motorcycle.",
+    "Use the three-second rule to keep a safe distance.",
+    "Keep one second behind all vehicles.",
+    "Keep at least ten seconds from heavy equipment."
+   ],
+   "correct_idx": 1,
+   "answer": "Use the three-second rule to keep a safe distance.",
+   "quote": "• Use the \"three-second\" rule to keep a safe distance from the vehicle in front of you. Pick an object in front of you, like a sign post or a tree.",
+   "chip": "MA § 7.1 Safe Distances Around Your Car",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "MA § 7.2",
+   "kind": "recall",
+   "prompt": "When driving on a highway, what should you do if you come to a curve and cannot see ahead?",
+   "options": [
+    "Enter the highway from the middle lane",
+    "Drive in the restricted lane unless turning",
+    "Ride two abreast on the breakdown lane",
+    "Keep to the right and slow down"
+   ],
+   "correct_idx": 3,
+   "answer": "Keep to the right and slow down",
+   "quote": "• If you come to a curve in the road and cannot see ahead, keep to the right and slow down. The use of breakdown lanes as travel lanes is very restricted, and hours of use are posted clearly.",
+   "chip": "MA § 7.2 Highway Driving, Ramps & Expressways",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "MA § 2.2",
+   "kind": "recall",
+   "prompt": "What must a Massachusetts driver do for pedestrians entering or using a crosswalk in the driver's path?",
+   "options": [
+    "Stop only if they are children",
+    "Sound the horn and continue slowly",
+    "Proceed if the driver has a green light",
+    "Yield to them"
+   ],
+   "correct_idx": 3,
+   "answer": "Yield to them",
+   "quote": "• You must yield to pedestrians entering or using a crosswalk in your travel path.",
+   "chip": "MA § 2.2 Traffic Signs & Work Zones",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "MA § 2.2",
+   "kind": "recall",
+   "prompt": "What does Massachusetts law prohibit at a crosswalk?",
+   "options": [
+    "Using a crosswalk outside an intersection",
+    "Stopping before the crosswalk",
+    "Yielding to pedestrians already crossing",
+    "Letting your vehicle block the crosswalk"
+   ],
+   "correct_idx": 3,
+   "answer": "Letting your vehicle block the crosswalk",
+   "quote": "• Never let your vehicle block a crosswalk.",
+   "chip": "MA § 2.2 Traffic Signs & Work Zones",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "MA § 2.2",
+   "kind": "recall",
+   "prompt": "What must a driver do when another vehicle is stopped or slowing for a pedestrian?",
+   "options": [
+    "Never pass that vehicle",
+    "Sound the horn before passing",
+    "Pass carefully on the right",
+    "Pass if the pedestrian is not visible"
+   ],
+   "correct_idx": 0,
+   "answer": "Never pass that vehicle",
+   "quote": "• Never pass a vehicle that is stopped or slowing for a pedestrian.",
+   "chip": "MA § 2.2 Traffic Signs & Work Zones",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "MA § 2.1",
+   "kind": "recall",
+   "prompt": "Can a driver be ticketed for driving 40 mph in heavy rain on a highway posted at 50 mph?",
+   "options": [
+    "No, the posted limit is always legal",
+    "Only in a work zone",
+    "Yes, speed must fit conditions even below the posted limit",
+    "Only if a crash occurs"
+   ],
+   "correct_idx": 2,
+   "answer": "Yes, speed must fit conditions even below the posted limit",
+   "quote": "If you drive 40 mph in a heavy rainstorm on a highway with a speed limit of 50 mph, you can get a ticket for driving too fast.",
+   "chip": "MA § 2.1 Traffic Signals & Pedestrian Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "MA § 3.3",
+   "kind": "recall",
+   "prompt": "What must a driver do for a visually impaired person crossing the street?",
+   "options": [
+    "Wave the person across",
+    "Pass if the lane beside them is clear",
+    "Honk once and proceed slowly",
+    "Remain stopped until the person has safely crossed"
+   ],
+   "correct_idx": 3,
+   "answer": "Remain stopped until the person has safely crossed",
+   "quote": "You must remain stopped until the person has safely crossed.",
+   "chip": "MA § 3.3 Right-of-Way & Passing Rules",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "MA § 7.2",
+   "kind": "recall",
+   "prompt": "What does the Massachusetts manual say about changing lanes in the middle of an intersection?",
+   "options": [
+    "It is required before turning",
+    "It is permitted when traffic is light",
+    "It is illegal only on highways",
+    "It is illegal and dangerous"
+   ],
+   "correct_idx": 3,
+   "answer": "It is illegal and dangerous",
+   "quote": "• Never change lanes in the middle of an intersection.",
+   "chip": "MA § 7.2 Highway Driving, Ramps & Expressways",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "MA § 7.2",
+   "kind": "recall",
+   "prompt": "When may a driver use a highway breakdown lane for travel?",
+   "options": [
+    "Whenever traffic is congested",
+    "Only during specifically allowed times where permitted",
+    "For passing at any time",
+    "Never under any circumstances"
+   ],
+   "correct_idx": 1,
+   "answer": "Only during specifically allowed times where permitted",
+   "quote": "• As a general rule, do not use a highway breakdown lane for travel or passing.",
+   "chip": "MA § 7.2 Highway Driving, Ramps & Expressways",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "MA § 5.1",
+   "kind": "recall",
+   "prompt": "About what share of motor-vehicle fatalities involve speeding?",
+   "options": [
+    "About one-third",
+    "About one-tenth",
+    "Nearly all",
+    "About one-half"
+   ],
+   "correct_idx": 0,
+   "answer": "About one-third",
+   "quote": "About one-third of all motor vehicle fatalities involve speeding.",
+   "chip": "MA § 5.1 Dangers of Speeding & Speed Limits",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "MA § 1.4",
+   "kind": "recall",
+   "prompt": "How does Massachusetts law describe driving?",
+   "options": [
+    "A privilege only for commercial drivers",
+    "A right for all licensed residents",
+    "A constitutional right",
+    "A privilege, not a right"
+   ],
+   "correct_idx": 3,
+   "answer": "A privilege, not a right",
+   "quote": "Driving in Massachusetts is a privilege.",
+   "chip": "MA § 1.4 Motor Vehicle Violations, Surchargeable Events & Driver Retraining",
+   "section": "license"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "MA § 4.1",
+   "kind": "recall",
+   "prompt": "What earphone rule applies to a Massachusetts driver age 18 or older using a cell phone?",
+   "options": [
+    "Two earplugs may always be used",
+    "One earplug may be used",
+    "No earplug may ever be used",
+    "Earplugs may be used only at night"
+   ],
+   "correct_idx": 1,
+   "answer": "One earplug may be used",
+   "quote": "If you are 18 or older, you can use one earplug for use with a cell phone.",
+   "chip": "MA § 4.1 Distracted Driving, Hands-Free Law & Defensive Driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "MA § 4.1",
+   "kind": "recall",
+   "prompt": "Under Massachusetts law, which of the following is allowed for a driver 18 or older while operating a vehicle?",
+   "options": [
+    "Using a mobile phone in hands-free mode with the device mounted on the dashboard.",
+    "Wearing both earbuds of a wireless headphone while driving.",
+    "Watching a television installed in the front seat while driving.",
+    "Holding a mobile phone to send a text message while driving on a highway."
+   ],
+   "correct_idx": 0,
+   "answer": "Using a mobile phone in hands-free mode with the device mounted on the dashboard.",
+   "quote": "Drivers 18 and Older Drivers 18 and older can only use mobile electronic devices in “handsfree” mode while driving. This means that devices cannot be held, cannot be touched except to activate “hands-free” mode, and must be installed or mounted to the windshield, dashboard, or center console and not interfere with driving.",
+   "chip": "MA § 4.1 Distracted Driving, Hands-Free Law & Defensive Driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "MA § 6.1",
+   "kind": "recall",
+   "prompt": "When should you use high beam headlights?",
+   "options": [
+    "Use high beams when you are within 500 feet of an oncoming vehicle.",
+    "Use high beams when you are within 200 feet of a vehicle traveling ahead.",
+    "Use high beams whenever you cannot see the road surface ahead.",
+    "Only use high beams in dark areas where you cannot see the road surface ahead."
+   ],
+   "correct_idx": 3,
+   "answer": "Only use high beams in dark areas where you cannot see the road surface ahead.",
+   "quote": "• Only use high beams in dark areas where you cannot see the road surface ahead.",
+   "chip": "MA § 6.1 Braking, Headlights, Night & Drowsy Driving",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "MA § 7.1",
+   "kind": "recall",
+   "prompt": "When driving in Massachusetts, how much space should you keep between your vehicle and a motorcycle?",
+   "options": [
+    "At least four seconds",
+    "Three seconds",
+    "One to two seconds",
+    "The same as for a car"
+   ],
+   "correct_idx": 0,
+   "answer": "At least four seconds",
+   "quote": "• Keep more space (at least four seconds) behind a motorcycle than you would for another vehicle.",
+   "chip": "MA § 7.1 Safe Distances Around Your Car",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "MA § 6.1",
+   "kind": "recall",
+   "prompt": "How far does a vehicle traveling at 60 mph need to stop safely on dry, level, clear pavement?",
+   "options": [
+    "About 215 feet",
+    "About 104 feet",
+    "About 156 feet",
+    "About 292 feet"
+   ],
+   "correct_idx": 3,
+   "answer": "About 292 feet",
+   "quote": "For a vehicle traveling 60 MPH, the total stopping distance is 292 ft (66 ft reaction time plus 226 ft breaking time).",
+   "chip": "MA § 6.1 Braking, Headlights, Night & Drowsy Driving",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "MA § 5.1",
+   "kind": "recall",
+   "prompt": "Under what conditions would driving over 40 mph be considered unreasonable and improper?",
+   "options": [
+    "in a school zone",
+    "in a thickly settled or business district with a 25 mph limit",
+    "on a limited-access highway",
+    "outside a thickly settled or business district"
+   ],
+   "correct_idx": 3,
+   "answer": "outside a thickly settled or business district",
+   "quote": "• 40 mph outside a thickly settled or business district",
+   "chip": "MA § 5.1 Dangers of Speeding & Speed Limits",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "MA § 5.1",
+   "kind": "recall",
+   "prompt": "Under what condition must a driver always reduce their speed, even if the posted speed limit is higher?",
+   "options": [
+    "When the driver is in a hurry and needs to reach their destination quickly",
+    "When road conditions are poor or there are hazards",
+    "When the driver is confident in their ability to control the vehicle at high speeds",
+    "When there are no other vehicles on the road"
+   ],
+   "correct_idx": 1,
+   "answer": "When road conditions are poor or there are hazards",
+   "quote": "You must lower your speed if there are poor driving conditions or hazards. It does not matter if the posted speed limit is higher.",
+   "chip": "MA § 5.1 Dangers of Speeding & Speed Limits",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "MA § 2.1",
+   "kind": "recall",
+   "prompt": "You are driving in a thickly settled district where buildings are fewer than 200 feet apart for a distance of 1/4 mile or more. What is the default speed limit in this area unless otherwise posted?",
+   "options": [
+    "50 mph",
+    "30 mph",
+    "40 mph",
+    "25 mph"
+   ],
+   "correct_idx": 3,
+   "answer": "25 mph",
+   "quote": "Some communities have a thickly settled speed limit of 25 mph unless posted otherwise (per M.G.L. c90, Section 17c). Signs are posted at all entrances to these cities and towns.",
+   "chip": "MA § 2.1 Traffic Signals & Pedestrian Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "MA § 2.1",
+   "kind": "recall",
+   "prompt": "You approach an intersection with a flashing red circle signal. What must you do before proceeding?",
+   "options": [
+    "Come to a complete stop, then proceed when it is safe after obeying right-of-way laws.",
+    "Slow down and proceed carefully without stopping if no other vehicles are present.",
+    "Continue through the intersection as if the signal was not there.",
+    "Stop only if there is a white stop line or crosswalk; otherwise, you may drive through."
+   ],
+   "correct_idx": 0,
+   "answer": "Come to a complete stop, then proceed when it is safe after obeying right-of-way laws.",
+   "quote": "A flashing red circle means the same as a STOP sign. Come to a complete stop. Obey the right-of-way laws and proceed when it is safe. If there is a white stop line or crosswalk line, you must stop before the line.",
+   "chip": "MA § 2.1 Traffic Signals & Pedestrian Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "MA § 3.1",
+   "kind": "recall",
+   "prompt": "What requirement must be met to legally drive a limited use vehicle in Massachusetts?",
+   "options": [
+    "You can drive a limited use vehicle on any road with a speed limit of 50 mph or higher.",
+    "You can drive a limited use vehicle without any driver’s license or learner’s permit.",
+    "A limited use vehicle can be driven on a limited-access highway as long as the speed limit is 40 mph or lower.",
+    "You must have a valid Class D driver’s license if the vehicle is a passenger vehicle."
+   ],
+   "correct_idx": 3,
+   "answer": "You must have a valid Class D driver’s license if the vehicle is a passenger vehicle.",
+   "quote": "You must have a valid driver’s license or learner’s permit to drive a limited use vehicle. If the limited use vehicle is a motorcycle, the license or permit must be Class M.",
+   "chip": "MA § 3.1 Vulnerable Road Users, Pedestrians, Bicycles & Motorcycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "MA § 3.1",
+   "kind": "recall",
+   "prompt": "When driving a moped in Massachusetts, what is the maximum speed you are allowed to travel?",
+   "options": [
+    "30 miles per hour",
+    "25 miles per hour",
+    "50 miles per hour",
+    "40 miles per hour"
+   ],
+   "correct_idx": 1,
+   "answer": "25 miles per hour",
+   "quote": "• Do not drive faster than 25 mph.",
+   "chip": "MA § 3.1 Vulnerable Road Users, Pedestrians, Bicycles & Motorcycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "MA § 1.1",
+   "kind": "recall",
+   "prompt": "When can a Massachusetts driver's license be renewed before it expires?",
+   "options": [
+    "Up to six months before its expiration date",
+    "Up to two years before its expiration date",
+    "Only after it has expired",
+    "Up to one year before its expiration date"
+   ],
+   "correct_idx": 3,
+   "answer": "Up to one year before its expiration date",
+   "quote": "You can renew your license or ID up to one year before its expiration date. Vertical licenses and identification cards with the words \"Under 21\" printed on them are issued to anyone who obtains or renews a license or identification card while under the age of 21.",
+   "chip": "MA § 1.1 Eligibility, REAL ID, License Classes & Restrictions",
+   "section": "license"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "MA § 4.2",
+   "kind": "recall",
+   "prompt": "What is required for someone whose license was suspended for two years or more due to an OUI conviction in Massachusetts?",
+   "options": [
+    "Passing a learner’s permit exam and road test before reinstating the license",
+    "Paying a $100 reinstatement fee and attending a court hearing",
+    "Completing an alcohol education course to reduce the suspension period",
+    "Providing a doctor’s note to prove sobriety before reinstating the license"
+   ],
+   "correct_idx": 0,
+   "answer": "Passing a learner’s permit exam and road test before reinstating the license",
+   "quote": "For license suspensions of two years or more, you must also pass a learner’s permit exam and road test to reinstate your license. You must provide identification documents to take a learner’s permit exam and road test (see Mass.Gov/ID).",
+   "chip": "MA § 4.2 Alcohol, Drugs, OUI Penalties & Ignition Interlock",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "MA § 7.2",
+   "kind": "recall",
+   "prompt": "When driving on a highway with multiple lanes in your direction, when should you use the left lane instead of the right lane?",
+   "options": [
+    "To drive faster than the posted speed limit",
+    "To make a left turn",
+    "To pass another vehicle",
+    "To avoid traffic congestion in the right lane"
+   ],
+   "correct_idx": 2,
+   "answer": "To pass another vehicle",
+   "quote": "On roadways with two or more lanes in your travel direction, use the right lane for driving unless...\n\n• You are passing another vehicle.",
+   "chip": "MA § 7.2 Highway Driving, Ramps & Expressways",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "MA § 7.2",
+   "kind": "recall",
+   "prompt": "When leaving the highway via an exit ramp, what should a driver do?",
+   "options": [
+    "Slow to the posted exit ramp speed limit.",
+    "Increase speed to clear the ramp quickly.",
+    "Drive at the same speed as on the highway.",
+    "Ignore the speed limit if traffic is light."
+   ],
+   "correct_idx": 0,
+   "answer": "Slow to the posted exit ramp speed limit.",
+   "quote": "• As you leave the highway and drive along the exit ramp, slow to the posted exit ramp speed limit.",
+   "chip": "MA § 7.2 Highway Driving, Ramps & Expressways",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "MA § 8.2",
+   "kind": "recall",
+   "prompt": "What is the fine for a driver in Massachusetts if a passenger aged 12 to 15 is not wearing a safety belt in a passenger motor vehicle?",
+   "options": [
+    "A driver can be fined $25 for each passenger aged 12 to 15 who is wearing a safety belt.",
+    "A driver can be fined $25 for each passenger aged 12 to 15 who is not wearing a child passenger restraint.",
+    "A driver can be fined $25 for each passenger aged 12 to 15 who is wearing a child passenger restraint.",
+    "A driver can be fined $25 for each passenger aged 12 to 15 who is not wearing a safety belt."
+   ],
+   "correct_idx": 3,
+   "answer": "A driver can be fined $25 for each passenger aged 12 to 15 who is not wearing a safety belt.",
+   "quote": "• A driver can also be fined $25 for each passenger age 12, 13, 14, or 15 who is not wearing a safety belt. You can only get a fine for the safety belt law when you are stopped for a traffic violation.",
+   "chip": "MA § 8.2 Passenger Vehicle Safety, Seat Belts, Child Restraints & Air Bags",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "MA § 8.2",
+   "kind": "recall",
+   "prompt": "Under Massachusetts law, when must a child be secured in a federally approved child passenger restraint?",
+   "options": [
+    "Until the child is at least seven years old or at least fifty-four inches tall",
+    "Until the child is at least eight years old or at least fifty-seven inches tall",
+    "Until the child is at least nine years old or at least sixty inches tall",
+    "Until the child is at least six years old or at least fifty-five inches tall"
+   ],
+   "correct_idx": 1,
+   "answer": "Until the child is at least eight years old or at least fifty-seven inches tall",
+   "quote": "Infants and small children must sit in federally approved child passenger restraints until they...\n\n1. Are at least eight years old or\n\n2. At least fifty-seven inches tall Children at least eight years old or at least fifty-seven inches tall must wear safety belts.",
+   "chip": "MA § 8.2 Passenger Vehicle Safety, Seat Belts, Child Restraints & Air Bags",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "MA § 4.1",
+   "kind": "recall",
+   "prompt": "What should a driver do if they notice their vehicle pulling to one side when braking?",
+   "options": [
+    "Ignore the issue unless it becomes more severe.",
+    "Have the brakes inspected immediately by a qualified mechanic.",
+    "Drive more carefully and avoid sudden stops until the problem resolves.",
+    "Check the tire pressure and rotate the tires as recommended."
+   ],
+   "correct_idx": 1,
+   "answer": "Have the brakes inspected immediately by a qualified mechanic.",
+   "quote": "If you think you have a problem, have your brakes inspected immediately. If you feel the vehicle pull to one side when you brake, your brakes may need adjustment or repair. Check your tires for proper inflation and wear.",
+   "chip": "MA § 4.1 Distracted Driving, Hands-Free Law & Defensive Driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "MA § 4.1",
+   "kind": "recall",
+   "prompt": "If you cause a crash while using a mobile electronic device, what legal consequences will you face?",
+   "options": [
+    "Criminal charges and loss of your license",
+    "A temporary suspension of your vehicle registration",
+    "Mandatory completion of a defensive driving course",
+    "A fine of $500 and insurance surcharge"
+   ],
+   "correct_idx": 0,
+   "answer": "Criminal charges and loss of your license",
+   "quote": "If you crash because you were using a mobile electronic device, you will face criminal charges and lose your license.",
+   "chip": "MA § 4.1 Distracted Driving, Hands-Free Law & Defensive Driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "MA § 4.1",
+   "kind": "recall",
+   "prompt": "Under what condition should a driver never operate a vehicle?",
+   "options": [
+    "When the driver is wearing sunglasses indoors",
+    "When the driver is listening to loud music",
+    "When the driver is very tired",
+    "When the driver is eating a large meal"
+   ],
+   "correct_idx": 2,
+   "answer": "When the driver is very tired",
+   "quote": "You should never drive in the following cases:\n\n• When you have been drinking alcohol",
+   "chip": "MA § 4.1 Distracted Driving, Hands-Free Law & Defensive Driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "MA § 8.1",
+   "kind": "recall",
+   "prompt": "Under Massachusetts law, what must a junior operator do if they want to drive between 12:30 a.m. and 5:00 a.m.?",
+   "options": [
+    "Be at least 18 years old and have no passenger restrictions.",
+    "Be accompanied by a parent or legal guardian in the vehicle.",
+    "Have a valid senior driver's license in the vehicle.",
+    "Be driving alone but have a signed waiver from the DMV."
+   ],
+   "correct_idx": 1,
+   "answer": "Be accompanied by a parent or legal guardian in the vehicle.",
+   "quote": "•    As the holder of a JOL, you may not operate a motor vehicle between 12:30 a.m. and 5:00 a.m. unless you are accompanied by one of your\n\nparents or your legal guardian. If you are found operating a motor vehicle in violation of this restriction, you may be charged with operating a motor vehicle without being licensed.",
+   "chip": "MA § 8.1 Junior Operator License (JOL) Law & Permit Restrictions",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "MA § 8.1",
+   "kind": "recall",
+   "prompt": "What is a requirement for someone between the ages of 16 1/2 and 18 to obtain a Junior Operator License in Massachusetts?",
+   "options": [
+    "Have a valid learner's permit for at least nine consecutive months before taking the road test.",
+    "Have a valid learner's permit for at least six consecutive months before taking the road test.",
+    "Have a valid learner's permit for at least three consecutive months before taking the road test.",
+    "Have a valid learner's permit for at least twelve consecutive months before taking the road test."
+   ],
+   "correct_idx": 1,
+   "answer": "Have a valid learner's permit for at least six consecutive months before taking the road test.",
+   "quote": "•   Have a valid learner's permit for at least six consecutive months The Junior Operator License Law\n\nbefore taking the road test.",
+   "chip": "MA § 8.1 Junior Operator License (JOL) Law & Permit Restrictions",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "MA § 8.1",
+   "kind": "recall",
+   "prompt": "What is the penalty for a first offense of violating the passenger or night restriction for a junior operator license holder in Massachusetts?",
+   "options": [
+    "A 60-day license suspension",
+    "A 90-day license suspension",
+    "A 180-day license suspension",
+    "A one-year license suspension"
+   ],
+   "correct_idx": 0,
+   "answer": "A 60-day license suspension",
+   "quote": "•    If you violate the passenger restriction or the night restriction, you will be subject to a license suspension of 60 days for a first offense, 180 days for a second offense, and one year for subsequent offenses.",
+   "chip": "MA § 8.1 Junior Operator License (JOL) Law & Permit Restrictions",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "MA § 6.1",
+   "kind": "recall",
+   "prompt": "When driving on dry, level pavement, how much distance is needed to stop a vehicle traveling at 60 mph?",
+   "options": [
+    "About 215 feet, which is the average stopping distance for all speeds.",
+    "About 160 feet, which is the distance needed for braking only.",
+    "About 104 feet, which is similar to the length of a school bus.",
+    "About 292 feet, which is almost the length of a football field."
+   ],
+   "correct_idx": 3,
+   "answer": "About 292 feet, which is almost the length of a football field.",
+   "quote": "• At 60 mph, it takes about 292 feet (almost a whole football field) to react to a hazard, step on the brake, and safely stop.",
+   "chip": "MA § 6.1 Braking, Headlights, Night & Drowsy Driving",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "MA § 6.1",
+   "kind": "recall",
+   "prompt": "When driving at night, what should you do if another driver flashes their headlights at you?",
+   "options": [
+    "Your headlights are working properly and you should continue as is.",
+    "You should immediately turn on your high beams to signal back.",
+    "Your headlights may be off or your high beams may be on.",
+    "You should check your mirrors to see if there is a police car behind you."
+   ],
+   "correct_idx": 2,
+   "answer": "Your headlights may be off or your high beams may be on.",
+   "quote": "• If another driver flashes headlights at you, your headlights may be off or your high beams may be on.",
+   "chip": "MA § 6.1 Braking, Headlights, Night & Drowsy Driving",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "MA § 6.1",
+   "kind": "recall",
+   "prompt": "You are driving at night and a driver approaching you is using high beams. What should you do if they do not switch to low beams?",
+   "options": [
+    "Speed up to pass them quickly.",
+    "Flash your headlights rapidly to warn them.",
+    "Stay to the right and do not turn on your high beams.",
+    "Turn on your high beams to signal them to switch."
+   ],
+   "correct_idx": 2,
+   "answer": "Stay to the right and do not turn on your high beams.",
+   "quote": "If the driver does not change to low beams, stay to the right and do not turn on your high beams.",
+   "chip": "MA § 6.1 Braking, Headlights, Night & Drowsy Driving",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "MA § 5.1",
+   "kind": "recall",
+   "prompt": "Unless posted otherwise, your speed would not be reasonable and proper if you drive over what speed in a thickly settled or business district?",
+   "options": [
+    "50 mph in a thickly settled or business district",
+    "40 mph in a thickly settled or business district",
+    "25 mph in a thickly settled or business district",
+    "30 mph in a thickly settled or business district"
+   ],
+   "correct_idx": 3,
+   "answer": "30 mph in a thickly settled or business district",
+   "quote": "Unless posted otherwise, your speed would not be reasonable and proper if you drive over...\n\n• 20 mph in a school zone\n\n• 30 mph in a thickly settled or business district (unless there are signs showing a 25 mph limit)",
+   "chip": "MA § 5.1 Dangers of Speeding & Speed Limits",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "MA § 2.1",
+   "kind": "recall",
+   "prompt": "You are driving near a Pedestrian Hybrid Beacon (PHB) when the top two red lights are flashing. What should you do?",
+   "options": [
+    "Continue driving at the same speed.",
+    "Honk your horn and proceed slowly.",
+    "Stop and proceed with caution if the way is clear.",
+    "Accelerate to clear the intersection quickly."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop and proceed with caution if the way is clear.",
+   "quote": "When the top two red lights are flashing, you must stop and proceed with caution if clear.",
+   "chip": "MA § 2.1 Traffic Signals & Pedestrian Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "MA § 2.1",
+   "kind": "recall",
+   "prompt": "You approach an intersection where a green arrow is showing in your direction. What must you do before turning?",
+   "options": [
+    "Check for a sign indicating the lane is only for turns in the direction of the arrow.",
+    "Make the turn only after ensuring pedestrians and oncoming vehicles are stopped for red lights.",
+    "Make the turn immediately without checking for pedestrians or oncoming traffic.",
+    "Wait for a red light to appear before making the turn."
+   ],
+   "correct_idx": 1,
+   "answer": "Make the turn only after ensuring pedestrians and oncoming vehicles are stopped for red lights.",
+   "quote": "When a green arrow displays for your turn, pedestrians and oncoming vehicles should be stopped for red lights. Look for signs saying the lane is only for turns in the direction of the arrow.",
+   "chip": "MA § 2.1 Traffic Signals & Pedestrian Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "MA § 3.1",
+   "kind": "recall",
+   "prompt": "What is a rule that applies to drivers of limited use vehicles in Massachusetts?",
+   "options": [
+    "You can drive a limited use vehicle on a limited-access highway if it is under 30 mph.",
+    "You can drive a limited use vehicle on any road with a speed limit up to 45 mph.",
+    "You can drive a limited use vehicle on any road with a speed limit up to 50 mph.",
+    "You cannot drive a limited use vehicle on a road with a speed limit faster than 40 mph."
+   ],
+   "correct_idx": 3,
+   "answer": "You cannot drive a limited use vehicle on a road with a speed limit faster than 40 mph.",
+   "quote": "You cannot drive a limited use vehicle on a limited-access or express state highway or any road with a speed limit faster than 40 mph.",
+   "chip": "MA § 3.1 Vulnerable Road Users, Pedestrians, Bicycles & Motorcycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "MA § 3.1",
+   "kind": "recall",
+   "prompt": "Under Massachusetts law, which of the following is a requirement for operating a Low Speed Vehicle (LSV)?",
+   "options": [
+    "Exceeding a speed of 25 mph on roads with a 30 mph speed limit",
+    "Having a valid Class D driver’s license or learner’s permit",
+    "Operating the vehicle in areas with heavy traffic",
+    "Driving on a limited access highway with a speed limit of 40 mph"
+   ],
+   "correct_idx": 1,
+   "answer": "Having a valid Class D driver’s license or learner’s permit",
+   "quote": "You must have a valid Class D driver’s license or learner’s permit to drive a low speed vehicle. You cannot drive a low speed vehicle on a limited access or express state highway or any road with a speed limit faster than 30 mph.",
+   "chip": "MA § 3.1 Vulnerable Road Users, Pedestrians, Bicycles & Motorcycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "MA § 3.1",
+   "kind": "recall",
+   "prompt": "When operating a motorized scooter in Massachusetts, which of the following is required by law?",
+   "options": [
+    "Driving on limited-access or express state highways.",
+    "Wearing a helmet that meets or exceeds the US DOT standard.",
+    "Carrying a passenger while riding.",
+    "Driving faster than 20 mph."
+   ],
+   "correct_idx": 1,
+   "answer": "Wearing a helmet that meets or exceeds the US DOT standard.",
+   "quote": "• Wear a helmet that meets or exceeds the US DOT standard.",
+   "chip": "MA § 3.1 Vulnerable Road Users, Pedestrians, Bicycles & Motorcycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "MA § 3.1",
+   "kind": "recall",
+   "prompt": "When passing a bicyclist at night, what should a driver do to ensure safety?",
+   "options": [
+    "Dim your headlights if a bicyclist is coming toward you.",
+    "Use high beams to signal the bicyclist.",
+    "Increase your speed to pass quickly.",
+    "Honk your horn repeatedly to warn the bicyclist."
+   ],
+   "correct_idx": 0,
+   "answer": "Dim your headlights if a bicyclist is coming toward you.",
+   "quote": "Dim your headlights at night if a bicyclist is coming toward you. Be aware that a bicyclist or moped rider might need to swerve suddenly, just like any other driver.",
+   "chip": "MA § 3.1 Vulnerable Road Users, Pedestrians, Bicycles & Motorcycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "MA § 3.1",
+   "kind": "recall",
+   "prompt": "When passing a vulnerable road user on a road without a designated bike lane, how much space must you leave between your vehicle and the road user?",
+   "options": [
+    "At least four feet",
+    "At least two feet",
+    "At least five feet",
+    "At least three feet"
+   ],
+   "correct_idx": 0,
+   "answer": "At least four feet",
+   "quote": "• Roller skates When you pass a vulnerable road user, you must leave a safe passing distance of at least four feet between your vehicle and the road user. If it is safe, you may use all or part of the lane next to you and you may cross the center line if necessary.",
+   "chip": "MA § 3.1 Vulnerable Road Users, Pedestrians, Bicycles & Motorcycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "MA § 2.1",
+   "kind": "recall",
+   "prompt": "You are approaching a traffic signal with a steady red circle. What must you do before proceeding?",
+   "options": [
+    "You may proceed if there are no pedestrians in the crosswalk.",
+    "You may turn right immediately without stopping.",
+    "You may turn left onto a one-way street without stopping.",
+    "Come to a complete stop and wait for the light to turn green."
+   ],
+   "correct_idx": 3,
+   "answer": "Come to a complete stop and wait for the light to turn green.",
+   "quote": "A steady red circle means “stop.” Do not go until the light turns green. You can make a right turn on a red light only after you come to a complete stop and yield to pedestrians or other vehicles in your path.",
+   "chip": "MA § 2.1 Traffic Signals & Pedestrian Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "MA § 5.1",
+   "kind": "recall",
+   "prompt": "When determining a safe speed to drive in Massachusetts, which of the following factors must a driver consider?",
+   "options": [
+    "The number of passengers in the vehicle, such as whether it is a single occupant or multiple people",
+    "Traffic conditions, such as the number of vehicles on the road and their speed",
+    "The type of music playing in the car, such as whether it is classical, rock, or pop",
+    "The color of the traffic signal light, such as whether it is red, yellow, or green"
+   ],
+   "correct_idx": 1,
+   "answer": "Traffic conditions, such as the number of vehicles on the road and their speed",
+   "quote": "You must never travel so fast that it is not safe. That is the fundamental speed law. Even if the speed limit is higher, your speed must be based on the following.",
+   "chip": "MA § 5.1 Dangers of Speeding & Speed Limits",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "MA § 3.1",
+   "kind": "recall",
+   "prompt": "When approaching a pedestrian who may be deaf or hard of hearing, what should a driver do?",
+   "options": [
+    "Speed up to pass quickly and avoid any potential delay, assuming they will notice your vehicle in time.",
+    "Assume they can hear your car and proceed if they do not move, as they may still be aware of your presence.",
+    "Honk your horn repeatedly to signal them to move out of the way, even if they may not be able to hear it.",
+    "Always yield, even if you have the right of way, because you cannot tell if they can hear your car."
+   ],
+   "correct_idx": 3,
+   "answer": "Always yield, even if you have the right of way, because you cannot tell if they can hear your car.",
+   "quote": "It is always safer for you to yield, even if you have the right of way, than it is to create an unsafe condition.",
+   "chip": "MA § 3.1 Vulnerable Road Users, Pedestrians, Bicycles & Motorcycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "MA § 3.1",
+   "kind": "recall",
+   "prompt": "When driving near senior centers, what should a driver do to ensure the safety of elderly pedestrians?",
+   "options": [
+    "Assume seniors will hear your horn and move out of the way.",
+    "Slow down and stop when necessary for a person walking in the street.",
+    "Speed up to clear the area quickly.",
+    "Only look ahead if there are no parked cars nearby."
+   ],
+   "correct_idx": 1,
+   "answer": "Slow down and stop when necessary for a person walking in the street.",
+   "quote": "Remember that you must slow down and stop when necessary for a person walking in the street. Always look ahead for places where pedestrians may be hidden, such as around a curve, at the top of a hill, or between parked cars.",
+   "chip": "MA § 3.1 Vulnerable Road Users, Pedestrians, Bicycles & Motorcycles",
+   "section": "rules"
+  }
+ ]
+}

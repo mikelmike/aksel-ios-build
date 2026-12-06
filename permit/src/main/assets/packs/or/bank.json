@@ -1,0 +1,1477 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "or_driver_handbook",
+ "sections": {
+  "conditions": 19,
+  "freeway": 3,
+  "laws": 7,
+  "license": 2,
+  "rules": 42,
+  "signs": 13
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "OR § 6.0",
+   "kind": "recall",
+   "prompt": "If you are 18 or older and need to board a commercial U.S. flight, which of the following is an acceptable form of identification as of May 2025?",
+   "options": [
+    "A foreign government-issued driver's license",
+    "A standard issue Oregon driver's license",
+    "A U.S. Passport or passport card",
+    "A state-issued identification card from another U.S. state"
+   ],
+   "correct_idx": 2,
+   "answer": "A U.S. Passport or passport card",
+   "quote": "A standard issue, non-\nREAL ID Oregon driver's\nlicense, instruction\npermit or identification\ncard is no longer\naccepted.\nAdditional acceptable",
+   "chip": "OR § 6.0 Oregon",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "OR § 7.0",
+   "kind": "recall",
+   "prompt": "When merging onto a freeway, what should a driver do to safely join the traffic already on the road?",
+   "options": [
+    "Speed up to match the speed of traffic already on the freeway and merge smoothly.",
+    "Signal other drivers to slow down before merging into traffic.",
+    "Slow down to match the speed of traffic already on the freeway and merge smoothly.",
+    "Stop completely before merging and wait for a gap in traffic."
+   ],
+   "correct_idx": 0,
+   "answer": "Speed up to match the speed of traffic already on the freeway and merge smoothly.",
+   "quote": "Adjust your\nspeed to match traffic already on the freeway. Keep moving\nif at all possible. Drivers behind you expect you to speed up\nrather than slow down.",
+   "chip": "OR § 7.0 Traffic Signals",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "OR § 7.0",
+   "kind": "recall",
+   "prompt": "When driving a large vehicle or towing a trailer, why should you slow down or stop before making a turn?",
+   "options": [
+    "Because large vehicles can stop quickly in tight spaces.",
+    "Because large vehicles require more room to turn than smaller vehicles.",
+    "Because large vehicles do not affect other drivers when turning.",
+    "Because large vehicles are easier to control at high speeds during turns."
+   ],
+   "correct_idx": 1,
+   "answer": "Because large vehicles require more room to turn than smaller vehicles.",
+   "quote": "Driving a Large Vehicle or Towing\nLarge vehicles or vehicles towing a trailer are longer, higher,\nand wider than other passenger vehicles. They take longer to\naccelerate and to stop, and require more room to turn.",
+   "chip": "OR § 7.0 Traffic Signals",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "OR § 7.0",
+   "kind": "recall",
+   "prompt": "You are leaving a freeway and have reached the exit ramp. What should you do next?",
+   "options": [
+    "Turn on your hazard lights and stop on the exit ramp to check for traffic.",
+    "Maintain your speed until you are off the freeway and then slow down.",
+    "Merge with traffic on the freeway before reaching the exit ramp.",
+    "Begin slowing to the posted advisory speed once on the exit ramp."
+   ],
+   "correct_idx": 3,
+   "answer": "Begin slowing to the posted advisory speed once on the exit ramp.",
+   "quote": "Once\non the exit ramp, begin slowing to the posted advisory speed.",
+   "chip": "OR § 7.0 Traffic Signals",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "OR § 5.0",
+   "kind": "recall",
+   "prompt": "You notice yourself yawning frequently and having trouble staying in your lane. What should you do immediately to address this?",
+   "options": [
+    "Talk on the phone to a friend to keep yourself awake.",
+    "Continue driving but increase the volume of the radio to stay alert.",
+    "Find a safe place to stop and rest or take a brisk walk.",
+    "Drink coffee and push through to your destination as quickly as possible."
+   ],
+   "correct_idx": 2,
+   "answer": "Find a safe place to stop and rest or take a brisk walk.",
+   "quote": "Things that may help you stay awake:\nNever try to push through to your destination. Find a safe\nplace to stop and rest or take a brisk walk.\nDrink water.",
+   "chip": "OR § 5.0 Tires",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "OR § 5.0",
+   "kind": "recall",
+   "prompt": "Under Oregon law, what is the blood alcohol concentration level at which a driver is presumed to be impaired?",
+   "options": [
+    "0.05% or more",
+    "0.08% or more",
+    "0.15% or more",
+    "0.10% or more"
+   ],
+   "correct_idx": 1,
+   "answer": "0.08% or more",
+   "quote": "If your blood alcohol concentration is\n0.08% or more, Oregon law presumes you are\nimpaired, but you can still be arrested even if\nyour BAC is lower than 0.08%.",
+   "chip": "OR § 5.0 Tires",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "OR § 5.0",
+   "kind": "recall",
+   "prompt": "When driving, what should you do if you begin to feel very drowsy and your vision becomes blurred?",
+   "options": [
+    "Increase the volume of the radio to stay alert and avoid falling asleep.",
+    "Consider whether it is safe to continue driving and take a break if needed.",
+    "Drink a strong cup of coffee and continue driving without stopping.",
+    "Ignore the symptoms and continue driving as long as you can stay awake."
+   ],
+   "correct_idx": 1,
+   "answer": "Consider whether it is safe to continue driving and take a break if needed.",
+   "quote": "If you are\nsick, think about if you really feel up to driving, especially\non a long trip. Some medical conditions may cause serious\nproblems that impact safe driving.",
+   "chip": "OR § 5.0 Tires",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "OR § 1.0",
+   "kind": "recall",
+   "prompt": "Which of the following documents is an acceptable form of proof of identity and date of birth for a driver's permit application in Oregon?",
+   "options": [
+    "A hospital-issued birth certificate",
+    "A U.S. government-issued birth certificate",
+    "A baptismal record",
+    "A school transcript"
+   ],
+   "correct_idx": 1,
+   "answer": "A U.S. government-issued birth certificate",
+   "quote": "Documents presented as proof must be original or\ncertified copies from the issuing agency.\nThe most common forms of proof include:\nU.S. government-issued birth certificate (hospital-issued\nbirth certificates and baptismal records are not acceptable).",
+   "chip": "OR § 1.0 Manual excerpt 1",
+   "section": "license"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "OR § 3.0",
+   "kind": "recall",
+   "prompt": "What does this regulatory sign mean?",
+   "options": [
+    "It means you are allowed to turn left only.",
+    "It means you must enter the intersection immediately.",
+    "It means you must not make the turn shown on the sign.",
+    "It means you must stop and yield to pedestrians."
+   ],
+   "correct_idx": 2,
+   "answer": "It means you must not make the turn shown on the sign.",
+   "quote": "When you see a sign with\na red circle and a slash\nmark, it means do not\nmake the turn shown.",
+   "chip": "OR § 3.0 Regulatory Signs--Prohibitive",
+   "section": "rules",
+   "image": "sign_no_left_turn.png"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "OR § 3.0",
+   "kind": "recall",
+   "prompt": "You see a rectangular sign with black letters on a white background that says 'One Way' and shows an arrow pointing to the right. What does this sign mean?",
+   "options": [
+    "Traffic is required to stop before entering the road.",
+    "Traffic is allowed to move only in the direction the arrow is pointing.",
+    "Traffic is required to yield to vehicles coming from the left.",
+    "Traffic is allowed to move in both directions."
+   ],
+   "correct_idx": 1,
+   "answer": "Traffic is allowed to move only in the direction the arrow is pointing.",
+   "quote": "One Way: Traffic flows only in the\ndirection of the arrow.",
+   "chip": "OR § 3.0 Regulatory Signs--Prohibitive",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "OR § 2.0",
+   "kind": "recall",
+   "prompt": "What is a requirement for someone under 18 years of age who is applying for a driver license in Oregon?",
+   "options": [
+    "They must have held a permit for at least 6 months.",
+    "They must have completed a driver education course.",
+    "They must have a parent or guardian present during the drive test.",
+    "They must have passed a written test at least twice."
+   ],
+   "correct_idx": 0,
+   "answer": "They must have held a permit for at least 6 months.",
+   "quote": "You must have held a permit for at least 6 months if you are\nunder 18 years of age and applying for a driver license.",
+   "chip": "OR § 2.0 Horn",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "OR § 2.0",
+   "kind": "recall",
+   "prompt": "During the driver's permit test, which of the following must be in working order to pass the inspection?",
+   "options": [
+    "The vehicle must have a working radio.",
+    "The vehicle must have a working rear window.",
+    "The vehicle must have a working air conditioning system.",
+    "The vehicle must start under its own power."
+   ],
+   "correct_idx": 3,
+   "answer": "The vehicle must start under its own power.",
+   "quote": "Vehicle equipment that must be in working order for the test\nincludes:\nThe vehicle starts under its own power.\nTurn signals (front and back)\nBrake lights\nHorn",
+   "chip": "OR § 2.0 Horn",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "OR § 2.0",
+   "kind": "recall",
+   "prompt": "When driving in Oregon, what should a driver do if they see a sign, signal, or marking on the road?",
+   "options": [
+    "Follow the sign, signal, or marking only if it is a stop sign, regardless of the type of sign or signal.",
+    "Ignore the sign, signal, or marking if it is unclear or confusing, even though it may still be valid and enforceable.",
+    "Obey the sign, signal, or marking unless a police officer or road worker is redirecting traffic.",
+    "Disregard the sign, signal, or marking if it is not illuminated, even though it may still be visible and in use during the day."
+   ],
+   "correct_idx": 2,
+   "answer": "Obey the sign, signal, or marking unless a police officer or road worker is redirecting traffic.",
+   "quote": "Signs & Traffic Signals\nYou must obey all official signs, signals, and markings unless you\nsee a police officer or road worker redirecting traffic.",
+   "chip": "OR § 2.0 Horn",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "OR § 5.1",
+   "kind": "recall",
+   "prompt": "According to Oregon law, where must open containers of alcohol be stored while in a vehicle on any road?",
+   "options": [
+    "In the glove compartment",
+    "In a closed container on the floor",
+    "On the passenger seat",
+    "In the trunk of the vehicle"
+   ],
+   "correct_idx": 3,
+   "answer": "In the trunk of the vehicle",
+   "quote": "Any open bottles or\ncontainers should be in the trunk.",
+   "chip": "OR § 5.1 Manual excerpt 2",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "OR § 5.1",
+   "kind": "recall",
+   "prompt": "Under Oregon law, what is the blood alcohol concentration level that would result in a failure of a DUII test for someone who is 21 or older?",
+   "options": [
+    "0.10 percent or more",
+    "Any amount",
+    "0.05 percent or more",
+    "0.08 percent or more"
+   ],
+   "correct_idx": 3,
+   "answer": "0.08 percent or more",
+   "quote": "If you are 21 or over, you will fail the test if your blood\nalcohol concentration is 0.08 percent or more.\nOregon's Open Container law says it is illegal to have an open\nbottle or other container with alcohol in it while you are in a\nvehicle on any road.",
+   "chip": "OR § 5.1 Manual excerpt 2",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "OR § 1.1",
+   "kind": "recall",
+   "prompt": "What must a person provide to DMV to request a veteran designation on their license or permit?",
+   "options": [
+    "No documents are required to request this designation, as the DMV automatically verifies veteran status through federal databases",
+    "A copy of their military service record that includes details about their branch of service, rank, and dates of service",
+    "A letter from a military commander confirming service and detailing the individual's role and length of service in the military",
+    "A Certification of Release or Discharge from Active Duty (Form DD214) or a Correction to DD214 (Form DD215) showing honorable discharge"
+   ],
+   "correct_idx": 3,
+   "answer": "A Certification of Release or Discharge from Active Duty (Form DD214) or a Correction to DD214 (Form DD215) showing honorable discharge",
+   "quote": "You must present a Certification\nof Release or Discharge from Active Duty (Form DD214)\nor a Correction to DD214 (Form DD215) showing you were\ndischarged under honorable conditions as proof that you are a\nveteran.",
+   "chip": "OR § 1.1 Manual excerpt 2",
+   "section": "license"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "OR § 3.1",
+   "kind": "recall",
+   "prompt": "You are approaching a traffic sign that says 'No Turn on Red.' What must you do when the traffic light turns red?",
+   "options": [
+    "You may turn right if there is no oncoming traffic.",
+    "You may turn left if the light is red and there are no pedestrians.",
+    "You may turn as long as you come to a complete stop first.",
+    "You must wait for the signal to turn green before making any turn."
+   ],
+   "correct_idx": 3,
+   "answer": "You must wait for the signal to turn green before making any turn.",
+   "quote": "No Turn on Red: You may not turn during the red\nlight. You must wait for the signal to turn green.\nHigh Occupancy Vehicle: This lane is reserved for\nvehicles carrying at least two or more persons, as\nnoted on the sign.",
+   "chip": "OR § 3.1 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "OR § 3.1",
+   "kind": "recall",
+   "prompt": "You are driving on a road that curves to the right, then left. What type of road feature is this described as in the manual?",
+   "options": [
+    "Winding Road",
+    "Crossroad",
+    "Reversing Curves",
+    "Merge"
+   ],
+   "correct_idx": 2,
+   "answer": "Reversing Curves",
+   "quote": "Reversing Curves: The road ahead curves to the\nright, then left.\nCrossroad: A four-way intersection is ahead.",
+   "chip": "OR § 3.1 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "OR § 2.1",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Two-Way Traffic Ahead.' What should you do as you approach the one-way road joining a two-way road?",
+   "options": [
+    "Merge into the left lane immediately.",
+    "Continue driving at the same speed without changing lanes.",
+    "Be prepared to yield to oncoming traffic.",
+    "Signal other drivers to stop before merging."
+   ],
+   "correct_idx": 2,
+   "answer": "Be prepared to yield to oncoming traffic.",
+   "quote": "Two-Way Traffic Ahead: The one-way road joins a\ntwo-way road ahead. You will be facing oncoming\ntraffic.\nDivided Highway Begins or Ends: These signs\nindicate the beginning or end of a divided highway.",
+   "chip": "OR § 2.1 Divided Highway Begins or Ends These signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "OR § 2.1",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Deer: Deer often cross the road in this area. Be alert.' What should you do if you see deer or other wildlife on the road?",
+   "options": [
+    "Slow down and be prepared to stop if necessary.",
+    "Continue driving at the same speed and ignore the sign.",
+    "Turn on your hazard lights and drive through the animals.",
+    "Speed up to clear the road quickly."
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down and be prepared to stop if necessary.",
+   "quote": "Slow down if you see deer or other wildlife.",
+   "chip": "OR § 2.1 Divided Highway Begins or Ends These signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "OR § 2.1",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'SAFETY CORRIDOR NEXT 7 MILES.' What should you do while driving in this area?",
+   "options": [
+    "Use your horn frequently to warn other drivers.",
+    "Turn on your headlights for safety.",
+    "Increase your speed to leave the area quickly.",
+    "Ignore the sign and drive as usual."
+   ],
+   "correct_idx": 1,
+   "answer": "Turn on your headlights for safety.",
+   "quote": "Turn on your lights for safety. Signs identifying safety\ncorridors may include diamond shaped flags.\nHistoric, Cultural, and Recreational Signs: These brown signs\npoint to historic and cultural locations.",
+   "chip": "OR § 2.1 Divided Highway Begins or Ends These signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "OR § 6.2",
+   "kind": "recall",
+   "prompt": "What must a driver do if they need glasses or contact lenses to pass the vision test at the DMV?",
+   "options": [
+    "They can retake the test without corrective lenses.",
+    "Their driving privilege will indicate that corrective lenses are required.",
+    "They must pay a separate fee for the vision test.",
+    "They will be given a form to take to a licensed vision specialist."
+   ],
+   "correct_idx": 1,
+   "answer": "Their driving privilege will indicate that corrective lenses are required.",
+   "quote": "If you take the test while wearing\nglasses or contact lenses, your driving privilege will indicate\nthat corrective lenses are required. There is no fee for taking\nthe vision test.",
+   "chip": "OR § 6.2 Knowledge Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "OR § 5.2",
+   "kind": "recall",
+   "prompt": "Under Oregon law, when must a driver file a collision report with the DMV?",
+   "options": [
+    "Within 72 hours if the driver is at fault",
+    "Within 72 hours if the collision occurs on a highway",
+    "Within 72 hours if damage to the vehicle is over $2,500",
+    "Within 72 hours if the other driver has no insurance"
+   ],
+   "correct_idx": 2,
+   "answer": "Within 72 hours if damage to the vehicle is over $2,500",
+   "quote": "File a collision report within 72 hours, Form 735-32, if:\nDamage to the vehicle you were driving is over $2,500;\nDamage to property other than a vehicle is over $2,500;\nDamage to any vehicle is greater than $2,500 and any\nvehicle is towed from the scene due to damage from the\ncollision;\nThere is injury or death resulting from the collision;",
+   "chip": "OR § 5.2 Mandatory Insurance",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "OR § 5.2",
+   "kind": "recall",
+   "prompt": "If you are involved in a collision with no injuries and vehicles can be safely moved, what must you do immediately?",
+   "options": [
+    "Leave the scene quickly to avoid being held responsible.",
+    "Exchange information with the other driver while still in the travel lanes.",
+    "Stop and move the vehicles out of travel lanes as soon as possible.",
+    "Call the police and wait for them to arrive before moving the vehicles."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop and move the vehicles out of travel lanes as soon as possible.",
+   "quote": "Your Responsibilities\nIf you are involved in a collision, you must:\nStop. If there are no injuries and vehicles can be safely\nmoved, move them out of travel lanes as soon as possible.",
+   "chip": "OR § 5.2 Mandatory Insurance",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "OR § 3.2",
+   "kind": "recall",
+   "prompt": "You approach an intersection with a flashing yellow arrow pointing to the left. What must you do before turning left?",
+   "options": [
+    "Proceed immediately without yielding to oncoming traffic.",
+    "Make sure the signal is green before turning.",
+    "Stop completely and wait for the signal to change.",
+    "Yield to pedestrians and oncoming traffic before turning."
+   ],
+   "correct_idx": 3,
+   "answer": "Yield to pedestrians and oncoming traffic before turning.",
+   "quote": "Flashing Yellow Arrow: A flashing yellow arrow means\nthat you may make the movement indicated by the\narrow, but first you must yield to pedestrians and\noncoming traffic. Oncoming traffic has a steady green\nsignal.",
+   "chip": "OR § 3.2 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "OR § 3.2",
+   "kind": "recall",
+   "prompt": "Under what condition are you allowed to drive on the left side of the road?",
+   "options": [
+    "To drive on the left side to make a U-turn in a residential area.",
+    "To drive on the left side to avoid a traffic jam.",
+    "To drive on the left side when there is no traffic.",
+    "To pass another vehicle going in the same direction as you."
+   ],
+   "correct_idx": 3,
+   "answer": "To pass another vehicle going in the same direction as you.",
+   "quote": "Lane Travel\nDrive on the right side of the road except when:\nPassing another vehicle going in the same direction as you.\nDriving to the left of center to pass an obstruction.",
+   "chip": "OR § 3.2 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "OR § 3.2",
+   "kind": "recall",
+   "prompt": "When driving on a road with no center line and oncoming traffic, what must a driver do if they need to move left to avoid a hazard?",
+   "options": [
+    "Ignore oncoming traffic and continue moving left.",
+    "Drive as close to the left edge as possible without slowing down.",
+    "Give at least half the road to oncoming traffic and yield if necessary.",
+    "Signal other drivers and proceed without yielding."
+   ],
+   "correct_idx": 2,
+   "answer": "Give at least half the road to oncoming traffic and yield if necessary.",
+   "quote": "When a road has no center line and traffic moves in opposite\ndirections, drivers must give at least half the road to oncoming\ntraffic.",
+   "chip": "OR § 3.2 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "OR § 2.2",
+   "kind": "recall",
+   "prompt": "What should a driver do if they see a blue sign indicating a rest area is ahead?",
+   "options": [
+    "Ignore the sign and continue to the next exit.",
+    "Turn around and take an alternate route.",
+    "Continue driving and look for the rest area ahead.",
+    "Immediately pull over to use the rest area."
+   ],
+   "correct_idx": 2,
+   "answer": "Continue driving and look for the rest area ahead.",
+   "quote": "14 | 2026-2027 Oregon Driver Manual\nMotorist Service Signs: These blue signs tell you about services\nor facilities along the highway. These signs may indicate gas,\nfood, and lodging are available at the next exit, a rest area is\nahead, an electric vehicle charging station is available or a\nfacility or parking area is accessible to a person with a disability.",
+   "chip": "OR § 2.2 Parking",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "OR § 2.2",
+   "kind": "recall",
+   "prompt": "You approach a traffic signal that is flashing red. What must you do before proceeding?",
+   "options": [
+    "Accelerate through the intersection as quickly as possible.",
+    "Proceed carefully after yielding to pedestrians and oncoming traffic.",
+    "Stop completely and wait until the signal changes.",
+    "Make a right turn without stopping if the road is clear."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop completely and wait until the signal changes.",
+   "quote": "Steady Circular Red: A steady red signal means stop and\nremain stopped until the signal changes.",
+   "chip": "OR § 2.2 Parking",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "OR § 6.3",
+   "kind": "recall",
+   "prompt": "What must a driver do if they fail a drive test in Oregon?",
+   "options": [
+    "Wait until the next business day before retaking the test.",
+    "Reschedule the test immediately with a different examiner.",
+    "Contact the DMV to request a special retake date.",
+    "Take the test again the same day with a different vehicle."
+   ],
+   "correct_idx": 0,
+   "answer": "Wait until the next business day before retaking the test.",
+   "quote": "If you fail the drive test, you must wait until the next\nbusiness day before retaking the test.\nTest Vehicle",
+   "chip": "OR § 6.3 Knowledge Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "OR § 6.3",
+   "kind": "recall",
+   "prompt": "What rule applies to a person under 18 years of age taking a driver's permit test online?",
+   "options": [
+    "No supervision is required if the test is taken at home.",
+    "A parent or guardian must be present in the same room.",
+    "A Proctor over 21 years of age must supervise the test.",
+    "The test must be taken in the presence of a school official."
+   ],
+   "correct_idx": 2,
+   "answer": "A Proctor over 21 years of age must supervise the test.",
+   "quote": "If under 18 years of age, a Proctor over 21 years of age must\nsupervise the test.\nA Proctor can only supervise two tests in a 24-hour period.",
+   "chip": "OR § 6.3 Knowledge Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "OR § 6.3",
+   "kind": "recall",
+   "prompt": "What will happen if the vehicle being used for the drive test does not have the required equipment?",
+   "options": [
+    "The test will proceed as long as the driver agrees.",
+    "The test will be canceled immediately without further action.",
+    "The examiner will provide the missing equipment on the spot.",
+    "The drive test will need to be rescheduled."
+   ],
+   "correct_idx": 3,
+   "answer": "The drive test will need to be rescheduled.",
+   "quote": "If your vehicle does not pass\nthe equipment check, you will have to reschedule the drive test.",
+   "chip": "OR § 6.3 Knowledge Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "OR § 6.3",
+   "kind": "recall",
+   "prompt": "Under what condition may the DMV waive the drive test for a new resident?",
+   "options": [
+    "If you are under the age of 18 and have no prior driving violations",
+    "If you provide proof of completing a driver's education course in another state",
+    "If you surrender an out-of-state license that is valid or expired less than one year",
+    "If you have a valid Oregon driver's permit for more than two years"
+   ],
+   "correct_idx": 2,
+   "answer": "If you surrender an out-of-state license that is valid or expired less than one year",
+   "quote": "DMV may waive the drive test if:\n\nYou are a new resident surrendering an out-of-state license\nthat is valid or expired less than one year.",
+   "chip": "OR § 6.3 Knowledge Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "OR § 3.3",
+   "kind": "recall",
+   "prompt": "When entering a road from an alley in Oregon, what must a driver do before proceeding?",
+   "options": [
+    "Change lanes immediately to avoid blocking traffic.",
+    "Signal other drivers to stop before entering the road.",
+    "Stop before entering and yield to approaching vehicles and pedestrians.",
+    "Accelerate quickly to clear the intersection before others arrive."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop before entering and yield to approaching vehicles and pedestrians.",
+   "quote": "Stop before you enter or cross a road from an alley, driveway\nor parking lot not controlled by signs or signals. Yield to\napproaching vehicles and pedestrians.\nChange lanes only when you can do so safely.",
+   "chip": "OR § 3.3 Speed Regulations",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "OR § 3.3",
+   "kind": "recall",
+   "prompt": "You see a digital speed sign that is yellow and displays 'advisory speed: 25 mph.' What does this sign mean?",
+   "options": [
+    "It is only active during certain times of the day and is not always enforced.",
+    "It sets a new legal speed limit that must be followed by all drivers.",
+    "It recommends a speed based on current driving conditions, but is not a legal speed limit.",
+    "It is a warning that the speed limit will change soon, but is not currently in effect."
+   ],
+   "correct_idx": 2,
+   "answer": "It recommends a speed based on current driving conditions, but is not a legal speed limit.",
+   "quote": "Variable Advisory Speed: Variable advisory speed signs are\nyellow and say, \"advisory speed.\" These signs recommend\na speed based on driving conditions like heavy traffic, poor\nweather or a slippery road (such as heavy rain, fog, ice or\nsnow).",
+   "chip": "OR § 3.3 Speed Regulations",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "OR § 2.3",
+   "kind": "recall",
+   "prompt": "You see a pedestrian using a white cane near the road. What should you do?",
+   "options": [
+    "Stop and wait until the pedestrian has completely crossed the road.",
+    "Honk your horn to alert the pedestrian of your presence.",
+    "Slow down but continue through the intersection if the light is green.",
+    "Drive carefully but do not stop unless the pedestrian steps into the road."
+   ],
+   "correct_idx": 0,
+   "answer": "Stop and wait until the pedestrian has completely crossed the road.",
+   "quote": "Stop\nif the person is about to cross or is crossing the road. Remain\nstopped until the person has crossed the entire road, even if\nyou have a green light.",
+   "chip": "OR § 2.3 Traffic Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "OR § 2.3",
+   "kind": "recall",
+   "prompt": "You see a yellow five-sided sign that marks the beginning of a school zone. What should you do next?",
+   "options": [
+    "Actively look for children and be ready to stop.",
+    "Continue driving at your current speed unless you see children.",
+    "Ignore the sign since it only warns of school crossings.",
+    "Slow down to 20 mph only if you see a flashing yellow light."
+   ],
+   "correct_idx": 0,
+   "answer": "Actively look for children and be ready to stop.",
+   "quote": "Actively look for children and be ready to stop.\nA school speed zone is an area where a reduced speed of 20\nmph applies and is defined by school speed signs.",
+   "chip": "OR § 2.3 Traffic Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "OR § 2.3",
+   "kind": "recall",
+   "prompt": "You see children waiting at a crosswalk near a school. What must you do?",
+   "options": [
+    "Signal to the children to hurry and cross quickly.",
+    "Slow down but continue through the crosswalk carefully.",
+    "Stop and remain stopped until the children clear the crosswalk.",
+    "Speed up to clear the crosswalk before the children start crossing."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop and remain stopped until the children clear the crosswalk.",
+   "quote": "50 | 2026-2027 Oregon Driver Manual\nStop and yield to children when they enter the crosswalk or if\na school crossing guard signals you to do so. Remain stopped\nuntil the children clear the crosswalk.\nBicycles",
+   "chip": "OR § 2.3 Traffic Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "OR § 6.4",
+   "kind": "recall",
+   "prompt": "You are driving slower than the normal speed of traffic on a multi-lane road. What should you do to follow the rules?",
+   "options": [
+    "Signal other drivers to pass you immediately, even if you are not in the correct lane for slower traffic.",
+    "Drive in the left lane to avoid slowing down other vehicles, even though this is not the correct lane for slower traffic.",
+    "Ignore the flow of traffic and continue at your current speed, even if this causes congestion and unsafe conditions behind you.",
+    "Use the right lane or drive as closely as possible to the right curb or edge of the road, unless preparing to make a left turn."
+   ],
+   "correct_idx": 3,
+   "answer": "Use the right lane or drive as closely as possible to the right curb or edge of the road, unless preparing to make a left turn.",
+   "quote": "Slow Drivers\nIf you drive slower than the normal speed of traffic, you must use\nthe right lane or drive as closely as possible to the right curb or\nedge of the road, unless you are preparing to make a left turn.",
+   "chip": "OR § 6.4 Vehicle Control",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "OR § 3.4",
+   "kind": "recall",
+   "prompt": "You see a two-way left turn lane marked with yellow lines. What should you do if you want to make a left turn?",
+   "options": [
+    "Use the two-way left turn lane as a regular travel lane to make the turn later.",
+    "Make the left turn from the right lane without entering the two-way left turn lane.",
+    "Drive in the two-way left turn lane to position yourself for the turn.",
+    "Enter the lane just before you want to make the turn and wait until traffic clears."
+   ],
+   "correct_idx": 3,
+   "answer": "Enter the lane just before you want to make the turn and wait until traffic clears.",
+   "quote": "It is illegal to\ntravel in a two-way left turn lane,\nso enter the lane just before you\nwant to make the turn. Wait in the\nleft turn lane until traffic clears and\nyou can complete the turn.",
+   "chip": "OR § 3.4 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "OR § 3.4",
+   "kind": "recall",
+   "prompt": "You are driving on a two-way road with a double center line consisting of a solid yellow line and a broken yellow line. What does the broken yellow line on your side of the lane indicate about passing?",
+   "options": [
+    "You are not allowed to pass.",
+    "You may pass only if the solid line is on your side.",
+    "You may pass only if both lines are broken.",
+    "You are allowed to pass."
+   ],
+   "correct_idx": 3,
+   "answer": "You are allowed to pass.",
+   "quote": "A broken yellow line on\nyour side of the lane indicates\nyou are allowed to pass. A solid\nyellow line on your side of the lane\nindicates you are not allowed to\npass.",
+   "chip": "OR § 3.4 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "OR § 2.4",
+   "kind": "recall",
+   "prompt": "When re-entering traffic from a parked position, what is the safest action a driver should take?",
+   "options": [
+    "Yield to other traffic after you signal and check your blind spots and mirrors.",
+    "Signal and pull into traffic without checking your blind spots or mirrors.",
+    "Check all your mirrors and signal; other traffic will yield to you automatically.",
+    "Signal, check your blind spots, and pull into traffic without yielding."
+   ],
+   "correct_idx": 0,
+   "answer": "Yield to other traffic after you signal and check your blind spots and mirrors.",
+   "quote": "What is the safest way to re-enter traffic from a parked\nposition?\na. Yield to other traffic after you signal and check your blind\nspots and mirrors.\nb.",
+   "chip": "OR § 2.4 Parking",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "OR § 2.4",
+   "kind": "recall",
+   "prompt": "If you must park on the shoulder of a highway and your vehicle cannot be seen from 200 feet in each direction, what should you do to warn approaching traffic?",
+   "options": [
+    "Turn off the engine and remove the key, but leave the hazard lights off and do not place any warning devices.",
+    "Place flags, flares, signs, signals, or use flaggers at least 200 feet from your vehicle in each direction.",
+    "Park your vehicle so that it is visible from at least 500 feet in each direction, but do not use any warning devices.",
+    "Leave the vehicle unattended with the engine running and hazard lights on, but do not place any warning devices."
+   ],
+   "correct_idx": 1,
+   "answer": "Place flags, flares, signs, signals, or use flaggers at least 200 feet from your vehicle in each direction.",
+   "quote": "This can be done with flags,\nflares, signs, signals or flaggers placed at least 200 feet from\nyour vehicle in each direction.\nIf you must leave your vehicle unattended, turn off the engine,\nremove the key, set the brakes, and turn on your hazard lights.",
+   "chip": "OR § 2.4 Parking",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "OR § 6.5",
+   "kind": "recall",
+   "prompt": "When approaching a railroad crossing with a crossbuck assembly that has a yield sign, what should a driver do?",
+   "options": [
+    "Assume the train is far away and proceed quickly across the tracks.",
+    "Ignore the sign if there is only one track visible at the crossing.",
+    "Stop immediately and wait for the train to pass before proceeding.",
+    "Obey the posted sign and yield to any train that is approaching."
+   ],
+   "correct_idx": 3,
+   "answer": "Obey the posted sign and yield to any train that is approaching.",
+   "quote": "A railroad crossbuck assembly will include a yield\nor stop sign. Obey the posted sign. If there is\nmore than one track, a sign below the crossbuck\nindicates the number of tracks.",
+   "chip": "OR § 6.5 Traffic Signals",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "OR § 3.5",
+   "kind": "recall",
+   "prompt": "You see a wide white line with a bicycle symbol on the road. What does this marking indicate?",
+   "options": [
+    "This is a yield line, and you must slow down and prepare to stop if necessary, but it is not associated with bike lanes.",
+    "This is a transit only lane, and only buses or bikes are allowed to use it, but it is not marked with a bicycle symbol.",
+    "This is a stop line, and you must come to a complete stop before crossing it, but it is not related to bicycles.",
+    "This is a bike lane, and vehicles must not use it except for turning, parking, or entering a driveway."
+   ],
+   "correct_idx": 3,
+   "answer": "This is a bike lane, and vehicles must not use it except for turning, parking, or entering a driveway.",
+   "quote": "Bike lane: Identified by a wide\nwhite line with a bicycle symbol or\na bike lane sign. Bike lanes may be\npainted green.",
+   "chip": "OR § 3.5 Following Distance",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "OR § 3.5",
+   "kind": "recall",
+   "prompt": "When driving on a freeway and you see a lane marked with a wide solid white line, what should you do?",
+   "options": [
+    "Use the line as a guide to change lanes whenever you feel like it.",
+    "Cross the line freely at any time since it is always safe to do so.",
+    "Ignore the line completely, as it has no effect on your driving.",
+    "Avoid crossing the line unless necessary, as it is permitted but discouraged."
+   ],
+   "correct_idx": 3,
+   "answer": "Avoid crossing the line unless necessary, as it is permitted but discouraged.",
+   "quote": "Crossing a wide solid white line is\npermitted but discouraged.\nBroken white line: Separates\nlanes of traffic going in the same\ndirection.",
+   "chip": "OR § 3.5 Following Distance",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "OR § 3.5",
+   "kind": "recall",
+   "prompt": "You see a wide solid white line ahead. What should you do if you want to change lanes?",
+   "options": [
+    "Change lanes slowly if no vehicles are nearby.",
+    "Check your mirrors and change lanes quickly.",
+    "Signal other drivers and change lanes immediately.",
+    "Stay in your lane and do not change lanes."
+   ],
+   "correct_idx": 3,
+   "answer": "Stay in your lane and do not change lanes.",
+   "quote": "Means you are not allowed to\nchange lanes. Stay in your lane.\nMarked crosswalk: Noted by white\nlines in an area where pedestrians\ncross the road.",
+   "chip": "OR § 3.5 Following Distance",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "OR § 3.5",
+   "kind": "recall",
+   "prompt": "When driving, how can you ensure you have enough time to react to another driver's unexpected movement?",
+   "options": [
+    "By reducing your following distance in heavy traffic",
+    "By focusing only on the road ahead and ignoring side traffic",
+    "By driving as close as possible to the vehicle in front of you",
+    "By keeping a space cushion between your vehicle and others around you"
+   ],
+   "correct_idx": 3,
+   "answer": "By keeping a space cushion between your vehicle and others around you",
+   "quote": "The only way you can be sure\nyou have enough time to react is by leaving plenty of space\nbetween your vehicle and the vehicles around you. That space\nbecomes a \"space cushion.\" You should try to keep a cushion of\nspace ahead, to each side and behind you.",
+   "chip": "OR § 3.5 Following Distance",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "OR § 6.6",
+   "kind": "recall",
+   "prompt": "When approaching an intersection with streetcar tracks, what should a driver do before crossing the tracks?",
+   "options": [
+    "Turn in front of a streetcar if it is stopped.",
+    "Cross the tracks immediately if the way is clear.",
+    "Stay behind any stop line before crossing the tracks.",
+    "Park on the tracks to ensure the vehicle is visible."
+   ],
+   "correct_idx": 2,
+   "answer": "Stay behind any stop line before crossing the tracks.",
+   "quote": "When approaching tracks at an intersection, stay behind any\nstop line before crossing tracks.\nNever park on streetcar or train tracks.",
+   "chip": "OR § 6.6 Trains",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "OR § 6.6",
+   "kind": "recall",
+   "prompt": "When making a left turn over tracks, what should a driver do before turning?",
+   "options": [
+    "Assume the tracks are always clear and proceed with caution.",
+    "Wait for a proper signal if there is a left turn signal.",
+    "Signal your turn and proceed without checking for streetcars.",
+    "Make the turn immediately if the way is clear."
+   ],
+   "correct_idx": 1,
+   "answer": "Wait for a proper signal if there is a left turn signal.",
+   "quote": "If there is a left turn signal wait for a proper signal before\nyou make a left turn over the tracks.\nWatch for Pedestrians:\nBe careful where streetcars and trains stop.",
+   "chip": "OR § 6.6 Trains",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "OR § 6.6",
+   "kind": "recall",
+   "prompt": "When a streetcar stops to pick up or drop off passengers, what should a driver do?",
+   "options": [
+    "Stay behind the streetcar until it moves again or the passengers are safely away.",
+    "Try to pass the streetcar as quickly as possible, even if it is not safe to do so.",
+    "Honk the horn repeatedly to signal the streetcar to move faster and clear the way.",
+    "Change lanes immediately to avoid being stuck behind the streetcar, even if it is not safe to do so."
+   ],
+   "correct_idx": 0,
+   "answer": "Stay behind the streetcar until it moves again or the passengers are safely away.",
+   "quote": "If a streetcar or train stops to pick up or drop off people, stay\nbehind it until it moves again or the people are safely away.\nDo Not Block Tracks:",
+   "chip": "OR § 6.6 Trains",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "OR § 3.6",
+   "kind": "recall",
+   "prompt": "How can a driver determine if they are following too closely behind another vehicle?",
+   "options": [
+    "Check the distance between your vehicle and the vehicle ahead using the rearview mirror only, but do not consider the time it takes to reach a reference point.",
+    "Maintain a fixed distance of 10 feet behind the vehicle ahead at all speeds, regardless of road conditions or speed.",
+    "Count the number of vehicles between your car and the vehicle ahead, but this does not account for time or speed.",
+    "Watch for when the rear of the vehicle ahead passes a sign or pole and count the seconds it takes to reach the same spot."
+   ],
+   "correct_idx": 3,
+   "answer": "Watch for when the rear of the vehicle ahead passes a sign or pole and count the seconds it takes to reach the same spot.",
+   "quote": "2026-2027 Oregon Driver Manual | 27\nTo determine if you are following too closely:\n\nWatch for when the rear of the vehicle ahead passes\nsomething like a sign or pole. Count the seconds it takes you\nto reach the same spot.",
+   "chip": "OR § 3.6 Following Distance",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "OR § 3.6",
+   "kind": "recall",
+   "prompt": "When driving in bad weather or darkness, what should you do to compensate for decreased visibility?",
+   "options": [
+    "Maintain your normal following distance despite reduced visibility conditions.",
+    "Increase your speed to reduce time on the road even though it increases risk.",
+    "Decrease your following distance to save fuel even though it reduces safety.",
+    "Increase your following distance to make up for decreased visibility."
+   ],
+   "correct_idx": 3,
+   "answer": "Increase your following distance to make up for decreased visibility.",
+   "quote": "In bad weather or darkness,\nincrease your following distance to make up for decreased\nvisibility.",
+   "chip": "OR § 3.6 Following Distance",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "OR § 3.6",
+   "kind": "recall",
+   "prompt": "You are driving in Oregon and notice that your following distance is less than two seconds. What should you do to correct this?",
+   "options": [
+    "Maintain your current distance and adjust your speed only if traffic begins to slow, which could lead to unsafe following distances.",
+    "Increase the space between you and the vehicle ahead and count again at another spot to check your new following distance.",
+    "Decrease the space between you and the vehicle ahead to make room for faster traffic, which may increase the risk of a collision.",
+    "Signal to the vehicle ahead that you are too close and expect them to slow down, which is not your responsibility to manage."
+   ],
+   "correct_idx": 1,
+   "answer": "Increase the space between you and the vehicle ahead and count again at another spot to check your new following distance.",
+   "quote": "If so, increase the space between you and the vehicle ahead\nand count again at another spot to check your new following\ndistance. Repeat until you are no closer than two seconds\nbehind the other vehicle.",
+   "chip": "OR § 3.6 Following Distance",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "OR § 3.6",
+   "kind": "recall",
+   "prompt": "When should you increase your following distance while driving?",
+   "options": [
+    "When following a vehicle on wet or slippery roads",
+    "When the driver behind you is signaling to turn left",
+    "When you are driving in a residential area with no traffic",
+    "When you are driving on a highway with three or more lanes"
+   ],
+   "correct_idx": 0,
+   "answer": "When following a vehicle on wet or slippery roads",
+   "quote": "In all of these situations, you should increase your\nfollowing distance:\nOn wet or slippery roads. You need more distance to stop\nyour vehicle.\nWhen the driver behind you wants to pass.",
+   "chip": "OR § 3.6 Following Distance",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "OR § 6.7",
+   "kind": "recall",
+   "prompt": "When driving at night in conditions of limited visibility, what must a driver do if they are required to dim their headlights?",
+   "options": [
+    "Leave the headlights on high beam for better illumination.",
+    "Ensure that the dashboard lights are fully illuminated.",
+    "Use only the parking lights for better visibility.",
+    "Turn off all auxiliary lights such as fog lights."
+   ],
+   "correct_idx": 3,
+   "answer": "Turn off all auxiliary lights such as fog lights.",
+   "quote": "When you are required\nto dim your headlights, other auxiliary lights such as fog lights,\nmust be off. These extra lights make it difficult for oncoming\ndrivers to see.",
+   "chip": "OR § 6.7 Using Lights",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "OR § 6.7",
+   "kind": "recall",
+   "prompt": "When must you turn on your headlights according to the rules?",
+   "options": [
+    "You must turn on your headlights from sunset to sunrise.",
+    "You must turn on your headlights only when you are following another vehicle.",
+    "You must turn on your headlights only when it is snowing.",
+    "You must turn on your headlights only when you are driving on icy roads."
+   ],
+   "correct_idx": 0,
+   "answer": "You must turn on your headlights from sunset to sunrise.",
+   "quote": "Headlights\nmust be turned on from\nsunset to sunrise. Lights\nalso must be on at any time\nconditions make it difficult to\nsee people or vehicles 1,000\nfeet ahead.",
+   "chip": "OR § 6.7 Using Lights",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "OR § 3.7",
+   "kind": "recall",
+   "prompt": "What should a driver do if a vehicle is following too closely and there is a right lane available?",
+   "options": [
+    "Speed up to increase the distance between vehicles.",
+    "Move over to the right lane to increase the distance between vehicles.",
+    "Ignore the following vehicle and continue driving at the same speed.",
+    "Brake hard to signal the following driver to stop tailgating."
+   ],
+   "correct_idx": 1,
+   "answer": "Move over to the right lane to increase the distance between vehicles.",
+   "quote": "If a vehicle behind you is following too closely and there\nis a right lane, move over to the right. If you can't move over,",
+   "chip": "OR § 3.7 Side Space Cushion",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "OR § 6.8",
+   "kind": "recall",
+   "prompt": "When driving on a road covered in snow and ice, what should a driver do to avoid skidding while making a turn?",
+   "options": [
+    "Press the gas pedal firmly to ensure the vehicle moves smoothly through the turn.",
+    "Use cruise control to keep a consistent speed throughout the turn.",
+    "Increase speed slightly to maintain control during the turn.",
+    "Make turns at a reduced, steady speed to avoid a skid."
+   ],
+   "correct_idx": 3,
+   "answer": "Make turns at a reduced, steady speed to avoid a skid.",
+   "quote": "Make turns at a reduced, steady speed to avoid a skid.\nWatch for danger spots ahead.",
+   "chip": "OR § 6.8 Fog, Dust and Smoke",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "OR § 3.8",
+   "kind": "recall",
+   "prompt": "How far does a vehicle traveling at 60 mph travel from the moment a driver sees a hazard until the vehicle comes to a stop?",
+   "options": [
+    "Exactly the length of a football field",
+    "About the length of a football field",
+    "Less than half the length of a football field",
+    "More than the length of a football field"
+   ],
+   "correct_idx": 3,
+   "answer": "More than the length of a football field",
+   "quote": "At 60 mph, the distance\ntraveled from the point you recognize a hazard ahead and apply\nthe brakes, to where your vehicle comes to a stop is greater\nthan the length of a football field.\nMPH\n359 feet\n268 feet\n189 feet\n123 feet\n69 feet\nSource: American Association of Motor Vehicle Administrators, 2014",
+   "chip": "OR § 3.8 Braking & ABS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "OR § 6.9",
+   "kind": "recall",
+   "prompt": "What should a driver do if they need to attend to a passenger while driving?",
+   "options": [
+    "Use a hands-free device to speak with the passenger while continuing to drive.",
+    "Pull over to the side of the road and park the vehicle before attending to the passenger.",
+    "Ask the passenger to wait until the driver reaches their destination before addressing their needs.",
+    "Quickly glance back to check on the passenger while keeping both hands on the wheel."
+   ],
+   "correct_idx": 1,
+   "answer": "Pull over to the side of the road and park the vehicle before attending to the passenger.",
+   "quote": "Do not take your eyes off the road to turn around to deal\nwith the needs of passengers, children or pets. If you must\ngive attention to passengers or animals, pull over to the side\nof the road and park your vehicle.",
+   "chip": "OR § 6.9 Dangerous Driving Behaviors",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "OR § 6.9",
+   "kind": "recall",
+   "prompt": "When driving, if you find yourself just going through the motions without being aware of what is happening around you, what should you do?",
+   "options": [
+    "Talk to yourself to stay focused.",
+    "Continue driving but avoid using your phone.",
+    "Stop for a rest or maybe quit for the day.",
+    "Increase your speed to stay alert."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop for a rest or maybe quit for the day.",
+   "quote": "If you find yourself just going through the\nmotions of driving, without really being aware of what you are\ndoing or what is happening around you, it is time to stop for a\nrest or maybe quit for the day.",
+   "chip": "OR § 6.9 Dangerous Driving Behaviors",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "OR § 3.9",
+   "kind": "recall",
+   "prompt": "When passing another vehicle, what should a driver do to avoid the risk of a head-on collision?",
+   "options": [
+    "Make sure you have enough room to complete the maneuver before starting to pass.",
+    "Speed up quickly to pass and return to your lane as soon as possible.",
+    "Cut back into your lane immediately after passing to avoid being seen.",
+    "Follow the vehicle you are passing closely to ensure you stay in your lane."
+   ],
+   "correct_idx": 0,
+   "answer": "Make sure you have enough room to complete the maneuver before starting to pass.",
+   "quote": "Be sure you have enough room to complete the maneuver. If you\nhave to cut back into your lane too soon, you risk sideswiping\nthe vehicle you are passing.",
+   "chip": "OR § 3.9 Passing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "OR § 6.10",
+   "kind": "recall",
+   "prompt": "What is the minimum age required to apply for a Class C non-commercial license in Oregon?",
+   "options": [
+    "16 years of age",
+    "17 years of age",
+    "18 years of age",
+    "15 years of age"
+   ],
+   "correct_idx": 0,
+   "answer": "16 years of age",
+   "quote": "Be at least 16 years of age to apply for a license.\nComplete an electronic application.",
+   "chip": "OR § 6.10 Sample Test Questions",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "OR § 6.10",
+   "kind": "recall",
+   "prompt": "You are driving in Oregon and receive a text message on your cell phone. What should you do?",
+   "options": [
+    "Ignore the text until you stop in a safe parking area.",
+    "Read and respond to the text immediately.",
+    "Use voice-to-text to respond without looking at the phone.",
+    "Slow down and read the text while keeping one eye on the road."
+   ],
+   "correct_idx": 0,
+   "answer": "Ignore the text until you stop in a safe parking area.",
+   "quote": "You are driving and receive a text on your cell phone. What\ndo you do?\na. Read and respond to the text.\nb. Ignore the text until you stop in a safe parking area.\nc. Slow down and read and respond while keeping one eye\non the road.",
+   "chip": "OR § 6.10 Sample Test Questions",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "OR § 3.10",
+   "kind": "recall",
+   "prompt": "You are driving on a freeway and notice traffic ahead is slowing. What should you do to alert drivers behind you?",
+   "options": [
+    "Stay in your lane and do nothing unless traffic comes to a complete stop.",
+    "Lightly tap your brake pedal several times to alert drivers behind you.",
+    "Increase your speed to match the flow of traffic ahead.",
+    "Signal to drivers behind you using your turn signal."
+   ],
+   "correct_idx": 1,
+   "answer": "Lightly tap your brake pedal several times to alert drivers behind you.",
+   "quote": "If you spot traffic slowing ahead, lightly tap your brake\npedal several times to alert drivers behind you.\nEntering a Freeway",
+   "chip": "OR § 3.10 Railroad Crossings",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "OR § 6.11",
+   "kind": "recall",
+   "prompt": "If you suspect someone is a victim of human trafficking and you see the crime in progress, what should you do first?",
+   "options": [
+    "Ignore the situation and continue on your way to avoid getting involved, even if you suspect human trafficking is occurring.",
+    "Call 911 immediately and provide actionable information such as time, location, and descriptions of people and vehicles involved.",
+    "Contact the local police department the next day and provide a detailed report, even though the situation is ongoing.",
+    "Take a picture of the situation and share it on social media to raise awareness, but do not contact law enforcement immediately."
+   ],
+   "correct_idx": 1,
+   "answer": "Call 911 immediately and provide actionable information such as time, location, and descriptions of people and vehicles involved.",
+   "quote": "1) If you're seeing a crime in progress, call 911. When reporting a tip, provide\n\"actionable information,\" including times, dates, location and address of the\nsituation, descriptions of cars or trucks involved (make, model, color, license\nplate, distinguishing marks and/or USDOT number, etc.) and people (height,\nweight, hair color, eye color, age, etc.).",
+   "chip": "OR § 6.11 As a licensed driver, you may",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "OR § 3.11",
+   "kind": "recall",
+   "prompt": "What is the maximum number of trailers or vehicles you can tow behind a passenger or recreational vehicle in Oregon?",
+   "options": [
+    "You can tow a second trailer if it is empty.",
+    "You can tow only one trailer or vehicle.",
+    "You can tow as many trailers or vehicles as you want.",
+    "You can tow up to two trailers or vehicles."
+   ],
+   "correct_idx": 1,
+   "answer": "You can tow only one trailer or vehicle.",
+   "quote": "Oregon law allows you to tow a maximum of one boat,\ngeneral utility trailer, or other vehicle behind a passenger or\nrecreational vehicle. You cannot tow a second trailer or vehicle.",
+   "chip": "OR § 3.11 Tires",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "OR § 3.11",
+   "kind": "recall",
+   "prompt": "When driving a pickup with a camper, a motor home, or towing a trailer, what should you do when entering a freeway?",
+   "options": [
+    "Speed up and merge with traffic.",
+    "Stop completely before merging with traffic.",
+    "Turn on your hazard lights to warn other traffic.",
+    "Slow down and merge safely with traffic."
+   ],
+   "correct_idx": 3,
+   "answer": "Slow down and merge safely with traffic.",
+   "quote": "When entering a freeway\na. slow down.\nb.",
+   "chip": "OR § 3.11 Tires",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "OR § 3.11",
+   "kind": "recall",
+   "prompt": "When driving a pickup with a camper or a motor home, what should you do if traffic is building up behind you?",
+   "options": [
+    "Speed up to clear the traffic quickly.",
+    "Signal other drivers to slow down and wait.",
+    "Pull off at the first safe turnout to let the traffic pass.",
+    "Stay in your lane and ignore the traffic behind you."
+   ],
+   "correct_idx": 2,
+   "answer": "Pull off at the first safe turnout to let the traffic pass.",
+   "quote": "If traffic is stacking up behind you, pull off at the\nfirst safe turnout to let the traffic pass. Use the right lane\non roads with two or more lanes of traffic going in the same\ndirection.",
+   "chip": "OR § 3.11 Tires",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "OR § 3.12",
+   "kind": "recall",
+   "prompt": "When should a driver use hand-and-arm signals instead of turn signal lights?",
+   "options": [
+    "Only during the day when visibility is good and other drivers can clearly see the signal from 1,000 feet away.",
+    "At night or when visibility is poor, even if other drivers are nearby, and even if the vehicle is not wide or long.",
+    "Whenever driving a vehicle that is wide or long, regardless of the time of day or visibility conditions.",
+    "When moving in traffic, even if the vehicle is moving slowly and there is no oncoming traffic, and even if visibility is poor."
+   ],
+   "correct_idx": 0,
+   "answer": "Only during the day when visibility is good and other drivers can clearly see the signal from 1,000 feet away.",
+   "quote": "Only use hand-and-arm signals in daylight and when you can\nclearly see people and vehicles at a distance of 1,000 feet. You\nmust use turn signal lights at night or when visibility is poor.",
+   "chip": "OR § 3.12 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "OR § 3.13",
+   "kind": "recall",
+   "prompt": "When making a left turn on a two-way road, which lane should you be in just before entering the intersection?",
+   "options": [
+    "The lane just to the right of the center line",
+    "The leftmost lane closest to the curb",
+    "The lane farthest from the center line",
+    "The same lane you were in before reaching the intersection"
+   ],
+   "correct_idx": 0,
+   "answer": "The lane just to the right of the center line",
+   "quote": "Left Turns: On a two-way road, approach the turn with your\nvehicle in the lane just to the right of the center line. Just\nbefore entering the intersection, look to the left, to the front,\nto the right and to the left again for oncoming traffic and cross\ntraffic.",
+   "chip": "OR § 3.13 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "OR § 3.14",
+   "kind": "recall",
+   "prompt": "When approaching an intersection with a stop sign, what should a driver do before entering the intersection?",
+   "options": [
+    "Stop after entering the intersection if traffic is present.",
+    "Stop before the marked stop line or crosswalk, if there is one.",
+    "Stop only if there is a traffic signal in addition to the stop sign.",
+    "Stop only if there is a marked stop line or crosswalk."
+   ],
+   "correct_idx": 1,
+   "answer": "Stop before the marked stop line or crosswalk, if there is one.",
+   "quote": "At an intersection with a stop sign, steady red signal or flashing\nred signal, you must stop before the marked stop line or\ncrosswalk, if there is one. If there is no stop line or crosswalk,\nstop before the unmarked crossing area before entering the\nintersection (see section on Pedestrians).",
+   "chip": "OR § 3.14 Turning Error Examples",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "OR § 3.14",
+   "kind": "recall",
+   "prompt": "You arrive at an intersection where all four roads have stop signs. Another driver has already stopped, and both of you are waiting. What should you do next?",
+   "options": [
+    "Speed up to get through the intersection before the other driver.",
+    "Yield to the driver who stopped first, even if they are on your left.",
+    "Assume the driver on your left will let you go first.",
+    "Honk your horn to signal the other driver to move."
+   ],
+   "correct_idx": 1,
+   "answer": "Yield to the driver who stopped first, even if they are on your left.",
+   "quote": "At intersections with stop signs in all four directions, it is\ncommon courtesy to allow the driver who stops first to go first.\nWhen in doubt, yield to the driver on your right.",
+   "chip": "OR § 3.14 Turning Error Examples",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "OR § 3.15",
+   "kind": "recall",
+   "prompt": "When entering a roundabout, what must a driver do before merging into traffic?",
+   "options": [
+    "Ignore any vehicles already inside the roundabout.",
+    "Accelerate to quickly merge into the roundabout traffic.",
+    "Yield to traffic inside as well as exiting the roundabout.",
+    "Signal your intention to exit immediately upon entering."
+   ],
+   "correct_idx": 2,
+   "answer": "Yield to traffic inside as well as exiting the roundabout.",
+   "quote": "Enter: Before you enter the roundabout, you must yield to\ntraffic inside as well as exiting the roundabout. Wait for a gap\nand merge into traffic.",
+   "chip": "OR § 3.15 Traffic Arrows",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "OR § 3.16",
+   "kind": "recall",
+   "prompt": "You are approaching a roundabout and see emergency vehicles approaching. What should you do?",
+   "options": [
+    "Enter the roundabout and continue as usual, ignoring the emergency vehicles and failing to yield to them as required.",
+    "Stop inside the roundabout and wait for the emergency vehicles to pass, even though this may block their path through the intersection.",
+    "Pull over to the right and allow the emergency vehicles to clear the intersection before continuing through the roundabout.",
+    "Move to the left lane and speed through the roundabout to exit quickly, which could endanger the emergency vehicles and other drivers."
+   ],
+   "correct_idx": 2,
+   "answer": "Pull over to the right and allow the emergency vehicles to clear the intersection before continuing through the roundabout.",
+   "quote": "Do not enter a roundabout when emergency vehicles are\napproaching. Pull over to the right. Allow other vehicles to clear\nthe intersection so the emergency vehicles can move through\nthe roundabout.",
+   "chip": "OR § 3.16 Roundabouts may",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "OR § 3.16",
+   "kind": "recall",
+   "prompt": "When entering a multi-lane roundabout, which action should a driver take to ensure safe navigation?",
+   "options": [
+    "Change lanes immediately after entering the roundabout to adjust for your exit.",
+    "Enter the roundabout using the lane designated for the exit you intend to take.",
+    "Ignore lane markings and choose any lane based on personal preference.",
+    "Overtake vehicles in the roundabout if they are moving slowly."
+   ],
+   "correct_idx": 1,
+   "answer": "Enter the roundabout using the lane designated for the exit you intend to take.",
+   "quote": "Enter\nthe roundabout using the\nappropriate lane for your exit.\nMaintain your lane position until you exit.",
+   "chip": "OR § 3.16 Roundabouts may",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "OR § 3.16",
+   "kind": "recall",
+   "prompt": "When driving in Oregon, what should a driver do to ensure the safety of all road users?",
+   "options": [
+    "Check for road users only when changing lanes or making a turn, believing that they will not suddenly appear in your path.",
+    "Assume all road users will act predictably and do not need to be watched closely, relying on their own awareness to avoid danger.",
+    "Focus only on vehicles ahead and ignore other road users unless they are in your lane, assuming they will stay out of your way.",
+    "Look for all types of road users, including pedestrians, cyclists, and others who may be vulnerable in a collision."
+   ],
+   "correct_idx": 3,
+   "answer": "Look for all types of road users, including pedestrians, cyclists, and others who may be vulnerable in a collision.",
+   "quote": "While driving it is important to look for all types of road users.",
+   "chip": "OR § 3.16 Roundabouts may",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "OR § 3.17",
+   "kind": "recall",
+   "prompt": "You are turning right at an intersection with a traffic signal. What must be true about a pedestrian's position before you begin to turn?",
+   "options": [
+    "The pedestrian must be halfway across the street.",
+    "The pedestrian must be in the crosswalk on the other side of the safety island.",
+    "The pedestrian must be past the next lane after the one you are turning into.",
+    "The pedestrian must be six feet or more from the lane you are turning into."
+   ],
+   "correct_idx": 3,
+   "answer": "The pedestrian must be six feet or more from the lane you are turning into.",
+   "quote": "2026-2027 Oregon Driver Manual | 47\nIf you are turning at an intersection that has a traffic signal,\nbefore you begin to turn, the pedestrian must be six feet or\nmore from the lane you are turning into.\nIf you are turning at an intersection that doesn't have a traffic\nsignal, before you begin to turn, the pedestrian must be past\nthe lane you are turning into, plus the next lane.",
+   "chip": "OR § 3.17 Pedestrians",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0079",
+   "unit_id": "OR § 3.18",
+   "kind": "recall",
+   "prompt": "When passing a person riding a bicycle in your lane at speeds greater than 35 mph, what must you do to ensure safety?",
+   "options": [
+    "Speed up to pass quickly and reduce time spent near the cyclist.",
+    "Signal your intention to pass but do not adjust your speed.",
+    "Assume the cyclist will move out of the way if you approach closely.",
+    "Leave enough distance to prevent contact if the person were to fall."
+   ],
+   "correct_idx": 3,
+   "answer": "Leave enough distance to prevent contact if the person were to fall.",
+   "quote": "At speeds greater than 35 mph, you may only pass a person\non a bicycle traveling in your lane if you leave enough\ndistance to prevent contact with the person riding a bicycle\nif they were to fall.",
+   "chip": "OR § 3.18 Litter & Unsecured Loads",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0080",
+   "unit_id": "OR § 3.18",
+   "kind": "recall",
+   "prompt": "You are approaching an intersection with a traffic signal and a bike box. The signal turns green, and you intend to turn right. What must you do before proceeding?",
+   "options": [
+    "Signal and yield to people riding bicycles on the right.",
+    "Turn right immediately without signaling or checking for cyclists.",
+    "Stop in the bike box and wait for the cyclists to move forward.",
+    "Ignore the cyclists and proceed through the intersection as usual."
+   ],
+   "correct_idx": 0,
+   "answer": "Signal and yield to people riding bicycles on the right.",
+   "quote": "If turning right on a green light, you must signal and yield to\npeople riding bicycles on the right.\nSharrow",
+   "chip": "OR § 3.18 Litter & Unsecured Loads",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0081",
+   "unit_id": "OR § 3.18",
+   "kind": "recall",
+   "prompt": "When approaching a bicyclist, what should a driver do to safely share the road?",
+   "options": [
+    "Assume the bicyclist will stay in their lane at all times.",
+    "Speed up to pass quickly and avoid any potential delays.",
+    "Signal the bicyclist to move out of the way.",
+    "Be alert and prepare to slow down, if needed."
+   ],
+   "correct_idx": 3,
+   "answer": "Be alert and prepare to slow down, if needed.",
+   "quote": "When you approach a person riding a bicycle, be alert and\nprepare to slow down, if needed. You may not be able to\npredict a bicyclist's intentions.",
+   "chip": "OR § 3.18 Litter & Unsecured Loads",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0082",
+   "unit_id": "OR § 3.19",
+   "kind": "recall",
+   "prompt": "When following a person riding a motorcycle, how much space should you keep between your vehicle and the motorcycle?",
+   "options": [
+    "You should keep the same distance as you would with another car, since motorcycles are just as visible as other vehicles.",
+    "You should allow more distance between your vehicle and the motorcycle than you would with another car.",
+    "You should keep a shorter distance than you would with another car, as motorcycles are easier to stop and maneuver.",
+    "You should keep no distance, as motorcycles are easy to see and can be safely passed at any time."
+   ],
+   "correct_idx": 1,
+   "answer": "You should allow more distance between your vehicle and the motorcycle than you would with another car.",
+   "quote": "When following a person\nriding a motorcycle, allow more distance between your vehicle\nand the person riding a motorcycle than you would another car.",
+   "chip": "OR § 3.19 ManualTableofContentsaspx",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0083",
+   "unit_id": "OR § 3.19",
+   "kind": "recall",
+   "prompt": "When passing a motorcycle that has its turn signal on, what should you do before making a turn in front of it?",
+   "options": [
+    "Speed up to pass quickly before the signal turns off, assuming the rider will complete the turn in time.",
+    "Assume the rider is turning and proceed carefully, without checking their speed or intentions.",
+    "Make sure the rider is actually slowing to turn, not just leaving the signal on by mistake.",
+    "Check the rider's mirrors to see if they are signaling correctly, but do not verify their actual speed or movement."
+   ],
+   "correct_idx": 2,
+   "answer": "Make sure the rider is actually slowing to turn, not just leaving the signal on by mistake.",
+   "quote": "Before you make\na turn in front of an oncoming motorcycle that has its turn\nsignal on, be sure the rider is actually slowing to turn rather\nthan riding with their signal on by mistake.",
+   "chip": "OR § 3.19 ManualTableofContentsaspx",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0084",
+   "unit_id": "OR § 3.20",
+   "kind": "recall",
+   "prompt": "What should a driver do when encountering a large vehicle that is slowing down while going downhill?",
+   "options": [
+    "Leave more space and do not pass.",
+    "Speed up to pass quickly.",
+    "Signal and attempt to overtake immediately.",
+    "Assume the vehicle is braking normally and continue as usual."
+   ],
+   "correct_idx": 0,
+   "answer": "Leave more space and do not pass.",
+   "quote": "If you encounter this situation, leave more space and do\nnot pass.",
+   "chip": "OR § 3.20 Backing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0085",
+   "unit_id": "OR § 3.20",
+   "kind": "recall",
+   "prompt": "When a large vehicle is making a turn, what should a driver do to stay safe?",
+   "options": [
+    "Allow the large vehicle to complete its turn without crowding the intersection.",
+    "Cut in between the large vehicle and the curb to save time.",
+    "Assume the large vehicle can see you clearly and proceed normally.",
+    "Speed up to get through the intersection before the large vehicle starts its turn."
+   ],
+   "correct_idx": 0,
+   "answer": "Allow the large vehicle to complete its turn without crowding the intersection.",
+   "quote": "When you see a large vehicle making a turn, do\nnot crowd the intersection; allow it to complete the turn.\nOK",
+   "chip": "OR § 3.20 Backing",
+   "section": "rules"
+  }
+ ]
+}

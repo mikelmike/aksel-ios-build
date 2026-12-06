@@ -1,0 +1,124 @@
+{
+ "id": "hamradio",
+ "name": "Ham Radio Prep",
+ "evalSize": 10,
+ "passPct": 74,
+ "milesGoal": 423,
+ "mock": {
+  "size": 35,
+  "minutes": 0
+ },
+ "sections": [
+  {
+   "id": "G1",
+   "label": "FCC rules",
+   "core": true,
+   "exam": 5,
+   "color": "58A6FF"
+  },
+  {
+   "id": "G2",
+   "label": "Operating procedures",
+   "core": true,
+   "exam": 5,
+   "color": "4ECDC4"
+  },
+  {
+   "id": "G3",
+   "label": "Propagation",
+   "core": true,
+   "exam": 3,
+   "color": "C77DFF"
+  },
+  {
+   "id": "G4",
+   "label": "Amateur radio practices",
+   "core": true,
+   "exam": 5,
+   "color": "FF8C5A"
+  },
+  {
+   "id": "G5",
+   "label": "Electrical principles",
+   "core": true,
+   "exam": 3,
+   "color": "7FD4F2"
+  },
+  {
+   "id": "G6",
+   "label": "Circuit components",
+   "core": true,
+   "exam": 2,
+   "color": "9B8AFB"
+  },
+  {
+   "id": "G7",
+   "label": "Practical circuits",
+   "core": true,
+   "exam": 3,
+   "color": "66D9A3"
+  },
+  {
+   "id": "G8",
+   "label": "Signals & emissions",
+   "core": true,
+   "exam": 3,
+   "color": "F48FB1"
+  },
+  {
+   "id": "G9",
+   "label": "Antennas & feed lines",
+   "core": false,
+   "exam": 4,
+   "color": "FFD166"
+  },
+  {
+   "id": "G0",
+   "label": "Electrical & RF safety",
+   "core": true,
+   "exam": 2,
+   "color": "FF6B6B"
+  }
+ ],
+ "books": [
+  {
+   "id": "pool",
+   "label": "Question pool",
+   "title": "NCVEC General Pool 2023-2027",
+   "sub": "public NCVEC · 87 pages",
+   "asset": "packs/general/manuals/ncvec_general_pool.pdf",
+   "prefix": "FCC §"
+  },
+  {
+   "id": "text",
+   "label": "Pool text",
+   "default": true,
+   "prefix": "FCC §"
+  }
+ ],
+ "strings": {
+  "exam_name": "the General VE exam",
+  "unit": "W",
+  "unit_long": "watts",
+  "mascot": "📻",
+  "setup_title": "Aksel",
+  "setup_tagline": "Every answer shows its public pool entry.",
+  "setup_sub": "Study offline for the General-class amateur radio license (Element 3). Right or wrong, every answer shows the exact public NCVEC question-pool entry, FCC citation included.",
+  "setup_coverage": "The complete public 2023-2027 General pool — all 423 active questions, verbatim.",
+  "scope_prompt": "What are you testing for? — tap off what you don't need",
+  "scope_label": "Subelements",
+  "doc_desc": "Public General question-pool text (2023-2027)",
+  "share_pitch": "Offline ham-radio General prep. Every answer is the verbatim public NCVEC pool question — answer letter and FCC citation included. No account, no ads, works fully offline.",
+  "pass_sub": "that's the real bar — 26 of 35. One step closer to your upgrade.",
+  "goal_line": "$goal cards today — the airwaves are waiting",
+  "manual_prompt": "The public pool itself — the source behind every answer",
+  "manual_hint": "or search the pool text",
+  "pick_title": "Pick your license class",
+  "pick_sub": "Choose the FCC amateur radio exam you're preparing for — Technician, General, or Amateur Extra. Switch classes anytime in Settings.",
+  "track_type": "License class",
+  "terms": "This app is an independent study aid and does NOT represent a government entity. It is not affiliated with, endorsed by, or sponsored by the Federal Communications Commission (FCC) or the National Conference of Volunteer Examiner Coordinators (NCVEC).\n\nOfficial Sources:\n47 CFR Part 97 Amateur Radio Service (eCFR): https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97\nFCC Amateur Radio Service: https://www.fcc.gov/wireless/bureau-divisions/mobility-division/amateur-radio-service\nNCVEC Public Question Pools: https://www.ncvec.org",
+  "disclaimer": "This app is an independent study aid and does NOT represent a government entity. It is not affiliated with, endorsed by, or sponsored by the Federal Communications Commission (FCC) or the National Conference of Volunteer Examiner Coordinators (NCVEC).",
+  "sources": "47 CFR Part 97 Amateur Radio Service (eCFR): https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97\nFCC Amateur Radio Service: https://www.fcc.gov/wireless/bureau-divisions/mobility-division/amateur-radio-service\nNCVEC Public Question Pools: https://www.ncvec.org",
+  "footer_disclaimer": "Independent amateur radio study aid · Does not represent the FCC or NCVEC"
+ }
+}

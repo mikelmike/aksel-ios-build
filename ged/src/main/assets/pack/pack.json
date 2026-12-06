@@ -1,0 +1,327 @@
+{
+ "id": "ged",
+ "name": "GED Prep",
+ "evalSize": 20,
+ "passPct": 60,
+ "milesGoal": 500,
+ "sections": [
+  {
+   "id": "math",
+   "label": "Math",
+   "core": true,
+   "exam": 30,
+   "color": "58A6FF"
+  },
+  {
+   "id": "rla",
+   "label": "Language arts",
+   "core": true,
+   "exam": 30,
+   "color": "C77DFF"
+  },
+  {
+   "id": "science",
+   "label": "Science",
+   "core": true,
+   "exam": 25,
+   "color": "4ECDC4"
+  },
+  {
+   "id": "social",
+   "label": "Social studies",
+   "core": true,
+   "exam": 25,
+   "color": "FF8C5A"
+  }
+ ],
+ "books": [
+  {
+   "id": "text",
+   "label": "Reference text",
+   "default": true,
+   "prefix": "GED §"
+  }
+ ],
+ "strings": {
+  "exam_name": "the GED test",
+  "unit": "pts",
+  "unit_long": "points",
+  "mascot": "🎓",
+  "setup_title": "Aksel",
+  "setup_tagline": "A little practice, every day.",
+  "setup_sub": "Offline, private, and account-free — four subjects, real exam formats.",
+  "settings_sub": "GED settings — goal, build info, reset",
+  "goal_unit": "questions",
+  "setup_coverage": "Reasoning through language arts, math, science, and social studies — questions written for the test, not trivia about a textbook.",
+  "scope_prompt": "What are you testing for? — tap off what you don't need",
+  "scope_label": "Subjects",
+  "doc_desc": "Reference text",
+  "share_pitch": "Offline GED prep. Every answer carries a worked explanation — the steps and why each wrong option fails. No account, no ads, no internet.",
+  "terms": "This app is an independent educational study aid and does NOT represent a government entity. GED® is a registered trademark of the American Council on Education (ACE) and administered exclusively by GED Testing Service LLC under license. This app is not affiliated with, approved by, or endorsed by ACE or GED Testing Service.",
+  "pass_sub": "that's the real bar. One step closer to the diploma.",
+  "goal_line": "$goal cards today — keep the streak alive",
+  "manual_prompt": "Reference reading — the source material behind the questions",
+  "manual_hint": "or search the reference text",
+  "explain_title": "The reasoning:",
+  "wrong_says": "The answer:",
+  "flashcards": "Flashcards",
+  "ask": "Ask",
+  "glossary": "Glossary",
+  "glossary_title": "GED glossary",
+  "lessons": "Study guides",
+  "lessons_title": "Study guides",
+  "disclaimer": "This app is an independent educational study aid and does NOT represent a government entity. GED® is a registered trademark of the American Council on Education (ACE) and administered exclusively by GED Testing Service LLC under license. This app is not affiliated with, approved by, or endorsed by ACE or GED Testing Service.",
+  "footer_disclaimer": "Independent study aid · Not affiliated with ACE or GED Testing Service"
+ },
+ "ui": "tabs",
+ "accent": "7C9CC0",
+ "focus": {
+  "buckets": [
+   {
+    "id": "math-foundations",
+    "label": "Math · numbers & fractions",
+    "sections": [
+     "math"
+    ],
+    "units": [
+     "GED § Number sense",
+     "GED § Arithmetic",
+     "GED § Fractions"
+    ]
+   },
+   {
+    "id": "math-algebra",
+    "label": "Math · algebra",
+    "sections": [
+     "math"
+    ],
+    "units": [
+     "GED § Algebra"
+    ]
+   },
+   {
+    "id": "math-geometry",
+    "label": "Math · geometry",
+    "sections": [
+     "math"
+    ],
+    "units": [
+     "GED § Geometry"
+    ]
+   },
+   {
+    "id": "math-ratios",
+    "label": "Math · percents, ratios & measurement",
+    "sections": [
+     "math"
+    ],
+    "units": [
+     "GED § Percents",
+     "GED § Ratios",
+     "GED § Ratios and proportions",
+     "GED § Measurement"
+    ]
+   },
+   {
+    "id": "math-data",
+    "label": "Math · data & graphs",
+    "sections": [
+     "math"
+    ],
+    "units": [
+     "GED § Data",
+     "GED § Data and statistics",
+     "GED § Data interpretation",
+     "GED § data-interpretation",
+     "GED § Evaluating a claim"
+    ]
+   },
+   {
+    "id": "rla-grammar",
+    "label": "RLA · grammar & editing",
+    "sections": [
+     "rla"
+    ],
+    "units": [
+     "GED § edit-in-context",
+     "GED § Grammar and editing"
+    ]
+   },
+   {
+    "id": "rla-comprehension",
+    "label": "RLA · comprehension skills",
+    "sections": [
+     "rla"
+    ],
+    "units": [
+     "GED § Author's purpose",
+     "GED § Counterargument",
+     "GED § Detail",
+     "GED § Detail in the passage",
+     "GED § Inference",
+     "GED § Main idea",
+     "GED § Purpose",
+     "GED § Theme",
+     "GED § Vocabulary",
+     "GED § Evidence"
+    ]
+   },
+   {
+    "id": "rla-passages",
+    "label": "RLA · passage types",
+    "sections": [
+     "rla"
+    ],
+    "units": [
+     "GED § Directions or procedure",
+     "GED § Historical document or speech",
+     "GED § Letter or review",
+     "GED § Literary narrative",
+     "GED § News article",
+     "GED § Opinion editorial",
+     "GED § Personal narrative",
+     "GED § Product manual or warranty",
+     "GED § Science explainer article",
+     "GED § Workplace email",
+     "GED § Workplace memo"
+    ]
+   },
+   {
+    "id": "sci-design",
+    "label": "Science · experiment design",
+    "sections": [
+     "science"
+    ],
+    "units": [
+     "GED § Design critique",
+     "GED § Experimental design",
+     "GED § Interpreting results",
+     "GED § Scientific method",
+     "GED § experimental-design",
+     "GED § Scientific method and design"
+    ]
+   },
+   {
+    "id": "sci-life",
+    "label": "Science · life science",
+    "sections": [
+     "science"
+    ],
+    "units": [
+     "GED § Cells",
+     "GED § Ecology",
+     "GED § Ecology and ecosystems",
+     "GED § Ecosystems",
+     "GED § Evolution",
+     "GED § Genetics",
+     "GED § Human body",
+     "GED § Human body systems",
+     "GED § Photosynthesis",
+     "GED § Cells and life processes"
+    ]
+   },
+   {
+    "id": "sci-physical",
+    "label": "Science · physical science",
+    "sections": [
+     "science"
+    ],
+    "units": [
+     "GED § Atoms",
+     "GED § Chemistry",
+     "GED § Chemistry basics",
+     "GED § Energy",
+     "GED § Forces",
+     "GED § Forces and motion",
+     "GED § Periodic table"
+    ]
+   },
+   {
+    "id": "sci-earth",
+    "label": "Science · earth & weather",
+    "sections": [
+     "science"
+    ],
+    "units": [
+     "GED § Earth",
+     "GED § Earth science and rocks",
+     "GED § Rocks",
+     "GED § Weather",
+     "GED § Weather and climate",
+     "GED § Earth science"
+    ]
+   },
+   {
+    "id": "sci-measure",
+    "label": "Science · measurement & math",
+    "sections": [
+     "science"
+    ],
+    "units": [
+     "GED § Measurement",
+     "GED § Measurement and math in science"
+    ]
+   },
+   {
+    "id": "soc-claims",
+    "label": "Social · claim evaluation",
+    "sections": [
+     "social"
+    ],
+    "units": [
+     "GED § Evidence and reasoning",
+     "GED § Inference",
+     "GED § claim-evaluation"
+    ]
+   },
+   {
+    "id": "soc-civics",
+    "label": "Social · civics & government",
+    "sections": [
+     "social"
+    ],
+    "units": [
+     "GED § Civics",
+     "GED § Civil Rights",
+     "GED § Civil Rights movement",
+     "GED § Constitution and branches of government",
+     "GED § Elections and civic participation",
+     "GED § Founding",
+     "GED § Founding documents and Revolutionary era",
+     "GED § Government",
+     "GED § Government and policy",
+     "GED § Government programs and laws"
+    ]
+   },
+   {
+    "id": "soc-history",
+    "label": "Social · history",
+    "sections": [
+     "social"
+    ],
+    "units": [
+     "GED § 20th century: world wars and Cold War",
+     "GED § Civil War",
+     "GED § Civil War and Reconstruction",
+     "GED § Cold War",
+     "GED § Industrialization",
+     "GED § Industrialization and labor",
+     "GED § World wars and the Cold War"
+    ]
+   },
+   {
+    "id": "soc-econ-geo",
+    "label": "Social · economics & geography",
+    "sections": [
+     "social"
+    ],
+    "units": [
+     "GED § Economics",
+     "GED § Economics: supply, demand, inflation, budgets",
+     "GED § Geography",
+     "GED § Geography of the United States and world"
+    ]
+   }
+  ]
+ }
+}

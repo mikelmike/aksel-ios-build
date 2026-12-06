@@ -1,0 +1,1035 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "ri_driver_handbook",
+ "sections": {
+  "signs": 4,
+  "rules": 16,
+  "conditions": 11,
+  "driver": 4,
+  "license": 12,
+  "laws": 8,
+  "vehicle": 5
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "RI § 2.1",
+   "kind": "recall",
+   "prompt": "Why should drivers give bicyclists extra room near potholes, glass, storm grates, or opened car doors?",
+   "options": [
+    "Bicyclists must ride through hazards without changing direction",
+    "Those hazards affect only large trucks",
+    "Those hazards can make a bicyclist move into the driver's path or slow down",
+    "Bicyclists are required to stop at every road hazard"
+   ],
+   "correct_idx": 2,
+   "answer": "Those hazards can make a bicyclist move into the driver's path or slow down",
+   "quote": "Any of these items could cause a bicyclist to move into your path or to slow down.",
+   "chip": "RI § 2.1 Share the Road with Bicyclists",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "RI § 3.1",
+   "kind": "recall",
+   "prompt": "What does the Rhode Island manual recommend to reduce glare and eyestrain while driving?",
+   "options": [
+    "Wear dark clothing",
+    "Dim the instrument panel completely",
+    "Use sunglasses",
+    "Keep all windows fully closed"
+   ],
+   "correct_idx": 2,
+   "answer": "Use sunglasses",
+   "quote": "To help maintain your alertness while driving:\nx Protect yourself from glare and eyestrain with sunglasses.",
+   "chip": "RI § 3.1 Rhode Island Driver's Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "RI § 3.2",
+   "kind": "recall",
+   "prompt": "If you are emotionally upset but must drive, what should you do first?",
+   "options": [
+    "Drive faster so the trip ends sooner",
+    "Use the horn to release tension",
+    "Turn on the radio and ignore the emotion",
+    "Wait until the strength of the emotion has faded"
+   ],
+   "correct_idx": 3,
+   "answer": "Wait until the strength of the emotion has faded",
+   "quote": "If you must drive, wait until the\nstrength of the emotion has faded so that you are more likely to drive safely and courteously.",
+   "chip": "RI § 3.2 Rhode Island Driver's Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "RI § 3.4",
+   "kind": "recall",
+   "prompt": "What is the first step in making a proper right turn?",
+   "options": [
+    "Swing left before entering the turn",
+    "Move into the center of the road",
+    "Brake only after completing the turn",
+    "Signal in sufficient time to warn drivers behind you"
+   ],
+   "correct_idx": 3,
+   "answer": "Signal in sufficient time to warn drivers behind you",
+   "quote": "When you wish to make a right turn, you must first give the proper signal in sufficient time to warn the\ndriver of any vehicle behind you.",
+   "chip": "RI § 3.4 Rhode Island Driver's Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "RI § 3.6",
+   "kind": "recall",
+   "prompt": "How long should a driver completely stop forward motion at a stop, according to the Rhode Island manual?",
+   "options": [
+    "Until the vehicle behind stops",
+    "Only long enough to shift into park",
+    "For exactly one second",
+    "For a minimum of three seconds"
+   ],
+   "correct_idx": 3,
+   "answer": "For a minimum of three seconds",
+   "quote": "Stopping\nStop When stopping, drivers should completely cease all forward motion for a minimum of three seconds.",
+   "chip": "RI § 3.6 Stopping",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "RI § 3.11",
+   "kind": "recall",
+   "prompt": "When should turn signals be given?",
+   "options": [
+    "Exactly one block before every turn",
+    "Only when traffic is heavy",
+    "In time to let drivers behind know what you are going to do",
+    "Only after beginning the turn"
+   ],
+   "correct_idx": 2,
+   "answer": "In time to let drivers behind know what you are going to do",
+   "quote": "All signals should be given in time to let drivers in\nback of you know what you are going to do.",
+   "chip": "RI § 3.11 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "RI § 6.0",
+   "kind": "recall",
+   "prompt": "Which organization is responsible for administering the majority of traffic safety education programs in Rhode Island?",
+   "options": [
+    "The Rhode Island Department of Transportation",
+    "The Rhode Island State Police",
+    "The Rhode Island Office of Higher Education",
+    "The Community College of Rhode Island (CCRI)"
+   ],
+   "correct_idx": 3,
+   "answer": "The Community College of Rhode Island (CCRI)",
+   "quote": "The Community College of Rhode Island is responsible for the administration of the\nmajority of the traffic safety education programs in Rhode Island that provide\nservices to nearly 20,000 residents annually.",
+   "chip": "RI § 6.0 Rhode Island Driver's Manual",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "RI § 6.0",
+   "kind": "recall",
+   "prompt": "Which entity is responsible for administering motor vehicle registration and licensing laws in Rhode Island?",
+   "options": [
+    "The Rhode Island Transportation Authority",
+    "The Department of Revenue",
+    "The State Treasurer's Office",
+    "The Division of Motor Vehicles (DMV)"
+   ],
+   "correct_idx": 3,
+   "answer": "The Division of Motor Vehicles (DMV)",
+   "quote": "Rhode Island Driver's Manual - www.dmv.ri.gov\nThe Division of Motor Vehicles (DMV) is a governmental agency within the\nDepartment of Revenue for the State of Rhode Island. Under the direction of the\nAdministrator (\"Registrar\"), the Division administers motor vehicle and\ntransportation related laws, specifically Motor Vehicle Titling, Registration and\nLicensing Laws, Transportation Safety Laws, Motor Vehicle Franchise Dealer and\nManufacturer laws, and other Motor Vehicle-related laws and regulations as directed\nby the Registrar for the State of Rhode Island.",
+   "chip": "RI § 6.0 Rhode Island Driver's Manual",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "RI § 4.0",
+   "kind": "recall",
+   "prompt": "When driving, how should you respond if another driver seems to be acting aggressively toward you?",
+   "options": [
+    "Try to understand that the other driver may have different goals and may not be targeting you personally.",
+    "Assume they are intentionally trying to provoke you and drive more aggressively in return, which could lead to dangerous and reckless behavior.",
+    "Immediately honk your horn and aggressively confront them in an attempt to intimidate them into backing down.",
+    "Speed up to get ahead of them and avoid any interaction, which may escalate the situation and increase the risk of a collision."
+   ],
+   "correct_idx": 0,
+   "answer": "Try to understand that the other driver may have different goals and may not be targeting you personally.",
+   "quote": "Remember, however, that other drivers do not know your goals or have anything against\nyou.",
+   "chip": "RI § 4.0 Rhode Island Driver's Manual",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "RI § 4.0",
+   "kind": "recall",
+   "prompt": "When dealing with other drivers' mistakes on the road, what should a responsible driver focus on?",
+   "options": [
+    "Direct your emotions to actions rather than the individual.",
+    "Ignore the mistakes and continue driving as usual.",
+    "Immediately confront the other driver to correct their behavior.",
+    "Take out your frustration on other drivers to even the score."
+   ],
+   "correct_idx": 0,
+   "answer": "Direct your emotions to actions rather than the individual.",
+   "quote": "x Direct your emotions to actions rather than the individual. It is easy to become angry with\nanother person or driver without knowing exactly why.",
+   "chip": "RI § 4.0 Rhode Island Driver's Manual",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "RI § 4.0",
+   "kind": "recall",
+   "prompt": "What should a driver do when feeling emotionally upset while driving?",
+   "options": [
+    "Pass other vehicles closely on hills or curves to release tension.",
+    "Ignore traffic signs and signals to speed up the flow of traffic.",
+    "Avoid making quick decisions and stay focused on the road.",
+    "Drive through a red light if it helps relieve frustration."
+   ],
+   "correct_idx": 2,
+   "answer": "Avoid making quick decisions and stay focused on the road.",
+   "quote": "Strong emotions\naffect our ability to think, reason and make decisions. The upset or emotionally-charged driver may look directly\nat a traffic light or stop sign and drive through it.",
+   "chip": "RI § 4.0 Rhode Island Driver's Manual",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "RI § 1.0",
+   "kind": "recall",
+   "prompt": "At what age can a person register for a driver education course in Rhode Island?",
+   "options": [
+    "Fourteen years old is not eligible unless they are at least fifteen years and ten months old when the class begins",
+    "Sixteen years old is the minimum age to apply for a Limited Instructional Permit, not to register for a driver education course",
+    "Seventeen years old is not a requirement for registration unless they are enrolled in high school and meet the age requirement",
+    "Fifteen years old, as long as they will be at least fifteen years and ten months old when the class begins"
+   ],
+   "correct_idx": 3,
+   "answer": "Fifteen years old, as long as they will be at least fifteen years and ten months old when the class begins",
+   "quote": "Although you cannot obtain a Limited Instructional Permit from the DMV until you are sixteen (16), you are\neligible to register for a driver education class when you are between fifteen (15) and eighteen (18) years of age,\nprovided you will be at least fifteen years and ten (10) months old when the class begins.\nWho must take the test?",
+   "chip": "RI § 1.0 Rhode Island Driver's Manual",
+   "section": "license"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "RI § 1.0",
+   "kind": "recall",
+   "prompt": "What must a person between the ages of 16 and 18 do first if they want to get a Limited Instructional Permit in Rhode Island?",
+   "options": [
+    "Pass an accredited thirty-three (33) hour classroom driver education class.",
+    "Obtain a recommendation from a school counselor before applying for any driver's license.",
+    "Complete a driver's education course online that is not accredited by the state.",
+    "Submit a completed application form to the DMV without first completing driver education."
+   ],
+   "correct_idx": 0,
+   "answer": "Pass an accredited thirty-three (33) hour classroom driver education class.",
+   "quote": "First: You must pass an accredited thirty-three (33) hour classroom driver education class.\nSecond: You must pass a computerized test administered by the Division of Motor Vehicles (\"DMV\").",
+   "chip": "RI § 1.0 Rhode Island Driver's Manual",
+   "section": "license"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "RI § 1.0",
+   "kind": "recall",
+   "prompt": "What must a person from another state do when applying for a Rhode Island driver's license?",
+   "options": [
+    "Pay a fee at CCRI before taking the test.",
+    "Take the examination and driving test regardless of their current license.",
+    "Retain their foreign license and avoid taking any tests.",
+    "Turn in their out-of-state license for cancellation."
+   ],
+   "correct_idx": 3,
+   "answer": "Turn in their out-of-state license for cancellation.",
+   "quote": "Licensed applicants from other states are exempt from\ntaking the test, but must turn in their out-of-state licenses for cancellation.\nApplicants holding active licenses from foreign countries may retain their foreign country license but must take\nthe examination as well as a driving test.",
+   "chip": "RI § 1.0 Rhode Island Driver's Manual",
+   "section": "license"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "RI § 2.0",
+   "kind": "recall",
+   "prompt": "You approach an intersection with a flashing red traffic signal. What should you do?",
+   "options": [
+    "Come to a complete stop, then proceed when it is safe to do so.",
+    "Proceed through the intersection without stopping, but with caution.",
+    "Slow down and prepare to stop, but do not come to a full stop.",
+    "Wait for a green light before moving forward."
+   ],
+   "correct_idx": 0,
+   "answer": "Come to a complete stop, then proceed when it is safe to do so.",
+   "quote": "A flashing red signal is\ntreated as a stop sign.\nFLASHING YELLOW SIGNAL",
+   "chip": "RI § 2.0 Rhode Island Driver's Manual",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "RI § 6.1",
+   "kind": "recall",
+   "prompt": "According to the letter from Peter Alviti, Jr., what is the primary reason he writes to future drivers?",
+   "options": [
+    "Because he is responsible for maintaining the state's bridges and roads and ensuring they meet safety standards.",
+    "Because he is required by law to provide information about the state's transportation infrastructure and oversee road maintenance projects.",
+    "Because he cares about the safety and success of all road users and wants drivers to be educated and responsible.",
+    "Because he wants to promote the use of public transportation over personal vehicles and reduce traffic congestion."
+   ],
+   "correct_idx": 2,
+   "answer": "Because he cares about the safety and success of all road users and wants drivers to be educated and responsible.",
+   "quote": "We at the Department of Transportation want you to succeed as you progress through the\nprocess of becoming an educated and responsible driver. That is why we support the\nDepartment of Motor Vehicle's well designed Driver's Education program and manual.",
+   "chip": "RI § 6.1 Dear Future Drivers,",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "RI § 4.1",
+   "kind": "recall",
+   "prompt": "What should a driver do if an aggressive driver is following them and continues to hassle them?",
+   "options": [
+    "Speed up and try to outmaneuver the aggressive driver.",
+    "Ignore the situation and continue driving without taking any action.",
+    "Drive to the nearest police station or busy place to get help.",
+    "Make eye contact to show confidence and deter the aggressive driver."
+   ],
+   "correct_idx": 2,
+   "answer": "Drive to the nearest police station or busy place to get help.",
+   "quote": "If a driver continues to hassle or follow you, drive to the nearest police station or busy place to get help.",
+   "chip": "RI § 4.1 Rhode Island Driver's Manual",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "RI § 5.1",
+   "kind": "recall",
+   "prompt": "When transporting a child who is under eight years old and weighs less than 80 pounds in Rhode Island, what is the correct requirement for their restraint?",
+   "options": [
+    "The child must be properly restrained in a child restraint system approved by the United States Department of Transportation under Federal Standard 213.",
+    "The child must be wearing a helmet and a seatbelt at all times, regardless of the type of vehicle being used.",
+    "The child must be placed in a booster seat only if they are over 4 feet tall and must also be secured with a seatbelt in the rear seating position.",
+    "The child must be seated in the front passenger seat with the seatbelt fastened and the airbag disabled if the child is under 12 years old."
+   ],
+   "correct_idx": 0,
+   "answer": "The child must be properly restrained in a child restraint system approved by the United States Department of Transportation under Federal Standard 213.",
+   "quote": "or highways of this state, shall transport the child in any rear seating position of the motor vehicle properly\nrestrained in a child restraint system approved by the United States Department of Transportation under\nFederal Standard 213. If the child is under eight (8) years old but at least fifty-seven (57) inches in height,",
+   "chip": "RI § 5.1 Rhode Island Driver's Manual",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "RI § 5.1",
+   "kind": "recall",
+   "prompt": "Under what condition must the oldest child in a vehicle ride in the front seat if the vehicle has a passenger side airbag?",
+   "options": [
+    "If the vehicle is equipped with a passenger side airbag and there is no backseat or all rear seats are occupied by other children.",
+    "If the oldest child is over eight years old and the vehicle has no rear seats or all rear seats are occupied by children under eight years old.",
+    "If the oldest child is under eight years old and the vehicle has a backseat with available seating for other children.",
+    "If the oldest child is under eight years old and the vehicle has a backseat with no available seating for other children."
+   ],
+   "correct_idx": 0,
+   "answer": "If the vehicle is equipped with a passenger side airbag and there is no backseat or all rear seats are occupied by other children.",
+   "quote": "pickup truck, sports car, etc.)\nall rear seating positions are already being utilized by other children\nIn 31-22-22 (b), as described above, the oldest child should ride in the front seat if the vehicle is\nequipped with a passenger side airbag",
+   "chip": "RI § 5.1 Rhode Island Driver's Manual",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "RI § 5.1",
+   "kind": "recall",
+   "prompt": "Before starting the engine, a driver should take which of the following steps to ensure safety?",
+   "options": [
+    "Test the vehicle's horn",
+    "Adjust the inside and outside mirrors",
+    "Inspect the vehicle's exterior paint for damage",
+    "Check the fuel level in the tank"
+   ],
+   "correct_idx": 1,
+   "answer": "Adjust the inside and outside mirrors",
+   "quote": "Adjust the inside and outside mirrors",
+   "chip": "RI § 5.1 Rhode Island Driver's Manual",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "RI § 1.1",
+   "kind": "recall",
+   "prompt": "What can a person with a Limited Instructional Permit do while practicing driving?",
+   "options": [
+    "Practice driving under the supervision of a properly licensed driver who has held a license for at least five years and is twenty-one years of age or older.",
+    "Drive any type of vehicle, including commercial vehicles, with only a supervising driver present and no additional restrictions, even if they have not completed a driver education course.",
+    "Drive alone after sunset as long as they are accompanied by a licensed adult and have completed a driver education course, but only on designated practice routes.",
+    "Practice driving without any supervision as long as they are under the age of eighteen and have a signed parental consent form, and only on private property."
+   ],
+   "correct_idx": 0,
+   "answer": "Practice driving under the supervision of a properly licensed driver who has held a license for at least five years and is twenty-one years of age or older.",
+   "quote": "With a Limited Instructional Permit, you can practice driving under the supervision of a properly licensed driver\nwho has held a license for at least five (5) years and is twenty-one (21) years of age or older. The licensed\ndriver must be sitting beside you at all times and be ready to take control of the vehicle in an emergency.",
+   "chip": "RI § 1.1 Rhode Island Driver's Manual",
+   "section": "license"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "RI § 1.1",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in Rhode Island, which of the following documents must be presented as original and not a copy?",
+   "options": [
+    "Copy of a driver education certificate",
+    "Laminated social security card",
+    "Photocopy of a certified birth certificate",
+    "Original social security card"
+   ],
+   "correct_idx": 3,
+   "answer": "Original social security card",
+   "quote": "Original social security card (not a copy); no laminated cards",
+   "chip": "RI § 1.1 Rhode Island Driver's Manual",
+   "section": "license"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "RI § 1.1",
+   "kind": "recall",
+   "prompt": "How long is a Limited Instructional Permit valid in Rhode Island?",
+   "options": [
+    "One year or until the holder reaches the age of eighteen, whichever comes first.",
+    "Six months or until the holder reaches the age of eighteen, whichever comes first.",
+    "One year or until the holder reaches the age of twenty-one, whichever comes first.",
+    "Two years or until the holder reaches the age of eighteen, whichever comes first."
+   ],
+   "correct_idx": 0,
+   "answer": "One year or until the holder reaches the age of eighteen, whichever comes first.",
+   "quote": "The permit is valid for one (1) year OR until you reach the age of eighteen (18), whichever comes first. A Permit\nmay be extended if satisfactory evidence of a hardship is presented to the DMV.",
+   "chip": "RI § 1.1 Rhode Island Driver's Manual",
+   "section": "license"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "RI § 1.1",
+   "kind": "recall",
+   "prompt": "How long must a driver with a Limited Instructional Permit stay in the vehicle with a licensed driver who is ready to take control in an emergency?",
+   "options": [
+    "Until the driver receives a full driver's license and completes a safety training program.",
+    "Until the driver has completed the required number of supervised driving hours.",
+    "Until the driver turns 18 years old and has completed all required driving courses.",
+    "Until the driver passes the written exam and completes a driver education course."
+   ],
+   "correct_idx": 1,
+   "answer": "Until the driver has completed the required number of supervised driving hours.",
+   "quote": "The licensed\ndriver must be sitting beside you at all times and be ready to take control of the vehicle in an emergency. The\nlicensed driver is legally responsible for any driving violation you may commit.",
+   "chip": "RI § 1.1 Rhode Island Driver's Manual",
+   "section": "license"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "RI § 1.1",
+   "kind": "recall",
+   "prompt": "What must a person do to apply for a Limited Instructional Permit in Rhode Island?",
+   "options": [
+    "Complete a driver education course at a certified institution",
+    "Apply at the DMV after passing the computerized test",
+    "Obtain a recommendation from a licensed instructor",
+    "Submit a completed application form to a local school"
+   ],
+   "correct_idx": 1,
+   "answer": "Apply at the DMV after passing the computerized test",
+   "quote": "You may apply for a Limited Instructional Permit at the DMV. Applicants for permits must show:",
+   "chip": "RI § 1.1 Rhode Island Driver's Manual",
+   "section": "license"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "RI § 3.1",
+   "kind": "recall",
+   "prompt": "You are driving late at night and begin to feel very drowsy. What should you do first to ensure your safety and alertness?",
+   "options": [
+    "Pull off the highway as far as possible and find a populated, lighted area to rest.",
+    "Stop on the shoulder and take a 30-minute nap to refresh yourself.",
+    "Turn on the radio and try to stay awake by listening to music.",
+    "Park near a gas station and stay inside the vehicle with the engine running."
+   ],
+   "correct_idx": 0,
+   "answer": "Pull off the highway as far as possible and find a populated, lighted area to rest.",
+   "quote": "x After dark, find a populated, lighted area.\nx Give yourself a little outside air, but be sure that windows are closed enough to prevent entry from\noutside.",
+   "chip": "RI § 3.1 Rhode Island Driver's Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "RI § 2.1",
+   "kind": "recall",
+   "prompt": "When sharing the road with bicyclists, what should a driver do to help them avoid hazards like potholes or opened car doors?",
+   "options": [
+    "Signal to bicyclists to shift into the left lane whenever they spot a potential hazard on the road.",
+    "Drive closely behind bicyclists to pressure them into staying in their lane and avoiding sudden movements.",
+    "Ignore bicyclists and concentrate solely on obeying traffic signals and road signs, assuming they can handle their own safety.",
+    "Give bicyclists plenty of clearance on the street so they will have room to move around these hazards."
+   ],
+   "correct_idx": 3,
+   "answer": "Give bicyclists plenty of clearance on the street so they will have room to move around these hazards.",
+   "quote": "Give\nbicyclists plenty of clearance on the street so they will have room to move around these hazards.\nBicyclists should travel in the same direction as the rest of traffic.",
+   "chip": "RI § 2.1 Share the Road with Bicyclists",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "RI § 2.1",
+   "kind": "recall",
+   "prompt": "When driving near a bicyclist, what should a driver do if the bicyclist is riding in a weaving or wobbling manner?",
+   "options": [
+    "Speed up to pass the bicyclist quickly.",
+    "Give the bicyclist plenty of room and be prepared to yield.",
+    "Assume the bicyclist is experienced and follow closely.",
+    "Honk to alert the bicyclist of your presence."
+   ],
+   "correct_idx": 1,
+   "answer": "Give the bicyclist plenty of room and be prepared to yield.",
+   "quote": "Give such bicyclists plenty of room.",
+   "chip": "RI § 2.1 Share the Road with Bicyclists",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "RI § 8.1",
+   "kind": "recall",
+   "prompt": "If you are taking a road test in the rain, what must you know beforehand about your vehicle's controls?",
+   "options": [
+    "How to change a tire without looking at the manual",
+    "Where the windshield wiper and headlight controls are and how to adjust them",
+    "How to use the air conditioning system in different weather conditions",
+    "Where the fuel gauge is located and how to read it"
+   ],
+   "correct_idx": 1,
+   "answer": "Where the windshield wiper and headlight controls are and how to adjust them",
+   "quote": "If you take your road test in the rain you should\nknow beforehand where the controls for the windshield wipers and the headlights are and how to adjust them.\nLikewise, you should know where the button for the hazard lights is located without looking or having it pointed\nout to you.",
+   "chip": "RI § 8.1 Tires",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "RI § 6.2",
+   "kind": "recall",
+   "prompt": "What should a driver do to help ensure safety while driving in Rhode Island?",
+   "options": [
+    "Ignore the manual and rely only on experience.",
+    "Drink alcohol and drive if you feel confident.",
+    "Text and drive to stay informed about important messages.",
+    "Always buckle up before starting the vehicle."
+   ],
+   "correct_idx": 3,
+   "answer": "Always buckle up before starting the vehicle.",
+   "quote": "Please remember to always buckle up, don't drink and drive, and don't text and\ndrive - it really can wait!\nGood luck!",
+   "chip": "RI § 6.2 Stay Safe and Make Good Decisions,",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "RI § 1.2",
+   "kind": "recall",
+   "prompt": "When scheduling a driving test in Rhode Island, what must an applicant do before the one-year Limited Instructional Permit expires?",
+   "options": [
+    "Schedule the road test with the DMV before the permit expires.",
+    "Contact the DMV only if the vehicle owner is not present.",
+    "Submit a notarized letter from the vehicle owner at the time of the test.",
+    "Ensure the vehicle is registered in another state but insured in Rhode Island."
+   ],
+   "correct_idx": 0,
+   "answer": "Schedule the road test with the DMV before the permit expires.",
+   "quote": "Be sure to schedule your\nroad test with the DMV before the one (1) year Limited Instructional Permit expires. Call or visit the main office\nof the DMV (401-462-5808) or one of the branch offices to schedule your driving test.",
+   "chip": "RI § 1.2 Rhode Island Driver's Manual",
+   "section": "license"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "RI § 1.2",
+   "kind": "recall",
+   "prompt": "What must a driver do to qualify for a Limited Provisional License in Rhode Island?",
+   "options": [
+    "Be at least 16 years old and have no traffic violations in the past year.",
+    "Have a parent or guardian sign a statement confirming completion of 50 hours of driving practice.",
+    "Have completed a driver education course and passed the written exam only.",
+    "Have held a Limited Instructional Permit for at least six months and passed the DMV driving test."
+   ],
+   "correct_idx": 3,
+   "answer": "Have held a Limited Instructional Permit for at least six months and passed the DMV driving test.",
+   "quote": "In order to get this license, you must:\n1. Have held for at least six (6) months a Limited Instructional Permit issued by the DMV.\n2. Not have been convicted of a motor vehicle moving violation or a safety belt infraction during the previous\nsix (6) months.",
+   "chip": "RI § 1.2 Rhode Island Driver's Manual",
+   "section": "license"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "RI § 3.2",
+   "kind": "recall",
+   "prompt": "What should a driver do if they are feeling emotionally upset and need to drive?",
+   "options": [
+    "Ignore the feelings and continue driving as usual, assuming they will not affect your ability to operate the vehicle safely.",
+    "Increase the speed to help release the emotional tension, believing it will help you feel more in control of your emotions.",
+    "Wait until the emotion has faded before driving to ensure safe and courteous behavior.",
+    "Drive immediately but try to stay calm and focused, even if the emotional distress is strong."
+   ],
+   "correct_idx": 2,
+   "answer": "Wait until the emotion has faded before driving to ensure safe and courteous behavior.",
+   "quote": "Rhode Island Driver's Manual - www.dmv.ri.gov\nx Delay driving when upset. Most emotional upsets are temporary. If you must drive, wait until the\nstrength of the emotion has faded so that you are more likely to drive safely and courteously.",
+   "chip": "RI § 3.2 Rhode Island Driver's Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "RI § 3.2",
+   "kind": "recall",
+   "prompt": "If another driver challenges you while you are driving, what should you do to stay safe?",
+   "options": [
+    "Try to control the other driver's actions by stepping out of your car.",
+    "Stay in your vehicle and remain calm, as it can protect you.",
+    "Get out of your vehicle immediately to confront the other driver.",
+    "Attempt to de-escalate the situation by walking toward the other driver."
+   ],
+   "correct_idx": 1,
+   "answer": "Stay in your vehicle and remain calm, as it can protect you.",
+   "quote": "If another driver challenges you, do not get out of your vehicle. Just as in a crash, your vehicle can\ngive you protection. Do not lose that protection by getting out.",
+   "chip": "RI § 3.2 Rhode Island Driver's Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "RI § 3.2",
+   "kind": "recall",
+   "prompt": "When driving in Rhode Island, what should a driver do to avoid causing frustration to the driver ahead?",
+   "options": [
+    "Block the passing lane to ensure other drivers slow down.",
+    "Change lanes frequently to keep other drivers on their toes.",
+    "Maintain adequate distance between you and the vehicle ahead.",
+    "Use aggressive hand gestures to communicate clearly with other drivers."
+   ],
+   "correct_idx": 2,
+   "answer": "Maintain adequate distance between you and the vehicle ahead.",
+   "quote": "x Maintain adequate distance between you and the vehicle ahead. Following too closely can easily cause\nthe driver being followed to become angry.\nx Avoid changing lanes unnecessarily.",
+   "chip": "RI § 3.2 Rhode Island Driver's Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "RI § 6.3",
+   "kind": "recall",
+   "prompt": "Under what condition can a person with a limited provisional license drive between 1:00 AM and 5:00 AM?",
+   "options": [
+    "With a supervising driver seated beside them while the vehicle is in motion.",
+    "If they are driving to or from a volunteer fire department activity.",
+    "If they are the only person in the vehicle.",
+    "If they are driving to or from work."
+   ],
+   "correct_idx": 0,
+   "answer": "With a supervising driver seated beside them while the vehicle is in motion.",
+   "quote": "A supervising driver must be seated beside you while the vehicle is in motion.\nWithout supervision in any of the following circumstances:",
+   "chip": "RI § 6.3 A PERSON WITH A LIMITED PROVISIONAL LICENSE",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "RI § 6.3",
+   "kind": "recall",
+   "prompt": "What is the fee for renewing a driver's license in Rhode Island after the initial 'two-birthday' period expires?",
+   "options": [
+    "The fee is $39.50 for a five-year renewal.",
+    "The fee is $27.50 for a two-birthday renewal.",
+    "The fee is $62.50 for a five-year renewal.",
+    "The fee is $62.50 for a two-birthday renewal."
+   ],
+   "correct_idx": 2,
+   "answer": "The fee is $62.50 for a five-year renewal.",
+   "quote": "First license applicants receive a license valid for a \"two-birthday\" period, at a fee of $27.50 (if under 18) or\n$39.50 (if over 18.) After the \"two-birthday\" license expires, you may apply to renew your license for five years\nat a cost of $62.50. These fees are subject to change through statute.",
+   "chip": "RI § 6.3 A PERSON WITH A LIMITED PROVISIONAL LICENSE",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "RI § 6.3",
+   "kind": "recall",
+   "prompt": "At what age can a person with a Limited Provisional License apply for a Full Operator's License in Rhode Island?",
+   "options": [
+    "At least 16 years and 6 months old",
+    "At least 17 years and 6 months old",
+    "At least 18 years old",
+    "At least 17 years and 3 months old"
+   ],
+   "correct_idx": 1,
+   "answer": "At least 17 years and 6 months old",
+   "quote": "In order to get your full operator's license, you must:\n1. Be at least seventeen (17) years, six (6) months old.",
+   "chip": "RI § 6.3 A PERSON WITH A LIMITED PROVISIONAL LICENSE",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "RI § 5.3",
+   "kind": "recall",
+   "prompt": "Under what condition is a motorist NOT required to stop for a school bus with flashing red lights?",
+   "options": [
+    "When the school bus is loading or unloading students on a private road",
+    "When the school bus is stopped in a school zone during school hours",
+    "When the school bus is parked on the side of a public highway",
+    "When the school bus is on a divided highway and opposite the motorist's vehicle"
+   ],
+   "correct_idx": 3,
+   "answer": "When the school bus is on a divided highway and opposite the motorist's vehicle",
+   "quote": "Motorists\ndo not have to stop for the flashing red lights of the\nschool bus when the bus is opposite your vehicle on a\ndivided highway. A divided highway is any roadway with a Jersey barrier, grass, guardrail, trees, water, etc.",
+   "chip": "RI § 5.3 Rhode Island Driver's Manual",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "RI § 5.3",
+   "kind": "recall",
+   "prompt": "When riding a bicycle on a public highway in Rhode Island, which of the following must a rider aged 15 or younger do?",
+   "options": [
+    "Wear a certified bicycle helmet at all times.",
+    "Cross the lane of vehicle travel only to make a right turn.",
+    "Ride no more than two bicycles side by side.",
+    "Always ride on the left side of the road."
+   ],
+   "correct_idx": 0,
+   "answer": "Wear a certified bicycle helmet at all times.",
+   "quote": "x Any person fifteen (15) years of age or younger riding a bicycle or a passenger on a bicycle on a public\nhighway, bicycle path, or other public right-of-way must wear a certified bicycle helmet.\nx Bicyclists have a legal right to ride on the roadway.",
+   "chip": "RI § 5.3 Rhode Island Driver's Manual",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "RI § 1.3",
+   "kind": "recall",
+   "prompt": "What amount of money must a permittee under the age of 18 have available when taking the driving test in Rhode Island?",
+   "options": [
+    "A minimum of $50.00 in cash, check, or money order",
+    "A minimum of $12.50 in cash, check, or money order",
+    "A minimum of $27.50 in cash, check, or money order",
+    "A minimum of $25.00 in cash, check, or money order"
+   ],
+   "correct_idx": 1,
+   "answer": "A minimum of $12.50 in cash, check, or money order",
+   "quote": "Rhode Island Driver's Manual - www.dmv.ri.gov\nAt the time of the driving test (road test), permittees under the age of 18 should have $12.50 cash, check or\nmoney order, to pay for the issuance of a first license.",
+   "chip": "RI § 1.3 Preparing for the Driving Test",
+   "section": "license"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "RI § 3.3",
+   "kind": "recall",
+   "prompt": "When making a right turn at an intersection, where should you position yourself in the lane before reaching the intersection?",
+   "options": [
+    "In the rightmost lane position as you approach the intersection.",
+    "In the leftmost lane position as you approach the intersection.",
+    "In the center of the roadway just before entering the intersection.",
+    "In lane position #2 far enough in advance before your turn."
+   ],
+   "correct_idx": 3,
+   "answer": "In lane position #2 far enough in advance before your turn.",
+   "quote": "As you approach the intersection, position yourself in lane position #2 far enough in advance before your\nturn.",
+   "chip": "RI § 3.3 Rhode Island Driver's Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "RI § 3.3",
+   "kind": "recall",
+   "prompt": "When preparing to make a left turn at an intersection, what should a driver do first?",
+   "options": [
+    "Turn left from the right-hand lane without signaling if no vehicles are visible, even if there may be hidden traffic approaching.",
+    "Move to the left lane immediately and wait for a gap in oncoming traffic, assuming no other vehicles are present.",
+    "Accelerate quickly to reach the intersection before other vehicles arrive and attempt to make the turn without signaling.",
+    "Signal early enough to warn the driver of any vehicle behind and check the mirror to ensure they understand the signal."
+   ],
+   "correct_idx": 3,
+   "answer": "Signal early enough to warn the driver of any vehicle behind and check the mirror to ensure they understand the signal.",
+   "quote": "Upon approaching an intersection at which you wish to make a left turn, you must give the proper signal in\nsufficient time to warn the driver of any vehicle behind you. As you gradually slow down, watch the mirror\nto see that the driver of the vehicle behind you has understood your signal.",
+   "chip": "RI § 3.3 Rhode Island Driver's Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "RI § 8.3",
+   "kind": "recall",
+   "prompt": "When driving on wet or icy roads, what should a driver do to ensure safe stopping distances?",
+   "options": [
+    "Ignore road conditions since braking distance remains the same.",
+    "Increase speed to maintain control of the vehicle.",
+    "Accelerate quickly to reduce the time spent on the road.",
+    "Drive slower to account for increased braking distance."
+   ],
+   "correct_idx": 3,
+   "answer": "Drive slower to account for increased braking distance.",
+   "quote": "It is\nimportant to realize that on wet or icy roads the braking distance will be much longer. Therefore, when driving\nin these conditions, you must drive slower. Oil, rubber, dirt and water combine to make roads especially slippery\nwhen it first starts to rain.",
+   "chip": "RI § 8.3 Rhode Island Driver's Manual",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "RI § 8.3",
+   "kind": "recall",
+   "prompt": "What should a driver do to help prevent hydroplaning on a wet road?",
+   "options": [
+    "Drive through areas where water has pooled to test tire traction.",
+    "Ignore tire pressure and focus only on maintaining steady steering.",
+    "Increase speed to quickly clear the water from the road surface.",
+    "Keep tire pressure inflated to the manufacturer's recommended standard."
+   ],
+   "correct_idx": 3,
+   "answer": "Keep tire pressure inflated to the manufacturer's recommended standard.",
+   "quote": "Guard against hydroplaning by keeping tire pressure inflated to manufacturer's\nrecommended standard, reducing speed, and being careful while driving in the rain. Avoid areas where water\npools.",
+   "chip": "RI § 8.3 Rhode Island Driver's Manual",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "RI § 6.4",
+   "kind": "recall",
+   "prompt": "How can distractions affect a driver's ability to respond to a sudden traffic event, such as a vehicle pulling out of a parking lot?",
+   "options": [
+    "They can cause a driver to honk the horn immediately to warn the other vehicle.",
+    "They can cause a driver to be delayed in perceiving the event or fail to perceive it entirely.",
+    "They can cause a driver to accelerate more quickly in response to the event.",
+    "They can cause a driver to check the rearview mirror more frequently during the event."
+   ],
+   "correct_idx": 1,
+   "answer": "They can cause a driver to be delayed in perceiving the event or fail to perceive it entirely.",
+   "quote": "Distracted driving may cause drivers to be delayed in perceiving or completely fail to\nperceive an important traffic event. For example, a distracted driver may fail to perceive another vehicle\npulling out of a parking lot directly into his or her path of travel.",
+   "chip": "RI § 6.4 Rhode Island Driver's Manual",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "RI § 6.4",
+   "kind": "recall",
+   "prompt": "What effect does combining physical and mental distractions have on driving safety?",
+   "options": [
+    "It makes driving easier in complex situations.",
+    "It has no significant effect on driving safety.",
+    "It decreases the need for focused attention.",
+    "It increases the chance of a crash happening."
+   ],
+   "correct_idx": 3,
+   "answer": "It increases the chance of a crash happening.",
+   "quote": "When physical and mental distractions are combined, there is an even greater chance\na crash could happen.",
+   "chip": "RI § 6.4 Rhode Island Driver's Manual",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "RI § 6.4",
+   "kind": "recall",
+   "prompt": "Which of the following is an example of a physical distraction that can increase the risk of a collision?",
+   "options": [
+    "Adjusting the rearview mirror while stopped at a traffic light",
+    "Reaching for an object while driving",
+    "Thinking about a conversation from earlier in the day",
+    "Listening to the radio at a moderate volume"
+   ],
+   "correct_idx": 1,
+   "answer": "Reaching for an object while driving",
+   "quote": "A physical distraction is one\nthat causes a driver to take his or her hands off the wheel or eyes off the road, such as reaching for an object.\nMental distractions are activities that take the driver's mind away from the road, such as engaging in\nconversation with a passenger or thinking about something that happened during the day.",
+   "chip": "RI § 6.4 Rhode Island Driver's Manual",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "RI § 5.4",
+   "kind": "recall",
+   "prompt": "What should a driver be especially cautious about when taking any medication, even a common cold remedy, while driving?",
+   "options": [
+    "Taking a cold medicine will not affect driving as long as you are under the legal blood alcohol limit.",
+    "Drinking alcohol while taking a drug is only dangerous if you are driving at night.",
+    "Only prescription drugs can affect driving, not over-the-counter medications.",
+    "Even a small amount of alcohol combined with any drug can severely impair driving ability."
+   ],
+   "correct_idx": 3,
+   "answer": "Even a small amount of alcohol combined with any drug can severely impair driving ability.",
+   "quote": "One drink taken when you are\nalso taking another drug, even a simple allergy or cold remedy, could have the same effect on your driving\nability as having several alcoholic beverages.",
+   "chip": "RI § 5.4 Rhode Island Driver's Manual",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "RI § 1.4",
+   "kind": "recall",
+   "prompt": "What must a driver do if they fail the driving test in Rhode Island?",
+   "options": [
+    "Call or visit a DMV office to schedule another test after waiting at least 30 days.",
+    "Pay a $12.50 fee to reschedule the driving test immediately, regardless of the required waiting period.",
+    "Take the written test again without waiting for the permit to expire, even if the permit is still valid.",
+    "Retake the driving test immediately without waiting, even if the DMV does not allow it."
+   ],
+   "correct_idx": 0,
+   "answer": "Call or visit a DMV office to schedule another test after waiting at least 30 days.",
+   "quote": "If you fail your driving test, you must call or visit a DMV office to schedule another driving test. You will not be\nallowed to re-take the test immediately. You must wait at least 30 days before your next appointment.",
+   "chip": "RI § 1.4 Rhode Island Driver's Manual",
+   "section": "license"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "RI § 3.4",
+   "kind": "recall",
+   "prompt": "When planning a turnabout, which of the following must be confirmed before beginning the maneuver?",
+   "options": [
+    "You have clear visibility in each direction for a distance of five hundred (500) feet.",
+    "You are within two hundred feet (200') of an intersection, which may limit your ability to safely complete the turnabout.",
+    "You are in an area of heavy traffic, which can make it difficult to execute a turnabout safely.",
+    "You have already crossed a double yellow line, which is not allowed at any time during a turnabout maneuver."
+   ],
+   "correct_idx": 0,
+   "answer": "You have clear visibility in each direction for a distance of five hundred (500) feet.",
+   "quote": "x You have clear visibility in each direction for a distance of five hundred (500) feet.\nx There are no hills or curves nearby which could obstruct your view of on-coming traffic.",
+   "chip": "RI § 3.4 Rhode Island Driver's Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "RI § 3.4",
+   "kind": "recall",
+   "prompt": "When making a right turn in Rhode Island, where should you position your vehicle before turning?",
+   "options": [
+    "On the extreme right-hand side of the road",
+    "On the left side of the road to prepare for the turn",
+    "In the middle of the road to ensure visibility for oncoming traffic",
+    "In the center of the lane closest to the left side of the road"
+   ],
+   "correct_idx": 0,
+   "answer": "On the extreme right-hand side of the road",
+   "quote": "Right turns must be taken from the extreme right-hand side of the road.",
+   "chip": "RI § 3.4 Rhode Island Driver's Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "RI § 3.4",
+   "kind": "recall",
+   "prompt": "When making a 'U' turn in Rhode Island, what must a driver do immediately before beginning the turn?",
+   "options": [
+    "Signal that you will be pulling to the left curb and stop.",
+    "Turn the steering wheel all the way to the left and slowly drive to the left.",
+    "Signal your intent with your left turn signal or turn on your four way hazard lights.",
+    "Check for traffic in both directions and proceed without signaling."
+   ],
+   "correct_idx": 2,
+   "answer": "Signal your intent with your left turn signal or turn on your four way hazard lights.",
+   "quote": "x Signal your intent with your left turn signal or turn on your four way hazard lights.\nx Check traffic in both directions.",
+   "chip": "RI § 3.4 Rhode Island Driver's Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "RI § 3.4",
+   "kind": "recall",
+   "prompt": "When backing into a driveway or side-street on the right side, what should a driver do first?",
+   "options": [
+    "Check for traffic only in the direction you are facing",
+    "Back into the driveway immediately after stopping",
+    "Drive directly into the driveway without signaling",
+    "Signal your intent to pull to the right side of the street"
+   ],
+   "correct_idx": 3,
+   "answer": "Signal your intent to pull to the right side of the street",
+   "quote": "Backing into a driveway or side-street on the right side:\nx This turnabout allows you to reenter traffic by driving forward,\nx Signal your intent to pull to the right side of the street,\nx Drive past the street or driveway you plan to back into,\nx Check for pedestrians and traffic in both direction and when clear,",
+   "chip": "RI § 3.4 Rhode Island Driver's Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "RI § 3.4",
+   "kind": "recall",
+   "prompt": "When making a turn, what should a driver do immediately before entering the turn to ensure a safe speed?",
+   "options": [
+    "Check the rearview mirror for vehicles approaching from behind.",
+    "Accelerate slightly to maintain momentum through the turn.",
+    "Brake prior to the turn to reduce speed to a safe level.",
+    "Shift into neutral to allow the vehicle to coast freely."
+   ],
+   "correct_idx": 2,
+   "answer": "Brake prior to the turn to reduce speed to a safe level.",
+   "quote": "\"B\" Brake prior to the turn to reduce speed to a safe level.\n\"C\" Coast into the first half of the turn, covering the brake (gentle pressure on the brake pedal) in case the need\nto apply the brakes arises.",
+   "chip": "RI § 3.4 Rhode Island Driver's Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "RI § 8.4",
+   "kind": "recall",
+   "prompt": "If you experience a blowout while driving, what should you do immediately to maintain control of the vehicle?",
+   "options": [
+    "Turn on hazard flashers and continue driving at the same speed, which could increase the likelihood of losing control.",
+    "Grip the steering wheel firmly with two hands and ease up on the accelerator to slow the vehicle.",
+    "Steer sharply to the right to avoid any obstacles, despite the risk of losing control of the vehicle.",
+    "Brake hard to quickly bring the vehicle to a stop, even though this may cause the car to swerve unpredictably."
+   ],
+   "correct_idx": 1,
+   "answer": "Grip the steering wheel firmly with two hands and ease up on the accelerator to slow the vehicle.",
+   "quote": "Grip the steering wheel firmly with two (2) hands.\n2. Ease up on the accelerator to slow the vehicle. Do not brake. Braking can cause the vehicle to swerve.",
+   "chip": "RI § 8.4 Rhode Island Driver's Manual",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "RI § 8.4",
+   "kind": "recall",
+   "prompt": "If your vehicle is equipped with anti-lock brakes and you begin to skid on a slippery road, what should you do?",
+   "options": [
+    "Hold the brake pedal steady and avoid making any sudden movements.",
+    "Gently pump the brake pedal to regain control.",
+    "Press the brake pedal firmly and maintain pressure until the vehicle stops.",
+    "Immediately release the brake and steer sharply in the opposite direction."
+   ],
+   "correct_idx": 2,
+   "answer": "Press the brake pedal firmly and maintain pressure until the vehicle stops.",
+   "quote": "If your\nvehicle is equipped with anti-lock brakes, do not pump the brake. Press the pedal firmly and maintain pressure\nuntil the vehicle stops. Know your vehicle and follow the instructions in your owner's manual.",
+   "chip": "RI § 8.4 Rhode Island Driver's Manual",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "RI § 6.5",
+   "kind": "recall",
+   "prompt": "Which of the following is a common internal distraction that can affect a driver's ability to focus on the road?",
+   "options": [
+    "Listening to the radio at a moderate volume",
+    "Adjusting the vehicle's climate control system",
+    "Using a hands-free phone to make a call",
+    "Wearing a seatbelt properly"
+   ],
+   "correct_idx": 1,
+   "answer": "Adjusting the vehicle's climate control system",
+   "quote": "x Other internal distractions: Additional causes of distractions inside the vehicle include eating,\ndrinking, grooming, adjusting vehicle controls such as climate systems, and attending to pets.",
+   "chip": "RI § 6.5 Rhode Island Driver's Manual",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "RI § 5.5",
+   "kind": "recall",
+   "prompt": "What is the minimum blood alcohol concentration (BAC) that can result in a charge of Driving While Impaired (DWI) for someone under the age of 21 in Rhode Island?",
+   "options": [
+    "A BAC of .01% but less than .02%",
+    "A BAC of .08% or more",
+    "A BAC of .05% but less than .08%",
+    "A BAC of .02% but less than .08%"
+   ],
+   "correct_idx": 3,
+   "answer": "A BAC of .02% but less than .08%",
+   "quote": "x Any person under the age of twenty-one (21) with a BAC of .02% but less than .08% is impaired and will\nbe charged with Driving While Impaired (DWI).\nWhen alcohol enters your stomach, it goes into your blood and to all parts of your body.",
+   "chip": "RI § 5.5 Rhode Island Driver's Manual",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "RI § 5.5",
+   "kind": "recall",
+   "prompt": "Under Rhode Island law, what must be true for a driver who is 21 years of age or older to be convicted of DWI if their BAC is between .05% and .08%?",
+   "options": [
+    "The driver must have refused to take a chemical test, even though the BAC was below the legal limit.",
+    "There must be other evidence showing the driver was driving under the influence of alcohol.",
+    "The driver must have been involved in a traffic accident that resulted in property damage but no injuries.",
+    "The driver must have been observed swerving by a police officer, but only if the swerving occurred on a highway."
+   ],
+   "correct_idx": 1,
+   "answer": "There must be other evidence showing the driver was driving under the influence of alcohol.",
+   "quote": "When test results show a BAC in excess of .05% but less than .08%, drivers twenty-one (21) years of age or\nolder can be convicted of DWI if there is other evidence that the driver was driving under the influence of\nalcohol. If your BAC is .08% or more, it is evident by itself that the driver was intoxicated at the time of the\ntest.",
+   "chip": "RI § 5.5 Rhode Island Driver's Manual",
+   "section": "laws"
+  }
+ ]
+}

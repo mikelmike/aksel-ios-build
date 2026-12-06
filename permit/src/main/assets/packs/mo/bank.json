@@ -1,0 +1,1154 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "mo_driver_handbook",
+ "sections": {
+  "conditions": 11,
+  "freeway": 6,
+  "license": 12,
+  "rules": 10,
+  "signs": 9,
+  "vehicle": 10,
+  "laws": 9
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "MO § 6.0",
+   "kind": "recall",
+   "prompt": "What is the primary purpose of the driving skills test according to the Missouri Driver Guide?",
+   "options": [
+    "To evaluate the driver's ability to answer questions about traffic signs.",
+    "To ensure the driver can control the vehicle and observe the rules of safety.",
+    "To provide a chance for the driver to practice driving in a busy city.",
+    "To increase the driver's confidence in traffic laws."
+   ],
+   "correct_idx": 1,
+   "answer": "To ensure the driver can control the vehicle and observe the rules of safety.",
+   "quote": "If you do become\nnervous or fearful, please remember your examiner has accompanied many\nother people exactly like you, and the examiner rides with you only to make\nsure you can control your vehicle and observe the rules of safety. Your\nexaminer will not try to trick you in any way.",
+   "chip": "MO § 6.0 Knowledge Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "MO § 7.0",
+   "kind": "recall",
+   "prompt": "When driving through a Diverging Diamond Interchange (DDI) in Missouri, what should a driver expect to do for a short distance?",
+   "options": [
+    "Make a U-turn at the first opportunity",
+    "Stay in the right lane throughout the interchange",
+    "Stop at all traffic signals before proceeding",
+    "Travel on the left side of the roadway"
+   ],
+   "correct_idx": 3,
+   "answer": "Travel on the left side of the roadway",
+   "quote": "When driving through\na DDI, you will travel on the left side of the roadway for a short distance.\nThere are directional signs on all interchanges that can help you determine\nwhere you need to go.",
+   "chip": "MO § 7.0 Interchanges",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "MO § 1.0",
+   "kind": "recall",
+   "prompt": "Under what condition is a Missouri driver license not required for someone who is a full-time student?",
+   "options": [
+    "If they are under the age of 16 and have a learner's permit.",
+    "If they have a valid driver license from their home state.",
+    "If they are a member of the armed forces and have a valid out-of-state license.",
+    "If they are visiting Missouri for less than 30 days."
+   ],
+   "correct_idx": 1,
+   "answer": "If they have a valid driver license from their home state.",
+   "quote": "(Please refer to the Missouri Commercial Driver\nLicense Manual.)\nYou do not need a Missouri driver license if:\n\nYou are a member of the armed forces and you have a valid driver\nlicense from your home state.",
+   "chip": "MO § 1.0 Manual excerpt 1",
+   "section": "license"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "MO § 1.0",
+   "kind": "recall",
+   "prompt": "Under Missouri law, what must a driver do if a law enforcement officer asks to see their driver license or permit?",
+   "options": [
+    "Present it immediately when asked by a law enforcement officer.",
+    "Refuse to show it unless the officer has a warrant.",
+    "Ask the officer to provide a reason for the request.",
+    "Only show it if the officer is from a specific agency."
+   ],
+   "correct_idx": 0,
+   "answer": "Present it immediately when asked by a law enforcement officer.",
+   "quote": "If any\nlaw enforcement officer asks to see your driver license or permit, you must\npresent it. It is against the law for you to allow anyone else to use your\nlicense or permit.",
+   "chip": "MO § 1.0 Manual excerpt 1",
+   "section": "license"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "MO § 3.0",
+   "kind": "recall",
+   "prompt": "When backing your vehicle during the driving exam, what must you do to ensure safety and proper technique?",
+   "options": [
+    "Look over your right shoulder to see through the rear glass.",
+    "Look over your left shoulder to check for traffic on the left side.",
+    "Look over your head to check for obstacles behind the vehicle.",
+    "Look over your left shoulder to see through the rear glass."
+   ],
+   "correct_idx": 0,
+   "answer": "Look over your right shoulder to see through the rear glass.",
+   "quote": "You will be tested for:\nLooking over your right shoulder to see through the rear glass.\nWhether your vehicle backs in a straight line or weaves.",
+   "chip": "MO § 3.0 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "MO § 3.0",
+   "kind": "recall",
+   "prompt": "When parking on a hill, which of the following must a driver do to ensure the vehicle remains secure?",
+   "options": [
+    "Leaving the vehicle in neutral.",
+    "Turning the front wheels in the correct direction for parking.",
+    "Setting the parking brake only if the vehicle is on a flat surface.",
+    "Parking at least 24 inches from the curb."
+   ],
+   "correct_idx": 1,
+   "answer": "Turning the front wheels in the correct direction for parking.",
+   "quote": "Turning the front wheels in the correct direction for parking.\nSetting the parking brake.",
+   "chip": "MO § 3.0 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "MO § 3.0",
+   "kind": "recall",
+   "prompt": "When approaching a stop sign, what must a driver do before proceeding?",
+   "options": [
+    "Stop only if there is a vehicle already stopped at the intersection.",
+    "Stop briefly and then proceed if the way is clear.",
+    "Slow down but do not stop unless another vehicle is present.",
+    "Come to a complete stop at the stop line or before crossing the sidewalk."
+   ],
+   "correct_idx": 3,
+   "answer": "Come to a complete stop at the stop line or before crossing the sidewalk.",
+   "quote": "Making a full stop at the proper place at stop signs.",
+   "chip": "MO § 3.0 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "MO § 2.0",
+   "kind": "recall",
+   "prompt": "You approach an intersection with a flashing yellow arrow pointing to the left. What must you do before turning?",
+   "options": [
+    "Stop completely and wait for all traffic to stop before turning.",
+    "Proceed immediately without checking for traffic or pedestrians.",
+    "Signal other drivers and turn as soon as possible.",
+    "Wait for an adequate gap in the opposing traffic and yield to pedestrians."
+   ],
+   "correct_idx": 3,
+   "answer": "Wait for an adequate gap in the opposing traffic and yield to pedestrians.",
+   "quote": "A flashing yellow arrow tells you that you are allowed to drive\nin the direction the arrow is pointing but are required to wait for\nan adequate gap in the opposing traffic prior to making your\nturn. You must yield to pedestrians.\nA green arrow tells you that you can drive in the direction the\narrow is pointing.",
+   "chip": "MO § 2.0 Manual excerpt 1",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "MO § 2.0",
+   "kind": "recall",
+   "prompt": "You see a yellow sign with a black symbol showing a school. What does this sign mean?",
+   "options": [
+    "There is a construction zone ahead, and you should proceed with caution.",
+    "There is a school ahead, and you should slow down and be prepared to stop.",
+    "There is a railroad crossing ahead, and you should stop immediately.",
+    "There is a no-passing zone ahead, and you must not overtake other vehicles."
+   ],
+   "correct_idx": 1,
+   "answer": "There is a school ahead, and you should slow down and be prepared to stop.",
+   "quote": "Parks and Recreation\nPentagon = School\nRound = Railroad\nCrossbuck = Railroad\nPennant = No Passing\nZone\nDiamond = Warning\nWhite = Regulatory\nRed = Stop, Yield,\nor Prohibited\nBlack = Regulatory\nYellow = Warning\nYellow Green = School\nOrange = Construction\nGreen = Direction & Distance\nBlue = Motorist Services\nBrown = Public Recreation\n& Cultural Interests",
+   "chip": "MO § 2.0 Manual excerpt 1",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "MO § 2.0",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Added Lane' on the road ahead. What should you expect?",
+   "options": [
+    "Traffic from another road will be exiting the road. No merging is necessary because a lane has been added.",
+    "Traffic from another road will be entering the road. Merging is required because a lane has been added.",
+    "Traffic from another road will be entering the road. No merging is necessary because a lane has been added.",
+    "Traffic from another road will be exiting the road. Merging is required because a lane has been added."
+   ],
+   "correct_idx": 2,
+   "answer": "Traffic from another road will be entering the road. No merging is necessary because a lane has been added.",
+   "quote": "Added Lane\n\n\nTraffic from another\nroad will be entering\nthe road. No merging\nis necessary because a\nlane has been added.\nBegin Divided",
+   "chip": "MO § 2.0 Manual excerpt 1",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "MO § 8.0",
+   "kind": "recall",
+   "prompt": "Which of the following is a requirement for taking the driving test in Missouri?",
+   "options": [
+    "The vehicle must have a valid insurance card displayed on the dashboard.",
+    "The vehicle must have a valid registration displayed in the back windshield.",
+    "The vehicle must have a valid driver's license displayed in the front windshield.",
+    "The vehicle must have current license plate(s) and a valid inspection sticker."
+   ],
+   "correct_idx": 3,
+   "answer": "The vehicle must have current license plate(s) and a valid inspection sticker.",
+   "quote": "The vehicle must\nhave:\nCurrent license plate(s) and a valid inspection sticker.\nSeat belts in proper working order.",
+   "chip": "MO § 8.0 Driving Test",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "MO § 8.0",
+   "kind": "recall",
+   "prompt": "When the examiner asks you to start driving, what must you do first?",
+   "options": [
+    "Adjust the seat and check the mirrors for traffic.",
+    "Turn on the windshield wipers and signal to the left.",
+    "Start the engine and look in the rearview mirror.",
+    "Release the parking brake and check that the way is clear."
+   ],
+   "correct_idx": 3,
+   "answer": "Release the parking brake and check that the way is clear.",
+   "quote": "You will be tested for:\nStarting the vehicle.\nReleasing the parking brake.\nLooking to see if the way is clear.\nGiving the proper signal.\nDriving smoothly and at the correct speed.",
+   "chip": "MO § 8.0 Driving Test",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "MO § 6.1",
+   "kind": "recall",
+   "prompt": "Under Missouri law, which of the following individuals is not required to obtain a for-hire (Class E) license?",
+   "options": [
+    "A person providing transportation services for a ride-hailing company",
+    "A taxi driver operating a vehicle weighing 15,000 pounds",
+    "A food delivery driver working for a fast food restaurant",
+    "A rideshare driver using a vehicle weighing 10,000 pounds"
+   ],
+   "correct_idx": 2,
+   "answer": "A food delivery driver working for a fast food restaurant",
+   "quote": "Individuals providing prepared food delivery services for entities such as\na fast food restaurant, delicatessen, or other facility engaged in the selling\nof food for consumption off the premises of the facility.",
+   "chip": "MO § 6.1 Motorized Bicycle Certificate",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "MO § 6.1",
+   "kind": "recall",
+   "prompt": "What is a requirement for someone operating a motorized bicycle in Missouri?",
+   "options": [
+    "They must be at least 18 years old to operate the vehicle.",
+    "They must hold a valid operator's (or higher classification) license.",
+    "They must obtain a motorcycle endorsement before operating the vehicle.",
+    "They must complete a commercial driver training program."
+   ],
+   "correct_idx": 1,
+   "answer": "They must hold a valid operator's (or higher classification) license.",
+   "quote": "A driver operating a motorized bicycle is\nnot required to obtain a motorcycle endorsement, however he or she must\nhold, a valid operator's (or higher classification) license.\nFor more information about Missouri's motorcycle laws, see the Motorcycle\nOperator Manual posted on our website at dor.mo.gov/.",
+   "chip": "MO § 6.1 Motorized Bicycle Certificate",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "MO § 6.1",
+   "kind": "recall",
+   "prompt": "When does a nondriver ID card expire for someone who is 65 years old and applies for a standard non-REAL ID-compliant card?",
+   "options": [
+    "It expires on the applicant's birthday in the sixth year after application.",
+    "It expires on the applicant's birthday in the seventh year after application.",
+    "It expires on the applicant's birthday in the fifth year after application.",
+    "It does not expire for any applicant under the age of 70."
+   ],
+   "correct_idx": 0,
+   "answer": "It expires on the applicant's birthday in the sixth year after application.",
+   "quote": "Your\nnondriver ID expires on your date of birth in the sixth year after you apply.\nIf you are age 70 or older, your nondriver ID will be issued as non-expiring.",
+   "chip": "MO § 6.1 Motorized Bicycle Certificate",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "MO § 7.1",
+   "kind": "recall",
+   "prompt": "What is the default maximum speed limit in any city, town, or village in Missouri unless otherwise posted?",
+   "options": [
+    "30 mph",
+    "55 mph",
+    "25 mph",
+    "45 mph"
+   ],
+   "correct_idx": 2,
+   "answer": "25 mph",
+   "quote": "The speed limit in any city, town, or village is 25 mph, unless posted\notherwise. The Missouri Highway and Transportation Commission has the\nauthority to set speed limits higher or lower than the uniform maximum\nspeed limits for safety reasons or to expedite the flow of traffic.",
+   "chip": "MO § 7.1 Railroad Crossings",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "MO § 7.1",
+   "kind": "recall",
+   "prompt": "When driving on an interstate highway, what should a driver do if the minimum speed limit is faster than they can safely drive?",
+   "options": [
+    "Increase their speed to match the minimum speed limit immediately.",
+    "Use another route if the minimum speed is too fast for them.",
+    "Ignore the speed limit signs and drive as slowly as they want.",
+    "Drive at the minimum speed even if it is unsafe for them."
+   ],
+   "correct_idx": 1,
+   "answer": "Use another route if the minimum speed is too fast for them.",
+   "quote": "If this minimum speed is too fast\nfor you, then you should use another route. You may not drive slower than\n40 mph on interstate highways under normal roadway conditions.",
+   "chip": "MO § 7.1 Railroad Crossings",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "MO § 5.1",
+   "kind": "recall",
+   "prompt": "Under what condition should you avoid leaving your vehicle's motor running with the windows closed?",
+   "options": [
+    "When you are parked in a closed garage.",
+    "When you are waiting for a traffic light to change.",
+    "When you are parked near a gas station.",
+    "When you are driving on a highway with open roads."
+   ],
+   "correct_idx": 0,
+   "answer": "When you are parked in a closed garage.",
+   "quote": "To avoid carbon monoxide poisoning:\nDo not leave the motor running in a garage.\nDo not leave the motor running and windows closed when you park your\nvehicle.",
+   "chip": "MO § 5.1 Using Your Horn",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "MO § 1.1",
+   "kind": "recall",
+   "prompt": "What must a person under 21 years of age do immediately after passing the driver examination in Missouri?",
+   "options": [
+    "Begin the six-month permit period immediately after passing the exam, even before receiving a temporary instruction permit.",
+    "Submit the exam results directly to the Missouri State Highway Patrol for permit approval, bypassing the local license office.",
+    "Take the driver examination record and required documents to a local license office to apply for a permit or license.",
+    "Use the driver examination record as a valid permit until a license is issued, without needing to visit a license office."
+   ],
+   "correct_idx": 2,
+   "answer": "Take the driver examination record and required documents to a local license office to apply for a permit or license.",
+   "quote": "The test results will\nbe electronically submitted to the Department of Revenue.Take your copy\nof the driver examination record and other required verification documents\nto your local license office to apply for the actual permit or license to meet\nGDL and legal operator requirements.",
+   "chip": "MO § 1.1 Types of Permits",
+   "section": "license"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "MO § 1.1",
+   "kind": "recall",
+   "prompt": "Where can a driver find more information about Missouri's motorcycle laws?",
+   "options": [
+    "From the Missouri State Highway Patrol's public relations office",
+    "In the official driver's permit exam study guide",
+    "On the Missouri Department of Revenue's website at dor.mo.gov/",
+    "At any local library's reference section"
+   ],
+   "correct_idx": 2,
+   "answer": "On the Missouri Department of Revenue's website at dor.mo.gov/",
+   "quote": "For more information about Missouri's motorcycle laws, see the Motorcycle\nOperator Manual posted on our website at dor.mo.gov/. You may also\nrequest a copy from MSHP or any license office.",
+   "chip": "MO § 1.1 Types of Permits",
+   "section": "license"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "MO § 2.1",
+   "kind": "recall",
+   "prompt": "You see a white, X-shaped sign with a crossbuck at a railroad crossing. What should you do first?",
+   "options": [
+    "Ignore the sign if there are no trains visible.",
+    "Slow down, look for a train, and be ready to stop.",
+    "Stop immediately, even if there is no train in sight.",
+    "Proceed carefully if there are no flashing lights or gates."
+   ],
+   "correct_idx": 1,
+   "answer": "Slow down, look for a train, and be ready to stop.",
+   "quote": "When you see any of these signs, SLOW DOWN, look for a train, and be\nready to stop. You must STOP if the red lights are flashing or the gate is\ndown.",
+   "chip": "MO § 2.1 Traffic Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "MO § 8.1",
+   "kind": "recall",
+   "prompt": "When riding a bicycle between sunset and sunrise in Missouri, what is required for visibility to other drivers?",
+   "options": [
+    "A red reflector on the front of the bicycle that can be seen from 600 feet.",
+    "A white light on the front of the bicycle that can be seen from 500 feet.",
+    "A white light on the rear of the bicycle that can be seen from 500 feet.",
+    "A red light on the front of the bicycle that can be seen from 600 feet."
+   ],
+   "correct_idx": 1,
+   "answer": "A white light on the front of the bicycle that can be seen from 500 feet.",
+   "quote": "You must have the\nfollowing lights and reflectors when riding your bicycle from hour after\nsunset until hour before sunrise:\nA White Light on the front of your bicycle or carried by you that other\ndrivers can see from 500 feet.\nA Rear Red Reflector, at least two square inches, or a Rear Red Light\nthat drivers can see when reflected by their vehicles' low beam\nheadlights at 600 feet.",
+   "chip": "MO § 8.1 Moped Drivers Need a Driver License",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "MO § 8.1",
+   "kind": "recall",
+   "prompt": "When riding a bicycle at night, how far away must reflective material or lights on the sides of the bicycle or bicyclist be visible to drivers using their low beam headlights?",
+   "options": [
+    "Visible when reflected by low beam headlights at 300 feet",
+    "Visible when reflected by high beam headlights at 300 feet",
+    "Visible when reflected by low beam headlights at 150 feet",
+    "Visible when reflected by low beam headlights at 200 feet"
+   ],
+   "correct_idx": 0,
+   "answer": "Visible when reflected by low beam headlights at 300 feet",
+   "quote": "Reflective Material and/or Lights on Each Side of the Bicycle or\nbicyclist that drivers can see when reflected by their vehicles' low beam\nheadlights at 300 feet. This does not apply to mopeds that comply with\nthe National Highway Traffic Safety Administration Regulations.",
+   "chip": "MO § 8.1 Moped Drivers Need a Driver License",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "MO § 6.2",
+   "kind": "recall",
+   "prompt": "When applying for a non-REAL ID-compliant Missouri driver's permit, how many documents are required to prove Missouri residency?",
+   "options": [
+    "Two documents verifying Missouri residency",
+    "Three documents verifying Missouri residency",
+    "A document verifying a separate mailing address",
+    "One document verifying Missouri residency"
+   ],
+   "correct_idx": 3,
+   "answer": "One document verifying Missouri residency",
+   "quote": "To obtain a non REAL ID-compliant document, you\nmust provide one document verifying Missouri residency. If you have a\nseparate mailing address, you must provide a document to verify the\nmailing address.",
+   "chip": "MO § 6.2 Manual excerpt 3",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "MO § 6.2",
+   "kind": "recall",
+   "prompt": "When applying for a Missouri driver's permit, which of the following is a valid way to verify a residential address if you are under 21 and cannot provide an acceptable document?",
+   "options": [
+    "You must provide a utility bill in your name from the past three months.",
+    "You may use a temporary hotel address as proof of residence.",
+    "You can submit a friend's address as long as they are willing to confirm it.",
+    "A parent or legal guardian may provide an acceptable document on your behalf."
+   ],
+   "correct_idx": 3,
+   "answer": "A parent or legal guardian may provide an acceptable document on your behalf.",
+   "quote": "If you are under the age of 21, and cannot provide an acceptable\ndocument from the list for verification of a Missouri residential address,\na parent or legal guardian may provide such a document on your behalf.\nRefer to the complete list of acceptable documents at dor.mo.gov.",
+   "chip": "MO § 6.2 Manual excerpt 3",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "MO § 7.2",
+   "kind": "recall",
+   "prompt": "You are driving on an interstate highway that loops around a city. How can you tell if the route sign indicates a looped highway?",
+   "options": [
+    "The route sign begins with an even digit.",
+    "The route sign begins with an odd digit.",
+    "The route sign has no number.",
+    "The route sign begins with a letter."
+   ],
+   "correct_idx": 0,
+   "answer": "The route sign begins with an even digit.",
+   "quote": "Interstate highways that loop around cities are\nidentified by three-digit numbers which begin with an even digit (e.g., I-270\nand I-435). Roadways that direct traffic into a city's road system (called\n\"spurs\") are identified by three-digit numbers which begin with an odd digit\n(e.g., I-155 and I-170).",
+   "chip": "MO § 7.2 Route Signs",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "MO § 7.2",
+   "kind": "recall",
+   "prompt": "You are driving south on Interstate 70 in Missouri. As you travel, what happens to the exit numbers?",
+   "options": [
+    "The exit numbers change randomly depending on the location.",
+    "The exit numbers decrease as you move south.",
+    "The exit numbers remain the same regardless of direction.",
+    "The exit numbers increase as you move south."
+   ],
+   "correct_idx": 1,
+   "answer": "The exit numbers decrease as you move south.",
+   "quote": "Interstates that\ntravel north/south have their exits numbered beginning\nat the south point and increasing north. If you enter the\nstate from the north and drive south, then the exit numbers\ndecrease.",
+   "chip": "MO § 7.2 Route Signs",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "MO § 5.2",
+   "kind": "recall",
+   "prompt": "If a Missouri driver under 18 is found guilty of a Minor in Possession (MIP) offense for the first time, what is the consequence for their driver's license?",
+   "options": [
+    "A one-year revocation of their driver's license.",
+    "A 90-day suspension of their driver's license.",
+    "A 60-day suspension of their driver's license.",
+    "A 30-day suspension of their driver's license."
+   ],
+   "correct_idx": 3,
+   "answer": "A 30-day suspension of their driver's license.",
+   "quote": "Possession\n1st Offense -- 30-day\nsuspension\n2nd Offense -- 90-day\nsuspension\n3rd Offense -- One-year revocation\nPay a $45 fee, and attend a",
+   "chip": "MO § 5.2 Pay a 45 fee",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "MO § 5.2",
+   "kind": "recall",
+   "prompt": "If a minor under 18 is arrested for driving with a BAC of .02% or more for the first time, what is required regarding proof of insurance?",
+   "options": [
+    "They must file proof of insurance only if they are over 18.",
+    "They must file proof of insurance for two years.",
+    "They must file proof of insurance for one year.",
+    "They are not required to file proof of insurance."
+   ],
+   "correct_idx": 3,
+   "answer": "They are not required to file proof of insurance.",
+   "quote": "There is one exception to this rule: Minors with a BAC of .02% or more do\nnot have to file proof of insurance on a first-offense.",
+   "chip": "MO § 5.2 Pay a 45 fee",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "MO § 1.2",
+   "kind": "recall",
+   "prompt": "Under what condition is a driver allowed to operate a motor vehicle for employment if the vehicle belongs to someone else and is used to carry freight and merchandise?",
+   "options": [
+    "The vehicle must have a gross vehicle weight rating (GVWR) of 26,000 pounds or less and not require placarding for hazardous materials.",
+    "The vehicle must have a gross vehicle weight rating (GVWR) of 30,000 pounds or less and not require placarding for hazardous materials.",
+    "The vehicle must have a gross vehicle weight rating (GVWR) of 26,000 pounds or less and be owned by the driver.",
+    "The vehicle must have a gross vehicle weight rating (GVWR) of 26,000 pounds or less and must be placarded for hazardous materials."
+   ],
+   "correct_idx": 0,
+   "answer": "The vehicle must have a gross vehicle weight rating (GVWR) of 26,000 pounds or less and not require placarding for hazardous materials.",
+   "quote": "The\nvehicle must be 26,000 pounds or less gross vehicle weight rating (GVWR)\nand not required to be placarded for hazardous materials.",
+   "chip": "MO § 1.2 Types of Licenses",
+   "section": "license"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "MO § 3.2",
+   "kind": "recall",
+   "prompt": "You are approaching a four-way stop intersection with no traffic signals. You come to a complete stop first, but another vehicle also arrives at the same time. What should you do next?",
+   "options": [
+    "You should wait for a pedestrian to cross before making any decision.",
+    "You should proceed immediately since you stopped first, even if others arrived at the same time.",
+    "You should honk your horn to signal your intention to proceed.",
+    "You should let the other driver go first because they arrived at the same time as you."
+   ],
+   "correct_idx": 3,
+   "answer": "You should let the other driver go first because they arrived at the same time as you.",
+   "quote": "At a four-way stop, the driver reaching the intersection first may proceed\nbefore the other drivers (after coming to a complete stop);",
+   "chip": "MO § 3.2 Passing on the Left",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "MO § 3.2",
+   "kind": "recall",
+   "prompt": "You are driving and see an emergency vehicle approaching with its siren and lights on. What should you do?",
+   "options": [
+    "Stop in the middle of the road and wait for the emergency vehicle to pass.",
+    "Pull over to the right edge of the road, or as near to the right as possible.",
+    "Speed up to get out of the way before the emergency vehicle arrives.",
+    "Signal the emergency vehicle to let it know you are yielding."
+   ],
+   "correct_idx": 1,
+   "answer": "Pull over to the right edge of the road, or as near to the right as possible.",
+   "quote": "Pull over to the right edge of the road, or as near to the right as possible,\nwhen you see or hear an emergency vehicle approaching from any direction.\nIf you are in an intersection, drive through the intersection before you pull\nover.",
+   "chip": "MO § 3.2 Passing on the Left",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "MO § 2.2",
+   "kind": "recall",
+   "prompt": "When must a child be secured in a child passenger restraint system appropriate for their age or weight?",
+   "options": [
+    "When the child is at least eight years old and weighs more than 80 pounds.",
+    "When the child is less than four years old, regardless of weight.",
+    "When the child is between four and eight years old and weighs at least 40 pounds.",
+    "When the child is less than four years old and weighs more than 40 pounds."
+   ],
+   "correct_idx": 1,
+   "answer": "When the child is less than four years old, regardless of weight.",
+   "quote": "Less Than Four Years Old -- Children less than four years old,\nregardless of weight, shall be secured in a child passenger restraint\nsystem appropriate for that child.\nLess Than 40 Pounds -- Children weighing less than 40 pounds,\nregardless of age, shall be secured in a child passenger restraint system\nappropriate for that child.",
+   "chip": "MO § 2.2 Less Than Four Years Old -",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "MO § 2.2",
+   "kind": "recall",
+   "prompt": "When approaching an intersection with a stop sign, what should a driver do to ensure safety?",
+   "options": [
+    "Assume other drivers will always obey traffic signals and signs.",
+    "Only check the road ahead and ignore what is happening on the sides of the road.",
+    "Look to the left and right, even if other traffic has a red light or a stop sign.",
+    "Rely solely on traffic signals to prevent other vehicles from entering the intersection."
+   ],
+   "correct_idx": 2,
+   "answer": "Look to the left and right, even if other traffic has a red light or a stop sign.",
+   "quote": "At an\nintersection, look to the left and right, even if other traffic has a red light\nor a stop sign.",
+   "chip": "MO § 2.2 Less Than Four Years Old -",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "MO § 8.2",
+   "kind": "recall",
+   "prompt": "What should a driver do before slowing suddenly to avoid increasing the risk of injury during a potential collision?",
+   "options": [
+    "Apply the brakes as hard as possible to stop immediately.",
+    "Signal other drivers and continue driving at the same speed.",
+    "Swerve sharply to the side to avoid the obstacle.",
+    "Make sure there is no traffic behind you before slowing suddenly."
+   ],
+   "correct_idx": 3,
+   "answer": "Make sure there is no traffic behind you before slowing suddenly.",
+   "quote": "Make sure there is no traffic behind you before slowing suddenly. Too\nmuch brake pressure can cause the front end of the vehicle to drop\ndown, striking the deer in the legs and allowing the body to come into\nthe passenger compartment of the vehicle.",
+   "chip": "MO § 8.2 If you are involved in a crash",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "MO § 5.3",
+   "kind": "recall",
+   "prompt": "What is the legal blood alcohol content (BAC) limit for drivers who are 21 or older in Missouri?",
+   "options": [
+    "0.10% or more",
+    "0.08% or more",
+    "0.04% or more",
+    "0.02% or more"
+   ],
+   "correct_idx": 1,
+   "answer": "0.08% or more",
+   "quote": "It is\nillegal to drive with a blood alcohol content (BAC) of 0.08% or more (0.04% for\ncommercial vehicle drivers and 0.02% if under 21). It is illegal to possess or\npurchase alcohol if you are under the age of 21.",
+   "chip": "MO § 5.3 Physical and Mental Effects of Alcohol and Drugs",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "MO § 5.3",
+   "kind": "recall",
+   "prompt": "What is a key reason drivers should avoid driving while impaired by alcohol or drugs?",
+   "options": [
+    "Because it increases the likelihood of receiving a traffic citation.",
+    "Because it puts the driver, passengers, and others on the road at risk.",
+    "Because it may cause the driver to miss important work meetings.",
+    "Because it reduces the driver's ability to pay for car repairs."
+   ],
+   "correct_idx": 1,
+   "answer": "Because it puts the driver, passengers, and others on the road at risk.",
+   "quote": "Drunk and/or drugged driving\nputs the driver, passengers, and others who share the road at risk. Please\nkeep yourself and others safe by not driving while impaired.",
+   "chip": "MO § 5.3 Physical and Mental Effects of Alcohol and Drugs",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "MO § 1.3",
+   "kind": "recall",
+   "prompt": "When transferring an out-of-state driver license to Missouri, which of the following is required by law?",
+   "options": [
+    "Submitting a notarized statement about your driving history",
+    "Surrendering the license from your previous state of residence",
+    "Passing the written driving test in your native language",
+    "Providing a copy of your Missouri vehicle registration"
+   ],
+   "correct_idx": 1,
+   "answer": "Surrendering the license from your previous state of residence",
+   "quote": "You must also surrender the license from your\nprevious state of residence, and take the vision and road sign tests. Upon\ntransfer of your out-of-state driver license, any driver license, permit or\nnondriver ID issued in another state will be invalidated.",
+   "chip": "MO § 1.3 Requirements to Obtain a License or Permit",
+   "section": "license"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "MO § 1.3",
+   "kind": "recall",
+   "prompt": "When applying for a driver license renewal in Missouri, which of the following is required by law?",
+   "options": [
+    "Paying a fee with a check made out to the county clerk",
+    "Submitting a copy of your birth certificate as proof of residency",
+    "Providing a notarized statement confirming your current address",
+    "Providing your previous license as proof of identity"
+   ],
+   "correct_idx": 3,
+   "answer": "Providing your previous license as proof of identity",
+   "quote": "You must also present your previous license.",
+   "chip": "MO § 1.3 Requirements to Obtain a License or Permit",
+   "section": "license"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "MO § 1.3",
+   "kind": "recall",
+   "prompt": "What must a person provide when applying for a new Missouri driver's license?",
+   "options": [
+    "Verification of lawful status, identity, social security number, and Missouri residency.",
+    "A valid out-of-state license and proof of employment in Missouri.",
+    "A notarized statement confirming their intent to reside in Missouri permanently.",
+    "A completed application form and a copy of their birth certificate only."
+   ],
+   "correct_idx": 0,
+   "answer": "Verification of lawful status, identity, social security number, and Missouri residency.",
+   "quote": "If you are obtaining a new Missouri license, you must show verification of\nlawful status, identity (must include full legal name and date of birth), social\nsecurity number, a name change if applicable, and Missouri residency.\nYou will be required to take the four-part driver examination.",
+   "chip": "MO § 1.3 Requirements to Obtain a License or Permit",
+   "section": "license"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "MO § 3.3",
+   "kind": "recall",
+   "prompt": "When a school bus is stopped to load or unload children, which of the following must a driver do?",
+   "options": [
+    "Stop only if the road has three or more lanes with traffic moving in both directions.",
+    "Stop before reaching the bus if the road has two lanes with traffic moving in both directions.",
+    "Continue driving at the same speed if the road has two lanes with traffic moving in both directions.",
+    "Stop only if the road has two lanes with traffic moving in one direction."
+   ],
+   "correct_idx": 1,
+   "answer": "Stop before reaching the bus if the road has two lanes with traffic moving in both directions.",
+   "quote": "You must stop:\nOn a two-lane road where the vehicles travel in either direction.",
+   "chip": "MO § 3.3 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "MO § 3.3",
+   "kind": "recall",
+   "prompt": "Under what condition is a school bus driver allowed to load or unload passengers without requiring them to cross more than two lanes of traffic?",
+   "options": [
+    "When the school bus is stopped on a two-lane highway with no median and the passengers are directed to cross only one lane of traffic.",
+    "When the school bus is on a highway with three lanes of traffic and the passengers are allowed to cross into the third lane for safety.",
+    "When the school bus is stopped on a highway with four lanes but no median and the passengers are instructed to cross only two lanes of traffic.",
+    "When the school bus is traveling in the opposite direction on a highway divided by a median with separate roads for each direction of traffic."
+   ],
+   "correct_idx": 3,
+   "answer": "When the school bus is traveling in the opposite direction on a highway divided by a median with separate roads for each direction of traffic.",
+   "quote": "The following are situations when you do not have to stop:\nWhen you are traveling the opposite direction of a school bus on a highway\ndivided by a median where the vehicles traveling one direction are on a\ntotally separate road from the vehicles traveling the opposite direction;",
+   "chip": "MO § 3.3 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "MO § 3.3",
+   "kind": "recall",
+   "prompt": "You are driving on a four-lane roadway with two lanes proceeding in the same direction as you. A vehicle ahead has stopped in one lane. What should you do if it is safe to do so?",
+   "options": [
+    "Move into the lane directly next to the stopped vehicle.",
+    "Make a lane change into a lane not adjacent to the stationary vehicle.",
+    "Stop immediately and wait for the vehicle to move.",
+    "Signal other drivers to change lanes around the stopped vehicle."
+   ],
+   "correct_idx": 1,
+   "answer": "Make a lane change into a lane not adjacent to the stationary vehicle.",
+   "quote": "Proceed with caution, and if it is safe to do so, make a lane change into\na lane not adjacent to the stationary vehicle (if on a roadway having at\nleast four lanes with not less than two lanes proceeding in the same\ndirection as the approaching vehicle); or",
+   "chip": "MO § 3.3 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "MO § 2.3",
+   "kind": "recall",
+   "prompt": "When buying a vehicle in Missouri, which of the following must be included on the title's assignment area?",
+   "options": [
+    "The date the vehicle was manufactured",
+    "The buyer's name and address",
+    "The name of the vehicle's insurance provider",
+    "The vehicle's VIN number"
+   ],
+   "correct_idx": 1,
+   "answer": "The buyer's name and address",
+   "quote": "Properly Assigned Titles\nA properly assigned title has the following information completed in the\nassignment area:\nBuyer's name and address;\nOdometer reading, if applicable;\nSale price of vehicle;\nDate of the sale;\nName of any lienholder, if applicable;\nSignature and printed name of all sellers; and\nBuyer's printed name and signature, if applicable.",
+   "chip": "MO § 2.3 Vehicles Bought Out-Of-State",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "MO § 2.3",
+   "kind": "recall",
+   "prompt": "When buying a vehicle in Missouri that is less than 20 years old and has a model year of 2011 or newer, what must the seller do regarding the odometer reading?",
+   "options": [
+    "Write the mileage reading on the vehicle's window sticker and have both parties initial it.",
+    "Write the mileage reading on the insurance policy and have the seller sign it.",
+    "Write the mileage reading on the registration form and have the buyer sign it.",
+    "Write the mileage reading on the title assignment and have both the buyer and seller sign it."
+   ],
+   "correct_idx": 3,
+   "answer": "Write the mileage reading on the title assignment and have both the buyer and seller sign it.",
+   "quote": "Odometer Readings\nWhen you buy or sell a vehicle, the seller must write the mileage reading\non the title assignment if the model year is 2011 or newer and the vehicle is\nless than 20 years old. If the vehicle is new, the odometer reading must be\non the MSO.",
+   "chip": "MO § 2.3 Vehicles Bought Out-Of-State",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "MO § 2.3",
+   "kind": "recall",
+   "prompt": "When buying a used vehicle out-of-state in Missouri, what must the buyer obtain from the seller or dealer to legally register the vehicle?",
+   "options": [
+    "A signed statement from the seller confirming the vehicle has no outstanding liens",
+    "A properly assigned title from the seller or a reassigned title from the dealer",
+    "A certificate of inspection from a Missouri licensed inspection station",
+    "A copy of the vehicle's original registration from the seller's home state"
+   ],
+   "correct_idx": 1,
+   "answer": "A properly assigned title from the seller or a reassigned title from the dealer",
+   "quote": "Used Vehicle Bought Out-of-State -- You must receive either a properly\nassigned title (see below for an explanation) from the seller or a reassigned\ntitle from the dealer. If the state does not require a title, you must get a\nbill of sale and the vehicle's last certificate of registration in that state.",
+   "chip": "MO § 2.3 Vehicles Bought Out-Of-State",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "MO § 8.3",
+   "kind": "recall",
+   "prompt": "When driving at night, under what condition must you use your headlights?",
+   "options": [
+    "Whenever you are driving slower than the posted speed limit",
+    "Only when you are driving on a highway with no streetlights",
+    "Any time weather conditions require the use of your windshield wipers",
+    "When you are within 500 feet of an oncoming vehicle"
+   ],
+   "correct_idx": 2,
+   "answer": "Any time weather conditions require the use of your windshield wipers",
+   "quote": "Headlight Use\nYou must use your headlights any time weather conditions require the use\nof your windshield wipers.",
+   "chip": "MO § 8.3 Night Driving",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "MO § 8.3",
+   "kind": "recall",
+   "prompt": "When driving at night, what should a driver do to ensure they can see the road clearly and safely?",
+   "options": [
+    "Drive at the same speed as you would during the day, regardless of visibility, since your headlights are designed to handle nighttime conditions.",
+    "Turn your headlights off after sunset to reduce glare for other drivers, even though this may limit your own visibility on the road.",
+    "Use your high beams even when there are oncoming vehicles, as this will help you see the road more clearly.",
+    "Make sure your headlights are clean and working well, and have them checked from time to time for correct aim."
+   ],
+   "correct_idx": 3,
+   "answer": "Make sure your headlights are clean and working well, and have them checked from time to time for correct aim.",
+   "quote": "Make sure your headlights are clean and working well. Have them\nchecked from time to time for correct aim.\nUse your high beams when there are no oncoming vehicles.",
+   "chip": "MO § 8.3 Night Driving",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "MO § 6.1",
+   "kind": "recall",
+   "prompt": "Where can a driver find more information about Missouri's commercial driving laws?",
+   "options": [
+    "In the Missouri State Highway Patrol's internal training materials",
+    "Through the Missouri Department of Education's website",
+    "On the Missouri Department of Revenue's website at dor.mo.gov/",
+    "From the Missouri State Treasurer's office"
+   ],
+   "correct_idx": 2,
+   "answer": "On the Missouri Department of Revenue's website at dor.mo.gov/",
+   "quote": "For more information about Missouri's commercial driving laws, see the\nCommercial Driver License Manual posted on our website at dor.mo.gov/.\nYou may also request a copy from MSHP or any license office.",
+   "chip": "MO § 6.1 Motorized Bicycle Certificate",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "MO § 6.4",
+   "kind": "recall",
+   "prompt": "Which of the following is a purpose of an endorsement on a Missouri driver license?",
+   "options": [
+    "To require the driver to take additional driving lessons",
+    "To limit the driver to driving only during daylight hours",
+    "To allow the driver to operate a school bus",
+    "To restrict the driver from using a motorcycle"
+   ],
+   "correct_idx": 2,
+   "answer": "To allow the driver to operate a school bus",
+   "quote": "Endorsements\nEndorsements are just the opposite of restrictions because they qualify you\nto do things you couldn't do without the endorsement, such as: drive a\nschool bus or operate a motorcycle.",
+   "chip": "MO § 6.4 Endorsements",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "MO § 7.4",
+   "kind": "recall",
+   "prompt": "What is the maximum allowed length for a conventional 5th wheel combination unit on interstates and certain designated highways in Missouri?",
+   "options": [
+    "75 feet for the combination unit with 5 feet front to 6 feet rear overhang",
+    "75 feet for the combination unit with no overhang allowed",
+    "97 feet for the combination unit plus 3 feet front to 4 feet rear overhang",
+    "75 feet for the combination unit plus 3 feet front to 4 feet rear overhang"
+   ],
+   "correct_idx": 3,
+   "answer": "75 feet for the combination unit plus 3 feet front to 4 feet rear overhang",
+   "quote": "Maximum length of Automobile Transporters and Boat Transporters\nConventional 5th Wheel 75' for combination unit plus\nStingersteered 75' 3' front to 4' rear overhang.\nMaximum length of Driveaway Saddle Mount Combinations (Double or\nTriple on interstate and designated highways).....................................97'\nMotor vehicle carriers may carry loads that extend beyond their legal length\nlimits.",
+   "chip": "MO § 7.4 Chapter 15",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "MO § 5.4",
+   "kind": "recall",
+   "prompt": "What should a driver do if they are taking any medication, including over-the-counter drugs?",
+   "options": [
+    "Take the medication only if it is prescribed by a doctor.",
+    "Read the label and know the effects of any drug they use.",
+    "Mix alcohol with the medication to help with side effects.",
+    "Ignore the label and assume all medications are safe to use while driving."
+   ],
+   "correct_idx": 1,
+   "answer": "Read the label and know the effects of any drug they use.",
+   "quote": "Make sure you read the\nlabel and know the effects of any drug you use.",
+   "chip": "MO § 5.4 Prescription and Over-the-Counter Medications",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "MO § 5.4",
+   "kind": "recall",
+   "prompt": "Which action should a driver take before taking any medication, even over-the-counter, if they are unsure whether it might affect their ability to drive?",
+   "options": [
+    "Only take the medication if it is prescribed by a doctor.",
+    "Take the medication first and see how it affects you.",
+    "Check with your physician or pharmacist and read the warning label.",
+    "Mix the medication with other drugs to test its effects."
+   ],
+   "correct_idx": 2,
+   "answer": "Check with your physician or pharmacist and read the warning label.",
+   "quote": "Check with your physician or pharmacist and read the warning label if you\nare not sure whether taking the medication will affect your driving. It is\nyour responsibility to know the effects of the medications you take.",
+   "chip": "MO § 5.4 Prescription and Over-the-Counter Medications",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "MO § 1.4",
+   "kind": "recall",
+   "prompt": "Which document is NOT acceptable for proving lawful status when applying for a REAL ID-compliant driver's license in Missouri?",
+   "options": [
+    "Birth Certificate with a valid visa stamp",
+    "Permanent Resident Card (Green Card)",
+    "Military Identification Card or Discharge Papers",
+    "Passport from a country that has a reciprocal agreement with the United States"
+   ],
+   "correct_idx": 2,
+   "answer": "Military Identification Card or Discharge Papers",
+   "quote": "Military Identification Card or Discharge Papers.\nThis proof of lawful status is not acceptable for issuance of a REAL\nID-compliant document. Non-U.S.",
+   "chip": "MO § 1.4 Alcohol Revocation (see Chapter 10)",
+   "section": "license"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "MO § 1.4",
+   "kind": "recall",
+   "prompt": "When applying for a Missouri driver's permit, which document is acceptable as proof of lawful status?",
+   "options": [
+    "A certified U.S. Birth Certificate issued by a vital records agency with an embossed, stamped, or raised seal",
+    "A Certificate of Naturalization that has expired cannot be used as it is no longer considered valid documentation",
+    "A photocopy of a U.S. passport without any official seal is not valid for proving lawful status under Missouri regulations",
+    "A hospital-issued birth registration card is not acceptable as it does not meet the requirements for proof of lawful status"
+   ],
+   "correct_idx": 0,
+   "answer": "A certified U.S. Birth Certificate issued by a vital records agency with an embossed, stamped, or raised seal",
+   "quote": "Lawful Status: A U.S. citizen may show a U.S. Birth Certificate (certified\nwith an embossed, stamped or raised seal and issued by a vital records\nagency. Hospital birth certificates and birth registration cards are not\nacceptable.), a valid, unexpired U.S.",
+   "chip": "MO § 1.4 Alcohol Revocation (see Chapter 10)",
+   "section": "license"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "MO § 3.4",
+   "kind": "recall",
+   "prompt": "When approaching a school bus that is stopped in a loading zone, what should a driver do before changing lanes?",
+   "options": [
+    "Signal only when you are within 50 feet of the school bus and no other vehicles are nearby.",
+    "Signal after you have already begun changing lanes and rely on brake lights to communicate your intent.",
+    "Use hand signals only if your vehicle's turn signals are not working and you are in a low-visibility area.",
+    "Signal at least 100 feet before changing lanes to let other drivers know your intention."
+   ],
+   "correct_idx": 3,
+   "answer": "Signal at least 100 feet before changing lanes to let other drivers know your intention.",
+   "quote": "You should signal at least\n100 feet before you turn so the other drivers can be ready. Check your\nvehicle's turn signals often to ensure they are working properly.",
+   "chip": "MO § 3.4 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "MO § 3.4",
+   "kind": "recall",
+   "prompt": "When turning from a lane closest to the direction you want to go, which action should you take to ensure you cross the fewest lanes of traffic?",
+   "options": [
+    "Turn into the lane closest to the one you came from.",
+    "Turn into the lane with the most traffic.",
+    "Turn into the middle lane of traffic.",
+    "Turn into the farthest lane from the one you came from."
+   ],
+   "correct_idx": 0,
+   "answer": "Turn into the lane closest to the one you came from.",
+   "quote": "If there are no signs or lane markings to control turning, you should turn from\nthe lane that is closest to the direction you want to go, and turn into the lane\nclosest to the one you came from. This way, you will cross the fewest lanes\nof traffic.",
+   "chip": "MO § 3.4 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "MO § 8.4",
+   "kind": "recall",
+   "prompt": "You are driving in Missouri and begin to experience a skid. What should you do first to regain control of your vehicle?",
+   "options": [
+    "Apply firm, continuous pressure to the brake pedal.",
+    "Pump your brakes rapidly to try to regain traction.",
+    "Take your foot off the accelerator, but do not hit the brakes.",
+    "Steer sharply in the opposite direction of the skid."
+   ],
+   "correct_idx": 2,
+   "answer": "Take your foot off the accelerator, but do not hit the brakes.",
+   "quote": "Take your foot off the accelerator, but DO NOT hit the brakes.\nGently turn your steering wheel in the direction that your rear wheels are\nsliding.",
+   "chip": "MO § 8.4 Wet Pavement",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "MO § 8.4",
+   "kind": "recall",
+   "prompt": "You are driving on a wet road during a heavy rainstorm and begin to feel your vehicle losing traction. What should you do immediately to regain control?",
+   "options": [
+    "Apply the brakes firmly to stop the vehicle as quickly as possible.",
+    "Increase your speed to try to break through the water layer on the road.",
+    "Turn on your vehicle's cruise control to maintain a steady speed.",
+    "Take your foot off the accelerator and slow down gradually."
+   ],
+   "correct_idx": 3,
+   "answer": "Take your foot off the accelerator and slow down gradually.",
+   "quote": "If you think your tires are hydroplaning, take your foot off the accelerator\nand slow down. Do not hit the brakes as this may cause you to skid.",
+   "chip": "MO § 8.4 Wet Pavement",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "MO § 8.4",
+   "kind": "recall",
+   "prompt": "What should a driver do when driving on wet pavement to avoid losing control of the vehicle?",
+   "options": [
+    "Ignore the slick conditions and drive as usual.",
+    "Use cruise control to help maintain a steady speed.",
+    "Increase speed to quickly pass through the wet area.",
+    "Slow down and maintain a safe distance from the vehicle ahead."
+   ],
+   "correct_idx": 3,
+   "answer": "Slow down and maintain a safe distance from the vehicle ahead.",
+   "quote": "So be sure to slow your speed and\nleave a safe distance between your vehicle and the vehicle in front of you.\nDo not use your vehicle's cruise control system on wet pavement.",
+   "chip": "MO § 8.4 Wet Pavement",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "MO § 6.5",
+   "kind": "recall",
+   "prompt": "Which of the following documents is an acceptable form of verification for a veteran designation on a Missouri driver's permit?",
+   "options": [
+    "A certificate of completion from a military training program, which is not recognized as an official document for verifying veteran status on a Missouri driver's permit.",
+    "A United States Department of Defense discharge document (DD Form 214) showing a discharge status of 'honorable' or 'general under honorable conditions'.",
+    "A United States passport with a notation indicating military service, but it does not serve as an official verification of discharge status for veteran designation.",
+    "A letter of recommendation from a commanding officer, which is not an acceptable form of verification for a veteran designation on a Missouri driver's permit."
+   ],
+   "correct_idx": 1,
+   "answer": "A United States Department of Defense discharge document (DD Form 214) showing a discharge status of 'honorable' or 'general under honorable conditions'.",
+   "quote": "a United States Department of Defense discharge document,\notherwise known as a DD Form 214, that shows a discharge status of\n\"honorable\"\nor \"general under honorable conditions\" that establishes the person's",
+   "chip": "MO § 6.5 Veteran Designation",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "MO § 6.5",
+   "kind": "recall",
+   "prompt": "When applying for a new Missouri driver license, what must a person do if they want to have a medical alert notation added to their license?",
+   "options": [
+    "Submit a separate medical form to the Missouri Department of Revenue.",
+    "Request the medical alert notation at the time of application for a new license.",
+    "Contact the Missouri Veterans Commission for approval before applying.",
+    "Complete a survey at mvc.dps.mo.gov/MoVeteransInformation/Survey/DOR."
+   ],
+   "correct_idx": 1,
+   "answer": "Request the medical alert notation at the time of application for a new license.",
+   "quote": "Medical Alert Notation\nYou may request to have a medical alert notation placed on the front of\nyour driver license or nondriver ID at the time of application for a new,",
+   "chip": "MO § 6.5 Veteran Designation",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "MO § 6.5",
+   "kind": "recall",
+   "prompt": "Under what condition can a Missouri driver license or nondriver ID display the 'VETERAN' designation on the front?",
+   "options": [
+    "If you have a disability related to your military service and provide documentation from a state-certified medical professional.",
+    "If you are a veteran of the United States Armed Forces and request it during a new, renewal, or duplicate transaction.",
+    "If you served in the Missouri National Guard for at least five years and apply for a new license during a special commemorative event.",
+    "If you are a surviving spouse of a veteran and apply for a new license after the veteran's death has been officially recorded."
+   ],
+   "correct_idx": 1,
+   "answer": "If you are a veteran of the United States Armed Forces and request it during a new, renewal, or duplicate transaction.",
+   "quote": "Veteran Designation\nIf you are a veteran of the United States Armed Forces you may opt to\nhave a \"VETERAN\" designation placed on the front of your Missouri driver\nlicense or nondriver ID, upon request, at the time of application for a new,\nrenewal or duplicate transaction.",
+   "chip": "MO § 6.5 Veteran Designation",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "MO § 5.5",
+   "kind": "recall",
+   "prompt": "If a driver is caught speeding in Missouri, how many points will be added to their driving record?",
+   "options": [
+    "5 points",
+    "4 points",
+    "3 points",
+    "2 points"
+   ],
+   "correct_idx": 2,
+   "answer": "3 points",
+   "quote": "Violation Point Value\nSpeeding . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3 points\nCareless & Imprudent Driving .",
+   "chip": "MO § 5.5 Substance Use Disorder",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "MO § 5.5",
+   "kind": "recall",
+   "prompt": "If a driver is convicted of leaving the scene of a traffic crash in Missouri, how many points will be added to their driving record?",
+   "options": [
+    "2 points",
+    "12 points",
+    "3 points",
+    "6 points"
+   ],
+   "correct_idx": 1,
+   "answer": "12 points",
+   "quote": "By\ncontrast, you may receive 12 points and the revocation of your driving\nprivilege if you are convicted of leaving the scene of a traffic crash.\nThe following are examples of some state law violations and the point\nvalues associated with them:",
+   "chip": "MO § 5.5 Substance Use Disorder",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "MO § 1.5",
+   "kind": "recall",
+   "prompt": "When applying for a Missouri driver's permit, which of the following is an acceptable way to provide your Social Security Number?",
+   "options": [
+    "Providing a photocopy of your Social Security Card",
+    "Presenting an original, signed Social Security Card that is not laminated",
+    "Giving a verbal statement without any documentation",
+    "Submitting a letter from a private employer confirming your SSN"
+   ],
+   "correct_idx": 1,
+   "answer": "Presenting an original, signed Social Security Card that is not laminated",
+   "quote": "Social Security Number\nState law requires you to include your Social Security Number (SSN) on\nyour application to obtain a Missouri License or permit. The SSN may be\nprovided by presenting the Social Security Card, (must be original, signed\nand not laminated) W-2 Wage and Tax Statement, 1099 Form, or a Paystub\nwith Name and Social Security Number.",
+   "chip": "MO § 1.5 Social Security Number",
+   "section": "license"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "MO § 1.5",
+   "kind": "recall",
+   "prompt": "Under what condition may an applicant without a social security number still be eligible for a REAL ID-compliant document in Missouri?",
+   "options": [
+    "If the applicant is a U.S. citizen who recently changed their name and has submitted a legal name change document",
+    "If the applicant provides a birth certificate and proof of residency along with other standard documentation for identity verification",
+    "If the applicant submits a status letter from the SSA but does not have any other form of lawful status verification",
+    "If the applicant is a nonimmigrant foreign student with F or J classification and not authorized to work"
+   ],
+   "correct_idx": 3,
+   "answer": "If the applicant is a nonimmigrant foreign student with F or J classification and not authorized to work",
+   "quote": "NOTE: If you are a nonimmigrant foreign student, who is not\nauthorized to work in the United States, submission of a status\nletter from the SSA is not required. (You or your dependents\nimmigration document MUST reflect an F or a J classification.)\nLicense or permit applications without a social security number\nmay be reviewed by the central office for final approval prior to\nprinting and mailing.",
+   "chip": "MO § 1.5 Social Security Number",
+   "section": "license"
+  }
+ ]
+}

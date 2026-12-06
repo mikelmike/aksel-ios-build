@@ -1,0 +1,1036 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "hi_driver_handbook",
+ "sections": {
+  "rules": 10,
+  "laws": 9,
+  "conditions": 8,
+  "vehicle": 9,
+  "driver": 2,
+  "freeway": 3,
+  "license": 10,
+  "signs": 9
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "HI § 3.6",
+   "kind": "recall",
+   "prompt": "When approaching a hill or curve, when is passing prohibited?",
+   "options": [
+    "Only within 100 feet of the top",
+    "Only when another vehicle is already passing",
+    "Only when the speed limit is over 45 mph",
+    "When there is not a clear distance of 700 to 1,000 feet ahead"
+   ],
+   "correct_idx": 3,
+   "answer": "When there is not a clear distance of 700 to 1,000 feet ahead",
+   "quote": "On approaching a hill or curve where\nthere is not 700 to 1000 feet (213m to\n305m) clear distance ahead.",
+   "chip": "HI § 3.6 NO PASSING RULES",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "HI § 3.13",
+   "kind": "recall",
+   "prompt": "Why is backing a vehicle dangerous?",
+   "options": [
+    "Brakes are disabled in reverse",
+    "The vehicle cannot steer in reverse",
+    "Visibility is restricted, so backing requires great caution",
+    "Mirrors do not work when backing"
+   ],
+   "correct_idx": 2,
+   "answer": "Visibility is restricted, so backing requires great caution",
+   "quote": "BACKING YOUR VEHICLE\nBacking is a dangerous maneuver because of restricted visibility and should be\ndone with great caution.",
+   "chip": "HI § 3.13 BACKING YOUR VEHICLE",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "HI § 3.19",
+   "kind": "recall",
+   "prompt": "When parking uphill or downhill without additional instructions, which way does the Hawaii manual say to turn the wheels?",
+   "options": [
+    "To the left",
+    "Straight ahead",
+    "Toward traffic",
+    "To the right"
+   ],
+   "correct_idx": 3,
+   "answer": "To the right",
+   "quote": "PARKING ON A HILL\nWhether you park uphill or downhill turn the wheels to the right.",
+   "chip": "HI § 3.19 PARKING ON A HILL",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "HI § 3.24",
+   "kind": "recall",
+   "prompt": "Where are car/motorcycle collisions most likely to occur?",
+   "options": [
+    "In parking lots only",
+    "At intersections",
+    "On open rural highways",
+    "At railroad crossings"
+   ],
+   "correct_idx": 1,
+   "answer": "At intersections",
+   "quote": "INTERSECTIONS\nIntersections are the most likely places for car/motorcycle collisions to occur.",
+   "chip": "HI § 3.24 INTERSECTIONS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "HI § 3.28",
+   "kind": "recall",
+   "prompt": "What traffic rules must bicyclists obey?",
+   "options": [
+    "Only rules at intersections",
+    "Only bicycle-lane signs",
+    "The same traffic signs, signals, and regulations that apply to road users",
+    "No traffic rules on local roads"
+   ],
+   "correct_idx": 2,
+   "answer": "The same traffic signs, signals, and regulations that apply to road users",
+   "quote": "BICYCLISTS\nLike motorists, bicyclists are required to obey all traffic signs, signals and other traffic regulations.",
+   "chip": "HI § 3.28 BICYCLISTS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "HI § 3.26",
+   "kind": "recall",
+   "prompt": "What can failure to comply with Hawaii's school-bus stopping law cost?",
+   "options": [
+    "$1,000",
+    "$100",
+    "$250",
+    "$5,000"
+   ],
+   "correct_idx": 0,
+   "answer": "$1,000",
+   "quote": "Failure to\ncomply with this law (291C-95, HRS) can cost you $1,000.",
+   "chip": "HI § 3.26 STOPPING FOR A SCHOOL BUS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "HI § 5.3",
+   "kind": "recall",
+   "prompt": "What insurance requirement applies to registering or operating a vehicle in Hawaii?",
+   "options": [
+    "The owner must have motor vehicle insurance",
+    "Insurance is required only after a crash",
+    "Only commercial vehicles need insurance",
+    "Only collision coverage is required"
+   ],
+   "correct_idx": 0,
+   "answer": "The owner must have motor vehicle insurance",
+   "quote": "Every owner of a car, bus or truck must have motor vehicle insurance in order to\nregister or operate a vehicle in the State.",
+   "chip": "HI § 5.3 MOTOR VEHICLE INSURANCE LAW",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "HI § 5.7",
+   "kind": "recall",
+   "prompt": "When must safety belts be worn?",
+   "options": [
+    "At all times when driving or riding in a vehicle",
+    "Only during bad weather",
+    "Only on highways",
+    "Only by front-seat occupants"
+   ],
+   "correct_idx": 0,
+   "answer": "At all times when driving or riding in a vehicle",
+   "quote": "They must be worn at all times when driving or riding\nin a vehicle.",
+   "chip": "HI § 5.7 SAFETY BELTS",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "HI § 6.67",
+   "kind": "recall",
+   "prompt": "What is a common cause of skidding?",
+   "options": [
+    "Sudden changes in direction or speed",
+    "Using headlights in rain",
+    "Gradual braking before curves",
+    "Driving exactly at the speed limit"
+   ],
+   "correct_idx": 0,
+   "answer": "Sudden changes in direction or speed",
+   "quote": "SKIDS\nMost skidding is caused by making sudden changes in direction or speed.",
+   "chip": "HI § 6.67 SKIDS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "HI § 8.9",
+   "kind": "recall",
+   "prompt": "What should a driver do before traveling to an unfamiliar area?",
+   "options": [
+    "Wait until lost before checking directions",
+    "Plan the trip",
+    "Rely entirely on other vehicles",
+    "Use only memory of similar routes"
+   ],
+   "correct_idx": 1,
+   "answer": "Plan the trip",
+   "quote": "TRIP PLAN\nWhen driving to an unfamiliar area, you should plan your trip.",
+   "chip": "HI § 8.9 TRIP PLAN",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "HI § 4.0",
+   "kind": "recall",
+   "prompt": "When practicing defensive driving, what should a driver do to stay aware of developing traffic situations around them?",
+   "options": [
+    "Focus only on the vehicle directly in front of you and avoid looking elsewhere to reduce mental strain.",
+    "Check your mirrors once every few minutes and rely on your rearview mirror for most of your awareness.",
+    "Stay alert and keep your eyes moving to be aware of developing traffic situations around you at all times.",
+    "Ignore potential hazards until they become immediate threats and focus on maintaining a steady speed."
+   ],
+   "correct_idx": 2,
+   "answer": "Stay alert and keep your eyes moving to be aware of developing traffic situations around you at all times.",
+   "quote": "Stay alert, keep your eyes moving in order to be aware of developing traffic situations\naround you at all times.",
+   "chip": "HI § 4.0 DEFENSIVE DRIVING",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "HI § 4.0",
+   "kind": "recall",
+   "prompt": "When driving, what should a driver do to be prepared for unexpected events on the road?",
+   "options": [
+    "Always leave yourself a way out by having an alternate plan of action ready.",
+    "Always drive at the highest speed allowed by the road.",
+    "Ignore conditions far ahead of your vehicle since they are not immediately relevant.",
+    "Maintain a following distance only when traffic is heavy."
+   ],
+   "correct_idx": 0,
+   "answer": "Always leave yourself a way out by having an alternate plan of action ready.",
+   "quote": "Have an alternate plan of action ready in case an unexpected event develops. (Always leave\nyourself a way out.)",
+   "chip": "HI § 4.0 DEFENSIVE DRIVING",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "HI § 7.0",
+   "kind": "recall",
+   "prompt": "If you need to make an emergency stop on a freeway in Hawaii, what should you do first?",
+   "options": [
+    "Pull over to the side of the road and call the police immediately.",
+    "Drive entirely off the roadway as far away from traffic as possible.",
+    "Stop on the shoulder of the freeway to help another driver in trouble.",
+    "Signal other drivers and wait for assistance on the freeway."
+   ],
+   "correct_idx": 1,
+   "answer": "Drive entirely off the roadway as far away from traffic as possible.",
+   "quote": "If you must stop, drive entirely off the roadway as far away from traffic as\npossible.\nNever stand or walk on the freeway.",
+   "chip": "HI § 7.0 Use a Map",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "HI § 7.0",
+   "kind": "recall",
+   "prompt": "When driving on a freeway, what should a driver do if they need to change lanes?",
+   "options": [
+    "Use the right lane for lane changes whenever possible.",
+    "Signal well in advance of any intended lane changes.",
+    "Change lanes without signaling to avoid distracting other drivers.",
+    "Look back only after completing the lane change."
+   ],
+   "correct_idx": 1,
+   "answer": "Signal well in advance of any intended lane changes.",
+   "quote": "Signal well in advance of any intended lane changes.\nUse your rear-view mirrors.",
+   "chip": "HI § 7.0 Use a Map",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "HI § 7.0",
+   "kind": "recall",
+   "prompt": "When planning a trip that involves using a freeway, what should a driver do to ensure safety and preparedness?",
+   "options": [
+    "Rely on the nearest gas station to refuel once on the freeway.",
+    "Plan exactly where you are going to enter and leave the freeway.",
+    "Ignore the need to check tire condition before entering the freeway.",
+    "Assume that breakdowns on the freeway are not a serious concern."
+   ],
+   "correct_idx": 1,
+   "answer": "Plan exactly where you are going to enter and leave the freeway.",
+   "quote": "Use a Map\nPlan exactly where you going to enter and leave the freeway.\nBe sure that your vehicle is properly equipped with gasoline, oil, water and\ngood tires.",
+   "chip": "HI § 7.0 Use a Map",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "HI § 6.4",
+   "kind": "recall",
+   "prompt": "Where can a driver in Hawaii find information about the location of offices and facilities, along with their hours of operation and telephone numbers?",
+   "options": [
+    "At the nearest Hawaii traffic court office",
+    "In the appendix section of the Hawaii Driver's Manual",
+    "On the official Hawaii Department of Transportation website only",
+    "Inside the front and back covers of the Hawaii Driver's Manual"
+   ],
+   "correct_idx": 3,
+   "answer": "Inside the front and back covers of the Hawaii Driver's Manual",
+   "quote": "Location of Offices and Facilities, Hours of Operation and\nTelephone Numbers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . inside front and\nback covers",
+   "chip": "HI § 6.4 INTRODUCTION",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "HI § 1.0",
+   "kind": "recall",
+   "prompt": "Under what condition would a person between the ages of 16 and 18 not be eligible to obtain a driver's permit in Hawaii?",
+   "options": [
+    "When they have held a permit for at least 180 days and are between the ages of 16 and 17.",
+    "When they have not obtained consent from the parent(s) or guardian specified in legal custody documents.",
+    "When they have no outstanding traffic citations and have completed all required driving courses.",
+    "When they are physically or mentally disqualified by law and are not eligible for any type of driver's permit."
+   ],
+   "correct_idx": 1,
+   "answer": "When they have not obtained consent from the parent(s) or guardian specified in legal custody documents.",
+   "quote": "When you are between 16 and 18 years of age without consent from the parent(s)\nor guardian specified in legal custody documents.",
+   "chip": "HI § 1.0 PERSONS EXEMPTED FROM LICENSE",
+   "section": "license"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "HI § 1.0",
+   "kind": "recall",
+   "prompt": "Under what condition would a non-resident with a valid commercial driver's license from another state not be allowed to operate a motor vehicle in Hawaii?",
+   "options": [
+    "If they have a valid driver's license from another state but no proof of insurance.",
+    "If they have been convicted of drunk driving while unlicensed within the past two years.",
+    "If they have not completed a driver's education course in Hawaii.",
+    "If they are under the age of twenty-one and have not passed the required examination."
+   ],
+   "correct_idx": 1,
+   "answer": "If they have been convicted of drunk driving while unlicensed within the past two years.",
+   "quote": "2. For a period of two years after you have been convicted of drunk driving while\nunlicensed.",
+   "chip": "HI § 1.0 PERSONS EXEMPTED FROM LICENSE",
+   "section": "license"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "HI § 1.0",
+   "kind": "recall",
+   "prompt": "Under what condition is a person exempt from obtaining a Hawaii driver's license if they are operating a road machine temporarily on the highway?",
+   "options": [
+    "When they are thirteen years of age or older and operating a road machine temporarily on the highway moving in and between terminals at designated terminal areas.",
+    "When they are under thirteen years of age and operating a road machine on public roads, but only if they are accompanied by a licensed adult driver.",
+    "When they are driving a vehicle owned by a state other than Hawaii, but only if they are a resident of that state and have no intention of residing in Hawaii.",
+    "When they are operating a commercial motor vehicle owned by the federal government, even if it is not used for official duties."
+   ],
+   "correct_idx": 0,
+   "answer": "When they are thirteen years of age or older and operating a road machine temporarily on the highway moving in and between terminals at designated terminal areas.",
+   "quote": "When you are thirteen years of age or older and operating any road machine,\nfarm tractor or implement of husbandry temporarily on the highway moving\nin and between terminals and only at designated terminal areas.",
+   "chip": "HI § 1.0 PERSONS EXEMPTED FROM LICENSE",
+   "section": "license"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "HI § 3.0",
+   "kind": "recall",
+   "prompt": "Under what condition is it permissible to drive on the left half of the roadway?",
+   "options": [
+    "When driving on a road with four or more lanes for moving traffic unless there is an obstruction blocking the right half of the roadway.",
+    "When approaching the top of a hill or on a curve and there is no oncoming traffic from the opposite direction.",
+    "When within 100 feet of an intersection or railroad crossing and there are no vehicles present on the roadway.",
+    "When overtaking and passing a vehicle going in the same direction on a road with two or three lanes of moving traffic and no oncoming traffic."
+   ],
+   "correct_idx": 3,
+   "answer": "When overtaking and passing a vehicle going in the same direction on a road with two or three lanes of moving traffic and no oncoming traffic.",
+   "quote": "DRIVING ON THE LEFT SIDE OF ROADWAY\nYou may drive on the left half of the roadway when:\nOvertaking and passing a vehicle going in the same direction on a road that has\ntwo or three lanes of moving traffic and there is no traffic coming from the\nopposite direction.",
+   "chip": "HI § 3.0 DRIVING ON THE LEFT SIDE OF ROADWAY",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "HI § 3.0",
+   "kind": "recall",
+   "prompt": "When following another vehicle on a highway in Hawaii, what must a driver do to ensure safe following distance?",
+   "options": [
+    "Leave enough space ahead to allow an overtaking vehicle to occupy the space safely.",
+    "Maintain a fixed distance regardless of speed or weather conditions.",
+    "Follow closely to ensure the vehicle ahead can see your vehicle easily.",
+    "Drive as close as possible to the vehicle in front to reduce travel time."
+   ],
+   "correct_idx": 0,
+   "answer": "Leave enough space ahead to allow an overtaking vehicle to occupy the space safely.",
+   "quote": "When towing another vehicle, leave enough space ahead of your vehicle to\nallow an overtaking vehicle to occupy the space safely.",
+   "chip": "HI § 3.0 DRIVING ON THE LEFT SIDE OF ROADWAY",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "HI § 2.0",
+   "kind": "recall",
+   "prompt": "Under Hawaii's driver licensing rules, which of the following would classify a vehicle as being used in commerce for transporting passengers or property?",
+   "options": [
+    "A vehicle with a gross combination weight rating of 25,000 pounds or more, including a towed unit with a gross vehicle weight rating of more than 10,000 pounds",
+    "A vehicle with a gross vehicle weight rating of 26,001 pounds or more, used exclusively for transporting non-hazardous materials",
+    "A vehicle with a gross combination weight rating of 26,001 pounds or more, including a towed unit with a gross vehicle weight rating of more than 10,000 pounds",
+    "A vehicle with a gross vehicle weight rating of 26,001 pounds or more, designed to transport fewer than sixteen occupants including the driver"
+   ],
+   "correct_idx": 2,
+   "answer": "A vehicle with a gross combination weight rating of 26,001 pounds or more, including a towed unit with a gross vehicle weight rating of more than 10,000 pounds",
+   "quote": "For purposes of driver licensing, means a motor vehicle or\ncombination of motor vehicles used in commerce to transport\npassengers or property:\n(1) If the vehicle has a gross combination weight rating of\n26,001 or more pounds inclusive of a towed unit(s) with a\ngross vehicle weight rating of more than 10,000 pounds;\n(2) If a single vehicle has a gross vehicle weight rating of\n26,001 or more pounds;\n(3) If the vehicle (any GVWR), is designed to transport sixteen\nor more occupants including the driver; or\n(4) If the vehicle, (any GVWR), is used in the transportation of\nhazardous materials requiring placarding.",
+   "chip": "HI § 2.0 DEFINITIONS",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "HI § 1.6",
+   "kind": "recall",
+   "prompt": "What can a person do if they receive a traffic citation in Hawaii for a traffic infraction?",
+   "options": [
+    "You must immediately surrender your driver's license to the court.",
+    "You must appear in court and may be sentenced to jail.",
+    "You are required to contact the governor's office for clarification.",
+    "You may pay the fine, write a statement, or appear in person."
+   ],
+   "correct_idx": 3,
+   "answer": "You may pay the fine, write a statement, or appear in person.",
+   "quote": "People receiving traffic infraction citations may pay, write\na statement, or appear in person. However, a person receiving traffic crime citations may\nface the possibility of jail and, therefore, court appearances are required.",
+   "chip": "HI § 1.6 Manual excerpt 7",
+   "section": "license"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "HI § 5.0",
+   "kind": "recall",
+   "prompt": "When driving, how should a driver's behavior reflect their attitude and use of power on the road?",
+   "options": [
+    "By ignoring the feelings of other drivers and focusing only on speed.",
+    "By asserting dominance and taking control of traffic flow.",
+    "By using the vehicle as a means to express personal frustration.",
+    "By showing consideration and courtesy to other road users."
+   ],
+   "correct_idx": 3,
+   "answer": "By showing consideration and courtesy to other road users.",
+   "quote": "You must\nalways act not merely from your personal point of view, but with consideration and\ncourtesy to other users of the streets and highways.\nRemember, each person possesses a certain amount of power when behind the\nwheel, because full control of the vehicle is in the hands of the driver.",
+   "chip": "HI § 5.0 EMOTIONAL ASPECTS OF DRIVING",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "HI § 1.1",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in Hawaii, which document is acceptable to prove your principal residence in Hawaii?",
+   "options": [
+    "A marriage certificate that includes your name and spouse's name but does not show your Hawaii address",
+    "A valid U.S. passport that includes your date of birth but does not verify your Hawaii residence",
+    "A current utility bill that includes your name and principal residence address in Hawaii",
+    "A Social Security Card that includes your Social Security Number but does not confirm your Hawaii address"
+   ],
+   "correct_idx": 2,
+   "answer": "A current utility bill that includes your name and principal residence address in Hawaii",
+   "quote": "passport; Social Security\nNumber: Social Security Card; Principal Residence in Hawaii (two documents are\nrequired; each must include your name and principal residence address in Hawaii): a current\nutility bill, telephone bill, bank statement or medical statement.",
+   "chip": "HI § 1.1 IDENTIFICATION AND LEGAL PRESENCE",
+   "section": "license"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "HI § 3.1",
+   "kind": "recall",
+   "prompt": "Under what condition is it illegal to park on the roadway side of another car that is stopped at the edge of the road?",
+   "options": [
+    "If you are within 12 inches (30 cm) of the curb",
+    "If you are parked near a school during school hours",
+    "If you are parked in a residential neighborhood",
+    "If you are parked on a two-lane road"
+   ],
+   "correct_idx": 0,
+   "answer": "If you are within 12 inches (30 cm) of the curb",
+   "quote": "More than 12 inches (30cm) from the curb.\nIn a passenger or freight loading zone.",
+   "chip": "HI § 3.1 PARKING",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "HI § 2.1",
+   "kind": "recall",
+   "prompt": "When should a driver signal before changing lanes or turning according to the rules?",
+   "options": [
+    "Only when other vehicles are in sight.",
+    "After checking the blind spots only.",
+    "At least 100 feet (30.5m) before the maneuver.",
+    "As soon as the driver decides to change lanes."
+   ],
+   "correct_idx": 2,
+   "answer": "At least 100 feet (30.5m) before the maneuver.",
+   "quote": "Signals must be given for at least 100 feet (30.5m) before you change lanes,\nturn or stop. This is about five car lengths.",
+   "chip": "HI § 2.1 REQUIRED SIGNALS",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "HI § 2.1",
+   "kind": "recall",
+   "prompt": "When driving in Hawaii, what must a driver do if they cannot keep up with the flow of traffic?",
+   "options": [
+    "Pull off the roadway and let other traffic pass or change to another route.",
+    "Signal other drivers to slow down and allow them to pass.",
+    "Drive at the posted minimum speed limit regardless of traffic conditions.",
+    "Increase speed to match the flow of traffic immediately."
+   ],
+   "correct_idx": 0,
+   "answer": "Pull off the roadway and let other traffic pass or change to another route.",
+   "quote": "If you cannot\nkeep up with traffic, pull off the roadway and let other traffic pass or change to\nanother route.\nYou must not engage in any race, speed contest or speed exhibition of any kind\non a public street or highway.",
+   "chip": "HI § 2.1 REQUIRED SIGNALS",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "HI § 8.1",
+   "kind": "recall",
+   "prompt": "What is required to pass a Periodic Motor Vehicle Inspection (PMVI) in Hawaii?",
+   "options": [
+    "A valid driver's license from another state",
+    "Proof of vehicle ownership from the Department of Transportation",
+    "A Hawaii state automobile insurance identification card",
+    "A completed vehicle registration form"
+   ],
+   "correct_idx": 2,
+   "answer": "A Hawaii state automobile insurance identification card",
+   "quote": "A Hawaii state automobile insurance identification card is required to pass the\ninspection. Upon approval, a sticker is affixed to the vehicle and an inspection\ncertificate is issued to you.",
+   "chip": "HI § 8.1 SAFETY INSPECTION OF VEHICLES",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "HI § 6.2",
+   "kind": "recall",
+   "prompt": "Which agency is responsible for vehicle registration in Hawaii County?",
+   "options": [
+    "Hawaii County Department of Finance, Vehicle Registration and Licensing Division",
+    "City and County of Honolulu Department of Customer Service",
+    "Kauai County Department of Finance",
+    "State of Hawaii Department of Transportation Motor Vehicle Safety Office"
+   ],
+   "correct_idx": 0,
+   "answer": "Hawaii County Department of Finance, Vehicle Registration and Licensing Division",
+   "quote": "Hawaii County\nDepartment of Finance\n\n\nVehicle Registration and Licensing Division\nhttp://www.hawaiicounty.gov/finance-vrl/",
+   "chip": "HI § 6.2 Knowledge Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "HI § 1.2",
+   "kind": "recall",
+   "prompt": "Which of the following must a person pass before being allowed to take the driver performance road test in Hawaii?",
+   "options": [
+    "A test on the history of Hawaii's highways",
+    "A test on the lyrics of the state song",
+    "A test on the proper way to fold a map",
+    "A test on the rules of the road"
+   ],
+   "correct_idx": 3,
+   "answer": "A test on the rules of the road",
+   "quote": "You must pass these tests before you are permitted to take the driver performance\nroad test",
+   "chip": "HI § 1.2 PRELIMINARY EXAMINATIONS",
+   "section": "license"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "HI § 2.1",
+   "kind": "recall",
+   "prompt": "When must a driver reduce their speed in a residential area according to the rules?",
+   "options": [
+    "Only when a school bus is stopped near the road",
+    "At all times when driving through a residential area",
+    "Only when there are children playing on the sidewalk",
+    "Only if there is a construction zone ahead"
+   ],
+   "correct_idx": 1,
+   "answer": "At all times when driving through a residential area",
+   "quote": "Reduced speed limits are required in\nthe following areas:\nOn streets near schools and playgrounds and at locations marked with a\n\"School Crossing\" sign when children are present.",
+   "chip": "HI § 2.1 REQUIRED SIGNALS",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "HI § 2.2",
+   "kind": "recall",
+   "prompt": "What should a pedestrian do when the pedestrian signal shows a flashing 'DON'T WALK' symbol?",
+   "options": [
+    "They may not start to cross, but those already crossing may continue to the nearest sidewalk or safety zone.",
+    "They should cross quickly, as the flashing signal indicates a short window to cross and vehicles will yield.",
+    "They may begin crossing immediately, as the signal is warning drivers to stop and giving pedestrians priority.",
+    "They must wait until the signal turns solid 'WALK' before entering the roadway, even if no vehicles are present."
+   ],
+   "correct_idx": 0,
+   "answer": "They may not start to cross, but those already crossing may continue to the nearest sidewalk or safety zone.",
+   "quote": "A flashing \"DON'T WALK\" or upraised palm signal means that pedestrians may not start to\ncross the roadway but those already crossing may continue to the nearest sidewalk, traffic island or safety zone.\nWALK or walking person symbol.",
+   "chip": "HI § 2.2 Lane Control Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "HI § 8.2",
+   "kind": "recall",
+   "prompt": "What should a driver do if their directional signals fail while driving?",
+   "options": [
+    "Continue driving and ignore the failed signals.",
+    "Replace the signal bulbs immediately at the next stop.",
+    "Use hand signals until the signals can be repaired.",
+    "Turn on the hazard lights and drive slowly."
+   ],
+   "correct_idx": 2,
+   "answer": "Use hand signals until the signals can be repaired.",
+   "quote": "If the directional signals fail, use hand signals\nuntil you can have them repaired.\nDoor Latches: Door latches and locks provide you with safety and security.",
+   "chip": "HI § 8.2 VEHICLE CONDITION AND MAINTENANCE",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "HI § 5.2",
+   "kind": "recall",
+   "prompt": "After being involved in a crash in Hawaii, what must a driver do if they strike an unattended vehicle?",
+   "options": [
+    "Notify the nearest police station by phone only, without leaving any physical notice, and do not attempt to locate the owner or leave a written notice at the scene.",
+    "Drive away immediately to avoid further delays on the road, without attempting to locate the owner or leave any notice behind.",
+    "Call a tow truck and wait for assistance before taking any action, but do not attempt to locate the owner or leave a notice at the scene.",
+    "Stop and locate the owner, or leave a written notice containing your name and address and circumstances of the crash."
+   ],
+   "correct_idx": 3,
+   "answer": "Stop and locate the owner, or leave a written notice containing your name and address and circumstances of the crash.",
+   "quote": "Upon striking an unattended vehicle, stop and locate the owner, or leave a written notice containing your name and address and circumstances of the crash. If\nyou damage other property along the highway, notify the owner.",
+   "chip": "HI § 5.2 CRASH PROCEDURES",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "HI § 1.3",
+   "kind": "recall",
+   "prompt": "Under Hawaii's driver's license renewal rules, what must a driver do if they fail to renew their license during the allowed renewal period?",
+   "options": [
+    "Submit a new application form but skip the vision test",
+    "Renew the license by mail without any additional steps",
+    "Follow the procedure for an original license application",
+    "Pass a vision test only if the license is more than two years expired"
+   ],
+   "correct_idx": 2,
+   "answer": "Follow the procedure for an original license application",
+   "quote": "You must follow the procedure for an original license\nif you fail to renew your driver's license during the renewal period. Before your\nlicense is renewed, you must pass a vision test.",
+   "chip": "HI § 1.3 Parking",
+   "section": "license"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "HI § 1.3",
+   "kind": "recall",
+   "prompt": "When taking the driver's permit exam in Hawaii, which skill must a driver demonstrate to show they can safely operate a vehicle on a slight incline?",
+   "options": [
+    "Show knowledge of traffic laws by explaining them in detail during a written test",
+    "Be able to put your vehicle in motion on a slight grade without rolling backwards",
+    "Demonstrate parallel parking in a residential area while maintaining proper distance from other vehicles",
+    "Start your vehicle and drive through a school zone with special attention to pedestrian safety"
+   ],
+   "correct_idx": 1,
+   "answer": "Be able to put your vehicle in motion on a slight grade without rolling backwards",
+   "quote": "You will be required to satisfactorily demonstrate your ability to:\nstart your vehicle and drive through a business district\ndemonstrate parallel parking\ndemonstrate while driving, proper signaling, turning, starting and\nstopping procedures\nbe able to put your vehicle in motion on a slight grade without rolling\nbackwards\ndemonstrate your knowledge of and obedience to traffic laws and\nordinances and safe driving practices\nCATEGORY 4 LICENSE\nYou will be required to pass the skills test (vehicle inspection test, basic control\nskills test and road test) described in the Hawaii Commercial Driver's License\nManual.",
+   "chip": "HI § 1.3 Parking",
+   "section": "license"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "HI § 8.3",
+   "kind": "recall",
+   "prompt": "When should a driver ensure that the steering wheel can turn smoothly and easily from the maximum right position to the maximum left position and back again?",
+   "options": [
+    "Whenever the driver feels the steering is stiff",
+    "After the air bags have deployed",
+    "Before each trip to ensure safe vehicle handling",
+    "Only when the vehicle is first purchased"
+   ],
+   "correct_idx": 2,
+   "answer": "Before each trip to ensure safe vehicle handling",
+   "quote": "Steering: Your steering wheel should be able to turn smoothly and easily from the\nmaximum right position to the maximum left position and back again. There should be\nno more than two inches of free play in the steering wheel, if you have power steering\n(check with the motor running); or 3 inches, if you do not have power steering.",
+   "chip": "HI § 8.3 Windshield & Visibility",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "HI § 6.3",
+   "kind": "recall",
+   "prompt": "When preparing for a Hawaii driver's license, what should a driver do if they need more detailed information about motorcycle operating techniques?",
+   "options": [
+    "Check the Hawaii Department of Transportation website for updates.",
+    "Refer to the separate Motorcycle Operator Manual, DOTH2053.",
+    "Contact the nearest Hawaii State Police station for guidance.",
+    "Ask a licensed mechanic for advice on motorcycle operation."
+   ],
+   "correct_idx": 1,
+   "answer": "Refer to the separate Motorcycle Operator Manual, DOTH2053.",
+   "quote": "A separate Motorcycle Operator Manual, DOTH2053, is available to provide\nmore comprehensive coverage of laws and operating techniques concerning\nmotorcycles.\nA separate Driver's Manual for Commercial Vehicle Driver Licensing,\nDOTH2044, is available to prepare drivers to pass the knowledge and skill tests\nto get a commercial driver's license.",
+   "chip": "HI § 6.3 Department of Finance",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "HI § 6.4",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in Hawaii, which of the following is a requirement to prove principal residence?",
+   "options": [
+    "Presenting a birth certificate to verify your legal name and date of birth.",
+    "Showing a document that proves your legal presence in the United States.",
+    "Submitting a single document that includes your date of birth and social security number.",
+    "Providing two documents that confirm where you currently live."
+   ],
+   "correct_idx": 3,
+   "answer": "Providing two documents that confirm where you currently live.",
+   "quote": "Two documents are required to\nprove principal residence. Details about acceptable documents to prove identity, date\nof birth, social security number, legal presence and principal residence are available\nat web site https://hidot.hawaii.gov/driverslicense/.",
+   "chip": "HI § 6.4 INTRODUCTION",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "HI § 5.3",
+   "kind": "recall",
+   "prompt": "Under Hawaii law, when can a driver be sued for bodily injury resulting from an accident?",
+   "options": [
+    "Only if the injured person has filed a claim with the insurance company and the claim has been approved by the insurer.",
+    "Only if the injury results in death, permanent loss of a body part or function, or serious disfigurement.",
+    "At any time, regardless of the severity of the injury, unless the injured party has not sought medical treatment.",
+    "Only if the injured person is a passenger in the other driver's vehicle and has sustained a broken bone."
+   ],
+   "correct_idx": 1,
+   "answer": "Only if the injury results in death, permanent loss of a body part or function, or serious disfigurement.",
+   "quote": "You can sue or be sued for recovery of property damage at any time but not for\nbodily injury unless:\nMedical bills exceed $5,000; or\nInjury is such that the use of a part or function of the body is lost or permanent\nand serious disfigurement results; or\nInjury results in death.\nWHAT IS THE PENALTY?",
+   "chip": "HI § 5.3 MOTOR VEHICLE INSURANCE LAW",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "HI § 5.3",
+   "kind": "recall",
+   "prompt": "What penalty can a driver face if they violate the motor vehicle insurance law in Hawaii?",
+   "options": [
+    "They may be fined up to $1,000 and required to attend a traffic school, but not face license suspension.",
+    "They may be fined up to $5,000, imprisoned for up to 30 days, or have their license suspended.",
+    "They may be fined up to $2,500 and lose their vehicle registration, but not be imprisoned or have their license suspended.",
+    "They may be fined up to $5,000 and required to retake the driver's exam, but not face imprisonment or license suspension."
+   ],
+   "correct_idx": 1,
+   "answer": "They may be fined up to $5,000, imprisoned for up to 30 days, or have their license suspended.",
+   "quote": "Any person who violates any applicable provision of the motor vehicle insurance\nlaw will be subject to citation for such violation and each violation shall be deemed a\nseparate offense and shall be subject to a fine not to exceed $5,000 or thirty (30) days\nimprisonment, or suspension of motor vehicle operator's license, or forfeiture of\nmotor vehicle certificate of registration, or any combination of such penalties.",
+   "chip": "HI § 5.3 MOTOR VEHICLE INSURANCE LAW",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "HI § 1.4",
+   "kind": "recall",
+   "prompt": "Under what condition would a Hawaii driver's license NOT be issued to an applicant?",
+   "options": [
+    "If the applicant has a valid driver's license from another state but has not provided proof of residency in Hawaii",
+    "If the National Driver Register shows the applicant had a license suspended or revoked in another state or D.C.",
+    "If the applicant is under the age of 16 and does not have a valid learner's permit from another state",
+    "If the applicant has never held a driver's license before and has not completed a driver education course"
+   ],
+   "correct_idx": 1,
+   "answer": "If the National Driver Register shows the applicant had a license suspended or revoked in another state or D.C.",
+   "quote": "If the records of the\nNDR show that you have had a license suspended or revoked in another state or D.C., a\nHawaii driver's license will not be issued.",
+   "chip": "HI § 1.4 DRIVER PERFORMANCE TEST",
+   "section": "license"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "HI § 2.4",
+   "kind": "recall",
+   "prompt": "When should a driver use a hand signal to indicate braking or slowing of the vehicle?",
+   "options": [
+    "When the electric stop lamps are not visible to following drivers.",
+    "When the vehicle is parked on the side of the road.",
+    "When the driver is signaling to pedestrians on the sidewalk.",
+    "When the vehicle is moving at speeds above 60 mph."
+   ],
+   "correct_idx": 0,
+   "answer": "When the electric stop lamps are not visible to following drivers.",
+   "quote": "A hand signal may be used by the\ndriver to indicate either braking or slowing of the vehicle.",
+   "chip": "HI § 2.4 Advantages-Electric Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "HI § 2.4",
+   "kind": "recall",
+   "prompt": "What is an advantage of using electric signals while driving in Hawaii?",
+   "options": [
+    "They are only visible during daylight hours and are not effective in poor weather conditions.",
+    "They allow the driver to use both hands to control the vehicle when signaling.",
+    "They are frequently misinterpreted by other drivers as signals for unrelated actions.",
+    "They require the driver to exit the vehicle and manually operate them in all conditions."
+   ],
+   "correct_idx": 1,
+   "answer": "They allow the driver to use both hands to control the vehicle when signaling.",
+   "quote": "Allow the driver to use both hands to control the vehicle when signaling.",
+   "chip": "HI § 2.4 Advantages-Electric Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "HI § 8.4",
+   "kind": "recall",
+   "prompt": "When first registering a vehicle in Hawaii, which requirement must be met before the vehicle can be officially registered?",
+   "options": [
+    "The vehicle must undergo inspection and weighing to record its identification number and weight.",
+    "The vehicle must be insured for a minimum of three consecutive years prior to the registration process.",
+    "The vehicle must be registered in the county where the owner was born, regardless of where it is currently operated.",
+    "The vehicle must be driven to the county where it was originally purchased and then registered there."
+   ],
+   "correct_idx": 0,
+   "answer": "The vehicle must undergo inspection and weighing to record its identification number and weight.",
+   "quote": "When\nyou first register a vehicle in Hawaii, it is subject to special requirements. Specifically,\nyour vehicle is subjected to inspection and weighing to properly record (a) its identification number, and (b) its weight.",
+   "chip": "HI § 8.4 VEHICLE REGISTRATION, OWNERSHIP DOCUMENTS",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "HI § 8.4",
+   "kind": "recall",
+   "prompt": "Who is responsible for keeping the Hawaii certificate of ownership of title in the vehicle?",
+   "options": [
+    "The purchaser who receives the registration",
+    "The county agency that issues the registration",
+    "The dealership that sold the vehicle",
+    "The insurance company that covers the vehicle"
+   ],
+   "correct_idx": 0,
+   "answer": "The purchaser who receives the registration",
+   "quote": "The registration is issued to the purchaser who must keep the certificate in the vehicle. Motor\nvehicle registrations are staggered and expire annually at the end of the 12th month.",
+   "chip": "HI § 8.4 VEHICLE REGISTRATION, OWNERSHIP DOCUMENTS",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "HI § 6.5",
+   "kind": "recall",
+   "prompt": "When a roadway is open to the public for vehicular travel, which area is officially set apart for the exclusive use of pedestrians and protected by markings?",
+   "options": [
+    "The entire width between the boundary lines of every way publicly maintained when any part thereof is open to the use of the public for purposes of vehicular travel.",
+    "A commercial driver's license issued by a state or other jurisdiction in accordance with the standards contained in 49 CFR Part 383.",
+    "The area or space officially set apart within a roadway for the exclusive use of vehicles and which is protected or is so marked as to be plainly visible.",
+    "The area or space officially set apart within a roadway for the exclusive use of pedestrians and which is protected or is so marked as to be plainly visible."
+   ],
+   "correct_idx": 3,
+   "answer": "The area or space officially set apart within a roadway for the exclusive use of pedestrians and which is protected or is so marked as to be plainly visible.",
+   "quote": "The area or space officially set apart within a roadway for the\nexclusive use of pedestrians and which is protected or is so\nmarked as to be plainly visible.\nNOTE: Additional definitions may be found in 291C and 286.2, of the\nHawaii Revised Statutes.",
+   "chip": "HI § 6.5 Hawaii Revised Statutes",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "HI § 5.4",
+   "kind": "recall",
+   "prompt": "What can sober a person up after alcohol has entered their blood?",
+   "options": [
+    "Drinking black coffee can help sober a person up quickly.",
+    "Taking a cold shower can eliminate alcohol from the body instantly.",
+    "Eating a large meal can reduce the effects of alcohol immediately.",
+    "Nothing can sober a person up; the body must process the alcohol over time."
+   ],
+   "correct_idx": 3,
+   "answer": "Nothing can sober a person up; the body must process the alcohol over time.",
+   "quote": "Once the alcohol enters your blood there is nothing you can do to lessen the\neffect. Black coffee, food or a cold shower might wake you up, but they will\nnot sober you up.",
+   "chip": "HI § 5.4 ALCOHOL",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "HI § 5.4",
+   "kind": "recall",
+   "prompt": "What is a key effect of alcohol on a driver's ability to operate a vehicle safely?",
+   "options": [
+    "Alcohol increases alertness and improves reaction time.",
+    "Alcohol slows normal reflexes and impairs judgment.",
+    "Alcohol enhances vision and reduces the risk of accidents.",
+    "Alcohol acts as a stimulant that boosts confidence behind the wheel."
+   ],
+   "correct_idx": 1,
+   "answer": "Alcohol slows normal reflexes and impairs judgment.",
+   "quote": "ALCOHOL:\nThere are several things you should remember about alcohol:\nAlcohol is a depressant, not a stimulant. It slows normal reflexes, interferes with\njudgment, reduces alertness and impairs vision. If you feel stimulated after\ndrinking, it is simply because your inhibitions are lowered, causing loss of\ncaution and self-control.",
+   "chip": "HI § 5.4 ALCOHOL",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "HI § 1.5",
+   "kind": "recall",
+   "prompt": "What type of legal process is associated with traffic infractions in Hawaii, and what are the potential consequences?",
+   "options": [
+    "Traffic infractions are handled through criminal proceedings and may result in jail time, while traffic crimes are handled through civil proceedings and may result in fines.",
+    "Traffic infractions may lead to jail time and require court appearances, while traffic crimes are handled through civil proceedings and may result in fines.",
+    "Both traffic infractions and traffic crimes are handled through criminal proceedings and may result in jail time.",
+    "Traffic infractions are handled through civil proceedings and may result in fines, while traffic crimes may lead to jail time and require court appearances."
+   ],
+   "correct_idx": 3,
+   "answer": "Traffic infractions are handled through civil proceedings and may result in fines, while traffic crimes may lead to jail time and require court appearances.",
+   "quote": "Two types of traffic citations are: the less serious \"traffic infraction\" and the serious \"traffic crime.\" The less serious traffic offenses will be\nsubject to civil rather than criminal proceedings with such sanctions as fines and driver's\ncrime citations may face the possibility of jail and, therefore, court appearances are\nrequired.\nIf you have a question about your traffic citation, whether it is for a traffic crime or\ntraffic infraction, call the number listed on the citation or the District Court on the island:\nKauai 246-3330, Maui 244-2800, Hawaii 961-7470, Oahu 538-5873.",
+   "chip": "HI § 1.5 TRAFFIC CITATIONS",
+   "section": "license"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "HI § 3.5",
+   "kind": "recall",
+   "prompt": "Under Hawaii's towing regulations, when is parking in a tow-away zone allowed?",
+   "options": [
+    "If the driver is unable to move the vehicle due to a mechanical failure.",
+    "At any time, as long as the vehicle is not moving.",
+    "When the vehicle is parked for less than five minutes.",
+    "Only when blocked by other traffic, even momentarily."
+   ],
+   "correct_idx": 3,
+   "answer": "Only when blocked by other traffic, even momentarily.",
+   "quote": "TOW-AWAY ZONES\nYou must not park or stop your vehicle, even momentarily except when blocked\nby other traffic, at any place during the hours stated on official signs which indicate\nthat a tow-away regulation is in effect.",
+   "chip": "HI § 3.5 PARKING",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "HI § 2.5",
+   "kind": "recall",
+   "prompt": "When should a driver begin signaling before making a turn or lane change?",
+   "options": [
+    "After slowing down the vehicle",
+    "Only when the turn is imminent",
+    "Before slowing down the vehicle",
+    "Once the turn is completed"
+   ],
+   "correct_idx": 2,
+   "answer": "Before slowing down the vehicle",
+   "quote": "If you must slow your vehicle before you can make the intended turn or lane\nchange, it is important that you begin signaling before slowing your vehicle. This will\nalert other drivers to the possibility that you might reduce the speed of your vehicle.",
+   "chip": "HI § 2.5 USE OF TURN SIGNALS",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "HI § 2.5",
+   "kind": "recall",
+   "prompt": "When changing lanes, what should a driver do to ensure others understand their intention?",
+   "options": [
+    "Signal and then immediately change lanes without waiting.",
+    "Signal only if there are no vehicles in the adjacent lane.",
+    "Signal early to give others time to see and understand your intent.",
+    "Signal only after you have started moving into the new lane."
+   ],
+   "correct_idx": 2,
+   "answer": "Signal early to give others time to see and understand your intent.",
+   "quote": "LANE CHANGE SO OTHERS HAVE TIME TO SEE AND UNDERSTAND\nWHAT YOU INTEND TO DO.\nTHE SIGNAL ONLY INDICATES YOUR INTENT; IT DOES NOT GIVE\nYOU THE RIGHT TO MAKE THE MOVEMENT.",
+   "chip": "HI § 2.5 USE OF TURN SIGNALS",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "HI § 8.5",
+   "kind": "recall",
+   "prompt": "What must a registered owner of a motor vehicle in Hawaii do if their address changes from the one listed on the certificate of registration?",
+   "options": [
+    "Notify the appropriate county agency within 30 days after the change.",
+    "Pay a late fee to the Department of Transportation within 60 days.",
+    "Submit a new application for the certificate of registration immediately.",
+    "Update the vehicle's title with the county clerk within 15 days."
+   ],
+   "correct_idx": 0,
+   "answer": "Notify the appropriate county agency within 30 days after the change.",
+   "quote": "CERTIFICATE OF REGISTRATION\nWhenever the address of the registered owner of a motor vehicle is changed from\nthat stated on the application of the certificate of registration, the registered owner\nmust, within thirty (30) days after the change, notify the appropriate county agency,",
+   "chip": "HI § 8.5 CERTIFICATE OF REGISTRATION",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "HI § 8.5",
+   "kind": "recall",
+   "prompt": "When registering a vehicle in Hawaii that was previously registered in another state, which document must be submitted along with the application?",
+   "options": [
+    "A Hawaii State vehicle safety inspection report from three years ago",
+    "A notarized bill of sale from the previous owner",
+    "A copy of the vehicle's original manufacturer's warranty",
+    "The vehicle's out-of-state certificate of title and registration"
+   ],
+   "correct_idx": 3,
+   "answer": "The vehicle's out-of-state certificate of title and registration",
+   "quote": "If your vehicle was last registered and titled in another State and currently subject to Hawaii State registration, you must submit to the appropriate county agency\nwhere you are stationed an application together with your vehicle's out-of-state certificate of title and registration, your vehicle's current Hawaii State certificate of\nmotor vehicle safety inspection, a vehicle shipping receipt and a verification of vehicle identification serial number.",
+   "chip": "HI § 8.5 CERTIFICATE OF REGISTRATION",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "HI § 8.5",
+   "kind": "recall",
+   "prompt": "When purchasing a new vehicle in Hawaii, what must a buyer obtain from the licensed new car dealer?",
+   "options": [
+    "A certificate of registration issued by the Department of Transportation and signed by the county tax office",
+    "A temporary license plate issued by the county tax office and valid for 30 days",
+    "A vehicle inspection report from an authorized mechanic that includes emissions testing",
+    "An application form countersigned by the dealer certifying the sale of the motor vehicle"
+   ],
+   "correct_idx": 3,
+   "answer": "An application form countersigned by the dealer certifying the sale of the motor vehicle",
+   "quote": "NEW VEHICLES PURCHASED IN HAWAII\nWhen you purchase a new vehicle in the State of Hawaii, you must obtain an application form countersigned by the licensed new car dealer certifying the sale of the\nmotor vehicle.",
+   "chip": "HI § 8.5 CERTIFICATE OF REGISTRATION",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "HI § 6.6",
+   "kind": "recall",
+   "prompt": "What is a requirement for someone operating a motor vehicle with an instruction permit in Hawaii?",
+   "options": [
+    "The licensed driver must sit in the passenger seat in all vehicles except motorcycles.",
+    "The licensed driver must sit in the right front seat in all vehicles except motorcycles.",
+    "The licensed driver must sit in the left front seat in all vehicles except motorcycles.",
+    "The licensed driver must sit in the back seat in all vehicles except motorcycles."
+   ],
+   "correct_idx": 1,
+   "answer": "The licensed driver must sit in the right front seat in all vehicles except motorcycles.",
+   "quote": "In all vehicles except motorcycles, the licensed driver must sit in the right\nfront seat. You must be at least 15 years to be eligible for an instruction permit.",
+   "chip": "HI § 6.6 TYPES OF LICENSES",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "HI § 6.6",
+   "kind": "recall",
+   "prompt": "What must a driver do to legally operate a motorcycle on Hawaii highways?",
+   "options": [
+    "Pass a special knowledge test and an off-street skills test.",
+    "Attend a motorcycle safety seminar and obtain a certificate.",
+    "Complete a driver education course and pass a vision test.",
+    "Submit a medical certificate and pay a special fee."
+   ],
+   "correct_idx": 0,
+   "answer": "Pass a special knowledge test and an off-street skills test.",
+   "quote": "You must pass a special knowledge test and an off-street skills test. Refer to the\nMotorcycle Operator Manual available at any driver licensing office.",
+   "chip": "HI § 6.6 TYPES OF LICENSES",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "HI § 5.5",
+   "kind": "recall",
+   "prompt": "Under Hawaii law, where is it illegal to store an opened container of an alcoholic beverage?",
+   "options": [
+    "In a passenger's backpack while traveling on a highway and the container is partially consumed",
+    "In a cooler inside a vehicle on a private driveway if the vehicle is located near a public road",
+    "In the area of a motor vehicle normally occupied by the driver or passengers on any public road",
+    "In a locked trunk of a vehicle on private property while the vehicle is parked on a public highway"
+   ],
+   "correct_idx": 2,
+   "answer": "In the area of a motor vehicle normally occupied by the driver or passengers on any public road",
+   "quote": "Storing an opened alcoholic beverage container in the area of a motor vehicle normally occupied by the driver or passengers is prohibited on any public road.",
+   "chip": "HI § 5.5 ALCOHOL AND OTHER DRUGS",
+   "section": "laws"
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "id": "sie",
+ "name": "SIE Exam Prep",
+ "evalSize": 20,
+ "passPct": 70,
+ "milesGoal": 500,
+ "ui": "tabs",
+ "accent": "1D4ED8",
+ "mock": {
+  "size": 75,
+  "minutes": 105,
+  "weights": {
+   "markets": 12,
+   "products": 33,
+   "trading": 23,
+   "framework": 7
+  }
+ },
+ "sections": [
+  {
+   "id": "markets",
+   "label": "Capital Markets",
+   "core": true,
+   "exam": 12,
+   "color": "0F766E"
+  },
+  {
+   "id": "products",
+   "label": "Securities Products & Risks",
+   "core": true,
+   "exam": 33,
+   "color": "B45309"
+  },
+  {
+   "id": "trading",
+   "label": "Trading, Accounts & Prohibited Practices",
+   "core": true,
+   "exam": 23,
+   "color": "7C3AED"
+  },
+  {
+   "id": "framework",
+   "label": "Regulatory Framework",
+   "core": true,
+   "exam": 7,
+   "color": "1D4ED8"
+  }
+ ],
+ "books": [
+  {
+   "id": "sie",
+   "label": "SIE Reference Compendium",
+   "default": true,
+   "prefix": "SIE §"
+  }
+ ],
+ "focus": {
+  "buckets": [
+   {
+    "id": "sie_markets",
+    "label": "SIE · Capital Markets",
+    "sections": [
+     "markets"
+    ],
+    "units": [
+     "SIE § 101 Securities Markets and Regulation Overview",
+     "SIE § 102 Primary and Secondary Markets",
+     "SIE § 103 Securities Offerings and Registration",
+     "SIE § 104 Exchanges and Over-the-Counter Trading",
+     "SIE § 105 The Securities and Exchange Commission",
+     "SIE § 106 Market Participants",
+     "SIE § 125 Underwriting Arrangements and the Syndicate",
+     "SIE § 128 Economic Indicators and the Federal Reserve"
+    ]
+   },
+   {
+    "id": "sie_products",
+    "label": "SIE · Securities Products & Risks",
+    "sections": [
+     "products"
+    ],
+    "units": [
+     "SIE § 107 Common Stock",
+     "SIE § 108 Preferred Stock",
+     "SIE § 109 Debt Securities and Bond Features",
+     "SIE § 110 U.S. Government and Agency Securities",
+     "SIE § 111 Bond Pricing, Yields, and Interest-Rate Risk",
+     "SIE § 112 Packaged Products: Mutual Funds and ETFs",
+     "SIE § 113 Packaged Products: UITs, REITs, and Annuities",
+     "SIE § 114 Options Contracts",
+     "SIE § 115 Investment Risks",
+     "SIE § 126 Direct Participation Programs and Limited Partnerships",
+     "SIE § 127 International Securities, ADRs, and Currency",
+     "SIE § 130 Taxation of Investment Returns"
+    ]
+   },
+   {
+    "id": "sie_trading",
+    "label": "SIE · Trading, Accounts & Prohibited Practices",
+    "sections": [
+     "trading"
+    ],
+    "units": [
+     "SIE § 116 Order Types and Trade Execution",
+     "SIE § 117 Customer Accounts and Registration",
+     "SIE § 118 Settlement, Corporate Actions, and Record Dates",
+     "SIE § 119 Prohibited Practices",
+     "SIE § 120 Communications and Suitability",
+     "SIE § 121 Account Documentation and Privacy",
+     "SIE § 129 Margin Mechanics and Short Sales",
+     "SIE § 131 Confirmations, Statements, and Account Transfers"
+    ]
+   },
+   {
+    "id": "sie_framework",
+    "label": "SIE · Regulatory Framework",
+    "sections": [
+     "framework"
+    ],
+    "units": [
+     "SIE § 122 Self-Regulatory Organizations",
+     "SIE § 123 Registration and Qualification",
+     "SIE § 124 Continuing Education and Compliance",
+     "SIE § 132 Dispute Resolution: Arbitration and Mediation"
+    ]
+   }
+  ]
+ },
+ "strings": {
+  "exam_name": "the FINRA Securities Industry Essentials (SIE) exam",
+  "unit": "pts",
+  "unit_long": "points",
+  "mascot": "📈",
+  "setup_title": "Aksel",
+  "setup_tagline": "Every answer shows the source it comes from.",
+  "setup_sub": "Offline, private, and account-free prep for the FINRA SIE exam — every answer carries a reference receipt and a worked explanation.",
+  "settings_sub": "SIE settings — goal, build info, reset",
+  "goal_unit": "questions",
+  "setup_coverage": "All 4 SIE outline domains: capital markets; securities products and risks; trading, accounts and prohibited practices; and the regulatory framework. Every answer carries a reference receipt and worked explanation.",
+  "scope_prompt": "What are you testing for? — tap off what you don't need",
+  "scope_label": "Domains",
+  "doc_desc": "32-unit SIE Reference Compendium (SIE § 101-132)",
+  "share_pitch": "Offline SIE exam prep. Securities questions with receipts and worked explanations. No account, no ads, works fully offline.",
+  "pass_sub": "that's the real bar. One step closer to the industry.",
+  "goal_line": "$goal cards today — keep the streak alive",
+  "manual_prompt": "The reference compendium itself — the source behind every answer",
+  "manual_hint": "or search the reference compendium",
+  "explain_title": "Worked explanation:",
+  "wrong_says": "The answer:",
+  "flashcards": "Flashcards",
+  "ask": "Ask",
+  "disclaimer": "This app is an independent educational study aid and does NOT represent a government entity, the SEC, or FINRA. Educational exam-prep content only — not investment, legal, or financial advice.",
+  "sources": "https://www.sec.gov/about/sec-regulatory-authority\nhttps://www.ecfr.gov/current/title-17\nhttps://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam-sie\nhttps://www.investor.gov/",
+  "footer_disclaimer": "Independent SIE study aid · Not affiliated with FINRA or the SEC",
+  "terms": "This app is an independent educational study aid and does NOT represent a government entity, the SEC, or FINRA. Educational exam-prep content only — not investment, legal, or financial advice.\n\nPublic Reference Sources:\nhttps://www.sec.gov/about/sec-regulatory-authority\nhttps://www.ecfr.gov/current/title-17\nhttps://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam-sie\nhttps://www.investor.gov/"
+ }
+}

@@ -1,0 +1,1971 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "nh_driver_handbook",
+ "sections": {
+  "laws": 14,
+  "license": 7,
+  "rules": 42,
+  "signs": 8,
+  "vehicle": 5,
+  "conditions": 38,
+  "driver": 1
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "NH § 5.0",
+   "kind": "recall",
+   "prompt": "Under New Hampshire law, what blood alcohol concentration (BAC) level is considered legally intoxicated for a driver who is 21 years old or older?",
+   "options": [
+    "A blood alcohol concentration of .10% or higher",
+    "A blood alcohol concentration of .08% or higher",
+    "A blood alcohol concentration of .05% or higher",
+    "A blood alcohol concentration of .02% or higher"
+   ],
+   "correct_idx": 1,
+   "answer": "A blood alcohol concentration of .08% or higher",
+   "quote": "It is considered legally intoxicated if a\ndriver's blood alcohol concentration is .08% or\nhigher, .02% or higher if the driver is under 21\nyears old.\nRefusal of Alcohol Testing (\"Implied Consent\"): Any person who operates a motor vehicle\nin New Hampshire is considered to have given\nconsent to having their blood, breath, urine, or\nany combination tested if arrested for an alcohol\nor drug offense.",
+   "chip": "NH § 5.0 Driving Under the Influence of Alcohol or",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "NH § 5.0",
+   "kind": "recall",
+   "prompt": "Under New Hampshire law, what must happen if the Director of Motor Vehicles determines a person has the required number of valid convictions for driving under the influence?",
+   "options": [
+    "The person must complete a 30-day alcohol education program.",
+    "The person must pay a fine of $500.",
+    "The person must appear for a Hearing.",
+    "The person must surrender their license immediately."
+   ],
+   "correct_idx": 2,
+   "answer": "The person must appear for a Hearing.",
+   "quote": "If the Director of Motor Vehicles finds that a person's record contains the number of valid convictions required by law, that person shall appear for\na Hearing. If after the hearing they are deemed to\nbe a Habitual Offender, the Director shall revoke\nthe person's driving privileges for 1 to 4 years.",
+   "chip": "NH § 5.0 Driving Under the Influence of Alcohol or",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "NH § 5.0",
+   "kind": "recall",
+   "prompt": "Under New Hampshire law, which of the following violations would result in the accumulation of demerit points on a driver's record?",
+   "options": [
+    "Failing to signal when changing lanes",
+    "Parking in a fire lane",
+    "Driving while intoxicated",
+    "Using a mobile phone while driving"
+   ],
+   "correct_idx": 2,
+   "answer": "Driving while intoxicated",
+   "quote": "Points are accrued\nfor violations such as speeding, failure to obey\ntraffic lights, driving while intoxicated, improper\npassing and failure to obey a stop sign. The\nconsequences from the accrual of Demerit points\nmay also vary depending on the driver's age.",
+   "chip": "NH § 5.0 Driving Under the Influence of Alcohol or",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "NH § 1.0",
+   "kind": "recall",
+   "prompt": "Under what condition can a 15-year-old without a driver's license legally drive in New Hampshire while learning to drive?",
+   "options": [
+    "If the driver has completed a driver education course and is alone on a closed road.",
+    "If the driver is practicing with a licensed adult who is 18 years old or older.",
+    "If the driver has a valid out-of-state permit and is under the supervision of a parent.",
+    "If accompanied by a licensed, responsible adult who is at least 25 years old."
+   ],
+   "correct_idx": 3,
+   "answer": "If accompanied by a licensed, responsible adult who is at least 25 years old.",
+   "quote": "New Hampshire does not issue permits to learn\nto drive; however, New Hampshire law allows a\nperson at least 15 years of age, who does not\npossess a driver's license, to drive a motor\nvehicle while being taught to drive, when\naccompanied by a parent; legal guardian; or a\nresponsible adult who is 25 years of age or older,\nand who is a licensed driver.",
+   "chip": "NH § 1.0 NEW RESIDENTS TO NH",
+   "section": "license"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "NH § 1.0",
+   "kind": "recall",
+   "prompt": "If you move to New Hampshire and have a valid driver's license from another state, how long do you have to obtain a New Hampshire driver's license?",
+   "options": [
+    "You have up to 60 days to obtain a New Hampshire driver's license.",
+    "You are not required to obtain a New Hampshire driver's license.",
+    "You must obtain a New Hampshire license immediately upon arrival.",
+    "You have 30 days to obtain a New Hampshire driver's license."
+   ],
+   "correct_idx": 0,
+   "answer": "You have up to 60 days to obtain a New Hampshire driver's license.",
+   "quote": "NEW RESIDENTS TO NH\nNew residents to New Hampshire have up to 60\ndays to obtain a driver's license after moving into\nthe State.\nOne License Concept: State of New Hampshire\nlaw, RSA 263:4 requires that new residents to NH\nsurrender all valid driver licenses issued by any\nother jurisdiction when applying for a New\nHampshire driver's license.",
+   "chip": "NH § 1.0 NEW RESIDENTS TO NH",
+   "section": "license"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "NH § 3.0",
+   "kind": "recall",
+   "prompt": "You are driving straight through an intersection and see a vehicle approaching from the right. According to New Hampshire law, what should you do?",
+   "options": [
+    "You should speed up to enter the intersection first.",
+    "You can ignore the vehicle since it is on the right.",
+    "You must yield the right of way to the vehicle on the right.",
+    "You must wait until the vehicle on the right stops first."
+   ],
+   "correct_idx": 2,
+   "answer": "You must yield the right of way to the vehicle on the right.",
+   "quote": "YIELDING RIGHT-OF-WAY\nApproaching an Intersection: NH law, RSA\n265:28 states that the driver of a vehicle\napproaching or entering an intersection on the left\nshall yield the right of way\nto the vehicle on the right,\nunless otherwise\ndesignated by an official\ntraffic control device or\notherwise directed by a\npolice officer.",
+   "chip": "NH § 3.0 YIELDING RIGHT-OF-WAY",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "NH § 3.0",
+   "kind": "recall",
+   "prompt": "You are driving and see an emergency vehicle approaching with its siren and flashing lights. What should you do?",
+   "options": [
+    "Speed up to get through the intersection before the emergency vehicle arrives.",
+    "Immediately move to the right side of the road and stop until the emergency vehicle has passed.",
+    "Continue driving normally and do not change lanes.",
+    "Signal and turn back into the roadway immediately after the emergency vehicle passes."
+   ],
+   "correct_idx": 1,
+   "answer": "Immediately move to the right side of the road and stop until the emergency vehicle has passed.",
+   "quote": "Drivers should drive\nimmediately to the right side of the road and\nstop the vehicle until the emergency has\npassed. Drivers should avoid blocking an\nintersection when stopping.",
+   "chip": "NH § 3.0 YIELDING RIGHT-OF-WAY",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "NH § 2.0",
+   "kind": "recall",
+   "prompt": "When approaching a railroad crossing with no train in sight, what should a driver do if there is a stop line marked on the road?",
+   "options": [
+    "Stop behind the stop line, but no less than 5 feet nor more than 30 feet from the nearest rail.",
+    "Stop behind the stop line, but no less than 10 feet nor more than 40 feet from the nearest rail.",
+    "Stop behind the stop line, but no less than 15 feet nor more than 50 feet from the nearest rail.",
+    "Stop behind the stop line, but no less than 20 feet nor more than 60 feet from the nearest rail."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop behind the stop line, but no less than 15 feet nor more than 50 feet from the nearest rail.",
+   "quote": "When a train or railroad vehicle is approaching\nthe intersection, a driver must stop behind the\nstop line or not less than 15 feet, nor more than\n50 feet from the nearest rail of the track.",
+   "chip": "NH § 2.0 Railroad Crossings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "NH § 2.0",
+   "kind": "recall",
+   "prompt": "What should drivers do when they see this sign near a railroad crossing?",
+   "options": [
+    "To indicate the presence of a nearby gas station or restaurant near a railroad crossing.",
+    "To signal the start of a school zone with reduced speed limits near a railroad crossing.",
+    "To warn drivers of a sharp curve ahead on the road near a railroad crossing.",
+    "To caution drivers to slow down or stop and look and listen for a train before proceeding."
+   ],
+   "correct_idx": 3,
+   "answer": "To caution drivers to slow down or stop and look and listen for a train before proceeding.",
+   "quote": "A round warning sign\nwith an \"X\" symbol (crossbuck) and\nblack \"RR\" letters is placed along\nthe road prior to a highway-railroad\ngrade crossing. The sign cautions\nthe driver to slow down or stop, to\nlook and listen for a train or railroad vehicle before\nproceeding.",
+   "chip": "NH § 2.0 Railroad Crossings",
+   "section": "signs",
+   "image": "sign_railroad_advance.png"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "NH § 8.0",
+   "kind": "recall",
+   "prompt": "What should a driver do to help prevent a child from being left in a hot vehicle?",
+   "options": [
+    "Always leave a child in the vehicle while running errands, ensuring they are never unattended for any length of time.",
+    "Make it a habit to check your entire vehicle, especially the back seat, before locking the doors and walking away.",
+    "Store car keys and fobs in a child's toy box for easy access, making it simple for children to reach them whenever needed.",
+    "Place a personal item in the front seat as a reminder to check before leaving, but only if it is not in the back seat where it might be overlooked."
+   ],
+   "correct_idx": 1,
+   "answer": "Make it a habit to check your entire vehicle, especially the back seat, before locking the doors and walking away.",
+   "quote": "Make it a habit to check your entire vehicle --\nespecially the back seat -- before locking the\ndoors and walking away.",
+   "chip": "NH § 8.0 EMOTIONS",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "NH § 8.0",
+   "kind": "recall",
+   "prompt": "What should a driver do if they are feeling overly anxious before driving?",
+   "options": [
+    "Drive immediately to relieve the anxiety.",
+    "Take a short walk or nap before getting behind the wheel.",
+    "Increase the volume of the radio to distract themselves.",
+    "Text a friend while waiting in the car."
+   ],
+   "correct_idx": 1,
+   "answer": "Take a short walk or nap before getting behind the wheel.",
+   "quote": "A driver should take time to calm down before\ngetting behind the wheel. Taking a short walk or\nnap prior to getting behind the wheel may help.",
+   "chip": "NH § 8.0 EMOTIONS",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "NH § 5.1",
+   "kind": "recall",
+   "prompt": "What is the minimum blood alcohol concentration (BAC) that can affect a driver's ability to drive in New Hampshire?",
+   "options": [
+    "A Blood Alcohol Concentration (BAC) level as low as .02% can affect a driver's ability to drive.",
+    "A Blood Alcohol Concentration (BAC) level as low as .10% can affect a driver's ability to drive.",
+    "A Blood Alcohol Concentration (BAC) level as low as .08% can affect a driver's ability to drive.",
+    "A Blood Alcohol Concentration (BAC) level as low as .05% can affect a driver's ability to drive."
+   ],
+   "correct_idx": 0,
+   "answer": "A Blood Alcohol Concentration (BAC) level as low as .02% can affect a driver's ability to drive.",
+   "quote": "A Blood Alcohol\nConcentration (BAC) level as low as .02% can\naffect a driver's ability to drive.\nOperators under 21 years of age:\nIt is illegal for an operator under 21 years of age\nto have physical control of a vehicle while under\nthe influence of intoxicating liquor or controlled\ndrugs, prescription drugs, over-the-counter drugs\nor any other chemical substances, natural or\nsynthetic, which impair a person's ability to drive\nor while having an alcohol concentration 0.02 or\nmore.",
+   "chip": "NH § 5.1 Concentration (BAC) level as low as 02 can",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "NH § 5.1",
+   "kind": "recall",
+   "prompt": "What is the best way to reduce the effects of alcohol in the body after drinking?",
+   "options": [
+    "Fresh air and rest can completely counteract the effects of alcohol.",
+    "Taking a cold shower or exercising can eliminate alcohol from the body.",
+    "Time is the only way to reduce the effects of alcohol in the body.",
+    "Drinking coffee or eating food can reduce the effects of alcohol."
+   ],
+   "correct_idx": 2,
+   "answer": "Time is the only way to reduce the effects of alcohol in the body.",
+   "quote": "After drinking there is nothing\nthat will reduce the effects of alcohol except\nTIME. Coffee, food, fresh air, exercise, or cold\nshowers might make a person more alert, but will\nnot counter the effects of alcohol.",
+   "chip": "NH § 5.1 Concentration (BAC) level as low as 02 can",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "NH § 1.1",
+   "kind": "recall",
+   "prompt": "When can a New Hampshire driver renew their license online if they plan to be temporarily out of state at the time of renewal?",
+   "options": [
+    "Only if the driver is returning to New Hampshire within one month",
+    "Only after the license has expired for more than 30 days",
+    "Up to six months before the license is due to expire",
+    "Exactly three months before the license is due to expire"
+   ],
+   "correct_idx": 2,
+   "answer": "Up to six months before the license is due to expire",
+   "quote": "Applicants may apply for a license\nrenewal up to six months in advance if they plan\nto be temporarily out of state at the time of their\nrenewal; however, if an applicant does not renew\nbefore leaving the state and will not be returning\nbefore the expiration of the driver's license, the",
+   "chip": "NH § 1.1 Manual excerpt 2",
+   "section": "license"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "NH § 3.1",
+   "kind": "recall",
+   "prompt": "What is the minimum speed you must drive on an interstate highway in New Hampshire if road and weather conditions are safe?",
+   "options": [
+    "35 miles per hour",
+    "45 miles per hour",
+    "60 miles per hour",
+    "50 miles per hour"
+   ],
+   "correct_idx": 1,
+   "answer": "45 miles per hour",
+   "quote": "The minimum speed you may drive on an\ninterstate highway is 45 mph, unless road and\nweather conditions are so bad that this speed is\nunsafe.",
+   "chip": "NH § 3.1 SPEED MANAGEMENT",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "NH § 3.1",
+   "kind": "recall",
+   "prompt": "When driving in New Hampshire, under what condition must a driver adjust their speed to ensure safe control of the vehicle?",
+   "options": [
+    "When following a vehicle that has its headlights on while traveling at a normal speed",
+    "When driving in a business district during daylight hours",
+    "When there is no traffic on the road and visibility is clear",
+    "When road conditions are poor, such as during rain or fog"
+   ],
+   "correct_idx": 3,
+   "answer": "When road conditions are poor, such as during rain or fog",
+   "quote": "Safe speed is determined by:\n\nRoad conditions\nVisibility (night driving, rain, fog, snow, etc.)\nHeavy traffic",
+   "chip": "NH § 3.1 SPEED MANAGEMENT",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "NH § 3.1",
+   "kind": "recall",
+   "prompt": "When should a driver signal before changing lanes on a highway?",
+   "options": [
+    "Only when other vehicles are visible",
+    "As soon as the driver decides to change lanes",
+    "At least 500 feet before changing lanes",
+    "At least 100 feet before changing lanes"
+   ],
+   "correct_idx": 2,
+   "answer": "At least 500 feet before changing lanes",
+   "quote": "Drivers should\nsignal at least 100 feet before a turn, and on the\nhighway, drivers should signal at least 500 feet\nbefore changing lanes or exiting the roadway.",
+   "chip": "NH § 3.1 SPEED MANAGEMENT",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "NH § 2.1",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Shared Center Lane Left Turn Only.' What does this sign mean?",
+   "options": [
+    "This lane is for through traffic only and can be used for left turns, but not for right turns.",
+    "This lane is for emergency vehicles only and can be used by regular drivers for through traffic.",
+    "This lane is reserved for left-turning vehicles and cannot be used for passing or through traffic.",
+    "This lane is for right turns only and can be used for passing, but not for left turns."
+   ],
+   "correct_idx": 2,
+   "answer": "This lane is reserved for left-turning vehicles and cannot be used for passing or through traffic.",
+   "quote": "Shared Center Lane Left Turn Only - This sign\ntells a driver where a lane is reserved for the use\nof left turning vehicles from either direction and is\nnot to be used for through traffic or passing other\nvehicles.",
+   "chip": "NH § 2.1 EXAMPLES OF REGULATORY SIGNS",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "NH § 2.1",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Flagger Ahead' while driving in a work zone. What should you do next?",
+   "options": [
+    "Speed up to pass the work zone quickly.",
+    "Ignore the sign since it is not a stop sign.",
+    "Slow down and be prepared to stop or follow the flagger's instructions.",
+    "Continue at the posted speed limit without changing your speed."
+   ],
+   "correct_idx": 2,
+   "answer": "Slow down and be prepared to stop or follow the flagger's instructions.",
+   "quote": "In work zones, traffic may be controlled by a\nperson with a sign or flag to tell drivers which\ndirection to travel, to slow down or stop. Drivers\nmust follow their instructions.",
+   "chip": "NH § 2.1 EXAMPLES OF REGULATORY SIGNS",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "NH § 2.1",
+   "kind": "recall",
+   "prompt": "What should drivers do when entering a work zone according to the rules?",
+   "options": [
+    "Reduce speed and be prepared to stop suddenly.",
+    "Ignore any temporary traffic signals in the zone.",
+    "Tailgate closely to maintain traffic flow.",
+    "Increase speed to clear the zone quickly."
+   ],
+   "correct_idx": 0,
+   "answer": "Reduce speed and be prepared to stop suddenly.",
+   "quote": "Drivers should\nreduce speed in work zones and be prepared to\nstop suddenly. Do not tailgate in work zones.",
+   "chip": "NH § 2.1 EXAMPLES OF REGULATORY SIGNS",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "NH § 8.1",
+   "kind": "recall",
+   "prompt": "If your brakes fail while driving, what should you do first to help control the vehicle?",
+   "options": [
+    "Engage the parking brake slowly to avoid locking the rear wheels and causing a skid.",
+    "Turn off the engine and continue driving at the same speed.",
+    "Steer sharply to the side of the road while keeping the brakes fully applied.",
+    "Sudden hard braking to try to stop the vehicle immediately."
+   ],
+   "correct_idx": 0,
+   "answer": "Engage the parking brake slowly to avoid locking the rear wheels and causing a skid.",
+   "quote": "Engage the parking brake. Pull on the parking\nbrake handle in the center console or push the\nparking brake foot pedal slowly to avoid\nlocking the rear wheels and causing a skid. Be\nready to release the brake if the vehicle starts\nto skid.",
+   "chip": "NH § 8.1 Brake Failure",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "NH § 8.1",
+   "kind": "recall",
+   "prompt": "If your vehicle's accelerator becomes stuck while driving, what should you do first?",
+   "options": [
+    "Brake firmly and try to restart the engine as soon as possible.",
+    "Turn on the emergency flashers and call for help immediately.",
+    "Keep your eyes on the road and shift the vehicle into neutral gear.",
+    "Immediately pull the vehicle off the road and turn off the engine."
+   ],
+   "correct_idx": 2,
+   "answer": "Keep your eyes on the road and shift the vehicle into neutral gear.",
+   "quote": "Stuck Accelerator:\nIf the accelerator becomes stuck, drivers should:\nKeep their eyes on the road.\nShift the vehicle into the neutral gear.",
+   "chip": "NH § 8.1 Brake Failure",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "NH § 8.1",
+   "kind": "recall",
+   "prompt": "What should a driver do immediately after a front tire blows out and the vehicle begins to pull sharply?",
+   "options": [
+    "Steer sharply in the opposite direction to counteract the pull.",
+    "Accelerate to maintain speed and stability.",
+    "Apply the brakes hard to regain control immediately.",
+    "Grip the steering wheel firmly and keep the vehicle going straight."
+   ],
+   "correct_idx": 3,
+   "answer": "Grip the steering wheel firmly and keep the vehicle going straight.",
+   "quote": "If a tire blows out or suddenly goes flat, a driver\nshould:\n\nGrip the steering wheel firmly and keep the\nvehicle going straight.",
+   "chip": "NH § 8.1 Brake Failure",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "NH § 6.2",
+   "kind": "recall",
+   "prompt": "According to New Hampshire law, which of the following is a requirement for individuals aged 16 or 17 applying for a driver's license for the first time?",
+   "options": [
+    "Passing a written exam at the Division of Motor Vehicles office.",
+    "Providing proof of full-time enrollment in a high school or equivalent program.",
+    "Completing an approved driver education program before applying for a driver's license.",
+    "Having a parent or guardian sign the application form."
+   ],
+   "correct_idx": 2,
+   "answer": "Completing an approved driver education program before applying for a driver's license.",
+   "quote": "LICENSING REQUIREMENTS\nDriver Education: State of New Hampshire law\nRSA 263:19 requires that all individuals 16 or 17\nyears of age wishing to apply for a driver's\nlicense, to have first completed an approved\ndriver education program. Over 13,000 students\nparticipate in driver education every year through\nState approved driving schools.",
+   "chip": "NH § 6.2 Manual excerpt 3",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "NH § 6.2",
+   "kind": "recall",
+   "prompt": "How many hours of practice driving with a certified instructor are required as part of driver education in New Hampshire?",
+   "options": [
+    "10 hours of practice driving with a certified driver education instructor.",
+    "5 hours of practice driving with a certified driver education instructor.",
+    "20 hours of practice driving with a certified driver education instructor.",
+    "15 hours of practice driving with a certified driver education instructor."
+   ],
+   "correct_idx": 0,
+   "answer": "10 hours of practice driving with a certified driver education instructor.",
+   "quote": "10 hours of practice driving with a certified\ndriver education instructor.\n6 hours of driving observation with a certified\ndriver education instructor.",
+   "chip": "NH § 6.2 Manual excerpt 3",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "NH § 5.2",
+   "kind": "recall",
+   "prompt": "What should a driver do if they are unsure whether a drug they are taking might affect their ability to drive safely?",
+   "options": [
+    "Ignore any warnings on the drug label and drive as usual.",
+    "Ask their doctor or pharmacist about any side effects of the drug.",
+    "Assume the drug is safe if it was prescribed by a doctor.",
+    "Only take the drug if it is taken with alcohol."
+   ],
+   "correct_idx": 1,
+   "answer": "Ask their doctor or pharmacist about any side effects of the drug.",
+   "quote": "If a driver is unsure\nwhether it is safe to take the drug and drive, a\ndriver should ask their doctor or pharmacist about\nany side effects.\nPrescription Drugs:",
+   "chip": "NH § 5.2 Distracted Driving",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "NH § 5.2",
+   "kind": "recall",
+   "prompt": "What should a driver do before taking a drug, whether over-the-counter or prescription, to ensure it does not affect their ability to drive safely?",
+   "options": [
+    "Check the label on the product for warnings about its effect.",
+    "Only take the drug if it is prescribed by a doctor.",
+    "Take the drug first and see if it affects driving.",
+    "Ignore the label and rely on personal experience."
+   ],
+   "correct_idx": 0,
+   "answer": "Check the label on the product for warnings about its effect.",
+   "quote": "Before taking an over-the-counter drug,\ndrivers should check the label on the product for\nwarnings about its effect. If a driver is unsure\nwhether it is safe to take the drug and drive, a\ndriver should ask their doctor or pharmacist about\nany side effects.",
+   "chip": "NH § 5.2 Distracted Driving",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "NH § 1.2",
+   "kind": "recall",
+   "prompt": "Under what condition is a New Hampshire resident who joins the military entitled to a free renewal of their driver's license?",
+   "options": [
+    "If they were a resident of New Hampshire and held a valid New Hampshire license at the time of enlistment for five or more years",
+    "If they were a resident of New Hampshire and held a valid New Hampshire license at the time of enlistment for two or more years",
+    "If they were a resident of New Hampshire and held a valid New Hampshire license at the time of enlistment for three or more years",
+    "If they were a resident of New Hampshire and held a valid New Hampshire license at the time of enlistment for one year"
+   ],
+   "correct_idx": 1,
+   "answer": "If they were a resident of New Hampshire and held a valid New Hampshire license at the time of enlistment for two or more years",
+   "quote": "Military - Any person who is a member of the\narmed forces of the United States and who, at the\ntime of induction, call of active duty, or enlistment\ninto the armed forces for two (2) or more years,\nwas a resident of this state and was a holder of a\nvalid New Hampshire license is entitled to renewal\nof a driver's license at no cost (https://www.dmv.",
+   "chip": "NH § 1.2 Military",
+   "section": "license"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "NH § 1.2",
+   "kind": "recall",
+   "prompt": "Under New Hampshire law, who is eligible to apply for a non-driver identification card?",
+   "options": [
+    "A non-resident who is at least 12 years old and does not hold a valid driver's license",
+    "A New Hampshire resident who is at least 12 years old and is currently serving in the military",
+    "A New Hampshire resident who is at least 16 years old and holds a valid driver's license",
+    "A New Hampshire resident who is at least 12 years old and does not hold a valid driver's license"
+   ],
+   "correct_idx": 3,
+   "answer": "A New Hampshire resident who is at least 12 years old and does not hold a valid driver's license",
+   "quote": "Non-Driver Identification Cards may be issued to\n\nNew Hampshire residents who do not hold a valid\ndriver's license, and who are at least 12 years of\nage. Applicants will have to provide the same documentation needed to obtain a driver's license.",
+   "chip": "NH § 1.2 Military",
+   "section": "license"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "NH § 3.2",
+   "kind": "recall",
+   "prompt": "When should a driver in New Hampshire begin signaling a turn more early than usual?",
+   "options": [
+    "When turning into a driveway on a sunny day",
+    "When merging onto a highway during daylight",
+    "When changing lanes on a clear, dry road",
+    "When driving in rainy, snowy, or foggy conditions"
+   ],
+   "correct_idx": 3,
+   "answer": "When driving in rainy, snowy, or foggy conditions",
+   "quote": "Drivers should use the turn signal sooner when\nturning to allow for greater stopping distances by\nother vehicles when it is raining, snowy or foggy.",
+   "chip": "NH § 3.2 Turning at an intersection",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "NH § 2.2",
+   "kind": "recall",
+   "prompt": "What should a driver do when approaching a work zone, even if there are no signs indicating a change in speed limit?",
+   "options": [
+    "Watch for traffic around the vehicle but do not change speed",
+    "Reduce speed and increase the following distance",
+    "Increase speed to pass through the work zone quickly",
+    "Maintain the same speed and keep the same following distance"
+   ],
+   "correct_idx": 1,
+   "answer": "Reduce speed and increase the following distance",
+   "quote": "Always reduce speed in a work zone,\neven if there are no signs indicating a change in\nspeed limit within the work zone. The narrower\nlanes and rough pavement can create hazardous\nconditions.",
+   "chip": "NH § 2.2 WORK ZONES",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "NH § 2.2",
+   "kind": "recall",
+   "prompt": "What should a driver do when approaching a work zone at night in New Hampshire?",
+   "options": [
+    "Use extreme caution and adjust lane position to allow space for workers and construction vehicles.",
+    "Speed up to reduce time spent in the work zone and avoid delays whenever possible.",
+    "Ignore work zone signs if no workers are visible and proceed at your usual speed.",
+    "Resume normal speed as soon as you see the start of the work zone signs and assume no workers are present."
+   ],
+   "correct_idx": 0,
+   "answer": "Use extreme caution and adjust lane position to allow space for workers and construction vehicles.",
+   "quote": "Use extreme caution when driving through a\nwork zone at night whether workers are\npresent or not.",
+   "chip": "NH § 2.2 WORK ZONES",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "NH § 6.3",
+   "kind": "recall",
+   "prompt": "What must happen before a person who failed the vision test can take additional driver's license testing?",
+   "options": [
+    "The person must wait 30 days before retaking the vision test and no other action is needed.",
+    "The person must complete a 40-question knowledge test first, but this does not replace the vision requirement.",
+    "A retest of the vision test must be taken within 7 days and a doctor's note is not required.",
+    "An eye examination with a doctor's recommendation of visual capability is required."
+   ],
+   "correct_idx": 3,
+   "answer": "An eye examination with a doctor's recommendation of visual capability is required.",
+   "quote": "If the vision test is not passed, an eye\nexamination containing a doctor's\nrecommendation of visual capability will be\nrequired before additional driver's license\ntesting can be completed.",
+   "chip": "NH § 6.3 Automated Knowledge Test The",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "NH § 6.3",
+   "kind": "recall",
+   "prompt": "During a road test in New Hampshire, when can an applicant ask for clarification of directions given by the examiner?",
+   "options": [
+    "Only if the driver needs clarification of any directions provided",
+    "After the test is completed, but not during",
+    "Before the test begins, but not during the test",
+    "At any time during the test, even if the driver is confused"
+   ],
+   "correct_idx": 0,
+   "answer": "Only if the driver needs clarification of any directions provided",
+   "quote": "Questions may be\nanswered before or after the road test only,\nunless the driver needs clarification of any\ndirections provided. During the road test\napplicants will be graded on their skill in\nhandling the vehicle in traffic, driving habits,\nworking knowledge and understanding of\ntraffic signs and rules of the road.",
+   "chip": "NH § 6.3 Automated Knowledge Test The",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "NH § 6.3",
+   "kind": "recall",
+   "prompt": "What must an applicant do if they want to take the vision test using automated oral testing with headphones?",
+   "options": [
+    "Request the test in a different language during the vision test",
+    "Notify the customer service representative before taking the test",
+    "Ask the examiner to provide written instructions for the test",
+    "Schedule the test at a different location for better acoustics"
+   ],
+   "correct_idx": 1,
+   "answer": "Notify the customer service representative before taking the test",
+   "quote": "The applicant should notify the\ncustomer service representative prior to\ntaking the test if they wish to take advantage\nof this feature. Automated testing is also\navailable in the following languages in both\nwritten and audible formats:",
+   "chip": "NH § 6.3 Automated Knowledge Test The",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "NH § 5.3",
+   "kind": "recall",
+   "prompt": "After being involved in a car accident in New Hampshire where someone is injured, what must you do according to the law?",
+   "options": [
+    "Call the police and wait for them to arrive before doing anything else.",
+    "Report the accident to your insurance company within 15 days.",
+    "Get the names and addresses of all people involved in the crash.",
+    "Take photos of the scene and leave immediately to avoid legal trouble."
+   ],
+   "correct_idx": 2,
+   "answer": "Get the names and addresses of all people involved in the crash.",
+   "quote": "Get the following information for all people\ninvolved in the crash:\no Names and addresses.\no Driver's license numbers, and state(s) of\nissue.",
+   "chip": "NH § 5.3 FINANCIAL RESPONSIBILITY",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "NH § 5.3",
+   "kind": "recall",
+   "prompt": "After a crash is investigated by a police officer, what must a driver do to satisfy the reporting requirement to the Division of Motor Vehicles?",
+   "options": [
+    "Contact the insurance company to file a report on their behalf.",
+    "Submit the police report, as it satisfies the requirement.",
+    "File a separate report with the DMV regardless of the police report.",
+    "Wait for the police to submit the report directly to the DMV."
+   ],
+   "correct_idx": 1,
+   "answer": "Submit the police report, as it satisfies the requirement.",
+   "quote": "The report filed\nby the police officers will satisfy the reporting\nrequirement; however, if a driver involved wishes\nto file an accident, they may do so.",
+   "chip": "NH § 5.3 FINANCIAL RESPONSIBILITY",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "NH § 3.3",
+   "kind": "recall",
+   "prompt": "When merging onto a multi-lane highway, what should a driver do before pulling onto the roadway?",
+   "options": [
+    "Merge directly from the acceleration lane without adjusting speed.",
+    "Use the acceleration lane to reach the speed of other vehicles.",
+    "Stop in the acceleration lane and wait for a gap in traffic.",
+    "Signal and merge immediately after entering the acceleration lane."
+   ],
+   "correct_idx": 1,
+   "answer": "Use the acceleration lane to reach the speed of other vehicles.",
+   "quote": "Use the acceleration lane to reach the speed of\nother vehicles before pulling onto the roadway.",
+   "chip": "NH § 3.3 Following Distance",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "NH § 3.3",
+   "kind": "recall",
+   "prompt": "When passing on a multi-lane road, what should a driver do before attempting to move into the left-most lane?",
+   "options": [
+    "Check for oncoming traffic to ensure there is enough space and time to pass safely.",
+    "Signal your intention to pass immediately after moving into the left-most lane.",
+    "Assume other drivers will make space for you to pass without checking.",
+    "Pass on the shoulder if it is paved and appears safe to do so."
+   ],
+   "correct_idx": 0,
+   "answer": "Check for oncoming traffic to ensure there is enough space and time to pass safely.",
+   "quote": "Prior to passing, drivers should estimate the time\nand space necessary to pass and do so without\ninterfering with any other vehicle.\nBefore passing, drivers should:\nCheck for oncoming traffic.",
+   "chip": "NH § 3.3 Following Distance",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "NH § 6.4",
+   "kind": "recall",
+   "prompt": "When applying for a driver's license in New Hampshire, how can an applicant indicate their willingness to be an organ and tissue donor?",
+   "options": [
+    "By submitting a Record Change Request form before the application is processed.",
+    "By verbally stating their intent to the DMV examiner during the test.",
+    "By signing a separate medical consent form at the hospital after obtaining the license.",
+    "By registering with the New Hampshire Donor Registry during the application process."
+   ],
+   "correct_idx": 3,
+   "answer": "By registering with the New Hampshire Donor Registry during the application process.",
+   "quote": "By registering with the New Hampshire Donor\n\nRegistry, applicants indicate their willingness to\nhelp the thousands of Americans awaiting\nlifesaving and life-enhancing organ and tissue\ntransplants.",
+   "chip": "NH § 6.4 WHAT TO BRING TO THE TESTS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "NH § 5.0",
+   "kind": "recall",
+   "prompt": "Under what condition must a driver in New Hampshire provide proof of insurance (SR-22) to the DMV to reinstate driving and registration privileges?",
+   "options": [
+    "If the driver received a traffic ticket for speeding and was found guilty in court",
+    "If the driver was convicted of driving under the influence of alcohol or drugs",
+    "If the driver was involved in a minor fender bender but did not report the incident",
+    "If the driver failed to pay a traffic fine and was issued a warrant for their arrest"
+   ],
+   "correct_idx": 1,
+   "answer": "If the driver was convicted of driving under the influence of alcohol or drugs",
+   "quote": "Driving Under the Influence of Alcohol or\nDrugs: It is dangerous and against the law to\noperate a motor vehicle while under the influence\nof alcohol and/or drugs including prescription or\nover-the-counter drugs that may impair the ability\nto drive.",
+   "chip": "NH § 5.0 Driving Under the Influence of Alcohol or",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "NH § 5.4",
+   "kind": "recall",
+   "prompt": "What should a driver in New Hampshire do if they are unsure whether the damage from an accident exceeds $1,000?",
+   "options": [
+    "Ignore the damage and continue driving without taking action.",
+    "Pay for the damages out of pocket without reporting the incident.",
+    "Contact the insurance company to determine the damage amount.",
+    "File an Operator Report with the DMV to ensure compliance with the law."
+   ],
+   "correct_idx": 3,
+   "answer": "File an Operator Report with the DMV to ensure compliance with the law.",
+   "quote": "If a driver is uncertain if the combined property\ndamage is over $1,000, it is recommended to file\nan Operator Report with the DMV to ensure\ncompliance with the law.",
+   "chip": "NH § 5.4 FINANCIAL RESPONSIBILITY",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "NH § 3.4",
+   "kind": "recall",
+   "prompt": "When driving on a roadway that becomes slippery due to rain, what should a driver do first?",
+   "options": [
+    "Only reduce speed if the road is completely covered in ice.",
+    "Increase speed to maintain control of the vehicle.",
+    "Ignore the slippery conditions and continue driving as usual.",
+    "Reduce speed at the first sign of rain, snow, sleet, or ice."
+   ],
+   "correct_idx": 3,
+   "answer": "Reduce speed at the first sign of rain, snow, sleet, or ice.",
+   "quote": "Slippery roads - Reduce speed at the first sign\nof rain, snow, sleet, or ice. When the roadway is\nslippery, tires do not grip as well.",
+   "chip": "NH § 3.4 Vehicle Control",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "NH § 6.5",
+   "kind": "recall",
+   "prompt": "Which type of license allows a driver to operate a vehicle with a gross vehicle weight of 26,000 pounds or less if not towing a trailer of over 10,000 pounds?",
+   "options": [
+    "Class A",
+    "Motorcycle",
+    "Class D",
+    "Class C"
+   ],
+   "correct_idx": 2,
+   "answer": "Class D",
+   "quote": "Class D: Allows a driver to drive a vehicle with\na gross vehicle weight of 26,000 pounds or\nless if not towing a trailer of over 10,000\npounds, transport hazardous materials, or is\ndesigned to seat more than 16 or more\npersons, including the driver.",
+   "chip": "NH § 6.5 Bicycles",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "NH § 6.5",
+   "kind": "recall",
+   "prompt": "Which type of driver license in New Hampshire is required for operating a single vehicle with a GVWR of 26,001 or more pounds, but not towing any vehicle?",
+   "options": [
+    "Class C",
+    "Class B",
+    "Class D",
+    "Class A"
+   ],
+   "correct_idx": 1,
+   "answer": "Class B",
+   "quote": "Class B: Any single vehicle with a GVWR of\n26,001 or more pounds, or any such vehicle\ntowing a vehicle not in excess of 10,000\npounds GVWR.\nClass C: Any single vehicle, or combination of\nvehicles, that does not meet the definition of",
+   "chip": "NH § 6.5 Bicycles",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "NH § 6.5",
+   "kind": "recall",
+   "prompt": "What is a specific restriction that may apply to a Youth Operator's license in New Hampshire?",
+   "options": [
+    "Unlimited Passengers",
+    "No Speed Limit",
+    "Corrective Lenses",
+    "Night Driving Only"
+   ],
+   "correct_idx": 2,
+   "answer": "Corrective Lenses",
+   "quote": "LICENSE RESTRICTIONS\nUnder some conditions, a driver's license must\nbe restricted. Such restrictions include:\nB Corrective Lenses",
+   "chip": "NH § 6.5 Bicycles",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "NH § 5.5",
+   "kind": "recall",
+   "prompt": "When two vehicles enter an uncontrolled intersection at the same time, which vehicle must yield the right-of-way?",
+   "options": [
+    "The vehicle that arrived first",
+    "The vehicle that is faster",
+    "The vehicle on the right",
+    "The vehicle on the left"
+   ],
+   "correct_idx": 2,
+   "answer": "The vehicle on the right",
+   "quote": "If two vehicles enter an uncontrolled intersection at the same time, the vehicle on the __________ has to yield\nthe right-of-way.",
+   "chip": "NH § 5.5 TEST YOUR KNOWLEDGE",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "NH § 5.5",
+   "kind": "recall",
+   "prompt": "According to New Hampshire law, when must a driver activate their vehicle's headlights?",
+   "options": [
+    "From 6:00 PM to 6:00 AM",
+    "From sunrise to sunset",
+    "From sunset to sunrise",
+    "From 5:00 PM to 5:00 AM"
+   ],
+   "correct_idx": 2,
+   "answer": "From sunset to sunrise",
+   "quote": "New Hampshire law requires every motor vehicle driven during the period from __________________________\nto __________________________ to have their headlights activated.",
+   "chip": "NH § 5.5 TEST YOUR KNOWLEDGE",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "NH § 6.6",
+   "kind": "recall",
+   "prompt": "If a driver in New Hampshire is convicted of reckless operation, how long must they wait before their license can be reinstated after a first offense?",
+   "options": [
+    "A minimum of 180 days, but not more than 360 days",
+    "A minimum of 90 days, but not more than 180 days",
+    "A minimum of 45 days, but not more than 90 days",
+    "A minimum of 20 days, but not more than 40 days"
+   ],
+   "correct_idx": 3,
+   "answer": "A minimum of 20 days, but not more than 40 days",
+   "quote": "o A minimum of 20 days, but not more than 40\ndays for a first offense\no A minimum of 45 days, but not more than 90\ndays for a second offense\no A minimum of 90 days but not more than 180\ndays for a third or subsequent offense.",
+   "chip": "NH § 6.6 Knowledge Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "NH § 6.6",
+   "kind": "recall",
+   "prompt": "What must a driver new to New Hampshire do if they hold an out-of-state license that has been expired for more than one year?",
+   "options": [
+    "Pass the vision, knowledge, and road tests.",
+    "Only take a vision test and no other tests.",
+    "Submit proof of insurance and a valid out-of-state license.",
+    "Take the knowledge test but not the vision or road tests."
+   ],
+   "correct_idx": 0,
+   "answer": "Pass the vision, knowledge, and road tests.",
+   "quote": "If the out-of-state driver's license has been\nexpired for more than one year, the applicant will be\nrequired to successfully pass the vision, knowledge\nand road tests.",
+   "chip": "NH § 6.6 Knowledge Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "NH § 6.6",
+   "kind": "recall",
+   "prompt": "Under what condition can a driver in New Hampshire lose their driving privileges due to a single incident?",
+   "options": [
+    "If the driver was found to have expired registration at the time of a traffic stop.",
+    "If the driver was caught speeding on a highway.",
+    "If the driver was involved in an accident resulting in the death or serious bodily injury.",
+    "If the driver failed to pay traffic tickets within 30 days."
+   ],
+   "correct_idx": 2,
+   "answer": "If the driver was involved in an accident resulting in the death or serious bodily injury.",
+   "quote": "Upon proper evidence or information that the\nlicense holder was involved in an accident resulting in the death or serious bodily injury.",
+   "chip": "NH § 6.6 Knowledge Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "NH § 3.6",
+   "kind": "recall",
+   "prompt": "When using a forward collision warning system in a vehicle, what should a driver understand about how the system functions?",
+   "options": [
+    "The warning alone will not automatically brake for the driver.",
+    "The system will take control of the vehicle to avoid a collision.",
+    "The system will sound an alarm but will not display any visual alerts.",
+    "The system will automatically stop the vehicle if a collision is imminent."
+   ],
+   "correct_idx": 0,
+   "answer": "The warning alone will not automatically brake for the driver.",
+   "quote": "The\nwarning alone will not automatically brake for the\ndriver. Forward collision warning scans the road\nahead while driving.",
+   "chip": "NH § 3.6 Backing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "NH § 3.6",
+   "kind": "recall",
+   "prompt": "When driving in New Hampshire, what should a driver do to ensure safe operation of the vehicle?",
+   "options": [
+    "Allow the vehicle to be operated while the driver is fatigued",
+    "Be alert of what is happening around the vehicle",
+    "Maintain a short following distance behind other vehicles",
+    "Drive at a speed that is faster than the posted limit"
+   ],
+   "correct_idx": 1,
+   "answer": "Be alert of what is happening around the vehicle",
+   "quote": "Be alert of what is happening around the\nvehicle",
+   "chip": "NH § 3.6 Backing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "NH § 3.6",
+   "kind": "recall",
+   "prompt": "When backing a vehicle, which of the following is a required behavior for safely monitoring and maneuvering the vehicle?",
+   "options": [
+    "Adjusting the radio volume for better focus",
+    "Using the vehicle's horn to signal intentions",
+    "Looking at the speedometer frequently",
+    "Checking the rear view mirror"
+   ],
+   "correct_idx": 3,
+   "answer": "Checking the rear view mirror",
+   "quote": "Drivers should demonstrate all necessary\nbehaviors for safely monitoring and maneuvering\ntheir vehicle while backing. These include\nchecking:\nSide mirrors,\n\n\nRear view mirror,\nOver the shoulders (head checks), and\nCamera(s), if equipped.",
+   "chip": "NH § 3.6 Backing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "NH § 6.7",
+   "kind": "recall",
+   "prompt": "Under New Hampshire law, when is it illegal to use a hand-held mobile electronic device while driving?",
+   "options": [
+    "When driving in urban areas with heavy traffic congestion and using the device for navigation purposes.",
+    "Only when driving on highways with speed limits above 55 mph and using the device for voice communication.",
+    "When driving a moving motor vehicle or temporarily halted in traffic for a traffic control device.",
+    "When driving during nighttime hours between 10:00 PM and 6:00 AM and using the device for data communication."
+   ],
+   "correct_idx": 2,
+   "answer": "When driving a moving motor vehicle or temporarily halted in traffic for a traffic control device.",
+   "quote": "Use of electronic devises while driving:\nPursuant to NH law RSA 265:79-c, no person,\nwhile driving a moving motor vehicle upon a\nway or temporarily halted in traffic for a traffic\ncontrol device, or other momentary delay,\nshall use any hand-held mobile electronic\ndevice capable of providing voice or data\ncommunication, including but not limited to:\nreading, composing, viewing, or posting any\nelectronic message; or initiating, receiving, or\nconducting a conversation; or initiating a\ncommand or request to access the Internet;\nor inputting information into a global\npositioning system or navigation device; or\nmanually typing data into any other portable\nelectronic device.",
+   "chip": "NH § 6.7 DRIVER DISTRACTIONS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "NH § 3.7",
+   "kind": "recall",
+   "prompt": "You approach an intersection with a solid red traffic light. What must you do before proceeding?",
+   "options": [
+    "Slow down and prepare to stop for any traffic entering the intersection.",
+    "Make a right turn if there is no sign prohibiting it, even if the light is red.",
+    "Proceed immediately if there is no traffic in the intersection.",
+    "Stop behind the stop line, crosswalk, or intersection until the light turns green."
+   ],
+   "correct_idx": 3,
+   "answer": "Stop behind the stop line, crosswalk, or intersection until the light turns green.",
+   "quote": "Solid RED Traffic Light - This means stop prior to\nentering the intersection. Drivers must wait\nbehind the stop line, crosswalk, or intersection\nuntil the traffic light turns green.\nEXCEPTION: Drivers may make a right turn on a\nred signal ONLY IF there is no sign prohibiting a\nright turn on red.",
+   "chip": "NH § 3.7 State or any statecountry",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "NH § 6.8",
+   "kind": "recall",
+   "prompt": "When driving in New Hampshire, which of the following is allowed without diverting attention from the road ahead?",
+   "options": [
+    "Adjusting the volume on a phone using voice commands",
+    "Using a Bluetooth-enabled phone to make a call with both hands free",
+    "Typing a text message on a smartphone while holding it in one hand",
+    "Using a phone's touchscreen to navigate while driving"
+   ],
+   "correct_idx": 1,
+   "answer": "Using a Bluetooth-enabled phone to make a call with both hands free",
+   "quote": "Use a Bluetooth enabled or other hands-free\nelectronic device, or similar device that is\nphysically or electronically integrated into a\nmotor vehicle, for such a purpose to send or\nreceive information provided the driver does\nnot have to divert their attention from the road\nahead.",
+   "chip": "NH § 6.8 Manual excerpt 9",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "NH § 6.8",
+   "kind": "recall",
+   "prompt": "When driving, what should a driver do to ensure they are operating the vehicle safely and not engaging in aggressive driving behaviors?",
+   "options": [
+    "Use a pet carrier to secure a pet in the back seat.",
+    "Ignore traffic signals and proceed through red lights when no one is around.",
+    "Speed to reach your destination quickly and efficiently.",
+    "Concentrate on driving and be patient and courteous to other road users."
+   ],
+   "correct_idx": 3,
+   "answer": "Concentrate on driving and be patient and courteous to other road users.",
+   "quote": "Concentrate on driving. Be patient and courteous\nto other users of the road.",
+   "chip": "NH § 6.8 Manual excerpt 9",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "NH § 3.8",
+   "kind": "recall",
+   "prompt": "You see a sign with a red background and white letters that say 'STOP.' What does this sign indicate?",
+   "options": [
+    "It indicates the nearest rest area or service station.",
+    "It warns of a sharp curve ahead that requires caution.",
+    "It means you must come to a complete stop before entering the intersection.",
+    "It shows the direction to the nearest hospital or emergency services."
+   ],
+   "correct_idx": 2,
+   "answer": "It means you must come to a complete stop before entering the intersection.",
+   "quote": "Standard colors:\nRed Prohibition (stop or do not do\nsomething)",
+   "chip": "NH § 3.8 Red Prohibition (stop or do not do",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "NH § 6.9",
+   "kind": "recall",
+   "prompt": "When adjusting a head restraint in a vehicle, where should it be positioned to best prevent whiplash in an accident?",
+   "options": [
+    "So that it is positioned just above the driver's shoulders to ensure it is out of the way during normal driving",
+    "So that it is positioned below the ears for maximum comfort and to reduce pressure on the neck",
+    "So that it comes in contact with the back of the driver's head, but not below the ears",
+    "So that it is as high as possible to fully support the head and provide maximum upper body comfort"
+   ],
+   "correct_idx": 2,
+   "answer": "So that it comes in contact with the back of the driver's head, but not below the ears",
+   "quote": "Head rests should be adjusted so the\nhead rest comes in contact with the back of the\ndriver's head, but not below the ears.",
+   "chip": "NH § 6.9 Manual excerpt 10",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "NH § 3.9",
+   "kind": "recall",
+   "prompt": "When approaching a stop sign with no white stop line but a crosswalk present, where should a driver stop?",
+   "options": [
+    "Before the crosswalk",
+    "At the edge of the intersection",
+    "After passing the crosswalk",
+    "At the center of the road"
+   ],
+   "correct_idx": 0,
+   "answer": "Before the crosswalk",
+   "quote": "If there is no white stop line but only\na crosswalk present, then drivers must stop\nbefore the crosswalk. If no crosswalk lines are\npresent, drivers should come to a full stop prior to\nentering the intersection.",
+   "chip": "NH § 3.9 Single, Broken (Dotted) Lines These lines",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "NH § 3.9",
+   "kind": "recall",
+   "prompt": "When may a driver legally pass another vehicle on a two-lane road with a broken (dotted) line on their side?",
+   "options": [
+    "When it is safe to do so",
+    "Only when the other vehicle is stopped",
+    "When the road has no center line",
+    "When there is no oncoming traffic"
+   ],
+   "correct_idx": 0,
+   "answer": "When it is safe to do so",
+   "quote": "Driver may pass other\nvehicles over broken (dotted) lines when it is safe\nto do so.\nSolid White Lines: Drivers are prohibited from\nchanging lanes or to pass another vehicle.",
+   "chip": "NH § 3.9 Single, Broken (Dotted) Lines These lines",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "NH § 6.10",
+   "kind": "recall",
+   "prompt": "Under New Hampshire law, which of the following situations would allow a child under 18 to legally not use a safety restraint in a vehicle?",
+   "options": [
+    "A child under 18 who is 7 years old and 57 inches tall and is seated in the front passenger seat of a vehicle.",
+    "A child under 18 who is traveling with a parent who is also not wearing a seatbelt and is seated in the front seat of the vehicle.",
+    "A child under 18 who is riding in the back seat of a car with air bags that are properly functioning and activated.",
+    "A child under 18 who has an individual education plan (IEP) stating that the use of restraints is not safe."
+   ],
+   "correct_idx": 3,
+   "answer": "A child under 18 who has an individual education plan (IEP) stating that the use of restraints is not safe.",
+   "quote": "An antique vehicle not manufactured with safety\nrestraints;\nA motorcycle;\nIf the child under 18 years of age has an individual education plan (IEP) statement indicating\nthat the use of restraints is not safe.\nA child less than 7 years old and less than 57 inches\nin height must be properly fastened and secured in\na child passenger restraint which complies with the\nsafety standards of the United States Department\nof Transportation.",
+   "chip": "NH § 6.10 New Hampshire Driver's Manual 12",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "NH § 6.10",
+   "kind": "recall",
+   "prompt": "What is the correct action regarding the use of safety belts in a vehicle equipped with air bags?",
+   "options": [
+    "Safety belts are not needed when air bags are installed.",
+    "Safety belts are only necessary if the air bags are not functioning properly.",
+    "Safety belts can be skipped if the air bags are present and working.",
+    "Safety belts should always be worn, even in air bag-equipped vehicles."
+   ],
+   "correct_idx": 3,
+   "answer": "Safety belts should always be worn, even in air bag-equipped vehicles.",
+   "quote": "It is extremely\nimportant that safety belts always be worn, even\nin air bag-equipped vehicles.\nOperators should read a vehicle's owner manual\nfor specific information about the air bags in the\nvehicle they are operating.",
+   "chip": "NH § 6.10 New Hampshire Driver's Manual 12",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "NH § 3.10",
+   "kind": "recall",
+   "prompt": "If a driver misses an exit on a divided highway, what should they do to safely reverse direction?",
+   "options": [
+    "Try to turn around in the travel lane as soon as possible.",
+    "Drive to the next exit and reverse direction there.",
+    "Pull into the shoulder and attempt to reverse back to the missed exit.",
+    "Stop immediately and back up to the missed exit."
+   ],
+   "correct_idx": 1,
+   "answer": "Drive to the next exit and reverse direction there.",
+   "quote": "Next Exit - If a driver misses an exit on a divided\nhighway, they should drive to the next exit to\nreverse direction. Drivers should never stop,\nback up or try to turn around.",
+   "chip": "NH § 3.10 Manual excerpt 11",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "NH § 3.10",
+   "kind": "recall",
+   "prompt": "When making a right turn, where should a driver position their vehicle in the lane?",
+   "options": [
+    "The middle of the lane",
+    "The left-most portion of the lane",
+    "Any portion of the lane",
+    "The right-most portion of the lane"
+   ],
+   "correct_idx": 3,
+   "answer": "The right-most portion of the lane",
+   "quote": "Always turn right from the right-most portion of\nthe lane.\nLeft turns",
+   "chip": "NH § 3.10 Manual excerpt 11",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "NH § 6.11",
+   "kind": "recall",
+   "prompt": "What should a driver do before driving on New Hampshire roadways if snow or ice is present on their vehicle?",
+   "options": [
+    "Drive slowly and carefully to avoid causing a hazard.",
+    "Inform other drivers of the snow or ice on the vehicle.",
+    "Remove all snow and ice from the vehicle before driving.",
+    "Use chains or snow tires to improve traction."
+   ],
+   "correct_idx": 2,
+   "answer": "Remove all snow and ice from the vehicle before driving.",
+   "quote": "It is the responsibility of a driver to ensure that all\nsnow and ice are removed from a vehicle prior to\ndriving. Snow and ice on a vehicle may not only\nimpair a driver's ability to see but may become\nloose while on a roadway and may endanger other\ndrivers.",
+   "chip": "NH § 6.11 TOWING A TRAILER",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "NH § 3.11",
+   "kind": "recall",
+   "prompt": "When making a U-turn in New Hampshire, what should a driver do first before reversing direction?",
+   "options": [
+    "Make the U-turn immediately without checking for traffic.",
+    "Drive around the block to avoid making a U-turn.",
+    "Check for signs indicating that U-turns are prohibited.",
+    "Signal to other drivers using hand signals only."
+   ],
+   "correct_idx": 2,
+   "answer": "Check for signs indicating that U-turns are prohibited.",
+   "quote": "If a driver must\nreverse direction, the driver should first check to\nsee if it there are any signs indicating that U-turns\nare prohibited. Drivers should pull over to the",
+   "chip": "NH § 3.11 U-Turn",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "NH § 3.11",
+   "kind": "recall",
+   "prompt": "When performing a reverse two-point turn, what should a driver do after moving back until the rear bumper reaches the near edge of the driveway?",
+   "options": [
+    "Turn the steering wheel to the left and stop immediately.",
+    "Check traffic only to the front and continue reversing.",
+    "While backing slowly, steer rapidly all the way to the right.",
+    "Signal to the left and continue backing straight."
+   ],
+   "correct_idx": 2,
+   "answer": "While backing slowly, steer rapidly all the way to the right.",
+   "quote": "While backing slowly, steer rapidly\nall the way to the right. As the vehicle centers\nin the driveway, straighten the wheels and\nstop.",
+   "chip": "NH § 3.11 U-Turn",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "NH § 3.11",
+   "kind": "recall",
+   "prompt": "When performing a three-point turn on a two-lane roadway, what should a driver do first to communicate their intention to pull off to the right side of the road?",
+   "options": [
+    "Check the mirrors and activate their right turn signal.",
+    "Check the mirrors and activate their left turn signal.",
+    "Check the mirrors and do not use any turn signal.",
+    "Check the mirrors and signal only after moving to the right side."
+   ],
+   "correct_idx": 0,
+   "answer": "Check the mirrors and activate their right turn signal.",
+   "quote": "Drivers should check the mirrors and activate\ntheir right turn signal to communicate their\nintention to pull off to the right side of the road.",
+   "chip": "NH § 3.11 U-Turn",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "NH § 6.12",
+   "kind": "recall",
+   "prompt": "What should a driver do when another vehicle's high beams are on and approaching from the opposite direction?",
+   "options": [
+    "Look toward the right side of the road to avoid being blinded.",
+    "Stare directly into the oncoming headlights to maintain awareness.",
+    "Turn on your own high beams to signal the other driver.",
+    "Speed up to get past the oncoming vehicle quickly."
+   ],
+   "correct_idx": 0,
+   "answer": "Look toward the right side of the road to avoid being blinded.",
+   "quote": "If a vehicle coming from\nthe opposite direction is travelling with their\nhigh beams on, look toward the right side of\nthe road to keep from being distracted or\nmomentarily blinded by their headlights.",
+   "chip": "NH § 6.12 Following Distance",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "NH § 3.12",
+   "kind": "recall",
+   "prompt": "When the traffic light turns green at an intersection, what should a driver do before moving into the intersection?",
+   "options": [
+    "Assume other drivers will yield and proceed without checking.",
+    "Make sure the path of travel is clear and there is no crossing traffic.",
+    "Check only the left side for any oncoming vehicles.",
+    "Immediately move into the intersection to avoid being stuck in traffic."
+   ],
+   "correct_idx": 1,
+   "answer": "Make sure the path of travel is clear and there is no crossing traffic.",
+   "quote": "At a traffic signal\nwhen the light turns green, avoid immediately\nmoving into the intersection. Take the time to\nmake sure the path of travel is clear and there is\nno crossing traffic. Drivers need a large enough\ngap to get their vehicle across the roadway and\nenough space to turn into the appropriate lane\nand get up to speed.",
+   "chip": "NH § 3.12 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "NH § 3.12",
+   "kind": "recall",
+   "prompt": "When entering a multi-lane roundabout, what should a driver do after stopping to prepare for entry?",
+   "options": [
+    "Signal your intention to enter the roundabout with a left turn signal.",
+    "Immediately change lanes to the correct exit lane.",
+    "Accelerate quickly to merge into the roundabout traffic.",
+    "Yield to traffic in both lanes in the roundabout before entering."
+   ],
+   "correct_idx": 3,
+   "answer": "Yield to traffic in both lanes in the roundabout before entering.",
+   "quote": "Yield - Yield to the traffic in both lanes in the\nroundabout. When there is an appropriate gap\nin traffic, enter the roundabout.",
+   "chip": "NH § 3.12 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "NH § 6.13",
+   "kind": "recall",
+   "prompt": "When a driver needs to avoid a collision by quickly steering around a problem, what is the first thing they should ensure?",
+   "options": [
+    "Make sure they have a good grip with both hands on the steering wheel.",
+    "Keep both hands on the dashboard for better control.",
+    "Loosen their grip on the steering wheel to allow for easier movement.",
+    "Use only one hand on the steering wheel to maintain flexibility."
+   ],
+   "correct_idx": 0,
+   "answer": "Make sure they have a good grip with both hands on the steering wheel.",
+   "quote": "Make sure they have a good grip with both\nhands on the steering wheel.",
+   "chip": "NH § 6.13 Braking & ABS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "NH § 3.13",
+   "kind": "recall",
+   "prompt": "You are approaching a roundabout and see a school bus stopped with its red lights flashing. What should you do?",
+   "options": [
+    "Speed up to clear the intersection before the bus begins moving, as long as you do not enter the roundabout while the bus is stopped.",
+    "Stop at least 25 feet away from the school bus and remain stopped until the bus resumes motion or the lights stop flashing.",
+    "Enter the roundabout and wait for the bus to move before proceeding, but do not stop inside the roundabout while the bus is still stopped.",
+    "Continue through the roundabout and pull over to the right after exiting the roundabout, but do not stop until you have fully cleared the intersection."
+   ],
+   "correct_idx": 1,
+   "answer": "Stop at least 25 feet away from the school bus and remain stopped until the bus resumes motion or the lights stop flashing.",
+   "quote": "RULES FOR SCHOOL BUSES\nDrivers must stop at least 25-feet in any direction\nfor a school bus that is stopped with its red lights\nflashing and/or the stop arm extended at all times\nunless the roadway is separated by a physical\nbarrier.",
+   "chip": "NH § 3.13 Do Not Pass",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "NH § 3.13",
+   "kind": "recall",
+   "prompt": "When parking along the roadway, what should a driver do to ensure the vehicle cannot move?",
+   "options": [
+    "Leave the vehicle in neutral with the engine running.",
+    "Park as close to the center of the roadway as possible.",
+    "Leave the key in the ignition and turn off the engine.",
+    "Place the vehicle in 'park' if it has an automatic transmission."
+   ],
+   "correct_idx": 3,
+   "answer": "Place the vehicle in 'park' if it has an automatic transmission.",
+   "quote": "Make sure the vehicle cannot move. Drivers\nshould place the vehicle in \"park\" if the vehicle\nhas an automatic transmission or leave it in\ngear if the vehicle has a manual transmission.",
+   "chip": "NH § 3.13 Do Not Pass",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "NH § 6.14",
+   "kind": "recall",
+   "prompt": "What should a driver do immediately after a vehicle breaks down on a highway?",
+   "options": [
+    "Leave the vehicle running with the engine on and the headlights off.",
+    "Honk the horn repeatedly to alert other drivers.",
+    "Drive slowly toward the nearest exit ramp to seek help.",
+    "Turn on the emergency flashers to show the vehicle is disabled."
+   ],
+   "correct_idx": 3,
+   "answer": "Turn on the emergency flashers to show the vehicle is disabled.",
+   "quote": "Turn on the emergency flashers to show the\nvehicle is disabled.",
+   "chip": "NH § 6.14 Vehicle Breakdown",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "NH § 6.14",
+   "kind": "recall",
+   "prompt": "When should a driver be especially careful to avoid colliding with a pedestrian?",
+   "options": [
+    "When a pedestrian is walking on the right side of the roadway",
+    "Only when a pedestrian is using a crosswalk",
+    "When a pedestrian is wearing dark clothing at night",
+    "In areas such as school zones, bus stops, playgrounds, and parks"
+   ],
+   "correct_idx": 3,
+   "answer": "In areas such as school zones, bus stops, playgrounds, and parks",
+   "quote": "Drivers must use extreme care\nto avoid colliding with a\npedestrian, especially in areas\nsuch as school zones, bus stops, playgrounds\nand parks. Pedestrians are difficult to see and it\nis difficult to determine their intentions.",
+   "chip": "NH § 6.14 Vehicle Breakdown",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "NH § 3.14",
+   "kind": "recall",
+   "prompt": "Under New Hampshire law, which of the following is a legal reason to park in an accessible parking space?",
+   "options": [
+    "Submitting a photo of the vehicle to the local police department with a sworn statement, as allowed for persons with walking disabilities or their drivers.",
+    "Parking there temporarily while waiting for a friend who has a disability, even though the friend is not present and the vehicle is not being used for any permitted purpose.",
+    "Using the space to load or unload goods from the vehicle, despite the fact that this is not an authorized use of accessible parking spaces.",
+    "Parking there to avoid a traffic ticket in a restricted area, even though this is not a legal or permitted reason under New Hampshire law."
+   ],
+   "correct_idx": 0,
+   "answer": "Submitting a photo of the vehicle to the local police department with a sworn statement, as allowed for persons with walking disabilities or their drivers.",
+   "quote": "The law permits persons with walking disabilities\nor their drivers to submit a photo of a vehicle that\nis parked illegally, in an accessible parking space\nor an access aisle. The photo must be\naccompanied with a sworn statement to the local\npolice department.",
+   "chip": "NH § 3.14 No-Parking Zones",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0079",
+   "unit_id": "NH § 3.14",
+   "kind": "recall",
+   "prompt": "When parking on a hill in New Hampshire, what should a driver do to ensure the vehicle remains secure?",
+   "options": [
+    "Set the parking brake and leave the wheels straight.",
+    "Set the parking brake and turn the wheels into the curb.",
+    "Set the parking brake and turn the wheels away from the curb.",
+    "Set the parking brake and park on the opposite side of the road."
+   ],
+   "correct_idx": 1,
+   "answer": "Set the parking brake and turn the wheels into the curb.",
+   "quote": "Set the parking brake and turn the wheels into\nthe curb if the vehicle is parked on a hill.\nNever open a door into traffic.",
+   "chip": "NH § 3.14 No-Parking Zones",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0080",
+   "unit_id": "NH § 6.15",
+   "kind": "recall",
+   "prompt": "When approaching a stopped vehicle with its hazard lights on, what must a driver do?",
+   "options": [
+    "Stop completely and wait for the vehicle to move, even if it causes unnecessary delays for other traffic.",
+    "Ignore the vehicle and continue driving at the posted speed limit, assuming the hazard lights are not a legitimate warning.",
+    "Speed up to pass quickly and avoid causing delays, even if it may risk the safety of others in the roadway.",
+    "Maintain a reduced speed and give a wide berth if practical, without endangering oncoming traffic."
+   ],
+   "correct_idx": 3,
+   "answer": "Maintain a reduced speed and give a wide berth if practical, without endangering oncoming traffic.",
+   "quote": "o Maintain a reduced speed and if practical give\na wide berth, without endangering oncoming\ntraffic, to public safety personnel, any persons\nin the roadway, and vehicles displaying blue,",
+   "chip": "NH § 6.15 Manual excerpt 16",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0081",
+   "unit_id": "NH § 6.15",
+   "kind": "recall",
+   "prompt": "You are pulled over by a police officer who is not in uniform. What should you do first?",
+   "options": [
+    "Turn off the engine and get out of the vehicle immediately.",
+    "Ask the officer to show identification such as a badge or department identification card.",
+    "Immediately reach for your driver's license and registration on the passenger seat.",
+    "Call a friend to verify the officer's identity."
+   ],
+   "correct_idx": 1,
+   "answer": "Ask the officer to show identification such as a badge or department identification card.",
+   "quote": "If the police officer is in\nplain clothes (no uniform), ask for identification\nsuch as a badge or department identification\ncard.",
+   "chip": "NH § 6.15 Manual excerpt 16",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0082",
+   "unit_id": "NH § 3.15",
+   "kind": "recall",
+   "prompt": "After backing up to clear the vehicle behind your car, when should you move forward into the appropriate lane of traffic?",
+   "options": [
+    "When you see no traffic in your mirrors and have signaled your intention to move forward.",
+    "When the vehicle ahead has fully moved out of the way and you have confirmed there is no oncoming traffic.",
+    "When the door post of the vehicle clears the rear bumper of the vehicle parked ahead of you.",
+    "When the front bumper of your vehicle is level with the vehicle ahead, and you have checked for oncoming traffic from all directions."
+   ],
+   "correct_idx": 2,
+   "answer": "When the door post of the vehicle clears the rear bumper of the vehicle parked ahead of you.",
+   "quote": "Move forward into the appropriate lane of\ntraffic when the door post of the vehicle clears\nthe rear bumper of the vehicle parked ahead\nof the driver.",
+   "chip": "NH § 3.15 New Hampshire Driver's Manual 29",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0083",
+   "unit_id": "NH § 3.15",
+   "kind": "recall",
+   "prompt": "When entering a perpendicular or angle parking space, what should a driver do after identifying the space and checking traffic?",
+   "options": [
+    "Back up slowly into the space while signaling and checking traffic continuously, but do not attempt to center the vehicle until fully inside.",
+    "Move forward without signaling and center the vehicle in the space immediately, even if traffic is still present.",
+    "Turn the steering wheel sharply to the left and move forward quickly to the middle of the space, without signaling or checking traffic again.",
+    "Signal intentions and move forward slowly, turning the steering wheel left or right as appropriate until reaching the middle of the space."
+   ],
+   "correct_idx": 3,
+   "answer": "Signal intentions and move forward slowly, turning the steering wheel left or right as appropriate until reaching the middle of the space.",
+   "quote": "o Move forward slowly, turning the steering\nwheel left or right as appropriate, until the\nvehicle reaches the middle of the space.\no Center the vehicle in the space.",
+   "chip": "NH § 3.15 New Hampshire Driver's Manual 29",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0084",
+   "unit_id": "NH § 6.16",
+   "kind": "recall",
+   "prompt": "When driving at night and another vehicle approaches with their lights on, you should:",
+   "options": [
+    "Speed up to get through the intersection quickly.",
+    "Stare directly into the oncoming vehicle's headlights.",
+    "Flash your headlights repeatedly to signal the other driver.",
+    "Look slightly to the right and reduce your speed."
+   ],
+   "correct_idx": 3,
+   "answer": "Look slightly to the right and reduce your speed.",
+   "quote": "When driving at night and another vehicle approaches with their lights on you should: __________________\n______________________________________________________________________",
+   "chip": "NH § 6.16 New Hampshire Driver's Manual 43",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0085",
+   "unit_id": "NH § 6.16",
+   "kind": "recall",
+   "prompt": "What must individuals holding an out-of-state license do before being issued a New Hampshire driver's license?",
+   "options": [
+    "renew their out-of-state license",
+    "surrender their out-of-state license",
+    "register their out-of-state license",
+    "display their out-of-state license"
+   ],
+   "correct_idx": 1,
+   "answer": "surrender their out-of-state license",
+   "quote": "Individuals holding an out-of-state license shall not be issued their New Hampshire driver's license until they\n____________________ their out-of-state license.",
+   "chip": "NH § 6.16 New Hampshire Driver's Manual 43",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0086",
+   "unit_id": "NH § 3.16",
+   "kind": "recall",
+   "prompt": "When preparing to make a turn, what should a driver do to ensure they are aware of their surroundings?",
+   "options": [
+    "Turn their head in the direction of the turn before turning the wheel.",
+    "Avoid looking to the sides until after the turn is completed.",
+    "Keep their eyes fixed on the rearview mirror throughout the turn.",
+    "Only look at the vehicle directly in front of them before turning."
+   ],
+   "correct_idx": 0,
+   "answer": "Turn their head in the direction of the turn before turning the wheel.",
+   "quote": "VISUAL SEARCH\nSomething for drivers to remember: turn your\nhead before you turn the wheel. Drivers need\nto be aware of what is happening around their\nvehicle.",
+   "chip": "NH § 3.16 VISUAL SEARCH",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0087",
+   "unit_id": "NH § 3.16",
+   "kind": "recall",
+   "prompt": "When driving behind a large vehicle, what should a driver do to ensure they can see far enough down the road?",
+   "options": [
+    "Adjust their speed and road position to avoid being blinded by the vehicle ahead.",
+    "Stay in the same lane and maintain the same speed as the large vehicle.",
+    "Look only at the road directly ahead and ignore the sides.",
+    "Signal early to let the large vehicle know they are changing lanes."
+   ],
+   "correct_idx": 0,
+   "answer": "Adjust their speed and road position to avoid being blinded by the vehicle ahead.",
+   "quote": "Drivers should avoid getting into situations that\ncould limit how far they can see down the road,\nlike following too close to a larger vehicle. If a\ndriver is behind a large vehicle, they should adjust\ntheir speed and road position.",
+   "chip": "NH § 3.16 VISUAL SEARCH",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0088",
+   "unit_id": "NH § 6.17",
+   "kind": "recall",
+   "prompt": "What must a driver have to operate a motorcycle in New Hampshire?",
+   "options": [
+    "A special permit for motorcycle operation",
+    "A separate motorcycle driver's license",
+    "A motorcycle endorsement on their driver's license",
+    "A certificate of motorcycle training completion"
+   ],
+   "correct_idx": 2,
+   "answer": "A motorcycle endorsement on their driver's license",
+   "quote": "To operate a motorcycle, you must have a ______________________________.",
+   "chip": "NH § 6.17 New Hampshire Driver's Manual 44",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0089",
+   "unit_id": "NH § 6.17",
+   "kind": "recall",
+   "prompt": "When you come to an intersection and the traffic light changes from green to yellow, what should you do?",
+   "options": [
+    "Turn on your hazard lights and stop immediately.",
+    "Prepare to stop if it is safe to do so.",
+    "Continue through the intersection at the same speed.",
+    "Accelerate quickly to clear the intersection."
+   ],
+   "correct_idx": 1,
+   "answer": "Prepare to stop if it is safe to do so.",
+   "quote": "71. What should you do when you come to an intersection and the traffic light changes from green to yellow?\n___________________________________________________",
+   "chip": "NH § 6.17 New Hampshire Driver's Manual 44",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0090",
+   "unit_id": "NH § 6.17",
+   "kind": "recall",
+   "prompt": "When making a right turn, you should be in which lane?",
+   "options": [
+    "the leftmost lane",
+    "any lane closest to the curb",
+    "the middle lane",
+    "the rightmost lane"
+   ],
+   "correct_idx": 3,
+   "answer": "the rightmost lane",
+   "quote": "To make a right turn, you should be in the ____________________ lane.",
+   "chip": "NH § 6.17 New Hampshire Driver's Manual 44",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0091",
+   "unit_id": "NH § 3.17",
+   "kind": "recall",
+   "prompt": "When driving on a road with pedestrians in crosswalks and bicyclists nearby, what should a driver do to ensure safety?",
+   "options": [
+    "Provide adequate stopping space for pedestrians in crosswalks and space around the vehicle for bicyclists.",
+    "Ignore the presence of pedestrians and bicyclists if the road is clear, as long as there is no immediate danger.",
+    "Drive quickly to reduce the time spent near pedestrians and bicyclists, but maintain a safe distance at all times.",
+    "Signal only when changing lanes, not when approaching crosswalks, and assume other road users will yield to you."
+   ],
+   "correct_idx": 0,
+   "answer": "Provide adequate stopping space for pedestrians in crosswalks and space around the vehicle for bicyclists.",
+   "quote": "Provide adequate stopping space for\npedestrians in crosswalks, and space around\nthe vehicle for bicyclists, children playing in\nand around the roadways, joggers, and\npedestrians walking along the side of the road.",
+   "chip": "NH § 3.17 Following Distance",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0092",
+   "unit_id": "NH § 3.17",
+   "kind": "recall",
+   "prompt": "When following another vehicle on the road, how can a driver determine if they are maintaining a safe following distance?",
+   "options": [
+    "Count the seconds it takes for the vehicle ahead to pass a stationary object and ensure it takes at least three seconds before you reach the same object.",
+    "Count the seconds it takes for the vehicle ahead to pass a stationary object and ensure it takes at least two seconds before you reach the same object.",
+    "Count the seconds it takes for the vehicle ahead to pass a stationary object and ensure it takes at least four seconds before you reach the same object.",
+    "Count the seconds it takes for the vehicle ahead to pass a stationary object and ensure it takes at least five seconds before you reach the same object."
+   ],
+   "correct_idx": 2,
+   "answer": "Count the seconds it takes for the vehicle ahead to pass a stationary object and ensure it takes at least four seconds before you reach the same object.",
+   "quote": "Not pass the stationary point before counting\nto one-thousand-four.",
+   "chip": "NH § 3.17 Following Distance",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0093",
+   "unit_id": "NH § 3.17",
+   "kind": "recall",
+   "prompt": "When following a large vehicle at night, what should a driver do to stay safe?",
+   "options": [
+    "Stay in the same lane even if the vehicle ahead moves slightly.",
+    "Drive directly behind the vehicle without changing lanes.",
+    "Keep enough space on the sides so you can move left or right if needed.",
+    "Reduce your speed to match the vehicle ahead exactly."
+   ],
+   "correct_idx": 2,
+   "answer": "Keep enough space on the sides so you can move left or right if needed.",
+   "quote": "Space on the sides of the vehicle allows drivers\nto move right or left. Drivers should:",
+   "chip": "NH § 3.17 Following Distance",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0094",
+   "unit_id": "NH § 3.18",
+   "kind": "recall",
+   "prompt": "When backing up in a parking lot, what should a driver do first?",
+   "options": [
+    "Ensure the vehicle's engine is running.",
+    "Check for pedestrians before backing up.",
+    "Look in the rearview mirror only.",
+    "Signal other drivers to move aside."
+   ],
+   "correct_idx": 1,
+   "answer": "Check for pedestrians before backing up.",
+   "quote": "Always check for pedestrians\nbefore backing, especially in parking lots or\nplaces where there are many pedestrians.",
+   "chip": "NH § 3.18 Backing up Always check for pedestrians",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0095",
+   "unit_id": "NH § 3.18",
+   "kind": "recall",
+   "prompt": "What should a driver do when a person using a harnessed guide dog is attempting to cross the roadway?",
+   "options": [
+    "Honk the horn to alert the person crossing the street.",
+    "Come to a complete stop and use extra caution when proceeding.",
+    "Speed up to pass the person before they begin crossing.",
+    "Ignore the person and continue driving as usual."
+   ],
+   "correct_idx": 1,
+   "answer": "Come to a complete stop and use extra caution when proceeding.",
+   "quote": "New Hampshire law requires drivers to come to a\ncomplete stop whenever a person who is carrying\na white cane (the international symbol of\nblindness) or using a harnessed guide dog is\nattempting to cross a roadway.",
+   "chip": "NH § 3.18 Backing up Always check for pedestrians",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0096",
+   "unit_id": "NH § 3.19",
+   "kind": "recall",
+   "prompt": "When approaching a bicyclist on a wet roadway, what should a driver do?",
+   "options": [
+    "Assume the bicyclist will move out of the way if you honk your horn, even on a wet roadway.",
+    "Avoid turning sharply in front of the bicyclist and do not force them off the road.",
+    "Speed up to pass the bicyclist quickly and safely, assuming they will move out of the way.",
+    "Signal to the bicyclist to move out of the way if they are in your lane, even if the road is wet."
+   ],
+   "correct_idx": 1,
+   "answer": "Avoid turning sharply in front of the bicyclist and do not force them off the road.",
+   "quote": "Avoid turning sharply in front of a bicyclist and\ndo not force a bicyclist off the road.",
+   "chip": "NH § 3.19 Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0097",
+   "unit_id": "NH § 3.19",
+   "kind": "recall",
+   "prompt": "When backing up near a school or residential area, what should a driver do to ensure safety?",
+   "options": [
+    "Only check for bicyclists if you hear them.",
+    "Check for bicyclists in your path before backing.",
+    "Back up quickly to avoid delays.",
+    "Assume bicyclists will avoid your path."
+   ],
+   "correct_idx": 1,
+   "answer": "Check for bicyclists in your path before backing.",
+   "quote": "You should check for bicyclists in your path\nbefore backing. Be especially cautious near\nschools or residential areas where bicyclists\nmay be present.\nMOTORCYCLES",
+   "chip": "NH § 3.19 Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0098",
+   "unit_id": "NH § 4.0",
+   "kind": "recall",
+   "prompt": "What should a driver do if they are feeling extremely tired or fatigued?",
+   "options": [
+    "Continue driving if they feel only slightly tired.",
+    "Drive slowly and take frequent short breaks.",
+    "Drink coffee and push through the fatigue.",
+    "Avoid operating a vehicle while they are tired or fatigued."
+   ],
+   "correct_idx": 3,
+   "answer": "Avoid operating a vehicle while they are tired or fatigued.",
+   "quote": "Drivers should avoid operating\na vehicle while they are tired or fatigued.\nA driver's physical condition is very important.",
+   "chip": "NH § 4.0 New Hampshire Driver's Manual 7",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0099",
+   "unit_id": "NH § 2.0",
+   "kind": "recall",
+   "prompt": "What type of sign is used to indicate specific laws that drivers must obey, such as rules for traffic direction, lane use, and speed?",
+   "options": [
+    "A warning sign",
+    "A regulatory sign",
+    "A route number sign",
+    "A guide sign"
+   ],
+   "correct_idx": 1,
+   "answer": "A regulatory sign",
+   "quote": "These signs tell a\ndriver about specific laws that must be obeyed,\nsuch as rules for traffic direction, lane use,\nturning, speed, parking, and other special\nsituations. Some regulatory signs have a red\ncircle with a red slash over a symbol, which\nprohibit certain actions.",
+   "chip": "NH § 2.0 Railroad Crossings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0100",
+   "unit_id": "NH § 1.1",
+   "kind": "recall",
+   "prompt": "Under what condition is a driver with a Youth Operator License in New Hampshire NOT allowed to operate a motor vehicle?",
+   "options": [
+    "When operating between the hours of 1:00 am and 4:00 am",
+    "When using a hands-free mobile phone to navigate to a destination",
+    "When driving with more than one passenger who is 25 years of age or older",
+    "When driving with a licensed adult who is at least 25 years of age"
+   ],
+   "correct_idx": 0,
+   "answer": "When operating between the hours of 1:00 am and 4:00 am",
+   "quote": "In addition to any other restrictions, the holder of\na Youth Operator License, who is under the age\nof 18 years of age shall NOT operate a motor\nvehicle:\nBetween the hours of 1:00 am and 4:00 am;\nWith more than one passenger less than 25\nyears of age who is not a member of the\ndriver's family unless accompanied by a\nlicensed, responsible adult who is at least 25\nyears of age during the first six (6) months\nholding the license; and",
+   "chip": "NH § 1.1 Manual excerpt 2",
+   "section": "license"
+  },
+  {
+   "id": "pm.0101",
+   "unit_id": "NH § 6.2",
+   "kind": "recall",
+   "prompt": "When learning to drive in New Hampshire, who should a student driver practice with on the road?",
+   "options": [
+    "A licensed, responsible adult age 21 years or older",
+    "A licensed, responsible adult age 30 years or older",
+    "A licensed, responsible adult age 18 years or older",
+    "A licensed, responsible adult age 25 years or older"
+   ],
+   "correct_idx": 3,
+   "answer": "A licensed, responsible adult age 25 years or older",
+   "quote": "Each section should be\nstudied and applied in conjunction with training\nand practice out on the road with a driver\neducation instructor or a licensed, responsible\nadult age 25 years or older. Motor vehicle drivers\nshould use this manual to become familiar with\nNew Hampshire rules and laws.",
+   "chip": "NH § 6.2 Manual excerpt 3",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0102",
+   "unit_id": "NH § 1.2",
+   "kind": "recall",
+   "prompt": "What is required for New Hampshire residents who wish to board a domestic flight after May 7, 2025?",
+   "options": [
+    "A non-driver identification card must be presented to board a domestic flight.",
+    "A valid passport can be used as identification for boarding a domestic flight.",
+    "A REAL ID compliant New Hampshire Driver's License is required for boarding a domestic flight.",
+    "A New Hampshire license plate is required to board a domestic flight."
+   ],
+   "correct_idx": 1,
+   "answer": "A valid passport can be used as identification for boarding a domestic flight.",
+   "quote": "NH residents are not required to\nhold a REAL ID compliant identification since other\nforms of identification, such as a Passport, will be\naccepted for airplane boarding and for other federal\npurposes.",
+   "chip": "NH § 1.2 Military",
+   "section": "license"
+  },
+  {
+   "id": "pm.0103",
+   "unit_id": "NH § 6.3",
+   "kind": "recall",
+   "prompt": "What happens to an applicant who fails the road test but passes the vision test during the licensing process in New Hampshire?",
+   "options": [
+    "The applicant is issued a 60-day temporary driver's license immediately upon passing the vision test.",
+    "The applicant is allowed to take the road test again the very next day without any waiting period.",
+    "The applicant is required to retake the vision test before retesting, even though they already passed it during the licensing process.",
+    "The applicant is given an appointment to retest not sooner than ten days from the failed test."
+   ],
+   "correct_idx": 3,
+   "answer": "The applicant is given an appointment to retest not sooner than ten days from the failed test.",
+   "quote": "Fail: If either the knowledge test or road test is\nnot successfully completed, the applicant will be\nprovided with an appointment to retest not sooner\nthan ten days from the failed test.",
+   "chip": "NH § 6.3 Automated Knowledge Test The",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0104",
+   "unit_id": "NH § 5.3",
+   "kind": "recall",
+   "prompt": "If you are involved in a crash and there are no injuries, what should you do first?",
+   "options": [
+    "Leave the scene quickly to avoid being held responsible.",
+    "Call 911 immediately, even if there are no injuries.",
+    "Check for injuries and then continue driving to a nearby gas station.",
+    "Stop and, if possible, move the vehicle off the road to keep traffic moving."
+   ],
+   "correct_idx": 3,
+   "answer": "Stop and, if possible, move the vehicle off the road to keep traffic moving.",
+   "quote": "If possible, move the vehicle off the road so\nthat traffic is not blocked from passing the site\nof the crash.\nCall 911 if there are injuries.",
+   "chip": "NH § 5.3 FINANCIAL RESPONSIBILITY",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0105",
+   "unit_id": "NH § 6.4",
+   "kind": "recall",
+   "prompt": "What is required for a person under 18 to obtain a driver's license in New Hampshire?",
+   "options": [
+    "A letter of recommendation from a local law enforcement officer.",
+    "A signed statement from a school principal confirming the applicant's maturity.",
+    "Proof of completion of a driver's education course from a private institution.",
+    "Written permission from a parent, guardian, or responsible adult."
+   ],
+   "correct_idx": 3,
+   "answer": "Written permission from a parent, guardian, or responsible adult.",
+   "quote": "New Hampshire law states that no person under\nthe age of 18 years shall be issued a driver's\nlicense unless the person's father, mother, or\nguardian, or, in the event there is no parent or\nguardian, another responsible adult, gives written\npermission for the issuance of such license,\ninsurance coverage is presented at the time of\napplication or the person under 18 is\nemancipated by marriage.",
+   "chip": "NH § 6.4 WHAT TO BRING TO THE TESTS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0106",
+   "unit_id": "NH § 3.5",
+   "kind": "recall",
+   "prompt": "What should a driver do when approaching a narrow and single lane bridge?",
+   "options": [
+    "Look for warning signs and yield to the first driver to reach the bridge.",
+    "Assume the bridge has no restrictions and proceed without checking for signs.",
+    "Increase speed to cross the bridge quickly and avoid delays.",
+    "Ignore oncoming traffic and take the bridge without yielding."
+   ],
+   "correct_idx": 0,
+   "answer": "Look for warning signs and yield to the first driver to reach the bridge.",
+   "quote": "Take turns crossing the\nbridge; generally the first driver to the bridge has\nright-of-way.\nOpen Bridge Gratings or Steel Bridges: These\ncan reduce traction of a vehicle.",
+   "chip": "NH § 3.5 Hydroplaning",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0107",
+   "unit_id": "NH § 3.6",
+   "kind": "recall",
+   "prompt": "When using a vehicle's blind spot monitor and warning system, what should a driver do before making a lane change?",
+   "options": [
+    "Rely solely on the blind spot warning sounds.",
+    "Always check their mirrors and look over their shoulders.",
+    "Ignore the warning if the mirrors are clear.",
+    "Depend only on the visual display from the monitor."
+   ],
+   "correct_idx": 1,
+   "answer": "Always check their mirrors and look over their shoulders.",
+   "quote": "The warnings provided can be helpful to the\ndriver when making a lane change but the driver\nshould still always check their mirrors and look\nover their shoulders before doing so.\nCurve speed warning: Warns the driver when\nthey are approaching a curve or exit on the road\ntoo quickly.",
+   "chip": "NH § 3.6 Backing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0108",
+   "unit_id": "NH § 6.11",
+   "kind": "recall",
+   "prompt": "What must a driver ensure about their load to comply with New Hampshire law and avoid dangerous situations on the road?",
+   "options": [
+    "The load must be cleared of snow and ice before driving on the road.",
+    "The load must be properly inflated to ensure it does not cause a crash.",
+    "The load must be covered with fenders or mud guards to prevent snow and ice from accumulating.",
+    "The load must be securely fastened so nothing can slide, shift, fall, or become airborne."
+   ],
+   "correct_idx": 3,
+   "answer": "The load must be securely fastened so nothing can slide, shift, fall, or become airborne.",
+   "quote": "A load must be securely fastened and is only considered secure when nothing\ncan slide, shift, fall or sift onto the roadway, or\nbecome airborne.\nTOWING A TRAILER",
+   "chip": "NH § 6.11 TOWING A TRAILER",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0109",
+   "unit_id": "NH § 6.12",
+   "kind": "recall",
+   "prompt": "What should a driver do when using collision warning systems in a vehicle?",
+   "options": [
+    "Use the warning system as an additional tool, but not rely on it completely.",
+    "Turn off the warning system to avoid distractions.",
+    "Depend fully on the warning system to prevent collisions automatically.",
+    "Ignore the warning system and rely only on mirrors and head checks."
+   ],
+   "correct_idx": 0,
+   "answer": "Use the warning system as an additional tool, but not rely on it completely.",
+   "quote": "Drivers should not\nbecome complacent and dependent on these\ntechnologies alone and should not solely depend\non it.",
+   "chip": "NH § 6.12 Following Distance",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0110",
+   "unit_id": "NH § 6.13",
+   "kind": "recall",
+   "prompt": "If your vehicle begins to skid and then stops, what should you do next?",
+   "options": [
+    "Steer sharply to the side to regain control immediately.",
+    "Straighten the front wheels and steer back in the original direction of travel.",
+    "Hold the steering wheel steady and wait for the skid to stop on its own.",
+    "Accelerate to regain traction as quickly as possible."
+   ],
+   "correct_idx": 1,
+   "answer": "Straighten the front wheels and steer back in the original direction of travel.",
+   "quote": "Once the vehicle stops skidding, straighten the\nfront wheels and steer back in the original\ndirection of travel.\nUNEVEN SURFACE DROP-OFFS",
+   "chip": "NH § 6.13 Braking & ABS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0111",
+   "unit_id": "NH § 6.13",
+   "kind": "recall",
+   "prompt": "If your vehicle begins to skid, what should you do first to help regain control?",
+   "options": [
+    "Accelerate to increase traction.",
+    "Steer sharply to the left to correct the skid.",
+    "Ease up on the accelerator.",
+    "Hold the steering wheel firmly and do not steer."
+   ],
+   "correct_idx": 2,
+   "answer": "Ease up on the accelerator.",
+   "quote": "Once\nthe vehicle begins to skid, a driver has little\ncontrol of the vehicle. If the vehicle begins to skid,\ndrivers should:\nEase up on the accelerator.",
+   "chip": "NH § 6.13 Braking & ABS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0112",
+   "unit_id": "NH § 6.15",
+   "kind": "recall",
+   "prompt": "When a police vehicle with lights and sirens approaches and pulls in behind your vehicle as you are pulling off to the side of the road, what must you do?",
+   "options": [
+    "Immediately exit the vehicle and wait for the officer to approach.",
+    "Keep the engine running and turn on the hazard flashers.",
+    "Come to a complete stop and place the vehicle in park.",
+    "Turn on your headlights and continue driving slowly to the nearest exit."
+   ],
+   "correct_idx": 2,
+   "answer": "Come to a complete stop and place the vehicle in park.",
+   "quote": "POLICE/TRAFFIC STOPS\nIf an approaching police vehicle with lights and/or\nsirens engaged pulls in behind a vehicle pulling off\nto the side of the road, a driver must:\n\nCome to a complete stop and place the vehicle\nin park.",
+   "chip": "NH § 6.15 Manual excerpt 16",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0113",
+   "unit_id": "NH § 3.16",
+   "kind": "recall",
+   "prompt": "When driving, how much following distance should a driver maintain between their vehicle and the vehicle in front of them to reduce the risk of a collision?",
+   "options": [
+    "A minimum following distance of at least three seconds between their car and the vehicle in front.",
+    "A minimum following distance of at least two seconds between their car and the vehicle in front.",
+    "A minimum following distance of at least five seconds between their car and the vehicle in front.",
+    "A minimum following distance of at least four seconds between their car and the vehicle in front."
+   ],
+   "correct_idx": 3,
+   "answer": "A minimum following distance of at least four seconds between their car and the vehicle in front.",
+   "quote": "Drivers\nshould always try to keep a\nminimum following distance\nof at least four seconds\nbetween their car and the\nvehicle in front.",
+   "chip": "NH § 3.16 VISUAL SEARCH",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0114",
+   "unit_id": "NH § 3.9",
+   "kind": "recall",
+   "prompt": "When approaching a shared center turn lane marked by a sign, what is the correct use of this lane?",
+   "options": [
+    "It can be used for any type of traffic movement as needed, including through traffic and passing other vehicles when it is safe to do so.",
+    "It can be used for through traffic as long as no vehicles are present, and it is also suitable for passing when the way is clear.",
+    "It is for right turns only and can be used for passing when safe, but not for left turns.",
+    "It is reserved for left turns only and should not be used for through traffic or passing."
+   ],
+   "correct_idx": 3,
+   "answer": "It is reserved for left turns only and should not be used for through traffic or passing.",
+   "quote": "Shared Center Turn Lane: Shared center lanes\nare for left turns only. This sign tells a driver\nwhere a lane is reserved for the use of left turning\nvehicles from either direction and is not to be\nused for through traffic or passing other vehicles.",
+   "chip": "NH § 3.9 Single, Broken (Dotted) Lines These lines",
+   "section": "rules"
+  }
+ ]
+}

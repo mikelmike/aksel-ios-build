@@ -1,0 +1,1017 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "ok_driver_handbook",
+ "sections": {
+  "conditions": 17,
+  "laws": 10,
+  "license": 12,
+  "rules": 12,
+  "signs": 5,
+  "vehicle": 3
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "OK § 6.0",
+   "kind": "recall",
+   "prompt": "What is required for an Oklahoma resident to legally operate a vehicle on Oklahoma's roads?",
+   "options": [
+    "Completing a driver education course online",
+    "Obtaining a temporary permit from a city official",
+    "Having an Oklahoma Driver License",
+    "Passing a written test at a local library"
+   ],
+   "correct_idx": 2,
+   "answer": "Having an Oklahoma Driver License",
+   "quote": "If you are an Oklahoma resident, you\nmust have an Oklahoma Driver License\nto operate a car, truck or motorcycle.",
+   "chip": "OK § 6.0 OKLAHOMA",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "OK § 6.0",
+   "kind": "recall",
+   "prompt": "Under what condition is a person eligible to be granted the privilege of operating a motor vehicle in Oklahoma?",
+   "options": [
+    "By passing a written test only and completing other necessary steps",
+    "By demonstrating knowledge and the ability to operate a vehicle safely",
+    "By paying a fee to the Department of Public Safety and meeting other requirements",
+    "By being a resident of Oklahoma for at least one year and fulfilling additional criteria"
+   ],
+   "correct_idx": 1,
+   "answer": "By demonstrating knowledge and the ability to operate a vehicle safely",
+   "quote": "This privilege is granted only\nto people who can show they have the\nknowledge and the ability to operate\ntheir vehicles safely. Abuse of the\nprivilege may result in the loss of your\nOklahoma Driver License.",
+   "chip": "OK § 6.0 OKLAHOMA",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "OK § 5.0",
+   "kind": "recall",
+   "prompt": "What is a legal requirement for all Oklahoma drivers and vehicle owners regarding auto liability insurance?",
+   "options": [
+    "All drivers must carry a minimum of $50,000 in liability coverage for injury or death of one person.",
+    "All drivers must carry a minimum of $25,000 in liability coverage for injury or death of two or more persons.",
+    "All drivers must carry a minimum of $25,000 in liability coverage for injury or death of one person.",
+    "All drivers must carry a minimum of $10,000 in liability coverage for injury or death of two or more persons."
+   ],
+   "correct_idx": 1,
+   "answer": "All drivers must carry a minimum of $25,000 in liability coverage for injury or death of two or more persons.",
+   "quote": "All Oklahoma drivers and/or vehicle\nowners are required by law to carry the\nminimum limits of liability for this state:\n$25,000 for injury or death of two or more\npersons.\n$50,000 for injury or death of two or more\npersons\n$25,000 of property damage",
+   "chip": "OK § 5.0 REGISTRATION, TAG AND TITLE",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "OK § 5.0",
+   "kind": "recall",
+   "prompt": "What is a possible consequence for a driver in Oklahoma who fails to provide proof of liability insurance when requested by a law enforcement officer?",
+   "options": [
+    "A mandatory attendance at a traffic safety course",
+    "A fine of up to $250.00, 30 days in jail or both",
+    "A requirement to install a warning light on the vehicle",
+    "A temporary suspension of the driver's license for 6 months"
+   ],
+   "correct_idx": 1,
+   "answer": "A fine of up to $250.00, 30 days in jail or both",
+   "quote": "Law or failure to produce\nproof of insurance to a\nlaw enforcement officer\nor Service Oklahoma\nrepresentative upon\nrequest can result in--\nA fine of up to $250.00,\n30 days in jail or both",
+   "chip": "OK § 5.0 REGISTRATION, TAG AND TITLE",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "OK § 1.0",
+   "kind": "recall",
+   "prompt": "When applying for an Oklahoma driver's license in person at a Driver Testing Facility, which of the following is an acceptable form of primary identification?",
+   "options": [
+    "A photocopy of a valid Oklahoma driver's license",
+    "A marriage certificate with a name change",
+    "A certified U.S. birth certificate",
+    "A notarized copy of a U.S. birth certificate"
+   ],
+   "correct_idx": 2,
+   "answer": "A certified U.S. birth certificate",
+   "quote": "For your primary ID, you must show an\noriginal or certified document such as:\nCertified U.S. birth certificate.\nA valid, unexpired U.S.",
+   "chip": "OK § 1.0 Manual excerpt 1",
+   "section": "license"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "OK § 1.0",
+   "kind": "recall",
+   "prompt": "Under what condition is an Oklahoma Driver License NOT required for a nonresident who is at least 16 years old?",
+   "options": [
+    "If they are applying for a commercial driver's license in Oklahoma.",
+    "If they are employed full-time in Oklahoma but live in another state.",
+    "If they are properly licensed to drive in their home state or country.",
+    "If they are visiting Oklahoma for a short vacation."
+   ],
+   "correct_idx": 2,
+   "answer": "If they are properly licensed to drive in their home state or country.",
+   "quote": "An Oklahoma License is NOT required for:\n1. Nonresidents at least 16 years old who\nare properly licensed to drive in their home\nstate or country.",
+   "chip": "OK § 1.0 Manual excerpt 1",
+   "section": "license"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "OK § 3.0",
+   "kind": "recall",
+   "prompt": "When parking on a hill with a curb, which method is required to prevent your vehicle from rolling?",
+   "options": [
+    "Park with the wheels turned toward the curb and disengage the parking brake.",
+    "Park with the wheels turned away from the curb and engage the parking brake.",
+    "Park with the wheels turned away from the curb and disengage the parking brake.",
+    "Park with the wheels turned toward the curb and engage the parking brake."
+   ],
+   "correct_idx": 3,
+   "answer": "Park with the wheels turned toward the curb and engage the parking brake.",
+   "quote": "Parallel Parking Parking and Starting on a Hill",
+   "chip": "OK § 3.0 Passenger Restraint System",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "OK § 2.0",
+   "kind": "recall",
+   "prompt": "What is the legal consequence if a driver intentionally damages a traffic sign in Oklahoma and causes personal injury?",
+   "options": [
+    "The person may receive a warning and a small fine, but no criminal charges will be filed.",
+    "The person may be charged with a felony and face up to 2 years in prison and a $1,000 fine.",
+    "The person may be required to repair the sign at their own expense and attend a traffic safety course.",
+    "The person may be issued a traffic citation and a $50 fine, with no further legal consequences."
+   ],
+   "correct_idx": 1,
+   "answer": "The person may be charged with a felony and face up to 2 years in prison and a $1,000 fine.",
+   "quote": "If the action results in personal injury to or death of any person, the person or\npersons responsible for such action shall be guilty of a felony punishable by imprisonment for not\nmore than 2 years and a fine of $1,000.00 or both such fine and imprisonment.",
+   "chip": "OK § 2.0 A LINE THROUGH IT--",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "OK § 2.0",
+   "kind": "recall",
+   "prompt": "Under what condition is it allowed to park in a space marked 'HANDICAPPED'?",
+   "options": [
+    "If you have a disabled license plate or disability placard",
+    "If you are parked for less than five minutes",
+    "If you are helping a friend who is disabled",
+    "If the space is not occupied by a disabled person"
+   ],
+   "correct_idx": 0,
+   "answer": "If you have a disabled license plate or disability placard",
+   "quote": "Do\nnot park or stop your\nvehicle in a parking space\nreserved for disabled\npeople unless you have a\ndisabled license plate or\ndisability placard.\nCENTER\nLANE\nONLY",
+   "chip": "OK § 2.0 A LINE THROUGH IT--",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "OK § 8.0",
+   "kind": "recall",
+   "prompt": "When should a driver dim their high beam headlights to low beams while driving on a rural road with no streetlights?",
+   "options": [
+    "Within 500 feet of an oncoming vehicle",
+    "Within 200 feet of an oncoming vehicle",
+    "Within 1000 feet of an oncoming vehicle",
+    "Within 1500 feet of an oncoming vehicle"
+   ],
+   "correct_idx": 2,
+   "answer": "Within 1000 feet of an oncoming vehicle",
+   "quote": "Dim your high\nbeam headlights to low beams within 1000 feet of an oncoming\nvehicle or within 600 feet of the vehicle you are following. Use your\nheadlights:\nWhen a road sign states that headlights must be used.",
+   "chip": "OK § 8.0 HEADLIGHT BEAMS PROPERLY",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "OK § 8.0",
+   "kind": "recall",
+   "prompt": "When going down a steep hill, what should a driver do to maintain control of the vehicle?",
+   "options": [
+    "Hold the clutch down continuously to prevent rolling backward.",
+    "Coast with the clutch engaged to reduce engine strain.",
+    "Put the car in a lower gear to use engine braking.",
+    "Keep the car in neutral and use the brakes heavily."
+   ],
+   "correct_idx": 2,
+   "answer": "Put the car in a lower gear to use engine braking.",
+   "quote": "When going down steep hills, put your car in a lower gear.\nCoasting on a downgrade with the clutch engaged or the vehicle in neutral is a violation of\nOS Title 47, Chapter 11-1107.",
+   "chip": "OK § 8.0 HEADLIGHT BEAMS PROPERLY",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "OK § 8.0",
+   "kind": "recall",
+   "prompt": "When adjusting your seat for safe and effective driving, what should you prioritize?",
+   "options": [
+    "Making sure the radio is set to a comfortable volume",
+    "Ensuring you can reach the pedals easily and have good vision",
+    "Adjusting the air conditioning to a preferred temperature",
+    "Placing a cup holder on the floor for easy access"
+   ],
+   "correct_idx": 1,
+   "answer": "Ensuring you can reach the pedals easily and have good vision",
+   "quote": "Adjust the seat to a comfortable position so you can reach the pedals easily and have good\nvision.\nAdjust the rearview mirror so that you can see the road behind.",
+   "chip": "OK § 8.0 HEADLIGHT BEAMS PROPERLY",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "OK § 6.1",
+   "kind": "recall",
+   "prompt": "Beginning May 7, 2025, what document will be required to board a domestic flight within the United States?",
+   "options": [
+    "A standard driver's license issued before May 7, 2025",
+    "A photocopy of a valid government-issued ID",
+    "A REAL ID License or Identification Card or a valid U.S. Passport",
+    "A notarized letter of verification from a local official"
+   ],
+   "correct_idx": 2,
+   "answer": "A REAL ID License or Identification Card or a valid U.S. Passport",
+   "quote": "Beginning May 7, 2025, a REAL ID License or Identification\nCard or valid federal identification document (i.e., U.S.\nPassport) will be required to:\nBoard a domestic flight",
+   "chip": "OK § 6.1 Manual excerpt 2",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "OK § 6.1",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in Oklahoma, which of the following must you bring to prove you are eligible to establish residency?",
+   "options": [
+    "A doctor's statement about your physical health.",
+    "Proof of U.S. citizenship as required by federal law.",
+    "A certificate showing you completed a driver's education course.",
+    "A copy of your Social Security Number."
+   ],
+   "correct_idx": 1,
+   "answer": "Proof of U.S. citizenship as required by federal law.",
+   "quote": "States, including military bases, you must\nprovide proof of citizenship pursuant to\nthe laws of the United States. No license\nshall be issued to any immigrant whose\ndocumentation indicates the immigrant\nis a visitor or is not eligible to establish\nresidency.",
+   "chip": "OK § 6.1 Manual excerpt 2",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "OK § 5.1",
+   "kind": "recall",
+   "prompt": "Under Oklahoma law, what must a driver ensure about a security verification form presented as proof of insurance?",
+   "options": [
+    "It can be any form that appears to be valid.",
+    "It must be handwritten by the driver's insurance agent.",
+    "It must be obtained from the Oklahoma Department of Transportation.",
+    "It must have been issued by an insurance company or agent."
+   ],
+   "correct_idx": 3,
+   "answer": "It must have been issued by an insurance company or agent.",
+   "quote": "You may only\npresent a security verification form for proof\nof insurance which has been issued by an\ninsurance company or agent.\nTIP: It is wise to verify that a current insurance\nverification form is in any vehicle you drive,\nregardless of who owns it, because you may\nbe arrested and have your driving privileges\nsuspended if you are operating it without\ninsurance.",
+   "chip": "OK § 5.1 Compulsory Liability Insurance--If you",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "OK § 5.1",
+   "kind": "recall",
+   "prompt": "Under Oklahoma law, what must a driver do if they are involved in a collision where there is any injury or property damage of $500 or more?",
+   "options": [
+    "Show proof of liability insurance to the other driver and people involved in the collision.",
+    "File a police report and wait for the insurance company to handle the rest.",
+    "Submit a written report to the Oklahoma Department of Transportation within 72 hours.",
+    "Pay the full cost of any damages immediately at the scene of the collision."
+   ],
+   "correct_idx": 0,
+   "answer": "Show proof of liability insurance to the other driver and people involved in the collision.",
+   "quote": "If you are in a collision, you must\nshow your proof of liability insurance to the\nother driver and the other people involved. You\nshould write down the information from the\nother driver's security verification form and the\ndriver's complete name, driver license number\nand date of birth for driver and owner for your\nown protection.",
+   "chip": "OK § 5.1 Compulsory Liability Insurance--If you",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "OK § 1.0",
+   "kind": "recall",
+   "prompt": "When applying for a driver's license in Oklahoma and your name has changed due to marriage, what must you do before the change is reflected on your license?",
+   "options": [
+    "Provide a marriage certificate showing the new name as stated on the document.",
+    "Include a letter from your employer verifying the name change.",
+    "Submit a notarized affidavit from the county clerk confirming the name change.",
+    "Send a copy of your new passport with the updated name to the DMV."
+   ],
+   "correct_idx": 0,
+   "answer": "Provide a marriage certificate showing the new name as stated on the document.",
+   "quote": "A name change resulting\nfrom marriage, court order or divorce\nshall appear on the driver license or\nidentification card exactly\nas stated on the marriage\ncertificate, court order or divorce decree.",
+   "chip": "OK § 1.0 Manual excerpt 1",
+   "section": "license"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "OK § 1.1",
+   "kind": "recall",
+   "prompt": "When applying for an Oklahoma driver's license with an expired Oklahoma ID card, which document must be provided if the applicant wishes to use a name different from the one on their source document?",
+   "options": [
+    "A certified name change decree issued by a court or governmental body",
+    "A notarized statement explaining the name change and providing proof of identity",
+    "A utility bill showing the new name and confirming the applicant's current address",
+    "A photocopy of a valid driver's license from another state showing the new name"
+   ],
+   "correct_idx": 0,
+   "answer": "A certified name change decree issued by a court or governmental body",
+   "quote": "If\na customer wishes to establish a name other\nthan the name that appears on a source\ndocument, the customer must provide\nevidence of the name change through the\npresentation of documents issued by a\ncourt, governmental body or other entity as\ndetermined by Service Oklahoma.",
+   "chip": "OK § 1.1 Oklahoma license or Oklahoma ID card",
+   "section": "license"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "OK § 1.1",
+   "kind": "recall",
+   "prompt": "When applying for an Oklahoma driver license or ID card, which of the following is allowed on the card?",
+   "options": [
+    "A person's legal first and last name only",
+    "A person's full name including a title such as 'Reverend'",
+    "A person's name with a religious title such as 'Pastor'",
+    "A person's name with a nickname in parentheses"
+   ],
+   "correct_idx": 0,
+   "answer": "A person's legal first and last name only",
+   "quote": "Titles or ecclesiastical names will not be\nplaced on a driver license or an identification\ncard.",
+   "chip": "OK § 1.1 Oklahoma license or Oklahoma ID card",
+   "section": "license"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "OK § 3.1",
+   "kind": "recall",
+   "prompt": "You are approaching an intersection with a stop sign. What must you do before entering the intersection?",
+   "options": [
+    "Slow down and be ready to stop if needed, letting oncoming vehicles pass first.",
+    "Continue through the intersection without stopping if no vehicles are present.",
+    "Come to a complete stop and yield to all traffic and pedestrians before proceeding.",
+    "Stop only if there is a vehicle already in the intersection."
+   ],
+   "correct_idx": 2,
+   "answer": "Come to a complete stop and yield to all traffic and pedestrians before proceeding.",
+   "quote": "Added below a stop\nsign, means all traffic\napproaching this\nintersection must stop.\nYIELD: RED AND WHITE",
+   "chip": "OK § 3.1 Manual excerpt 2",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "OK § 2.1",
+   "kind": "recall",
+   "prompt": "Under what condition is it legally allowed to sound your horn in Oklahoma?",
+   "options": [
+    "To show frustration when another driver cuts you off",
+    "To warn of an emergency situation or for other safety reasons",
+    "To signal other drivers during heavy traffic",
+    "To alert pedestrians at a crosswalk"
+   ],
+   "correct_idx": 1,
+   "answer": "To warn of an emergency situation or for other safety reasons",
+   "quote": "Horn may still be sounded for emergency\nsituations or for other safety reasons",
+   "chip": "OK § 2.1 Crossings within a Quiet Zone may have",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "OK § 2.1",
+   "kind": "recall",
+   "prompt": "You are driving near a construction zone and see a flagperson holding a stop sign. What should you do?",
+   "options": [
+    "Slow down and proceed cautiously through the construction zone.",
+    "Move to the right lane and stop until the flagperson gives a signal.",
+    "Continue driving forward and look for workers or machinery ahead.",
+    "Stop in your lane and wait for the flagperson to signal you to go."
+   ],
+   "correct_idx": 3,
+   "answer": "Stop in your lane and wait for the flagperson to signal you to go.",
+   "quote": "When instructed to stop, stop in your lane. Don't veer right or left.\nDo not attempt to move forward until the flagperson signals you to go.",
+   "chip": "OK § 2.1 Crossings within a Quiet Zone may have",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "OK § 6.2",
+   "kind": "recall",
+   "prompt": "What is a requirement for someone under 18 applying for an Oklahoma driver permit?",
+   "options": [
+    "A custodial parent or legal guardian must sign the consent form.",
+    "The applicant must complete the application online.",
+    "The applicant must be at least 16 years old.",
+    "The applicant must have a valid Oklahoma driver license."
+   ],
+   "correct_idx": 0,
+   "answer": "A custodial parent or legal guardian must sign the consent form.",
+   "quote": "You\nmust have a custodial parent or legal guardian sign the consent form if you are under 18.\nFor more information regarding the types of Class D driver licenses and ID cards and their requirements, visit our web page.",
+   "chip": "OK § 6.2 Identification",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "OK § 6.2",
+   "kind": "recall",
+   "prompt": "What is a key requirement for completing Parent-Taught Driver Education in Oklahoma?",
+   "options": [
+    "Students only need to complete 20 hours of classroom training and 30 hours of driving.",
+    "Students must complete 30 hours of classroom training and 55 hours of behind-the-wheel training.",
+    "Students can complete the program in less than 30 days if they work quickly.",
+    "Students may skip classroom training if they have prior driving experience."
+   ],
+   "correct_idx": 1,
+   "answer": "Students must complete 30 hours of classroom training and 55 hours of behind-the-wheel training.",
+   "quote": "Students are required to complete 30\nhours of classroom training and 55 hours\nof actual behind-the-wheel training, which\nis all programmed into the curriculum of\napproved providers.",
+   "chip": "OK § 6.2 Identification",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "OK § 5.2",
+   "kind": "recall",
+   "prompt": "According to Oklahoma law, what should a driver do to ensure safety while driving in cold weather on highways?",
+   "options": [
+    "Close the fresh-air vent to keep the interior warm and comfortable.",
+    "Open the fresh-air vent to prevent fogging and maintain visibility.",
+    "Turn off the heater to reduce fuel consumption.",
+    "Use the defrost feature on the windshield only when necessary."
+   ],
+   "correct_idx": 1,
+   "answer": "Open the fresh-air vent to prevent fogging and maintain visibility.",
+   "quote": "On the highways in cold weather, open the fresh-air vent.",
+   "chip": "OK § 5.2 CHAPTER 11",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "OK § 5.2",
+   "kind": "recall",
+   "prompt": "What should a driver do if they begin to feel drowsy and dizzy while driving in heavy traffic?",
+   "options": [
+    "Continue driving but reduce speed and increase the distance from other vehicles while keeping a close watch on the road ahead.",
+    "Drink a caffeinated beverage and continue driving without stopping, relying on the stimulant to help maintain focus and alertness.",
+    "Turn on the air conditioning to its highest setting and keep the windows closed to try to stay alert and avoid further exposure to exhaust fumes.",
+    "Pull off the road, park and turn off the motor. Open your windows. Relax or get out and walk around until you feel better."
+   ],
+   "correct_idx": 3,
+   "answer": "Pull off the road, park and turn off the motor. Open your windows. Relax or get out and walk around until you feel better.",
+   "quote": "Pull off the road, park and turn off the motor. Open your windows. Relax\nor get out and walk around until you feel better. A child or passenger\novercome with carbon monoxide may require artificial respiration or\nmedical attention.",
+   "chip": "OK § 5.2 CHAPTER 11",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "OK § 1.2",
+   "kind": "recall",
+   "prompt": "How long must a learner permit holder wait before taking the driving test in Oklahoma?",
+   "options": [
+    "30 days after the permit is issued",
+    "60 days after the permit is issued",
+    "90 days after the permit is issued",
+    "14 days after the permit is issued"
+   ],
+   "correct_idx": 0,
+   "answer": "30 days after the permit is issued",
+   "quote": "The\ndriving test can be taken 30 days after the permit is issued. You can only take the driving test three times\nafter the date of eligibility.",
+   "chip": "OK § 1.2 License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "OK § 1.2",
+   "kind": "recall",
+   "prompt": "If a driver has taken the driving test three times after becoming eligible, how long must they wait before being eligible to re-test?",
+   "options": [
+    "They can re-test immediately after the third failed attempt.",
+    "They can re-test the next business day if they have a valid learner permit.",
+    "They can re-test once every 15 days after the third failed attempt.",
+    "They must possess a valid Oklahoma Learner permit for 30 days before re-testing."
+   ],
+   "correct_idx": 3,
+   "answer": "They must possess a valid Oklahoma Learner permit for 30 days before re-testing.",
+   "quote": "After three times, you must possess a valid\nOklahoma Learner permit for 30 days before you are eligible to re-test. You can take the test once every 30\ndays.",
+   "chip": "OK § 1.2 License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "OK § 3.2",
+   "kind": "recall",
+   "prompt": "You see a warning sign with black letters on a yellow background that says 'Divided highway ahead with a center strip (median). Keep to the right.' What should you do?",
+   "options": [
+    "Stay to the right of the center divider.",
+    "Make a U-turn in the intersection ahead.",
+    "Drive into the roadway ahead even if it's marked one-way.",
+    "Cross the center line to overtake other vehicles."
+   ],
+   "correct_idx": 0,
+   "answer": "Stay to the right of the center divider.",
+   "quote": "Divided highway ahead with\na center strip (median). Keep\nto the right.",
+   "chip": "OK § 3.2 BLACK AND WHITE RECTANGLES",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "OK § 3.2",
+   "kind": "recall",
+   "prompt": "You see a sign ahead showing a black and white rectangle with the message 'Merge. Other traffic may be moving into your lane.' What should you do?",
+   "options": [
+    "Ignore the sign and continue at the same speed, believing the merge will not affect you.",
+    "Be ready to change your speed and lane so other drivers can merge safely.",
+    "Signal other drivers to stop before merging, taking control of the situation yourself.",
+    "Speed up to clear the merge area quickly, assuming other drivers will yield to you."
+   ],
+   "correct_idx": 1,
+   "answer": "Be ready to change your speed and lane so other drivers can merge safely.",
+   "quote": "Merge. Other traffic may be\nmoving into your lane. Be\nready to change your speed\nand lane so other drivers can\nmerge safely.\nSCHOOL",
+   "chip": "OK § 3.2 BLACK AND WHITE RECTANGLES",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "OK § 2.2",
+   "kind": "recall",
+   "prompt": "You are approaching a highway-rail crossing with flashing lights and a lowered gate. What should you do?",
+   "options": [
+    "Cross immediately if the lights are flashing but the gate is still raised, as long as you do not see a train approaching.",
+    "Stop before the gate is lowered and remain stopped until the lights stop flashing and the gate is raised.",
+    "Slow down and proceed across when the lights stop flashing, but only after ensuring all tracks are clear and no trains are coming.",
+    "Drive through quickly if no train is visible, but only after checking both ways for oncoming trains."
+   ],
+   "correct_idx": 1,
+   "answer": "Stop before the gate is lowered and remain stopped until the lights stop flashing and the gate is raised.",
+   "quote": "Gates and Flashing Signals--Stop when the lights begin to flash and before the gate is lowered\nacross your lane. Remain stopped until the gates are raised and lights have stopped flashing.\nStop Sign--Stop completely and look both ways before driving across the tracks.",
+   "chip": "OK § 2.2 Warning Devices for Highway-Rail Crossings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "OK § 6.3",
+   "kind": "recall",
+   "prompt": "When taking a driver's skills test in Oklahoma, under what condition would the examiner decide not to conduct the test?",
+   "options": [
+    "If the driver is unable to perform parallel parking correctly.",
+    "If the roads are considered slick or hazardous by the examiner.",
+    "If the driver fails to use turn signals during the test.",
+    "If the driver does not understand traffic signs and markings."
+   ],
+   "correct_idx": 1,
+   "answer": "If the roads are considered slick or hazardous by the examiner.",
+   "quote": "Skills tests will not be conducted when roads are considered by the examiner to be slick or\nhazardous. 260:135-5-42 (c)(2).",
+   "chip": "OK § 6.3 WHAT TO EXPECT",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "OK § 6.3",
+   "kind": "recall",
+   "prompt": "When taking a driving skills test in Oklahoma, which of the following must you do to prepare for the test?",
+   "options": [
+    "Take the test exclusively at a commercial driver training school to ensure proper evaluation.",
+    "Use a motorcycle for the test if it is your preferred mode of transportation.",
+    "Show the security verification form and ensure the car has a valid tag.",
+    "Bring a passenger along for the test to assist with navigation and provide support."
+   ],
+   "correct_idx": 2,
+   "answer": "Show the security verification form and ensure the car has a valid tag.",
+   "quote": "The car you are using must have a valid tag and you must show the security\nverification form. The car must be in proper mechanical condition.",
+   "chip": "OK § 6.3 WHAT TO EXPECT",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "OK § 6.3",
+   "kind": "recall",
+   "prompt": "What must a person know when applying for an Oklahoma Driver License or ID card if they have been issued a Social Security Number?",
+   "options": [
+    "They must know their Social Security Number.",
+    "They must know the address where the license will be mailed.",
+    "They must have a valid passport on hand.",
+    "They must provide a copy of their birth certificate."
+   ],
+   "correct_idx": 0,
+   "answer": "They must know their Social Security Number.",
+   "quote": "If you have been issued a Social Security Number, you must\nknow your number when you apply for an Oklahoma Driver License or ID card. This\nnumber will not appear on your license or ID card.",
+   "chip": "OK § 6.3 WHAT TO EXPECT",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "OK § 6.3",
+   "kind": "recall",
+   "prompt": "What must a person do if they fail the written driver's license test in Oklahoma?",
+   "options": [
+    "Wait at least one day before retesting.",
+    "Contact the local police department for approval.",
+    "Retest immediately without waiting.",
+    "Take an oral test the same day."
+   ],
+   "correct_idx": 0,
+   "answer": "Wait at least one day before retesting.",
+   "quote": "If you fail the written test, by law you must wait at least one day before retesting.\nDRIVING TEST--You must show that you can drive legally and safely on streets and\nhighways.",
+   "chip": "OK § 6.3 WHAT TO EXPECT",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "OK § 5.3",
+   "kind": "recall",
+   "prompt": "After a minor crash with no injuries, what must a driver do if their vehicle is blocking traffic?",
+   "options": [
+    "Move the vehicle or have it moved immediately.",
+    "Take photos and exchange information before moving the vehicle.",
+    "Leave the scene to avoid further delays in traffic.",
+    "Call 911 and wait for assistance before moving the vehicle."
+   ],
+   "correct_idx": 0,
+   "answer": "Move the vehicle or have it moved immediately.",
+   "quote": "If the crash is minor and your vehicle is blocking the flow of traffic, you\nmust move it or have it moved.",
+   "chip": "OK § 5.3 YOUR RESPONSIBILITIES AFTER A CRASH",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "OK § 1.3",
+   "kind": "recall",
+   "prompt": "What is a requirement for obtaining a Class D learner permit in Oklahoma if you are enrolled in the Parent-Taught Driver Education Program?",
+   "options": [
+    "You must complete a driver education course at a commercial driver education school.",
+    "You must have held a learner permit for at least 180 days.",
+    "You must bring the SOK-approved Parent-Taught Affidavit and a purchase receipt for the course.",
+    "You must present a Work Zone Safe completion certificate."
+   ],
+   "correct_idx": 2,
+   "answer": "You must bring the SOK-approved Parent-Taught Affidavit and a purchase receipt for the course.",
+   "quote": "If participating in the Parent-Taught Driver Education Program, you\nmust bring the SOK-approved Parent-Taught Affidavit and a purchase receipt for the course.\nClass D",
+   "chip": "OK § 1.3 License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "OK § 3.3",
+   "kind": "recall",
+   "prompt": "You see an advance warning sign indicating railroad tracks ahead. What should you do as you approach the tracks?",
+   "options": [
+    "Accelerate to clear the tracks quickly, assuming there is no train approaching.",
+    "Slow down and be prepared to stop within 15-50 feet of the first track.",
+    "Continue at your current speed unless you see a train, but do not stop unless required by law.",
+    "Stop immediately, even if no train is visible, and wait until you are certain it is safe to proceed."
+   ],
+   "correct_idx": 1,
+   "answer": "Slow down and be prepared to stop within 15-50 feet of the first track.",
+   "quote": "This advance warning sign lets you know you are\napproaching railroad tracks. Slow down and be prepared\nto stop within 15-50 feet of the first track. If your view is\nblocked in either direction, drive very slowly until you\ncan see down the track.",
+   "chip": "OK § 3.3 Manual excerpt 4",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "OK § 3.3",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Deer Crossing Pedestrian Crossing.' What should you do next?",
+   "options": [
+    "Slow down and prepare to stop.",
+    "Continue at the current speed.",
+    "Check your mirrors and change lanes immediately.",
+    "Speed up to clear the area quickly."
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down and prepare to stop.",
+   "quote": "Deer Crossing Pedestrian Crossing. Slow\ndown and prepare to stop.",
+   "chip": "OK § 3.3 Manual excerpt 4",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "OK § 3.3",
+   "kind": "recall",
+   "prompt": "You see diagonal stripes sloping downward to the right on a warning sign. Which direction should you steer your vehicle?",
+   "options": [
+    "Stop immediately",
+    "Steer to the left",
+    "Steer to the right",
+    "Continue straight ahead"
+   ],
+   "correct_idx": 2,
+   "answer": "Steer to the right",
+   "quote": "Pass to the left\nStripes sloping downward to the right mean bear to the right. Stripes sloping downward to the left mean bear to the left.\nThe diagonal stripes on a warning sign or barricade show the direction in which the traffic is to pass.",
+   "chip": "OK § 3.3 Manual excerpt 4",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "OK § 6.4",
+   "kind": "recall",
+   "prompt": "What is the purpose of checking the YES box on the Driver License application in Oklahoma?",
+   "options": [
+    "To notify the state that you are a veteran and wish to have the veteran logo on your license.",
+    "To request a special design on the license for personal identification purposes.",
+    "To indicate your decision to be an organ and tissue donor, which is legally recognized on the license.",
+    "To request a duplicate license if the original is lost or damaged."
+   ],
+   "correct_idx": 2,
+   "answer": "To indicate your decision to be an organ and tissue donor, which is legally recognized on the license.",
+   "quote": "Checking the YES box will cause a red heart\nto be printed on the face of the Driver\nLicense or Identification Card. This is a legal document and can be the only document\nrequired to authorize the recovery and transplantation of your organs and/or tissue if\nyou should become an eligible donor.",
+   "chip": "OK § 6.4 OKLAHOMA",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "OK § 6.4",
+   "kind": "recall",
+   "prompt": "What must a person provide to request the veteran logo on their Oklahoma driver license or ID card?",
+   "options": [
+    "A copy of their high school diploma",
+    "A valid Uniformed Services Identity card",
+    "A recent utility bill in their name",
+    "A letter of recommendation from a military officer"
+   ],
+   "correct_idx": 1,
+   "answer": "A valid Uniformed Services Identity card",
+   "quote": "Anyone requesting the logo must show proof of present or past military service by\npresenting one of the following documents to any licensed operator:\nA valid Uniformed Services Identity card;\nA United States Department of Defense Form (DD)214, (DD)215 or a World War II discharge\ndocument WD AGO Form or NavPers Form that shows a discharge status of \"honorable\" or\n\"general under honorable conditions\";\nA United States Department of Veterans Affairs photo identification card; or\nAn Oklahoma Army or Air National Guard NGB Form 22.",
+   "chip": "OK § 6.4 OKLAHOMA",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "OK § 5.4",
+   "kind": "recall",
+   "prompt": "Why is mixing alcohol with other drugs particularly dangerous while driving?",
+   "options": [
+    "Because it reduces the time it takes for alcohol to leave the body and may lead to faster intoxication.",
+    "Because the combination can multiply the harmful effects on concentration and coordination.",
+    "Because it helps the driver feel more alert and清醒, but may cause unpredictable side effects.",
+    "Because it increases the driver's ability to focus on the road and reduces reaction time significantly."
+   ],
+   "correct_idx": 1,
+   "answer": "Because the combination can multiply the harmful effects on concentration and coordination.",
+   "quote": "Mixing drugs can be especially dangerous, because they react with each other and multiply\nthe harmful effects on your concentration and coordination. This is especially true when one of\nthose drugs is alcohol.",
+   "chip": "OK § 5.4 DRUGS AFFECT YOUR DRIVING",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "OK § 5.4",
+   "kind": "recall",
+   "prompt": "Which of the following is a true statement about how drugs can affect a driver's ability to operate a vehicle safely?",
+   "options": [
+    "Most drivers are not unaffected by prescription medications when driving, even if they are taken as directed, as they can still impair reaction time and concentration.",
+    "Over-the-counter medications can sometimes affect a driver's reaction time or concentration, depending on the individual and the medication's effects.",
+    "Even a small amount of alcohol or drugs can reduce a driver's ability to judge a driving situation, decide what to do, and act quickly.",
+    "The effects of drugs on a driver can vary greatly depending on the person, the time of day, and other factors, and are not always the same."
+   ],
+   "correct_idx": 2,
+   "answer": "Even a small amount of alcohol or drugs can reduce a driver's ability to judge a driving situation, decide what to do, and act quickly.",
+   "quote": "Even a small amount of\nalcohol or drugs will reduce your ability to judge a driving situation, decide what to do and act\nquickly.\nMixing drugs can be especially dangerous, because they react with each other and multiply\nthe harmful effects on your concentration and coordination.",
+   "chip": "OK § 5.4 DRUGS AFFECT YOUR DRIVING",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "OK § 1.4",
+   "kind": "recall",
+   "prompt": "Under Oklahoma law, what is the maximum piston displacement allowed for a motorcycle or motor scooter operated by someone with a restricted motorcycle license?",
+   "options": [
+    "A motorcycle or motor scooter with a piston displacement of no more than 400 cc.",
+    "A motorcycle or motor scooter with a piston displacement of no more than 150 cc.",
+    "A motorcycle or motor scooter with a piston displacement of no more than 300 cc.",
+    "A motorcycle or motor scooter with a piston displacement of no more than 250 cc."
+   ],
+   "correct_idx": 2,
+   "answer": "A motorcycle or motor scooter with a piston displacement of no more than 300 cc.",
+   "quote": "This license is restricted to a motor scooter or motorcycle\nwith a piston displacement of no more than 300 cc (cubic centimeters). You may ride only between\nthe hours of 4:30 a.m.",
+   "chip": "OK § 1.4 License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "OK § 1.4",
+   "kind": "recall",
+   "prompt": "What requirement must a 14- or 15-year-old applicant meet before obtaining a motorcycle learner permit in Oklahoma?",
+   "options": [
+    "The applicant must be accompanied by a licensed motorcycle rider during all practice sessions until they reach the age of 16, as required by Oklahoma law.",
+    "The applicant must complete a state-approved motorcycle safety course before applying for a learner permit, but this is not a requirement for obtaining the permit itself.",
+    "The applicant must provide proof of at least one year of driving experience in any vehicle type, including motorcycles, prior to applying for a learner permit.",
+    "The application must be signed by a custodial parent or legal guardian who agrees to comply with the license conditions and assumes financial and legal responsibility."
+   ],
+   "correct_idx": 3,
+   "answer": "The application must be signed by a custodial parent or legal guardian who agrees to comply with the license conditions and assumes financial and legal responsibility.",
+   "quote": "Your application must be signed by a custodial parent\nor legal guardian who must agree that the conditions imposed upon the license will be complied with\nand who must also be willing to assume financial and legal responsibility if you violate the law, damage\nproperty or cause personal injury while riding your cycle.",
+   "chip": "OK § 1.4 License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "OK § 3.4",
+   "kind": "recall",
+   "prompt": "You are in a turning-only lane with a green arrow lit. What must you do before turning?",
+   "options": [
+    "Wait for the green arrow before making the turn.",
+    "Check for oncoming traffic and proceed when safe.",
+    "Make the turn immediately if no pedestrians are present.",
+    "Turn only if the red light has turned off."
+   ],
+   "correct_idx": 0,
+   "answer": "Wait for the green arrow before making the turn.",
+   "quote": "If\nyou are in a turning-only lane, you must wait for the arrow. You\ncan only make the turn indicated by the arrow unless there are\nsigns with other information.",
+   "chip": "OK § 3.4 SERVICE SIGNS--",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "OK § 3.4",
+   "kind": "recall",
+   "prompt": "You approach an intersection with a traffic light that turns yellow. What should you do?",
+   "options": [
+    "Speed up to get through the intersection before the light turns red.",
+    "Stop if you can do so safely before entering the crosswalk.",
+    "Enter the intersection quickly and continue through without stopping.",
+    "Ignore the light and proceed as if it were green."
+   ],
+   "correct_idx": 1,
+   "answer": "Stop if you can do so safely before entering the crosswalk.",
+   "quote": "Yellow Light: Steady--Warning! The light is about to turn\nred! You must stop if you can stop safely before entering the\ncrosswalk at the intersection. Adjust your speed as you approach\nso that you can come to a smooth stop if needed.",
+   "chip": "OK § 3.4 SERVICE SIGNS--",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "OK § 6.5",
+   "kind": "recall",
+   "prompt": "What must a driver do if they change their name or address to avoid possible license suspension?",
+   "options": [
+    "Send a written notice to the Department of Public Safety.",
+    "Update the information on the next license renewal application.",
+    "Inform the local law enforcement agency of the change.",
+    "Notify Service Oklahoma immediately of the change in name or address."
+   ],
+   "correct_idx": 3,
+   "answer": "Notify Service Oklahoma immediately of the change in name or address.",
+   "quote": "Failure to notify Service\n\nOklahoma when you\nchange your name or\naddress can result in\nthe suspension of your\nlicense without your\nreceiving notice of the\nsuspension.\nUNAUTHORIZED",
+   "chip": "OK § 6.5 License Examiner for an original, renewal or",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "OK § 6.5",
+   "kind": "recall",
+   "prompt": "What must a driver do within 10 days of moving to a new address in Oklahoma to keep their license valid?",
+   "options": [
+    "Submit a certified name change document to Service Oklahoma.",
+    "Notify Service Oklahoma by reporting to a local licensed operator, online, or by mail.",
+    "Update their address on their driver license but not inform Service Oklahoma.",
+    "Inform the Department of Public Safety verbally within 10 days."
+   ],
+   "correct_idx": 1,
+   "answer": "Notify Service Oklahoma by reporting to a local licensed operator, online, or by mail.",
+   "quote": "Required by Law--When you move, you must\nnotify Service Oklahoma within 10 days, either\nby reporting to your local licensed operator,\nonline at our website or by writing to:",
+   "chip": "OK § 6.5 License Examiner for an original, renewal or",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "OK § 6.5",
+   "kind": "recall",
+   "prompt": "If a person's driver license has been expired for more than one year, what must they do to renew it?",
+   "options": [
+    "Mail in their application with a copy of their expired license and a valid U.S. passport, but this is only an option if the license is not expired for more than one year.",
+    "Visit a Service Oklahoma location or a licensed operator location that accepts a certified birth certificate or U.S. passport.",
+    "Contact a local law enforcement office to submit their expired license and proof of identity, which is not required by the Oklahoma Department of Public Safety.",
+    "Renew online using their permanent resident card and current immigration documents, but only if they are not more than one year expired."
+   ],
+   "correct_idx": 1,
+   "answer": "Visit a Service Oklahoma location or a licensed operator location that accepts a certified birth certificate or U.S. passport.",
+   "quote": "If your license is expired over 1 year, you must\nvisit a Service Oklahoma location or a licensed\noperator location who is approved to accept\na certified birth certificate or United States\npassport.\nCHANGING YOUR",
+   "chip": "OK § 6.5 License Examiner for an original, renewal or",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "OK § 5.5",
+   "kind": "recall",
+   "prompt": "What effect does alcohol have on a driver's ability to control a vehicle?",
+   "options": [
+    "Alcohol increases a driver's reflexes and improves their reaction time.",
+    "Alcohol reduces a driver's ability to see clearly and makes them less alert.",
+    "Alcohol helps drivers make better decisions and judge distances more accurately.",
+    "Alcohol has no effect on a driver's ability to control their vehicle."
+   ],
+   "correct_idx": 1,
+   "answer": "Alcohol reduces a driver's ability to see clearly and makes them less alert.",
+   "quote": "Alcohol slows your reflexes and reaction time,\nreduces your ability to see clearly and makes you less alert. As the amount of alcohol in your\nbody increases, your judgment will worsen and your driving skill will decrease.",
+   "chip": "OK § 5.5 Motorcycles",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "OK § 1.5",
+   "kind": "recall",
+   "prompt": "What happens if a new teen driver is convicted of a moving violation while under the GDL program?",
+   "options": [
+    "They will be immediately moved to the next GDL level after the conviction.",
+    "They will be required to attend a driver education course within 30 days.",
+    "They will lose their driver's license for 6 months starting from the date of conviction.",
+    "They will remain at their current GDL level until 6 months from the date of conviction has passed."
+   ],
+   "correct_idx": 3,
+   "answer": "They will remain at their current GDL level until 6 months from the date of conviction has passed.",
+   "quote": "A You will remain at your current GDL level\n(learner or intermediate) until 6 months\nfrom the date of conviction has elapsed.",
+   "chip": "OK § 1.5 NEW GRADUATED",
+   "section": "license"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "OK § 1.5",
+   "kind": "recall",
+   "prompt": "In Oklahoma, which type of driving instruction is included in the graduated driver licensing program?",
+   "options": [
+    "Parent-taught driver education",
+    "Driving school programs for senior citizens",
+    "Commercial driving instruction only",
+    "Driving lessons provided by a licensed instructor"
+   ],
+   "correct_idx": 0,
+   "answer": "Parent-taught driver education",
+   "quote": "Oklahoma, including parent-taught driver\neducation and commercial driving schools.\nCHAPTER 1",
+   "chip": "OK § 1.5 NEW GRADUATED",
+   "section": "license"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "OK § 3.5",
+   "kind": "recall",
+   "prompt": "You are approaching an intersection with a green light. What should you do if slowing down or stopping is needed to avoid a collision?",
+   "options": [
+    "Ignore the traffic signal and follow the pedestrian signs only.",
+    "Speed up to clear the intersection quickly.",
+    "Adjust your speed so you can slow down or stop if the light changes.",
+    "Continue at the same speed since you have the green light."
+   ],
+   "correct_idx": 2,
+   "answer": "Adjust your speed so you can slow down or stop if the light changes.",
+   "quote": "Adjust your speed as you approach an intersection so that you can slow\ndown or stop if the light changes. Even though you may have the green\nlight, always put safety first and yield the right-of-way if yielding will\nprevent a collision, even if the other person is wrong.",
+   "chip": "OK § 3.5 Turn",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "OK § 3.5",
+   "kind": "recall",
+   "prompt": "You approach an intersection with a flashing red arrow pointing left. What should you do?",
+   "options": [
+    "Turn left immediately if no vehicles are coming.",
+    "Stop and wait for a green signal before turning left.",
+    "Proceed through the intersection as long as the way is clear.",
+    "Slow down and look both ways before turning left."
+   ],
+   "correct_idx": 1,
+   "answer": "Stop and wait for a green signal before turning left.",
+   "quote": "Flashing Red Arrow: Stop! - In general, the red arrow means\nthat all turns in the direction of the arrow are prohibited. You\nmust wait for a green signal before turning.\nFlashing Yellow Light: Caution!--Slow down, look in both\ndirections and drive slowly and carefully through the\nintersection.",
+   "chip": "OK § 3.5 Turn",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "OK § 3.5",
+   "kind": "recall",
+   "prompt": "You are waiting to make a left turn from a one-way street onto a two-way street. The traffic light shows a yellow broken line in your lane. What should you do?",
+   "options": [
+    "You may only proceed if the lane is completely clear of all vehicles.",
+    "You must wait for the light to turn green before moving.",
+    "You should not leave the curb and must stay behind the stop line.",
+    "You may proceed to turn left after yielding to oncoming traffic."
+   ],
+   "correct_idx": 3,
+   "answer": "You may proceed to turn left after yielding to oncoming traffic.",
+   "quote": "Yellow broken line:\n\nTwo-lane, two-way\ntraffic, passing permitted.",
+   "chip": "OK § 3.5 Turn",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "OK § 6.6",
+   "kind": "recall",
+   "prompt": "What restriction applies to a rider under 16 operating a motorcycle with a piston displacement of 300cc or less in Oklahoma?",
+   "options": [
+    "They may ride only between 9:00 a.m. and 4:30 p.m. and cannot carry a passenger.",
+    "They may ride only between 4:30 a.m. and 9:00 p.m. and can carry a passenger.",
+    "They may ride only between 4:30 a.m. and 9:00 p.m. and cannot carry a passenger.",
+    "They may ride at any time of day and can carry a passenger."
+   ],
+   "correct_idx": 2,
+   "answer": "They may ride only between 4:30 a.m. and 9:00 p.m. and cannot carry a passenger.",
+   "quote": "Riders under 16\nare restricted to a motor scooter or\nmotorcycle with piston displacement\nof no more than 300cc, to ride only\nbetween 4:30 a.m. and 9:00 p.m. You\ncannot carry a passenger. If the motor\nscooter or motorcycle is less than\n150cc, there is an additional restriction\nthat you may not exceed 35 mph and\ncannot ride on a highway where a\nminimum speed limit is established\nand posted.",
+   "chip": "OK § 6.6 Motorcycles",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "OK § 6.6",
+   "kind": "recall",
+   "prompt": "Under Oklahoma's graduated driver license restriction 'T', when is driving allowed outside of the 5 a.m. to 10 p.m. window?",
+   "options": [
+    "When the driver is accompanied by a licensed driver at least 21 years old.",
+    "When the driver is under 18 and has no passengers in the vehicle.",
+    "When the driver is traveling to a social event after 10 p.m.",
+    "When the driver has a valid motorcycle endorsement on their license."
+   ],
+   "correct_idx": 0,
+   "answer": "When the driver is accompanied by a licensed driver at least 21 years old.",
+   "quote": "Unless for activities related to\nschool, church or work or any time\naccompanied by licensed driver at least\n21 years old. One passenger or only\npeople who live in the driver's home\nor any passenger if accompanied by\nlicensed driver at least 21 years old\nin the front passenger seat.",
+   "chip": "OK § 6.6 Motorcycles",
+   "section": "conditions"
+  }
+ ]
+}

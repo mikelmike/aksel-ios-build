@@ -1,0 +1,1086 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "ks_driver_handbook",
+ "sections": {
+  "conditions": 13,
+  "driver": 2,
+  "license": 6,
+  "rules": 18,
+  "signs": 6,
+  "vehicle": 10,
+  "laws": 8
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "KS § 6.0",
+   "kind": "recall",
+   "prompt": "What is the minimum age requirement for a non-commercial Class C driver's permit in Kansas if the applicant has completed driver's education and 25 of the required 50 hours of practice driving?",
+   "options": [
+    "17 years of age",
+    "15 years of age",
+    "18 years of age",
+    "16 years of age"
+   ],
+   "correct_idx": 1,
+   "answer": "15 years of age",
+   "quote": "Driver Licenses\nCommercial Class A, B or C (Interstate): 21 years of age or older\nCommercial Class A, B or C (Intrastate): 18 years of age or older\nNon-Commercial Class A or B: 18 years of age or older\nNon-Commercial Class C: 17 years of age or older\nNon-Commercial Class C (Restricted): 15 years of age, completed driver's education,\ncompleted (25 of the) 50 hours of practice driving while accompanied by an adult, 21 years of\nage or older, 10 of those 50 at night.",
+   "chip": "KS § 6.0 Driver Licenses",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "KS § 6.0",
+   "kind": "recall",
+   "prompt": "What is the minimum age required to obtain a Non-Commercial Class C (Less Restricted Farm Permit) in Kansas?",
+   "options": [
+    "14 years of age, completed 50 hours of practice driving while accompanied by an adult, 21 years of age or older; 10 of those at night",
+    "16 years of age, completed 30 hours of practice driving while accompanied by an adult, 21 years of age or older; 10 of those at night",
+    "16 years of age, completed 50 hours of practice driving while accompanied by an adult, 21 years of age or older; 10 of those at night",
+    "15 years of age, completed 50 hours of practice driving while accompanied by an adult, 21 years of age or older; 10 of those at night"
+   ],
+   "correct_idx": 2,
+   "answer": "16 years of age, completed 50 hours of practice driving while accompanied by an adult, 21 years of age or older; 10 of those at night",
+   "quote": "Non-Commercial Class C or M 16 years of age, completed 50 hours of (Less Restricted\nPrivileges): practice driving while accompanied by an adult, 21 years of age or older; 10 of\nthose at night\nNon-Commercial Class C (Farm Permit): 14 or 15 years of age\nNon-Commercial Class C (Less Restricted Farm Permit)16 years of age, completed 50 hours of\npractice driving while accompanied by an adult, 21 years of age or older; 10 of those at night\nFor a more complete explanation of driving ages and requirements refer to\nhttps://www.ksrevenue.gov/dovgdl.html",
+   "chip": "KS § 6.0 Driver Licenses",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "KS § 6.0",
+   "kind": "recall",
+   "prompt": "Which of the following is an approved source for completing driver education in Kansas?",
+   "options": [
+    "An online driver education course that offers 8 hours of classroom instruction",
+    "A private driver education school that provides 6 hours of behind-the-wheel instruction only",
+    "A local, accredited school district approved by the Department of Education",
+    "A community college that offers a 12-hour driver education program online"
+   ],
+   "correct_idx": 2,
+   "answer": "A local, accredited school district approved by the Department of Education",
+   "quote": "The only programs that are approved by the State of Kansas for Driver Education purposes are programs\noffered through a local, accredited school districts which have been approved by the Department of\nEducation or approved private driver's education schools offering 8 hours of classroom instruction and 6\nhours of behind-the-wheel instruction.",
+   "chip": "KS § 6.0 Driver Licenses",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "KS § 6.0",
+   "kind": "recall",
+   "prompt": "How can a Kansas resident prepare for the non-commercial knowledge exam before visiting the driver's license office?",
+   "options": [
+    "Take the in-office knowledge exam during the first visit to the driver's license office.",
+    "Attend a driving class and receive a certificate to skip the knowledge exam.",
+    "Call the office and request a paper version of the knowledge exam to complete at home.",
+    "Complete the online knowledge exam and bring the passing results to the office."
+   ],
+   "correct_idx": 3,
+   "answer": "Complete the online knowledge exam and bring the passing results to the office.",
+   "quote": "Online Knowledge Exam\nThe Kansas Department of Revenue offers Kansans the ability to complete their non-commercial\nknowledge exam online, bring in their passing results, and eliminate the in-office knowledge exam. For\nmore information, and to see if you qualify, visit https://ks.knowtodrive.com.",
+   "chip": "KS § 6.0 Driver Licenses",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "KS § 4.0",
+   "kind": "recall",
+   "prompt": "What should a driver do if they begin to feel fatigued while driving on a long trip?",
+   "options": [
+    "Drink a large amount of coffee to stay awake for the entire trip.",
+    "Increase the volume of the radio to stay alert.",
+    "Continue driving but take a 10-minute break every 50 miles.",
+    "Stop driving and take a 15 to 20-minute nap in a safe parking area."
+   ],
+   "correct_idx": 3,
+   "answer": "Stop driving and take a 15 to 20-minute nap in a safe parking area.",
+   "quote": "Take a nap--find a safe parking area to take a 15 to 20-minute nap.\nConsume caffeine--the equivalent of 2 cups of coffee can increase alertness for several\nhours.",
+   "chip": "KS § 4.0 Fatigue",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "KS § 4.0",
+   "kind": "recall",
+   "prompt": "What is a recommended strategy to help reduce fatigue while driving during late-night hours?",
+   "options": [
+    "Listening to loud music for extended periods can eliminate the need for sleep.",
+    "Staying awake for long periods without breaks is the most effective way to prevent fatigue.",
+    "Consuming caffeine before taking a short nap can help reduce fatigue.",
+    "Driving between midnight and 6 a.m. is the best time to avoid fatigue."
+   ],
+   "correct_idx": 2,
+   "answer": "Consuming caffeine before taking a short nap can help reduce fatigue.",
+   "quote": "Try consuming caffeine before taking a short nap to get the benefits of both.\nDriving at night - Try not to drive late at night between the hours of midnight and 6 a.m.",
+   "chip": "KS § 4.0 Fatigue",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "KS § 1.0",
+   "kind": "recall",
+   "prompt": "A 14-year-old driver is allowed to drive directly to and from school under which condition?",
+   "options": [
+    "To and from school for a part-time job at a local store during non-school hours",
+    "Directly to and from school for participation in after-school sports, including practice and competitions",
+    "To and from school for a school-sponsored field trip that occurs outside of regular school hours",
+    "Directly to and from home and school, over the most direct route, for the purpose of attendance"
+   ],
+   "correct_idx": 3,
+   "answer": "Directly to and from home and school, over the most direct route, for the purpose of attendance",
+   "quote": "Driving Restrictions 14-15 Year Old's\nTo and from, or in connection with, any farm job, employment, or other farm related work\nDirectly to and from home and school, over the most direct route, for the purpose of attendance (Not\nschool activities)",
+   "chip": "KS § 1.0 Motorcycles",
+   "section": "license"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "KS § 1.0",
+   "kind": "recall",
+   "prompt": "Which of the following must a person provide when applying for a Kansas driver's permit for the first time?",
+   "options": [
+    "A completed application for a commercial driver's license",
+    "A certificate of completion from a driving competition",
+    "A letter from a local mayor confirming their residency",
+    "Proof of their current name, age, and address"
+   ],
+   "correct_idx": 3,
+   "answer": "Proof of their current name, age, and address",
+   "quote": "Are able to submit proof of name, age and address\nHave successfully completed an approved driver education course if underage (18) if applicable\nto Kansas\nHave parental/guardian consent if underage (18)\nPass required Driver's License exams/ knowledge exam may be completed online at\nhttps://ks.knowtodrive.com.",
+   "chip": "KS § 1.0 Motorcycles",
+   "section": "license"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "KS § 3.0",
+   "kind": "recall",
+   "prompt": "When preparing to turn or change lanes, how far in advance must a driver signal their intention according to Kansas law?",
+   "options": [
+    "At least 50 feet before making the actual move or turn",
+    "At least 100 feet before making the actual move or turn",
+    "At least 200 feet before making the actual move or turn",
+    "At least 75 feet before making the actual move or turn"
+   ],
+   "correct_idx": 1,
+   "answer": "At least 100 feet before making the actual move or turn",
+   "quote": "All signals must be given at least\n100 feet before making the actual move or turn. Signals should be held until you are ready to make the\nactual turn.",
+   "chip": "KS § 3.0 SIGNALING FOR STOPS AND TURNS (KSA 8-1548)",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "KS § 3.0",
+   "kind": "recall",
+   "prompt": "When approaching an emergency vehicle stopped on the side of the roadway with its emergency lights on, what must a driver do?",
+   "options": [
+    "You may pass as long as you do not cross the centerline.",
+    "You must stop completely and wait for the vehicle to move.",
+    "You must not pass within 100 feet of the emergency vehicle.",
+    "You must slow down but may pass if the way is clear."
+   ],
+   "correct_idx": 2,
+   "answer": "You must not pass within 100 feet of the emergency vehicle.",
+   "quote": "Within 100 feet of an emergency vehicle that is stopped on the side of the roadway and\nhas its emergency lights on.\nThe \"No Passing Zone\" is the only pennant-shaped warning sign.",
+   "chip": "KS § 3.0 SIGNALING FOR STOPS AND TURNS (KSA 8-1548)",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "KS § 3.0",
+   "kind": "recall",
+   "prompt": "When preparing to pass another vehicle, when should you return to the right lane?",
+   "options": [
+    "After you have passed and the other driver signals you to move back, even if you cannot see the entire front of their vehicle in your rearview mirror.",
+    "Wait until you can see the entire front of the vehicle you have just passed in your rearview mirror.",
+    "Once you are halfway past the other vehicle and assume it is safe to return to the right lane.",
+    "As soon as you complete the pass and feel safe, but without checking your rearview mirror to ensure the vehicle is fully clear."
+   ],
+   "correct_idx": 1,
+   "answer": "Wait until you can see the entire front of the vehicle you have just passed in your rearview mirror.",
+   "quote": "Do not\nreturn to the right lane too soon; wait until you can see the entire front of the vehicle you have just passed in\nyour rearview mirror. When your car is being overtaken, stay in your lane and don't increase speed:\nWithin 100 feet of a bridge, viaduct, or tunnel if your view is obstructed.",
+   "chip": "KS § 3.0 SIGNALING FOR STOPS AND TURNS (KSA 8-1548)",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "KS § 2.0",
+   "kind": "recall",
+   "prompt": "What should a driver do when approaching a work zone with a sign indicating 'Road Closed'?",
+   "options": [
+    "Tailgate the vehicle ahead to maintain traffic flow.",
+    "Reduce speed and be prepared to stop suddenly.",
+    "Ignore the sign if traffic is moving slowly.",
+    "Increase speed to clear the area quickly."
+   ],
+   "correct_idx": 1,
+   "answer": "Reduce speed and be prepared to stop suddenly.",
+   "quote": "Barrel Cone Tube Barrier Road Closed\nGive construction workers a \"brake.\" Reduce your speed in work zones and be prepared to stop suddenly.\nDo not tailgate in work zones.",
+   "chip": "KS § 2.0 Figure 61",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "KS § 2.0",
+   "kind": "recall",
+   "prompt": "You see a flagger ahead in a work zone. What must you do?",
+   "options": [
+    "Stop only if there is a red light from a temporary signal.",
+    "Speed up to pass the work zone quickly.",
+    "Ignore the flagger and continue at your current speed.",
+    "Follow the flagger's instructions for direction, speed, or stopping."
+   ],
+   "correct_idx": 3,
+   "answer": "Follow the flagger's instructions for direction, speed, or stopping.",
+   "quote": "In work zones, traffic may be controlled by a person with a sign or\nflag to tell you which direction to travel, to slow down or stop. You\nmust follow their instructions.\nBarriers, such as drums, cones, and tubes (panels) are used to keep\ntraffic out of hazardous work zones.",
+   "chip": "KS § 2.0 Figure 61",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "KS § 8.0",
+   "kind": "recall",
+   "prompt": "What is one way to help prevent injury from an air bag deploying while driving?",
+   "options": [
+    "Sitting very close to the steering wheel can increase the risk of injury from air bag deployment, as it reduces the distance for safe inflation.",
+    "Using a thick blanket over the air bag may reduce the force of deployment, but it is not recommended by vehicle manufacturers.",
+    "Disabling the air bag system while driving is not advised, as it can increase the risk of serious injury during a collision.",
+    "Adjust your seat so there is at least 10 inches between the center of your chest and the center of the steering wheel."
+   ],
+   "correct_idx": 3,
+   "answer": "Adjust your seat so there is at least 10 inches between the center of your chest and the center of the steering wheel.",
+   "quote": "There are ways to help prevent injury due to deployment of an air bag:\nIn most vehicles, you should adjust your seat so at least 10 inches is between the center of your\nchest and the center of the steering wheel. Refer to your vehicle owner's manual for proper seat\nadjustment with air bags.",
+   "chip": "KS § 8.0 Manual excerpt 1",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "KS § 8.0",
+   "kind": "recall",
+   "prompt": "Where can a driver find specific information about the air bags in their vehicle?",
+   "options": [
+    "On the vehicle's registration form",
+    "In the state driver's manual",
+    "In the vehicle owner's manual",
+    "On the dashboard display"
+   ],
+   "correct_idx": 2,
+   "answer": "In the vehicle owner's manual",
+   "quote": "Read your vehicle owner's manual for specific information about the air bags in your vehicle.",
+   "chip": "KS § 8.0 Manual excerpt 1",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "KS § 6.1",
+   "kind": "recall",
+   "prompt": "If a Kansas driver needs to send a letter to Driver Services for a license reinstatement, which mailing address should they use?",
+   "options": [
+    "Driver Solutions, P.O. Box 2021, Topeka, KS 66601",
+    "Driver Services, P.O. Box 2021, Topeka, KS 66601",
+    "Driver Solutions, P.O. Box 2021, Topeka, KS 66610",
+    "Driver Services, P.O. Box 2021, Topeka, KS 66602"
+   ],
+   "correct_idx": 0,
+   "answer": "Driver Solutions, P.O. Box 2021, Topeka, KS 66601",
+   "quote": "Driver Solutions\nP.O. Box 2021\nTopeka, KS 66601\nTelephone (Available Monday through Friday 8:00 a.m.",
+   "chip": "KS § 6.1 Contact",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "KS § 6.1",
+   "kind": "recall",
+   "prompt": "When mailing a document to the Kansas Department of Revenue for a driver's permit, which address should be used?",
+   "options": [
+    "Topeka, 300 SW 29th St., Topeka, KS 66611",
+    "Topeka, 300 NW 29th St., Topeka, KS 66611",
+    "Topeka, 300 SW 29th St., Topeka, KS 66612",
+    "Topeka, 300 SW 29th Ave., Topeka, KS 66611"
+   ],
+   "correct_idx": 0,
+   "answer": "Topeka, 300 SW 29th St., Topeka, KS 66611",
+   "quote": "Topeka\n300 SW 29th St.\nTopeka, KS 66611\nOffice Hours:\n8:00 a.m.",
+   "chip": "KS § 6.1 Contact",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "KS § 5.1",
+   "kind": "recall",
+   "prompt": "Under what condition would a driver's license in Kansas be suspended for a mandatory indefinite period?",
+   "options": [
+    "Receiving three moving violations within a twelve-month period",
+    "Refusing to take a chemical test for the first time",
+    "Failing to maintain continuous liability insurance on a vehicle",
+    "Failing to appear for a court date related to a traffic citation"
+   ],
+   "correct_idx": 3,
+   "answer": "Failing to appear for a court date related to a traffic citation",
+   "quote": "Failing to appear for a court date (mandatory indefinite suspension) or failure to respond to a\ntraffic citation issued in this or another state. (K.S.A.",
+   "chip": "KS § 5.1 YOUR DRIVING PRIVILEGES MAY BE SUSPENDED OR REVOKED",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "KS § 1.1",
+   "kind": "recall",
+   "prompt": "How long is a Kansas Non-Commercial C Instructional Permit valid after it is issued?",
+   "options": [
+    "Six months from the issue of the permit",
+    "One year from the issue of the permit",
+    "Until the driver turns 18 years old",
+    "Two years from the issue of the permit"
+   ],
+   "correct_idx": 1,
+   "answer": "One year from the issue of the permit",
+   "quote": "Driver License Renewal\nPermits: A Kansas Non-Commercial C Instructional Permit is valid for one year from the issue of the\npermit. Non-Commercia A and B Permits are valid for six months.",
+   "chip": "KS § 1.1 Driver License Renewal",
+   "section": "license"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "KS § 3.1",
+   "kind": "recall",
+   "prompt": "Under what condition is it legal to pass another vehicle on the right according to Kansas traffic laws?",
+   "options": [
+    "When the driver is in a hurry and no other vehicles are nearby, but there is a solid line marking the right edge of the road.",
+    "When driving on a one-way street or a highway with multiple lanes moving in the same direction.",
+    "When the vehicle in front is signaling to turn left and there is no oncoming traffic for a long distance.",
+    "When the driver is on a two-lane road with no oncoming traffic but is passing on the left instead of the right."
+   ],
+   "correct_idx": 1,
+   "answer": "When driving on a one-way street or a highway with multiple lanes moving in the same direction.",
+   "quote": "PASSING ON THE RIGHT\nYou may pass another vehicle on the right when driving on one-way streets and highways marked for two or\nmore lanes of traffic moving in the same direction. Do not drive on the shoulder to pass except during an\nemergency or when directed by traffic authorities.",
+   "chip": "KS § 3.1 PASSING ON THE RIGHT",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "KS § 3.1",
+   "kind": "recall",
+   "prompt": "When following a bus that frequently stops, what should a driver do to stay safe?",
+   "options": [
+    "Increase your following distance to allow more time to react to sudden stops.",
+    "Maintain your usual following distance since buses are predictable.",
+    "Decrease your following distance to pass the bus more quickly.",
+    "Follow the bus closely to ensure you can see what is ahead clearly."
+   ],
+   "correct_idx": 0,
+   "answer": "Increase your following distance to allow more time to react to sudden stops.",
+   "quote": "When you are following vehicles, which stop often or make sudden turns (buses, delivery vans, police\ncars etc.) you should increase your following distance. When driving in bad weather you should increase\nyour following distance even more.",
+   "chip": "KS § 3.1 PASSING ON THE RIGHT",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "KS § 8.1",
+   "kind": "recall",
+   "prompt": "When starting a vehicle with a manual transmission, what should a driver do before placing the key in the ignition?",
+   "options": [
+    "Place the right foot on the brake pedal and check the gear selector lever for park.",
+    "Turn the ignition switch to the on position and check the fuel level gauge.",
+    "Lock the doors and turn on the low beam headlights.",
+    "Press the clutch to the floor with the left foot and put the gearshift lever in neutral."
+   ],
+   "correct_idx": 3,
+   "answer": "Press the clutch to the floor with the left foot and put the gearshift lever in neutral.",
+   "quote": "If the vehicle has a manual transmission press the clutch to the floor with your\nleft foot and put the gearshift lever in neutral. Place the key in the ignition and turn ignition switch to the on\nposition.",
+   "chip": "KS § 8.1 Starting",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "KS § 8.1",
+   "kind": "recall",
+   "prompt": "What should a driver do if the drive wheels begin to spin while driving in poor traction conditions?",
+   "options": [
+    "Apply the brakes firmly to stop the spinning.",
+    "Take your foot off the accelerator.",
+    "Shift into a higher gear immediately.",
+    "Press the accelerator harder to regain control."
+   ],
+   "correct_idx": 1,
+   "answer": "Take your foot off the accelerator.",
+   "quote": "If the drive wheels begin to spin,\ntake your foot off the accelerator.",
+   "chip": "KS § 8.1 Starting",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "KS § 6.2",
+   "kind": "recall",
+   "prompt": "Under Kansas driving restrictions for 16-17 year olds, which of the following is allowed when driving with only one non-immediate family minor passenger?",
+   "options": [
+    "A licensed adult may be in the back seat.",
+    "A licensed adult must be in the front seat.",
+    "No licensed adult is required if the passenger is a sibling.",
+    "A licensed adult must be in the back seat."
+   ],
+   "correct_idx": 1,
+   "answer": "A licensed adult must be in the front seat.",
+   "quote": "When accompanied by a \"licensed adult\" in the front seat.\nOnly one, non-immediate family, minor passenger allowed in the vehicle.\nNO wireless communication devices while driving except to report illegal activity or summon\nemergency help.",
+   "chip": "KS § 6.2 NO non",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "KS § 5.2",
+   "kind": "recall",
+   "prompt": "What is the maximum speed limit on a State or Federal Highway in Kansas unless otherwise posted?",
+   "options": [
+    "Thirty (30) miles per hour",
+    "Sixty-five (65) miles per hour",
+    "Fifty-five (55) miles per hour",
+    "Seventy-five (75) miles per hour"
+   ],
+   "correct_idx": 1,
+   "answer": "Sixty-five (65) miles per hour",
+   "quote": "Unless otherwise posted the maximum speeds are:\nIn Towns or Cities:\nThirty (30) miles per hour in any urban district\nOn Roads and Highways Outside of Towns:\nSeventy-five (75) miles per hour on any separated, multilane highway as designated and\nposted by the Secretary of Transportation\nSixty-five (65) miles per hour on any State or Federal Highway\nFifty-five (55) miles per hour on any County or Township road",
+   "chip": "KS § 5.2 This Section Covers",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "KS § 5.2",
+   "kind": "recall",
+   "prompt": "Under Kansas law, what must a driver consider when determining a reasonable speed to drive?",
+   "options": [
+    "Only the posted speed limit and the number of vehicles on the road.",
+    "The color of the traffic signals and the time of day only.",
+    "Road, weather, and vehicle conditions, as well as the driver's own physical condition.",
+    "The number of passengers in the vehicle and the type of vehicle being driven."
+   ],
+   "correct_idx": 2,
+   "answer": "Road, weather, and vehicle conditions, as well as the driver's own physical condition.",
+   "quote": "8-1557)\nKansas' basic speed law requires that you never drive a vehicle at a speed greater than is reasonable and\nprudent under the conditions then existing. Consider road, weather, and your vehicle condition, as well as\nyour own physical condition. What might be a reasonable speed at one time may not be reasonable at\nanother time because of differing conditions.",
+   "chip": "KS § 5.2 This Section Covers",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "KS § 1.2",
+   "kind": "recall",
+   "prompt": "What must a person who has passed the knowledge test and is 17 years old or older do next to take the Driver's License Test?",
+   "options": [
+    "Take the Driver's License Test at a local school with a special permit.",
+    "Go to any Full-Service Driver License Center to take the Driver's License Test.",
+    "Wait until they are 18 years old before scheduling the Driver's License Test.",
+    "Contact the Department of Revenue to request a special testing date."
+   ],
+   "correct_idx": 1,
+   "answer": "Go to any Full-Service Driver License Center to take the Driver's License Test.",
+   "quote": "After you pass the knowledge test and are 17 years old or older, you may go to any Full-\nService Driver License Center to take your Driver's License Test. Please use the following link to determine if\nthe station you plan to visit will be able to administer the Driver's License Test,\nhttps://www.ksrevenue.gov/dovlicenses.html.",
+   "chip": "KS § 1.2 Passing the Knowledge Test",
+   "section": "license"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "KS § 1.2",
+   "kind": "recall",
+   "prompt": "What is required for a person under the age of 17 to obtain a Kansas driver's license?",
+   "options": [
+    "A parent or legal guardian must provide proof of insurance.",
+    "A parent or legal guardian must be present during the knowledge test.",
+    "A parent or legal guardian must complete a driver education course.",
+    "A parent or legal guardian must sign permission to issue a license."
+   ],
+   "correct_idx": 3,
+   "answer": "A parent or legal guardian must sign permission to issue a license.",
+   "quote": "If under the age of 18, a parent or legal guardian is required to sign for 50 hours of\nsupervised driving, and if under the age of 17, sign permission to issue a license.",
+   "chip": "KS § 1.2 Passing the Knowledge Test",
+   "section": "license"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "KS § 1.2",
+   "kind": "recall",
+   "prompt": "What should a driver do if they fail the knowledge test for the fourth time in Kansas?",
+   "options": [
+    "Retake the test immediately after studying the driver's manual.",
+    "Receive a temporary permit to practice driving while retaking the test.",
+    "Contact the Department of Revenue for an exception to the rule.",
+    "Wait 6 months from the most recent failed exam before starting the process again."
+   ],
+   "correct_idx": 3,
+   "answer": "Wait 6 months from the most recent failed exam before starting the process again.",
+   "quote": "If you fail to pass the 4th time, you will be required to wait 6\nmonths from the most recent failed exam before starting the process again.\nSample Questions:",
+   "chip": "KS § 1.2 Passing the Knowledge Test",
+   "section": "license"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "KS § 3.2",
+   "kind": "recall",
+   "prompt": "You are driving on a highway with multiple lanes in each direction and see a stationary emergency vehicle using flashing warning lights. What should you do?",
+   "options": [
+    "Change lanes only if there is no traffic in the adjacent lane, but continue at the same speed without reducing it.",
+    "Speed up to pass the emergency vehicle quickly and safely, assuming no other vehicles are nearby.",
+    "Stop immediately behind the emergency vehicle and wait for it to move, even if there is an open lane available.",
+    "Move to a lane that is not next to the stopped emergency vehicle and proceed with due caution."
+   ],
+   "correct_idx": 3,
+   "answer": "Move to a lane that is not next to the stopped emergency vehicle and proceed with due caution.",
+   "quote": "8-1530\nWhen approaching a stationary emergency vehicle from the rear that is using flashing warning\nlights on a street or highway with two or more lanes in each direction, proceed with due caution\nand move to a lane that is not next to the stopped emergency vehicle.",
+   "chip": "KS § 3.2 RIGHT-OF-WAY",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "KS § 3.2",
+   "kind": "recall",
+   "prompt": "You are driving in a residential district and are about to enter a street from a driveway. What must you do before proceeding?",
+   "options": [
+    "Signal other drivers to stop before entering the street.",
+    "Accelerate quickly to enter the street before other vehicles arrive.",
+    "Stop immediately before entering the sidewalk area and yield the right-of-way.",
+    "Continue driving as long as there is space for your vehicle on the other side."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop immediately before entering the sidewalk area and yield the right-of-way.",
+   "quote": "K.S.A 8-1555\nThe driver of a vehicle within a business or residential district emerging from an alley, driveway or\nbuilding, must stop immediately prior to driving onto a sidewalk or onto the sidewalk area extending\nacross any alleyway or driveway. After stopping the driver shall then yield the right-of-way.\nCars controlled by a yield sign need stop only when necessary to avoid interfering with other traffic\nthat has the right-of-way, including pedestrians.",
+   "chip": "KS § 3.2 RIGHT-OF-WAY",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "KS § 3.2",
+   "kind": "recall",
+   "prompt": "You are entering an intersection with no traffic controls and see a vehicle approaching from your right. What should you do?",
+   "options": [
+    "Honk your horn to signal the vehicle on your right to stop.",
+    "Assume the vehicle on your right will yield to you.",
+    "Yield to the vehicle on your right and let it proceed first.",
+    "Speed up to enter the intersection before the vehicle on your right."
+   ],
+   "correct_idx": 2,
+   "answer": "Yield to the vehicle on your right and let it proceed first.",
+   "quote": "When entering an intersection with no traffic controls you must yield to the vehicle on your right.\nIf you are entering a through street or highway at which there are stop signs, you must\nstop completely and proceed when you can do so without interfering with other traffic.",
+   "chip": "KS § 3.2 RIGHT-OF-WAY",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "KS § 8.2",
+   "kind": "recall",
+   "prompt": "When driving in a situation where traction is lost and ESP is active, what should a driver do to maintain control of the vehicle?",
+   "options": [
+    "Steer the vehicle toward the direction you are looking and avoid abrupt steering.",
+    "Steer sharply in the opposite direction to counteract the skid.",
+    "Apply the brakes forcefully to regain traction immediately.",
+    "Hold the steering wheel steady and wait for the vehicle to stop skidding."
+   ],
+   "correct_idx": 0,
+   "answer": "Steer the vehicle toward the direction you are looking and avoid abrupt steering.",
+   "quote": "In\ntraction loss, with ESP you should steer the vehicle toward the direction you are looking and avoid abrupt\nsteering. The ESP will electronically adjust the vehicle, reducing the traction loss and allowing you to steer\nthe vehicle toward the travel path.",
+   "chip": "KS § 8.2 Special Handling Characteristics",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "KS § 6.2",
+   "kind": "recall",
+   "prompt": "A 15-year-old driver is practicing driving with a licensed adult in the front seat. Under what condition can this driver legally drive to and from a part-time job?",
+   "options": [
+    "When driving to a friend's house for a party",
+    "When driving to a school activity with a parent in the back seat",
+    "When accompanied by a licensed adult in the front seat",
+    "When driving alone after completing 50 hours of supervised driving"
+   ],
+   "correct_idx": 2,
+   "answer": "When accompanied by a licensed adult in the front seat",
+   "quote": "When accompanied by a \"licensed adult\" in the front seat.",
+   "chip": "KS § 6.2 NO non",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "KS § 5.3",
+   "kind": "recall",
+   "prompt": "According to Kansas law, when must a driver stop when encountering a bus that is stopped to pick up or let off children?",
+   "options": [
+    "You must stop only if the bus is on a school zone and has flashing red lights activated.",
+    "You must only stop if the bus has its hazard lights on and is within 200 feet of the school.",
+    "You must stop when meeting or overtaking a bus that is stopped to pick up or let off children.",
+    "You must stop only if the bus is carrying passengers other than children and is in a residential area."
+   ],
+   "correct_idx": 2,
+   "answer": "You must stop when meeting or overtaking a bus that is stopped to pick up or let off children.",
+   "quote": "You must stop when meeting or overtaking a bus that is stopped to pick up or let off children?\na.",
+   "chip": "KS § 5.3 Test Your Knowledge",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "KS § 3.3",
+   "kind": "recall",
+   "prompt": "Under Kansas parking laws, where is it NOT allowed to park within 30 feet of?",
+   "options": [
+    "A fire hydrant located near a public building on city property",
+    "A driveway entrance to a private residence that is not marked with a stop sign",
+    "A traffic control signal, stop sign, or flashing beacon at the side of the roadway",
+    "A crosswalk at a stop sign that is marked with a yield sign"
+   ],
+   "correct_idx": 2,
+   "answer": "A traffic control signal, stop sign, or flashing beacon at the side of the roadway",
+   "quote": "Within the 30 feet approaching any traffic control signal, stop sign, or flashing beacon at the side of\nthe roadway.\nBetween a safety zone and adjacent curb, or within 30 feet of points on curb opposite ends of safety\nzone.",
+   "chip": "KS § 3.3 PARKING (KSA",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "KS § 3.3",
+   "kind": "recall",
+   "prompt": "Under Kansas law, which of the following actions is prohibited while driving?",
+   "options": [
+    "Listening to the radio while driving",
+    "Using a GPS device to navigate while driving",
+    "Using a cell phone to text or send an email while driving",
+    "Adjusting the volume of the car's audio system while driving"
+   ],
+   "correct_idx": 2,
+   "answer": "Using a cell phone to text or send an email while driving",
+   "quote": "Kansas law prohibits\nthe use of any electronic device to \"write, send, or read\" a written communication while driving. This includes\ntexting, email, or any other writing.",
+   "chip": "KS § 3.3 PARKING (KSA",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "KS § 3.3",
+   "kind": "recall",
+   "prompt": "You are driving and another driver is being aggressive, making rude gestures, and trying to intimidate you. What should you do to stay safe?",
+   "options": [
+    "Try to hold your own in your lane and challenge their behavior.",
+    "Speed up to show them you are not intimidated.",
+    "Make eye contact to let them know you are not afraid.",
+    "Avoid eye contact and do not respond to their gestures or name calling."
+   ],
+   "correct_idx": 3,
+   "answer": "Avoid eye contact and do not respond to their gestures or name calling.",
+   "quote": "Ignore gestures and name calling from aggressive drivers and refuse to return them.",
+   "chip": "KS § 3.3 PARKING (KSA",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "KS § 2.3",
+   "kind": "recall",
+   "prompt": "When riding on a roadway, where must a bicyclist ride?",
+   "options": [
+    "On the left side of the roadway",
+    "On the right side of the roadway",
+    "In the center of the roadway",
+    "On the shoulder of the roadway"
+   ],
+   "correct_idx": 1,
+   "answer": "On the right side of the roadway",
+   "quote": "As a bicyclist:\nYou are required to ride on the right side of the roadway.\nYou must obey all traffic signs and signals and use hand signals to let others know what you plan to\ndo.",
+   "chip": "KS § 2.3 Bicyclists",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "KS § 8.3",
+   "kind": "recall",
+   "prompt": "When should you turn on your headlights according to Kansas driving rules?",
+   "options": [
+    "When the dashboard lights come on automatically, even if the wipers are not in use.",
+    "When you are parked on the side of the road, regardless of weather conditions.",
+    "Whenever the windshield wipers are being used on the vehicle.",
+    "Only when driving in heavy rain or snow, but not during light drizzle."
+   ],
+   "correct_idx": 2,
+   "answer": "Whenever the windshield wipers are being used on the vehicle.",
+   "quote": "Many states including Kansas require you to\nturn on your headlights whenever the wipers are used on the vehicle.",
+   "chip": "KS § 8.3 Communicating",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "KS § 6.4",
+   "kind": "recall",
+   "prompt": "Under Kansas law, what is the rule regarding the number of non-sibling minor passengers allowed in a vehicle?",
+   "options": [
+    "Up to two non-sibling minor passengers are allowed in the vehicle.",
+    "As many non-sibling minor passengers as possible are allowed in the vehicle.",
+    "Only one non-sibling minor passenger is allowed in the vehicle.",
+    "No non-sibling minor passengers are allowed in the vehicle."
+   ],
+   "correct_idx": 2,
+   "answer": "Only one non-sibling minor passenger is allowed in the vehicle.",
+   "quote": "Only one, non-sibling, minor passenger allowed in the vehicle\nNO wireless communication devices while driving except to report illegal activity or\nsummon emergency help\nAfter age 16 and Restricted License has been held for 6 months then all age-related driving restrictions are\nremoved.",
+   "chip": "KS § 6.4 Unrestricted Driver's License -",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "KS § 5.4",
+   "kind": "recall",
+   "prompt": "What should a driver do if they feel their emotions beginning to affect their driving?",
+   "options": [
+    "Signal other drivers aggressively to assert dominance on the road.",
+    "Immediately increase speed to clear the area quickly.",
+    "Ignore traffic signs and continue driving as usual.",
+    "Relax and concentrate on driving, and be realistic about travel time."
+   ],
+   "correct_idx": 3,
+   "answer": "Relax and concentrate on driving, and be realistic about travel time.",
+   "quote": "To prevent yourself from becoming an aggressive driver relax and concentrate on driving.\nBe sure to drive the posted speed limit, be realistic about your travel time and be courteous and\nforgiving.",
+   "chip": "KS § 5.4 Aggressive Driving",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "KS § 3.4",
+   "kind": "recall",
+   "prompt": "What should a driver do to avoid distractions while operating a vehicle?",
+   "options": [
+    "Use headphones to listen to music to block out outside noise.",
+    "Talk with friends in other vehicles to pass the time.",
+    "Ignore potential hazards and assume others will avoid you.",
+    "Stay focused, pay attention, and expect the unexpected."
+   ],
+   "correct_idx": 3,
+   "answer": "Stay focused, pay attention, and expect the unexpected.",
+   "quote": "Stay focused, pay attention, and expect the unexpected.\nYou must maintain your attention to the driving task.",
+   "chip": "KS § 3.4 Parking",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "KS § 3.4",
+   "kind": "recall",
+   "prompt": "When planning a trip, what should a driver do to avoid distractions while driving?",
+   "options": [
+    "Have emotional conversations with passengers to stay alert.",
+    "Use your cell phone to navigate while driving.",
+    "Eat while driving to save time.",
+    "Review maps and plan your route before you begin driving."
+   ],
+   "correct_idx": 3,
+   "answer": "Review maps and plan your route before you begin driving.",
+   "quote": "Review maps and plan your route before you begin driving. If you need to look at a\nmap while driving, stop in a safe parking area.",
+   "chip": "KS § 3.4 Parking",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "KS § 2.4",
+   "kind": "recall",
+   "prompt": "Under Kansas law, who can legally decide to become an organ and tissue donor if they are at least 18 years old?",
+   "options": [
+    "The individual themselves, as their decision is legally binding and cannot be reversed by others.",
+    "A religious leader, as all major religions support organ donation, but they cannot legally make the decision to donate.",
+    "A medical professional, as they determine which organs can be donated, but they do not have the legal authority to decide on donation.",
+    "A parent or guardian, as they must approve the decision for anyone under 18, but not for those 18 or older."
+   ],
+   "correct_idx": 0,
+   "answer": "The individual themselves, as their decision is legally binding and cannot be reversed by others.",
+   "quote": "The change to first-person consent means that an individual's decision to donate (also\nreferred to as authorization) is legally binding, and no one else may reverse that decision if the individual is at\nleast 18 years old.",
+   "chip": "KS § 2.4 BECOME AN ORGAN AND TISSUE DONOR",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "KS § 2.4",
+   "kind": "recall",
+   "prompt": "Under Kansas law, what is the minimum age required to indicate a wish to become an organ and tissue donor on the back of a driver's license?",
+   "options": [
+    "21 years or older",
+    "18 years or older",
+    "25 years or older",
+    "16 years or older"
+   ],
+   "correct_idx": 1,
+   "answer": "18 years or older",
+   "quote": "Kansas law allows any person who is 18 years or older to become an organ and tissue donor after their death by\nindicating their wishes on the back of their driver's license and having it signed by witnesses.",
+   "chip": "KS § 2.4 BECOME AN ORGAN AND TISSUE DONOR",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "KS § 2.4",
+   "kind": "recall",
+   "prompt": "What is one responsibility that remains with the family of an organ and tissue donor?",
+   "options": [
+    "Paying for funeral costs",
+    "Registering as a donor online",
+    "Covering medical expenses after death",
+    "Choosing the hospital for organ retrieval"
+   ],
+   "correct_idx": 0,
+   "answer": "Paying for funeral costs",
+   "quote": "There is no cost to the donor's family or estate for organ and tissue donation. Funeral costs remain the\nresponsibility of the family.\nLiving donation is possible.",
+   "chip": "KS § 2.4 BECOME AN ORGAN AND TISSUE DONOR",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "KS § 8.4",
+   "kind": "recall",
+   "prompt": "If you need to stop quickly and your vehicle has an anti-lock braking system (ABS), what should you do with the brake pedal?",
+   "options": [
+    "Press the brake pedal hard, but release it immediately if the vehicle starts to skid.",
+    "Press on the brake pedal as hard as you can and keep pressing on it.",
+    "Press the brake pedal only halfway and hold it there until the vehicle stops.",
+    "Press the brake pedal lightly and release it if you feel the pedal push back."
+   ],
+   "correct_idx": 1,
+   "answer": "Press on the brake pedal as hard as you can and keep pressing on it.",
+   "quote": "With ABS - If you have an anti-lock braking system and you need to stop quickly:\nPress on the brake pedal as hard as you can and keep pressing on it.\nYou might feel the brake pedal pushing back when the ABS is working.",
+   "chip": "KS § 8.4 Braking Quickly",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "KS § 8.4",
+   "kind": "recall",
+   "prompt": "When should a driver begin braking harder after steering to their intended path of travel?",
+   "options": [
+    "Immediately after turning the steering wheel slightly.",
+    "As soon as the driver notices a potential hazard ahead.",
+    "Once the vehicle is straight and the intended path is confirmed.",
+    "Only after coming to a complete stop."
+   ],
+   "correct_idx": 2,
+   "answer": "Once the vehicle is straight and the intended path is confirmed.",
+   "quote": "Once you have steered to your intended path of travel and the vehicle is straight, you can begin to\nbrake harder.",
+   "chip": "KS § 8.4 Braking Quickly",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "KS § 6.5",
+   "kind": "recall",
+   "prompt": "In Kansas, which of the following is a requirement for obtaining a noncommercial driver's license?",
+   "options": [
+    "A parent or guardian is not required to be present during the driving test for a noncommercial license in Kansas.",
+    "A medical certificate proving physical fitness to drive is not a requirement for obtaining a noncommercial driver's license in Kansas.",
+    "Completing a driver education course is not a mandatory requirement before taking the driving test in Kansas.",
+    "Passing a knowledge test that includes questions about Kansas traffic laws and identifying road signs."
+   ],
+   "correct_idx": 3,
+   "answer": "Passing a knowledge test that includes questions about Kansas traffic laws and identifying road signs.",
+   "quote": "Knowledge Test - This test consists of written questions on Kansas traffic laws and road signs. You will be\nrequired to answer 25 questions about traffic laws and identify certain signs by their shape, color, or the\nsymbol appearing on them.",
+   "chip": "KS § 6.5 Required Noncommercial License Tests",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "KS § 5.5",
+   "kind": "recall",
+   "prompt": "How does alcohol affect a driver's ability to judge distance and speed while driving?",
+   "options": [
+    "It improves the ability to judge distance and speed by slowing down reactions.",
+    "It increases the ability to judge distance and speed by sharpening focus.",
+    "It has no effect on the ability to judge distance or speed.",
+    "It reduces the ability to judge distance, speed, and the movement of other vehicles."
+   ],
+   "correct_idx": 3,
+   "answer": "It reduces the ability to judge distance, speed, and the movement of other vehicles.",
+   "quote": "Alcohol and other impairing drugs reduce the ability to judge\ndistance, speed and the movement of other vehicles. With increasing impairment, you could drift\nacross the centerline, wander from lane to lane, or even run off the roadway.",
+   "chip": "KS § 5.5 Effects of Alcohol and other Impairing Drugs",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "KS § 8.5",
+   "kind": "recall",
+   "prompt": "If your vehicle begins to lose traction and continues straight while steering, what does this indicate about the traction loss?",
+   "options": [
+    "Traction is lost to the front tires.",
+    "Traction is lost to the rear tires.",
+    "Traction is not lost at all.",
+    "Traction is lost equally to all tires."
+   ],
+   "correct_idx": 0,
+   "answer": "Traction is lost to the front tires.",
+   "quote": "Recognize traction loss - If the vehicle continues straight while steering,\ntraction is lost to the front tires. If the vehicle is moving sideways without\nany additional steering input, the rear tires have lost traction.",
+   "chip": "KS § 8.5 Dealing with Skids",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "KS § 6.6",
+   "kind": "recall",
+   "prompt": "What is the minimum waiting period required before retaking either the written or driving test after a driver has failed it four times?",
+   "options": [
+    "Six months from the most recent failed exam",
+    "One month from the most recent failed exam",
+    "Two months from the most recent failed exam",
+    "Three months from the most recent failed exam"
+   ],
+   "correct_idx": 0,
+   "answer": "Six months from the most recent failed exam",
+   "quote": "After the fourth failure of either\ntest, you must wait a minimum of six (6) months from the most recent failed exam before retesting.\nOnce you have successfully passed all the required tests and met all other licensing requirements you may\nbe issued a Driver's License.",
+   "chip": "KS § 6.6 Unsuccessful Examinations",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "KS § 3.6",
+   "kind": "recall",
+   "prompt": "When making a turn while driving a vehicle equipped with a driver-side air bag, which hand positions on the steering wheel are recommended for safer control?",
+   "options": [
+    "The left hand should be between 9 and 10 o'clock, and the right hand between 2 and 3 o'clock.",
+    "The left hand should be between 10 and 12 o'clock, and the right hand between 2 and 4 o'clock.",
+    "The left hand should be between 11 and 8 o'clock, and the right hand between 1 and 8 o'clock.",
+    "The left hand should be between 8 and 9 o'clock, and the right hand between 3 and 4 o'clock."
+   ],
+   "correct_idx": 2,
+   "answer": "The left hand should be between 11 and 8 o'clock, and the right hand between 1 and 8 o'clock.",
+   "quote": "The driver should use\nthe area on the wheel between 11 and 8 o'clock with the left hand and the area on the\nwheel between 1 and 8 o'clock with the right hand regardless of the direction of the\nturn.",
+   "chip": "KS § 3.6 Types of Steering Methods",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "KS § 3.6",
+   "kind": "recall",
+   "prompt": "When evading a hazard on the roadway with anti-lock brakes engaged, how much steering input should a driver limit themselves to?",
+   "options": [
+    "Use full steering input to quickly move out of the way.",
+    "Limit steering input to no more than 180 degrees of steering.",
+    "Steer only 90 degrees to avoid overcorrecting.",
+    "Make sharp, sudden turns to avoid the hazard immediately."
+   ],
+   "correct_idx": 1,
+   "answer": "Limit steering input to no more than 180 degrees of steering.",
+   "quote": "It is critical to limit the steering to not more than 180 degrees of steering when trying to evade a\nproblem on the roadway. When more than 180 degrees of input is used, traction loss occurs and often the\nvehicle moves across the roadway in the approach of oncoming vehicles.",
+   "chip": "KS § 3.6 Types of Steering Methods",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "KS § 3.6",
+   "kind": "recall",
+   "prompt": "When using hand-to-hand steering during normal driving above 10-15 mph, where should the left hand initially grasp the wheel?",
+   "options": [
+    "Between 5 and 6 o'clock",
+    "Between 7 and 8 o'clock",
+    "Between 10 and 11 o'clock",
+    "Between 8 and 9 o'clock"
+   ],
+   "correct_idx": 1,
+   "answer": "Between 7 and 8 o'clock",
+   "quote": "When using hand-to-hand steering your left hand grasps the wheel\nbetween 7 and 8 o'clock and your right hand grasps the wheel between 4 and 5\no'clock. Depending on the direction of the turn, your right or left hand pushes the\nwheel up and the opposite hand slides up, grasps the wheel, and pulls down to\ncontinue the turn.",
+   "chip": "KS § 3.6 Types of Steering Methods",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "KS § 8.6",
+   "kind": "recall",
+   "prompt": "If your vehicle is about to be hit from the front, what should you do to reduce the severity of the collision?",
+   "options": [
+    "Turn the steering wheel sharply to the right and accelerate forward.",
+    "Try to turn the vehicle to create a glancing blow rather than a head-on impact.",
+    "Stay in your lane and wait for the other vehicle to stop.",
+    "Brake suddenly to increase the distance between your vehicle and the other car."
+   ],
+   "correct_idx": 1,
+   "answer": "Try to turn the vehicle to create a glancing blow rather than a head-on impact.",
+   "quote": "Hit from the Front - If your vehicle is about to be hit from the front it is important to try to have a\n\"glancing blow\" rather than being struck head on. This means that if a collision is going to happen, you\nshould try to turn the vehicle.",
+   "chip": "KS § 8.6 Protect Yourself in Collisions",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "KS § 6.7",
+   "kind": "recall",
+   "prompt": "Under Kansas law, when can a person drive a motor vehicle if they have an instructional permit?",
+   "options": [
+    "Only when accompanied by a parent or guardian under 21",
+    "Only when driving alone on highways with no traffic",
+    "Only when driving on private property with no public access",
+    "Only when supervised by a licensed driver who is 21 or older"
+   ],
+   "correct_idx": 3,
+   "answer": "Only when supervised by a licensed driver who is 21 or older",
+   "quote": "An Instructional Permit allows you to:\na. Operate a motor vehicle when supervised by a licensed driver 21 or older\nb.",
+   "chip": "KS § 6.7 Military",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "KS § 6.7",
+   "kind": "recall",
+   "prompt": "Under what condition can a person drive in Kansas with a valid out-of-state license if they are at least 16 years old?",
+   "options": [
+    "If they are a foreign tourist staying for more than one year.",
+    "If they are a non-resident or visitor with a valid state license.",
+    "If they are a student who lives in-state and pays in-state tuition.",
+    "If they are a member of the military on active duty but without a valid license."
+   ],
+   "correct_idx": 1,
+   "answer": "If they are a non-resident or visitor with a valid state license.",
+   "quote": "Non- Resident or Visitor - If you have a state license you can drive in Kansas.",
+   "chip": "KS § 6.7 Military",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "KS § 5.7",
+   "kind": "recall",
+   "prompt": "Under Kansas law, what happens if a driver refuses to take a BAC test when requested by a police officer?",
+   "options": [
+    "The driver will receive a warning and no legal consequences.",
+    "The driver may lose their Driver's License for one year.",
+    "The driver will be required to attend a mandatory alcohol education class.",
+    "The driver will be fined between $100 - $250."
+   ],
+   "correct_idx": 1,
+   "answer": "The driver may lose their Driver's License for one year.",
+   "quote": "You can lose your Driver's License for one year if you refuse to\ntake a BAC test.\nIf you are found guilty of an alcohol violation and it is your first conviction, you may be fined\nfrom $750 - $1000 plus court costs.",
+   "chip": "KS § 5.7 Fatigue & Sleep",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "KS § 5.7",
+   "kind": "recall",
+   "prompt": "If you are taking a prescription drug and are unsure whether it affects your ability to drive safely, what should you do before driving?",
+   "options": [
+    "Check the label for warnings about its effects and assume it is safe if no warnings are listed.",
+    "Take the drug and drive if you feel alert and focused.",
+    "Ignore any warnings on the label and rely on your own judgment.",
+    "Ask your doctor or pharmacist about any side effects."
+   ],
+   "correct_idx": 3,
+   "answer": "Ask your doctor or pharmacist about any side effects.",
+   "quote": "If you are not\nsure if it is safe to take the drug and drive, ask your doctor or pharmacist about any side effects.",
+   "chip": "KS § 5.7 Fatigue & Sleep",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "KS § 3.7",
+   "kind": "recall",
+   "prompt": "When backing your vehicle, what should you continue to do until you come to a complete stop?",
+   "options": [
+    "Look ahead at the road ahead",
+    "Continue looking to the rear",
+    "Check your side mirrors frequently",
+    "Glance at the rearview mirror occasionally"
+   ],
+   "correct_idx": 1,
+   "answer": "Continue looking to the rear",
+   "quote": "Continue looking to the rear until coming to a\ncomplete stop.",
+   "chip": "KS § 3.7 Backing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "KS § 3.7",
+   "kind": "recall",
+   "prompt": "When backing your vehicle in Kansas, what must you ensure about the pavement markings and other lane controls?",
+   "options": [
+    "You may back up as long as you are within 25 feet of the nearest intersection and there are no visible signs prohibiting it.",
+    "You can back up anytime as long as there are no vehicles in the rearview mirror and no traffic control devices are present.",
+    "You must not back up if pavement markings or other lane controls indicate that backing is not permitted.",
+    "You should only back up during daylight hours when visibility is clear and there are no pedestrians nearby."
+   ],
+   "correct_idx": 2,
+   "answer": "You must not back up if pavement markings or other lane controls indicate that backing is not permitted.",
+   "quote": "Pavement Markings\n\nOther Lane Controls\n\nGeneral Rules\n\nRules for School Buses\n\n\nParking\nThere are rules of the road that say where, when, who, what and how you can drive.",
+   "chip": "KS § 3.7 Backing",
+   "section": "rules"
+  }
+ ]
+}

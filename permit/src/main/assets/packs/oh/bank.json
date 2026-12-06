@@ -1,0 +1,1647 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "oh_driver_handbook",
+ "sections": {
+  "license": 16,
+  "signs": 11,
+  "rules": 21,
+  "driver": 17,
+  "laws": 9,
+  "conditions": 11,
+  "vehicle": 11
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "OH § 1.2",
+   "kind": "recall",
+   "prompt": "Which requirement must an Ohio license applicant meet before a driver license may be issued, according to the handbook excerpt?",
+   "options": [
+    "Prove employment with a trucking company",
+    "Own a vehicle with an Ohio title",
+    "Meet the applicable vision standards",
+    "Submit a receipt for paid parking"
+   ],
+   "correct_idx": 2,
+   "answer": "Meet the applicable vision standards",
+   "quote": "You must meet vision standards before you can get a Driver License.",
+   "chip": "OH § 1.2 Vision Screening",
+   "section": "license"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "OH § 1.3",
+   "kind": "recall",
+   "prompt": "If an Ohio applicant fails the knowledge test, how long must the applicant wait before retesting?",
+   "options": [
+    "No waiting period",
+    "One day",
+    "One week",
+    "Thirty days"
+   ],
+   "correct_idx": 1,
+   "answer": "One day",
+   "quote": "If you fail – You must wait one day before retesting.",
+   "chip": "OH § 1.3 Knowledge Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "OH § 1.5",
+   "kind": "recall",
+   "prompt": "What must you do if a TIPIC is not purchased within 60 days?",
+   "options": [
+    "If a TIPIC is not purchased within 45 days , the applicant must start over with the vision screening and knowledge test",
+    "If a TIPIC is not purchased within 60 days , the applicant must start over with the vision screening and knowledge test",
+    "Motorcycle turn signals may not self-cancel, and the motorcyclist may have forgotten to turn them off",
+    "Move with the flow of traffic, but drive slower with the expectation that you may need to stop at any time"
+   ],
+   "correct_idx": 1,
+   "answer": "If a TIPIC is not purchased within 60 days , the applicant must start over with the vision screening and knowledge test",
+   "quote": "If a TIPIC is not purchased within 60 days , the applicant must start over with the vision screening and knowledge test.",
+   "chip": "OH § 1.5 Temporary Instructor Permit Identification Card (TIPIC) - ORC 4507.05",
+   "section": "license"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "OH § 1.6",
+   "kind": "recall",
+   "prompt": "How many documents proving Ohio street address are needed for a federally compliant card?",
+   "options": [
+    "Two",
+    "One",
+    "None",
+    "Three"
+   ],
+   "correct_idx": 0,
+   "answer": "Two",
+   "quote": "Ohio street address (two documents proving address are needed for a federally-compliant card)\nIf the applicant is under age 18 , the applicant's parent or guardian must be present to co-sign the TIPIC application.",
+   "chip": "OH § 1.6 Citizenship or legal presence",
+   "section": "license"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "OH § 1.7",
+   "kind": "recall",
+   "prompt": "When must an Ohio driver carry the temporary instruction permit identification card?",
+   "options": [
+    "Only during daytime practice",
+    "Only when driving alone",
+    "Only during the first week",
+    "At all times when driving"
+   ],
+   "correct_idx": 3,
+   "answer": "At all times when driving",
+   "quote": "All ages:\nDrivers must carry the TIPIC at all times when driving.",
+   "chip": "OH § 1.7 TIPIC Restrictions",
+   "section": "license"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "OH § 1.15",
+   "kind": "recall",
+   "prompt": "What registration condition must a test vehicle meet?",
+   "options": [
+    "Current registration displayed on the license plate",
+    "Temporary registration from any state",
+    "No registration if the test is local",
+    "Registration kept only in the glove box"
+   ],
+   "correct_idx": 0,
+   "answer": "Current registration displayed on the license plate",
+   "quote": "Vehicle registration must be current and displayed on the license plate.",
+   "chip": "OH § 1.15 Maneuverability and On-Road Skills Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "OH § 1.19",
+   "kind": "recall",
+   "prompt": "What effect can completing approved driver education within one year before testing have for an adult applicant?",
+   "options": [
+    "It allows driving without a permit",
+    "It removes the need for a license",
+    "It satisfies the applicable training requirement for testing",
+    "It waives the knowledge exam completely"
+   ],
+   "correct_idx": 2,
+   "answer": "It satisfies the applicable training requirement for testing",
+   "quote": "If the applicant has had an approved driver education course within one year prior to testing, they will not be required to take the Abbreviated Adult Driver Training Course.",
+   "chip": "OH § 1.19 Age 21 and Older",
+   "section": "license"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "OH § 1.20",
+   "kind": "recall",
+   "prompt": "Which form is required when using the Ohio abbreviated adult training option?",
+   "options": [
+    "Form BMV 5789",
+    "Form BMV 4826",
+    "Form DL-123A",
+    "Form DS-2019"
+   ],
+   "correct_idx": 0,
+   "answer": "Form BMV 5789",
+   "quote": "In addition, applicants who choose this option are required to complete the form  BMV 5789 Twenty-Four Hour Affidavit (PDF) .",
+   "chip": "OH § 1.20 Abbreviated Adult Driver Training Course - OAC 4501-8",
+   "section": "license"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "OH § 1.27",
+   "kind": "recall",
+   "prompt": "When will a federally compliant form of identification be required?",
+   "options": [
+    "To fly commercially or access covered federal facilities",
+    "To vote in local elections",
+    "To drive outside Ohio",
+    "To renew vehicle registration"
+   ],
+   "correct_idx": 0,
+   "answer": "To fly commercially or access covered federal facilities",
+   "quote": "A federally-compliant form of identification will be required to fly commercially or to access federal facilities or military bases.",
+   "chip": "OH § 1.27 Compliant Card",
+   "section": "license"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "OH § 1.30",
+   "kind": "recall",
+   "prompt": "If you are under age 21, what must you do?",
+   "options": [
+    "Your Ohio Driver License expires on your 21st birthday and must be renewed in person",
+    "The driver may not operate a vehicle with more than one non-family member as a passenger, unless accompanied by a parent or guardian",
+    "A CDL is required for operators of vehicles described in the classes below, unless the operator qualifies for an exemption",
+    "If you are under age 18, your Ohio Driver License expires on your 21st birthday and must be renewed in person"
+   ],
+   "correct_idx": 0,
+   "answer": "Your Ohio Driver License expires on your 21st birthday and must be renewed in person",
+   "quote": "If you are under age 21, your Ohio Driver License expires on your 21st birthday and must be renewed in person.",
+   "chip": "OH § 1.30 Renewing Your Driver License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "OH § 1.32",
+   "kind": "recall",
+   "prompt": "Under the covered probationary rule, when may a driver carry more than one non-family passenger?",
+   "options": [
+    "When accompanied by a parent or guardian as required",
+    "Only during daylight hours",
+    "Never under any circumstances",
+    "Whenever all passengers wear seat belts"
+   ],
+   "correct_idx": 0,
+   "answer": "When accompanied by a parent or guardian as required",
+   "quote": "The driver may not operate a vehicle with more than one non-family member as a passenger, unless accompanied by a parent or guardian.",
+   "chip": "OH § 1.32 Accompanied by a parent or guardian",
+   "section": "license"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "OH § 1.33",
+   "kind": "recall",
+   "prompt": "When is a commercial driver license required in Ohio?",
+   "options": [
+    "For operators of vehicles in the listed CDL classes unless an exemption applies",
+    "For anyone pulling any trailer",
+    "For every vehicle over 10,000 pounds",
+    "Only for interstate trucking"
+   ],
+   "correct_idx": 0,
+   "answer": "For operators of vehicles in the listed CDL classes unless an exemption applies",
+   "quote": "A CDL is required for operators of vehicles described in the classes below, unless the operator qualifies for an exemption.",
+   "chip": "OH § 1.33 Commercial Driver License (CDL)",
+   "section": "license"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "OH § 1.34",
+   "kind": "recall",
+   "prompt": "What tests and standards must an applicant pass to obtain an Ohio moped license?",
+   "options": [
+    "When turning left at a green traffic signal, do not proceed into the intersection until there is an opportunity to turn",
+    "By avoiding the right lane in these areas, you will reduce the possibility of a crash",
+    "Applicants must meet vision standards and pass the knowledge and skills tests to obtain a moped license",
+    "Pedestrians can be difficult to see and it may be difficult to determine their intentions"
+   ],
+   "correct_idx": 2,
+   "answer": "Applicants must meet vision standards and pass the knowledge and skills tests to obtain a moped license",
+   "quote": "Applicants must meet vision standards and pass the knowledge and skills tests to obtain a moped license.",
+   "chip": "OH § 1.34 Mopeds",
+   "section": "license"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "OH § 1.36",
+   "kind": "recall",
+   "prompt": "What license authorization is needed to operate a motorcycle or motor scooter in Ohio?",
+   "options": [
+    "The required motorcycle endorsement or license authorization",
+    "Only a standard driver license",
+    "A commercial driver license",
+    "No license if under 50 cc"
+   ],
+   "correct_idx": 0,
+   "answer": "The required motorcycle endorsement or license authorization",
+   "quote": "Any person operating a motorcycle (to include 2-wheeled, 3-wheeled, and cab-enclosed cycles) or motor scooter on public roadways in Ohio must hold a valid motorcycle/scooter license or endorsement.",
+   "chip": "OH § 1.36 Motorcycles and Motor Scooters",
+   "section": "license"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "OH § 1.39",
+   "kind": "recall",
+   "prompt": "What must applicants under 18 still satisfy before receiving motorcycle authorization?",
+   "options": [
+    "A commercial medical certificate",
+    "Only the written test",
+    "Probationary driver-license requirements",
+    "No additional requirements"
+   ],
+   "correct_idx": 2,
+   "answer": "Probationary driver-license requirements",
+   "quote": "In addition, individuals under age 18 still must meet probationary driver license requirements before receiving a motorcycle endorsement.",
+   "chip": "OH § 1.39 Motorcycle Ohio Program",
+   "section": "license"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "OH § 1.42",
+   "kind": "recall",
+   "prompt": "How soon must new Ohio residents obtain an Ohio driver license?",
+   "options": [
+    "Within 90 days",
+    "Within 30 days of establishing residency",
+    "Within 10 days",
+    "Only after the prior license expires"
+   ],
+   "correct_idx": 1,
+   "answer": "Within 30 days of establishing residency",
+   "quote": "Within 30 days of establishing residency, Ohio drivers must have an Ohio-issued Driver License.",
+   "chip": "OH § 1.42 New Ohio Residents",
+   "section": "license"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "OH § 2.0",
+   "kind": "recall",
+   "prompt": "At a red light, where must a driver wait until the light turns green?",
+   "options": [
+    "In the center of the intersection",
+    "Behind the stop line, crosswalk, or intersection",
+    "Inside the crosswalk",
+    "Beyond the stop line"
+   ],
+   "correct_idx": 1,
+   "answer": "Behind the stop line, crosswalk, or intersection",
+   "quote": "You must wait behind the stop line, crosswalk, or intersection until the traffic light turns green.",
+   "chip": "OH § 2.0 Traffic Signals - ORC 4511.13",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "OH § 2.1",
+   "kind": "recall",
+   "prompt": "What does a red circle with a slash mean on a traffic sign?",
+   "options": [
+    "The sign is only informational",
+    "The rule applies only to trucks",
+    "The illustrated action is prohibited",
+    "The action is required"
+   ],
+   "correct_idx": 2,
+   "answer": "The illustrated action is prohibited",
+   "quote": "The red circle with a slash represents the word 'NO.' Whenever this symbol appears on a sign, the illustrated action is prohibited.",
+   "chip": "OH § 2.1 Traffic Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "OH § 2.2",
+   "kind": "recall",
+   "prompt": "When a yellow line is solid on your side and broken on the other, what applies to you?",
+   "options": [
+    "Passing is always allowed",
+    "Passing is prohibited in your lane",
+    "Passing is allowed at night",
+    "Passing is prohibited in both lanes"
+   ],
+   "correct_idx": 1,
+   "answer": "Passing is prohibited in your lane",
+   "quote": "YELLOW SOLID LINE WITH A BROKEN (DASHED) LINE:  Passing other vehicles is allowed for motorists traveling in the lane with the broken line. Passing is prohibited for motorists traveling in the lane with the solid line.",
+   "chip": "OH § 2.2 Lane Pavement Markings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "OH § 2.3",
+   "kind": "recall",
+   "prompt": "How far before a turn must an Ohio driver signal?",
+   "options": [
+    "At least 100 feet",
+    "At least 50 feet",
+    "At least 25 feet",
+    "At least 300 feet"
+   ],
+   "correct_idx": 0,
+   "answer": "At least 100 feet",
+   "quote": "A turn signal must be given at least 100 feet before the intended turn.",
+   "chip": "OH § 2.3 Turn Signal",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "OH § 2.6",
+   "kind": "recall",
+   "prompt": "How should a driver handle an inoperable traffic signal after stopping as required?",
+   "options": [
+    "Never enter the intersection",
+    "Drive through without slowing",
+    "Proceed as though the light is green",
+    "Proceed carefully because other drivers may not stop"
+   ],
+   "correct_idx": 3,
+   "answer": "Proceed carefully because other drivers may not stop",
+   "quote": "Carefully proceed through the intersection, as other drivers may not stop.",
+   "chip": "OH § 2.6 Inoperable Traffic Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "OH § 3.9",
+   "kind": "recall",
+   "prompt": "What must a driver do when a stop line exists before a crosswalk?",
+   "options": [
+    "Obey the stop line",
+    "Stop inside the crosswalk",
+    "Ignore it when pedestrians are absent",
+    "Stop after crossing the crosswalk"
+   ],
+   "correct_idx": 0,
+   "answer": "Obey the stop line",
+   "quote": "If there is a stop line before the crosswalk, the stop line must be obeyed.",
+   "chip": "OH § 3.9 Crosswalks",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "OH § 3.14",
+   "kind": "recall",
+   "prompt": "When is passing prohibited on a two-lane, two-way roadway?",
+   "options": [
+    "Only within city limits",
+    "When the broken yellow line is in the driver’s lane",
+    "When the solid yellow line is in the driver’s lane",
+    "Only when another vehicle is visible"
+   ],
+   "correct_idx": 2,
+   "answer": "When the solid yellow line is in the driver’s lane",
+   "quote": "Passing is prohibited when the solid yellow line is in your lane.",
+   "chip": "OH § 3.14 Passing Zone on Two-Lane, Two-Way Roadway",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "OH § 3.15",
+   "kind": "recall",
+   "prompt": "On a road with four or more lanes, which traffic must stop for a school bus?",
+   "options": [
+    "Only traffic behind the bus",
+    "Only traffic proceeding in the same direction as the bus",
+    "Only vehicles in the right lane",
+    "All traffic in both directions"
+   ],
+   "correct_idx": 1,
+   "answer": "Only traffic proceeding in the same direction as the bus",
+   "quote": "If the bus is stopped on a street or road with four or more lanes, only traffic proceeding in the same direction as the bus must stop at the rear of the bus and remain stopped until the bus begins to move.",
+   "chip": "OH § 3.15 Stopping for a School Bus - ORC 4511.75",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "OH § 3.16",
+   "kind": "recall",
+   "prompt": "How must vehicles be positioned and how close to the right curb must they be when parallel parked in Ohio?",
+   "options": [
+    "Vehicles must be parked facing the direction of traffic on that side of the street, parallel to and not more than 12 inches from the right curb",
+    "Vehicles must be parked facing the direction of traffic on that side of the street, parallel to and not less than 12 inches from the right curb",
+    "Vehicles must be parked facing the direction of traffic on that side of the street, parallel to and not more than 18 inches from the right curb",
+    "Warning signs will be posted in areas where you are likely to find animal-drawn vehicles and horseback riders, so be alert"
+   ],
+   "correct_idx": 0,
+   "answer": "Vehicles must be parked facing the direction of traffic on that side of the street, parallel to and not more than 12 inches from the right curb",
+   "quote": "Vehicles must be parked facing the direction of traffic on that side of the street, parallel to and not more than 12 inches from the right curb.",
+   "chip": "OH § 3.16 Parking",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "OH § 3.20",
+   "kind": "recall",
+   "prompt": "What does stopping distance measure?",
+   "options": [
+    "The distance traveled from realizing the need to stop until the vehicle stops",
+    "The length of the vehicle plus ten feet",
+    "The distance traveled in one second",
+    "Only the distance traveled after pressing the brake"
+   ],
+   "correct_idx": 0,
+   "answer": "The distance traveled from realizing the need to stop until the vehicle stops",
+   "quote": "Stopping distance is the distance your vehicle travels, in ideal conditions, from the time you realize you must stop until your vehicle stops.",
+   "chip": "OH § 3.20 Stopping Distance – Space Cushion",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "OH § 3.23",
+   "kind": "recall",
+   "prompt": "Why must drivers remain alert for pedestrians even outside marked crosswalks?",
+   "options": [
+    "Pedestrians always cross at intersections",
+    "Pedestrians are prohibited outside crosswalks",
+    "Pedestrians never have right-of-way",
+    "Pedestrians do not always obey signals or use marked crosswalks"
+   ],
+   "correct_idx": 3,
+   "answer": "Pedestrians do not always obey signals or use marked crosswalks",
+   "quote": "Pedestrians don't always obey traffic signals or walk in marked crosswalks, so as a driver, you must yield to pedestrians.",
+   "chip": "OH § 3.23 Pedestrians",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "OH § 3.24",
+   "kind": "recall",
+   "prompt": "What speed rule applies in Ohio school zones when lights are flashing or children are present?",
+   "options": [
+    "To maintain safety while driving at night: Headlights must be on between sunset and sunrise",
+    "Front doors must be able to open from the inside and outside with the door handle",
+    "When lights are flashing or children are present, you must obey a slower speed limit",
+    "Accelerate smoothly to appropriate speed, make sure your turn signal is canceled, and check traffic to the rear"
+   ],
+   "correct_idx": 2,
+   "answer": "When lights are flashing or children are present, you must obey a slower speed limit",
+   "quote": "School Zones - When lights are flashing or children are present, you must obey a slower speed limit.",
+   "chip": "OH § 3.24 Caution",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "OH § 3.25",
+   "kind": "recall",
+   "prompt": "Why may a motorcycle’s turn signal be misleading?",
+   "options": [
+    "It may not self-cancel and the rider may forget to turn it off",
+    "It flashes only when braking",
+    "Motorcycles do not have turn signals",
+    "It always means the rider is turning"
+   ],
+   "correct_idx": 0,
+   "answer": "It may not self-cancel and the rider may forget to turn it off",
+   "quote": "Motorcycle turn signals may not self-cancel, and the motorcyclist may have forgotten to turn them off.",
+   "chip": "OH § 3.25 Motorcyclists",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "OH § 3.26",
+   "kind": "recall",
+   "prompt": "How must bicyclists ride on Ohio roadways?",
+   "options": [
+    "Against the flow of traffic",
+    "On sidewalks whenever available",
+    "Only in the far left lane",
+    "With the flow of other vehicular traffic"
+   ],
+   "correct_idx": 3,
+   "answer": "With the flow of other vehicular traffic",
+   "quote": "Bicycles are considered vehicles when on roadways and must ride with, not against, other vehicular traffic.",
+   "chip": "OH § 3.26 Bicyclists - ORC 4511.52",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "OH § 3.30",
+   "kind": "recall",
+   "prompt": "What should a driver avoid beside a large vehicle?",
+   "options": [
+    "Remaining behind it at a safe distance",
+    "Slowing when it turns wide",
+    "Driving alongside it longer than necessary",
+    "Passing it on the left"
+   ],
+   "correct_idx": 2,
+   "answer": "Driving alongside it longer than necessary",
+   "quote": "Avoid driving alongside a large vehicle for any longer than required under any circumstances.",
+   "chip": "OH § 3.30 Side No Zones",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "OH § 3.33",
+   "kind": "recall",
+   "prompt": "After pulling over for an emergency vehicle, how long must vehicles remain in that position?",
+   "options": [
+    "Only until the siren is no longer audible",
+    "Until the emergency vehicle has passed or they are otherwise directed",
+    "Only until they count to ten",
+    "Until the vehicle behind them moves first"
+   ],
+   "correct_idx": 1,
+   "answer": "Until the emergency vehicle has passed or they are otherwise directed",
+   "quote": "All vehicles must remain in this position until the emergency vehicle has passed or otherwise directed by a law enforcement officer.",
+   "chip": "OH § 3.33 Emergency Vehicles (Police, Fire, Medical Vehicles)",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "OH § 3.35",
+   "kind": "recall",
+   "prompt": "Where must vehicles moving slower than the normal traffic flow drive in Ohio?",
+   "options": [
+    "Vehicles moving faster than the traffic flow must use the available right lane or stay as close as possible to the right-hand curb or edge of the highway",
+    "If the bus is stopped on a street or road with four or more lanes, only traffic proceeding in the same direction as the bus must stop at the rear of the bus and remain stopped until the bus begins to move",
+    "Vehicles moving slower than the traffic flow must use the available right lane or stay as close as possible to the right-hand curb or edge of the highway",
+    "In some rural areas, you may be sharing the road with animal-drawn vehicles and horseback riders, which have the same rights as a motor vehicle and must follow the same rules of the road"
+   ],
+   "correct_idx": 2,
+   "answer": "Vehicles moving slower than the traffic flow must use the available right lane or stay as close as possible to the right-hand curb or edge of the highway",
+   "quote": "Vehicles moving slower than the traffic flow must use the available right lane or stay as close as possible to the right-hand curb or edge of the highway.",
+   "chip": "OH § 3.35 Slow Moving Vehicles - ORC 4511.31",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "OH § 3.36",
+   "kind": "recall",
+   "prompt": "What equipment must farm machinery use at night?",
+   "options": [
+    "A blue rotating beacon",
+    "No lighting if traveling slowly",
+    "A slow-moving emblem and a red flashing light",
+    "Only white headlights"
+   ],
+   "correct_idx": 2,
+   "answer": "A slow-moving emblem and a red flashing light",
+   "quote": "Farm machinery must display the slow-moving emblem, and use a red flashing light at night.",
+   "chip": "OH § 3.36 Farm Machinery",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "OH § 3.37",
+   "kind": "recall",
+   "prompt": "What road users may drivers encounter in some rural areas?",
+   "options": [
+    "Only pedestrians on horseback trails",
+    "Only farm tractors",
+    "No slow-moving traffic",
+    "Animal-drawn vehicles and horseback riders"
+   ],
+   "correct_idx": 3,
+   "answer": "Animal-drawn vehicles and horseback riders",
+   "quote": "In some rural areas, you may be sharing the road with animal-drawn vehicles and horseback riders, which have the same rights as a motor vehicle and must follow the same rules of the road.",
+   "chip": "OH § 3.37 Animal-Drawn Vehicles and Horseback Riders",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "OH § 4.2",
+   "kind": "recall",
+   "prompt": "If you complete the vision screening with corrective lenses, what must you do?",
+   "options": [
+    "If the bus is stopped on a street or road with four or more lanes, only traffic proceeding in the same direction as the bus must stop at the rear of the bus and remain stopped until the bus begins to move",
+    "Your Driver License will indicate a vision restriction and you must always wear your corrective lenses when driving",
+    "Applicants for a TIPIC, any type of Driver License, or state ID card must first provide acceptable documentation for proof of identity that includes the following five elements:",
+    "A distraction is anything that takes attention away from driving, whether it is physically taking your hands from the wheel, eyes away from the road, or mental activities that take your mind away from driving"
+   ],
+   "correct_idx": 1,
+   "answer": "Your Driver License will indicate a vision restriction and you must always wear your corrective lenses when driving",
+   "quote": "If you complete the vision screening with corrective lenses, your Driver License will indicate a vision restriction and you must always wear your corrective lenses when driving.",
+   "chip": "OH § 4.2 Vision",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "OH § 4.5",
+   "kind": "recall",
+   "prompt": "What does Ohio law say about distracted driving?",
+   "options": [
+    "It is legal if traffic is light",
+    "It is illegal",
+    "It is illegal only for minors",
+    "It is legal at stoplights"
+   ],
+   "correct_idx": 1,
+   "answer": "It is illegal",
+   "quote": "In Ohio, it is illegal to drive distracted.",
+   "chip": "OH § 4.5 Distracted Driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "OH § 4.12",
+   "kind": "recall",
+   "prompt": "What must drivers do for pedestrians on a sidewalk?",
+   "options": [
+    "Yield the right-of-way to them",
+    "Proceed because sidewalks are separate",
+    "Stop only when children are present",
+    "Yield only at intersections"
+   ],
+   "correct_idx": 0,
+   "answer": "Yield the right-of-way to them",
+   "quote": "Drivers must yield the right-of-way to any pedestrian on the sidewalk.",
+   "chip": "OH § 4.12 The condition of the vehicle's brakes",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "OH § 4.14",
+   "kind": "recall",
+   "prompt": "How should backup cameras be used when backing up?",
+   "options": [
+    "Use them instead of looking behind",
+    "Use them only at night",
+    "Use them if available but do not rely on them alone",
+    "Ignore them because they are unreliable"
+   ],
+   "correct_idx": 2,
+   "answer": "Use them if available but do not rely on them alone",
+   "quote": "Utilize backup/rear-view cameras, if applicable, but don't rely solely on the backup/rear-view camera, as it may not show the whole area.",
+   "chip": "OH § 4.14 Backing Up",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "OH § 4.18",
+   "kind": "recall",
+   "prompt": "What must a driver do before turning right on red?",
+   "options": [
+    "Stop only when pedestrians are visible",
+    "Stop completely and yield to crossing traffic and pedestrians",
+    "Slow down and turn if clear",
+    "Yield only to vehicles from the right"
+   ],
+   "correct_idx": 1,
+   "answer": "Stop completely and yield to crossing traffic and pedestrians",
+   "quote": "When making a right turn on red, you must come to a complete stop and allow all crossing traffic and all pedestrians to clear the intersection before you proceed.",
+   "chip": "OH § 4.18 Right Turn on Red",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "OH § 4.20",
+   "kind": "recall",
+   "prompt": "Why should Ohio drivers not rely blindly on other road users obeying traffic signs or signals?",
+   "options": [
+    "Right-side mirror: Lean to the right so your head is directly above the center console",
+    "Do not rely on other road users to obey traffic signals or signs, as they may not yield the right-of-way",
+    "Ohioans have the option to choose between a Compliant Driver License and a Standard Driver License card",
+    "If the crossing is marked with a stop sign, all vehicles must stop before proceeding"
+   ],
+   "correct_idx": 1,
+   "answer": "Do not rely on other road users to obey traffic signals or signs, as they may not yield the right-of-way",
+   "quote": "Do not rely on other road users to obey traffic signals or signs, as they may not yield the right-of-way.",
+   "chip": "OH § 4.20 Tips",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "OH § 4.27",
+   "kind": "recall",
+   "prompt": "What do solid double yellow lines prohibit on a two-lane, two-way road?",
+   "options": [
+    "Passing from both directions",
+    "Left turns into driveways",
+    "Passing only from the northbound lane",
+    "Passing only at night"
+   ],
+   "correct_idx": 0,
+   "answer": "Passing from both directions",
+   "quote": "Passing is prohibited from both directions when there is a solid double-yellow line in the center of the road.",
+   "chip": "OH § 4.27 Solid Double Yellow Lines on Two-lane, Two-Way Roadway",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "OH § 4.29",
+   "kind": "recall",
+   "prompt": "Which vehicles must stop at railroad crossings?",
+   "options": [
+    "Only vehicles over 10,000 pounds",
+    "Vehicles carrying passengers for hire, school buses, and vehicles carrying explosives",
+    "Only commercial trucks",
+    "Only empty school buses"
+   ],
+   "correct_idx": 1,
+   "answer": "Vehicles carrying passengers for hire, school buses, and vehicles carrying explosives",
+   "quote": "Operators of motor vehicles carrying passengers for hire, school buses, or vehicles carrying explosives or flammable liquids, are required to stop at railroad crossings.",
+   "chip": "OH § 4.29 Railroad Crossings",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "OH § 4.43",
+   "kind": "recall",
+   "prompt": "Why leave extra space in front when following certain vehicles near railroad crossings?",
+   "options": [
+    "They cannot use their brakes",
+    "They are prohibited from crossing railroads",
+    "They always accelerate faster",
+    "They may be required to stop at the crossing"
+   ],
+   "correct_idx": 3,
+   "answer": "They may be required to stop at the crossing",
+   "quote": "Following vehicles required to stop at railroad crossings, such as buses, or vehicles carrying hazardous materials.",
+   "chip": "OH § 4.43 Space to the Front",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "OH § 5.0",
+   "kind": "recall",
+   "prompt": "What does Ohio law prohibit regarding alcohol, drugs, and driving?",
+   "options": [
+    "Driving within one hour of drinking",
+    "Operating a motor vehicle under the influence of alcohol or drugs",
+    "Any alcohol possession by a driver",
+    "Driving after taking any medication"
+   ],
+   "correct_idx": 1,
+   "answer": "Operating a motor vehicle under the influence of alcohol or drugs",
+   "quote": "In Ohio, it is illegal to operate a motor vehicle while under the influence of alcohol and/or drugs.",
+   "chip": "OH § 5.0 Alcohol, Drugs, and Driving",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "OH § 5.6",
+   "kind": "recall",
+   "prompt": "What must you do after a crash in Ohio?",
+   "options": [
+    "Barriers, such as drums and cones, keep traffic from entering closed roads or other areas where it is dangerous to drive",
+    "If the applicant has an Ohio Identification (ID) card , it will be canceled when the TIPIC is issued",
+    "For alcohol-related convictions, the Driver License will be suspended for at least six months according to ORC 4511.19",
+    "If involved in a crash with an unattended vehicle, you must report the crash to the police or leave necessary information at the scene"
+   ],
+   "correct_idx": 3,
+   "answer": "If involved in a crash with an unattended vehicle, you must report the crash to the police or leave necessary information at the scene",
+   "quote": "If involved in a crash with an unattended vehicle, you must report the crash to the police or leave necessary information at the scene.",
+   "chip": "OH § 5.6 Report the Crash",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "OH § 6.3",
+   "kind": "recall",
+   "prompt": "When must headlights be on at night in Ohio?",
+   "options": [
+    "Only after midnight",
+    "Only outside city limits",
+    "Only when raining",
+    "Between sunset and sunrise"
+   ],
+   "correct_idx": 3,
+   "answer": "Between sunset and sunrise",
+   "quote": "To maintain safety while driving at night:\nHeadlights must be on between sunset and sunrise.",
+   "chip": "OH § 6.3 Night Driving",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "OH § 8.2",
+   "kind": "recall",
+   "prompt": "What does Ohio vehicle-equipment law define?",
+   "options": [
+    "Only requirements for commercial vehicles",
+    "Required vehicle equipment and the condition it must meet",
+    "Only vehicle color requirements",
+    "Only emission-testing locations"
+   ],
+   "correct_idx": 1,
+   "answer": "Required vehicle equipment and the condition it must meet",
+   "quote": "Ohio law also defines the equipment required for vehicles and the conditions that equipment must meet.",
+   "chip": "OH § 8.2 Vehicle Equipment Regulations – ORC 4513 and OAC 4501:2-1",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "OH § 8.13",
+   "kind": "recall",
+   "prompt": "Who must wear safety belts in Ohio?",
+   "options": [
+    "Only drivers under eighteen",
+    "Only occupants on highways",
+    "Drivers and front-seat occupants",
+    "Only rear-seat passengers"
+   ],
+   "correct_idx": 2,
+   "answer": "Drivers and front-seat occupants",
+   "quote": "Drivers and front seat occupants must wear safety belts.",
+   "chip": "OH § 8.13 Safety Belts",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "OH § 5.1",
+   "kind": "recall",
+   "prompt": "According to the Ohio handbook, how do alcohol and drugs affect a driver's vision?",
+   "options": [
+    "They sharpen peripheral night vision while slowing color perception at traffic signals",
+    "Blurred vision, reduced focus, and impaired distance and speed judgment",
+    "They affect daytime glare sensitivity without changing distance or speed estimation",
+    "They only impair vision after a driver's BAC rises above twice the legal threshold"
+   ],
+   "correct_idx": 1,
+   "answer": "Blurred vision, reduced focus, and impaired distance and speed judgment",
+   "quote": "Vision : May cause blurred vision; reduced ability to focus; and reduced ability to judge distance, speed, and the movement of other vehicles\nReaction Time : Slows your ability to process information and respond to the driving task\nJudgment:  Reduces your ability to perceive surroundings and make quick decisions\nTo further understand the serious consequences of impaired driving , explore Ohio's crashes and crash injuries on the Ohio State Highway Patrol OVI Dashboard .",
+   "chip": "OH § 5.1 Effects of Alcohol and Drugs",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "OH § 5.1",
+   "kind": "recall",
+   "prompt": "How do alcohol and drugs affect a driver's reaction time and judgment according to the Ohio handbook?",
+   "options": [
+    "They speed up muscular reflexes while slightly reducing long-range visual focus",
+    "They delay braking reaction only at freeway speeds above 55 miles per hour",
+    "They affect judgment only when mixed with over-the-counter allergy medications",
+    "They slow information processing and impair quick decisions"
+   ],
+   "correct_idx": 3,
+   "answer": "They slow information processing and impair quick decisions",
+   "quote": "Vision : May cause blurred vision; reduced ability to focus; and reduced ability to judge distance, speed, and the movement of other vehicles\nReaction Time : Slows your ability to process information and respond to the driving task\nJudgment:  Reduces your ability to perceive surroundings and make quick decisions\nTo further understand the serious consequences of impaired driving , explore Ohio's crashes and crash injuries on the Ohio State Highway Patrol OVI Dashboard .",
+   "chip": "OH § 5.1 Effects of Alcohol and Drugs",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "OH § 5.3",
+   "kind": "recall",
+   "prompt": "If you are involved in a crash in Ohio and cannot move your vehicle off the roadway, what should you do?",
+   "options": [
+    "Wait inside the traffic lane with high beams on until a tow truck arrives",
+    "Leave the engine running in neutral and wave passing cars around the scene",
+    "Ensure your hazard lights are on and set up road flares if you have them",
+    "Turn off all vehicle lights to conserve battery power and stand on the center line"
+   ],
+   "correct_idx": 2,
+   "answer": "Ensure your hazard lights are on and set up road flares if you have them",
+   "quote": "If you cannot move your vehicle, ensure your hazard lights are on and set up road flares if you have them.",
+   "chip": "OH § 5.3 In the Event of a Crash - ORC 4509.01, 4509.06, 4549.02, 4549.021, and 4549.03",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "OH § 5.4",
+   "kind": "recall",
+   "prompt": "When exchanging information after a crash in Ohio, what does the handbook tell you to avoid discussing?",
+   "options": [
+    "Do not share your name, address, or license plate number until police arrive",
+    "Do not collect contact details from eyewitnesses who saw the collision occur",
+    "Do not record the vehicle make, model, or insurance company policy number",
+    "Do not discuss fault or insurance coverage with others involved"
+   ],
+   "correct_idx": 3,
+   "answer": "Do not discuss fault or insurance coverage with others involved",
+   "quote": "Exchange information with others involved in the accident, but do not discuss fault or insurance coverage.",
+   "chip": "OH § 5.4 Crash Details and Contact Information",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "OH § 5.5",
+   "kind": "recall",
+   "prompt": "After an Ohio crash, what details should you note about the crash scene and whom should you answer?",
+   "options": [
+    "Discuss the sequence of events openly with all bystanders before any police officer arrives",
+    "Record only the street name and wait for your insurance adjuster to verify road conditions",
+    "Note events, weather, road conditions, and traffic controls; answer only the officer",
+    "Leave the scene immediately to file an online statement before speaking with the investigating officer"
+   ],
+   "correct_idx": 2,
+   "answer": "Note events, weather, road conditions, and traffic controls; answer only the officer",
+   "quote": "Answer all of the investigating officer's questions, but do not discuss the accident with others.",
+   "chip": "OH § 5.5 Name, address, and policy number of insurance company",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "OH § 5.6",
+   "kind": "recall",
+   "prompt": "Within how long after an Ohio crash may a driver file Crash Report form BMV 3303 with the Ohio BMV?",
+   "options": [
+    "Within 72 hours after the crash only when the collision occurs on an interstate highway",
+    "Within 30 days after the crash regardless of the damage amount or insurance coverage",
+    "Within six months if damage exceeded $400 or caused injury and the other driver was uninsured",
+    "Within two years after the crash whenever any tow truck is called to the roadway"
+   ],
+   "correct_idx": 2,
+   "answer": "Within six months if damage exceeded $400 or caused injury and the other driver was uninsured",
+   "quote": "The driver of a vehicle involved in a motor vehicle crash in Ohio may file a Crash Report (form BMV 3303 (PDF) ) with the Ohio Bureau of Motor Vehicles within six months after the crash if both of the following apply:\nThere was damage in excess of $400, or personal injury; and\nThe driver or owner of the other vehicle did not have insurance or other financial responsibility coverage at the time of the crash.",
+   "chip": "OH § 5.6 Report the Crash",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "OH § 5.6",
+   "kind": "recall",
+   "prompt": "What minimum property damage threshold triggers eligibility for filing Ohio's uninsured-driver Crash Report (BMV 3303)?",
+   "options": [
+    "Damage in excess of $100, or any minor scratch, when no police officer responded",
+    "Damage in excess of $2,500, or license suspension, when a commercial truck was involved",
+    "Damage in excess of $400, or personal injury, when the other driver lacked insurance",
+    "Damage in excess of $1,500, or towing of both vehicles, regardless of insurance status"
+   ],
+   "correct_idx": 2,
+   "answer": "Damage in excess of $400, or personal injury, when the other driver lacked insurance",
+   "quote": "The driver of a vehicle involved in a motor vehicle crash in Ohio may file a Crash Report (form BMV 3303 (PDF) ) with the Ohio Bureau of Motor Vehicles within six months after the crash if both of the following apply:\nThere was damage in excess of $400, or personal injury; and\nThe driver or owner of the other vehicle did not have insurance or other financial responsibility coverage at the time of the crash.",
+   "chip": "OH § 5.6 Report the Crash",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "OH § 2.0",
+   "kind": "recall",
+   "prompt": "What does a green arrow on an Ohio traffic signal allow you to do?",
+   "options": [
+    "Make a U-turn across all lanes regardless of posted signs",
+    "Stop completely before turning in the direction of the arrow",
+    "Turn in the direction of the arrow without stopping",
+    "Yield to oncoming traffic before proceeding straight ahead"
+   ],
+   "correct_idx": 2,
+   "answer": "Turn in the direction of the arrow without stopping",
+   "quote": "A light marked with a green arrow indicates you can turn in the direction of the arrow without stopping.",
+   "chip": "OH § 2.0 Traffic Signals - ORC 4511.13",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "OH § 2.1",
+   "kind": "recall",
+   "prompt": "On an Ohio traffic sign, what does a red circle with a slash through it indicate?",
+   "options": [
+    "The word 'NO' — the illustrated action is prohibited",
+    "A mandatory turn lane begins 100 feet past the signpost",
+    "A temporary work zone detour requires slowing to 25 mph",
+    "A school crossing or pedestrian zone begins just ahead"
+   ],
+   "correct_idx": 0,
+   "answer": "The word 'NO' — the illustrated action is prohibited",
+   "quote": "The red circle with a slash represents the word 'NO.' Whenever this symbol appears on a sign, the illustrated action is prohibited.",
+   "chip": "OH § 2.1 Traffic Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "OH § 2.2",
+   "kind": "recall",
+   "prompt": "In Ohio, what does a yellow solid double centerline permit you to cross it for?",
+   "options": [
+    "Turning left or passing a bicycle or slow-moving emblem vehicle",
+    "Pulling into the oncoming lane to bypass backed-up traffic at an intersection",
+    "Making a U-turn mid-block on any four-lane undivided state highway",
+    "Passing any passenger car traveling at least 5 mph below the posted speed limit"
+   ],
+   "correct_idx": 0,
+   "answer": "Turning left or passing a bicycle or slow-moving emblem vehicle",
+   "quote": "YELLOW SOLID DOUBLE LINE:  Do not drive to the left of the center line, unless you must cross the lines to turn left or pass a slow-moving vehicle (e.g., bicycle or vehicle displaying a slow-moving vehicle sign).",
+   "chip": "OH § 2.2 Lane Pavement Markings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "OH § 2.2",
+   "kind": "recall",
+   "prompt": "On an Ohio road marked with one solid yellow line and one broken yellow line, who is allowed to pass?",
+   "options": [
+    "Drivers next to the broken line may pass; those next to the solid line may not",
+    "Motorists traveling in the lane next to the solid line may pass; those next to the broken line may not",
+    "Motorists traveling in either direction may pass freely whenever traffic is clear",
+    "Neither direction may pass unless an auxiliary climbing lane is posted ahead"
+   ],
+   "correct_idx": 0,
+   "answer": "Drivers next to the broken line may pass; those next to the solid line may not",
+   "quote": "YELLOW SOLID LINE WITH A BROKEN (DASHED) LINE:  Passing other vehicles is allowed for motorists traveling in the lane with the broken line. Passing is prohibited for motorists traveling in the lane with the solid line.",
+   "chip": "OH § 2.2 Lane Pavement Markings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "OH § 2.4",
+   "kind": "recall",
+   "prompt": "After completing a lane change, merge, or turn in Ohio, what does the handbook remind you to do with your turn signal?",
+   "options": [
+    "Cancel your turn signal to avoid confusing other drivers",
+    "Leave your signal active until the vehicle reaches cruising speed",
+    "Keep your turn signal flashing for another 100 feet after turning",
+    "Flash your hazard lights briefly to confirm the maneuver is complete"
+   ],
+   "correct_idx": 0,
+   "answer": "Cancel your turn signal to avoid confusing other drivers",
+   "quote": "Make sure you cancel your signal to avoid confusing other drivers.",
+   "chip": "OH § 2.4 Signal Before Changing Direction",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "OH § 2.5",
+   "kind": "recall",
+   "prompt": "When should Ohio drivers use turn signals before reducing speed?",
+   "options": [
+    "When turning off roads without turn lanes, or parking or turning before an intersection",
+    "Whenever slowing gently in stop-and-go traffic on a multi-lane city avenue",
+    "Only when decelerating from highway speeds above 55 mph onto an interstate exit ramp",
+    "Only during nighttime hours when following vehicles cannot see your brake lights clearly"
+   ],
+   "correct_idx": 0,
+   "answer": "When turning off roads without turn lanes, or parking or turning before an intersection",
+   "quote": "Use turn signals before reducing speed when:\nTurning off a roadway that does not have separate turning or exiting lanes.",
+   "chip": "OH § 2.5 Signal When Reducing Speed",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "OH § 6.1",
+   "kind": "recall",
+   "prompt": "If you are pulled over by law enforcement in Ohio and have a weapon in the vehicle, what must you do?",
+   "options": [
+    "Inform the officer upon first contact while keeping hands visible",
+    "Wait until the officer specifically asks about weapons before mentioning it",
+    "Place the weapon on the passenger seat before lowering the window for inspection",
+    "Step out of the vehicle immediately to hand your license and permit to the officer"
+   ],
+   "correct_idx": 0,
+   "answer": "Inform the officer upon first contact while keeping hands visible",
+   "quote": "If you have a weapon(s) in the vehicle, inform the officer upon first contact.",
+   "chip": "OH § 6.1 Police and Traffic Stops",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "OH § 6.2",
+   "kind": "recall",
+   "prompt": "Under Ohio law (OAC 4501-15-01), at what visibility distance must headlights be turned on due to low natural light?",
+   "options": [
+    "Whenever natural light does not let you clearly see objects 2,000 feet ahead",
+    "Whenever natural light does not let you clearly see objects 500 feet ahead",
+    "Whenever natural light prevents seeing objects 1,000 feet ahead",
+    "Whenever natural light does not let you clearly see objects 300 feet ahead"
+   ],
+   "correct_idx": 2,
+   "answer": "Whenever natural light prevents seeing objects 1,000 feet ahead",
+   "quote": "At any other time when natural light conditions do not make it possible to clearly see objects 1,000 feet ahead.",
+   "chip": "OH § 6.2 When to Use Headlights – OAC 4501-15-01",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "OH § 6.4",
+   "kind": "recall",
+   "prompt": "Which headlights must Ohio drivers use when driving in fog?",
+   "options": [
+    "Use parking lights and emergency flashers together without turning on headlights",
+    "Use high-beam headlights so the fog reflects light farther down the roadway",
+    "Switch off headlights during daytime fog to reduce glare from oncoming vehicles",
+    "Use low-beam headlights rather than high beams and scan for hazards"
+   ],
+   "correct_idx": 3,
+   "answer": "Use low-beam headlights rather than high beams and scan for hazards",
+   "quote": "Use low beam headlights (not high beam lights) and keep scanning the area for any potential hazards.",
+   "chip": "OH § 6.4 Driving in Fog",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "OH § 6.5",
+   "kind": "recall",
+   "prompt": "During Ohio winter driving, which roadway surfaces ice first and what should you do if your vehicle starts to skid?",
+   "options": [
+    "Bridges, overpasses, and shaded spots ice first; ease off gas, steer into skid, never brake",
+    "Inner passing lanes and downtown streets ice first; accelerate briskly to regain tire traction",
+    "Hilltops, intersections, and open straightaways ice first; brake firmly and steer away from the skid",
+    "Concrete highways and asphalt ramps ice first; shift to park and pull the emergency brake hard"
+   ],
+   "correct_idx": 0,
+   "answer": "Bridges, overpasses, and shaded spots ice first; ease off gas, steer into skid, never brake",
+   "quote": "Remember: Bridges, overpasses, and shaded spots on a highway ice first! Lightly tapping on the brake helps to reduce momentum without losing traction.",
+   "chip": "OH § 6.5 Winter Driving",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "OH § 6.6",
+   "kind": "recall",
+   "prompt": "What color are Ohio work zone signs, and when must you reduce your speed in a work zone?",
+   "options": [
+    "Orange with black letters; always slow down even when no workers are present",
+    "Yellow background with red borders; reduce speed only while flaggers actively direct traffic",
+    "Blue background with black symbols; maintain normal speed if all travel lanes remain open",
+    "Green background with white letters; slow down only during daytime weekday construction hours"
+   ],
+   "correct_idx": 0,
+   "answer": "Orange with black letters; always slow down even when no workers are present",
+   "quote": "Work Zone signs have an orange background and black letters or symbols. Always reduce your speed in a Work Zone, even if there are no workers.",
+   "chip": "OH § 6.6 Work Zones",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "OH § 6.13",
+   "kind": "recall",
+   "prompt": "If your vehicle leaves the paved road surface at an uneven drop-off in Ohio, what should you do?",
+   "options": [
+    "Accelerate smoothly to climb back over the lip before traffic approaches from behind",
+    "Jerk the steering wheel sharply back onto the lane while pressing the gas pedal firmly",
+    "Apply maximum brake pressure immediately while straddling the pavement drop-off edge",
+    "Let off the accelerator, slow down gradually, and return to the pavement when safe"
+   ],
+   "correct_idx": 3,
+   "answer": "Let off the accelerator, slow down gradually, and return to the pavement when safe",
+   "quote": "If your vehicle leaves the paved road surface, let off the accelerator, slow down gradually, and when safe to do so, return to the pavement.",
+   "chip": "OH § 6.13 Uneven Surface Drop-Offs",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "OH § 6.15",
+   "kind": "recall",
+   "prompt": "If your service brakes fail while driving in Ohio, how should you apply the parking brake?",
+   "options": [
+    "Yank or stomp the parking brake all the way down immediately to stop as fast as possible",
+    "Shift directly into reverse gear before touching the parking brake handle or foot pedal",
+    "Apply the parking brake slowly so you do not lock the rear wheels and cause a skid",
+    "Turn off the ignition key immediately so the steering column locks straight ahead"
+   ],
+   "correct_idx": 2,
+   "answer": "Apply the parking brake slowly so you do not lock the rear wheels and cause a skid",
+   "quote": "If your brakes fail while driving:\nUse the parking brake - pull on the parking brake handle in the center console or push the parking brake foot pedal slowly so you will not lock the rear wheels and cause a skid.",
+   "chip": "OH § 6.15 Brake Failure",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "OH § 6.16",
+   "kind": "recall",
+   "prompt": "If your vehicle's accelerator sticks and accelerates out of control in Ohio, what gear should you shift into?",
+   "options": [
+    "Turn on flashers, shift to NEUTRAL, steer smoothly, brake gradually, and pull off",
+    "Shift directly into PARK while braking hard to bring the drivetrain to an instant halt",
+    "Shift into REVERSE briefly while honking continuously to warn vehicles ahead of you",
+    "Keep the car in DRIVE, turn off the key completely, and coast across lanes to the shoulder"
+   ],
+   "correct_idx": 0,
+   "answer": "Turn on flashers, shift to NEUTRAL, steer smoothly, brake gradually, and pull off",
+   "quote": "If your vehicle is accelerating out of control:\nTurn on emergency flashers, shift to \"NEUTRAL\" gear, and search for an escape route.",
+   "chip": "OH § 6.16 Stuck Accelerator",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "OH § 6.17",
+   "kind": "recall",
+   "prompt": "If a tire blows out while you are driving in Ohio, what should you do?",
+   "options": [
+    "Accelerate slightly to stabilize the blown tire while shifting into low gear",
+    "Release the steering wheel momentarily to let the vehicle self-center before braking",
+    "Brake hard immediately and steer sharply toward the nearest right shoulder or ditch",
+    "Grip the wheel firmly, keep going straight, do not brake, and slow gradually"
+   ],
+   "correct_idx": 3,
+   "answer": "Grip the wheel firmly, keep going straight, do not brake, and slow gradually",
+   "quote": "Grip the steering wheel firmly and keep the vehicle going straight.",
+   "chip": "OH § 6.17 Tire Blowout",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "OH § 6.19",
+   "kind": "recall",
+   "prompt": "When your vehicle breaks down on an Ohio roadside, how far behind it should you place emergency flares if possible?",
+   "options": [
+    "About 500 to 600 feet behind the disabled vehicle",
+    "About 75 to 100 feet behind the disabled vehicle",
+    "About 200 to 300 feet behind the vehicle",
+    "About 25 to 50 feet behind the disabled vehicle"
+   ],
+   "correct_idx": 2,
+   "answer": "About 200 to 300 feet behind the vehicle",
+   "quote": "If possible, place emergency flares about 200 to 300 feet behind the vehicle.",
+   "chip": "OH § 6.19 Vehicle Breakdown",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "OH § 8.2",
+   "kind": "recall",
+   "prompt": "Under Ohio vehicle equipment regulations, what is the minimum legal tire tread depth?",
+   "options": [
+    "A minimum of 1/16-inch tread depth on the road surface",
+    "A minimum of 1/32-inch tread depth on the road surface",
+    "A minimum of 1/4-inch tread depth on the road surface",
+    "A minimum of 3/16-inch tread depth on the road surface"
+   ],
+   "correct_idx": 0,
+   "answer": "A minimum of 1/16-inch tread depth on the road surface",
+   "quote": "The average motor vehicle should have this equipment:\nSteering assembly that operates normally, with no excessive play in the steering wheel\nTires with a minimum of 1/16-inch tread depth and no major bumps, bulges, or damage",
+   "chip": "OH § 8.2 Vehicle Equipment Regulations – ORC 4513 and OAC 4501:2-1",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "OH § 8.4",
+   "kind": "recall",
+   "prompt": "Under Ohio lighting requirements, from what distances must rear brake lights and the rear license plate light be visible?",
+   "options": [
+    "Stop lights visible from 200 feet and the white rear license plate light visible from 150 feet",
+    "Stop lights visible from 500 feet and the white rear license plate light visible from 50 feet",
+    "Stop lights visible from 1,000 feet and the white rear license plate light visible from 25 feet",
+    "Stop lights visible from 300 feet and the white rear license plate light visible from 100 feet"
+   ],
+   "correct_idx": 1,
+   "answer": "Stop lights visible from 500 feet and the white rear license plate light visible from 50 feet",
+   "quote": "Two red reflectors on the rear of the vehicle, visible from 300 feet\nOne taillight that emits red light, visible from 500 feet\nTwo red stop lights (brake lights) visible from 500 feet when the brakes are applied\nWhite light to illuminate the rear license plate, visible from 50 feet\nTurn signals in working order, visible from 300 feet:",
+   "chip": "OH § 8.4 Two headlights, one on each side, in working order",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "OH § 8.5",
+   "kind": "recall",
+   "prompt": "From what distance must an Ohio motor vehicle's horn be audible?",
+   "options": [
+    "Audible from 200 feet and identifiable as a motor vehicle horn",
+    "Audible from 50 feet and identifiable as a motor vehicle horn",
+    "Audible from 500 feet and identifiable as a motor vehicle horn",
+    "Audible from 100 feet and identifiable as a motor vehicle horn"
+   ],
+   "correct_idx": 0,
+   "answer": "Audible from 200 feet and identifiable as a motor vehicle horn",
+   "quote": "Windshield wipers in good working condition, able to clear precipitation from the windshield\nRear-view mirror providing an unobstructed view to the rear of the vehicle\nHorn in good working order, audible from 200 feet, and identifiable as a motor vehicle horn",
+   "chip": "OH § 8.5 Two at the rear of the vehicle",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "OH § 8.6",
+   "kind": "recall",
+   "prompt": "What minimum light transmission does Ohio allow for a vehicle's windshield and front-seat side windows?",
+   "options": [
+    "85% light transmission on the windshield and 70% (plus or minus 3%) on front side windows",
+    "60% light transmission on the windshield and 35% (plus or minus 5%) on front side windows",
+    "50% light transmission on the windshield and 25% (plus or minus 5%) on front side windows",
+    "70% light transmission on the windshield and 50% (plus or minus 3%) on front side windows"
+   ],
+   "correct_idx": 3,
+   "answer": "70% light transmission on the windshield and 50% (plus or minus 3%) on front side windows",
+   "quote": "Window light transmission within the acceptable percentages:\nWindshield: 70% light transmission (standard for most new cars)\nSide windows of front seat: 50% light transmission, plus or minus 3%\nDoes your vehicle have safety recalls?",
+   "chip": "OH § 8.6 Exhaust system in good working order and constant operation",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "OH § 8.7",
+   "kind": "recall",
+   "prompt": "During which dates are studded tires legally permitted in Ohio?",
+   "options": [
+    "From December 1 through March 15",
+    "From November 1 through April 15",
+    "From October 1 through May 1",
+    "From November 15 through March 31"
+   ],
+   "correct_idx": 1,
+   "answer": "From November 1 through April 15",
+   "quote": "Studded Tires:  In Ohio, studded tires are legal from November 1 through April 15.",
+   "chip": "OH § 8.7 Tire Safety",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "OH § 8.7",
+   "kind": "recall",
+   "prompt": "When checking tire tread depth with a U.S. penny in Ohio, what indicates the tire is too worn to drive on?",
+   "options": [
+    "If you can see all of President Lincoln's head when placed in the deepest groove",
+    "If the top half of President Lincoln's head is hidden inside the tread groove",
+    "If less than half of the coin disappears when placed along the sidewall",
+    "If the edge of the penny touches the inner tread bar at any angle"
+   ],
+   "correct_idx": 0,
+   "answer": "If you can see all of President Lincoln's head when placed in the deepest groove",
+   "quote": "If you see all of the President's head, your tires are too worn—don't drive on them, and make sure to replace them.",
+   "chip": "OH § 8.7 Tire Safety",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "OH § 8.9",
+   "kind": "recall",
+   "prompt": "When adjusting the driver's seat in Ohio, how much space should be between your chest and the steering wheel?",
+   "options": [
+    "At least 6 inches to reach the dashboard switches comfortably",
+    "At least 4 inches to allow maximum leverage on the steering wheel",
+    "At least 10 inches to allow appropriate space for airbag deployment",
+    "At least 18 inches to keep your arms fully locked straight ahead"
+   ],
+   "correct_idx": 2,
+   "answer": "At least 10 inches to allow appropriate space for airbag deployment",
+   "quote": "There is at least 10 inches between your chest and the steering wheel to allow appropriate space for airbag deployment.",
+   "chip": "OH § 8.9 Adjusting the Driver's Seat",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0079",
+   "unit_id": "OH § 8.9",
+   "kind": "recall",
+   "prompt": "How should your head restraint be adjusted before driving in Ohio to help prevent whiplash?",
+   "options": [
+    "So the top edge sits level with the base of your neck below your ears",
+    "Tilted back at a 45-degree angle leaving four inches behind your head",
+    "Lowered fully to seat-back height so your rearward view is unobstructed",
+    "So it contacts the back of your head and is not below the level of your ears"
+   ],
+   "correct_idx": 3,
+   "answer": "So it contacts the back of your head and is not below the level of your ears",
+   "quote": "Head restraints are adjusted so the head restraint contacts the back of your head and not below the level of your ears, to avoid whiplash.",
+   "chip": "OH § 8.9 Adjusting the Driver's Seat",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0080",
+   "unit_id": "OH § 8.13",
+   "kind": "recall",
+   "prompt": "Under Ohio's safety belt law, what passenger-count limit applies to drivers under age 18?",
+   "options": [
+    "Front-seat passengers need not buckle up if dual front air bags are factory installed",
+    "Back-seat passengers over age 16 are exempt from wearing seat belts during daytime driving",
+    "Occupants are limited to the number of originally installed safety belts, and all must buckle up",
+    "Only one non-family passenger may ride in the vehicle regardless of available seat belts"
+   ],
+   "correct_idx": 2,
+   "answer": "Occupants are limited to the number of originally installed safety belts, and all must buckle up",
+   "quote": "For drivers under age 18, the number of vehicle occupants is limited to the number of safety belts originally installed and all occupants must wear safety belts.",
+   "chip": "OH § 8.13 Safety Belts",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0081",
+   "unit_id": "OH § 4.6",
+   "kind": "recall",
+   "prompt": "Under Ohio's distracted driving law, how may drivers age 18 and older activate or deactivate a hands-free device?",
+   "options": [
+    "With a single touch or swipe without holding the device or manually entering text",
+    "By typing brief messages while keeping one hand on the top of the steering wheel",
+    "By resting the phone on the steering wheel hub while scrolling navigation maps",
+    "Only by pulling completely off the highway even for voice-activated hands-free calls"
+   ],
+   "correct_idx": 0,
+   "answer": "With a single touch or swipe without holding the device or manually entering text",
+   "quote": "Drivers may only activate or deactivate their devices with a single touch or swipe.",
+   "chip": "OH § 4.6 Drivers Age 18 Years and Older",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0082",
+   "unit_id": "OH § 4.7",
+   "kind": "recall",
+   "prompt": "What are the penalties for an Ohio driver under age 18 convicted of a first violation of the electronic device law?",
+   "options": [
+    "A written warning and mandatory 4-hour safety class",
+    "A 15-day driver license suspension and a $50 fine",
+    "A 60-day driver license suspension and a $150 fine",
+    "A 1-year driver license suspension and a $500 fine"
+   ],
+   "correct_idx": 2,
+   "answer": "A 60-day driver license suspension and a $150 fine",
+   "quote": "Violation of this law is a 'primary' offense (a main cause for a traffic stop):\nFirst violation: 60-days Driver License suspension and a $150 fine.",
+   "chip": "OH § 4.7 Drivers Under Age 18 Years",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0083",
+   "unit_id": "OH § 4.13",
+   "kind": "recall",
+   "prompt": "Where does the Ohio handbook advise placing both hands on the steering wheel for control and airbag safety?",
+   "options": [
+    "At the 4 and 8 o'clock positions on opposite sides of the steering wheel",
+    "At the 6 o'clock position using one hand to turn and one to steady",
+    "At the 11 and 1 o'clock positions near the top of the steering wheel",
+    "At the 10 and 2 o'clock positions with thumbs hooked inside the spokes"
+   ],
+   "correct_idx": 0,
+   "answer": "At the 4 and 8 o'clock positions on opposite sides of the steering wheel",
+   "quote": "Place both hands on the outside of the steering wheel on opposite sides, at the 4 and 8 o'clock positions , to maintain control of the vehicle and to avoid air bags if they should deploy.",
+   "chip": "OH § 4.13 Steering",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0084",
+   "unit_id": "OH § 4.19",
+   "kind": "recall",
+   "prompt": "In Ohio, when is a left turn on a red traffic signal permitted?",
+   "options": [
+    "Only from the extreme left lane of a one-way street onto another one-way street unless prohibited by sign",
+    "At any flashing red arrow intersection after waiting at least three full seconds",
+    "From any dedicated left-turn bay whenever oncoming lanes appear empty for 200 feet",
+    "From any two-way street onto a one-way street after stopping and yielding to pedestrians"
+   ],
+   "correct_idx": 0,
+   "answer": "Only from the extreme left lane of a one-way street onto another one-way street unless prohibited by sign",
+   "quote": "You may turn left at a red traffic signal, only from the extreme left lane of a one-way street onto another one-way street, unless the intersection has a sign posted forbidding a left turn on red.",
+   "chip": "OH § 4.19 Left Turn on Red",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0085",
+   "unit_id": "OH § 4.21",
+   "kind": "recall",
+   "prompt": "What direction does traffic circulate inside an Ohio roundabout, and are lane changes permitted inside it?",
+   "options": [
+    "Traffic travels clockwise, and you may change lanes freely after signaling to circulating drivers",
+    "Traffic travels counterclockwise, and vehicles inside must yield to entering vehicles on the right",
+    "Traffic travels in either direction depending on whether you intend to take the first or third exit",
+    "Traffic travels counterclockwise, and you cannot stop or change lanes once inside the roundabout"
+   ],
+   "correct_idx": 3,
+   "answer": "Traffic travels counterclockwise, and you cannot stop or change lanes once inside the roundabout",
+   "quote": "You cannot change lanes once you are in the roundabout.",
+   "chip": "OH § 4.21 Roundabouts and Traffic Circles",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0086",
+   "unit_id": "OH § 4.25",
+   "kind": "recall",
+   "prompt": "If you miss your exit on an Ohio multi-lane highway, what must you do?",
+   "options": [
+    "Stop immediately in the deceleration lane and wait for a gap to cut across the gore",
+    "Use the paved median crossover if oncoming lanes are clear for at least 500 feet",
+    "Slow down on the shoulder and back up carefully to the exit ramp if no traffic is behind you",
+    "Continue to the next exit and never use a median opening, which is reserved for emergency vehicles"
+   ],
+   "correct_idx": 3,
+   "answer": "Continue to the next exit and never use a median opening, which is reserved for emergency vehicles",
+   "quote": "If you miss your exit, take the next one. Do not use the opening through the median, which is for use only by emergency and public safety vehicles.",
+   "chip": "OH § 4.25 Exiting a Roadway",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0087",
+   "unit_id": "OH § 4.29",
+   "kind": "recall",
+   "prompt": "When a train is approaching an Ohio railroad crossing, within what distance from the crossing must you stop?",
+   "options": [
+    "No closer than 15 feet and no farther than 50 feet from the crossing",
+    "No closer than 10 feet and no farther than 35 feet from the crossing",
+    "No closer than 5 feet and no farther than 20 feet from the crossing",
+    "No closer than 30 feet and no farther than 100 feet from the crossing"
+   ],
+   "correct_idx": 0,
+   "answer": "No closer than 15 feet and no farther than 50 feet from the crossing",
+   "quote": "Stop no closer than 15 feet and no farther than 50 feet from the crossing when a train is approaching.",
+   "chip": "OH § 4.29 Railroad Crossings",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0088",
+   "unit_id": "OH § 4.34",
+   "kind": "recall",
+   "prompt": "How far ahead of your vehicle does the Ohio handbook advise looking when scanning your planned path of travel?",
+   "options": [
+    "3 to 4 seconds in front of your vehicle",
+    "5 to 8 seconds in front of your vehicle",
+    "20 to 30 seconds in front of your vehicle",
+    "60 to 90 seconds in front of your vehicle"
+   ],
+   "correct_idx": 2,
+   "answer": "20 to 30 seconds in front of your vehicle",
+   "quote": "Ideally, try to look at what is occurring 20 to 30 seconds in front of your car.",
+   "chip": "OH § 4.34 Look Ahead",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0089",
+   "unit_id": "OH § 3.3",
+   "kind": "recall",
+   "prompt": "When two vehicles reach an uncontrolled four-way intersection in Ohio at the same time, who must yield?",
+   "options": [
+    "You must yield the right-of-way to the driver on your right",
+    "The lighter vehicle must yield to the heavier vehicle automatically",
+    "Both drivers wait until one flashes their headlights to go first",
+    "You must yield the right-of-way to the driver on your left"
+   ],
+   "correct_idx": 0,
+   "answer": "You must yield the right-of-way to the driver on your right",
+   "quote": "The driver on your right at a four-way intersection if both of you arrive at the intersection at the same time.",
+   "chip": "OH § 3.3 Right-of-Way",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0090",
+   "unit_id": "OH § 3.13",
+   "kind": "recall",
+   "prompt": "When passing another vehicle on an Ohio roadway, when should you return to your original lane?",
+   "options": [
+    "As soon as your rear bumper clears the front fender of the passed vehicle",
+    "Once you have traveled 500 feet ahead in the oncoming passing lane",
+    "Immediately after the passed driver flashes their high beams twice",
+    "When both headlights of the passed vehicle are visible in your rear-view mirror"
+   ],
+   "correct_idx": 3,
+   "answer": "When both headlights of the passed vehicle are visible in your rear-view mirror",
+   "quote": "Continue to pass until both headlights of the passed vehicle are visible in the rear-view mirror.",
+   "chip": "OH § 3.13 Passing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0091",
+   "unit_id": "OH § 3.15",
+   "kind": "recall",
+   "prompt": "On an Ohio street with fewer than four lanes, how far from a stopped school bus with flashing red lights must traffic from both directions stop?",
+   "options": [
+    "At least 5 feet from the bus only while students are actively stepping onto the curb",
+    "At least 10 feet from the front or rear of the bus until it moves or the driver signals",
+    "Only traffic behind the bus must stop at least 20 feet back while oncoming cars slow to 15 mph",
+    "At least 50 feet from the front or rear of the bus until the stop arm retracts halfway"
+   ],
+   "correct_idx": 1,
+   "answer": "At least 10 feet from the front or rear of the bus until it moves or the driver signals",
+   "quote": "If the bus is stopped on a street or road with fewer than four lanes, all traffic approaching the bus from either direction must stop at least 10 feet from the front or rear of the bus and remain stopped until the bus begins to move or the bus driver signals motorists to proceed.",
+   "chip": "OH § 3.15 Stopping for a School Bus - ORC 4511.75",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0092",
+   "unit_id": "OH § 3.18",
+   "kind": "recall",
+   "prompt": "Under Ohio law (ORC 4511.68), how far from a fire hydrant and from an intersection or crosswalk is parking prohibited?",
+   "options": [
+    "Within 25 feet of a fire hydrant and within 50 feet of an intersection or crosswalk",
+    "Within 5 feet of a fire hydrant and within 10 feet of an intersection or crosswalk",
+    "Within 10 feet of a fire hydrant and within 20 feet of an intersection or crosswalk",
+    "Within 15 feet of a fire hydrant and within 35 feet of an intersection or crosswalk"
+   ],
+   "correct_idx": 2,
+   "answer": "Within 10 feet of a fire hydrant and within 20 feet of an intersection or crosswalk",
+   "quote": "No person shall stop, park, or stand a vehicle in any of the following places, except when necessary to avoid conflict with other traffic, or in compliance with the directions of a law enforcement officer or traffic control device:\nOn a sidewalk;\nIn front of a public or private driveway;\nIn or within 20 feet of an intersection or crosswalk;\nWithin 10 feet of a fire hydrant;\nWithin one foot of another parked vehicle;\nAlongside a vehicle stopped or parked at the edge or curb of a street; or\nAt any place where signs prohibit stopping.",
+   "chip": "OH § 3.18 Stopping, Parking, or Standing Prohibited - ORC 4511.68",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0093",
+   "unit_id": "OH § 3.26",
+   "kind": "recall",
+   "prompt": "What minimum safety zone must an Ohio driver maintain when passing a bicyclist?",
+   "options": [
+    "At least one foot between the motor vehicle and the bicycle",
+    "At least three feet between the motor vehicle and the bicycle",
+    "At least ten feet between the motor vehicle and the bicycle",
+    "At least two feet between the motor vehicle and the bicycle"
+   ],
+   "correct_idx": 1,
+   "answer": "At least three feet between the motor vehicle and the bicycle",
+   "quote": "Maintain a safety zone of at least three feet between a motor vehicle and a bicycle.",
+   "chip": "OH § 3.26 Bicyclists - ORC 4511.52",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0094",
+   "unit_id": "OH § 3.32",
+   "kind": "recall",
+   "prompt": "How far behind a large truck or bus can its rear 'No Zone' blind spot extend in Ohio?",
+   "options": [
+    "Up to 30 feet directly behind the large vehicle",
+    "Up to 500 feet directly behind the large vehicle",
+    "Up to 50 feet directly behind the large vehicle",
+    "Up to 200 feet directly behind the large vehicle"
+   ],
+   "correct_idx": 3,
+   "answer": "Up to 200 feet directly behind the large vehicle",
+   "quote": "Unlike passenger vehicles, large vehicles have huge blind spots directly behind them that extend up to 200 feet.",
+   "chip": "OH § 3.32 Rear No Zones",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0095",
+   "unit_id": "OH § 3.34",
+   "kind": "recall",
+   "prompt": "Under Ohio's Move Over law, what must you do when approaching a stopped emergency, tow, snowplow, or highway maintenance vehicle with flashing lights?",
+   "options": [
+    "Stop completely in your travel lane until the roadside vehicle turns off its warning lights",
+    "Change into an adjacent lane not next to the vehicle if safe, or slow down and proceed with caution",
+    "Maintain the posted speed limit while sounding your horn to alert workers on the shoulder",
+    "Move onto the opposite highway shoulder before passing the stopped service vehicle"
+   ],
+   "correct_idx": 1,
+   "answer": "Change into an adjacent lane not next to the vehicle if safe, or slow down and proceed with caution",
+   "quote": "Slow down and yield the right-of-way by making a lane change into a lane not next to that of the vehicle if safety and traffic conditions permit.",
+   "chip": "OH § 3.34 Move Over Laws",
+   "section": "rules"
+  }
+ ]
+}

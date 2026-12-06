@@ -1,0 +1,71 @@
+{
+ "id": "boating",
+ "name": "Boating Prep",
+ "evalSize": 15,
+ "passPct": 80,
+ "milesGoal": 100,
+ "mock": {
+  "size": 60,
+  "minutes": 0
+ },
+ "sections": [
+  {
+   "id": "conduct",
+   "label": "Rules of the road",
+   "core": true,
+   "exam": 7,
+   "color": "58A6FF"
+  },
+  {
+   "id": "lights",
+   "label": "Lights",
+   "core": true,
+   "exam": 1,
+   "color": "FFD166"
+  },
+  {
+   "id": "sound",
+   "label": "Sound & distress",
+   "core": true,
+   "exam": 3,
+   "color": "9B8AFB"
+  },
+  {
+   "id": "gear",
+   "label": "Required gear",
+   "core": true,
+   "exam": 4,
+   "color": "66D9A3"
+  }
+ ],
+ "books": [
+  {
+   "id": "text",
+   "label": "Source text",
+   "default": true,
+   "prefix": "NAV §"
+  }
+ ],
+ "strings": {
+  "exam_name": "the boater safety exam",
+  "unit": "pts",
+  "unit_long": "points",
+  "mascot": "⛵",
+  "setup_title": "Aksel",
+  "setup_tagline": "Every answer shows the public source it comes from.",
+  "setup_sub": "Study offline for your boater safety card. Right or wrong, every answer shows the exact federal navigation rule it comes from — and if the rule doesn't say it, the app tells you straight.",
+  "setup_coverage": "33 CFR Part 83 Navigation Rules and Part 175 recreational-vessel equipment — rules of the road, lights, sound signals, distress, and required gear.",
+  "scope_prompt": "What are you testing for? — tap off what you don't need",
+  "scope_label": "Topics",
+  "doc_desc": "33 CFR Parts 83 & 175",
+  "share_pitch": "Offline boater safety prep. Every answer shows the exact federal rule quote it came from. No account, no ads, works fully offline.",
+  "terms": "This app is an independent study aid and does NOT represent a government entity. It is not affiliated with, endorsed by, or sponsored by the United States Coast Guard (USCG), the Department of Homeland Security (DHS), or any state boating agency.\n\nOfficial Sources:\n33 CFR Part 83 Inland Navigation Rules (eCFR): https://www.ecfr.gov/current/title-33/chapter-I/subchapter-E/part-83\n33 CFR Part 175 Equipment Requirements (eCFR): https://www.ecfr.gov/current/title-33/chapter-I/subchapter-S/part-175\nUSCG Navigation Center Rules: https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+  "pass_sub": "that's the bar — smooth sailing ahead.",
+  "goal_line": "$goal cards today — steady as she goes",
+  "manual_prompt": "The rules themselves — the source behind every answer",
+  "manual_hint": "or search the rules",
+  "disclaimer": "This app is an independent study aid and does NOT represent a government entity. It is not affiliated with, endorsed by, or sponsored by the United States Coast Guard (USCG), the Department of Homeland Security (DHS), or any state boating agency.",
+  "sources": "33 CFR Part 83 Inland Navigation Rules (eCFR): https://www.ecfr.gov/current/title-33/chapter-I/subchapter-E/part-83\n33 CFR Part 175 Equipment Requirements (eCFR): https://www.ecfr.gov/current/title-33/chapter-I/subchapter-S/part-175\nUSCG Navigation Center Rules: https://www.navcen.uscg.gov/navigation-rules-amalgamated",
+  "footer_disclaimer": "Independent boating study aid · Does not represent the USCG or any government entity"
+ }
+}

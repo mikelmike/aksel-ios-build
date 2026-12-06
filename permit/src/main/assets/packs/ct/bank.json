@@ -1,0 +1,1037 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "ct_driver_handbook",
+ "sections": {
+  "signs": 17,
+  "rules": 13,
+  "conditions": 12,
+  "license": 5,
+  "laws": 6,
+  "vehicle": 7
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "CT § 2.0",
+   "kind": "recall",
+   "prompt": "What is a work zone?",
+   "options": [
+    "Only a nighttime construction area",
+    "Any type of roadwork that may delay traffic conditions",
+    "Any intersection with a traffic signal",
+    "Only a lane closed by police"
+   ],
+   "correct_idx": 1,
+   "answer": "Any type of roadwork that may delay traffic conditions",
+   "quote": "Work Zones\nA work zone is any type of roadwork that may delay traffic conditions.",
+   "chip": "CT § 2.0 Work Zones",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "CT § 2.1",
+   "kind": "recall",
+   "prompt": "What does a red arrow signal mean?",
+   "options": [
+    "Stop and do not go in the direction of the arrow",
+    "Proceed only in the arrow direction",
+    "Slow down without stopping",
+    "Turn carefully after yielding"
+   ],
+   "correct_idx": 0,
+   "answer": "Stop and do not go in the direction of the arrow",
+   "quote": "Arrows\nA red arrow means you must stop and you cannot go in the direction of the arrow.",
+   "chip": "CT § 2.1 Arrows",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "CT § 2.2",
+   "kind": "recall",
+   "prompt": "What do vertical rectangular signs generally do?",
+   "options": [
+    "Warn only about road curves",
+    "Give instructions or tell drivers the law",
+    "Show recreational destinations",
+    "Mark temporary construction only"
+   ],
+   "correct_idx": 1,
+   "answer": "Give instructions or tell drivers the law",
+   "quote": "Rectangle/square: Regulatory, Warning, and Guide\nVertical signs generally give instructions or tell you the law.",
+   "chip": "CT § 2.2 Rectanglesquare Regulatory, Warning, and Guide",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "CT § 2.3",
+   "kind": "recall",
+   "prompt": "What kind of signs are all red signs?",
+   "options": [
+    "Guide signs",
+    "Temporary information signs",
+    "Regulatory signs that must be obeyed",
+    "Warning signs only"
+   ],
+   "correct_idx": 2,
+   "answer": "Regulatory signs that must be obeyed",
+   "quote": "Colors\nAll red signs are regulatory signs and must be obeyed.",
+   "chip": "CT § 2.3 Colors",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "CT § 2.4",
+   "kind": "recall",
+   "prompt": "What does a pedestrian-crossing sign tell drivers to do?",
+   "options": [
+    "Stop only when children are present",
+    "Yield only inside intersections",
+    "Watch for people crossing their path",
+    "Expect pedestrians only at night"
+   ],
+   "correct_idx": 2,
+   "answer": "Watch for people crossing their path",
+   "quote": "Pedestrian Crossing\nWatch for people crossing your path.",
+   "chip": "CT § 2.4 Pedestrian Crossing",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "CT § 2.5",
+   "kind": "recall",
+   "prompt": "What is the purpose of guide signs?",
+   "options": [
+    "Require immediate stops",
+    "Show only speed limits",
+    "Direct motorists to certain places",
+    "Identify road hazards"
+   ],
+   "correct_idx": 2,
+   "answer": "Direct motorists to certain places",
+   "quote": "Guide Signs\nThese are signs that direct a motorist to certain places.",
+   "chip": "CT § 2.5 Guide Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "CT § 2.6",
+   "kind": "recall",
+   "prompt": "What does a flag-person sign warn about?",
+   "options": [
+    "A closed lane ending immediately",
+    "A school crossing behind the driver",
+    "A railroad crossing ahead",
+    "A flag person ahead"
+   ],
+   "correct_idx": 3,
+   "answer": "A flag person ahead",
+   "quote": "Flag Person\nThis sign warns that there is a flag person ahead.",
+   "chip": "CT § 2.6 Flag Person",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "CT § 3.0",
+   "kind": "recall",
+   "prompt": "How long must a Connecticut applicant age 18 or older hold a learner permit before taking the road test?",
+   "options": [
+    "At least one year",
+    "At least 180 days",
+    "At least 90 days",
+    "At least 30 days"
+   ],
+   "correct_idx": 2,
+   "answer": "At least 90 days",
+   "quote": "Applicants 18 Years of Age or Older\nA person 18 years of age or older must obtain and hold a learner's permit for at least 90 days prior to taking a road test.",
+   "chip": "CT § 3.0 Applicants 18 Years of Age or Older",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "CT § 3.2",
+   "kind": "recall",
+   "prompt": "When turning sharp corners, what steering technique does the Connecticut manual describe?",
+   "options": [
+    "Hand-over-hand steering",
+    "Palming the wheel",
+    "One-hand steering only",
+    "Hand-to-hand steering only"
+   ],
+   "correct_idx": 0,
+   "answer": "Hand-over-hand steering",
+   "quote": "Hand-over-Hand\nWhen turning sharp corners, turn the steering wheel using the \"hand-over-hand\" technique.",
+   "chip": "CT § 3.2 Hand-over-Hand",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "CT § 3.6",
+   "kind": "recall",
+   "prompt": "How much space must drivers allow when passing vulnerable users such as bicyclists?",
+   "options": [
+    "At least one foot",
+    "At least three feet",
+    "At least six inches",
+    "Exactly one lane width"
+   ],
+   "correct_idx": 1,
+   "answer": "At least three feet",
+   "quote": "Drivers must allow for three feet of distance when passing.",
+   "chip": "CT § 3.6 Vulnerable Users",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "CT § 6.1",
+   "kind": "recall",
+   "prompt": "What is the minimum vision requirement for all classes of driver's licenses in Connecticut, with or without corrective lenses?",
+   "options": [
+    "At least 20/50 visual acuity.",
+    "At least 20/30 visual acuity.",
+    "At least 20/40 visual acuity.",
+    "At least 20/60 visual acuity."
+   ],
+   "correct_idx": 2,
+   "answer": "At least 20/40 visual acuity.",
+   "quote": "The minimum vision requirements for all classes of license are at least 20/40 with or without glasses or contact lenses.\nIf the applicant is blind in one eye, the other eye must be at least 20/40 with a minimal visual field of 100 degrees or more.",
+   "chip": "CT § 6.1 Preparing for your Driver's Test",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "CT § 6.1",
+   "kind": "recall",
+   "prompt": "What must a person do after passing the knowledge test to continue the process of obtaining a driver's license in Connecticut?",
+   "options": [
+    "Submit a completed application for a driver's license.",
+    "Take a vision test at a local hospital.",
+    "Schedule an appointment for the road test.",
+    "Pay the fee for the driver's license in advance."
+   ],
+   "correct_idx": 2,
+   "answer": "Schedule an appointment for the road test.",
+   "quote": "After you successfully pass the knowledge test, you will be able to schedule an appointment for the road test. Please check\nct.gov/dmv/offices for a convenient location for taking the knowledge and road tests.",
+   "chip": "CT § 6.1 Preparing for your Driver's Test",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "CT § 2.0",
+   "kind": "recall",
+   "prompt": "What should a driver do when encountering a work zone in Connecticut?",
+   "options": [
+    "Frequently changing lanes to bypass traffic control devices is unsafe and may endanger workers.",
+    "Using a hand-held cellphone to make a call is illegal and can result in doubled fines in a work zone.",
+    "Speeding through the work zone to avoid delays is dangerous and can lead to severe penalties.",
+    "Follow all traffic control devices and signs to ensure the safety of highway workers."
+   ],
+   "correct_idx": 3,
+   "answer": "Follow all traffic control devices and signs to ensure the safety of highway workers.",
+   "quote": "Signing, traffic control devices, roadway markings, flaggers and law enforcement officers are used to protect highway workers\nand to direct drivers safely through work zones or along marked detours.",
+   "chip": "CT § 2.0 Work Zones",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "CT § 1.0",
+   "kind": "recall",
+   "prompt": "What must an applicant for a learner's permit in Connecticut do if they have a physical or medical condition that may affect their ability to drive safely?",
+   "options": [
+    "Undergo an evaluation to determine if they meet the health and fitness standards for license holders.",
+    "Submit a letter from a doctor stating they are fit to drive, but this is not required by the manual excerpt.",
+    "Pay an additional fee for medical review, which is not mentioned as a requirement in the manual excerpt.",
+    "Take a special driving test at the DMV, which is not specified as a requirement in the manual excerpt."
+   ],
+   "correct_idx": 0,
+   "answer": "Undergo an evaluation to determine if they meet the health and fitness standards for license holders.",
+   "quote": "An applicant who has\nphysical or medical conditions that may affect his or her capability to operate a motor vehicle safely will be required to",
+   "chip": "CT § 1.0 Get Involved Be a role model",
+   "section": "license"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "CT § 6.0",
+   "kind": "recall",
+   "prompt": "According to the Connecticut DMV guidelines, which of the following is the best way for parents to help reduce the risk of crashes for newly licensed teen drivers?",
+   "options": [
+    "Limit driving practice to only weekends and holidays.",
+    "Encourage the teen to drive with friends without adult supervision.",
+    "Provide as much supervised practice as possible during the licensing period.",
+    "Allow the teen to drive alone as soon as they get their license."
+   ],
+   "correct_idx": 2,
+   "answer": "Provide as much supervised practice as possible during the licensing period.",
+   "quote": "Provide as much supervised practice as you can during the licensing period.",
+   "chip": "CT § 6.0 Corporate and Public Relations",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "CT § 6.0",
+   "kind": "recall",
+   "prompt": "What must a person do if they want to obtain a license to drive a commercial motor vehicle in Connecticut?",
+   "options": [
+    "Make a knowledge test appointment online.",
+    "Check the DMV Web site for the most up to date information.",
+    "Apply for a learner's permit at the DMV.",
+    "Read the Commercial Driver's License (CDL) manual."
+   ],
+   "correct_idx": 3,
+   "answer": "Read the Commercial Driver's License (CDL) manual.",
+   "quote": "If you want a license to drive a commercial or public service vehicle (such as a truck or bus), you need to read the\nCommercial Driver's License (CDL) manual. If you want an endorsement to drive a motorcycle, you need to read the\nMotorcycle Operator's manual.",
+   "chip": "CT § 6.0 Corporate and Public Relations",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "CT § 1.1",
+   "kind": "recall",
+   "prompt": "What should a driver do if their vehicle bounces excessively after hitting a bump or coming to a stop?",
+   "options": [
+    "Have a mechanic check the suspension system.",
+    "Ignore the bouncing as it is normal for all vehicles.",
+    "Drive more slowly to reduce the bouncing.",
+    "Replace the tires immediately without checking other parts."
+   ],
+   "correct_idx": 0,
+   "answer": "Have a mechanic check the suspension system.",
+   "quote": "If the vehicle bounces a lot, after a bump or a stop, or is hard to control, you may need new shocks or other\nsuspension parts. Have a mechanic check it out.\nExhaust System.",
+   "chip": "CT § 1.1 Before You Get Behind the Wheel",
+   "section": "license"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "CT § 2.1",
+   "kind": "recall",
+   "prompt": "You approach an intersection with a traffic signal showing a solid red light. What must you do?",
+   "options": [
+    "Continue through the intersection if no vehicles are present.",
+    "Stop and wait until the signal changes.",
+    "Proceed slowly if no pedestrians are present.",
+    "Turn right if the way is clear."
+   ],
+   "correct_idx": 1,
+   "answer": "Stop and wait until the signal changes.",
+   "quote": "Solid Red -- Pedestrians in crosswalk. Motorists must stop.\nFlashing Red -- The HAWK signal is about to deactivate.",
+   "chip": "CT § 2.1 Arrows",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "CT § 6.2",
+   "kind": "recall",
+   "prompt": "Which Connecticut office provides training services for permanent residents whose disabilities may require adaptive driving equipment?",
+   "options": [
+    "The Department of Motor Vehicles licensing division",
+    "The state Bureau of Rehabilitation Services",
+    "The Connecticut Department of Transportation",
+    "A local community college admissions office"
+   ],
+   "correct_idx": 1,
+   "answer": "The state Bureau of Rehabilitation Services",
+   "quote": "Learner's Permit - Qualified Trainer Requirement\nThe person giving instruction to the learner's permit holder must sit in the front passenger seat next to the learner and\nmust be alert and ready to take over control of the vehicle. The safe operation of the vehicle is the responsibility of both the\ninstructor and the driver.",
+   "chip": "CT § 6.2 Night Vision",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "CT § 5.2",
+   "kind": "recall",
+   "prompt": "Under Connecticut law, what must all drivers do even if their vehicle has airbags?",
+   "options": [
+    "Rely solely on airbags for protection during a collision",
+    "Remove the safety belt when the vehicle is equipped with airbags",
+    "Wear a safety belt at all times while driving",
+    "Only wear a safety belt if the vehicle lacks airbags"
+   ],
+   "correct_idx": 2,
+   "answer": "Wear a safety belt at all times while driving",
+   "quote": "State law requires that safety belts must be worn even if the vehicle is equipped with airbags. While airbags are good\nprotection against hitting the steering wheel, dashboard, or windshield, they do not protect you if you are hit from the side\nor rear or if the vehicle rolls over.",
+   "chip": "CT § 5.2 Connecticut Seat Belt Laws",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "CT § 5.2",
+   "kind": "recall",
+   "prompt": "What should a driver do if their vehicle has a two-part seat belt system?",
+   "options": [
+    "Wear both the lap belt and the shoulder belt together.",
+    "Wear only the shoulder belt for better mobility.",
+    "Wear only the lap belt for maximum comfort.",
+    "Leave both belts unbuckled if the vehicle is moving slowly."
+   ],
+   "correct_idx": 0,
+   "answer": "Wear both the lap belt and the shoulder belt together.",
+   "quote": "If your vehicle has a two-part seat belt system, be sure to wear both the lap belt and the shoulder belt. Wearing either\npart alone\ngreatly reduces your protection.",
+   "chip": "CT § 5.2 Connecticut Seat Belt Laws",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "CT § 1.2",
+   "kind": "recall",
+   "prompt": "What is the consequence for a 17-year-old driver who is caught speeding 20 mph over the speed limit in Connecticut?",
+   "options": [
+    "A 1-year suspension of the driver's license, along with a $175 license restoration fee and court fines.",
+    "A 90-day suspension of the driver's license, along with a $175 license restoration fee and court fines.",
+    "A 6-month suspension of the driver's license, along with a $175 license restoration fee and court fines.",
+    "A 60-day suspension of the driver's license, along with a $175 license restoration fee and court fines."
+   ],
+   "correct_idx": 3,
+   "answer": "A 60-day suspension of the driver's license, along with a $175 license restoration fee and court fines.",
+   "quote": "Speeding\n(20 mph over speed limit)\n14-219\n60-Day Suspension\n$175 license restoration fee,\ncourt fines.\n90-Day Suspension\n$175 license restoration fee,\ncourt fines.",
+   "chip": "CT § 1.2 Other Suspensions for 16",
+   "section": "license"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "CT § 1.2",
+   "kind": "recall",
+   "prompt": "What is the penalty for a 17-year-old driver who is convicted of using a cell phone while driving for the first time?",
+   "options": [
+    "A 12-month suspension and a $175 license restoration fee, plus court fines.",
+    "A 30-day suspension and a $175 license restoration fee, plus court fines.",
+    "A 6-month suspension and a $175 license restoration fee, plus court fines.",
+    "A 90-day suspension and a $175 license restoration fee, plus court fines."
+   ],
+   "correct_idx": 1,
+   "answer": "A 30-day suspension and a $175 license restoration fee, plus court fines.",
+   "quote": "Use of Cell Phone/\n\nText Messaging\n14-296aa\n30-Day Suspension\n$175 license restoration fee,\ncourt fines.\n90-Day Suspension\n$175 license restoration fee,\ncourt fines.",
+   "chip": "CT § 1.2 Other Suspensions for 16",
+   "section": "license"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "CT § 1.2",
+   "kind": "recall",
+   "prompt": "Under Connecticut law, which of the following is a valid reason why a 17-year-old driver cannot be considered a youthful offender?",
+   "options": [
+    "They were found with an open container of alcohol in their car.",
+    "They were involved in a minor fender bender.",
+    "They were caught speeding in a school zone.",
+    "They were convicted of street racing."
+   ],
+   "correct_idx": 3,
+   "answer": "They were convicted of street racing.",
+   "quote": "Youthful Offender Status\nSomeone under the age of 18 who commits the following cannot be considered a youthful offender:",
+   "chip": "CT § 1.2 Other Suspensions for 16",
+   "section": "license"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "CT § 6.5",
+   "kind": "recall",
+   "prompt": "When determining the best course of action while driving, what should a driver primarily rely on?",
+   "options": [
+    "Their own experience and training to assess the situation",
+    "Following the instructions of another driver in the vehicle",
+    "Relying solely on traffic signals and road signs",
+    "Listening to radio traffic reports for real-time updates"
+   ],
+   "correct_idx": 0,
+   "answer": "Their own experience and training to assess the situation",
+   "quote": "You should have had enough experience and training to enable you to determine what your best course of\naction should be in a particular driving situation.",
+   "chip": "CT § 6.5 The Road Test",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "CT § 3.0",
+   "kind": "recall",
+   "prompt": "Before starting to drive, what should a driver check to ensure safe operation of the vehicle?",
+   "options": [
+    "Make sure you can see clearly through the windows and in the mirrors. They should be cleaned and defogged.",
+    "Check that the radio is turned on for background noise while driving to help stay alert and focused during the drive.",
+    "Ensure the air conditioning is set to the highest temperature for comfort to maintain a pleasant driving environment.",
+    "Verify that the car's horn works by pressing it several times to ensure it is functional in case of emergencies."
+   ],
+   "correct_idx": 0,
+   "answer": "Make sure you can see clearly through the windows and in the mirrors. They should be cleaned and defogged.",
+   "quote": "Make sure you can see clearly through the windows and in the mirrors. They should be cleaned and defogged.",
+   "chip": "CT § 3.0 Applicants 18 Years of Age or Older",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "CT § 2.2",
+   "kind": "recall",
+   "prompt": "What must you do when approaching this sign?",
+   "options": [
+    "You may continue driving at your current speed as long as there are no vehicles or pedestrians in the immediate vicinity.",
+    "Come to a complete stop and yield the right-of-way to any vehicle or pedestrian approaching from either direction.",
+    "You should look for a stop line or crosswalk, but you are not required to stop unless another vehicle or pedestrian is present.",
+    "You should reduce your speed gradually and be prepared to stop if necessary, but only if there are vehicles or pedestrians nearby."
+   ],
+   "correct_idx": 1,
+   "answer": "Come to a complete stop and yield the right-of-way to any vehicle or pedestrian approaching from either direction.",
+   "quote": "You must come to a complete stop at the sign,\nstop line, pedestrian crosswalk or curb. Then, yield the right-of-way to any vehicle or pedestrian\napproaching from either direction.",
+   "chip": "CT § 2.2 Rectanglesquare Regulatory, Warning, and Guide",
+   "section": "signs",
+   "image": "sign_stop.png"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "CT § 2.2",
+   "kind": "recall",
+   "prompt": "What does this sign indicate?",
+   "options": [
+    "You are approaching a railroad crossing.",
+    "You are near a school zone or school crossing.",
+    "You are entering a construction zone.",
+    "You are entering a no-passing zone."
+   ],
+   "correct_idx": 3,
+   "answer": "You are entering a no-passing zone.",
+   "quote": "Pennant: No Passing Zone\nThis three-sided sign is shaped like a pennant. When used, the sign is on the left side of a two-lane,\ntwo\n-way roadway. It is posted at the beginning of a NO-PASSING ZONE where \"no-passing\" pavement\nmark\nings are also used.",
+   "chip": "CT § 2.2 Rectanglesquare Regulatory, Warning, and Guide",
+   "section": "signs",
+   "image": "sign_no_passing.png"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "CT § 8.2",
+   "kind": "recall",
+   "prompt": "What should a permanent Connecticut resident who is disabled and may still be able to drive using special adaptive equipment do to access training services?",
+   "options": [
+    "Contact the state Bureau of Rehabilitation Services at (860) 424-4844.",
+    "Submit a medical evaluation to the Connecticut Department of Transportation.",
+    "Attend a driver education course at a local community college.",
+    "Apply for a special license through the Department of Motor Vehicles."
+   ],
+   "correct_idx": 0,
+   "answer": "Contact the state Bureau of Rehabilitation Services at (860) 424-4844.",
+   "quote": "Residents interested in the program should contact the state Bureau of Rehabilitation\nServices at (860) 424-4844.",
+   "chip": "CT § 8.2 Disabled Driver Training Services",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "CT § 8.2",
+   "kind": "recall",
+   "prompt": "Before driving in snowy or icy conditions, what should a driver ensure about their vehicle's windows and windshield?",
+   "options": [
+    "Wipe the windows only if visibility is completely blocked.",
+    "Clear all windows and windshield of snow, ice, or frost before driving.",
+    "Ensure the rear window wipers are working, but front wipers can be ignored.",
+    "Use only the front windshield wipers to remove snow and ice."
+   ],
+   "correct_idx": 1,
+   "answer": "Clear all windows and windshield of snow, ice, or frost before driving.",
+   "quote": "It is important that you are able to see clearly through the windows and windshield.\nClear snow, ice, or frost from all windows before driving. Windshield wipers keep the rain and snow off the windshield.",
+   "chip": "CT § 8.2 Disabled Driver Training Services",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "CT § 8.2",
+   "kind": "recall",
+   "prompt": "What should a driver do if their vehicle pulls to one side when the brake is applied?",
+   "options": [
+    "Replace the brake pads and continue driving.",
+    "Ignore the issue unless it happens frequently.",
+    "Have a mechanic check the braking system immediately.",
+    "Check the tire pressure and adjust it as needed."
+   ],
+   "correct_idx": 2,
+   "answer": "Have a mechanic check the braking system immediately.",
+   "quote": "If the vehicle pulls to one side when the brake is applied this would indicate a problem in the braking\nsystem and that it should be serviced.\nLights.",
+   "chip": "CT § 8.2 Disabled Driver Training Services",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "CT § 6.4",
+   "kind": "recall",
+   "prompt": "How long must a teen in Connecticut wait after getting a learner's permit before taking the road test if they completed driver education through a commercial driving school or secondary school?",
+   "options": [
+    "90 days",
+    "120 days",
+    "60 days",
+    "180 days"
+   ],
+   "correct_idx": 1,
+   "answer": "120 days",
+   "quote": "Applicants who successfully complete driver education through a commercial driving school or a secondary school must\nwait 120 days after the issuance of the learner's permit before taking the road test.",
+   "chip": "CT § 6.4 Commercial Driving School or Secondary School Training",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "CT § 6.3",
+   "kind": "recall",
+   "prompt": "What is a requirement for a parent or legal guardian of a 16- or 17-year-old who obtains a learner's permit in Connecticut?",
+   "options": [
+    "Completing a one-hour online course on vehicle maintenance that is not mandated by Connecticut for this group.",
+    "Attending a six-hour seminar on defensive driving techniques that is not specifically required by Connecticut law for this purpose.",
+    "Passing a written test on traffic signs and signals that is not a requirement for parents or legal guardians in this situation.",
+    "Completing two hours of instruction with the teen about the laws governing drivers under age 18 and the dangers of teen driving."
+   ],
+   "correct_idx": 3,
+   "answer": "Completing two hours of instruction with the teen about the laws governing drivers under age 18 and the dangers of teen driving.",
+   "quote": "Parent Training Requirements\nA parent or legal guardian of a 16- or 17-year-old who obtains a learner's permit is required to complete two hours of\ninstruction with his or her teen concerning the laws governing drivers under age 18 and the dangers of teen driving.\nThis course may be offered by a commercial driving or secondary school and will be included in the eight-hour program\nalready required for all 16- and 17-year-olds.",
+   "chip": "CT § 6.3 For the entire time a 16",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "CT § 6.3",
+   "kind": "recall",
+   "prompt": "Under Connecticut law, which of the following must be true about someone who is providing instruction to a learner's permit holder?",
+   "options": [
+    "The instructor must be at least 18 years old and have held a driver's license for two or more consecutive years, and may have had a suspension in the past year.",
+    "The instructor must be at least 20 years old and have held a driver's license for four or more consecutive years without any suspension in the four years prior to training.",
+    "The instructor must be at least 20 years old and have held a driver's license for four or more consecutive years, but may have had a suspension in the past year.",
+    "The instructor must be at least 25 years old and have held a driver's license for six or more consecutive years, but is not required to have any prior instruction experience."
+   ],
+   "correct_idx": 1,
+   "answer": "The instructor must be at least 20 years old and have held a driver's license for four or more consecutive years without any suspension in the four years prior to training.",
+   "quote": "One person who is providing instruction and is at least 20 years old, has held a driver's license for four or more\nconsecutive years and whose license has not been suspended during the four years prior to training. Parents or\nlegal guardian may accompany the instructor.",
+   "chip": "CT § 6.3 For the entire time a 16",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "CT § 5.3",
+   "kind": "recall",
+   "prompt": "When driving around town, what is a common misconception some drivers have about safety belts?",
+   "options": [
+    "Safety belts are unnecessary on roads with speed limits below 45 mph.",
+    "Safety belts are not needed for short trips around town.",
+    "Safety belts are only required on highways.",
+    "Safety belts are only useful for long-distance travel."
+   ],
+   "correct_idx": 1,
+   "answer": "Safety belts are not needed for short trips around town.",
+   "quote": "\"Safety belts are good on long trips, but I do not need them if I am driving around town.\"\nOver half of all traffic deaths happen within 25 miles of home.",
+   "chip": "CT § 5.3 Rear",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "CT § 3.1",
+   "kind": "recall",
+   "prompt": "When adjusting your side mirrors properly, what should you be able to see when you lean forward slightly?",
+   "options": [
+    "The side of your vehicle",
+    "The driver's face in the mirror",
+    "The license plate of another car",
+    "The rear of your vehicle"
+   ],
+   "correct_idx": 0,
+   "answer": "The side of your vehicle",
+   "quote": "A good adjustment for the side mirrors is to set them so that\nwhen you lean forward slightly, you can see the side of your vehicle.\nLoose Objects.",
+   "chip": "CT § 3.1 Interior Equipment",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "CT § 3.1",
+   "kind": "recall",
+   "prompt": "When should a driver check and adjust their seat and mirrors before driving?",
+   "options": [
+    "Only when the vehicle is parked",
+    "After the vehicle has started moving",
+    "Once the engine is fully warmed up",
+    "Before starting to drive"
+   ],
+   "correct_idx": 3,
+   "answer": "Before starting to drive",
+   "quote": "You should always check your seat and mirrors before you start to drive. Make any adjustments to the seat and\nmirrors before you drive off.",
+   "chip": "CT § 3.1 Interior Equipment",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "CT § 2.3",
+   "kind": "recall",
+   "prompt": "When approaching a stop sign, what must a driver do before proceeding?",
+   "options": [
+    "Slow down but do not stop unless another vehicle is present, and proceed when it seems safe to do so.",
+    "Signal other drivers and proceed when it is safe to do so, even if there are vehicles or pedestrians still crossing.",
+    "Stop only if there is a stop line marked on the road, and then continue without checking for pedestrians or other vehicles.",
+    "Come to a full and complete stop and wait until crossing vehicles and pedestrians have cleared."
+   ],
+   "correct_idx": 3,
+   "answer": "Come to a full and complete stop and wait until crossing vehicles and pedestrians have cleared.",
+   "quote": "You must come to a full and complete stop at a\nstop sign or stop line, if one is present. You must wait until crossing vehicles and pedestrians have cleared.\nYou may pull forward only when it is safe to do so.",
+   "chip": "CT § 2.3 Colors",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "CT § 2.3",
+   "kind": "recall",
+   "prompt": "What does this sign require you to do?",
+   "options": [
+    "Stop completely and wait for traffic to clear before proceeding, even though the sign only requires slowing down and yielding.",
+    "Speed up to enter the intersection quickly, ignoring the requirement to slow down and yield to other traffic.",
+    "Slow down and yield the right-of-way to traffic in the intersection you are crossing or roadway you are entering.",
+    "Ignore the sign and continue driving as usual, despite the fact that it indicates you must slow down and yield to traffic."
+   ],
+   "correct_idx": 2,
+   "answer": "Slow down and yield the right-of-way to traffic in the intersection you are crossing or roadway you are entering.",
+   "quote": "Yield Sign\nA yield sign is a downward pointing triangle. It is red and white with red letters. It means you must slow down\nand yield the right-of-way to traffic in the intersection you are crossing or roadway you are entering.",
+   "chip": "CT § 2.3 Colors",
+   "section": "signs",
+   "image": "sign_yield.png"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "CT § 8.3",
+   "kind": "recall",
+   "prompt": "What should a driver do if their vehicle fails an emissions inspection?",
+   "options": [
+    "You are required to take the vehicle to a dealership for immediate repairs.",
+    "You will be given 60 days to have the problem fixed and the emissions rechecked.",
+    "You can ignore the failure and continue driving without any changes.",
+    "You must immediately scrap the vehicle and purchase a new one."
+   ],
+   "correct_idx": 1,
+   "answer": "You will be given 60 days to have the problem fixed and the emissions rechecked.",
+   "quote": "If the vehicle does not\npass, you will be given 60 days to have the problem fixed and the emissions rechecked.\nYou should follow your vehicle owner's manual for routine maintenance.",
+   "chip": "CT § 8.3 If the blades are not clear",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "CT § 8.3",
+   "kind": "recall",
+   "prompt": "What should a driver do if their windshield is dirty and difficult to see through?",
+   "options": [
+    "Assume the dirt will wash away during the next rain.",
+    "Use the windshield wipers more frequently without checking the blades.",
+    "Ignore the dirt as it does not affect driving performance.",
+    "Keep the inside of the windshield and windows clean to ensure good visibility."
+   ],
+   "correct_idx": 3,
+   "answer": "Keep the inside of the windshield and windows clean to ensure good visibility.",
+   "quote": "Make sure the inside of the\nwindshield and windows are clean as well. Bright sun or headlights on a dirty windshield make it hard to see.",
+   "chip": "CT § 8.3 If the blades are not clear",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "CT § 6.4",
+   "kind": "recall",
+   "prompt": "What must a student driver complete before taking a road test under the Connecticut Home Training Program?",
+   "options": [
+    "Complete at least 20 hours of course study, including a 5-hour Safe Driving Practices class at a Connecticut commercial driving or secondary school.",
+    "Complete at least 35 hours of course study, including a 10-hour Safe Driving Practices class at a Connecticut commercial driving or secondary school.",
+    "Complete at least 30 hours of course study, including an 8-hour Safe Driving Practices class at a Connecticut commercial driving or secondary school.",
+    "Complete at least 40 hours of course study, including a 12-hour Safe Driving Practices class at a Connecticut commercial driving or secondary school."
+   ],
+   "correct_idx": 2,
+   "answer": "Complete at least 30 hours of course study, including an 8-hour Safe Driving Practices class at a Connecticut commercial driving or secondary school.",
+   "quote": "Uncle or aunt Brother or sister Stepparent\nThe home instructor must sign a statement at the time of the road test, which states that the applicant has obtained a learner's\npermit and successfully completed at least 30 hours of course study, including an 8-hour Safe Driving Practices class at a\nConnecticut commercial driving or secondary school. The home training course must cover all of the material in this manual,\nand such other information on driver education that is deemed necessary for a person to know in order to safely operate a motor\nvehicle under present day driving conditions.",
+   "chip": "CT § 6.4 Commercial Driving School or Secondary School Training",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "CT § 6.4",
+   "kind": "recall",
+   "prompt": "Which of the following people is eligible to provide home training for a minor applicant in Connecticut if they are not a parent, foster parent, legal guardian, or grandparent?",
+   "options": [
+    "A qualified individual who is at least 20 years old and has held a valid license for four or more years without any suspension",
+    "A sibling who is 18 years old and has had a license for two years, but is not qualified to provide training under Connecticut law",
+    "A neighbor who is 21 years old and has never held a driver's license, making them ineligible to serve as a home training instructor",
+    "A friend who is 25 years old and had their license suspended six months ago, which disqualifies them from providing home training"
+   ],
+   "correct_idx": 0,
+   "answer": "A qualified individual who is at least 20 years old and has held a valid license for four or more years without any suspension",
+   "quote": "Home Training Program\nApplicants for home training must train with an instructor who is at least 20 years of age or older, and who has held a\nlicense for four or more years prior to training, which has not been suspended during the four year period.",
+   "chip": "CT § 6.4 Commercial Driving School or Secondary School Training",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "CT § 6.4",
+   "kind": "recall",
+   "prompt": "What must a home-trained driver's permit applicant show in addition to other requirements when applying for a permit in Connecticut?",
+   "options": [
+    "A signed statement from a family member attesting to the applicant's sobriety, which is not a valid substitute for the required course completion certificate under Connecticut law.",
+    "A letter from a physician confirming the applicant's physical fitness to drive, which is not required by the Connecticut Home Training Program for driver's permit applicants.",
+    "A course completion certificate from a local secondary school or commercial driving school for an eight-hour course that includes at least four hours on the effects of alcohol and drugs on driving.",
+    "A certificate showing completion of a six-hour course focusing only on the legal consequences of driving under the influence, and not covering the physiological effects of alcohol or drugs on driving performance."
+   ],
+   "correct_idx": 2,
+   "answer": "A course completion certificate from a local secondary school or commercial driving school for an eight-hour course that includes at least four hours on the effects of alcohol and drugs on driving.",
+   "quote": "In addition, home-trained applicants must also show a course completion certificate (form CS-1 a) from a local secondary\nschool or commercial driving school of an approved eight-hour course that includes a minimum of four hours on the:",
+   "chip": "CT § 6.4 Commercial Driving School or Secondary School Training",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "CT § 5.4",
+   "kind": "recall",
+   "prompt": "What must a registered vehicle owner do if they receive a notice from the DMV about failing to maintain insurance coverage?",
+   "options": [
+    "Re-register the vehicle immediately with the DMV.",
+    "Show proof of insurance and pay the insurance compliance fine.",
+    "Submit a new insurance application to the DMV.",
+    "Contact the insurance company to reinstate coverage."
+   ],
+   "correct_idx": 1,
+   "answer": "Show proof of insurance and pay the insurance compliance fine.",
+   "quote": "This notice offers the registered owner the opportunity to enter into an Insurance Compliance agreement, show proof of\ninsurance and pay the insurance compliance fine. By doing so, no further action will be taken against the registered owner\nas long as insurance coverage on the vehicle is continually maintained while the vehicle is registered in the owner's name.",
+   "chip": "CT § 5.4 Connecticut Insurance Laws",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "CT § 2.4",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Merge' ahead. What should you do?",
+   "options": [
+    "Speed up to get through the merge before others.",
+    "Stop immediately and wait for all traffic to clear.",
+    "Prepare to merge smoothly with traffic in the other lane.",
+    "Change lanes to the left if possible."
+   ],
+   "correct_idx": 2,
+   "answer": "Prepare to merge smoothly with traffic in the other lane.",
+   "quote": "Merge\nTwo lanes of traffic are about to become one. Drivers in both lanes are responsible for merging smoothly.",
+   "chip": "CT § 2.4 Pedestrian Crossing",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "CT § 2.4",
+   "kind": "recall",
+   "prompt": "You approach a curve with a sign showing an arrow and a posted speed limit. What should you do when entering the curve?",
+   "options": [
+    "Ignore the sign unless there is a police officer present.",
+    "Reduce your speed to the maximum safe speed indicated on the sign.",
+    "Maintain your current speed unless traffic is heavy.",
+    "Increase your speed slightly to clear the curve quickly."
+   ],
+   "correct_idx": 1,
+   "answer": "Reduce your speed to the maximum safe speed indicated on the sign.",
+   "quote": "A small sign showing the\nmax\nimum safe speed may also be posted below the arrow.\nCrossroad Side Road \"T\" Intersection \"Y\" Intersection",
+   "chip": "CT § 2.4 Pedestrian Crossing",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "CT § 8.4",
+   "kind": "recall",
+   "prompt": "You see a car crash on the side of the road. What should you do to stay safe?",
+   "options": [
+    "Stop your vehicle to take photos of the accident.",
+    "Slow down to get a better look at the crash.",
+    "Keep your eyes on the road and pass the scene quickly and safely.",
+    "Try to see who was at fault by looking closely at the scene."
+   ],
+   "correct_idx": 2,
+   "answer": "Keep your eyes on the road and pass the scene quickly and safely.",
+   "quote": "Do not slow down just to look at a crash or someone getting a ticket or other roadside activity. This is called \"rubber\nnecking\" and could cause you to be in a crash.",
+   "chip": "CT § 8.4 Hazardous Conditions",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "CT § 3.4",
+   "kind": "recall",
+   "prompt": "You approach an intersection where the traffic light is not working. What should you do according to state law?",
+   "options": [
+    "Assume the light will soon be fixed and wait for it to change.",
+    "Slow down but do not come to a complete stop.",
+    "Proceed carefully after looking both ways.",
+    "Stop as though the intersection was controlled by a stop sign."
+   ],
+   "correct_idx": 3,
+   "answer": "Stop as though the intersection was controlled by a stop sign.",
+   "quote": "State law requires a driver\nat an intersection with an inoperative stop light to stop as though the intersection was controlled by a stop sign.\nMake sure you can clearly see crossing traffic before entering an intersection.",
+   "chip": "CT § 3.4 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "CT § 3.0",
+   "kind": "recall",
+   "prompt": "What is a requirement for a 17-year-old applicant who is taking behind-the-wheel training in Connecticut?",
+   "options": [
+    "They must complete 40 hours of training with a commercial driving school instructor only.",
+    "They must complete 40 hours of training with a parent who has a valid license for at least five years.",
+    "They must complete 40 hours of training with a licensed instructor who is at least 25 years old.",
+    "They must complete at least 40 hours of behind-the-wheel training before taking a road test."
+   ],
+   "correct_idx": 3,
+   "answer": "They must complete at least 40 hours of behind-the-wheel training before taking a road test.",
+   "quote": "All applicants who are 16 or 17 years of age must have at least 40 hours of behind the-wheel, on-the-road training.\nThis training may be accomplished by any combination of professional (driving school) instruction or home training.",
+   "chip": "CT § 3.0 Applicants 18 Years of Age or Older",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "CT § 5.1",
+   "kind": "recall",
+   "prompt": "What is the minimum waiting period for a 17-year-old licensed driver from another state who has completed the required classroom training but not the behind-the-wheel training, before they can take the driver's exam in Connecticut?",
+   "options": [
+    "180 days after the issuance of the learner's permit",
+    "120 days after the issuance of the learner's permit",
+    "60 days after the issuance of the learner's permit",
+    "90 days after the issuance of the learner's permit"
+   ],
+   "correct_idx": 0,
+   "answer": "180 days after the issuance of the learner's permit",
+   "quote": "All\nother applicants must wait 180 days after the issuance of the learner's permit before taking the driver's exam.",
+   "chip": "CT § 5.1 Manual excerpt 2",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "CT § 3.0",
+   "kind": "recall",
+   "prompt": "When taking the driver's permit test in Connecticut, which of the following is a topic that will be covered regarding safe driving practices?",
+   "options": [
+    "Mastering the use of advanced driver-assistance systems (ADAS).",
+    "Maintaining an acceptable and proper speed and how to keep it consistent.",
+    "Learning how to parallel park in a tight urban parking space.",
+    "Understanding the rules for changing lanes during high-speed highway driving."
+   ],
+   "correct_idx": 1,
+   "answer": "Maintaining an acceptable and proper speed and how to keep it consistent.",
+   "quote": "Things you should know before you take your test:\nSpeed. What is an acceptable and proper speed and how to maintain that speed.\nTurning.",
+   "chip": "CT § 3.0 Applicants 18 Years of Age or Older",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "CT § 5.5",
+   "kind": "recall",
+   "prompt": "When driving, what should you watch for to help recognize distracted drivers?",
+   "options": [
+    "Drivers who are always making eye contact with other vehicles",
+    "Vehicles that may drift over the lane divider lines or within their own lane",
+    "Drivers who are focused on the road and not using any electronic devices",
+    "Vehicles that are consistently maintaining a steady speed"
+   ],
+   "correct_idx": 1,
+   "answer": "Vehicles that may drift over the lane divider lines or within their own lane",
+   "quote": "Watch for:\nVehicles that may drift over the lane divider lines or within their own lane",
+   "chip": "CT § 5.5 Following Distance",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "CT § 3.3",
+   "kind": "recall",
+   "prompt": "When driving, how far ahead should a driver look to help avoid last minute braking or turning and drive more safely?",
+   "options": [
+    "Just beyond the vehicle's immediate surroundings",
+    "Only a few seconds ahead of the vehicle",
+    "At least 12 seconds ahead of the vehicle",
+    "As far as the next traffic light"
+   ],
+   "correct_idx": 2,
+   "answer": "At least 12 seconds ahead of the vehicle",
+   "quote": "Safer drivers tend to look at least 12 seconds ahead of their\nvehicles. This is the dis\ntance that your vehicle will travel in 12 seconds.",
+   "chip": "CT § 3.3 Scanning",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "CT § 3.3",
+   "kind": "recall",
+   "prompt": "When driving on a highway, how can a driver determine how far ahead they are looking?",
+   "options": [
+    "By checking the speedometer and estimating distance based on speed",
+    "By looking at the distance between two vehicles in front of them",
+    "By counting seconds until reaching a non-moving object ahead",
+    "By counting the number of lanes visible ahead"
+   ],
+   "correct_idx": 2,
+   "answer": "By counting seconds until reaching a non-moving object ahead",
+   "quote": "Here is how to figure how far ahead you are looking:\n1. Find a non-moving object (a sign, a telephone pole, etc.) near the road about as far ahead as you are looking.",
+   "chip": "CT § 3.3 Scanning",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "CT § 3.3",
+   "kind": "recall",
+   "prompt": "When driving, what should a driver do to help traffic flow more smoothly and avoid sudden braking?",
+   "options": [
+    "Look ahead as far as possible to make driving changes early.",
+    "Change lanes only when the vehicle behind you is far away.",
+    "Focus only on the road directly in front of your vehicle.",
+    "Check the vehicle behind you only when traffic is heavy."
+   ],
+   "correct_idx": 0,
+   "answer": "Look ahead as far as possible to make driving changes early.",
+   "quote": "Traffic would flow more smoothly if everyone looked well ahead. Making driving changes early gives drivers behind you more\ntime to react.",
+   "chip": "CT § 3.3 Scanning",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "CT § 3.3",
+   "kind": "recall",
+   "prompt": "When changing lanes or slowing down, what should a driver do to help avoid potential problems?",
+   "options": [
+    "Assume other drivers will adjust their speed to avoid collisions.",
+    "Ignore vehicles behind you since they are not your responsibility.",
+    "Only look in the rearview mirror if you are driving on a highway.",
+    "Check for vehicles behind you before making any changes in driving behavior."
+   ],
+   "correct_idx": 3,
+   "answer": "Check for vehicles behind you before making any changes in driving behavior.",
+   "quote": "It is very important to look for vehicles behind you when you change lanes, slow down, back up or drive down a long or steep hill.\nDriving Behaviors",
+   "chip": "CT § 3.3 Scanning",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "CT § 2.5",
+   "kind": "recall",
+   "prompt": "You see a sign that is orange with black letters and shaped like a diamond. What does this sign indicate?",
+   "options": [
+    "It warns you that there is construction or maintenance work happening near the roadway.",
+    "It indicates that the road ahead is closed for a long period of time and detour signs will be posted nearby.",
+    "It shows the location of the nearest hospital or emergency services along the current route.",
+    "It tells you to stop and wait for a traffic light to change before proceeding through the intersection."
+   ],
+   "correct_idx": 0,
+   "answer": "It warns you that there is construction or maintenance work happening near the roadway.",
+   "quote": "Work Area Signs\nThese construction, maintenance, or emergency operations signs are generally diamond or rectangle-shaped and orange\nwith black letters or symbols. These warn you that people are working on or near the roadway.",
+   "chip": "CT § 2.5 Guide Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "CT § 2.5",
+   "kind": "recall",
+   "prompt": "You see a rectangular sign that is brown in color and shows the name of a nearby park. What is the primary purpose of this sign?",
+   "options": [
+    "To warn you of an upcoming road curve",
+    "To indicate the direction of a nearby city",
+    "To show the number of a state highway",
+    "To guide you to a recreational area or park"
+   ],
+   "correct_idx": 3,
+   "answer": "To guide you to a recreational area or park",
+   "quote": "Parks and Recreation\nThese signs are brown. They guide you to recreational areas and parks.",
+   "chip": "CT § 2.5 Guide Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "CT § 8.5",
+   "kind": "recall",
+   "prompt": "Under Connecticut law, who has the authority to decide if a 16-year-old is ready to drive?",
+   "options": [
+    "A licensed driving instructor",
+    "The teen's school principal",
+    "The Department of Motor Vehicles",
+    "The adult supervising the teen"
+   ],
+   "correct_idx": 3,
+   "answer": "The adult supervising the teen",
+   "quote": "Connecticut allows parents to block teens from getting a license.\nUnderstand the dangers of texting and cell phones.",
+   "chip": "CT § 8.5 Teen-Parent Driver Agreement",
+   "section": "vehicle"
+  }
+ ]
+}

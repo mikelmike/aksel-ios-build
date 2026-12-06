@@ -1,0 +1,1544 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "mt_driver_handbook",
+ "sections": {
+  "laws": 13,
+  "license": 18,
+  "rules": 14,
+  "signs": 17,
+  "vehicle": 14,
+  "conditions": 14
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "MT § 5.0",
+   "kind": "recall",
+   "prompt": "When driving in Montana, what must a driver do to comply with the law regarding safety belts?",
+   "options": [
+    "Only the driver is required to wear a safety belt, passengers may choose to wear one.",
+    "Ensure that every occupant is wearing a properly adjusted and fastened safety belt.",
+    "Safety belts are not required for short trips under five miles in length.",
+    "Safety belts are only required when traveling at speeds above 45 mph."
+   ],
+   "correct_idx": 1,
+   "answer": "Ensure that every occupant is wearing a properly adjusted and fastened safety belt.",
+   "quote": "SAFETY BELTS REQUIRED\n( 61-9-419; 61-13-103, MCA)\nNo person may drive a motor vehicle in Montana unless each occupant is wearing a\nproperly adjusted and fastened safety belt. Montana law places responsibility on the driver\nto ensure each occupant is properly buckled or in a child safety seat.",
+   "chip": "MT § 5.0 SAFETY BELTS REQUIRED",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "MT § 5.0",
+   "kind": "recall",
+   "prompt": "Why is wearing a safety belt especially important in rural areas of Montana?",
+   "options": [
+    "Wearing a safety belt is less effective in rural areas because the terrain and road conditions are generally less predictable and more challenging.",
+    "Wearing a safety belt may give a false sense of security, as rural areas often lack advanced medical facilities and resources to treat severe injuries.",
+    "Wearing a safety belt is not as important in rural areas because the population density is lower, and the likelihood of being involved in a crash is significantly reduced.",
+    "Wearing a safety belt reduces the chance of serious injury, which is critical because emergency response times are longer in rural areas."
+   ],
+   "correct_idx": 3,
+   "answer": "Wearing a safety belt reduces the chance of serious injury, which is critical because emergency response times are longer in rural areas.",
+   "quote": "For many serious injuries, the first hour of care is critical. However, response time is greater\nin rural areas due to factors such as distance and geography. If you are seriously injured, will\nEMTs reach you in time?",
+   "chip": "MT § 5.0 SAFETY BELTS REQUIRED",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "MT § 5.0",
+   "kind": "recall",
+   "prompt": "When driving a vehicle with a two-part safety belt system, what should you do to ensure maximum protection in a collision?",
+   "options": [
+    "Rely solely on the shoulder belt for full protection.",
+    "Adjust the belt to fit loosely for comfort and safety.",
+    "Use only the lap belt for better control during driving.",
+    "Wear both the lap belt and shoulder belt together."
+   ],
+   "correct_idx": 3,
+   "answer": "Wear both the lap belt and shoulder belt together.",
+   "quote": "If your vehicle has a two-part safety belt\nsystem, wear both the lap belt and shoulder belt.",
+   "chip": "MT § 5.0 SAFETY BELTS REQUIRED",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "MT § 1.0",
+   "kind": "recall",
+   "prompt": "Which of the following can be used to renew a vehicle registration online in Montana?",
+   "options": [
+    "The customer's date of birth",
+    "The vehicle identification number (VIN)",
+    "The name of the vehicle's previous owner",
+    "The vehicle's color and make"
+   ],
+   "correct_idx": 1,
+   "answer": "The vehicle identification number (VIN)",
+   "quote": "Vehicle Registration Renewal\nEnables customers to renew their vehicle registration online by entering the title number, vehicle\nidentification number (VIN), or vehicle number (found on newer titles). This service is available to\nthe public.",
+   "chip": "MT § 1.0 Appointment Scheduling",
+   "section": "license"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "MT § 3.0",
+   "kind": "recall",
+   "prompt": "When driving near a school, what should a driver do if children are present in a crosswalk?",
+   "options": [
+    "Slow down but continue driving through the crosswalk carefully.",
+    "Stop and stay stopped until the children have safely crossed the street.",
+    "Speed up to clear the crosswalk quickly and avoid blocking traffic.",
+    "Honk the horn to alert the children of your presence."
+   ],
+   "correct_idx": 1,
+   "answer": "Stop and stay stopped until the children have safely crossed the street.",
+   "quote": "Stop and stay stopped for pedestrians in crosswalks and at intersections.",
+   "chip": "MT § 3.0 CONSTRUCTION ZONE",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "MT § 3.0",
+   "kind": "recall",
+   "prompt": "What must a driver do when encountering a construction zone with a posted speed limit?",
+   "options": [
+    "Ignore the speed limit if it is lower than the general road speed limit.",
+    "Follow the specific speed limit posted for that construction zone.",
+    "Assume the speed limit is 25 mph unless otherwise posted.",
+    "Drive at the same speed as in regular traffic areas unless signs indicate otherwise."
+   ],
+   "correct_idx": 1,
+   "answer": "Follow the specific speed limit posted for that construction zone.",
+   "quote": "The\nDepartment of Transportation, local authority, utility company, or private contractor sets a speed limit specific to each\nzone.\nYou may be charged with Reckless Endangerment of a Highway Worker if you knowingly or negligently drive a motor\nvehicle in a highway construction zone in a way that endangers persons or property, or remove, ignore, or intentionally strike a traffic control device.",
+   "chip": "MT § 3.0 CONSTRUCTION ZONE",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "MT § 2.0",
+   "kind": "recall",
+   "prompt": "When must a child safety seat be used in a vehicle in Montana?",
+   "options": [
+    "A child safety seat must be used only when the child is riding in the front seat.",
+    "A child safety seat must be used only when the child is under 2 years old.",
+    "A child safety seat must be used for babies and children up to age 6 and 60 pounds.",
+    "A child safety seat must be used only if the child weighs less than 20 pounds."
+   ],
+   "correct_idx": 2,
+   "answer": "A child safety seat must be used for babies and children up to age 6 and 60 pounds.",
+   "quote": "CHILD RESTRAINTS REQUIRED\n( 61-9-419 & 61-9-420; 61-13-103, MCA)\nBabies and children up to age 6 and 60 pounds must be buckled in a child safety seat. Booster seats are\nrecommended for older children until the vehicle's lap and shoulder belt fits properly, which is usually when children\nare about 4'9\" tall.",
+   "chip": "MT § 2.0 CHILD RESTRAINTS REQUIRED",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "MT § 8.0",
+   "kind": "recall",
+   "prompt": "What should a driver do if their windshield wipers are not working well?",
+   "options": [
+    "Ignore the wipers if the weather is not rainy or snowy.",
+    "Clean the windshield with a special glass cleaner instead of replacing the wipers.",
+    "Use a different type of windshield fluid to improve performance.",
+    "Replace the wiper blades to ensure proper function."
+   ],
+   "correct_idx": 3,
+   "answer": "Replace the wiper blades to ensure proper function.",
+   "quote": "Make sure they are in good operating condition. If the\nblades have not been working well, replace them. Remove snow and ice from all windows before you drive to\nclear your view of the road.",
+   "chip": "MT § 8.0 CHECK THE VEHICLE",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "MT § 8.0",
+   "kind": "recall",
+   "prompt": "What should a driver do if their vehicle's brake pedal goes to the floor while driving?",
+   "options": [
+    "Ignore the issue and continue driving as long as the brakes still work.",
+    "Adjust the brake pedal to make it firmer.",
+    "Try to repair the brakes themselves using basic tools.",
+    "Have a qualified mechanic check the braking system immediately."
+   ],
+   "correct_idx": 3,
+   "answer": "Have a qualified mechanic check the braking system immediately.",
+   "quote": "When your\nbrakes are making a lot of noise, smell funny, or the brake pedal goes to the floor, have a mechanic check them.",
+   "chip": "MT § 8.0 CHECK THE VEHICLE",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "MT § 1.1",
+   "kind": "recall",
+   "prompt": "Under what condition is a Traffic Education Permit (TEP) valid for use?",
+   "options": [
+    "For one year after completing a traffic education course, even if not enrolled in a course",
+    "As long as the student has a valid learner's permit, regardless of course enrollment",
+    "For any student who is under 18 years of age, even if not enrolled in a traffic education course",
+    "Only while the student is enrolled in a state-approved traffic education course"
+   ],
+   "correct_idx": 3,
+   "answer": "Only while the student is enrolled in a state-approved traffic education course",
+   "quote": "The TEP is only valid for the period in which the student is enrolled in the course.",
+   "chip": "MT § 1.1 Chapter 1",
+   "section": "license"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "MT § 3.1",
+   "kind": "recall",
+   "prompt": "You approach an intersection with a flashing yellow arrow indicating left turns are allowed. What must you do before turning?",
+   "options": [
+    "Proceed immediately without checking for traffic.",
+    "Signal other drivers to make space for your turn.",
+    "Yield to oncoming traffic and pedestrians before turning.",
+    "Assume oncoming traffic will stop for you."
+   ],
+   "correct_idx": 2,
+   "answer": "Yield to oncoming traffic and pedestrians before turning.",
+   "quote": "A flashing yellow arrow means left turns are allowed, but you must first yield to oncoming traffic\nand pedestrians. Oncoming traffic has a green light.",
+   "chip": "MT § 3.1 Vehicle Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "MT § 2.1",
+   "kind": "recall",
+   "prompt": "When driving in heavy fog, what should a driver rely on most to identify a traffic sign if the sign's color is not visible?",
+   "options": [
+    "The shape of the sign",
+    "The letters or symbols on the sign",
+    "The distance from the sign",
+    "The direction the sign is facing"
+   ],
+   "correct_idx": 0,
+   "answer": "The shape of the sign",
+   "quote": "In\npoor visibility conditions, such as heavy fog, you may be able to make out only the shape of a sign. It is important\nfor drivers to get to know both the colors and shapes of highway signs.",
+   "chip": "MT § 2.1 KNOW SIGNS BY THEIR SHAPE AND COLOR",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "MT § 8.1",
+   "kind": "recall",
+   "prompt": "What should a driver do if their vehicle bounces excessively after hitting a bump or after coming to a stop?",
+   "options": [
+    "Adjust the tire pressure to a higher level.",
+    "Check the fuel filter for blockages.",
+    "Have a mechanic check the suspension system.",
+    "Replace the windshield wipers immediately."
+   ],
+   "correct_idx": 2,
+   "answer": "Have a mechanic check the suspension system.",
+   "quote": "If the vehicle bounces a lot, keeps bouncing after a bump or after you stop, you may need new\nshocks or other suspension parts. Have a mechanic check it out.",
+   "chip": "MT § 8.1 Tires",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "MT § 8.1",
+   "kind": "recall",
+   "prompt": "What should a driver do if they notice a hissing sound coming from their vehicle's exhaust system?",
+   "options": [
+    "Have the exhaust system checked by a qualified mechanic as soon as possible.",
+    "Ignore the sound unless it becomes louder or causes visible smoke.",
+    "Drive normally but avoid long trips until the sound stops.",
+    "Use a temporary sealant to fix the leak yourself."
+   ],
+   "correct_idx": 0,
+   "answer": "Have the exhaust system checked by a qualified mechanic as soon as possible.",
+   "quote": "Luckily, most exhaust problems are leaks, which are easily heard; have them fixed.",
+   "chip": "MT § 8.1 Tires",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "MT § 6.2",
+   "kind": "recall",
+   "prompt": "What is the minimum age for a Montana driver license for residents under 21 years old who have completed driver education?",
+   "options": [
+    "18 years",
+    "15 years",
+    "16 years",
+    "17 years"
+   ],
+   "correct_idx": 1,
+   "answer": "15 years",
+   "quote": "For residents under 21 years old, the minimum age for a license is 16 years (15 years with driver education) and\nis valid until 21st birthday.",
+   "chip": "MT § 6.2 DRIVER LICENSING QUICK REFERENCE",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "MT § 6.2",
+   "kind": "recall",
+   "prompt": "When scheduling a driver license appointment in Montana, what is a requirement for some stations?",
+   "options": [
+    "Appointments are not required at any station for any service.",
+    "Appointments are required for all services including license renewal and replacement.",
+    "Appointments are required for all services except license renewal and replacement.",
+    "Appointments are only required for online services and not at physical stations."
+   ],
+   "correct_idx": 2,
+   "answer": "Appointments are required for all services except license renewal and replacement.",
+   "quote": "At\nparticipating stations, appointments are required for all services except Montana license renewal and Montana\nlicense replacement.",
+   "chip": "MT § 6.2 DRIVER LICENSING QUICK REFERENCE",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "MT § 5.2",
+   "kind": "recall",
+   "prompt": "Under Montana law, what must a driver have in their vehicle at all times in case they are stopped for a traffic violation or involved in a collision?",
+   "options": [
+    "A notarized statement of financial responsibility",
+    "A signed copy of the vehicle registration",
+    "A copy of the driver's permit",
+    "Evidence of liability insurance"
+   ],
+   "correct_idx": 3,
+   "answer": "Evidence of liability insurance",
+   "quote": "Owners must always have insurance of at least:\no $25,000 - Bodily Injury or Death of one person in any one accident\no $50,000 - Bodily Injury or Death of two persons in any one accident\no $10,000 - Injury to or destruction of property of others in any one accident\nUnder Montana law, motorists stopped for a traffic violation or involvement in a motor vehicle collision are required to\nshow evidence of insurance to law enforcement, in addition to displaying their driver license and vehicle registration.",
+   "chip": "MT § 5.2 Chapter 4",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "MT § 5.2",
+   "kind": "recall",
+   "prompt": "Under what condition is it legal to park on the wrong side of the street in Montana?",
+   "options": [
+    "When you are parked in a space marked for the handicapped without a handicap license plate, which is a violation of the law.",
+    "When you are parked where a sign says you cannot park, even if there is no immediate enforcement at the time.",
+    "When you are parked on the road-side of a parked vehicle for the purpose of loading or unloading passengers.",
+    "When you are parked on railroad tracks and no train is approaching, but it is still illegal to park there under Montana law."
+   ],
+   "correct_idx": 2,
+   "answer": "When you are parked on the road-side of a parked vehicle for the purpose of loading or unloading passengers.",
+   "quote": "On the wrong side of the street\nOn the road-side of a parked vehicle (double parking)\nOn railroad tracks",
+   "chip": "MT § 5.2 Chapter 4",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "MT § 1.2",
+   "kind": "recall",
+   "prompt": "After May 7, 2025, what type of identification will be required for boarding domestic commercial flights within the U.S.?",
+   "options": [
+    "A REAL ID compliant license or ID card or an acceptable alternative form of identification approved by TSA",
+    "A passport or other international travel document that is issued by a foreign government and is currently valid",
+    "A standard license or ID card that is valid for 12 years and meets all federal security requirements",
+    "Any form of state-issued identification, regardless of compliance with federal standards, as long as it is not expired"
+   ],
+   "correct_idx": 0,
+   "answer": "A REAL ID compliant license or ID card or an acceptable alternative form of identification approved by TSA",
+   "quote": "After May 7, 2025, all travelers boarding domestic, commercial flights within the U.S. will need a REAL ID compliant\nlicense or ID card or acceptable alternative form of identification approved by TSA.\nREAL ID license or ID cards are valid for 8 years.",
+   "chip": "MT § 1.2 REAL ID",
+   "section": "license"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "MT § 1.2",
+   "kind": "recall",
+   "prompt": "What must a 16-year-old applicant do before they can obtain a driver license in Montana?",
+   "options": [
+    "Pass a medical exam at a local hospital.",
+    "Successfully complete a state-approved traffic education program.",
+    "Submit documentation proving they are a U.S. citizen.",
+    "Be at least 17 years old and have a valid learner's permit."
+   ],
+   "correct_idx": 1,
+   "answer": "Successfully complete a state-approved traffic education program.",
+   "quote": "If minor is 16 years old -OR- is 15 years old and successfully completes a state-approved traffic education\nprogram (online courses are not approved)",
+   "chip": "MT § 1.2 REAL ID",
+   "section": "license"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "MT § 1.2",
+   "kind": "recall",
+   "prompt": "Under what condition can a person not apply for a Montana driver license?",
+   "options": [
+    "If they are currently suspended or revoked in another state or jurisdiction",
+    "If they are under the age of 16 and do not meet the minimum age requirement for a learner's permit",
+    "If they have a valid license from another state but have not completed the required Montana driver education course",
+    "If they have never held a driver license before and are applying for the first time"
+   ],
+   "correct_idx": 0,
+   "answer": "If they are currently suspended or revoked in another state or jurisdiction",
+   "quote": "You cannot apply for, be issued, or retain a Montana driver license if you are suspended or revoked in any other state\nor jurisdiction.",
+   "chip": "MT § 1.2 REAL ID",
+   "section": "license"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "MT § 3.2",
+   "kind": "recall",
+   "prompt": "When entering a roundabout in Montana, what should a driver do if the way is clear?",
+   "options": [
+    "Signal left and enter the roundabout immediately.",
+    "Stop and wait for vehicles already in the roundabout to clear.",
+    "Do not stop and continue into the roundabout.",
+    "Yield to pedestrians and stop before entering."
+   ],
+   "correct_idx": 2,
+   "answer": "Do not stop and continue into the roundabout.",
+   "quote": "Do not stop if the way is clear.\nNever pass or overtake another vehicle after entering a single-lane roundabout.",
+   "chip": "MT § 3.2 Chapter 3",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "MT § 3.2",
+   "kind": "recall",
+   "prompt": "You approach an intersection with a steady green arrow pointing to the left. What does this signal indicate?",
+   "options": [
+    "You may only turn left if there is no oncoming traffic.",
+    "You have the right to turn left without yielding to oncoming traffic.",
+    "You must stop and wait for a green light before turning.",
+    "You must yield to pedestrians and oncoming traffic before turning."
+   ],
+   "correct_idx": 1,
+   "answer": "You have the right to turn left without yielding to oncoming traffic.",
+   "quote": "A steady green arrow means that you have a \"protected\" turning movement. If there is no green\narrow, left and right turning traffic is \"unprotected\" and must yield right of way to oncoming traffic\nand pedestrians.",
+   "chip": "MT § 3.2 Chapter 3",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "MT § 3.2",
+   "kind": "recall",
+   "prompt": "When entering a single lane roundabout, what should a driver of a smaller vehicle do if a large vehicle is already in the roundabout?",
+   "options": [
+    "Drop back behind the large vehicle as it completes its travel through the roundabout.",
+    "Stop completely and wait for the large vehicle to exit the roundabout.",
+    "Signal the large vehicle to move out of the way before entering the roundabout.",
+    "Move ahead and attempt to pass the large vehicle on the left."
+   ],
+   "correct_idx": 0,
+   "answer": "Drop back behind the large vehicle as it completes its travel through the roundabout.",
+   "quote": "The driver of the smaller\nvehicle should drop back behind the larger truck as it completes its travel through the roundabout.",
+   "chip": "MT § 3.2 Chapter 3",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "MT § 2.2",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'NO LEFT TURN' at an intersection. What must you do?",
+   "options": [
+    "You may make a left turn only if the light is green.",
+    "You must not make a left turn at this intersection.",
+    "You may turn left if there is no oncoming traffic.",
+    "You may make a left turn after stopping completely."
+   ],
+   "correct_idx": 1,
+   "answer": "You must not make a left turn at this intersection.",
+   "quote": "You must not make a left turn at this\nintersection.\nKEEP RIGHT",
+   "chip": "MT § 2.2 Intersection Traffic Control Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "MT § 2.2",
+   "kind": "recall",
+   "prompt": "You see a sign with a red circle and a red slash mark across a black arrow pointing to the left. What does this sign mean?",
+   "options": [
+    "You must not turn left.",
+    "You must proceed through the intersection slowly.",
+    "You must stop and wait for traffic to clear.",
+    "You must turn left immediately."
+   ],
+   "correct_idx": 0,
+   "answer": "You must not turn left.",
+   "quote": "When you see a sign with a red circle and a red slash mark across a black\narrow or symbol, it means don't do whatever is shown.",
+   "chip": "MT § 2.2 Intersection Traffic Control Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "MT § 8.2",
+   "kind": "recall",
+   "prompt": "When must a driver use headlights according to Montana law?",
+   "options": [
+    "At all times from a half hour after sunset to a half hour before sunrise",
+    "Only when visibility is less than 100 feet due to weather conditions",
+    "Only when driving on highways with speed limits over 55 mph",
+    "Whenever there is snow on the road, regardless of time of day"
+   ],
+   "correct_idx": 0,
+   "answer": "At all times from a half hour after sunset to a half hour before sunrise",
+   "quote": "Head lamps are required to be in use at all times from a half hour after sunset to a half hour\nbefore sunrise and any other times when, due to weather or blowing dust, visibility is less than 500 feet.",
+   "chip": "MT § 8.2 Loose Objects",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "MT § 8.2",
+   "kind": "recall",
+   "prompt": "When preparing for a trip, what should a driver ensure about objects inside the vehicle?",
+   "options": [
+    "Allow small objects to remain on the back seat as long as they are not visible.",
+    "Store packages on the rear shelf even if they might hit someone during a sudden stop.",
+    "Make sure there are no objects on the floor that could roll under the brake pedal.",
+    "Place loose items on the dashboard for easy access while driving."
+   ],
+   "correct_idx": 2,
+   "answer": "Make sure there are no objects on the floor that could roll under the brake pedal.",
+   "quote": "Make sure there are no objects on the floor that could roll under the\nbrake pedal so that you cannot slow or stop the vehicle.\nHorn\nThe horn may not seem like it would be important for safety, but as a warning device it could save your life.",
+   "chip": "MT § 8.2 Loose Objects",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "MT § 6.3",
+   "kind": "recall",
+   "prompt": "What must a person do to obtain a Montana Commercial Driver License (CDL) if they do not already hold a valid license from another jurisdiction?",
+   "options": [
+    "Pass the vision, written, and road tests specific to the type of vehicle they wish to drive.",
+    "Submit proof of residency and a completed application form without taking any tests.",
+    "Only pass the vision and written tests, as the road test is not required for CDL applicants.",
+    "Pass the vision and written tests, but skip the road test if they have prior driving experience."
+   ],
+   "correct_idx": 0,
+   "answer": "Pass the vision, written, and road tests specific to the type of vehicle they wish to drive.",
+   "quote": "To obtain a license,\nyou will need to pass the vision and written tests as well as a road test in the size of vehicle you wish to drive. To\nprepare for the CDL (Class A, B, or C), you will need to study a copy of the Commercial Driver License Manual\n[https://mvdmt.gov/forms-driver-license/].",
+   "chip": "MT § 6.3 Driver Licensing Identity Verification",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "MT § 6.3",
+   "kind": "recall",
+   "prompt": "When applying for a Montana driver license or ID card, what must a person ensure about their name and date of birth on the application?",
+   "options": [
+    "They must be written in all lowercase letters regardless of the information on file.",
+    "They must match the information on a secondary document provided during the application.",
+    "They must match the information on file with the Social Security Administration.",
+    "They must be different from the information on file with the Social Security Administration."
+   ],
+   "correct_idx": 2,
+   "answer": "They must match the information on file with the Social Security Administration.",
+   "quote": "The name and birth\ndate on your application for a driver license or ID card must match the primary document you provide and will be\nchecked with the Social Security Administration. This is to help protect you against fraud.",
+   "chip": "MT § 6.3 Driver Licensing Identity Verification",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "MT § 5.3",
+   "kind": "recall",
+   "prompt": "Under Montana law, which of the following is a requirement for non-resident vehicle owners or operators who are involved in an accident in Montana?",
+   "options": [
+    "Non-residents must pay a special fee to operate vehicles in Montana.",
+    "Non-residents must obtain a Montana driver's license within 30 days of the accident.",
+    "Non-residents must register their vehicles with the Montana Department of Transportation.",
+    "Adequate insurance written by a company licensed to do business in Montana must be in place."
+   ],
+   "correct_idx": 3,
+   "answer": "Adequate insurance written by a company licensed to do business in Montana must be in place.",
+   "quote": "In the case of non-resident owners or operators who are involved in any accident in Montana, adequate insurance\nwritten by a company licensed to do business in this state will be accepted.",
+   "chip": "MT § 5.3 Self-Insurers",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "MT § 1.3",
+   "kind": "recall",
+   "prompt": "Which of the following documents can be used as proof of identity when applying for a Montana driver license, if the applicant does not have a valid passport?",
+   "options": [
+    "A valid, unexpired U.S. visa stamp in a foreign passport",
+    "A valid, unexpired refugee travel document (form I-571)",
+    "A valid, unexpired international driver's permit",
+    "A valid, unexpired school ID card with a photo"
+   ],
+   "correct_idx": 1,
+   "answer": "A valid, unexpired refugee travel document (form I-571)",
+   "quote": "re-entry permit (form I-327)\na valid, unexpired refugee travel document (form I-571)\na valid, unexpired employment authorization card (form I-688A, I-688B or I-766)\na valid, unexpired record of arrival and departure, stamped \"refugee\" (form I-94) without a valid passport but\nstamped \"refugee\" with a photo affixed\na digital identification card issued to the applicant by a federally recognized Native American Tribe, whose\nreservation is located in Montana, that contains a digitized image of the applicant, the applicant's date of birth and\ntribal enrollment number",
+   "chip": "MT § 1.3 Chapter 1",
+   "section": "license"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "MT § 3.3",
+   "kind": "recall",
+   "prompt": "You are approaching a railroad crossing with flashing lights and cross buck signs. What should you do when the lights begin to flash?",
+   "options": [
+    "Continue through the crossing as long as you do not see a train.",
+    "Stop only if the gates are lowered and the lights are still flashing.",
+    "Stop immediately and wait until the lights stop flashing before proceeding.",
+    "Slow down and cross quickly if no train is visible."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop immediately and wait until the lights stop flashing before proceeding.",
+   "quote": "Always stop when the lights begin\nto flash. This means that a train is coming. If there is more than one track, make sure all tracks are clear before\nstarting to cross.",
+   "chip": "MT § 3.3 Flashing Light Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "MT § 3.3",
+   "kind": "recall",
+   "prompt": "When must you stop before reaching a crosswalk according to the rules?",
+   "options": [
+    "When the crosswalk is not defined",
+    "When there is no stop line present",
+    "When required to stop because of a sign or signal",
+    "When the crosswalk is marked with yellow lines"
+   ],
+   "correct_idx": 2,
+   "answer": "When required to stop because of a sign or signal",
+   "quote": "Crosswalks and Stop Lines\nWhen required to stop because of a sign or signal, you must stop before your vehicle reaches the stop line, or if there\nis one, a crosswalk. Crosswalks define the area where pedestrians are to cross the roadway.",
+   "chip": "MT § 3.3 Flashing Light Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "MT § 3.3",
+   "kind": "recall",
+   "prompt": "When may a driver cross a solid yellow centerline?",
+   "options": [
+    "To overtake a slow-moving vehicle.",
+    "Only when making a left turn maneuver.",
+    "If the road has no other markings.",
+    "When there is no oncoming traffic."
+   ],
+   "correct_idx": 1,
+   "answer": "Only when making a left turn maneuver.",
+   "quote": "Crossing a solid centerline is permitted only as part of a left turn maneuver. Heed\nother pavement markings, such as pedestrian crosswalk strips, warning signs, etc.",
+   "chip": "MT § 3.3 Flashing Light Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "MT § 2.3",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Right Curve' with a suggested safe speed listed below it. What should you do as you approach the curve?",
+   "options": [
+    "Reduce your speed to half of the suggested safe speed regardless of road conditions.",
+    "Ignore the speed suggestion and maintain your current speed.",
+    "Adjust your speed to the suggested safe speed before entering the curve.",
+    "Increase your speed to clear the curve more quickly."
+   ],
+   "correct_idx": 2,
+   "answer": "Adjust your speed to the suggested safe speed before entering the curve.",
+   "quote": "There is a right curve\nahead. A suggested\nsafe speed for the\ncurve may appear just\nbelow the sign.",
+   "chip": "MT § 2.3 Warning Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "MT § 2.3",
+   "kind": "recall",
+   "prompt": "You see a warning sign that is black and yellow with a symbol of a railroad track. What does this sign indicate?",
+   "options": [
+    "There is a sharp turn to the right ahead.",
+    "There is a side road entering the highway from the right.",
+    "There is a four-way intersection ahead.",
+    "There is a railroad crossing ahead."
+   ],
+   "correct_idx": 3,
+   "answer": "There is a railroad crossing ahead.",
+   "quote": "However, the \"railroad crossing ahead\"\nsign is round. It is the only round warning traffic sign. There are many different warning signs, not all of which are\nshown here:\nCrossroad",
+   "chip": "MT § 2.3 Warning Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "MT § 2.3",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Narrow Bridge.' What should you do when approaching this bridge?",
+   "options": [
+    "Speed up to cross the bridge quickly before traffic behind you catches up.",
+    "Be careful because the bridge may be too narrow to meet or pass a truck.",
+    "Ignore the sign if the bridge looks wide enough for your vehicle.",
+    "Assume there is enough room to pass any vehicle on the bridge."
+   ],
+   "correct_idx": 1,
+   "answer": "Be careful because the bridge may be too narrow to meet or pass a truck.",
+   "quote": "The bridge ahead may\nbe too narrow to meet or\npass a truck. You must\nbe careful.\nSchool Bus Stop",
+   "chip": "MT § 2.3 Warning Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "MT § 8.3",
+   "kind": "recall",
+   "prompt": "What is the minimum distance a license plate lamp must illuminate the license plate for vehicles manufactured after January 1, 1956?",
+   "options": [
+    "200 feet to the rear",
+    "300 feet to the rear",
+    "50 feet to the rear",
+    "100 feet to the rear"
+   ],
+   "correct_idx": 2,
+   "answer": "50 feet to the rear",
+   "quote": "License Plate Lamp\nVehicles manufactured after January 1, 1956, must emit white light to illuminate the license plate for 50 feet to the\nrear. License plate lighting that is not original manufacturer's equipment is prohibited.",
+   "chip": "MT § 8.3 Vehicle Light Distances",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "MT § 8.3",
+   "kind": "recall",
+   "prompt": "Under Montana law, when must a vehicle be equipped with turn signals?",
+   "options": [
+    "When the distance from the center of the steering post to the vehicle's left outside limit is more than 24 inches",
+    "When the vehicle is operated during nighttime hours only, even if it is not equipped with other lighting systems",
+    "When the vehicle is used for commercial transportation only, regardless of its dimensions or intended use",
+    "When the vehicle is driven on highways with more than two lanes, regardless of the vehicle's size or design"
+   ],
+   "correct_idx": 0,
+   "answer": "When the distance from the center of the steering post to the vehicle's left outside limit is more than 24 inches",
+   "quote": "A vehicle must be equipped with turn signals (signal lamps) when\nthe distance from the center of the steering post to the vehicle's left outside limit is more than 24 inches, or when\nthe distance from the steering post to the rear limit of the vehicle or load is more than 14 feet.",
+   "chip": "MT § 8.3 Vehicle Light Distances",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "MT § 6.4",
+   "kind": "recall",
+   "prompt": "What is a requirement for a minor under 18 who is applying for a NCLP in Montana?",
+   "options": [
+    "The applicant must have completed a driver education course before applying for a NCLP, even if they are under 15 years old.",
+    "The applicant must be at least 18 years old to apply for a NCLP, regardless of any other requirements.",
+    "The applicant must have a valid Montana learner's permit before applying for a NCLP, which is issued after passing the written test.",
+    "A consent form signed by a parent, guardian, or responsible adult must be provided before testing begins."
+   ],
+   "correct_idx": 3,
+   "answer": "A consent form signed by a parent, guardian, or responsible adult must be provided before testing begins.",
+   "quote": "If the teenage driver is under the age of 18, he/she must have a consent form signed by a parent, guardian or\nresponsible adult before testing may begin. Signing obligates the parent, guardian, or responsible adult to accept\nfinancial responsibility for any damage resulting from the minor's operation of a motor vehicle.",
+   "chip": "MT § 6.4 Instruction",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "MT § 6.4",
+   "kind": "recall",
+   "prompt": "How long must a new driver under 18 years old use their NCLP according to the rules?",
+   "options": [
+    "For one year",
+    "For two consecutive months",
+    "For three consecutive months",
+    "For six consecutive months"
+   ],
+   "correct_idx": 3,
+   "answer": "For six consecutive months",
+   "quote": "The NCLP must be used for six consecutive months by any new driver under 18 years old.",
+   "chip": "MT § 6.4 Instruction",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "MT § 5.4",
+   "kind": "recall",
+   "prompt": "What happens to alcohol in the body if a person drinks one alcoholic drink every hour?",
+   "options": [
+    "The average person's body can completely eliminate alcohol within one hour if they drink one drink per hour.",
+    "The average person's body will still accumulate alcohol even if they drink one drink per hour.",
+    "The average person's body can process alcohol faster if they drink with a mixer.",
+    "The average person's body can process two drinks in one hour if they are drinking slowly."
+   ],
+   "correct_idx": 1,
+   "answer": "The average person's body will still accumulate alcohol even if they drink one drink per hour.",
+   "quote": "The average\nperson's body will process one alcoholic drink in one hour. Alcohol can still accumulate in your body even if you\nare drinking at a rate of one drink per hour.\nOne alcoholic drink is: 1-1/2 ounces of 80-proof liquor (one shot glass), straight or with a mixer; 12 ounces of\ncommercial beer (a regular size can, bottle, mug, or glass); or a 5-ounce glass of wine.",
+   "chip": "MT § 5.4 DRINKING & DRIVING",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "MT § 5.4",
+   "kind": "recall",
+   "prompt": "What is the best decision a driver can make if they have consumed any alcohol?",
+   "options": [
+    "If you drink alcohol, do not drive.",
+    "You can drive as long as you feel alert.",
+    "Driving is only risky if you have consumed multiple drinks.",
+    "It is safe to drive if you only had one drink."
+   ],
+   "correct_idx": 0,
+   "answer": "If you drink alcohol, do not drive.",
+   "quote": "The best answer is: If you drink alcohol, do not drive. Even one alcoholic beverage can affect your driving.\nMany factors play a part in determining how impaired a person will become when consuming alcohol: the amount\nconsumed; how fast it is consumed; a person's body weight; food intake; and a person's general health.",
+   "chip": "MT § 5.4 DRINKING & DRIVING",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "MT § 1.4",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in Montana, which document is required if a person is a Canadian citizen and does not have a valid Montana driver's license?",
+   "options": [
+    "A valid, unexpired passport issued by a jurisdiction other than the U.S. and a U.S. social security number that is not required for application",
+    "A valid, unexpired passport issued by a jurisdiction other than the U.S. and an attached U.S. visa or permanent resident card",
+    "A valid, unexpired passport issued by a jurisdiction other than the U.S. and a Canadian birth certificate that proves citizenship but not residency",
+    "A valid, unexpired passport issued by the U.S. and a Canadian driver's license that is not valid in Montana"
+   ],
+   "correct_idx": 1,
+   "answer": "A valid, unexpired passport issued by a jurisdiction other than the U.S. and an attached U.S. visa or permanent resident card",
+   "quote": "a valid, unexpired passport issued by a jurisdiction other than the U.S. and either:\no an attached U.S. Citizenship and Immigration Services (USCIS) record of arrival and departure, form I-94",
+   "chip": "MT § 1.4 Manual excerpt 5",
+   "section": "license"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "MT § 3.4",
+   "kind": "recall",
+   "prompt": "You see a dashed yellow line between opposing lanes of traffic. Under what condition may you legally cross the line to pass another vehicle?",
+   "options": [
+    "If it is safe to do so and the dashed yellow line is on your side of the road.",
+    "If the solid yellow line is on your side and you are in a passing zone with a sign.",
+    "Only when there is a sign indicating a passing zone and the line is solid on both sides.",
+    "If the line is dashed on both sides and you are in a residential area."
+   ],
+   "correct_idx": 0,
+   "answer": "If it is safe to do so and the dashed yellow line is on your side of the road.",
+   "quote": "A dashed yellow line between opposing lanes of\ntraffic means that you may cross it to pass if it is\nsafe to do so. Some passing zones have signs\nthat tell you where you can pass and where you\ncannot pass.",
+   "chip": "MT § 3.4 Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "MT § 2.4",
+   "kind": "recall",
+   "prompt": "You are driving in Montana and notice that the pavement is unusually slick when wet. What should you do to stay safe?",
+   "options": [
+    "Reduce your speed; do not brake hard or change directions suddenly.",
+    "Increase your speed to maintain control of the vehicle and avoid hydroplaning.",
+    "Brake hard to stop quickly if needed, even though the road is slick.",
+    "Change directions suddenly to avoid water puddles and maintain vehicle stability."
+   ],
+   "correct_idx": 0,
+   "answer": "Reduce your speed; do not brake hard or change directions suddenly.",
+   "quote": "Pavement is\nunusually slick when\nwet.\nReduce your speed;\ndo not brake hard or\nchange directions\nsuddenly. Increase\nthe distance\nbetween your\nvehicle and the\nvehicle in front of\nyou.",
+   "chip": "MT § 2.4 Pedestrian",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "MT § 2.4",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'School children cross the roadway at this point. You must stop if pedestrians are waiting to cross.' What should you do if pedestrians are waiting to cross?",
+   "options": [
+    "Speed up to clear the intersection before the pedestrians begin to cross.",
+    "Slow down but continue driving through the crossing area carefully.",
+    "Stop your vehicle and wait until the pedestrians have safely crossed the roadway.",
+    "Honk your horn to alert the pedestrians to move aside quickly."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop your vehicle and wait until the pedestrians have safely crossed the roadway.",
+   "quote": "You must stop\nif pedestrians are\nwaiting to cross.\nPedestrian",
+   "chip": "MT § 2.4 Pedestrian",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "MT § 8.4",
+   "kind": "recall",
+   "prompt": "When must all designated seats in a vehicle be equipped with seatbelts according to Montana law?",
+   "options": [
+    "After January 1, 1965",
+    "After January 1, 1970",
+    "After January 1, 1975",
+    "After January 1, 1968"
+   ],
+   "correct_idx": 3,
+   "answer": "After January 1, 1968",
+   "quote": "Vehicles manufactured after January 1, 1968 must have seatbelts for every designated seat.\nSeatbelts must always be in good working condition.",
+   "chip": "MT § 8.4 Parking Lights",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "MT § 6.5",
+   "kind": "recall",
+   "prompt": "Under what condition can a person be exempt from taking the road test when applying for a motorcycle endorsement in Montana?",
+   "options": [
+    "If they have completed a motorcycle safety course from another state within the past year but have not obtained a certificate from Montana",
+    "If they have completed a Montana Motorcycle Safety Foundation course within the past year and provide a certificate",
+    "If they have passed the written test but failed the road test previously and are applying for a second attempt",
+    "If they have a valid driver's license from another state with a motorcycle endorsement and do not provide any additional documentation"
+   ],
+   "correct_idx": 1,
+   "answer": "If they have completed a Montana Motorcycle Safety Foundation course within the past year and provide a certificate",
+   "quote": "The road test may be waived if you have successfully completed and passed a Montana Motorcycle Safety\nFoundation (MSF) course in the past year and provide a Montana MSF certificate upon application.",
+   "chip": "MT § 6.5 Motorcycle Endorsement",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "MT § 6.5",
+   "kind": "recall",
+   "prompt": "What must a person with a motorcycle learner license do while operating a motorcycle?",
+   "options": [
+    "Have a licensed driver with a motorcycle endorsement call them on the phone during the ride",
+    "Be accompanied by a licensed driver with a motorcycle endorsement in the front seat",
+    "Be under the immediate and proximate supervision of a licensed driver with a motorcycle endorsement",
+    "Have a licensed driver with a motorcycle endorsement follow them in another vehicle"
+   ],
+   "correct_idx": 2,
+   "answer": "Be under the immediate and proximate supervision of a licensed driver with a motorcycle endorsement",
+   "quote": "Licensees must have immediate possession of their motorcycle learner license and be under the immediate and\nproximate supervision of a licensed driver who has a motorcycle endorsement.",
+   "chip": "MT § 6.5 Motorcycle Endorsement",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "MT § 5.5",
+   "kind": "recall",
+   "prompt": "Under Montana law, where must an open alcoholic beverage container be kept in a motor vehicle?",
+   "options": [
+    "On the passenger seat if no one is sitting there",
+    "On the dashboard within reach of the driver",
+    "In a locked glove compartment or storage compartment",
+    "In an open container on the floor of the back seat"
+   ],
+   "correct_idx": 2,
+   "answer": "In a locked glove compartment or storage compartment",
+   "quote": "Open alcoholic beverage containers, including bottles, cans, jars or other receptacles containing any amount of an\nalcoholic beverage must be kept:\nIn a locked glove compartment or storage compartment;\nIn a trunk, luggage compartment, truck bed or cargo compartment; or\nBehind the last upright seat or within a closed container kept in an area not normally occupied by the driver or\npassenger of any motor vehicle that is not equipped with a trunk.",
+   "chip": "MT § 5.5 Chapter 6",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "MT § 5.5",
+   "kind": "recall",
+   "prompt": "Under Montana law, what is considered an offense related to alcohol in a motor vehicle?",
+   "options": [
+    "It is an offense to have an open alcoholic beverage container in the driver's area of a motor vehicle on a highway, even if it is not consumed or possessed unlawfully.",
+    "It is an offense to unlawfully possess an open alcoholic beverage container within the passenger area of a motor vehicle on a highway.",
+    "It is an offense to consume alcohol while driving a motor vehicle on a highway, even if the container is closed and not in the passenger area.",
+    "It is an offense to have any closed alcoholic beverage container in the passenger area of a motor vehicle on a highway, regardless of whether it is open or consumed."
+   ],
+   "correct_idx": 1,
+   "answer": "It is an offense to unlawfully possess an open alcoholic beverage container within the passenger area of a motor vehicle on a highway.",
+   "quote": "But remember, it is an offense to unlawfully possess an open alcoholic beverage container within the passenger area\nof a motor vehicle on a highway.",
+   "chip": "MT § 5.5 Chapter 6",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "MT § 1.5",
+   "kind": "recall",
+   "prompt": "Which of the following documents can be used as evidence of a Montana residence address when applying for a driver license?",
+   "options": [
+    "A copy of a utility bill from a neighboring state",
+    "A signed statement from a sibling confirming shared residence",
+    "A current automobile insurance policy or statement",
+    "A letter from a friend stating the applicant lives at their address"
+   ],
+   "correct_idx": 2,
+   "answer": "A current automobile insurance policy or statement",
+   "quote": "a current automobile or life insurance policy or statement",
+   "chip": "MT § 1.5 Chapter 1",
+   "section": "license"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "MT § 1.5",
+   "kind": "recall",
+   "prompt": "When applying for a Montana driver license for the first time, what must an applicant provide to prove their Montana residence address?",
+   "options": [
+    "A current school photo identification card with their student ID number and full name for verification",
+    "A current Montana post office box or mailing address if they do not receive mail at their residence or street address",
+    "A certified copy of their birth certificate that includes their full name and date of birth for identification purposes",
+    "A certificate of completion from a Montana-approved traffic education course that includes the applicant's name and date of birth"
+   ],
+   "correct_idx": 1,
+   "answer": "A current Montana post office box or mailing address if they do not receive mail at their residence or street address",
+   "quote": "PROOF OF MONTANA RESIDENCE\nUpon original application for a driver license or identification card, an applicant must present evidence of the\napplicant's Montana residence address. If the applicant does not receive mail at the residence or street address, a\nMontana post office box or mailing address also must be provided.",
+   "chip": "MT § 1.5 Chapter 1",
+   "section": "license"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "MT § 1.5",
+   "kind": "recall",
+   "prompt": "When applying for a Montana driver's permit, which of the following is an acceptable form of proof of residential address?",
+   "options": [
+    "A letter of recommendation from a teacher",
+    "A canceled mail item addressed to the applicant",
+    "A copy of a friend's utility bill",
+    "A social media profile showing the applicant's address"
+   ],
+   "correct_idx": 1,
+   "answer": "A canceled mail item addressed to the applicant",
+   "quote": "o canceled mail addressed to the applicant",
+   "chip": "MT § 1.5 Chapter 1",
+   "section": "license"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "MT § 1.5",
+   "kind": "recall",
+   "prompt": "What document must a homeless applicant provide to verify their status when applying for a driver's permit in Montana?",
+   "options": [
+    "A notarized affidavit stating the applicant has no fixed address and includes a description of where they typically stay",
+    "A letter from a local government agency on official letterhead verifying the applicant's homeless status and the descriptive address given by the applicant",
+    "A signed statement from a shelter worker confirming the applicant's homeless status and providing details about their current living situation",
+    "A copy of the applicant's most recent utility bill showing their current residence and a statement from a shelter confirming their homeless status"
+   ],
+   "correct_idx": 1,
+   "answer": "A letter from a local government agency on official letterhead verifying the applicant's homeless status and the descriptive address given by the applicant",
+   "quote": "a written statement from a social service agency on the agency's letterhead verifying the applicant's homeless\nstatus and the descriptive address given by the applicant",
+   "chip": "MT § 1.5 Chapter 1",
+   "section": "license"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "MT § 1.5",
+   "kind": "recall",
+   "prompt": "Which of the following documents can be presented as proof of identity when applying for a Montana driver's permit?",
+   "options": [
+    "A Medicare, Medicaid or health insurance card with the applicant's name and individual Medicare, Medicaid or health insurance identification number, but only if it is issued by a state health department and includes a photo",
+    "An unexpired, color photo firearm or concealed weapon permit issued by a chief of police in an organized, full-time police department or the county Sheriff in a local jurisdiction within the U.S.",
+    "A charge issued by the U.S. Department of Defense for the purpose of verifying military service eligibility and issued in conjunction with a valid military ID card",
+    "A current pilot's license issued by the U.S. Department of Transportation and valid for commercial aviation operations within the United States"
+   ],
+   "correct_idx": 1,
+   "answer": "An unexpired, color photo firearm or concealed weapon permit issued by a chief of police in an organized, full-time police department or the county Sheriff in a local jurisdiction within the U.S.",
+   "quote": "Department of Defense\na Medicare, Medicaid or health insurance card with the applicant's name and individual Medicare, Medicaid or\nhealth insurance identification number\nan unexpired, color photo firearm or concealed weapon permit issued by a chief of police in an organized, full-time\npolice department or the county Sheriff in a local jurisdiction within the U.S.",
+   "chip": "MT § 1.5 Chapter 1",
+   "section": "license"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "MT § 3.5",
+   "kind": "recall",
+   "prompt": "When driving in a shared center lane in Montana, which of the following is allowed?",
+   "options": [
+    "Driving straight through the lane without turning.",
+    "Using the lane as a through lane for continued travel in the same direction.",
+    "Using the lane to make a left turn or U-turn when permitted.",
+    "Parking in the lane to wait for oncoming traffic."
+   ],
+   "correct_idx": 2,
+   "answer": "Using the lane to make a left turn or U-turn when permitted.",
+   "quote": "Shared Center Lane\nThese center lanes are reserved for making left turns (or U-turns when they are\npermitted) but can be used by vehicles traveling in both directions. On the pavement, left-turn arrows for traffic in one\ndirection are alternate with left-hand arrows for traffic coming from the other direction.",
+   "chip": "MT § 3.5 Shared Center Lane",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "MT § 2.5",
+   "kind": "recall",
+   "prompt": "You are driving at night through a work zone and see a barricade with diagonal stripes sloping downward to the right. What should you do?",
+   "options": [
+    "Steer your vehicle to the left side of the road.",
+    "Steer your vehicle to the right side of the road.",
+    "Continue straight without changing lanes.",
+    "Stop immediately and wait for further instructions."
+   ],
+   "correct_idx": 1,
+   "answer": "Steer your vehicle to the right side of the road.",
+   "quote": "Stripes sloping downward to the right mean the driver should bear to the right. Conversely, stripes sloping downward\nto the left mean bear to the left.",
+   "chip": "MT § 2.5 Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "MT § 2.5",
+   "kind": "recall",
+   "prompt": "What should a driver do when encountering a flagger in a work zone who is using a red flag to signal traffic?",
+   "options": [
+    "Speed up to pass the work zone quickly.",
+    "Ignore the flagger and follow the speed limit signs.",
+    "Continue at the same speed unless traffic is completely blocked.",
+    "Slow down or stop as directed by the flagger's signals."
+   ],
+   "correct_idx": 3,
+   "answer": "Slow down or stop as directed by the flagger's signals.",
+   "quote": "Flaggers\nFlaggers are often provided in highway and street work zones to stop, slow down, or guide traffic through the area.\nFlaggers wear orange vests, shirts, or jackets and use red flags or stop/slow paddles to direct traffic through work\nzones.",
+   "chip": "MT § 2.5 Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "MT § 2.5",
+   "kind": "recall",
+   "prompt": "What should a driver do when approaching a work zone with construction and maintenance signs?",
+   "options": [
+    "Slow down and obey the posted speed limit in the work zone.",
+    "Ignore the signs and continue at the usual speed.",
+    "Stop completely and wait for workers to finish their task.",
+    "Speed up to pass through the work zone quickly."
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down and obey the posted speed limit in the work zone.",
+   "quote": "It is a violation to exceed the posted speed in construction and work zones. The fines for violation of a work zone are\ndouble the amount.",
+   "chip": "MT § 2.5 Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "MT § 8.5",
+   "kind": "recall",
+   "prompt": "When a load extends four feet or more beyond the body of a vehicle, what must be attached to the extreme rear end of the load during the time headlamps are required?",
+   "options": [
+    "A green flag not less than 12 inches square",
+    "A white light visible for 500 feet",
+    "A blue flag not less than 12 inches square",
+    "A red light visible for 500 feet"
+   ],
+   "correct_idx": 3,
+   "answer": "A red light visible for 500 feet",
+   "quote": "Projecting Load Lamp or Flag\nWhenever any load extends four feet or more beyond the body of the vehicle, there shall be, during the time headlamps are required, a red light visible for 500 feet attached to the extreme rear end of the load.",
+   "chip": "MT § 8.5 Reflectors",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "MT § 8.5",
+   "kind": "recall",
+   "prompt": "When operating a farm tractor on a Montana highway during the time head lamps are required, what lighting must be displayed to the front and rear of the vehicle?",
+   "options": [
+    "A red light to the front visible for at least 500 feet and a white light to the rear visible for 500 feet.",
+    "A white light to the front visible for at least 1000 feet and a red light to the rear visible for 500 feet.",
+    "A white light to the front visible for at least 500 feet and a red light to the rear visible for 500 feet.",
+    "A white light to the front visible for at least 500 feet and a blue light to the rear visible for 500 feet."
+   ],
+   "correct_idx": 2,
+   "answer": "A white light to the front visible for at least 500 feet and a red light to the rear visible for 500 feet.",
+   "quote": "Special Lighting for Farm Tractors & Implements of Husbandry\nDuring the time head lamps are required, any farm tractor or implement of husbandry, moved on the highway,\nmust display a white light to the front, visible for at least 500 feet and a red light to the rear, visible for 500 feet.\nThese lamps shall be mounted so as to indicate the extreme left projection of the vehicle.",
+   "chip": "MT § 8.5 Reflectors",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "MT § 8.5",
+   "kind": "recall",
+   "prompt": "When must a vehicle have 'break-away' brakes according to Montana law?",
+   "options": [
+    "If it is operated on highways with a speed limit over 65 mph and is owned by a commercial transportation company",
+    "If it is owned by a commercial transportation company and is used for transporting hazardous materials",
+    "If it is used for transporting hazardous materials only and is operated on highways with a speed limit over 65 mph",
+    "If it is a trailer, semi-trailer, or pole trailer with air or vacuum brakes, or has a gross weight over 3000 pounds"
+   ],
+   "correct_idx": 3,
+   "answer": "If it is a trailer, semi-trailer, or pole trailer with air or vacuum brakes, or has a gross weight over 3000 pounds",
+   "quote": "Additional Brake Requirements\nEvery trailer, semi-trailer and pole trailer equipped with air or vacuum brakes, or which has a gross weight in excess of\n3000 pounds, must have \"break-away\" brakes, which are activated if the vehicle is separated from the towing vehicle.",
+   "chip": "MT § 8.5 Reflectors",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "MT § 6.6",
+   "kind": "recall",
+   "prompt": "If you move to Montana and have a valid driver license from another state, how long can you legally drive in Montana before needing to obtain a Montana license?",
+   "options": [
+    "You can drive in Montana indefinitely with your out-of-state license.",
+    "You can drive in Montana for up to 90 consecutive days with your out-of-state license.",
+    "You can drive in Montana for up to 60 consecutive days with your out-of-state license.",
+    "You must obtain a Montana license immediately upon arrival."
+   ],
+   "correct_idx": 2,
+   "answer": "You can drive in Montana for up to 60 consecutive days with your out-of-state license.",
+   "quote": "If you have a valid driver license issued by the jurisdiction you moved from, you can use it for up to 60 consecutive\ndays, after which you must surrender it and qualify for a Montana license.",
+   "chip": "MT § 6.6 New Residents",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "MT § 6.6",
+   "kind": "recall",
+   "prompt": "Under Montana law, what is the maximum time a military personnel with a military exemption on their license may drive in Montana after honorable discharge from the military?",
+   "options": [
+    "90 days",
+    "60 days",
+    "180 days",
+    "120 days"
+   ],
+   "correct_idx": 0,
+   "answer": "90 days",
+   "quote": "Military\npersonnel who present an active-duty military card and who otherwise meet Montana driver licensing requirements\nwill be issued a driver license with a standard license term, typically eight years, and the notation for military\nexemption on the back of the license: \"Valid for 90 days after honorable discharge.\" Once the military exemption has\nbeen added to the driver license, the holder may apply to renew the driver license outside the usual \"six months\nbefore and up to one year after\" renewal window.",
+   "chip": "MT § 6.6 New Residents",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "MT § 6.6",
+   "kind": "recall",
+   "prompt": "If a new resident moves to Montana and wants to renew their driver's license, how long do they have after the expiration date to do so without facing the penalty of testing?",
+   "options": [
+    "They have 3 months after the expiration date to renew their license.",
+    "They have 2 years after the expiration date to renew their license.",
+    "They have 6 months after the expiration date to renew their license.",
+    "They have 1 year after the expiration date to renew their license."
+   ],
+   "correct_idx": 3,
+   "answer": "They have 1 year after the expiration date to renew their license.",
+   "quote": "A driver has a grace period of 1 year after the expiration date (90 days after honorable discharge) to renew to avoid\nthe penalty of testing.\nYou may have only one valid driver license issued by any licensing jurisdiction at any time.",
+   "chip": "MT § 6.6 New Residents",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "MT § 5.6",
+   "kind": "recall",
+   "prompt": "If you see a driver you suspect of driving while intoxicated in Montana, what should you do immediately?",
+   "options": [
+    "Pull the driver over and demand they take a breathalyzer test.",
+    "Inform a nearby law enforcement officer in person if one is visible.",
+    "Call the toll-free number 1-800-525-5555 to report the suspected drunk driver.",
+    "Try to follow the vehicle to gather more evidence before contacting authorities."
+   ],
+   "correct_idx": 2,
+   "answer": "Call the toll-free number 1-800-525-5555 to report the suspected drunk driver.",
+   "quote": "If you see someone you\nsuspect of driving while intoxicated, or need to report an accident, you may call toll free",
+   "chip": "MT § 5.6 Report a Drunk Driver",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "MT § 5.6",
+   "kind": "recall",
+   "prompt": "If you suspect someone is driving while intoxicated, what should you do according to the 'Report A Drunk Driver' program?",
+   "options": [
+    "Write down the license plate number and send it to the Montana Department of Transportation by mail, but only if the vehicle is parked and not moving.",
+    "Inform the driver's employer and let them handle the situation, even if the driver is currently operating a vehicle.",
+    "Call your local law enforcement agency or the Montana Highway Patrol and provide a description of the vehicle and its direction of travel.",
+    "Contact the nearest hospital and ask them to report the driver to the police, but only if the driver is already involved in an accident."
+   ],
+   "correct_idx": 2,
+   "answer": "Call your local law enforcement agency or the Montana Highway Patrol and provide a description of the vehicle and its direction of travel.",
+   "quote": "All citizens who suspect a person\nof driving while intoxicated are asked to call their local law enforcement agency or the Montana Highway Patrol and\ngive a description of the vehicle and the direction in which the suspected vehicle is traveling.",
+   "chip": "MT § 5.6 Report a Drunk Driver",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "MT § 1.6",
+   "kind": "recall",
+   "prompt": "If a Montana driver license applicant receives a receipt for the licensing process, how long does the receipt remain valid for completing the licensing process?",
+   "options": [
+    "Until the applicant passes all required examinations.",
+    "One year from the date the receipt is issued.",
+    "Two years from the date the receipt is issued.",
+    "For the duration of the applicant's driving test."
+   ],
+   "correct_idx": 1,
+   "answer": "One year from the date the receipt is issued.",
+   "quote": "Driver license receipts are valid for one year. For those testing, the receipt allows the applicant three attempts within\nthat year to successfully pass all required examinations.",
+   "chip": "MT § 1.6 Chapter 1",
+   "section": "license"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "MT § 1.6",
+   "kind": "recall",
+   "prompt": "What fee applies to a customer who is applying for a new Montana REAL ID driver license for the first time?",
+   "options": [
+    "A $25.00 REAL ID fee only",
+    "A $25.00 REAL ID fee in addition to regular license fees",
+    "A $25.00 REAL ID fee in addition to a $10.30 replacement fee",
+    "A $10.30 replacement fee only"
+   ],
+   "correct_idx": 1,
+   "answer": "A $25.00 REAL ID fee in addition to regular license fees",
+   "quote": "New Montana REAL ID driver license\no Customers applying for a new Montana REAL ID driver license will pay a REAL ID fee of $25.00 in\naddition to regular license fees (applies to out-of-state license transfers or first-time drivers).",
+   "chip": "MT § 1.6 Chapter 1",
+   "section": "license"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "MT § 3.6",
+   "kind": "recall",
+   "prompt": "You are driving on a rural road and need to make a left turn. When should you signal your intention to turn?",
+   "options": [
+    "Only after you have entered the intersection",
+    "As soon as you see the turn sign",
+    "At least 100 feet before turning",
+    "At least 300 feet before turning"
+   ],
+   "correct_idx": 3,
+   "answer": "At least 300 feet before turning",
+   "quote": "Use a proper turn signal 100 feet before turning in town, 300 feet before turning on rural roads.\nStay in the right lane, except to pass on a road with three or more lanes traveling in the same direction.",
+   "chip": "MT § 3.6 Chapter 4",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "MT § 3.6",
+   "kind": "recall",
+   "prompt": "Under Montana driving rules, what should a driver do if their vehicle breaks down on a highway?",
+   "options": [
+    "Keep moving until they can safely pull off the road.",
+    "Stop immediately in the travel lane to signal for help.",
+    "Let passengers exit the vehicle in the travel lane.",
+    "Back up to a safe area near the breakdown."
+   ],
+   "correct_idx": 0,
+   "answer": "Keep moving until they can safely pull off the road.",
+   "quote": "Never back up or stop in any travel lane for any reason (confusion, breakdown, letting out a passenger); keep\nmoving until you can safely pull off the road.",
+   "chip": "MT § 3.6 Chapter 4",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "MT § 2.6",
+   "kind": "recall",
+   "prompt": "When approaching a school crosswalk with a crossing guard holding an official sign in the stop position, what must a driver do?",
+   "options": [
+    "Drive through the crosswalk quickly to avoid blocking traffic behind.",
+    "Slow down but continue through the crosswalk as long as no children are in the roadway.",
+    "Stop before the crosswalk and wait until the crossing guard signals it is safe to proceed.",
+    "Honk the horn to alert the crossing guard that you are waiting."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop before the crosswalk and wait until the crossing guard signals it is safe to proceed.",
+   "quote": "Drivers can't drive through a column of school children crossing a roadway, or past a school crossing guard while the\ncrossing guard is directing the movement of children across a roadway and while the crossing guard is holding an\nofficial sign in the stop position.",
+   "chip": "MT § 2.6 School Crossings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "MT § 2.6",
+   "kind": "recall",
+   "prompt": "When approaching a school zone in Montana, what must a driver be especially aware of regarding fines?",
+   "options": [
+    "Speed violations in school zones result in doubled fines.",
+    "Speed violations in school zones result in fines that are halved.",
+    "Speed violations in school zones result in no additional fines.",
+    "Speed violations in school zones result in tripled fines."
+   ],
+   "correct_idx": 0,
+   "answer": "Speed violations in school zones result in doubled fines.",
+   "quote": "Fines are doubled in all school\nzones throughout Montana.",
+   "chip": "MT § 2.6 School Crossings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "MT § 2.6",
+   "kind": "recall",
+   "prompt": "When a DON'T WALK signal begins flashing, what should a pedestrian already in the crosswalk do?",
+   "options": [
+    "Continue crossing the street.",
+    "Step back onto the sidewalk and wait.",
+    "Immediately stop and wait for the WALK signal.",
+    "Turn around and walk in the opposite direction."
+   ],
+   "correct_idx": 0,
+   "answer": "Continue crossing the street.",
+   "quote": "Pedestrians\nwho are in the crosswalk when the DON'T WALK signal begins flashing should\ncontinue crossing the street. An upheld orange hand means DON'T WALK.",
+   "chip": "MT § 2.6 School Crossings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "MT § 8.6",
+   "kind": "recall",
+   "prompt": "When operating a slow-moving vehicle on a two-lane highway, what must the driver do if they are not leaving a clear lane for overtaking traffic?",
+   "options": [
+    "Turn on hazard lights and stop immediately to signal other drivers.",
+    "At the first safe opportunity, pull over to allow other vehicles to pass.",
+    "Continue driving at the same speed and ignore overtaking vehicles.",
+    "Move to the left lane to make room for faster traffic."
+   ],
+   "correct_idx": 1,
+   "answer": "At the first safe opportunity, pull over to allow other vehicles to pass.",
+   "quote": "On a two-lane highway when the slow-moving vehicle does not leave a clear lane for overtaking traffic and passing\nvehicles, the slow-moving vehicle must, at the first safe opportunity, with sufficient room for turnout, pull over to allow\nother vehicles to pass.",
+   "chip": "MT § 8.6 Slow Moving Vehicles",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "MT § 8.6",
+   "kind": "recall",
+   "prompt": "When preparing your vehicle for safe driving in Montana, what should you do to ensure clear visibility through the windows and windshield?",
+   "options": [
+    "Wipe the inside of the windows only if there is visible dirt from outside the vehicle.",
+    "Keep the windshield clean and carry liquid cleaner and a paper or cloth towel for use when needed.",
+    "Clear snow and ice from the front and side windows, but leave the rear window untouched.",
+    "Use antifreeze wash only on the outside of the windshield during freezing temperatures."
+   ],
+   "correct_idx": 1,
+   "answer": "Keep the windshield clean and carry liquid cleaner and a paper or cloth towel for use when needed.",
+   "quote": "Here are some things you\ncan do to help:\nKeep the windshield clean. Bright sun or headlights on a dirty windshield make it hard to see. Carry liquid cleaner\nand a paper or cloth towel so you can clean your windshield whenever it is necessary.",
+   "chip": "MT § 8.6 Slow Moving Vehicles",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0079",
+   "unit_id": "MT § 6.7",
+   "kind": "recall",
+   "prompt": "Which of the following documents is acceptable as proof of U.S. citizenship for the purpose of obtaining a Montana driver's permit?",
+   "options": [
+    "A valid, unexpired visa stamp in a foreign passport",
+    "A valid, unexpired certificate of naturalization (form N-550, N-570 or N-578)",
+    "A valid, unexpired permanent resident card (form I-551) without additional documentation",
+    "A valid, unexpired U.S. passport with an expired I-94 form attached"
+   ],
+   "correct_idx": 1,
+   "answer": "A valid, unexpired certificate of naturalization (form N-550, N-570 or N-578)",
+   "quote": "Citizenship and Immigration Services (USCIS) record of arrival and departure (form I-94)\n(same name with an unexpired endorsement of the nonimmigrant status)\nOR\no an unexpired permanent resident I-551 stamp\na valid, unexpired certificate of naturalization (form N-550, N-570 or N-578)\na valid, unexpired certificate of citizenship (form N-560, N-561 or N-645)\na valid, unexpired Northern Mariana card (form I-551) with \"Northern Mariana\" imprinted instead of \"permanent\nresident\"\na valid, unexpired American Indian card (form I-551) with \"American Indian\" imprinted instead of \"permanent\nresident\"\na valid, unexpired U.S.",
+   "chip": "MT § 6.7 PROOF OF AUTHORIZED PRESENCE, IDENTITY, & RESIDENCE",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0080",
+   "unit_id": "MT § 6.7",
+   "kind": "recall",
+   "prompt": "When applying for a Montana driver license, what must an applicant provide to prove their presence in the United States is authorized under federal law?",
+   "options": [
+    "A valid passport from any country",
+    "A completed application form without any supporting documents",
+    "A letter from a local government official confirming their presence",
+    "Proof that they are a U.S. citizen or legally authorized to be in the U.S."
+   ],
+   "correct_idx": 3,
+   "answer": "Proof that they are a U.S. citizen or legally authorized to be in the U.S.",
+   "quote": "PROOF OF AUTHORIZED PRESENCE\nApplicants for a Montana driver license or ID card must provide proof that their presence in the United States is\nauthorized under federal law - that is, they must prove that they are either a U.S. citizen or legally authorized to be in\nthe U.S.",
+   "chip": "MT § 6.7 PROOF OF AUTHORIZED PRESENCE, IDENTITY, & RESIDENCE",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0081",
+   "unit_id": "MT § 6.7",
+   "kind": "recall",
+   "prompt": "When a foreign national's presence in the U.S. is temporarily authorized, what determines the expiration date of their Montana driver license?",
+   "options": [
+    "The expiration date of the official document issued by U.S. Citizenship and Immigration Services (USCIS).",
+    "The date of birth listed on the applicant's passport as verified by the U.S. Department of State.",
+    "The date the Montana driver license was originally issued by the Department of Justice.",
+    "The date the applicant first entered the United States under a temporary visa status."
+   ],
+   "correct_idx": 0,
+   "answer": "The expiration date of the official document issued by U.S. Citizenship and Immigration Services (USCIS).",
+   "quote": "A driver license issued to a person who is a foreign national and whose presence in the\nU.S. is temporarily authorized must expire no later than the expiration date of the official document issued to the\nperson by the U.S. Citizenship and Immigration Services (USCIS).\nBelow is a list of acceptable documentation:\nan original or certified copy of a birth certificate issued by a U.S.",
+   "chip": "MT § 6.7 PROOF OF AUTHORIZED PRESENCE, IDENTITY, & RESIDENCE",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0082",
+   "unit_id": "MT § 5.7",
+   "kind": "recall",
+   "prompt": "What should a driver do if they are unsure whether a drug they are taking could affect their ability to drive safely?",
+   "options": [
+    "Take the drug and drive carefully if no immediate effects are felt.",
+    "Only take the drug if it is used for a medical condition.",
+    "Assume the drug is safe if it is prescribed by a doctor.",
+    "Ask their doctor or pharmacist about any side effects of the drug."
+   ],
+   "correct_idx": 3,
+   "answer": "Ask their doctor or pharmacist about any side effects of the drug.",
+   "quote": "If you are not sure if it is safe to take the drug and\ndrive, ask your doctor or pharmacist about any side effects. Never drink alcohol while you are taking other drugs.",
+   "chip": "MT § 5.7 OTHER DRUGS & DRIVING",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0083",
+   "unit_id": "MT § 1.7",
+   "kind": "recall",
+   "prompt": "Under what condition may a Montana driver be required to take both a written and road test when renewing their license?",
+   "options": [
+    "If they have not taken a vision test in the past five years and have not completed a driving course",
+    "If they are applying for a commercial driver license for the first time and have no prior driving experience",
+    "If they lack the functional ability to safely operate a motor vehicle on the highway",
+    "If they have a valid out-of-state driver license and have never held a Montana license before"
+   ],
+   "correct_idx": 2,
+   "answer": "If they lack the functional ability to safely operate a motor vehicle on the highway",
+   "quote": "Applicants who may lack functional ability to safely operate a motor vehicle on the highway may be required to\ncomplete written and road tests.\nA person may not apply for, be issued, or retain a Montana driver license if he/she is suspended or revoked in\nMontana or any other state and/or jurisdiction.",
+   "chip": "MT § 1.7 DRIVER LICENSE RENEWAL",
+   "section": "license"
+  },
+  {
+   "id": "pm.0084",
+   "unit_id": "MT § 1.7",
+   "kind": "recall",
+   "prompt": "What additional fee must a customer pay when renewing or replacing their Montana REAL ID license?",
+   "options": [
+    "No additional fee for renewing or replacing a REAL ID license",
+    "A $50.00 REAL ID fee in addition to regular license fees",
+    "A $25.00 REAL ID fee instead of regular license fees",
+    "A $25.00 REAL ID fee in addition to regular license fees"
+   ],
+   "correct_idx": 3,
+   "answer": "A $25.00 REAL ID fee in addition to regular license fees",
+   "quote": "Renew or replace an existing Montana REAL ID license\no Customers renewing or replacing their current Montana REAL ID will pay a REAL ID fee of $25.00 in\naddition to regular license fees.",
+   "chip": "MT § 1.7 DRIVER LICENSE RENEWAL",
+   "section": "license"
+  },
+  {
+   "id": "pm.0085",
+   "unit_id": "MT § 1.7",
+   "kind": "recall",
+   "prompt": "What must a Montana driver do when applying for a replacement license after losing it?",
+   "options": [
+    "Pay a $10 fee and provide proper identification to verify their full legal name and date of birth.",
+    "Bring two forms of identification and pay a $15 fee, even though only one form is required by law.",
+    "Provide a copy of their birth certificate and pay a $5 fee, though additional identification is still needed.",
+    "Submit a police report and pay a $25 fee to replace the lost license, but no identification is required."
+   ],
+   "correct_idx": 0,
+   "answer": "Pay a $10 fee and provide proper identification to verify their full legal name and date of birth.",
+   "quote": "You will be required\nto pay a $10 fee and present the proper identification (the list starts on page 4) to verify your full legal name and date of\nbirth. This identification is needed not only to establish your identity, but also to ensure no one else obtains a\nreplacement license in your name.",
+   "chip": "MT § 1.7 DRIVER LICENSE RENEWAL",
+   "section": "license"
+  },
+  {
+   "id": "pm.0086",
+   "unit_id": "MT § 1.7",
+   "kind": "recall",
+   "prompt": "What must a Montana driver do if their REAL ID license has been expired for more than one year?",
+   "options": [
+    "Submit a late renewal form and pay a small fee to expedite the process.",
+    "Renew the license online without retesting and avoid any additional requirements.",
+    "Contact the DMV to request an automatic extension for up to six months.",
+    "Reapply as a new driver and pass all applicable licensing tests."
+   ],
+   "correct_idx": 3,
+   "answer": "Reapply as a new driver and pass all applicable licensing tests.",
+   "quote": "If your license has been expired for more than one year, you must reapply as a new driver. You will need to\nprovide acceptable documentation to prove identity, residency and authorized presence; you will also be\nrequired to pass all applicable licensing tests.",
+   "chip": "MT § 1.7 DRIVER LICENSE RENEWAL",
+   "section": "license"
+  },
+  {
+   "id": "pm.0087",
+   "unit_id": "MT § 3.7",
+   "kind": "recall",
+   "prompt": "Under what condition is it legal to pass another vehicle on the right side of the road?",
+   "options": [
+    "When the vehicle you're passing is traveling slower than the speed limit.",
+    "When the vehicle you're passing is making or about to make a left turn.",
+    "When the vehicle you're passing is stopped at a red light.",
+    "When the road has a shoulder wide enough for two lanes of traffic."
+   ],
+   "correct_idx": 1,
+   "answer": "When the vehicle you're passing is making or about to make a left turn.",
+   "quote": "Passing on the right is legal only when the vehicle you're passing is making or about to make a left turn, or on a\nroad with unobstructed pavement wide enough for two or more lanes of vehicles legally going in the same direction\nas the vehicle you're passing.",
+   "chip": "MT § 3.7 PASSING",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0088",
+   "unit_id": "MT § 2.7",
+   "kind": "recall",
+   "prompt": "When approaching a railroad crossing, what should a driver do if there is any question about safety?",
+   "options": [
+    "Assume the train will stop for you.",
+    "Stop until it is safe to proceed.",
+    "Shift gears quickly to avoid stalling.",
+    "Try to beat the train across the tracks."
+   ],
+   "correct_idx": 1,
+   "answer": "Stop until it is safe to proceed.",
+   "quote": "Stop if there\nis any question about safety. Never start to cross until there is room for your vehicle on the far side.",
+   "chip": "MT § 2.7 Bicyclists",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0089",
+   "unit_id": "MT § 2.7",
+   "kind": "recall",
+   "prompt": "What should a bicyclist do if an emergency vehicle is approaching while they are in a roundabout?",
+   "options": [
+    "Signal the emergency vehicle to proceed by waving them through, assuming they will yield without following traffic rules.",
+    "Immediately pull over to the left to allow the emergency vehicle to pass, even if it is not safe or legal to do so.",
+    "Continue through the roundabout and pull over after exiting if there is not enough room for the emergency vehicle to pass.",
+    "Stop in the roundabout and wait for the emergency vehicle to pass, ignoring the normal flow of traffic."
+   ],
+   "correct_idx": 2,
+   "answer": "Continue through the roundabout and pull over after exiting if there is not enough room for the emergency vehicle to pass.",
+   "quote": "Emergency Vehicles\nDo not pull over or stop in the roundabout when approached by an emergency vehicle. Continue and exit as\nnormal, then pull to the right where there is room for the emergency vehicle to pass.",
+   "chip": "MT § 2.7 Bicyclists",
+   "section": "signs"
+  }
+ ]
+}

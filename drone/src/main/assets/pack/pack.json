@@ -1,0 +1,78 @@
+{
+ "id": "drone",
+ "name": "Drone Pilot Prep",
+ "evalSize": 15,
+ "passPct": 70,
+ "milesGoal": 100,
+ "mock": {
+  "size": 60,
+  "minutes": 120
+ },
+ "sections": [
+  {
+   "id": "pilot",
+   "label": "Pilot & certificate",
+   "core": true,
+   "exam": 5,
+   "color": "58A6FF"
+  },
+  {
+   "id": "flight",
+   "label": "Flight rules",
+   "core": true,
+   "exam": 2,
+   "color": "4ECDC4"
+  },
+  {
+   "id": "airspace",
+   "label": "Airspace & people",
+   "core": true,
+   "exam": 5,
+   "color": "FF8C5A"
+  },
+  {
+   "id": "admin",
+   "label": "Reports & waivers",
+   "core": true,
+   "exam": 3,
+   "color": "9B8AFB"
+  },
+  {
+   "id": "people",
+   "label": "Category ops & remote ID",
+   "core": false,
+   "exam": 2,
+   "color": "66D9A3"
+  }
+ ],
+ "books": [
+  {
+   "id": "text",
+   "label": "Source text",
+   "default": true,
+   "prefix": "FAA §"
+  }
+ ],
+ "strings": {
+  "exam_name": "the FAA Part 107 knowledge test",
+  "unit": "pts",
+  "unit_long": "points",
+  "mascot": "🛸",
+  "setup_title": "Aksel",
+  "setup_tagline": "Every answer shows the public source it comes from.",
+  "setup_sub": "Study offline for your remote pilot certificate. Right or wrong, every answer shows the exact 14 CFR Part 107 rule it comes from — and if the regulation doesn't say it, the app tells you straight.",
+  "setup_coverage": "14 CFR Part 107 — certification, flight rules, airspace authorization, operations over people, reporting, and waivers.",
+  "scope_prompt": "What are you testing for? — tap off what you don't need",
+  "scope_label": "Topics",
+  "doc_desc": "14 CFR Part 107",
+  "share_pitch": "Offline FAA Part 107 prep. Every answer shows the exact regulation quote it came from. No account, no ads, works fully offline.",
+  "terms": "This app is an independent study aid and does NOT represent a government entity. It is not affiliated with, endorsed by, or sponsored by the Federal Aviation Administration (FAA) or the U.S. Department of Transportation (DOT).\n\nOfficial Sources:\n14 CFR Part 107 Small Unmanned Aircraft Systems (eCFR): https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107\nFAA Certificated Remote Pilots: https://www.faa.gov/uas/commercial_operators",
+  "pass_sub": "that's the real bar — 70%. One step closer.",
+  "goal_line": "$goal cards today — cleared for takeoff",
+  "manual_prompt": "The regulation itself — the source behind every answer",
+  "manual_hint": "or search the regulation",
+  "disclaimer": "This app is an independent study aid and does NOT represent a government entity. It is not affiliated with, endorsed by, or sponsored by the Federal Aviation Administration (FAA) or the U.S. Department of Transportation (DOT).",
+  "sources": "14 CFR Part 107 Small Unmanned Aircraft Systems (eCFR): https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107\nFAA Certificated Remote Pilots: https://www.faa.gov/uas/commercial_operators",
+  "footer_disclaimer": "Independent Part 107 study aid · Does not represent the FAA or any government entity"
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "id": "act",
+ "name": "ACT Prep",
+ "evalSize": 20,
+ "passPct": 65,
+ "milesGoal": 400,
+ "ui": "tabs",
+ "mock": {
+  "size": 171,
+  "minutes": 165,
+  "weights": {
+   "eng": 50,
+   "math": 45,
+   "read": 36,
+   "sci": 40
+  }
+ },
+ "books": [
+  {
+   "id": "text",
+   "label": "Reference text",
+   "default": true,
+   "prefix": "ACT §"
+  }
+ ],
+ "strings": {
+  "exam_name": "the ACT",
+  "unit": "pts",
+  "unit_long": "points",
+  "mascot": "🎯",
+  "setup_title": "Aksel",
+  "setup_tagline": "A little practice, every day.",
+  "setup_sub": "Offline, private, and account-free — English, Math, Reading, and Science in the real enhanced-ACT format.",
+  "settings_sub": "ACT settings — goal, build info, reset",
+  "goal_unit": "questions",
+  "setup_coverage": "English conventions and rhetoric, Math from pre-algebra through trigonometry, Reading across four passage types, and Science data and model evaluation. Every answer carries a worked explanation.",
+  "scope_prompt": "What are you testing for? — tap off what you don't need",
+  "scope_label": "Sections",
+  "doc_desc": "Reference text",
+  "share_pitch": "Offline ACT prep. Every answer carries a worked explanation — the steps and why each wrong option fails. No account, no ads, no internet.",
+  "terms": "This app is an independent educational study aid and does NOT represent a government entity. ACT® is a registered trademark of ACT, Inc., which is not affiliated with, and does not endorse, this product. Practice questions are original works and score estimates are for study readiness only.",
+  "pass_sub": "that's real progress. Keep the streak alive.",
+  "goal_line": "$goal cards today — keep the streak alive",
+  "manual_prompt": "Reference reading — rules, formulas, and strategy",
+  "manual_hint": "or search the reference text",
+  "explain_title": "The reasoning:",
+  "wrong_says": "The answer:",
+  "flashcards": "Flashcards",
+  "ask": "Ask",
+  "disclaimer": "This app is an independent educational study aid and does NOT represent a government entity. ACT® is a registered trademark of ACT, Inc., which is not affiliated with, and does not endorse, this product. Practice questions are original works and score estimates are for study readiness only.",
+  "footer_disclaimer": "Independent study aid · Not affiliated with ACT, Inc."
+ },
+ "sections": [
+  {
+   "id": "eng",
+   "label": "English",
+   "core": true,
+   "exam": 50,
+   "color": "0E8A6D"
+  },
+  {
+   "id": "math",
+   "label": "Math",
+   "core": true,
+   "exam": 45,
+   "color": "58A6FF"
+  },
+  {
+   "id": "read",
+   "label": "Reading",
+   "core": true,
+   "exam": 36,
+   "color": "C77DFF"
+  },
+  {
+   "id": "sci",
+   "label": "Science",
+   "core": true,
+   "exam": 40,
+   "color": "F2C14E"
+  }
+ ],
+ "scaled": {
+  "mode": "avg",
+  "bands": [
+   [
+    0,
+    1
+   ],
+   [
+    25,
+    11
+   ],
+   [
+    40,
+    15
+   ],
+   [
+    55,
+    20
+   ],
+   [
+    70,
+    24
+   ],
+   [
+    80,
+    28
+   ],
+   [
+    90,
+    32
+   ],
+   [
+    96,
+    35
+   ],
+   [
+    100,
+    36
+   ]
+  ],
+  "note": "Practice estimate — not official ACT equating. Real scores come from official ACT tests."
+ }
+}

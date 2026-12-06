@@ -1,0 +1,1324 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "ky_driver_handbook",
+ "sections": {
+  "conditions": 15,
+  "driver": 3,
+  "laws": 14,
+  "license": 15,
+  "rules": 14,
+  "signs": 4,
+  "vehicle": 12
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "KY § 6.0",
+   "kind": "recall",
+   "prompt": "Under Kentucky's driver permit rules, which description correctly defines a Class A vehicle?",
+   "options": [
+    "A combination of vehicles with a gross combination weight rating of 26,001 pounds or more, where the towed vehicle has a gross vehicle weight rating exceeding 10,000 pounds.",
+    "A single vehicle with a gross combination weight rating of 26,001 pounds or more, towing a vehicle with a gross vehicle weight rating of 15,000 pounds.",
+    "A combination of vehicles with a gross combination weight rating of 25,000 pounds or more, where the towed vehicle has a gross vehicle weight rating exceeding 10,000 pounds.",
+    "A single vehicle with a gross combination weight rating of 26,001 pounds or more, towing a vehicle with a gross vehicle weight rating of 5,000 pounds."
+   ],
+   "correct_idx": 0,
+   "answer": "A combination of vehicles with a gross combination weight rating of 26,001 pounds or more, where the towed vehicle has a gross vehicle weight rating exceeding 10,000 pounds.",
+   "quote": "Class A - Any combination of vehicles with\na gross combination weight rating of 26,001\npounds or more provided that the gross\nvehicle weight rating of the towed vehicle is\nin excess of 10,000 pounds.",
+   "chip": "KY § 6.0 Phillip Burnett, Jr",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "KY § 4.0",
+   "kind": "recall",
+   "prompt": "What should a driver do before a long trip to help maintain alertness and avoid fatigue while driving?",
+   "options": [
+    "Get adequate sleep, as most people need 7 to 9 hours to maintain proper alertness during the day.",
+    "Avoid planning to stop during the trip, even after driving 150 miles, to minimize disruptions.",
+    "Ignore medication labels and assume they do not cause drowsiness, even if they list common side effects.",
+    "Drive continuously for more than 4 hours without stopping to rest, assuming it will not affect alertness."
+   ],
+   "correct_idx": 0,
+   "answer": "Get adequate sleep, as most people need 7 to 9 hours to maintain proper alertness during the day.",
+   "quote": "Get adequate sleep - most people need\n7 to 9 hours to maintain proper alertness\nduring the day.\nPlan to stop about every 100 miles or 2\nhours during long trips.",
+   "chip": "KY § 4.0 Vision",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "KY § 4.0",
+   "kind": "recall",
+   "prompt": "When driving at night, what should a driver avoid doing if they need corrective lenses?",
+   "options": [
+    "Use dark or tinted corrective lenses at night for better visibility.",
+    "Wear corrective lenses only during the day.",
+    "Remove corrective lenses when driving at night.",
+    "Avoid using dark or tinted corrective lenses at night."
+   ],
+   "correct_idx": 3,
+   "answer": "Avoid using dark or tinted corrective lenses at night.",
+   "quote": "Also, avoid using\ndark or tinted corrective lenses at night.\nYou need to see \"out of the corner\" of your\neyes.",
+   "chip": "KY § 4.0 Vision",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "KY § 5.0",
+   "kind": "recall",
+   "prompt": "Under Kentucky law, when may a permit holder drive between midnight and 6:00 a.m.?",
+   "options": [
+    "When driving to work and the vehicle has a valid inspection sticker.",
+    "At any time if accompanied by a licensed driver over 21.",
+    "If the permit holder is 18 or older and has no passengers.",
+    "Only if the person can demonstrate good cause for driving."
+   ],
+   "correct_idx": 3,
+   "answer": "Only if the person can demonstrate good cause for driving.",
+   "quote": "Permit holders under the age of 18 may\nnot drive between the hours of midnight\nand 6:00 a.m. unless the person can\ndemonstrate good cause for driving.",
+   "chip": "KY § 5.0 Manual excerpt 1",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "KY § 5.0",
+   "kind": "recall",
+   "prompt": "What must a driver under the age of 18 do if they accumulate more than six points on their permit?",
+   "options": [
+    "They must complete a driver education course.",
+    "They must wait 180 days before applying for an intermediate license.",
+    "They must retake the written permit test.",
+    "Their driving privilege may be suspended."
+   ],
+   "correct_idx": 3,
+   "answer": "Their driving privilege may be suspended.",
+   "quote": "A driver under the age of 18 who\naccumulates more than six points may\nhave their driving privilege suspended.\nSTEP 2: INTERMEDIATE LICENSE PHASE\nAfter holding the permit for 180 days, the\ndriver may schedule an appointment with the",
+   "chip": "KY § 5.0 Manual excerpt 1",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "KY § 1.5",
+   "kind": "recall",
+   "prompt": "Which of the following must a Kentucky permit holder have in their possession when driving a vehicle?",
+   "options": [
+    "A copy of the vehicle's registration from three years ago.",
+    "A valid driver's license from another state.",
+    "A signed agreement from the vehicle owner allowing use of the car.",
+    "A current insurance policy for that vehicle."
+   ],
+   "correct_idx": 3,
+   "answer": "A current insurance policy for that vehicle.",
+   "quote": "A current insurance policy for that\nvehicle.",
+   "chip": "KY § 1.5 REQUIRED DOCUMENTS TO BRING",
+   "section": "license"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "KY § 1.0",
+   "kind": "recall",
+   "prompt": "Under Kentucky law, who must sign an instruction permit application for a motorcycle if the applicant is under 18 years old?",
+   "options": [
+    "The applicant's local law enforcement officer",
+    "The applicant's school principal",
+    "The applicant's employer",
+    "The applicant's parent or legal guardian"
+   ],
+   "correct_idx": 3,
+   "answer": "The applicant's parent or legal guardian",
+   "quote": "If the person is under the age of\neighteen (18), the instruction permit\napplication shall be signed by the applicant's\nparent or legal guardian who is willing to\nassume responsibility. This is true even if the\nparent or legal guardian has already signed\nthe Driver License Application allowing the\nminor to drive a moped or motor vehicle.",
+   "chip": "KY § 1.0 Mopeds CANNOT be operated on limited-",
+   "section": "license"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "KY § 1.0",
+   "kind": "recall",
+   "prompt": "What must a person do after holding a motorcycle instruction permit for the required time in Kentucky?",
+   "options": [
+    "Pay the licensing fee to the Department of Motor Vehicles.",
+    "Take the road skills test administered by the Kentucky State Police.",
+    "Submit a new application for a full motorcycle license.",
+    "Pass a vision screening test at a local clinic."
+   ],
+   "correct_idx": 1,
+   "answer": "Take the road skills test administered by the Kentucky State Police.",
+   "quote": "Upon successful completion of\nthe road skills test and payment of the\napplicable licensing fee, the instruction\npermit can be upgraded to a full license.",
+   "chip": "KY § 1.0 Mopeds CANNOT be operated on limited-",
+   "section": "license"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "KY § 3.0",
+   "kind": "recall",
+   "prompt": "When backing up while turning, what should a driver do to maintain control of the vehicle?",
+   "options": [
+    "Look only at the rearview mirror until the turn is complete.",
+    "Make quick checks to the front and sides, then look only to the rear.",
+    "Keep both hands off the steering wheel to allow for natural movement.",
+    "Steer slightly in the direction the rear of the vehicle should move."
+   ],
+   "correct_idx": 3,
+   "answer": "Steer slightly in the direction the rear of the vehicle should move.",
+   "quote": "Steer slightly in the direction the rear of\nthe vehicle should move. If backing up\nwhile turning, make quick checks to the\nfront and sides. Continue looking to the\nrear until coming to a complete stop.",
+   "chip": "KY § 3.0 This Section Covers",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "KY § 3.0",
+   "kind": "recall",
+   "prompt": "You are approaching an intersection where a police officer is directing traffic. What should you do?",
+   "options": [
+    "Follow the instructions given by the police officer, even if they differ from traffic signals or signs.",
+    "Ignore the officer and follow the traffic signals instead, assuming they are more reliable in this situation.",
+    "Stop and wait for the officer to signal you forward, even if the traffic signal indicates it is safe to proceed.",
+    "Proceed only if the traffic signal shows a green light, disregarding any hand signals from the officer."
+   ],
+   "correct_idx": 0,
+   "answer": "Follow the instructions given by the police officer, even if they differ from traffic signals or signs.",
+   "quote": "Upon approaching an intersection where a\npolice officer is directing traffic, do what the\nofficer instructs you to do regardless of\ntraffic-control devices or signs. An\nintersection is any place where two roads\nmeet.",
+   "chip": "KY § 3.0 This Section Covers",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "KY § 2.0",
+   "kind": "recall",
+   "prompt": "If a driver is found to have a medical condition that affects their ability to drive safely, what is a required step they must take?",
+   "options": [
+    "Take a driving test at the Department of Licensing",
+    "Ignore the condition and continue driving",
+    "Attend a mandatory driving seminar",
+    "Contact the Medical Review Board for evaluation"
+   ],
+   "correct_idx": 3,
+   "answer": "Contact the Medical Review Board for evaluation",
+   "quote": "Driver Licensing, Medical Review Board at\n502-564-1257 or visit the Transportation\nCabinet website drive.ky.gov.",
+   "chip": "KY § 2.0 Manual excerpt 1",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "KY § 6.1",
+   "kind": "recall",
+   "prompt": "Under what condition is a Commercial Driver's License not required for operating a vehicle designed to transport more than sixteen people?",
+   "options": [
+    "When the vehicle is operated for commercial purposes with a gross weight over 26,001 pounds.",
+    "When the vehicle is used for transporting hazardous materials without proper placarding.",
+    "When the vehicle is used for emergency and related operations by firetrucks or rescue vehicles.",
+    "When the vehicle is used for regular passenger transportation on public roads."
+   ],
+   "correct_idx": 2,
+   "answer": "When the vehicle is used for emergency and related operations by firetrucks or rescue vehicles.",
+   "quote": "Operators of firetrucks and rescue\nvehicles while such vehicles are being\nused in emergency and related\noperations.\nThis Section Covers",
+   "chip": "KY § 6.1 Class C",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "KY § 6.1",
+   "kind": "recall",
+   "prompt": "Under Kentucky law, which of the following individuals is exempt from needing a Kentucky driver's permit if they are operating a vehicle in the state?",
+   "options": [
+    "A member of the U.S. Armed Forces who has a valid operator's license from the United States and is operating an official vehicle in the course of service.",
+    "A Kentucky resident who has never held a driver's license and is learning to drive with a licensed adult in the front seat, but is not yet eligible for a permit.",
+    "A nonresident who has lived in Kentucky for six months but still holds a valid license from their home state and is not exempt under Kentucky law.",
+    "A teenager who has passed the written exam but has not yet completed behind-the-wheel training and is not eligible for a permit."
+   ],
+   "correct_idx": 0,
+   "answer": "A member of the U.S. Armed Forces who has a valid operator's license from the United States and is operating an official vehicle in the course of service.",
+   "quote": "Any person in the Armed Forces of the\nUnited States who has an operator's\nlicense from the United States, and who\nis operating an official vehicle in the\ncourse of service to our country.",
+   "chip": "KY § 6.1 Class C",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "KY § 4.1",
+   "kind": "recall",
+   "prompt": "When feeling overly angry or worried before driving, what should a driver do to ensure safe operation of the vehicle?",
+   "options": [
+    "Increase the speed to release tension quickly.",
+    "Take a short walk or nap until the feelings have passed.",
+    "Drive immediately to relieve the stress.",
+    "Listen to loud music to distract from the emotions."
+   ],
+   "correct_idx": 1,
+   "answer": "Take a short walk or nap until the feelings have passed.",
+   "quote": "If you are angry or worried, give yourself\ntime to cool off. If necessary, take a short\nwalk or nap, but stay off the road until the\nsymptoms have passed.",
+   "chip": "KY § 4.1 Distracted Driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "KY § 5.1",
+   "kind": "recall",
+   "prompt": "What is the minimum liability coverage required for all motor vehicle owners in Kentucky?",
+   "options": [
+    "Liability coverage of $25,000 for one person and $25,000 for all persons, plus $25,000 for property damage.",
+    "Liability coverage of $25,000 for one person and $50,000 for all persons, plus $50,000 for property damage.",
+    "Liability coverage of $50,000 for one person and $50,000 for all persons, plus $25,000 for property damage.",
+    "Liability coverage of $25,000 for one person and $50,000 for all persons, plus $25,000 for property damage."
+   ],
+   "correct_idx": 3,
+   "answer": "Liability coverage of $25,000 for one person and $50,000 for all persons, plus $25,000 for property damage.",
+   "quote": "This\nmeans liability coverage of $25,000.00 for all\nclaims for bodily injury damages sustained\nby any one person and not less than\n$50,000.00 for all bodily injury damages\nsustained by all persons as a result of an\naccident, as well as $25,000.00 for all\nproperty damage as a result of any one\naccident.",
+   "chip": "KY § 5.1 Motorcycles",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "KY § 5.1",
+   "kind": "recall",
+   "prompt": "What must all motor vehicle owners and operators in Kentucky maintain in their vehicle at all times?",
+   "options": [
+    "A valid driver's license and registration documents stored in the glove compartment along with a signed rental agreement if the vehicle is leased.",
+    "A signed agreement from the insurance company confirming coverage and a notarized statement of vehicle usage for business purposes.",
+    "Written proof of minimum liability coverage in the form of an insurance card or a portable electronic device.",
+    "A copy of the vehicle's title and proof of ownership along with a completed application for temporary registration."
+   ],
+   "correct_idx": 2,
+   "answer": "Written proof of minimum liability coverage in the form of an insurance card or a portable electronic device.",
+   "quote": "All motor vehicle owners and operators must\nmaintain in the vehicle written proof of\nminimum liability coverage. Written proof, in\nthe form of an insurance card, can be a\npaper insurance card or a portable electronic\ndevice to download the insurance card.",
+   "chip": "KY § 5.1 Motorcycles",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "KY § 1.1",
+   "kind": "recall",
+   "prompt": "What must a parent or legal guardian do when helping a teen under 18 apply for a driver's permit in Kentucky?",
+   "options": [
+    "Provide a notarized statement confirming guardianship instead of completing the application form at the testing location.",
+    "Sign the application form remotely via email or fax without being witnessed by an official.",
+    "Complete the application form at the testing location in the presence of an official.",
+    "Submit a separate application form at a different location and complete it without any official present."
+   ],
+   "correct_idx": 2,
+   "answer": "Complete the application form at the testing location in the presence of an official.",
+   "quote": "The\nparent/legal guardian must complete the\nform at the testing location so that an\nofficial can witness the signature and\nverify guardianship. (A birth certificate or\nguardianship papers signed by a judge\nmust be provided.)",
+   "chip": "KY § 1.1 First, Kentucky State Police will administer a",
+   "section": "license"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "KY § 1.1",
+   "kind": "recall",
+   "prompt": "What must an applicant for a moped license, who has no other type of license, do before receiving a license?",
+   "options": [
+    "Take the vision-screening test, driver written test, and road test",
+    "Take the driver written test and road test only",
+    "Take only the vision-screening test and driver written test",
+    "Take the vision-screening test and instruction permit test"
+   ],
+   "correct_idx": 2,
+   "answer": "Take only the vision-screening test and driver written test",
+   "quote": "An applicant\nfor a moped license, who has no other type\nof license, must take only the vision-screening test and driver written test to\nsecure a license. For all other license\nclasses, the next step is to secure an\ninstruction permit.",
+   "chip": "KY § 1.1 First, Kentucky State Police will administer a",
+   "section": "license"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "KY § 3.1",
+   "kind": "recall",
+   "prompt": "When may a driver legally make a left turn on a red light in Kentucky?",
+   "options": [
+    "Only when turning from a one-way street onto a one-way street, after stopping and ensuring the roadway is clear.",
+    "When the traffic light is flashing yellow and there are no pedestrians nearby, even if the road is not completely clear.",
+    "After stopping for five seconds at the stop line, even if vehicles are still moving and the roadway is not clear.",
+    "At any intersection after stopping, regardless of street type or traffic conditions, as long as there are no oncoming vehicles."
+   ],
+   "correct_idx": 0,
+   "answer": "Only when turning from a one-way street onto a one-way street, after stopping and ensuring the roadway is clear.",
+   "quote": "Left turns on red - Left turns on red are\npermitted only when turning from a one-way street onto a one-way street. You\nmust first stop then turn left when the\nroadway is clear of vehicle or pedestrian\ntraffic.\nFlashing Lights",
+   "chip": "KY § 3.1 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "KY § 2.1",
+   "kind": "recall",
+   "prompt": "What should a driver do when approaching a highway-railroad grade crossing with a white, X-shaped sign that says 'Railroad Crossing' and a train is approaching?",
+   "options": [
+    "Speed up to cross before the train arrives, assuming it will stop in time.",
+    "Stop behind the stop line or before the intersection until the intersection is clear.",
+    "Look and listen, but do not stop unless the train is very close and appears to be slowing down.",
+    "Continue through the intersection slowly without stopping, even though a train is approaching."
+   ],
+   "correct_idx": 1,
+   "answer": "Stop behind the stop line or before the intersection until the intersection is clear.",
+   "quote": "When\na train or railroad vehicle is approaching\nthe intersection, you must stop behind\nthe stop line or before the intersection\nuntil the intersection is clear.",
+   "chip": "KY § 2.1 Lighted Arrows",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "KY § 2.1",
+   "kind": "recall",
+   "prompt": "You approach a railroad crossing with two flashing red lights. What should you do before proceeding?",
+   "options": [
+    "Slow down and look for a train, then proceed if none is seen.",
+    "Yield to any train that may be approaching, then continue through the crossing.",
+    "Proceed immediately since the lights are flashing.",
+    "Stop and wait until the red lights stop flashing and no train is approaching."
+   ],
+   "correct_idx": 3,
+   "answer": "Stop and wait until the red lights stop flashing and no train is approaching.",
+   "quote": "Two flashing red lights mark a railroad\ncrossing. Stop and proceed only after the\nred lights stop flashing and you determine no\ntrain is approaching. The familiar cross-buck\nsign near the tracts is a regulatory sign that\nmeans the same as a yield sign.",
+   "chip": "KY § 2.1 Lighted Arrows",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "KY § 8.1",
+   "kind": "recall",
+   "prompt": "When operating a motor vehicle manufactured after 1981 in Kentucky, what must the driver ensure about seat belts?",
+   "options": [
+    "The driver and all passengers must be wearing properly adjusted and fastened seat belts.",
+    "Seat belts are not required if the vehicle has air bags installed.",
+    "Only the driver is required to wear a seat belt, passengers may choose to wear theirs.",
+    "Seat belts must be worn only during nighttime driving."
+   ],
+   "correct_idx": 0,
+   "answer": "The driver and all passengers must be wearing properly adjusted and fastened seat belts.",
+   "quote": "A person\nshall not operate a motor vehicle\nmanufactured after 1981 on the public\nroadways unless the driver and all\npassengers are wearing a properly adjusted\nand fastened seat belt.",
+   "chip": "KY § 8.1 License Plate",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "KY § 8.1",
+   "kind": "recall",
+   "prompt": "According to Kentucky law, which of the following is a required feature on the driver's side of a motor vehicle's windshield?",
+   "options": [
+    "A windshield wiper is required only if the vehicle is driven in areas with frequent rain.",
+    "A windshield wiper is required on the driver's side of the windshield.",
+    "A windshield wiper is required on the passenger's side of the windshield.",
+    "A windshield wiper is required on both sides of the windshield, but only if the vehicle is newer than 2000."
+   ],
+   "correct_idx": 1,
+   "answer": "A windshield wiper is required on the driver's side of the windshield.",
+   "quote": "A windshield wiper is also required on the\ndriver's side of the windshield. The\nwindshield on every motor vehicle shall be\nequipped with a device for cleaning rain,\nsnow, or other moisture from the windshield.",
+   "chip": "KY § 8.1 License Plate",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "KY § 6.2",
+   "kind": "recall",
+   "prompt": "What is a requirement for legally operating a moped in Kentucky?",
+   "options": [
+    "You must have a valid bicycle license and be at least 14 years old, but no other license is required to operate a moped.",
+    "You must be at least 18 years old and have completed a driver's education course, but no license is required to operate a moped.",
+    "You must be at least 16 years old and already hold a learner's permit, driver's license, motorcycle permit, or motorcycle license.",
+    "You must pass a skills test and obtain a permit before operating a moped, even if you are under the age of 16."
+   ],
+   "correct_idx": 2,
+   "answer": "You must be at least 16 years old and already hold a learner's permit, driver's license, motorcycle permit, or motorcycle license.",
+   "quote": "To be able to legally operate a moped in\nKentucky, you must be at least 16 years old\nand already be holding a learner's permit,\ndriver's license, motorcycle permit, or\nmotorcycle license.",
+   "chip": "KY § 6.2 Motorized Bicycle Certificate",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "KY § 6.2",
+   "kind": "recall",
+   "prompt": "What is a defining characteristic of a moped according to Kentucky law?",
+   "options": [
+    "A moped must have a manual transmission requiring the operator to shift gears.",
+    "A moped must have a maximum speed of no more than thirty miles per hour.",
+    "A moped must have a cylinder capacity of at least fifty cubic centimeters.",
+    "A moped must be powered exclusively by an electric motor."
+   ],
+   "correct_idx": 1,
+   "answer": "A moped must have a maximum speed of no more than thirty miles per hour.",
+   "quote": "A moped is defined as either a motorized\nbicycle whose frame design may include one\nor more horizontal crossbars supporting a\nfuel tank so long as it also has pedals, or a\nmotorized bicycle with a step-through type\nframe which may or may not have pedals,\nrated no more than two (2) brake\nhorsepower, a cylinder capacity not\nexceeding fifty (50) cubic centimeters, an\nautomatic transmission not requiring\nclutching or shifting by the operator after the\ndrive system is engaged, and capable of a\nmaximum speed of not more than thirty (30)\nmiles per hour.",
+   "chip": "KY § 6.2 Motorized Bicycle Certificate",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "KY § 5.2",
+   "kind": "recall",
+   "prompt": "What is the legal consequence for a person under 21 in Kentucky if they have any alcohol in their system while driving?",
+   "options": [
+    "It is only illegal if they are driving with a blood alcohol level above 0.08.",
+    "It is only illegal if they are involved in a crash.",
+    "It is only illegal if they are caught drinking in a public place.",
+    "It is illegal and violates the zero tolerance law."
+   ],
+   "correct_idx": 3,
+   "answer": "It is illegal and violates the zero tolerance law.",
+   "quote": "All states have \"zero tolerance\"\nlaws (no alcohol in the circulatory system) or\nsimilar laws for drivers under the age of 21.",
+   "chip": "KY § 5.2 Manual excerpt 3",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "KY § 5.2",
+   "kind": "recall",
+   "prompt": "Which of the following is a direct effect of alcohol on a driver's ability to operate a vehicle safely?",
+   "options": [
+    "Improves the ability to judge distance and speed of other vehicles.",
+    "Slows the ability to process information and respond to the driving task.",
+    "Enhances the ability to focus and react quickly to changing conditions.",
+    "Increases the ability to distinguish colors more clearly."
+   ],
+   "correct_idx": 1,
+   "answer": "Slows the ability to process information and respond to the driving task.",
+   "quote": "Reaction time: Slows your ability to\nprocess information and respond to the\ndriving task.",
+   "chip": "KY § 5.2 Manual excerpt 3",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "KY § 1.2",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in Kentucky, which of the following is required for applicants under 18?",
+   "options": [
+    "A parent or legal guardian must submit a separate application for the permit and provide proof of income.",
+    "A parent or legal guardian must provide a notarized statement of approval and submit it with the application form.",
+    "A parent or legal guardian must sign the application and take financial responsibility for the applicant.",
+    "A parent or legal guardian must be present during the vision test and sign a separate consent form."
+   ],
+   "correct_idx": 2,
+   "answer": "A parent or legal guardian must sign the application and take financial responsibility for the applicant.",
+   "quote": "Applicants under 18, need a parent or\nlegal guardian* to sign the application,\ntaking financial responsibility for the\napplicant.\n*A legal guardian must have a certified copy\nof the Court Ordered Guardianship\ndocuments.",
+   "chip": "KY § 1.2 The ParentLegal Guardian Withdrawal of",
+   "section": "license"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "KY § 1.2",
+   "kind": "recall",
+   "prompt": "What is the minimum age required for a driver to take the vision and written knowledge tests and apply for a permit in Kentucky?",
+   "options": [
+    "17 years of age",
+    "16 years of age",
+    "18 years of age",
+    "15 years of age"
+   ],
+   "correct_idx": 1,
+   "answer": "16 years of age",
+   "quote": "STEP 1: PERMIT PHASE\nDrivers must be at least 16 years of age to\ntake the vision and written knowledge tests\nand apply for a permit.",
+   "chip": "KY § 1.2 The ParentLegal Guardian Withdrawal of",
+   "section": "license"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "KY § 1.2",
+   "kind": "recall",
+   "prompt": "What is a requirement for a driver to be eligible for an intermediate license in Kentucky?",
+   "options": [
+    "Completing a Practice Driving Log with at least 50 hours of practice driving, including 10 hours at night.",
+    "Completing a Practice Driving Log with at least 70 hours of practice driving, including 10 hours at night.",
+    "Completing a Practice Driving Log with at least 60 hours of practice driving, including 5 hours at night.",
+    "Completing a Practice Driving Log with at least 60 hours of practice driving, including 10 hours at night."
+   ],
+   "correct_idx": 3,
+   "answer": "Completing a Practice Driving Log with at least 60 hours of practice driving, including 10 hours at night.",
+   "quote": "To be eligible for an intermediate license,\na driver must complete a Practice Driving\nLog with a minimum of 60 hours of\npractice driving. 10 hours must be\ncompleted at night. For the Practice\nDriving Log, click here.",
+   "chip": "KY § 1.2 The ParentLegal Guardian Withdrawal of",
+   "section": "license"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "KY § 3.2",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Only - This sign tells you where a lane is reserved for the use of left turning vehicles from either direction and is not to be used for through traffic or passing other vehicles.' What should a driver do when approaching this sign?",
+   "options": [
+    "Turn right if there is no traffic in the lane.",
+    "Use the lane to pass other vehicles when it is safe to do so.",
+    "Use the lane only for making left turns from either direction.",
+    "Drive through the lane as if it were a regular travel lane."
+   ],
+   "correct_idx": 2,
+   "answer": "Use the lane only for making left turns from either direction.",
+   "quote": "Only - This sign tells you where a\nlane is reserved for the use of left\nturning vehicles from either\ndirection and is not to be used for\nthrough traffic or passing other\nvehicles.",
+   "chip": "KY § 3.2 Only",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "KY § 3.2",
+   "kind": "recall",
+   "prompt": "What should a driver do when using route number signs during a trip in an unfamiliar area?",
+   "options": [
+    "Change routes frequently to avoid following the signs.",
+    "Follow the route signs to avoid getting lost.",
+    "Use the signs only for major highways, not local roads.",
+    "Ignore the signs and rely only on a road map."
+   ],
+   "correct_idx": 1,
+   "answer": "Follow the route signs to avoid getting lost.",
+   "quote": "During the trip, follow the route signs to\nprevent you from getting lost in an unfamiliar\narea.\nPavement Markings",
+   "chip": "KY § 3.2 Only",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "KY § 2.2",
+   "kind": "recall",
+   "prompt": "When driving through a work zone in Kentucky, what should you do if you see a warning sign showing a symbol of a traffic signal?",
+   "options": [
+    "Stop at the white line, if present.",
+    "Ignore the sign and follow regular traffic rules.",
+    "Speed up to pass through quickly.",
+    "Continue driving without stopping."
+   ],
+   "correct_idx": 0,
+   "answer": "Stop at the white line, if present.",
+   "quote": "Stop at\nthe white line, if present.\nCone",
+   "chip": "KY § 2.2 Work Zone Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "KY § 8.2",
+   "kind": "recall",
+   "prompt": "When must a vehicle owner in Kentucky register a newly purchased vehicle?",
+   "options": [
+    "Within 45 days of purchasing or bringing the vehicle into Kentucky",
+    "Within 15 days of purchasing or bringing the vehicle into Kentucky",
+    "Within 30 days of purchasing or bringing the vehicle into Kentucky",
+    "Within 60 days of purchasing or bringing the vehicle into Kentucky"
+   ],
+   "correct_idx": 1,
+   "answer": "Within 15 days of purchasing or bringing the vehicle into Kentucky",
+   "quote": "Additionally, a person who purchases a\nmotor vehicle, or brings a motor vehicle into\n\nKentucky from another state must make\napplication for registration within fifteen (15)\ndays.",
+   "chip": "KY § 8.2 Driver Substance Abuse Education Program",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "KY § 8.2",
+   "kind": "recall",
+   "prompt": "What must a driver ensure before operating a vehicle on Kentucky highways or using it for a driver license road test?",
+   "options": [
+    "The vehicle must be driven by a person with a valid insurance card.",
+    "The vehicle must be inspected by a state official.",
+    "The vehicle must be owned by a licensed driver.",
+    "The vehicle must meet all registration requirements."
+   ],
+   "correct_idx": 3,
+   "answer": "The vehicle must meet all registration requirements.",
+   "quote": "All registration requirements must be met for\nany vehicle to be operated upon Kentucky\nhighways, and to be used for the driver\nlicense road test. For additional information\nregarding the registration process and\nrelated fees, please visit drive.ky.gov.",
+   "chip": "KY § 8.2 Driver Substance Abuse Education Program",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "KY § 6.3",
+   "kind": "recall",
+   "prompt": "Under what condition can someone who has completed an approved rider training course be exempt from the written and skills tests for a motorcycle license in Kentucky?",
+   "options": [
+    "If they have passed the written test in a previous licensing attempt.",
+    "If they provide proof of completing an approved rider training course.",
+    "If they have completed a motorcycle safety course from another state.",
+    "If they have held a motorcycle instruction permit for at least one year."
+   ],
+   "correct_idx": 1,
+   "answer": "If they provide proof of completing an approved rider training course.",
+   "quote": "Applicants for a motorcycle license will be\nexempted from the licensing written and\nskills tests if they present satisfactory\nevidence of successful completion of an\napproved rider training course. Completion\nof a Kentucky Office of Highway Safety\napproved rider training course will also allow\na person whose motorcycle instruction\npermit has expired to apply for a motorcycle\noperator's license or endorsement by\npresenting proof of successful completion.",
+   "chip": "KY § 6.3 RideSmartKY",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "KY § 6.3",
+   "kind": "recall",
+   "prompt": "Where must an applicant begin the process of obtaining a motorcycle license in Kentucky?",
+   "options": [
+    "At a Kentucky State Police station that handles driver licensing",
+    "At a state university campus that offers driver education courses",
+    "At a local county courthouse where motorcycle permits are issued",
+    "At a Kentucky Transportation Cabinet Regional Driver Licensing Office"
+   ],
+   "correct_idx": 3,
+   "answer": "At a Kentucky Transportation Cabinet Regional Driver Licensing Office",
+   "quote": "However, all applicants will\nbegin the process by completing an\napplication at a Kentucky Transportation\nCabinet Regional Driver Licensing Office.",
+   "chip": "KY § 6.3 RideSmartKY",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "KY § 5.3",
+   "kind": "recall",
+   "prompt": "What should a driver do before taking an over-the-counter drug if they are unsure whether it is safe to drive after taking it?",
+   "options": [
+    "Check the label for warnings about its effect on driving.",
+    "Ask a doctor or pharmacist about any side effects.",
+    "Take the drug and drive carefully if no drowsiness occurs.",
+    "Assume it is safe if it is an over-the-counter medication."
+   ],
+   "correct_idx": 1,
+   "answer": "Ask a doctor or pharmacist about any side effects.",
+   "quote": "If you are not sure if it is safe to take\nthe drug and drive, ask your doctor or\npharmacist about any side effects.\nPrescription Drugs",
+   "chip": "KY § 5.3 Over-the-Counter Drugs",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "KY § 1.3",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in Kentucky, which of the following is required as proof of identity?",
+   "options": [
+    "A utility bill showing your Kentucky address.",
+    "A photocopy of a birth certificate.",
+    "A notarized statement confirming your identity.",
+    "An original birth certificate or certified copy."
+   ],
+   "correct_idx": 3,
+   "answer": "An original birth certificate or certified copy.",
+   "quote": "One (1) proof of identity document -\noriginal Birth Certificate or certified copy.",
+   "chip": "KY § 1.3 Kentucky Transportation Cabinet",
+   "section": "license"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "KY § 1.3",
+   "kind": "recall",
+   "prompt": "How long must a driver hold their permit before being eligible to take the road test?",
+   "options": [
+    "60 days",
+    "90 days",
+    "180 days",
+    "360 days"
+   ],
+   "correct_idx": 2,
+   "answer": "180 days",
+   "quote": "You must hold the permit for 180 days\nbefore you are eligible to take the road test.",
+   "chip": "KY § 1.3 Kentucky Transportation Cabinet",
+   "section": "license"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "KY § 3.3",
+   "kind": "recall",
+   "prompt": "When making a turn, which action should a driver take to ensure proper positioning and safety?",
+   "options": [
+    "Look through the turn to the nearest point along the intended path, which limits awareness of potential hazards.",
+    "Search for traffic controls only after entering the turn, which can delay reaction time and increase risk.",
+    "Enter and maintain proper position in the lane that is closest to the direction you want to go.",
+    "Signal your intentions after completing the turn, which may confuse other drivers and reduce safety."
+   ],
+   "correct_idx": 2,
+   "answer": "Enter and maintain proper position in the lane that is closest to the direction you want to go.",
+   "quote": "Enter and maintain proper position in the\nlane that is closest to the direction you\nwant to go.",
+   "chip": "KY § 3.3 Two-direction",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "KY § 3.3",
+   "kind": "recall",
+   "prompt": "When preparing to make a right turn at an intersection, which action should a driver take to ensure proper and safe turning?",
+   "options": [
+    "Swing wide to the left before beginning the turn.",
+    "Signal 100 feet before the turn if you are not turning.",
+    "Make sure your turn signal is cancelled after accelerating to an appropriate speed.",
+    "Always turn right from the right-most portion of your lane."
+   ],
+   "correct_idx": 3,
+   "answer": "Always turn right from the right-most portion of your lane.",
+   "quote": "Always turn right from the right-most\nportion of your lane.\nLeft Turns",
+   "chip": "KY § 3.3 Two-direction",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "KY § 8.3",
+   "kind": "recall",
+   "prompt": "Under Kentucky law, which of the following actions would result in a driver being charged with operating a motor vehicle in the wrong direction on a limited access highway?",
+   "options": [
+    "Driving with a blood alcohol concentration of .08 BAC or higher while operating a motor vehicle on a public road",
+    "Operating a motor vehicle that causes a collision resulting in death or serious physical injury",
+    "Driving without a valid driver's license and operating a motor vehicle on a public road",
+    "Failing to yield to a school bus that is loading or unloading children on a public street or highway"
+   ],
+   "correct_idx": 1,
+   "answer": "Operating a motor vehicle that causes a collision resulting in death or serious physical injury",
+   "quote": "Operating a motor vehicle that causes a\ncollision resulting in death or serious\nphysical injury;",
+   "chip": "KY § 8.3 Tires",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "KY § 8.3",
+   "kind": "recall",
+   "prompt": "Under Kentucky law, what must happen to a driver's license plates if the driver's license is suspended due to alcohol influence?",
+   "options": [
+    "The license plates are forfeited to the Courts during the suspension period.",
+    "The license plates are transferred to a family member for use.",
+    "The license plates are sold to the highest bidder at a public auction.",
+    "The license plates are kept by the driver until the suspension ends."
+   ],
+   "correct_idx": 0,
+   "answer": "The license plates are forfeited to the Courts during the suspension period.",
+   "quote": "Influence will forfeit their license plates to the\nCourts during the period in which the driver's\nlicense is suspended, unless the person has\nbeen issued an ignition interlock license or a\nhardship license.",
+   "chip": "KY § 8.3 Tires",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "KY § 6.4",
+   "kind": "recall",
+   "prompt": "What must a permit holder do when operating a motor vehicle during the road test appointment?",
+   "options": [
+    "Drive alone to the test site as long as they arrive on time and follow all traffic laws without any issues.",
+    "Be accompanied by a person with a valid operator's license who is at least 21 years of age in the front passenger seat.",
+    "Have a parent or guardian in the back seat during the test, as long as they are not required to assist with driving.",
+    "Only be accompanied by someone who is 18 years of age or older, even if they do not have a valid operator's license."
+   ],
+   "correct_idx": 1,
+   "answer": "Be accompanied by a person with a valid operator's license who is at least 21 years of age in the front passenger seat.",
+   "quote": "When a permit holder is operating a\nmotor vehicle, they are required to be\naccompanied by a person with a valid\noperator's license who is at least 21\nyears of age occupying the front\npassenger seat beside the operator at all\ntimes.",
+   "chip": "KY § 6.4 Eligibility Letter",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "KY § 5.4",
+   "kind": "recall",
+   "prompt": "Under Kentucky law, what is the minimum blood alcohol concentration (BAC) that could result in a DUI charge for a driver under the age of 21?",
+   "options": [
+    "0.08 or more",
+    "0.02 or more",
+    "0.10 or more",
+    "0.05 or more"
+   ],
+   "correct_idx": 1,
+   "answer": "0.02 or more",
+   "quote": "If you are\nunder the age of twenty-one (21), you are in\nviolation of the law with an alcohol\nconcentration of 0.02 or more.",
+   "chip": "KY § 5.4 In Kentucky, a person shall not",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "KY § 5.4",
+   "kind": "recall",
+   "prompt": "What may happen if a driver in Kentucky refuses to submit to a breath, blood, or urine test when requested by a police officer?",
+   "options": [
+    "Your driver's license may be suspended by the court, and if convicted of DUI, your license will be suspended by the Transportation Cabinet.",
+    "You will receive a warning and no legal consequences will follow, and the police officer will not take any further action.",
+    "You will be fined but your license will remain valid, and no further legal action will be taken against you.",
+    "Your driver's license will be immediately revoked without any court involvement, and you will not have the opportunity to challenge the decision in court."
+   ],
+   "correct_idx": 0,
+   "answer": "Your driver's license may be suspended by the court, and if convicted of DUI, your license will be suspended by the Transportation Cabinet.",
+   "quote": "If a police officer requests that you submit to\na test of your breath, blood, or urine, or any\ncombination of these tests and you refuse to\nsubmit to any requested test, your refusal\nmay result in the suspension of your driver's\nlicense by the court and if you are convicted\nof violating KRS 189A.010 (DUI), will result\nin your license being suspended by the\nTransportation Cabinet.",
+   "chip": "KY § 5.4 In Kentucky, a person shall not",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "KY § 5.4",
+   "kind": "recall",
+   "prompt": "If a law enforcement officer requests a test to determine if you are under the influence, what is required by Kentucky law?",
+   "options": [
+    "You are only required to take a breath test if the officer asks for it.",
+    "You can choose which type of test to take, such as blood or breath only.",
+    "You may refuse the test if you believe it is not necessary.",
+    "You must take any test lawfully requested by the officer."
+   ],
+   "correct_idx": 3,
+   "answer": "You must take any test lawfully requested by the officer.",
+   "quote": "These tests are used for the purpose\nof determining alcohol concentration or the\npresence of a substance which may impair\na person's driving ability, and based on\nKentucky's implied consent law, a driver is\nrequired to take any test lawfully requested\nby a law enforcement officer. Kentucky\nimplied consent law is based on the\nprinciple that when you operate a vehicle,\nyou have implicitly consented to a lawfully\nrequested test of your blood, breath, urine,\nor any combination of these tests.",
+   "chip": "KY § 5.4 In Kentucky, a person shall not",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "KY § 1.4",
+   "kind": "recall",
+   "prompt": "When taking the road skills test in Kentucky, which of the following must be provided as proof of liability insurance for the vehicle used?",
+   "options": [
+    "A completed application for a full-unrestricted license",
+    "A valid driver's permit issued by the Kentucky Transportation Cabinet",
+    "A proof-of-insurance card from the insurance company",
+    "A certificate of vehicle registration from the county clerk"
+   ],
+   "correct_idx": 2,
+   "answer": "A proof-of-insurance card from the insurance company",
+   "quote": "One of the following is\nrequired as proof of liability insurance:\n\nA proof-of-insurance card from the\ninsurance company",
+   "chip": "KY § 1.4 Manual excerpt 5",
+   "section": "license"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "KY § 1.4",
+   "kind": "recall",
+   "prompt": "What must a driver do if their current address is different from the one listed on their permit when applying for a license credential in Kentucky?",
+   "options": [
+    "Provide a copy of their current driver's license.",
+    "Submit a change of address form at the regional office.",
+    "Bring a valid proof of residency with them.",
+    "Wait until the permit is replaced before applying for the license."
+   ],
+   "correct_idx": 2,
+   "answer": "Bring a valid proof of residency with them.",
+   "quote": "*If your current\naddress differs from what is listed on your\npermit, make sure to bring a valid proof of\nresidency with you (Two (2) forms of proof\nwill be required if applying for a REAL ID).",
+   "chip": "KY § 1.4 Manual excerpt 5",
+   "section": "license"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "KY § 3.4",
+   "kind": "recall",
+   "prompt": "When performing a turnabout into a two-lane road, where should the vehicle be positioned?",
+   "options": [
+    "On the opposite side of the road",
+    "Centered in the roadway",
+    "To the right of the center line",
+    "To the left of the center line"
+   ],
+   "correct_idx": 2,
+   "answer": "To the right of the center line",
+   "quote": "If backing\nonto a two-lane road, do not center the\nvehicle in the roadway. Instead, position the\nvehicle to the right of the center line (Figure\n2), or stay on your side of the roadway if\nthere is no center line.",
+   "chip": "KY § 3.4 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "KY § 3.4",
+   "kind": "recall",
+   "prompt": "When making a turnabout at an intersection, what should a driver do before proceeding?",
+   "options": [
+    "Assume other drivers will yield to you since you are turning.",
+    "Wait for a traffic signal to change before looking around.",
+    "Look both ways, even if other traffic has a red light or a stop sign.",
+    "Check only the direction with the green light before turning."
+   ],
+   "correct_idx": 2,
+   "answer": "Look both ways, even if other traffic has a red light or a stop sign.",
+   "quote": "At an intersection, look both ways, even if\nother traffic has a red light or a stop sign.",
+   "chip": "KY § 3.4 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "KY § 8.4",
+   "kind": "recall",
+   "prompt": "When backing up your vehicle, what should you do first to ensure safety?",
+   "options": [
+    "Place both hands on the inside of the steering wheel for better control.",
+    "Turn the steering wheel sharply to the left as you begin backing up.",
+    "Keep your hands at the 2 and 10 o'clock positions while backing up.",
+    "Check behind your vehicle before you get in to look for children or small objects."
+   ],
+   "correct_idx": 3,
+   "answer": "Check behind your vehicle before you get in to look for children or small objects.",
+   "quote": "Check behind\nyour vehicle\nbefore you get\nin. Children and\nsmall objects\ncannot be seen\nfrom the driver's\nseat.",
+   "chip": "KY § 8.4 Check the vehicle",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "KY § 8.4",
+   "kind": "recall",
+   "prompt": "When backing up a vehicle, what should a driver do to ensure proper control and visibility?",
+   "options": [
+    "Place your foot on the brake and shift to reverse, then look directly through the side window while using your mirrors.",
+    "Place your foot on the accelerator and shift to reverse, then look directly through the rear window while using your mirrors.",
+    "Place your foot on the brake and shift to drive, then look directly through the rear window while using your mirrors.",
+    "Place your foot on the brake and shift to reverse, then look directly through the rear window while using your mirrors."
+   ],
+   "correct_idx": 3,
+   "answer": "Place your foot on the brake and shift to reverse, then look directly through the rear window while using your mirrors.",
+   "quote": "Place your foot\non the brake and shift to reverse. Grasp\nthe steering wheel at the 12 o'clock\nposition with your left hand. Place your\nright arm on the back of the seat and look\ndirectly through the rear window.",
+   "chip": "KY § 8.4 Check the vehicle",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "KY § 8.4",
+   "kind": "recall",
+   "prompt": "When starting a vehicle, what should a driver do before turning the ignition switch to the on position?",
+   "options": [
+    "Place the key in the ignition and immediately press the accelerator.",
+    "Check the fuel level gauge and then turn the ignition switch.",
+    "Move the gear selector lever to 'D' (drive) and check for traffic.",
+    "Check the gear selector lever to ensure it is in park."
+   ],
+   "correct_idx": 3,
+   "answer": "Check the gear selector lever to ensure it is in park.",
+   "quote": "To start\nthe engine, place\nyour right foot on\nthe brake pedal\nand check the gear\nselector lever for park. Place the key in the\nignition and turn the ignition switch to the on\nposition. Check indicator lights and gauges\n(fuel level, ABS, air bags, and so on).",
+   "chip": "KY § 8.4 Check the vehicle",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "KY § 6.5",
+   "kind": "recall",
+   "prompt": "What must a young driver do to meet the requirements for obtaining a full unrestricted license in Kentucky after completing the graduated licensing program?",
+   "options": [
+    "Contact the Division of Driver Licensing directly to request a license.",
+    "Enroll in and complete a driver education program listed in the official manual.",
+    "Wait three full business days after completing a program before applying for a license.",
+    "Submit a completion certificate to the school that issued the certificate."
+   ],
+   "correct_idx": 1,
+   "answer": "Enroll in and complete a driver education program listed in the official manual.",
+   "quote": "It is the responsibility of the young driver and\nthe parents/legal guardians to ensure that\nthe driver enrolls in and completes one of\nthe programs listed above.",
+   "chip": "KY § 6.5 Traffic Signals",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "KY § 6.5",
+   "kind": "recall",
+   "prompt": "What must a Kentucky driver do to obtain a full unrestricted license after completing the intermediate licensing period?",
+   "options": [
+    "Provide two valid proofs of residency regardless of the address listed on the intermediate license.",
+    "Submit a new driver education course completion certificate to the Department of Transportation.",
+    "Wait for the temporary license to be mailed by U.S. mail before applying for the full license.",
+    "Schedule an appointment at any Driver Licensing Regional Office to have the full unrestricted license issued."
+   ],
+   "correct_idx": 3,
+   "answer": "Schedule an appointment at any Driver Licensing Regional Office to have the full unrestricted license issued.",
+   "quote": "After completing the graduated licensing\neducation course and holding the\nintermediate license for the full 180-day\nperiod, you may schedule an appointment at\nany Driver Licensing Regional Office to have\nyour full unrestricted license issued. The\noffice will issue a temporary license printed\non paper to use until the license card is\ndelivered by U.S.",
+   "chip": "KY § 6.5 Traffic Signals",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "KY § 5.3",
+   "kind": "recall",
+   "prompt": "Under Kentucky law, what is the minimum jail time required for a first-time alcohol violation conviction if certain aggravating circumstances are present?",
+   "options": [
+    "Ninety (90) days in the county jail.",
+    "Thirty (30) days in the county jail.",
+    "Forty-eight (48) hours in the county jail.",
+    "Sixty (60) days in the county jail."
+   ],
+   "correct_idx": 2,
+   "answer": "Forty-eight (48) hours in the county jail.",
+   "quote": "If you are\nfound guilty of a drug violation while driving\nand it is your first conviction within a ten (10)\nyear period, you will be fined not less than\n$200 nor more than $500 plus court costs,\nimprisoned in the county jail for not less than\nforty-eight (48) hours nor more than thirty\n(30) days, and your license suspended for\n30 to 120 days.",
+   "chip": "KY § 5.3 Over-the-Counter Drugs",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "KY § 5.5",
+   "kind": "recall",
+   "prompt": "What happens if a driver in Kentucky refuses to submit to a breath, blood, or urine test after a DUI stop?",
+   "options": [
+    "The refusal may be used against them in court as evidence of violating KRS 189A.010 (DUI).",
+    "The refusal will only be considered if the driver is arrested for a third DUI offense.",
+    "The refusal will not affect the legal proceedings if the driver later submits to a blood test.",
+    "The refusal will automatically result in a jail sentence of at least one year."
+   ],
+   "correct_idx": 0,
+   "answer": "The refusal may be used against them in court as evidence of violating KRS 189A.010 (DUI).",
+   "quote": "If you refuse to submit to the breath, blood,\nor urine tests, this refusal may be used\nagainst you in court as evidence of your\nviolation of KRS 189A.010 (DUI). In addition,\nif you are subsequently convicted of KRS\n189A.010, for a second or greater offense\nwithin a ten (10) year period, your refusal of\na breath or urine test will be considered an\naggravating circumstance and you will be\nsubject to a mandatory minimum jail\nsentence which is twice as long as the\nmandatory minimum jail sentence imposed if\nyou submit to the tests.",
+   "chip": "KY § 5.5 Manual excerpt 6",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "KY § 1.5",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in Kentucky, which of the following is a required document to bring to your vision and written test appointment?",
+   "options": [
+    "A certified copy of your birth certificate",
+    "A utility bill showing your Kentucky address from two years ago",
+    "A photocopy of your Social Security card",
+    "A letter from a friend confirming your Kentucky residency"
+   ],
+   "correct_idx": 0,
+   "answer": "A certified copy of your birth certificate",
+   "quote": "Bring the following documents with you to\nyour vision and written test appointment:\n\nREQUIRED DOCUMENTS TO BRING\n\nWHEN APPLYING FOR A PERMIT\n1. One (1) proof of identity document -\noriginal Birth Certificate or certified copy",
+   "chip": "KY § 1.5 REQUIRED DOCUMENTS TO BRING",
+   "section": "license"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "KY § 1.5",
+   "kind": "recall",
+   "prompt": "When taking a road test in Kentucky, which of the following is an acceptable form of proof of liability insurance for the vehicle being used?",
+   "options": [
+    "A notarized statement from the test examiner confirming insurance coverage.",
+    "A certificate of vehicle registration issued by the Department of Transportation.",
+    "A proof-of-insurance card furnished by the insurance company.",
+    "A copy of the driver's license of the person taking the test."
+   ],
+   "correct_idx": 2,
+   "answer": "A proof-of-insurance card furnished by the insurance company.",
+   "quote": "A proof-of-insurance card furnished by\nthe insurance company.",
+   "chip": "KY § 1.5 REQUIRED DOCUMENTS TO BRING",
+   "section": "license"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "KY § 3.5",
+   "kind": "recall",
+   "prompt": "You are waiting to turn left at an intersection, but your view of the cross street is blocked by parked cars. What should you do?",
+   "options": [
+    "Turn into the cross street immediately if no vehicles are visible.",
+    "Assume the oncoming traffic will stop to let you turn safely.",
+    "Edge forward slowly until you can clearly see the cross street.",
+    "Place the front of your vehicle into the cross street to check for traffic."
+   ],
+   "correct_idx": 2,
+   "answer": "Edge forward slowly until you can clearly see the cross street.",
+   "quote": "If\nyour view of a cross street is blocked by a\nbuilding or a row of parked vehicles, edge\nforward slowly until you can clearly see. If\ntraffic in one lane is blocking your view of\nanother lane, wait until it clears.",
+   "chip": "KY § 3.5 Traffic Circles & Roundabouts",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "KY § 3.5",
+   "kind": "recall",
+   "prompt": "When entering a roundabout or traffic circle, what must a driver do first?",
+   "options": [
+    "Make a U-turn before entering the circle.",
+    "Honk the horn to signal other drivers.",
+    "Slow down to enter the roundabout or traffic circle.",
+    "Speed up to merge with the traffic already in the circle."
+   ],
+   "correct_idx": 2,
+   "answer": "Slow down to enter the roundabout or traffic circle.",
+   "quote": "Slow down to enter the\nroundabout or traffic circle. A\nsign, like the one shown,\nwarns of a roundabout or\ntraffic circle.",
+   "chip": "KY § 3.5 Traffic Circles & Roundabouts",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "KY § 3.5",
+   "kind": "recall",
+   "prompt": "Under what condition must a driver come to a complete stop when encountering a bus that is stopped on a two-lane road?",
+   "options": [
+    "When the driver is parked behind the bus on a four-lane highway.",
+    "When the driver is waiting for a green light at a traffic signal near the bus.",
+    "When the driver is traveling in the same direction on a divided highway with five lanes.",
+    "When the driver is following the bus on a two-lane road."
+   ],
+   "correct_idx": 3,
+   "answer": "When the driver is following the bus on a two-lane road.",
+   "quote": "However, a stop is required when following a\nbus that is stopped on a two lane road or\nyou are going in the opposite direction of the\nbus on a highway that has less than four\nlanes, as they are generally not divided.",
+   "chip": "KY § 3.5 Traffic Circles & Roundabouts",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "KY § 8.5",
+   "kind": "recall",
+   "prompt": "You see a roadway that is completely flooded with standing water. What should you do?",
+   "options": [
+    "Stop and wait for the water to recede.",
+    "Drive through the water slowly and carefully.",
+    "Turn on your hazard lights and continue driving.",
+    "Find another route to get to your destination."
+   ],
+   "correct_idx": 3,
+   "answer": "Find another route to get to your destination.",
+   "quote": "Flooded roadways - Do not\ndrive through large bodies of\nstanding water on a road. If\nyou see a flooded roadway,\nfind another route to get to\nyour destination.\nStopping Distance",
+   "chip": "KY § 8.5 Following Distance",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "KY § 8.5",
+   "kind": "recall",
+   "prompt": "What is the primary reason for maintaining a safe space cushion while driving?",
+   "options": [
+    "To reduce the amount of fuel your vehicle uses during normal driving",
+    "To make your vehicle more visible to other drivers in low-light conditions",
+    "To allow other drivers to pass your vehicle more easily",
+    "To give yourself more time to react to changes in traffic or road conditions"
+   ],
+   "correct_idx": 3,
+   "answer": "To give yourself more time to react to changes in traffic or road conditions",
+   "quote": "You will need time and\nspace to adjust and react to these other road\nusers. The more space you allow between\nyour vehicle and other roadway users, the\nmore time you have to react. This space is\nusually referred to as a space cushion.",
+   "chip": "KY § 8.5 Following Distance",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "KY § 8.5",
+   "kind": "recall",
+   "prompt": "You are driving on a wet road and notice your vehicle beginning to hydroplane. What should you do first?",
+   "options": [
+    "Increase speed to push the vehicle out of the water puddle.",
+    "Apply the brakes firmly to regain control immediately.",
+    "Slow down gradually and avoid making sudden movements.",
+    "Steer sharply to the side to break the hydroplane effect."
+   ],
+   "correct_idx": 2,
+   "answer": "Slow down gradually and avoid making sudden movements.",
+   "quote": "The best way to avoid\ntraction loss from hydroplaning is to slow\ndown in the rain or\nwhen the road is wet\nwith pooled water or\nwater puddles. It is\nalso helpful to drive\nwith properly-inflated\ntires with good tire\ntread.",
+   "chip": "KY § 8.5 Following Distance",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "KY § 6.6",
+   "kind": "recall",
+   "prompt": "What must a first-time applicant do if they need corrective lenses to meet the vision screening requirement?",
+   "options": [
+    "They must return for a retest without lenses.",
+    "They must pass a driving test before receiving lenses.",
+    "They must agree to use corrective lenses while driving.",
+    "They must pay an additional fee for lens use."
+   ],
+   "correct_idx": 2,
+   "answer": "They must agree to use corrective lenses while driving.",
+   "quote": "If corrective lenses are\nneeded to achieve this standard, the\napplicant's driving privileges will be restricted\nto mandate the use of corrective lenses.",
+   "chip": "KY § 6.6 Knowledge Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "KY § 6.6",
+   "kind": "recall",
+   "prompt": "What must a permit holder do if their vision specialist prescribes corrective lenses for driving?",
+   "options": [
+    "They must use the corrective lenses while driving.",
+    "They are only required to use corrective lenses during daylight hours.",
+    "They are allowed to drive without corrective lenses if they feel comfortable.",
+    "They can choose whether to use the corrective lenses."
+   ],
+   "correct_idx": 0,
+   "answer": "They must use the corrective lenses while driving.",
+   "quote": "If corrective lenses were prescribed by the\nvision specialist, the person's driving\nprivileges shall be restricted to mandate the\nuse of the corrective lenses.",
+   "chip": "KY § 6.6 Knowledge Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "KY § 5.6",
+   "kind": "recall",
+   "prompt": "Under Kentucky law, when must all passengers in a motor vehicle manufactured after 1981 wear a properly adjusted and fastened seat belt?",
+   "options": [
+    "When the driver is under the age of 21 and has a valid learner's permit, but only if the vehicle is not equipped with airbags.",
+    "Unless the passenger is a child secured in a child restraint system meeting federal safety standards.",
+    "If the vehicle is equipped with airbags and the passenger is over 12 years old, but only if the passenger is not wearing a helmet.",
+    "Only if the vehicle is traveling on highways with speed limits above 55 mph and the driver has a valid license."
+   ],
+   "correct_idx": 1,
+   "answer": "Unless the passenger is a child secured in a child restraint system meeting federal safety standards.",
+   "quote": "Kentucky law states a\nperson shall not operate a\nmotor vehicle manufactured\nafter 1981 on the public\nroadways of this state\nunless the driver and all\npassengers are wearing a properly adjusted\nand fastened seat belt, unless the passenger\nis a child who is secured in a child restraint\nsystem of type meeting federal motor vehicle\nsafety standards.",
+   "chip": "KY § 5.6 Windshield & Visibility",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "KY § 5.6",
+   "kind": "recall",
+   "prompt": "What should a driver do to ensure clear visibility through the windshield while driving in Kentucky?",
+   "options": [
+    "Hang items from the rearview mirror to personalize the vehicle.",
+    "Use excessive window tinting to reduce glare from the sun.",
+    "Allow smoking inside the vehicle to build up a film on the windows.",
+    "Keep the windshield clean and free of dirt, snow, or ice before driving."
+   ],
+   "correct_idx": 3,
+   "answer": "Keep the windshield clean and free of dirt, snow, or ice before driving.",
+   "quote": "Remove snow, ice, and frost from all\nwindows before you start to drive.",
+   "chip": "KY § 5.6 Windshield & Visibility",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "KY § 1.6",
+   "kind": "recall",
+   "prompt": "What must a non-U.S. citizen do if they establish residency in Kentucky within one year of arriving in the U.S.?",
+   "options": [
+    "Apply for a Kentucky driver's permit or license within 30 days of establishing residency.",
+    "Apply for a REAL ID within 30 days of establishing residency.",
+    "Schedule a test with the Kentucky State Police within 30 days of establishing residency.",
+    "Renew their foreign driver's license within 30 days of establishing residency."
+   ],
+   "correct_idx": 0,
+   "answer": "Apply for a Kentucky driver's permit or license within 30 days of establishing residency.",
+   "quote": "Drivers must obtain a Kentucky license\nwithin 30 days of establishing residency in\nKentucky.",
+   "chip": "KY § 1.6 Manual excerpt 7",
+   "section": "license"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "KY § 3.6",
+   "kind": "recall",
+   "prompt": "When entering a perpendicular or angle parking space, what should a driver do first after identifying the space?",
+   "options": [
+    "Shift to drive and accelerate smoothly.",
+    "Center the vehicle in the space and stop.",
+    "Check traffic and signal your intentions.",
+    "Move forward slowly and turn the steering wheel left or right."
+   ],
+   "correct_idx": 2,
+   "answer": "Check traffic and signal your intentions.",
+   "quote": "Identify the space in which you will park\nand check traffic.\nSignal your intentions.",
+   "chip": "KY § 3.6 Backing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "KY § 3.6",
+   "kind": "recall",
+   "prompt": "When approaching a school or church bus that has stopped to pick up or drop off passengers with its stop arm and signal lights activated, what must a driver do?",
+   "options": [
+    "Come to a complete stop and wait until the bus has finished and is moving again.",
+    "Speed up to pass the bus quickly before it starts moving.",
+    "Signal other drivers to proceed before the bus has finished loading or unloading.",
+    "Slow down but continue through the intersection carefully."
+   ],
+   "correct_idx": 0,
+   "answer": "Come to a complete stop and wait until the bus has finished and is moving again.",
+   "quote": "The operator of a vehicle\napproaching a school or church bus from\nany direction must bring the vehicle to a\ncomplete stop, and cannot proceed until the\nbus has completed receiving or discharging\npassengers and the bus is in motion.",
+   "chip": "KY § 3.6 Backing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "KY § 6.7",
+   "kind": "recall",
+   "prompt": "What is the minimum score required to pass the written driver's license test in Kentucky?",
+   "options": [
+    "A score of 75%",
+    "A score of 80%",
+    "A score of 70%",
+    "A score of 65%"
+   ],
+   "correct_idx": 1,
+   "answer": "A score of 80%",
+   "quote": "Applicants must make a\nminimum score of 80% to pass this test.",
+   "chip": "KY § 6.7 Written Test",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "KY § 6.7",
+   "kind": "recall",
+   "prompt": "What must an applicant ensure about the passenger compartment before a road test in Kentucky?",
+   "options": [
+    "The passenger compartment must be empty of all personal items.",
+    "The passenger compartment must be inspected by the vehicle dealer.",
+    "The passenger compartment, seat, and floor area must be clean.",
+    "The passenger compartment must have all windows fully open."
+   ],
+   "correct_idx": 2,
+   "answer": "The passenger compartment, seat, and floor area must be clean.",
+   "quote": "Therefore, the passenger\ncompartment, seat, and floor area must be\nclean or the vehicle may be rejected.",
+   "chip": "KY § 6.7 Written Test",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "KY § 6.7",
+   "kind": "recall",
+   "prompt": "In Kentucky's driver's permit program, how can the written test be accessed for certain languages?",
+   "options": [
+    "The written test is only available in print and cannot be accessed electronically.",
+    "The written test is available in audio form for certain languages upon request.",
+    "The written test is only available in English and cannot be administered in any other language.",
+    "The written test can be taken orally in any language without special arrangements."
+   ],
+   "correct_idx": 1,
+   "answer": "The written test is available in audio form for certain languages upon request.",
+   "quote": "Hindi Turkish\nJapanese* Vietnamese\n*These languages are available on the\ntesting software and may be taken\nelectronically upon request. Additionally,\nthese languages are available in audio form.\nRoad (Skills) Test",
+   "chip": "KY § 6.7 Written Test",
+   "section": "conditions"
+  }
+ ]
+}

@@ -1,0 +1,2072 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "id_driver_handbook",
+ "sections": {
+  "conditions": 28,
+  "freeway": 5,
+  "laws": 20,
+  "license": 26,
+  "rules": 25,
+  "signs": 9,
+  "vehicle": 8
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "ID § 6.0",
+   "kind": "recall",
+   "prompt": "According to the Idaho Driver's Handbook, which statement correctly describes the responsibility of the Idaho Transportation Department regarding discrimination?",
+   "options": [
+    "The Idaho Transportation Department does not address discrimination in its programs or activities and does not take any steps to prevent discriminatory impacts.",
+    "The Idaho Transportation Department ensures that no person is subjected to discrimination based on race, color, national origin, gender, age, or disability.",
+    "The Idaho Transportation Department only ensures compliance with discrimination laws for state employees and does not extend protections to the general public.",
+    "The Idaho Transportation Department only provides services in English and does not accommodate limited English proficiency, even when required by law."
+   ],
+   "correct_idx": 1,
+   "answer": "The Idaho Transportation Department ensures that no person is subjected to discrimination based on race, color, national origin, gender, age, or disability.",
+   "quote": "ITD assures that no person\nshall on the grounds of race, color, national origin, gender,\nage, or disability be excluded from participation in, be denied\nthe benefits of, or be otherwise subjected to discrimination\nunder any ITD service, program, or activity.",
+   "chip": "ID § 6.0 DRIVER'S",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "ID § 6.0",
+   "kind": "recall",
+   "prompt": "At what minimum age can a person begin the process of obtaining a valid driver's license in Idaho?",
+   "options": [
+    "18 years of age",
+    "16 years of age",
+    "15 years of age",
+    "17 years of age"
+   ],
+   "correct_idx": 2,
+   "answer": "15 years of age",
+   "quote": "You can be licensed\nin Idaho when you are 15 years of age. However, if you are\nunder 17 years of age, you must first successfully complete an\napproved driver's training program and the graduated driver's\nlicense program.",
+   "chip": "ID § 6.0 DRIVER'S",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "ID § 6.0",
+   "kind": "recall",
+   "prompt": "If a new resident of Idaho needs an international driving permit, which organization should they contact to obtain it?",
+   "options": [
+    "An Idaho law enforcement agency",
+    "The American Automobile Association (AAA)",
+    "A local Idaho DMV office",
+    "The Idaho Transportation Department (ITD)"
+   ],
+   "correct_idx": 1,
+   "answer": "The American Automobile Association (AAA)",
+   "quote": "Customers need to contact the American Automobile\nAssociation (AAA) to obtain these permits.\nNew Residents",
+   "chip": "ID § 6.0 DRIVER'S",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "ID § 7.0",
+   "kind": "recall",
+   "prompt": "When planning a long trip on a freeway, what should a driver do before starting the journey?",
+   "options": [
+    "Check the weather forecast and adjust the speed limit accordingly.",
+    "Make a travel plan that includes food, rest, and fuel stops.",
+    "Call a friend to ask for directions during the trip.",
+    "Listen to loud music to stay alert and avoid boredom."
+   ],
+   "correct_idx": 1,
+   "answer": "Make a travel plan that includes food, rest, and fuel stops.",
+   "quote": "Before starting a long freeway trip, make yourself a travel\nplan. Plan for food, rest, and fuel stops. On short trips, know\nthe name, route, entrance, and exit numbers.",
+   "chip": "ID § 7.0 Vehicle Control",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "ID § 7.0",
+   "kind": "recall",
+   "prompt": "What should a driver do if they mistakenly enter the wrong entrance ramp on a freeway?",
+   "options": [
+    "Never try to back up or turn around through the median.",
+    "Use the median to quickly correct the mistake.",
+    "Pull over and wait for assistance from a highway maintenance vehicle.",
+    "Signal other drivers and reverse slowly back onto the correct ramp."
+   ],
+   "correct_idx": 0,
+   "answer": "Never try to back up or turn around through the median.",
+   "quote": "Freeway median crossovers are for highway\nmaintenance or emergency vehicle use only; it is illegal\nfor any other vehicles to use them.",
+   "chip": "ID § 7.0 Vehicle Control",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "ID § 5.0",
+   "kind": "recall",
+   "prompt": "When driving, what should a driver do after spotting a potential hazard like children playing near the road?",
+   "options": [
+    "Predict the worst possible outcome and prepare for it.",
+    "Ignore the situation and continue driving as usual.",
+    "Wait for the children to move before taking any action.",
+    "Immediately honk the horn to scare the children away."
+   ],
+   "correct_idx": 0,
+   "answer": "Predict the worst possible outcome and prepare for it.",
+   "quote": "Predict: After spotting a potential hazard, predict what will\nhappen; it's safest to predict the worst. For example, if you\nsee children playing on a street corner, prepare for one of\nthem to run in front of you.",
+   "chip": "ID § 5.0 Blind Spots These are",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "ID § 1.0",
+   "kind": "recall",
+   "prompt": "If you move to Idaho and have a valid driver's license from another state, under what condition are you required to obtain an Idaho driver's license within 30 days?",
+   "options": [
+    "If you are a student attending a college or university in Idaho and claim residency in your home state.",
+    "If you have a Commercial Driver's License (CDL) and are not a student or U.S. military member.",
+    "If you are not a student attending a college or university in Idaho and are not on active U.S. military duty.",
+    "If you are a U.S. military dependent and claim residency in your home state."
+   ],
+   "correct_idx": 2,
+   "answer": "If you are not a student attending a college or university in Idaho and are not on active U.S. military duty.",
+   "quote": "Upon moving to Idaho, you will need to apply for an Idaho\ndriver's license within 30 days of residing in Idaho, whether\nyour out-of-state license has expired or not. If you have a\nCommercial Driver's License (CDL), you are required to be\nlicensed in Idaho within 30 days of residing in Idaho.",
+   "chip": "ID § 1.0 Students",
+   "section": "license"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "ID § 3.0",
+   "kind": "recall",
+   "prompt": "Which of the following actions would automatically result in a fail during a driving skills test in Idaho?",
+   "options": [
+    "Striking an object while driving during the test.",
+    "Making a minor lane change without checking blind spots.",
+    "Failing to signal before turning left at an intersection.",
+    "Driving slightly over the speed limit in a residential area."
+   ],
+   "correct_idx": 0,
+   "answer": "Striking an object while driving during the test.",
+   "quote": "The CDE's can be any of the following actions:\ndangerous action, disobeys emergency or safety vehicle,\ndisobeys police or safety personnel, disobeys traffic sign or\nsignal, drives up onto the curb or sidewalk, intervention by\nor disobeys skills test examiner, habitual violation (missing\n5 or more of same scored skill), lane violation, passenger\ninterference, speeding, street parking (more than 18\" from the\ncurb & impeding traffic), and striking an object.",
+   "chip": "ID § 3.0 DRIVING SKILLS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "ID § 3.0",
+   "kind": "recall",
+   "prompt": "What should a driver do with the sealed envelope received after passing the skills test?",
+   "options": [
+    "Open the envelope and review the results before delivering it.",
+    "Deliver the sealed envelope to the county DMV without opening it.",
+    "Keep the envelope until the driver's license is issued.",
+    "Submit the envelope to ITD for verification before delivering it."
+   ],
+   "correct_idx": 1,
+   "answer": "Deliver the sealed envelope to the county DMV without opening it.",
+   "quote": "The envelope must not be opened. If it is determined the\nenvelope has been opened or tampered with, your results will\nbe held pending ITD verification and approval. If you fail, the\nskills test examiner will submit the failed skills test results to\nITD to record on your driving record.",
+   "chip": "ID § 3.0 DRIVING SKILLS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "ID § 2.0",
+   "kind": "recall",
+   "prompt": "If you are under 18 years of age and applying for a driver's permit, who must sign a statement confirming your compliance with school attendance laws?",
+   "options": [
+    "Your spouse, if you are married",
+    "Your parent(s) or legal guardian",
+    "Your school principal",
+    "A certified driving instructor"
+   ],
+   "correct_idx": 1,
+   "answer": "Your parent(s) or legal guardian",
+   "quote": "When signing the liability statement, your\nparent(s) or legal guardian must also sign a statement that\nyou are in compliance with the school attendance provisions\nof Idaho Code.\nSTAR CARD",
+   "chip": "ID § 2.0 Manual excerpt 1",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "ID § 2.0",
+   "kind": "recall",
+   "prompt": "Under what condition can the liability signer withdraw their consent for a minor's driving application?",
+   "options": [
+    "Only after the applicant turns 16 years old",
+    "At any time while the applicant is under 18 years of age",
+    "Only if the applicant has a valid driver's license",
+    "Only if the liability signer is the applicant's legal guardian"
+   ],
+   "correct_idx": 1,
+   "answer": "At any time while the applicant is under 18 years of age",
+   "quote": "While you are under 18\nyears of age, the liability signer may withdraw consent at any\ntime, which will cause the department to cancel your driving\ncredential. If you are married, your spouse, who must be at\nleast 18 years of age, may sign for you.",
+   "chip": "ID § 2.0 Manual excerpt 1",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "ID § 2.0",
+   "kind": "recall",
+   "prompt": "What is required as proof of identity and lawful presence when applying for a Star Card (Real ID) in Idaho?",
+   "options": [
+    "A letter from a local employer confirming residency and employment status",
+    "A utility bill with a signature, date, and proof of service address",
+    "A certified birth certificate as proof of identity and lawful presence",
+    "A vehicle registration showing an Idaho address and proof of ownership"
+   ],
+   "correct_idx": 2,
+   "answer": "A certified birth certificate as proof of identity and lawful presence",
+   "quote": "The following additional documentation will be required to\nobtain a Star Card (Real ID):\nProof of identity, photo, and lawful presence (e.g. certified\nbirth certificate, permanent resident card, etc.)\nName change documents for proof of identity (if applicable)\n(e.g.",
+   "chip": "ID § 2.0 Manual excerpt 1",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "ID § 8.0",
+   "kind": "recall",
+   "prompt": "Under Idaho's driver skills test requirements, which of the following must be verified by the examiner during the vehicle inspection?",
+   "options": [
+    "The passenger seatbelt is functional and in place.",
+    "The vehicle is registered under the applicant's name.",
+    "The vehicle has a valid inspection sticker from the previous year.",
+    "The vehicle has a minimum of four working headlights."
+   ],
+   "correct_idx": 0,
+   "answer": "The passenger seatbelt is functional and in place.",
+   "quote": "SKILLS TEST EXAMINER VEHICLE INSPECTION\nThe skills test examiner will inspect and verify that all items\nlisted below meet Idaho Code and ITD standards:\nPassenger door, passenger seatbelt, rear-view / side\nmirrors (rear-view or both side mirrors), windshield (no\ncracks or obstructions), tires (must have at least 2/32\" of\nan inch or more of tread.",
+   "chip": "ID § 8.0 PASSENGERS",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "ID § 6.1",
+   "kind": "recall",
+   "prompt": "What must a person under 17 years of age do before attending any Idaho Driver Training class?",
+   "options": [
+    "Submit a completed application for an Idaho driver's license.",
+    "Purchase a Driver Training Instruction Permit before attending any DT class.",
+    "Complete 30 hours of classroom instruction first.",
+    "Obtain a learner's permit from the Idaho Department of Transportation."
+   ],
+   "correct_idx": 1,
+   "answer": "Purchase a Driver Training Instruction Permit before attending any DT class.",
+   "quote": "You must purchase a Driver Training\n\nInstruction Permit before attending any DT class.",
+   "chip": "ID § 6.1 Motorcycles",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "ID § 6.1",
+   "kind": "recall",
+   "prompt": "What must a driver do if they are convicted of violating traffic laws during the supervised instruction period?",
+   "options": [
+    "They will have their permit suspended for 30 days.",
+    "They will receive a warning and have to complete additional driving lessons.",
+    "They will be required to attend a traffic school course.",
+    "The permit will be canceled and they must reapply for a new permit."
+   ],
+   "correct_idx": 3,
+   "answer": "The permit will be canceled and they must reapply for a new permit.",
+   "quote": "If you are convicted of violating any traffic laws while you are\noperating a vehicle under the supervised instruction period,\nthe permit will be canceled and you must reapply for a new\npermit.",
+   "chip": "ID § 6.1 Motorcycles",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "ID § 6.1",
+   "kind": "recall",
+   "prompt": "Under Idaho law, which of the following is required for a motorcycle rider operating on public highways?",
+   "options": [
+    "Obtaining a motorcycle endorsement on their license",
+    "Wearing a helmet only if the motorcycle has a sidecar",
+    "Registering the motorcycle as a tractor with the state",
+    "Ensuring the motorcycle has at least four wheels for highway use"
+   ],
+   "correct_idx": 0,
+   "answer": "Obtaining a motorcycle endorsement on their license",
+   "quote": "MOTORCYCLE ENDORSEMENT\nMotorcycle (M) Endorsements are required on all licenses\nwhen a motorcycle rider operates on public highways. A\nmotorcycle is defined as a motor vehicle that has a seat\nor saddle for the use of the rider and is designed to travel\nwith not more than three wheels in contact with the ground.",
+   "chip": "ID § 6.1 Motorcycles",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "ID § 7.1",
+   "kind": "recall",
+   "prompt": "You are merging onto a freeway and notice heavy traffic on the ramp. What should you do to safely enter the freeway?",
+   "options": [
+    "Wait until there is a gap large enough for you to reach cruising speed without interfering with oncoming vehicles.",
+    "Drive at the posted speed limit even if it is faster than the traffic flow and force your way into the traffic lane.",
+    "Stop on the acceleration lane and wait for traffic to clear completely before moving, even if it means waiting for an extended period of time.",
+    "Signal your entrance immediately and accelerate as quickly as possible, even if there is not enough space to safely merge."
+   ],
+   "correct_idx": 0,
+   "answer": "Wait until there is a gap large enough for you to reach cruising speed without interfering with oncoming vehicles.",
+   "quote": "Wait until there is a gap\nlarge enough for you to reach cruising speed without\n\ninterfering with oncoming vehicles. Then signal your entrance\nand accelerate as rapidly as you can to blend in with the traffic\nflow.",
+   "chip": "ID § 7.1 Vehicle Control",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "ID § 7.1",
+   "kind": "recall",
+   "prompt": "When merging onto a freeway from a ramp, what should a driver do once the ramp straightens?",
+   "options": [
+    "Accelerate to the speed of the traffic on the freeway to blend in smoothly.",
+    "Slow down and stop at the end of the acceleration lane if no gap is available.",
+    "Turn on your hazard lights to alert other drivers of your presence.",
+    "Signal and wait for traffic on the ramp to clear before moving forward."
+   ],
+   "correct_idx": 0,
+   "answer": "Accelerate to the speed of the traffic on the freeway to blend in smoothly.",
+   "quote": "As the ramp straightens, accelerate to the speed of the\nfreeway traffic so you can blend in smoothly. Remember,\nyou must yield to the traffic already on the highway.",
+   "chip": "ID § 7.1 Vehicle Control",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "ID § 5.1",
+   "kind": "recall",
+   "prompt": "What should a driver do if they need to use a cell phone while driving in Idaho?",
+   "options": [
+    "Use a hands-free device while driving without taking either hand off the wheel.",
+    "Continue driving and text quickly to minimize distraction.",
+    "Park in a safe place before making the call or engaging in text messaging.",
+    "Text while driving as long as the phone is mounted on the dashboard."
+   ],
+   "correct_idx": 2,
+   "answer": "Park in a safe place before making the call or engaging in text messaging.",
+   "quote": "If you must use a cell phone, park in a safe\nplace before making the call or engaging in text messaging.",
+   "chip": "ID § 5.1 WAYS TO KEEP FROM GETTING",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "ID § 5.1",
+   "kind": "recall",
+   "prompt": "What should a driver do if they are distracted by something while driving?",
+   "options": [
+    "Let a passenger handle the navigation while you focus on driving.",
+    "Use a phone to listen to music to help stay focused.",
+    "Continue driving but keep the stereo volume very low.",
+    "Pull the car to the side of the road and stop to take a short break."
+   ],
+   "correct_idx": 3,
+   "answer": "Pull the car to the side of the road and stop to take a short break.",
+   "quote": "If you are lost in thought and not paying attention, pull the\ncar to the side of the road and stop. Taking a short break can\nmake your drive safer and much more enjoyable. This is the\nreason rest areas are placed along highways.",
+   "chip": "ID § 5.1 WAYS TO KEEP FROM GETTING",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "ID § 5.1",
+   "kind": "recall",
+   "prompt": "What should a driver do to help avoid being distracted while driving?",
+   "options": [
+    "Set your favorite radio stations before starting to drive.",
+    "Talk on the phone for long periods while driving.",
+    "Adjust the radio while driving to find the best station.",
+    "Change CDs or tapes while driving to keep the music fresh."
+   ],
+   "correct_idx": 0,
+   "answer": "Set your favorite radio stations before starting to drive.",
+   "quote": "Pre-set your favorite radio stations before you begin to\ndrive.\nLoad your tapes or CDs before you begin to drive.",
+   "chip": "ID § 5.1 WAYS TO KEEP FROM GETTING",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "ID § 3.1",
+   "kind": "recall",
+   "prompt": "When driving through a work zone with a lane shift sign, what should a driver do?",
+   "options": [
+    "Move to the left lane to avoid the work area.",
+    "Speed up to get through the work zone quickly.",
+    "Cross over the barrier to take a shortcut.",
+    "Stay in your lane as it shifts slightly."
+   ],
+   "correct_idx": 3,
+   "answer": "Stay in your lane as it shifts slightly.",
+   "quote": "Lane Shift: All lanes will shift according\nto the sign. Stay in your lane as it shifts\nslightly.",
+   "chip": "ID § 3.1 Work Zones",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "ID § 2.1",
+   "kind": "recall",
+   "prompt": "When must a driver display a red flag or light on the rear of a vehicle due to an overhanging load?",
+   "options": [
+    "When the load extends six feet or more beyond the rear of the vehicle",
+    "When the load extends three feet or more beyond the rear of the vehicle",
+    "When the load extends two feet or more beyond the rear of the vehicle",
+    "When the load extends four feet or more beyond the rear of the vehicle"
+   ],
+   "correct_idx": 3,
+   "answer": "When the load extends four feet or more beyond the rear of the vehicle",
+   "quote": "Overhanging Loads: When vehicle loads extend four\nfeet or more beyond the rear of a vehicle, a red flag at\nleast 18 inches square must be displayed at the end of\nthe load. At night, the flag must be replaced by a red light\nvisible for at least 500 feet.",
+   "chip": "ID § 2.1 OTHER LAWS YOU NEED TO KNOW",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "ID § 2.1",
+   "kind": "recall",
+   "prompt": "When driving a regular passenger vehicle, how far can the vehicle's load extend outside the fenders on the right side?",
+   "options": [
+    "No more than eight inches outside the fenders on the right.",
+    "No more than six inches outside the fenders on the right.",
+    "No more than twelve inches outside the fenders on the right.",
+    "No more than six inches outside the fenders on the left."
+   ],
+   "correct_idx": 1,
+   "answer": "No more than six inches outside the fenders on the right.",
+   "quote": "The vehicle's load must not\nextend outside the fenders on the left side or more than\nsix inches outside the fenders on the right.\nReckless Driving: You must not recklessly drive a\nvehicle with willful disregard for the safety of people or\nproperty either on a public road or private property.",
+   "chip": "ID § 2.1 OTHER LAWS YOU NEED TO KNOW",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "ID § 8.1",
+   "kind": "recall",
+   "prompt": "According to Idaho law, what is the minimum visibility distance for brake lights on a motor vehicle in normal sunlight?",
+   "options": [
+    "They must be visible for at least 100 feet to the rear.",
+    "They must be visible for at least 500 feet to the rear.",
+    "They must be visible for at least 300 feet to the rear.",
+    "They must be visible for at least 200 feet to the rear."
+   ],
+   "correct_idx": 0,
+   "answer": "They must be visible for at least 100 feet to the rear.",
+   "quote": "Stop or Brake Lights: All motor vehicles must have\nfunctioning red or amber brake lights visible for at least\n100 feet to the rear in normal sunlight. Brake lights must\nbe designed to come on when you apply the foot brake.",
+   "chip": "ID § 8.1 Traffic Signals",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "ID § 8.1",
+   "kind": "recall",
+   "prompt": "According to Idaho law, what is the maximum distance a vehicle must stop within when using foot brakes on dry pavement at 20 miles per hour?",
+   "options": [
+    "40 feet",
+    "30 feet",
+    "25 feet",
+    "35 feet"
+   ],
+   "correct_idx": 2,
+   "answer": "25 feet",
+   "quote": "Foot\nbrakes must stop a vehicle that is traveling 20 miles per\nhour on dry pavement within a distance of 25 feet. The\nemergency or parking brake must stop the vehicle within\n55 feet under similar conditions, and must hold the car\nstationary on a hill when parked.",
+   "chip": "ID § 8.1 Traffic Signals",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "ID § 8.1",
+   "kind": "recall",
+   "prompt": "Under Idaho law, which of the following is a requirement for vehicle horns?",
+   "options": [
+    "Horns must not produce unreasonably loud or harsh sounds.",
+    "Horns must be made of approved safety glass.",
+    "Horns must be replaced if they are damaged.",
+    "Horns must have a sticker indicating their sound level."
+   ],
+   "correct_idx": 0,
+   "answer": "Horns must not produce unreasonably loud or harsh sounds.",
+   "quote": "Horns with unreasonably\nloud or harsh sounds are prohibited.",
+   "chip": "ID § 8.1 Traffic Signals",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "ID § 8.1",
+   "kind": "recall",
+   "prompt": "Under Idaho law, what must a driver do if their vehicle is mechanically unsafe or lacks vital equipment?",
+   "options": [
+    "Correct the problem before driving the vehicle.",
+    "Drive the vehicle only during daylight hours.",
+    "Pay a fine if stopped by a police officer.",
+    "Report the issue to the Idaho Transportation Department."
+   ],
+   "correct_idx": 0,
+   "answer": "Correct the problem before driving the vehicle.",
+   "quote": "If your vehicle needs repairs, lacks\nvital equipment, or presents some other danger, you are\nresponsible for correcting the problem.",
+   "chip": "ID § 8.1 Traffic Signals",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "ID § 6.2",
+   "kind": "recall",
+   "prompt": "When applying for a new Idaho driver's license, which document is required for all new applicants?",
+   "options": [
+    "Driver's License from Another State",
+    "Proof of Age and Identity",
+    "Verification of School Compliance (VOC)",
+    "Social Security Number Verification"
+   ],
+   "correct_idx": 1,
+   "answer": "Proof of Age and Identity",
+   "quote": "New applicants applying for an Idaho credential are required\nto provide the following to the county driver's license office:\nProof of Age and Identity (see below)",
+   "chip": "ID § 6.2 Motorcycles",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "ID § 6.2",
+   "kind": "recall",
+   "prompt": "Under what condition must an applicant take and pass a motorcycle knowledge test when applying for an M endorsement in Idaho?",
+   "options": [
+    "If surrendering an out-of-state license with an expired M endorsement fewer than 25 months ago",
+    "If the applicant has never held a motorcycle license in any state",
+    "If the applicant has held a motorcycle license in Idaho for more than 5 years",
+    "If surrendering an out-of-state license with an expired M endorsement more than 25 months ago"
+   ],
+   "correct_idx": 0,
+   "answer": "If surrendering an out-of-state license with an expired M endorsement fewer than 25 months ago",
+   "quote": "If you are surrendering an out-of-state driver's\nlicense with an M endorsement that is expired fewer than 25\nmonths, you must take and pass a motorcycle knowledge\ntest. If the Idaho or out-of-state license with or without an M\nendorsement has been expired for more than 25 months, you\nmust take a motorcycle knowledge and skills test.",
+   "chip": "ID § 6.2 Motorcycles",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "ID § 7.2",
+   "kind": "recall",
+   "prompt": "When required to stop at a highway crossing with dashed white lines, how far from the nearest rail should you stop?",
+   "options": [
+    "No closer than 25 feet from the nearest rail, but not more than 40 feet",
+    "At least 50 feet away from the nearest rail, but not less than 20 feet",
+    "Exactly 15 feet from the nearest rail, regardless of the crossing conditions",
+    "Within 50 feet but no less than 15 feet from the nearest rail"
+   ],
+   "correct_idx": 3,
+   "answer": "Within 50 feet but no less than 15 feet from the nearest rail",
+   "quote": "Stop within 50 feet but no less than 15 feet from the\nnearest rail of the crossing when required.",
+   "chip": "ID § 7.2 At any time",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "ID § 5.2",
+   "kind": "recall",
+   "prompt": "You are involved in a crash and the owner of an unattended vehicle cannot be located. What must you do immediately after the crash?",
+   "options": [
+    "Ignore the situation and leave the scene without reporting it.",
+    "Call the owner's insurance company to report the damage.",
+    "Leave a note with your name and phone number telling about the crash.",
+    "Take the vehicle to a repair shop and pay for the damage yourself."
+   ],
+   "correct_idx": 2,
+   "answer": "Leave a note with your name and phone number telling about the crash.",
+   "quote": "You must make a reasonable effort to find the owner of an\nunattended vehicle or other property damaged in a crash in\nwhich you are involved. If the owner cannot be located, leave\na note telling about the crash with your name and phone\nnumber. You must also notify police if the damage was more\nthan $1,500 or someone was injured.",
+   "chip": "ID § 5.2 PROTECTING YOURSELF IN A CRASH",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "ID § 5.2",
+   "kind": "recall",
+   "prompt": "If you are about to be hit from the front while wearing a seat belt, what should you do to protect yourself?",
+   "options": [
+    "Unbuckle your seat belt to move forward.",
+    "Use your arms and hands to protect your face.",
+    "Press the back of your head against the headrest.",
+    "Steer to the right to avoid the impact."
+   ],
+   "correct_idx": 1,
+   "answer": "Use your arms and hands to protect your face.",
+   "quote": "If you're about to be hit from the front and you're wearing a\nseat belt, use your arms and hands to protect your face.",
+   "chip": "ID § 5.2 PROTECTING YOURSELF IN A CRASH",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "ID § 5.2",
+   "kind": "recall",
+   "prompt": "If you experience a tire blowout while driving, what should you do immediately after realizing the blowout has occurred?",
+   "options": [
+    "Immediately turn on your hazard lights and pull off the road without first regaining control.",
+    "Stomp on the brakes immediately to stop the vehicle as quickly as possible.",
+    "Swerve sharply to the right in an attempt to regain control of the vehicle.",
+    "Hold the steering wheel tightly and keep the car headed straight down the road."
+   ],
+   "correct_idx": 3,
+   "answer": "Hold the steering wheel tightly and keep the car headed straight down the road.",
+   "quote": "Hold the steering wheel tightly and keep the car headed\nstraight down the road.",
+   "chip": "ID § 5.2 PROTECTING YOURSELF IN A CRASH",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "ID § 1.2",
+   "kind": "recall",
+   "prompt": "What must a person do when applying for an Idaho driver's license if they already have a driver's license from another state?",
+   "options": [
+    "Surrender any existing driver's license or ID card from another state.",
+    "Submit a completed application form and two passport-style photographs.",
+    "Take a vision test only if their previous license was expired for more than two years.",
+    "Provide proof of residency in Idaho for at least six months."
+   ],
+   "correct_idx": 0,
+   "answer": "Surrender any existing driver's license or ID card from another state.",
+   "quote": "ONE RECORD\nWhen applying for an Idaho driver's license, you must\nsurrender any driver's license or identification card (ID card)\nissued to you from another state, U.S. Territory, or the District\nof Columbia.",
+   "chip": "ID § 1.2 STAR or NON-STAR Identification Card",
+   "section": "license"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "ID § 1.2",
+   "kind": "recall",
+   "prompt": "If you are applying for an Idaho Commercial Driver's License (CDL) and you previously held a driver's license from another jurisdiction, what must you do?",
+   "options": [
+    "You must surrender any driver's license issued to you by any jurisdiction.",
+    "You are only required to surrender licenses issued by foreign jurisdictions.",
+    "You are allowed to keep your previous driver's license and use it for driving in Idaho.",
+    "You are not required to surrender any driver's license if you are a new resident."
+   ],
+   "correct_idx": 0,
+   "answer": "You must surrender any driver's license issued to you by any jurisdiction.",
+   "quote": "When you are applying\nfor an Idaho Commercial Driver's License (CDL), you must\nsurrender any driver's license(s) issued to you by any\njurisdiction(s) - foreign or domestic.\nIf you are from a foreign country and are issued a Class D Idaho\ndriver's license you are not required to surrender your foreign\ndriver's license.",
+   "chip": "ID § 1.2 STAR or NON-STAR Identification Card",
+   "section": "license"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "ID § 3.2",
+   "kind": "recall",
+   "prompt": "You see a warning sign that says 'Open Range.' What does this sign mean?",
+   "options": [
+    "You are in an area where livestock have the right-of-way and are allowed to roam freely and unfenced.",
+    "There is a crossroad ahead where another road intersects the one you are on.",
+    "A traffic signal is ahead, and you should be prepared to stop.",
+    "You are approaching a 3-way intersection and must stop and yield to traffic from other directions."
+   ],
+   "correct_idx": 0,
+   "answer": "You are in an area where livestock have the right-of-way and are allowed to roam freely and unfenced.",
+   "quote": "Open Range: You are traveling in an area\nwhere livestock have the right-of-way and\nare allowed to roam freely and unfenced.\n3-Way Intersection: You are approaching\na 3-way \"T\" intersection and will have to\nturn either to the right or the left.",
+   "chip": "ID § 3.2 WARNING SIGNS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "ID § 3.2",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Lane Ends/Merge Left.' What should you do?",
+   "options": [
+    "Change lanes to the left immediately without checking.",
+    "Ignore the sign and continue driving straight.",
+    "Merge left into the lane ahead and yield to merging traffic.",
+    "Speed up to avoid being blocked by merging traffic."
+   ],
+   "correct_idx": 2,
+   "answer": "Merge left into the lane ahead and yield to merging traffic.",
+   "quote": "Lane Ends/Merge Left: Two lanes of\ntraffic will soon become one lane of traffic.\nMerging traffic must yield.",
+   "chip": "ID § 3.2 WARNING SIGNS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "ID § 2.2",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Road Closed To Thru Traffic.' What should you do?",
+   "options": [
+    "You must stop and wait for traffic control personnel to direct you.",
+    "You may enter the work zone only if you need to stop within it.",
+    "You are allowed to use the work zone as a shortcut to your destination.",
+    "You can drive through the work zone as long as you are not stopped."
+   ],
+   "correct_idx": 1,
+   "answer": "You may enter the work zone only if you need to stop within it.",
+   "quote": "\"Road Closed To Thru Traffic\" or \"Road Closed, Local\nTraffic Only\" signs mean that the work zone is open to local\nresidential or commercial traffic, but the traffic must not use\nthe work zone as a travel route unless they have a reason to\nstop within the work zone. When closure signs are properly\nplaced, continuous trips through a work zone are prohibited.",
+   "chip": "ID § 2.2 Be Prepared to Stop Slow down and be",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "ID § 8.2",
+   "kind": "recall",
+   "prompt": "If your car stalls on a highway and you cannot get off the road, what should you do to make sure other drivers can see your vehicle?",
+   "options": [
+    "Place emergency flares 200 to 300 feet in front of your car.",
+    "Stay in your car and turn on the headlights only.",
+    "Stop where people have a clear view of you and your car from behind.",
+    "Stop just over a hill or around a curve to avoid blocking traffic."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop where people have a clear view of you and your car from behind.",
+   "quote": "Don't stop\njust over a hill or around a curve.\nIf you have emergency flares, place them 200 to 300 feet\nbehind your car to give others warning.",
+   "chip": "ID § 8.2 Vehicle Control",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "ID § 8.2",
+   "kind": "recall",
+   "prompt": "If you are driving a vehicle without anti-lock brakes and need to stop quickly to avoid a crash, what should you do?",
+   "options": [
+    "Turn the steering wheel sharply while applying full brake pressure.",
+    "Pump the brakes hard and fast to maintain control and stop more effectively.",
+    "Slam the brakes to stop as quickly as possible.",
+    "Accelerate to increase your speed and avoid the crash."
+   ],
+   "correct_idx": 1,
+   "answer": "Pump the brakes hard and fast to maintain control and stop more effectively.",
+   "quote": "Instead, you should pump your brakes hard and\nfast. You'll have more control and stop faster.\nAcceleration: When another car is about to hit you from\nthe side or rear, accelerating may soften the impact or\nprevent the crash.",
+   "chip": "ID § 8.2 Vehicle Control",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "ID § 8.2",
+   "kind": "recall",
+   "prompt": "What should a driver do if the vehicle begins to skid during hard braking with ABS?",
+   "options": [
+    "Remove your foot from the brake pedal completely and wait for the skid to stop on its own.",
+    "Turn the steering wheel sharply in the direction of the skid to regain control.",
+    "Quickly let up on the brake pedal and then press down again once the skid stops.",
+    "Press the brake pedal harder to increase stopping power immediately."
+   ],
+   "correct_idx": 2,
+   "answer": "Quickly let up on the brake pedal and then press down again once the skid stops.",
+   "quote": "(You may lock the brakes and cause the vehicle to\nskid if you brake too hard.)\nIf the brakes lock, you will feel the vehicle begin to skid.\nQuickly let up on the brake pedal.",
+   "chip": "ID § 8.2 Vehicle Control",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "ID § 6.3",
+   "kind": "recall",
+   "prompt": "Which document is required to verify your Social Security number when applying for an Idaho driver's permit?",
+   "options": [
+    "Social Security number verification through the Social Security Administration's online system",
+    "A certified marriage certificate with a seal and document number showing it was recorded by the county clerk's office",
+    "A notarized guardianship document from a court that establishes legal custody of the applicant",
+    "A utility bill showing your Idaho address dated within the last year and provided by a recognized service provider"
+   ],
+   "correct_idx": 0,
+   "answer": "Social Security number verification through the Social Security Administration's online system",
+   "quote": "VERIFICATION\nYour social security number must be verified through the Social\nSecurity Administration's Social Security Online Verification\nsystem. It will not be printed on your Idaho driver's license or\nID card.",
+   "chip": "ID § 6.3 Idaho Department of Juvenile Corrections photo ID card",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "ID § 6.3",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in Idaho, which document can a foreign national use as a primary document to prove their legal name and date of birth?",
+   "options": [
+    "A U.S. certified birth certificate",
+    "A state-issued ID card from another country",
+    "A valid foreign passport",
+    "A certified court name change document"
+   ],
+   "correct_idx": 2,
+   "answer": "A valid foreign passport",
+   "quote": "In compliance with the National\nDriver's License Agreement, the foreign passport is the only\nacceptable document to provide proof of legal name and date\nof birth. To establish identity, a foreign national will need a valid\nforeign passport and acceptable lawful presence documentation.",
+   "chip": "ID § 6.3 Idaho Department of Juvenile Corrections photo ID card",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "ID § 6.3",
+   "kind": "recall",
+   "prompt": "Which document is acceptable as proof of lawful presence for obtaining an Idaho driver's permit?",
+   "options": [
+    "Certified Original U.S. Birth Certificate",
+    "Driver's License from Another State",
+    "School Enrollment Verification Letter",
+    "Expired U.S. Passport"
+   ],
+   "correct_idx": 0,
+   "answer": "Certified Original U.S. Birth Certificate",
+   "quote": "Acceptable lawful presence documents include:\nCertified Original U.S. Birth Certificate\nValid U.S.",
+   "chip": "ID § 6.3 Idaho Department of Juvenile Corrections photo ID card",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "ID § 5.3",
+   "kind": "recall",
+   "prompt": "Under Idaho law, when must a driver report a motor vehicle crash to the police?",
+   "options": [
+    "When the crash occurs on private property without witnesses",
+    "When someone is injured or property damage exceeds $1,500",
+    "When no one is injured and damage is less than $500",
+    "When only minor scratches are visible on the vehicles"
+   ],
+   "correct_idx": 1,
+   "answer": "When someone is injured or property damage exceeds $1,500",
+   "quote": "You must report to police any motor vehicle crash in\nwhich someone is injured or property damage is more\nthan $1,500. Exchange information at the scene with\nthe other people involved in the crash, including names,\naddresses, and driver's license numbers of the injured;\nnames and addresses of any witnesses; and names,\naddresses, and insurance policy numbers of the other\nvehicle owners.",
+   "chip": "ID § 5.3 RUNNING OFF THE ROAD",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "ID § 5.3",
+   "kind": "recall",
+   "prompt": "If your vehicle's wheels drop off the pavement, what should you do first?",
+   "options": [
+    "Speed up to regain control of the vehicle.",
+    "Immediately apply the brakes as hard as possible.",
+    "Grip the wheel tightly and steer straight ahead.",
+    "Turn the wheel sharply to get back onto the road quickly."
+   ],
+   "correct_idx": 2,
+   "answer": "Grip the wheel tightly and steer straight ahead.",
+   "quote": "RUNNING OFF THE ROAD\nKnow what to do if the wheels drop off the pavement:\nGrip the wheel tightly and steer straight ahead. Stay on\nthe shoulder if there are no immediate obstacles.",
+   "chip": "ID § 5.3 RUNNING OFF THE ROAD",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "ID § 5.3",
+   "kind": "recall",
+   "prompt": "After a minor crash on an interstate in Idaho with no injuries, what should a driver do first according to the Quick Clearance law?",
+   "options": [
+    "Try to move the vehicle only if there is a fire or other immediate danger.",
+    "Move the vehicle to a shoulder, median, or emergency lane as soon as it is safe to do so.",
+    "Call the police immediately and wait for them to arrive before moving the vehicle.",
+    "Block traffic completely to ensure the scene is clearly visible to other drivers."
+   ],
+   "correct_idx": 1,
+   "answer": "Move the vehicle to a shoulder, median, or emergency lane as soon as it is safe to do so.",
+   "quote": "Idaho's \"Quick Clearance\" law\nrequires anyone involved in the crash (on an interstate or\nmajor divided highway), that does not cause a death or\ninjury, to safely move the vehicle to a shoulder, median,\nor emergency lane.\nGive any help you can if someone is injured.",
+   "chip": "ID § 5.3 RUNNING OFF THE ROAD",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "ID § 1.3",
+   "kind": "recall",
+   "prompt": "What must Idaho drivers do if their driver's license becomes worn, broken, or damaged?",
+   "options": [
+    "They must get a duplicate driver's license.",
+    "They must report it to the police immediately.",
+    "They must destroy the damaged license and use a passport instead.",
+    "They must pay a fine and keep the damaged license."
+   ],
+   "correct_idx": 0,
+   "answer": "They must get a duplicate driver's license.",
+   "quote": "If your license\ngets worn, broken, or damaged you need to get a duplicate.",
+   "chip": "ID § 1.3 WHAT IS REAL ID",
+   "section": "license"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "ID § 1.3",
+   "kind": "recall",
+   "prompt": "What must a person do if they have outstanding license suspensions or revocations in another jurisdiction when applying for a new Idaho driver's license?",
+   "options": [
+    "They are automatically granted a license if they provide a valid passport and complete a driver's education course.",
+    "They can apply for a new license as long as they pay a higher fee and provide proof of insurance from another state.",
+    "They can ignore past suspensions if they have no prior driving record in Idaho and submit a notarized affidavit.",
+    "They must clear all outstanding suspensions, revocations, or cancellations before being issued a new license."
+   ],
+   "correct_idx": 3,
+   "answer": "They must clear all outstanding suspensions, revocations, or cancellations before being issued a new license.",
+   "quote": "If there are any outstanding license suspensions,\nrevocations, cancellations, etc. in any jurisdiction, they must\nbe cleared before you can be issued a driver's license.",
+   "chip": "ID § 1.3 WHAT IS REAL ID",
+   "section": "license"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "ID § 3.3",
+   "kind": "recall",
+   "prompt": "You see a barricade with lines that angle down to the left. What does this indicate to drivers?",
+   "options": [
+    "Traffic must pass the barricade on the right side.",
+    "Traffic must pass the barricade on the left side.",
+    "Traffic must stop and wait for further instructions.",
+    "The road is closed and traffic can proceed no further."
+   ],
+   "correct_idx": 1,
+   "answer": "Traffic must pass the barricade on the left side.",
+   "quote": "The lines on this barricade angle down to\nthe left, indicating that traffic must pass the\nbarricade on the left side.",
+   "chip": "ID § 3.3 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "ID § 2.3",
+   "kind": "recall",
+   "prompt": "What should a driver do when encountering a sign that lists a railroad's phone number and a specific crossing number near a railroad crossing?",
+   "options": [
+    "Call the number to report a minor traffic issue that does not involve the railroad crossing itself.",
+    "Use the sign to find the nearest gas station by checking the railroad's contact information for directions.",
+    "Use the information to notify the railroad of an emergency or warning device malfunction.",
+    "Ignore the sign since it is not related to traffic control and is only for railroad maintenance purposes."
+   ],
+   "correct_idx": 2,
+   "answer": "Use the information to notify the railroad of an emergency or warning device malfunction.",
+   "quote": "This sign is posted at or near a railroad\ncrossing and lists the railroad's phone\nnumber along with the location specific\ncrossing number. The sign displays\ninformation needed to notify the railroad\nof an emergency situation or of a warning\ndevice malfunction.-\nGUIDE SIGNS",
+   "chip": "ID § 2.3 Low Clearance Indicates the overhead",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "ID § 2.3",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Low Clearance' while driving on a highway. What should you do?",
+   "options": [
+    "Be prepared to slow down or stop if the clearance is too low for your vehicle.",
+    "Ignore the sign since it only applies to large vehicles and not to smaller cars.",
+    "Increase your speed to pass under the low clearance quickly, assuming your vehicle can fit.",
+    "Signal other drivers to move aside to allow you through, even if it means changing lanes abruptly."
+   ],
+   "correct_idx": 0,
+   "answer": "Be prepared to slow down or stop if the clearance is too low for your vehicle.",
+   "quote": "Low Clearance: Indicates the overhead\nclearance above the highway is very low.\nDivided Highway Ends: Two-way traffic\nahead will no longer be divided by a center\nstrip.",
+   "chip": "ID § 2.3 Low Clearance Indicates the overhead",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "ID § 2.3",
+   "kind": "recall",
+   "prompt": "You see a pennant-shaped sign on the left side of the road along with a 'DO NOT PASS' sign. What does this indicate?",
+   "options": [
+    "The road ahead may become slippery when wet.",
+    "There is a steep hill ahead that requires caution.",
+    "You are in a no passing zone for your lane of traffic.",
+    "There is a railroad crossing ahead where you must stop if a train is approaching."
+   ],
+   "correct_idx": 2,
+   "answer": "You are in a no passing zone for your lane of traffic.",
+   "quote": "No Passing Zone: This pennant-shaped\nsign will be on the left-hand side of the road\nor highway in addition to a \"DO NOT PASS\"\nsign or pavement markings. It warns you of\na no passing zone for your lane of traffic.\nHill: This sign is a warning to all vehicles\nthat the road goes down a steep hill.",
+   "chip": "ID § 2.3 Low Clearance Indicates the overhead",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "ID § 6.4",
+   "kind": "recall",
+   "prompt": "What should a driver under 17 do if they have had eye surgery to improve their vision and want to have restrictions removed from their driver's license?",
+   "options": [
+    "Contact the Idaho Transportation Department (ITD) for information on removing restrictions with a physician's note.",
+    "Submit a completed driver's training program certificate to ITD and provide proof of insurance to remove restrictions on your license.",
+    "Provide proof of insurance to ITD before requesting restriction removal and also complete a driver's training program to qualify for restriction removal.",
+    "Have a parent or legal guardian sign a liability form at the DMV and submit it to ITD to request removal of restrictions."
+   ],
+   "correct_idx": 0,
+   "answer": "Contact the Idaho Transportation Department (ITD) for information on removing restrictions with a physician's note.",
+   "quote": "If you have had eye surgery to improve\nyour vision, the restriction on your driver's license may be\nremoved with a physician's note. Contact ITD for more\ninformation.\nPROOF OF COMPLETION OF DRIVER'S\nTRAINING (IF UNDER 17)\nIf you are under 17 years of age, you must provide proof that\nyou have completed an approved driver's training program.",
+   "chip": "ID § 6.4 Employment Authorization Card",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "ID § 6.4",
+   "kind": "recall",
+   "prompt": "If a non-citizen with a valid foreign passport and I-94 is applying for a driver's license in Idaho, what determines the expiration date on the license?",
+   "options": [
+    "The expiration date will be set to match the expiration date on the foreign passport, even if it is longer than the lawful stay period indicated on the I-94 or other Department of Homeland Security documents.",
+    "The expiration date will be determined by the driver's age and the type of license applied for, regardless of the information provided on the I-94 or other immigration documents.",
+    "The expiration date on the driver's license will be the same as the end of lawful stay in the U.S. as shown on the Department of Homeland Security documents, or four years, whichever is less.",
+    "The expiration date will be five years from the date of issuance of the driver's license, unless the individual provides additional documentation to the DMV indicating a different timeframe."
+   ],
+   "correct_idx": 2,
+   "answer": "The expiration date on the driver's license will be the same as the end of lawful stay in the U.S. as shown on the Department of Homeland Security documents, or four years, whichever is less.",
+   "quote": "If you are not a citizen or permanent legal resident of the United\nStates, the expiration date on your driver's license will be the\nsame date as your end of lawful stay in the United States\nas indicated on your documents issued by the Department of\nHomeland Security, or four years, whichever is less.",
+   "chip": "ID § 6.4 Employment Authorization Card",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "ID § 5.4",
+   "kind": "recall",
+   "prompt": "Under Idaho law, how many points can be removed from a driver's record by completing an ITD-approved Defensive Driving Course?",
+   "options": [
+    "A maximum of five (5) points may be removed from your driving record upon completion of an ITD-approved DDC.",
+    "A maximum of two (2) points may be removed from your driving record upon completion of an ITD-approved DDC.",
+    "A maximum of four (4) points may be removed from your driving record upon completion of an ITD-approved DDC.",
+    "A maximum of three (3) points may be removed from your driving record upon completion of an ITD-approved DDC."
+   ],
+   "correct_idx": 3,
+   "answer": "A maximum of three (3) points may be removed from your driving record upon completion of an ITD-approved DDC.",
+   "quote": "A maximum of three (3) points may be removed from your\ndriving record upon completion of an ITD-approved DDC.",
+   "chip": "ID § 5.4 Manual excerpt 5",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "ID § 5.4",
+   "kind": "recall",
+   "prompt": "Under Idaho law, which of the following can affect your future driving privileges even if you have never been issued a driver's license?",
+   "options": [
+    "Volunteering as a traffic safety advocate",
+    "Completing a defensive driving course",
+    "Receiving a certificate of good conduct from a local official",
+    "Having a crash or moving violation recorded in another state"
+   ],
+   "correct_idx": 3,
+   "answer": "Having a crash or moving violation recorded in another state",
+   "quote": "Your future driving privileges can be affected because driving\nrecords are maintained even for drivers who have not been\nissued a license. The Idaho Transportation Department (ITD)\nkeeps a record of your crashes and moving violations, including\nthose occurring in other states.",
+   "chip": "ID § 5.4 Manual excerpt 5",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "ID § 5.4",
+   "kind": "recall",
+   "prompt": "If an Idaho driver is convicted of a traffic offense in another state, what will happen to their driving record in Idaho?",
+   "options": [
+    "The offense will be ignored since it occurred in another state and does not affect Idaho records.",
+    "The offense will be reported to the Idaho Department of Education for review and potential disciplinary action.",
+    "The offense will only be recorded if it results in a fine and is reported by the other state's authorities.",
+    "The information about the offense will be sent to Idaho and placed on your driving record."
+   ],
+   "correct_idx": 3,
+   "answer": "The information about the offense will be sent to Idaho and placed on your driving record.",
+   "quote": "If you are a licensed Idaho driver and are convicted of a traffic\noffense in another state, the information on that offense will\nbe sent to Idaho and placed on your driving record. If it is a\nsuspendable offense, your driving privileges will be suspended\nby the Idaho Transportation Department, Division of Motor\nVehicles.",
+   "chip": "ID § 5.4 Manual excerpt 5",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "ID § 1.4",
+   "kind": "recall",
+   "prompt": "What is the maximum time a Driver Training Permit is valid for someone who is 17 years old?",
+   "options": [
+    "Until they finish driver training",
+    "As long as they are enrolled in school",
+    "6 months (180 days)",
+    "5 days after turning 18"
+   ],
+   "correct_idx": 2,
+   "answer": "6 months (180 days)",
+   "quote": "The permit expiration for people 17 1/2\nyears of age and older is 6 months (180 days). While you are\nenrolled in a driver training program, the DT permit is valid\nonly to operate a vehicle with a driver's training instructor.",
+   "chip": "ID § 1.4 WHERE TO GET AN IDAHO CREDENTIAL",
+   "section": "license"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "ID § 1.4",
+   "kind": "recall",
+   "prompt": "What must a driver from a U.S. Territory do to apply for an Idaho Class D driver's license?",
+   "options": [
+    "Provide a valid passport and pass the vision test only, but not take the knowledge test.",
+    "Pass the knowledge test and surrender their current license from the territory.",
+    "Submit a completed application and pay a $100 fee, but not surrender their current license.",
+    "Take the skills test and provide proof of residency in Idaho, but not take the knowledge test."
+   ],
+   "correct_idx": 1,
+   "answer": "Pass the knowledge test and surrender their current license from the territory.",
+   "quote": "Applicants\nsurrender their DL from that territory and pass the knowledge\ntest but they do not need to take the skills test.",
+   "chip": "ID § 1.4 WHERE TO GET AN IDAHO CREDENTIAL",
+   "section": "license"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "ID § 1.4",
+   "kind": "recall",
+   "prompt": "Where can an Idaho resident apply for a driver's license, ID card, or instruction permit?",
+   "options": [
+    "Through the Idaho Department of Transportation website only",
+    "Through the county sheriff's driver's license offices",
+    "At any state police station",
+    "At any local city hall office"
+   ],
+   "correct_idx": 1,
+   "answer": "Through the county sheriff's driver's license offices",
+   "quote": "WHERE TO GET AN IDAHO CREDENTIAL\nIdaho driver's licenses, ID cards, and instruction permits are\nissued through the county sheriff's driver's license offices. The\nlist of office locations and phone numbers can be found at itd.",
+   "chip": "ID § 1.4 WHERE TO GET AN IDAHO CREDENTIAL",
+   "section": "license"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "ID § 3.4",
+   "kind": "recall",
+   "prompt": "You approach a traffic signal with a steady red arrow pointing to your right. What should you do?",
+   "options": [
+    "Signal other drivers and turn right as soon as it is safe.",
+    "Wait until the light changes to green or yellow before turning right.",
+    "Turn right immediately if no vehicles are in the intersection.",
+    "Proceed through the intersection as soon as the light turns yellow."
+   ],
+   "correct_idx": 1,
+   "answer": "Wait until the light changes to green or yellow before turning right.",
+   "quote": "Steady Red Arrow: While the steady red arrow\nindication is displayed, no turn is permitted in the\ndirection of the arrow until a green or yellow light\nindication allows movement.\nYellow Light: A yellow light means caution.",
+   "chip": "ID § 3.4 Steady Red Arrow While the steady red arrow",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "ID § 3.4",
+   "kind": "recall",
+   "prompt": "You are turning left on a green arrow, but the signal changes to a solid yellow arrow. What should you do if you have not yet entered the intersection?",
+   "options": [
+    "Accelerate to clear the intersection quickly.",
+    "Continue through the intersection at a reduced speed.",
+    "Come to a safe stop before reaching the stop line if possible.",
+    "Signal other drivers and proceed with caution."
+   ],
+   "correct_idx": 2,
+   "answer": "Come to a safe stop before reaching the stop line if possible.",
+   "quote": "Solid Yellow Arrow: The solid yellow indication with an\narrow means the signal for the turn is changing. If you\nhave not entered the intersection and you can come to\na safe stop, you should do so. If you are already in the\nintersection, you should continue the turn and clear the\nintersection safely.",
+   "chip": "ID § 3.4 Steady Red Arrow While the steady red arrow",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "ID § 6.5",
+   "kind": "recall",
+   "prompt": "What must a person under 18 provide to have the 'DONOR' designation added to their Idaho driver's license or ID card?",
+   "options": [
+    "A $2 donation to the organ donation fund",
+    "A completed application form signed by a healthcare provider",
+    "Proof of residency in Idaho for at least one year",
+    "Consent from their parent or adult guardian"
+   ],
+   "correct_idx": 3,
+   "answer": "Consent from their parent or adult guardian",
+   "quote": "If you're under 18 years\nof age you must have consent from your parent or adult\nguardian to be an organ donor. Organ donor information\ncan be found at yesIdaho.org.",
+   "chip": "ID § 6.5 DESIGNATIONS ADDED TO CREDENTIALS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "ID § 6.5",
+   "kind": "recall",
+   "prompt": "Under what condition can a person request the notation 'permanently disabled' on their Idaho driver's license?",
+   "options": [
+    "If they have a temporary disability and provide a doctor's note stating the condition will last more than six months, and submit a completed application form to the Idaho Transportation Department.",
+    "If they have a permanent disability and provide written certification from a licensed physician verifying the impairment qualifies as a permanent disability under Idaho Code, section 49-117.",
+    "If they have a permanent disability and provide a letter from a family member confirming the disability, along with a notarized statement from a healthcare provider.",
+    "If they have a permanent disability and submit a self-declaration form without any medical verification, and claim the condition is recognized by the state as a permanent disability."
+   ],
+   "correct_idx": 1,
+   "answer": "If they have a permanent disability and provide written certification from a licensed physician verifying the impairment qualifies as a permanent disability under Idaho Code, section 49-117.",
+   "quote": "Presents written certification from a licensed\nphysician, licensed physician's assistant, or licensed\nadvanced-practice professional nurse verifying\nthat the person's stated impairment qualifies as a\npermanent disability as provided in Idaho Code,\nsection 49-117, and\n\nITD determines that the person meets all other\nrequirements for issuance of a driver's license,\ninstruction permit, or ID card.",
+   "chip": "ID § 6.5 DESIGNATIONS ADDED TO CREDENTIALS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "ID § 6.5",
+   "kind": "recall",
+   "prompt": "Under what condition can a person have the 'permanent disability' notation added to their driver's license in Idaho?",
+   "options": [
+    "By registering with the Selective Service System between the ages of 18 and 25.",
+    "By stating that they have not registered for Selective Service during a driver's license application.",
+    "By presenting the corresponding registration document to the county driver's license office.",
+    "By applying for a non-expiring disability placard through the Department of Transportation."
+   ],
+   "correct_idx": 2,
+   "answer": "By presenting the corresponding registration document to the county driver's license office.",
+   "quote": "Individuals who have received non-expiring disability\nplacards or disability license plates may present\nthe corresponding registration document to the\ncounty driver's license office to have the \"permanent\ndisability\" notation included on their driver's license,\ninstruction permit, or ID card.",
+   "chip": "ID § 6.5 DESIGNATIONS ADDED TO CREDENTIALS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "ID § 5.5",
+   "kind": "recall",
+   "prompt": "Under Idaho law, how long must a driver provide proof of financial responsibility if they are required to do so due to a first-time violation of the no-insurance laws?",
+   "options": [
+    "For three years",
+    "For five years",
+    "For two years",
+    "For one year"
+   ],
+   "correct_idx": 3,
+   "answer": "For one year",
+   "quote": "Additionally, if you violate Idaho's no-insurance laws, you will\nbe required to provide proof of financial responsibility for one\nyear for a first offense. If you commit a second offense in a five-year period, you will be required to provide proof of financial\nresponsibility for three years.",
+   "chip": "ID § 5.5 IGNITION INTERLOCK DEVICE",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "ID § 5.5",
+   "kind": "recall",
+   "prompt": "After a license suspension ends in Idaho, what must a driver do to get their driving privileges back?",
+   "options": [
+    "Contact the Idaho Department of Motor Vehicles and provide proof of insurance.",
+    "Submit a written appeal to the local court and pay a $25.00 fee.",
+    "Apply to the Idaho Transportation Department in Boise and pay a reinstatement fee.",
+    "Attend a driver safety course and request a license renewal online."
+   ],
+   "correct_idx": 2,
+   "answer": "Apply to the Idaho Transportation Department in Boise and pay a reinstatement fee.",
+   "quote": "When your suspension or revocation period ends, you may\nget your driving privileges back by applying to the Idaho\nTransportation Department in Boise. You will be required to\npay a reinstatement fee of $25.00 to $285.00, depending upon\nthe nature of the suspension.",
+   "chip": "ID § 5.5 IGNITION INTERLOCK DEVICE",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "ID § 5.5",
+   "kind": "recall",
+   "prompt": "Under Idaho law, which of the following is required for a driver who has been convicted of driving under the influence and is operating a vehicle?",
+   "options": [
+    "The driver must have an ignition interlock device installed in any vehicle they drive, unless the court orders otherwise.",
+    "The driver is not required to use the device if they are driving a vehicle owned by a family member.",
+    "The driver must pay for the installation and maintenance of the device, but not the monthly fees.",
+    "The driver is only required to have the device installed if their license suspension was due to a DUI conviction."
+   ],
+   "correct_idx": 0,
+   "answer": "The driver must have an ignition interlock device installed in any vehicle they drive, unless the court orders otherwise.",
+   "quote": "If you have been convicted of driving under the influence, you\nwill be required to have an ignition interlock device installed in\nany vehicle that you drive, unless the court orders otherwise.",
+   "chip": "ID § 5.5 IGNITION INTERLOCK DEVICE",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "ID § 1.5",
+   "kind": "recall",
+   "prompt": "If a 16-year-old driver has a valid driver's license in Idaho, how many unrelated passengers under the age of 17 can they have in the vehicle during the first 6 months after getting their license?",
+   "options": [
+    "Up to two unrelated passengers under 17 can be in the vehicle.",
+    "No passengers under 17 can be in the vehicle, regardless of relation.",
+    "Only one unrelated passenger under 17 can be in the vehicle.",
+    "As many passengers under 17 as possible can be in the vehicle."
+   ],
+   "correct_idx": 2,
+   "answer": "Only one unrelated passenger under 17 can be in the vehicle.",
+   "quote": "RESTRICTION WHEN UNDER 17\nDuring the first 6 months from the date the license was issued,\nthe number of passengers in the vehicle who are under the\nage of 17 shall be limited to not more than one passenger,\nunless the passenger(s) are related to the driver by blood,\nadoption or marriage.",
+   "chip": "ID § 1.5 Knowledge Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "ID § 1.5",
+   "kind": "recall",
+   "prompt": "Under what condition is a person with a Class D Instruction Permit allowed to drive outside of daylight hours?",
+   "options": [
+    "When the driver has completed a driver training course and is accompanied by an adult with a valid driver's license.",
+    "When the driver is 18 years of age or older and has completed a driver training course with a licensed instructor.",
+    "When a licensed driver who is at least 21 years of age is sitting in the front seat beside them.",
+    "When the driver is accompanied by any adult with a valid driver's license and is 18 years of age or older."
+   ],
+   "correct_idx": 2,
+   "answer": "When a licensed driver who is at least 21 years of age is sitting in the front seat beside them.",
+   "quote": "RESTRICTION WHEN UNDER 16\nDaylight only travel is allowed unless you have a valid licensed\ndriver who is at least 21 years of age sitting in the front seat\nbeside you. Daylight is defined as 5:00a to 10:00p local time.",
+   "chip": "ID § 1.5 Knowledge Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "ID § 1.5",
+   "kind": "recall",
+   "prompt": "Under Idaho law, who must sign as the liability signer when applying for a driver training permit if the applicant is under 18?",
+   "options": [
+    "The applicant's employer or school principal",
+    "A sibling who is at least 21 years old",
+    "A parent or guardian who has verifiable custody or guardianship",
+    "A licensed driving instructor who has completed the training program"
+   ],
+   "correct_idx": 2,
+   "answer": "A parent or guardian who has verifiable custody or guardianship",
+   "quote": "All applicants under the age of 18 must have a parent\nor guardian, who has verifiable custody of guardianship, sign\nas the liability signer, assuming the obligation of the applicant.\nAt 18 years of age, you may apply for a Class D Instruction\nPermit without a liability signer.",
+   "chip": "ID § 1.5 Knowledge Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "ID § 3.5",
+   "kind": "recall",
+   "prompt": "You are approaching a crosswalk with a pedestrian hybrid beacon. The signal light is unlit, and no one is in the crosswalk. What should you do?",
+   "options": [
+    "Slow down and prepare to stop immediately.",
+    "Turn right without checking for pedestrians.",
+    "Stop and wait for the light to turn red.",
+    "Proceed only if the crosswalk is clear."
+   ],
+   "correct_idx": 3,
+   "answer": "Proceed only if the crosswalk is clear.",
+   "quote": "The signal light the driver sees is unlit and they may\nproceed if the crosswalk is clear.",
+   "chip": "ID § 3.5 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "ID § 3.5",
+   "kind": "recall",
+   "prompt": "When may a driver cross a double solid yellow line according to the rules?",
+   "options": [
+    "When passing a slower vehicle in the opposite lane.",
+    "Only when turning left into or out of a driveway or entrance to a business.",
+    "When the traffic signal indicates it is safe to do so.",
+    "At any time if the road is clear and no other vehicles are present."
+   ],
+   "correct_idx": 1,
+   "answer": "Only when turning left into or out of a driveway or entrance to a business.",
+   "quote": "A driver can\ncross a double yellow line when turning\nleft into or out of a driveway or entrance to\na business. No passing is allowed.\nPAVEMENT MARKINGS",
+   "chip": "ID § 3.5 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "ID § 6.6",
+   "kind": "recall",
+   "prompt": "What must a driver with a lens restriction on their Idaho driver's license do when operating a motor vehicle?",
+   "options": [
+    "Wear glasses or contacts only during the day.",
+    "Only wear glasses or contacts if the weather is poor.",
+    "Wear glasses or contacts only when driving on highways.",
+    "Always wear glasses or contacts when operating a motor vehicle."
+   ],
+   "correct_idx": 3,
+   "answer": "Always wear glasses or contacts when operating a motor vehicle.",
+   "quote": "If a lens restriction is placed on your driver's\nlicense, you must always wear your glasses or contacts when\noperating a motor vehicle or you may be cited and have your\ndriving privileges suspended.",
+   "chip": "ID § 6.6 LOST OR STOLEN CREDENTIAL",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "ID § 5.6",
+   "kind": "recall",
+   "prompt": "Which behavior is a common sign that a driver may be impaired by alcohol?",
+   "options": [
+    "Keeping a consistent distance from other vehicles",
+    "Changing lanes frequently without signaling",
+    "Maintaining a steady speed in heavy traffic",
+    "Making sudden stops at traffic signs or lights"
+   ],
+   "correct_idx": 3,
+   "answer": "Making sudden stops at traffic signs or lights",
+   "quote": "Quick stops: Drinking drivers may make sudden stops at\ntraffic signs or lights, rather than easing up to them.",
+   "chip": "ID § 5.6 IS BEER SAFER THAN HARD LIQUOR",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "ID § 1.6",
+   "kind": "recall",
+   "prompt": "What must a Canadian CDL holder do to apply for an Idaho CDL if they reside in Idaho?",
+   "options": [
+    "Take the Class D knowledge test and provide a driving record older than 30 days.",
+    "Provide a driving record no older than 30 days and take the Class D knowledge test.",
+    "Submit a valid U.S. driver's license and take only the motorcycle knowledge test.",
+    "Take the motorcycle rider training course and pass the Class D knowledge test."
+   ],
+   "correct_idx": 1,
+   "answer": "Provide a driving record no older than 30 days and take the Class D knowledge test.",
+   "quote": "When\nsurrendering a CDL issued in Mexico or Canada you must\nprovide a driving record no older than 30 days. You will be\nrequired to take the Class D knowledge test and the required\ntest(s) for any additional endorsements you want added to\nyour CDL.",
+   "chip": "ID § 1.6 Knowledge Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "ID § 1.6",
+   "kind": "recall",
+   "prompt": "When a foreign applicant under 17 years of age applies for an Idaho Class D driver's license, what is a requirement during the supervised instruction period?",
+   "options": [
+    "The driver must be accompanied by a valid licensed driver at least 21 years of age who is occupying the back seat beside the driver.",
+    "The driver must be accompanied by a valid licensed driver at least 18 years of age who is occupying the front seat beside the driver.",
+    "The driver must be accompanied by a valid licensed driver at least 21 years of age who is occupying the front seat beside the driver.",
+    "The driver must be accompanied by a valid licensed driver at least 21 years of age who is occupying the front seat alone in the vehicle."
+   ],
+   "correct_idx": 2,
+   "answer": "The driver must be accompanied by a valid licensed driver at least 21 years of age who is occupying the front seat beside the driver.",
+   "quote": "Under this program, you\nwill be required to complete a minimum 6-month, violation-free supervised instruction period, during which you must:\nBe accompanied by a valid licensed driver at least 21\nyears of age who is occupying the front seat beside the\ndriver (no other passengers are allowed in the front seat).",
+   "chip": "ID § 1.6 Knowledge Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0079",
+   "unit_id": "ID § 1.6",
+   "kind": "recall",
+   "prompt": "If you are a foreign driver from Germany applying for an Idaho Class D driver's license and have not been issued a CDL in any jurisdiction, what is required of you?",
+   "options": [
+    "You must surrender your foreign driver's license and take the skills test.",
+    "You are not required to surrender your foreign driver's license or take the skills test.",
+    "You must surrender your foreign driver's license but are not required to take the skills test.",
+    "You must take the skills test but are not required to surrender your foreign driver's license."
+   ],
+   "correct_idx": 1,
+   "answer": "You are not required to surrender your foreign driver's license or take the skills test.",
+   "quote": "Drivers from\n\nGermany do not have to surrender their license or take the\nskills test. All other foreign drivers must take a skills test.",
+   "chip": "ID § 1.6 Knowledge Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0080",
+   "unit_id": "ID § 3.6",
+   "kind": "recall",
+   "prompt": "When a driver is turning right at an intersection with a dashed bike lane line, what should they do?",
+   "options": [
+    "Merge to the left immediately without checking for bicyclists, assuming they will move out of the way.",
+    "Merge to the right only after yielding to any bicyclist already in the bike lane.",
+    "Ignore the bike lane and turn directly from the center lane, even if bicyclists are present.",
+    "Signal to bicyclists to move out of the way before merging, assuming they will comply."
+   ],
+   "correct_idx": 1,
+   "answer": "Merge to the right only after yielding to any bicyclist already in the bike lane.",
+   "quote": "Dashed Bike Lane Lines - The dashed\nbike lane line indicates that drivers turning\nright can merge to the right and bicyclists\nturning left can merge to the left. These\nare always found at intersections or some\ndriveway areas.",
+   "chip": "ID § 3.6 Shared Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0081",
+   "unit_id": "ID § 3.6",
+   "kind": "recall",
+   "prompt": "When driving through an intersection with a green-painted bicycle lane, what should a driver be especially aware of?",
+   "options": [
+    "The green paint is for decorative purposes only and has no effect on traffic rules.",
+    "The green paint indicates a no-turn zone for all vehicles.",
+    "Bicycles are only allowed to use the green-painted lane during certain hours.",
+    "Bicycles may be present in the lane, and vehicles may cross the bike lane in this area."
+   ],
+   "correct_idx": 3,
+   "answer": "Bicycles may be present in the lane, and vehicles may cross the bike lane in this area.",
+   "quote": "Drivers must\nbe aware that bikes may be present and\nbicyclists must be aware that vehicles\ncross the bike lane in this area.\nINTERSECTIONS",
+   "chip": "ID § 3.6 Shared Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0082",
+   "unit_id": "ID § 3.6",
+   "kind": "recall",
+   "prompt": "When may you legally drive in a shared center lane marked by a solid and yellow dashed line on each side?",
+   "options": [
+    "Only to make a left turn or U-turn from either direction of travel.",
+    "To pass a slower vehicle in the same lane when there is no oncoming traffic.",
+    "To change lanes when traffic is heavy and there is no other available lane.",
+    "To avoid traffic congestion ahead by temporarily using the shared center lane for travel."
+   ],
+   "correct_idx": 0,
+   "answer": "Only to make a left turn or U-turn from either direction of travel.",
+   "quote": "Shared Lanes - Center lanes are\nreserved for making left turns (or U-turns\nwhen they are permitted) from either\ndirection of travel. Shared center lanes\nare marked on each side by a solid and\nyellow dashed lines.",
+   "chip": "ID § 3.6 Shared Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0083",
+   "unit_id": "ID § 6.7",
+   "kind": "recall",
+   "prompt": "Who is required to take a skills test?",
+   "options": [
+    "Those who have failed the knowledge test twice",
+    "Those who have passed the knowledge test only",
+    "Those who apply for a class D driver's license",
+    "Those who are under 18 years of age"
+   ],
+   "correct_idx": 2,
+   "answer": "Those who apply for a class D driver's license",
+   "quote": "Who is required to take a skills test? Those who:",
+   "chip": "ID § 6.7 THREE (3) DAYS TO RETEST",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0084",
+   "unit_id": "ID § 5.7",
+   "kind": "recall",
+   "prompt": "Which of the following is a strategy recommended in the manual to prevent impaired driving?",
+   "options": [
+    "Drive slowly and avoid using any drugs or alcohol before driving.",
+    "Consume alcohol in moderation and rely on experience to stay safe.",
+    "Attend a party where drugs and alcohol are present but avoid using them.",
+    "Offer to be a designated driver and have a designated driver take all car keys."
+   ],
+   "correct_idx": 3,
+   "answer": "Offer to be a designated driver and have a designated driver take all car keys.",
+   "quote": "DRIVING\nOffer to be a designated driver.\nHave a designated driver take all car keys.",
+   "chip": "ID § 5.7 OPEN CONTAINER LAW",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0085",
+   "unit_id": "ID § 5.7",
+   "kind": "recall",
+   "prompt": "Under Idaho's open container law, where must an unsealed alcoholic beverage container be stored in a vehicle if there is no trunk?",
+   "options": [
+    "In the passenger seat",
+    "On the dashboard",
+    "Behind the last upright seat",
+    "In the glove compartment"
+   ],
+   "correct_idx": 2,
+   "answer": "Behind the last upright seat",
+   "quote": "To transport any unsealed alcoholic\nbeverages in a vehicle, the container must be in the trunk or\nbehind the last upright seat if there is no trunk.\nDRUGS & DRIVING",
+   "chip": "ID § 5.7 OPEN CONTAINER LAW",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0086",
+   "unit_id": "ID § 5.7",
+   "kind": "recall",
+   "prompt": "What should a driver do if a prescription drug causes drowsiness or affects their ability to drive?",
+   "options": [
+    "Increase the dosage to reduce drowsiness.",
+    "Take the drug and drive only during the day.",
+    "Let someone else drive while taking the drug.",
+    "Continue driving as long as the drug does not cause dizziness."
+   ],
+   "correct_idx": 2,
+   "answer": "Let someone else drive while taking the drug.",
+   "quote": "If so, let someone else drive\nwhile you are taking the drug.\nOver-the-counter drugs: Over-the-counter drugs\ninclude such things as pain relievers, lozenges, and\ncough and cold remedies.",
+   "chip": "ID § 5.7 OPEN CONTAINER LAW",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0087",
+   "unit_id": "ID § 1.7",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in Idaho and providing a birth certificate with a different name than your current legal name, what additional document must be submitted?",
+   "options": [
+    "An original citizenship/naturalization document",
+    "A valid U.S. Passport or U.S. Passport card",
+    "A certified marriage certificate or court ordered name change document",
+    "An out-of-state issued driver's license expired less than 5 years"
+   ],
+   "correct_idx": 2,
+   "answer": "A certified marriage certificate or court ordered name change document",
+   "quote": "If the birth certificate does not match your current name (such\nas maiden name vs. married named) a secondary document,\nsuch as a certified marriage certificate from Table 2, must be\nprovided.",
+   "chip": "ID § 1.7 Manual excerpt 8",
+   "section": "license"
+  },
+  {
+   "id": "pm.0088",
+   "unit_id": "ID § 1.7",
+   "kind": "recall",
+   "prompt": "Which of the following is an acceptable form of identification for a minor child under the age of 18 when applying for a driver privilege card in Idaho?",
+   "options": [
+    "A driver's license from another state",
+    "A school ID with a photo",
+    "A certified original birth certificate",
+    "A photocopy of a parent's photo ID"
+   ],
+   "correct_idx": 2,
+   "answer": "A certified original birth certificate",
+   "quote": "Minor children (under the age of 18) do not need a photo ID.",
+   "chip": "ID § 1.7 Manual excerpt 8",
+   "section": "license"
+  },
+  {
+   "id": "pm.0089",
+   "unit_id": "ID § 1.7",
+   "kind": "recall",
+   "prompt": "Which of the following items is acceptable as proof of identity for a driver's permit application in Idaho?",
+   "options": [
+    "A driver's license from another state that is more than 1 year expired",
+    "A college yearbook with a photo",
+    "A personal identification card from a private company",
+    "A junior or senior high school photo card"
+   ],
+   "correct_idx": 3,
+   "answer": "A junior or senior high school photo card",
+   "quote": "Native American ID card with photo\nTransportation Workers Identity Credential (TWIC)\nJunior or senior high school (not college or university)\nphoto card",
+   "chip": "ID § 1.7 Manual excerpt 8",
+   "section": "license"
+  },
+  {
+   "id": "pm.0090",
+   "unit_id": "ID § 3.7",
+   "kind": "recall",
+   "prompt": "When entering a roundabout, what must a driver do according to the rules?",
+   "options": [
+    "Yield to traffic on your left already in the roundabout.",
+    "Take the first exit and continue straight through the intersection.",
+    "Make a left turn directly from the entrance to the roundabout.",
+    "Ignore all traffic signs and pavement markings when entering."
+   ],
+   "correct_idx": 0,
+   "answer": "Yield to traffic on your left already in the roundabout.",
+   "quote": "In a roundabout intersection,\nall drivers must yield the right-of-way to vehicles that are\nalready in the circle.",
+   "chip": "ID § 3.7 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0091",
+   "unit_id": "ID § 3.7",
+   "kind": "recall",
+   "prompt": "When making a left turn in a thru-turn intersection, what should a driver do after going through the intersection?",
+   "options": [
+    "Stop and wait for a traffic signal to change before proceeding, then continue straight through the intersection without making a turn.",
+    "Turn left immediately at the first available opportunity, but only if there is no oncoming traffic and the way is clear.",
+    "Merge into the nearest through lane and continue straight, avoiding any attempt to make a left turn until the next intersection.",
+    "Continue through the intersection, perform a U-turn downstream at the next traffic signal, and make a right turn."
+   ],
+   "correct_idx": 3,
+   "answer": "Continue through the intersection, perform a U-turn downstream at the next traffic signal, and make a right turn.",
+   "quote": "To complete a left turn in a thru-turn intersection, continue\nthrough the intersection, perform a U-turn downstream at the\nnext traffic signal from the traffic signal/intersection you just\nwent through, as directed by lane markings, head back toward\nthe intersection, and make a right turn.",
+   "chip": "ID § 3.7 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0092",
+   "unit_id": "ID § 6.8",
+   "kind": "recall",
+   "prompt": "What must a driver provide to the skills test examiner if they are not the owner of the vehicle being used for the test?",
+   "options": [
+    "A signed agreement from the vehicle owner stating they will not use the vehicle during the test.",
+    "Permission to use the vehicle, either in written format or verbally in person.",
+    "A phone call from the vehicle owner granting permission to use the vehicle.",
+    "A copy of the vehicle registration and insurance documents."
+   ],
+   "correct_idx": 1,
+   "answer": "Permission to use the vehicle, either in written format or verbally in person.",
+   "quote": "Vehicle Permission (written or verbal in person): If\nyou are not the owner of the vehicle being used for the\nskills test, permission to use the vehicle must be provided\nto the skills test examiner either in written format or\nin person verbally. (Permission over the phone is not\nacceptable.)",
+   "chip": "ID § 6.8 RESTRICTED SKILLS TEST",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0093",
+   "unit_id": "ID § 6.8",
+   "kind": "recall",
+   "prompt": "What should a driver do if they need a restricted skills test during their driver's permit exam?",
+   "options": [
+    "Ask the examiner to adjust the test route during the test, without prior notification or discussion of restrictions.",
+    "Contact the DMV directly to request a restricted skills test, rather than informing the skills test examiner.",
+    "Notify the skills test examiner before the test if they require or would like a restricted skills test.",
+    "Complete the entire skills test route without any modifications, even if you have specific restrictions or limitations."
+   ],
+   "correct_idx": 2,
+   "answer": "Notify the skills test examiner before the test if they require or would like a restricted skills test.",
+   "quote": "RESTRICTED SKILLS TEST:\nNotify the skills test examiner if you require or would like a\nrestricted skills test. Restricted skills tests are for applicants\nwho are unable to drive outside of their specific restrictions or\nproposed restrictions or only want to drive to and from certain\nlocations.",
+   "chip": "ID § 6.8 RESTRICTED SKILLS TEST",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0094",
+   "unit_id": "ID § 1.8",
+   "kind": "recall",
+   "prompt": "What must a driver do first if they want to change their name on their Idaho driver's license?",
+   "options": [
+    "Submit a change of address form to the Idaho Transportation Department within 30 days of moving to a new location.",
+    "Send a copy of their new name to the Idaho Transportation Department by email as part of an address update request.",
+    "Contact the county driver's license office to schedule a new photo session when renewing their license.",
+    "Update their name with the Social Security Administration before applying for a duplicate license."
+   ],
+   "correct_idx": 3,
+   "answer": "Update their name with the Social Security Administration before applying for a duplicate license.",
+   "quote": "Note: your name must\nbe updated with the Social Security Administration prior to\napplying for a duplicate.",
+   "chip": "ID § 1.8 NAME CHANGE ON CREDENTIAL",
+   "section": "license"
+  },
+  {
+   "id": "pm.0095",
+   "unit_id": "ID § 1.8",
+   "kind": "recall",
+   "prompt": "Under what condition can you update your address on your driver's license without applying for a duplicate?",
+   "options": [
+    "If you only need to update your mailing address, not your physical address",
+    "If you move to a new city but keep the same mailing address",
+    "If you are eligible to renew your driver's license or ID card",
+    "If you provide a post office box as your physical address"
+   ],
+   "correct_idx": 2,
+   "answer": "If you are eligible to renew your driver's license or ID card",
+   "quote": "If you would like an address change to show on your actual\ndriver's license or ID card, you will need to apply for a duplicate,\nunless you are eligible to renew the driver's license or ID card.",
+   "chip": "ID § 1.8 NAME CHANGE ON CREDENTIAL",
+   "section": "license"
+  },
+  {
+   "id": "pm.0096",
+   "unit_id": "ID § 3.8",
+   "kind": "recall",
+   "prompt": "When turning left to exit the interstate in Idaho, where should a driver make the left turn onto the highway?",
+   "options": [
+    "On the right side of the road after passing through the second traffic signal",
+    "At the first traffic signal on the entrance to the interchange",
+    "Before reaching the bridge, in the left lane of the overpass",
+    "After crossing the bridge and reaching the opposite side of the road"
+   ],
+   "correct_idx": 3,
+   "answer": "After crossing the bridge and reaching the opposite side of the road",
+   "quote": "Once they cross the bridge, they will make a left-hand\nturn onto the highway.\nMAP OF IDAHO HIGHWAYS",
+   "chip": "ID § 3.8 Walking or Bicycling",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0097",
+   "unit_id": "ID § 3.7",
+   "kind": "recall",
+   "prompt": "When exiting an interstate in the left lane, what should a driver do immediately after merging into traffic?",
+   "options": [
+    "Assume crosswalks are only for bicyclists and do not need to be watched for pedestrians.",
+    "Use hand gestures to signal other drivers to move out of the way immediately.",
+    "Watch for pedestrians who may be using the signalized pedestrian crossing.",
+    "Accelerate quickly to merge into the nearest lane and avoid slowing down."
+   ],
+   "correct_idx": 2,
+   "answer": "Watch for pedestrians who may be using the signalized pedestrian crossing.",
+   "quote": "Watch for pedestrians.",
+   "chip": "ID § 3.7 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0098",
+   "unit_id": "ID § 6.9",
+   "kind": "recall",
+   "prompt": "According to Idaho law, what must parents do to properly protect children 6 years of age or younger in a non-commercial motor vehicle?",
+   "options": [
+    "Use approved safety seats that meet federal safety standards.",
+    "Place a thick blanket over the child's safety seat for comfort.",
+    "Secure the child using only a regular seatbelt without a safety seat.",
+    "Allow children to sit in the front seat with the seatbelt fastened."
+   ],
+   "correct_idx": 0,
+   "answer": "Use approved safety seats that meet federal safety standards.",
+   "quote": "Proper protection means:\nUsing approved safety seats (seats that meet federal\nsafety standards)",
+   "chip": "ID § 6.9 Windshield & Visibility",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0099",
+   "unit_id": "ID § 6.9",
+   "kind": "recall",
+   "prompt": "What requirement does the Idaho driver's manual specify for the rear view mirror in all motor vehicles?",
+   "options": [
+    "All motor vehicles must have a rear view mirror that provides a view of the highway for at least 150 feet to the rear.",
+    "All motor vehicles must have a rear view mirror that provides a view of the highway for at least 200 feet to the rear.",
+    "All motor vehicles must have a rear view mirror that provides a view of the highway for at least 100 feet to the rear.",
+    "All motor vehicles must have a rear view mirror that provides a view of the highway for at least 250 feet to the rear."
+   ],
+   "correct_idx": 1,
+   "answer": "All motor vehicles must have a rear view mirror that provides a view of the highway for at least 200 feet to the rear.",
+   "quote": "Mirrors: All motor vehicles must have a rear view mirror\nthat provides a view of the highway for at least 200 feet\nto the rear. If a load or trailer obscures the driver's normal\nview through the rear window, the vehicle must have two\nadditional mirrors, one on each side of the vehicle.",
+   "chip": "ID § 6.9 Windshield & Visibility",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0100",
+   "unit_id": "ID § 6.9",
+   "kind": "recall",
+   "prompt": "When driving in Idaho, what must a driver ensure about the windshield?",
+   "options": [
+    "The windshield can have temporary stickers placed on it as long as they are not near the center of the windshield.",
+    "The windshield must be kept free of frost, snow, dirt, or anything else that obscures the driver's visibility.",
+    "The windshield may be covered with a decorative hanging as long as it does not block the side mirrors.",
+    "The windshield can have small amounts of snow as long as it does not cover the rearview mirror."
+   ],
+   "correct_idx": 1,
+   "answer": "The windshield must be kept free of frost, snow, dirt, or anything else that obscures the driver's visibility.",
+   "quote": "Be kept free of frost, snow, dirt or anything else that\nobscures the driver's visibility",
+   "chip": "ID § 6.9 Windshield & Visibility",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0101",
+   "unit_id": "ID § 1.9",
+   "kind": "recall",
+   "prompt": "What should you do if you find your original driver's license after a duplicate has been issued in Idaho?",
+   "options": [
+    "You may use the original license until it expires.",
+    "You can keep both the original and the duplicate license.",
+    "You must destroy it or surrender it to the county driver's license office.",
+    "You should mail the original to the Department of Transportation."
+   ],
+   "correct_idx": 2,
+   "answer": "You must destroy it or surrender it to the county driver's license office.",
+   "quote": "If you find your lost driver's\nlicense or ID card after a duplicate has been issued, it must be\ndestroyed, or surrendered to the county driver's license office.\nThe new duplicate driver's license or ID card issued to you is\nthe driver's license that should be retained.",
+   "chip": "ID § 1.9 RENEWALS",
+   "section": "license"
+  },
+  {
+   "id": "pm.0102",
+   "unit_id": "ID § 1.9",
+   "kind": "recall",
+   "prompt": "When may a driver who is 21 years of age or older renew their Idaho Class D or CDL driver's license in person?",
+   "options": [
+    "Up to 18 months before the expiration date, unless they have a hazardous materials endorsement on their CDL.",
+    "Up to 12 months before the expiration date, unless they have a hazardous materials endorsement on their CDL.",
+    "Up to 30 months before the expiration date, unless they have a hazardous materials endorsement on their CDL.",
+    "Up to 25 months before the expiration date, unless they have a hazardous materials endorsement on their CDL."
+   ],
+   "correct_idx": 3,
+   "answer": "Up to 25 months before the expiration date, unless they have a hazardous materials endorsement on their CDL.",
+   "quote": "RENEWALS\nIf you are 21 years of age or older, you may renew your Idaho\nClass D or CDL driver's license in person up to 25 months\nbefore the expiration date, unless you have a hazardous\nmaterials endorsement on your CDL.",
+   "chip": "ID § 1.9 RENEWALS",
+   "section": "license"
+  },
+  {
+   "id": "pm.0103",
+   "unit_id": "ID § 1.9",
+   "kind": "recall",
+   "prompt": "If your Idaho driver's license has been expired for 25 months or more, what must you do to renew it?",
+   "options": [
+    "Attend a driver's education course and pass a vision test.",
+    "Provide proof of residency and a valid out-of-state license.",
+    "Take all applicable knowledge and skills tests.",
+    "Submit a paper application and pay a small fee."
+   ],
+   "correct_idx": 2,
+   "answer": "Take all applicable knowledge and skills tests.",
+   "quote": "If the Idaho (Class D or CDL) or out-of-state (Class D only)\ndriver's license has been expired for 25 months or more, you will\nbe required to take all applicable knowledge and skills test(s).",
+   "chip": "ID § 1.9 RENEWALS",
+   "section": "license"
+  },
+  {
+   "id": "pm.0104",
+   "unit_id": "ID § 3.9",
+   "kind": "recall",
+   "prompt": "When approaching a traffic signal with a steady red arrow, what must a driver do before making a turn?",
+   "options": [
+    "Continue through the intersection if the way is clear.",
+    "Slow down and proceed with caution if no vehicles are present.",
+    "Stop completely, as if facing a stop sign, before turning.",
+    "Make the turn immediately if there is no oncoming traffic."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop completely, as if facing a stop sign, before turning.",
+   "quote": "STOP for any steady red arrow indication; it is the same\nas a stop sign. You may not make a turn at the red arrow\nuntil a green or yellow light indication allows movement.",
+   "chip": "ID § 3.9 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0105",
+   "unit_id": "ID § 6.10",
+   "kind": "recall",
+   "prompt": "When may studded snow tires be used in Idaho according to the rules?",
+   "options": [
+    "Only from October 1 to April 30, unless the Idaho Transportation Department adjusts the dates due to weather conditions.",
+    "From November 1 to March 31, unless otherwise stated by the state, and may be used year-round in mountainous regions.",
+    "From September 1 to May 31, regardless of weather conditions, and local authorities may extend the period if needed.",
+    "Only during the months of December through February, as determined by local law and subject to annual review."
+   ],
+   "correct_idx": 0,
+   "answer": "Only from October 1 to April 30, unless the Idaho Transportation Department adjusts the dates due to weather conditions.",
+   "quote": "Studded snow tires may be used only from October\n1 to April 30. Some years, the Idaho Transportation\nDepartment adjusts the dates due to weather conditions.",
+   "chip": "ID § 6.10 View National Highway Traffic Safety Administration's",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0106",
+   "unit_id": "ID § 1.10",
+   "kind": "recall",
+   "prompt": "Under Idaho law, how many points can be removed from a driver's record after completing a Traffic Safety Course (TSC)?",
+   "options": [
+    "A maximum of six (6) points may be removed from your driving record upon completion of a TSC.",
+    "A maximum of five (5) points may be removed from your driving record upon completion of a TSC.",
+    "A maximum of four (4) points may be removed from your driving record upon completion of a TSC.",
+    "A maximum of three (3) points may be removed from your driving record upon completion of a TSC."
+   ],
+   "correct_idx": 2,
+   "answer": "A maximum of four (4) points may be removed from your driving record upon completion of a TSC.",
+   "quote": "A maximum of four (4) points may be removed from your\ndriving record upon completion of a TSC. For points to be\nremoved, the course must be offered by law enforcement\nand accepted by the driver at the time of citation.",
+   "chip": "ID § 1.10 Manual excerpt 11",
+   "section": "license"
+  },
+  {
+   "id": "pm.0107",
+   "unit_id": "ID § 1.10",
+   "kind": "recall",
+   "prompt": "Under Idaho law, which of the following actions can result in the suspension or revocation of a driver's license?",
+   "options": [
+    "Failing to yield to a pedestrian at a crosswalk",
+    "Failing to signal when changing lanes on a highway",
+    "Exceeding the speed limit by 10 mph in a residential area",
+    "Driving while under the influence of alcohol or other drugs"
+   ],
+   "correct_idx": 3,
+   "answer": "Driving while under the influence of alcohol or other drugs",
+   "quote": "Driving while under the influence of alcohol or other drugs",
+   "chip": "ID § 1.10 Manual excerpt 11",
+   "section": "license"
+  },
+  {
+   "id": "pm.0108",
+   "unit_id": "ID § 3.10",
+   "kind": "recall",
+   "prompt": "When must you stop if you are driving on a highway and an emergency vehicle is approaching with flashing lights and a siren?",
+   "options": [
+    "You must pull over to the nearest edge or curb on the right side of the highway and remain stopped until the emergency vehicle has passed.",
+    "You must slow down but may continue driving unless the emergency vehicle signals you to stop, and you must not stop unless it is within 100 feet of your vehicle.",
+    "You must stop only if the emergency vehicle is traveling in the opposite direction and is within 200 feet of your vehicle.",
+    "You must stop only if the emergency vehicle is within 50 feet of your vehicle and is traveling in the same direction as you."
+   ],
+   "correct_idx": 0,
+   "answer": "You must pull over to the nearest edge or curb on the right side of the highway and remain stopped until the emergency vehicle has passed.",
+   "quote": "STOP for emergency or police vehicles sounding a siren\nor flashing red or blue lights. Pull over to the nearest\nedge or curb on the right side of the highway and clear of\nany intersection, and remain stopped until the emergency\nvehicle has passed, or the police officer has indicated\nyou may proceed.",
+   "chip": "ID § 3.10 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0109",
+   "unit_id": "ID § 3.10",
+   "kind": "recall",
+   "prompt": "When approaching a steady red circular traffic signal on a highway with four or more lanes, under what condition are you NOT required to stop?",
+   "options": [
+    "You are traveling in the opposite direction on a highway with three lanes if two lanes are going in each direction.",
+    "You are traveling in the opposite direction on a highway with four or more lanes if three lanes are going in each direction.",
+    "You are traveling in the opposite direction on a highway with four or more lanes if two lanes are going in each direction.",
+    "You are traveling in the same direction on a highway with four or more lanes if two lanes are going in each direction."
+   ],
+   "correct_idx": 2,
+   "answer": "You are traveling in the opposite direction on a highway with four or more lanes if two lanes are going in each direction.",
+   "quote": "You do not have to stop if you are\ntraveling in the opposite direction on\nhighways with four or more lanes if\ntwo lanes are going in each direction.",
+   "chip": "ID § 3.10 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0110",
+   "unit_id": "ID § 6.11",
+   "kind": "recall",
+   "prompt": "When approaching a railroad crossing where you are required to stop, how far from the nearest rail should you stop?",
+   "options": [
+    "You should stop at least 25 feet away from the nearest rail, but not more than 40 feet",
+    "You should stop exactly 35 feet from the nearest rail, regardless of the situation",
+    "You should stop as close as possible to the rail, but not on the tracks",
+    "No less than 15 feet and no more than 50 feet from the nearest rail"
+   ],
+   "correct_idx": 3,
+   "answer": "No less than 15 feet and no more than 50 feet from the nearest rail",
+   "quote": "When required to stop, you should do so within 50 feet but no\nless than 15 feet from the nearest rail of the crossing.",
+   "chip": "ID § 6.11 Railroad Crossings",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0111",
+   "unit_id": "ID § 6.11",
+   "kind": "recall",
+   "prompt": "What should a driver do when approaching a railroad crossing if the flashing-light signal is not functioning?",
+   "options": [
+    "Assume no train is coming and proceed carefully.",
+    "Look both ways to check for approaching trains.",
+    "Rely on the presence of a stop sign to determine if a train is near.",
+    "Shift gears to ensure the vehicle is ready to move quickly across the tracks."
+   ],
+   "correct_idx": 1,
+   "answer": "Look both ways to check for approaching trains.",
+   "quote": "Look both ways as you approach a railroad crossing,\neven if the flashing-light signal is not functioning.",
+   "chip": "ID § 6.11 Railroad Crossings",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0112",
+   "unit_id": "ID § 1.11",
+   "kind": "recall",
+   "prompt": "What is the penalty for a second conviction for a moving traffic violation under the GDL program?",
+   "options": [
+    "A 120-day suspension of driving privileges.",
+    "A 60-day suspension of driving privileges.",
+    "A 30-day suspension of driving privileges.",
+    "A 90-day suspension of driving privileges."
+   ],
+   "correct_idx": 2,
+   "answer": "A 30-day suspension of driving privileges.",
+   "quote": "A 30-day suspension of driving privileges for a second\nconviction for a moving traffic violation.\nA 60-day suspension of driving privileges for a third or\nsubsequent conviction for a moving traffic violation.",
+   "chip": "ID § 1.11 Manual excerpt 12",
+   "section": "license"
+  },
+  {
+   "id": "pm.0113",
+   "unit_id": "ID § 3.11",
+   "kind": "recall",
+   "prompt": "When should a driver signal for a turn or lane change on a freeway or highway?",
+   "options": [
+    "At least five seconds before turning or changing lanes.",
+    "As soon as the driver sees the turn or lane change is needed.",
+    "Only after completing the turn or lane change.",
+    "At least 100 feet before turning or changing lanes."
+   ],
+   "correct_idx": 0,
+   "answer": "At least five seconds before turning or changing lanes.",
+   "quote": "Signals\nmust start at least 100 feet (in business or residential areas)\nor five seconds (on freeways or highways) before you turn or\nchange lanes. If you plan to turn just beyond an intersection,\nsignal just after you pass through the intersection so you won't\nconfuse other drivers.",
+   "chip": "ID § 3.11 Stopping Behind a Vehicle",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0114",
+   "unit_id": "ID § 3.11",
+   "kind": "recall",
+   "prompt": "When making a right turn at an intersection, what should a driver do to ensure safety and follow the rules?",
+   "options": [
+    "Signal and approach the intersection in the right-hand lane, staying as close to the right curb as is reasonable.",
+    "Signal and approach the intersection in the center lane, staying as close to the middle of the road as is reasonable.",
+    "Signal and approach the intersection in the left lane, staying as close to the left curb as is reasonable.",
+    "Signal and approach the intersection in the right-hand lane, but stay as far from the curb as possible."
+   ],
+   "correct_idx": 0,
+   "answer": "Signal and approach the intersection in the right-hand lane, staying as close to the right curb as is reasonable.",
+   "quote": "Right Turns: Signal and approach the intersection in\nthe right-hand lane, staying as close to the right curb as\nis reasonable. Yield the right-of-way to pedestrians and\nvehicles that have the right-of-way.",
+   "chip": "ID § 3.11 Stopping Behind a Vehicle",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0115",
+   "unit_id": "ID § 3.11",
+   "kind": "recall",
+   "prompt": "When stopping behind another vehicle, what is a safe driving habit to help avoid collisions and allow room to maneuver around a stalled vehicle?",
+   "options": [
+    "Leave enough distance to see the rear tires of the vehicle in front of you.",
+    "Keep your vehicle aligned with the vehicle in front of you.",
+    "Stop as close as possible to the vehicle in front of you.",
+    "Ensure your vehicle is directly behind the vehicle in front of you."
+   ],
+   "correct_idx": 0,
+   "answer": "Leave enough distance to see the rear tires of the vehicle in front of you.",
+   "quote": "When stopping behind another vehicle, a safe driving habit\nis to leave enough distance between the vehicles to see the\nrear tires (where they touch the ground) of the vehicle in front\nof you.",
+   "chip": "ID § 3.11 Stopping Behind a Vehicle",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0116",
+   "unit_id": "ID § 6.12",
+   "kind": "recall",
+   "prompt": "Under what condition is an unattended vehicle on the paved but non-traveled portion of a highway most likely to be subject to towing?",
+   "options": [
+    "If the vehicle is left unattended on private property near a highway but is not visible from the road",
+    "If the vehicle is left unattended during darkness and has no lights on or lit warning devices nearby",
+    "If the vehicle is parked on the traveled portion of the highway during daylight and is not obstructing traffic",
+    "If the vehicle is parked on the traveled portion of the highway during darkness but has its hazard lights on"
+   ],
+   "correct_idx": 1,
+   "answer": "If the vehicle is left unattended during darkness and has no lights on or lit warning devices nearby",
+   "quote": "Unattended vehicles\nthat are off the traveled portion but are on the paved portion\nof a highway create a potential danger to public safety during\ndarkness (especially if the vehicle has no lights on or lit\nwarning devices nearby). Vehicles, if left unattended, must\nbe removed prior to darkness or be subject to towing at the\nowner's expense.",
+   "chip": "ID § 6.12 FATIGUE & HIGHWAY HYPNOSIS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0117",
+   "unit_id": "ID § 6.12",
+   "kind": "recall",
+   "prompt": "You are driving on a busy roadway when an emergency vehicle approaches with flashing lights and a siren. What should you do immediately?",
+   "options": [
+    "Change lanes to the left to let the emergency vehicle pass quickly.",
+    "Pull to the nearest curb or the edge on the right side of the roadway and stop.",
+    "Speed up to get out of the way before the emergency vehicle reaches you.",
+    "Continue driving normally, as emergency vehicles are trained to navigate safely."
+   ],
+   "correct_idx": 1,
+   "answer": "Pull to the nearest curb or the edge on the right side of the roadway and stop.",
+   "quote": "When being approached by an emergency or police vehicle\nsounding a siren or flashing red or blue lights, you must\nimmediately pull to the nearest curb or the edge on the right\nside of the roadway and stop. Remain stopped until the\nemergency vehicle has passed ahead of you.",
+   "chip": "ID § 6.12 FATIGUE & HIGHWAY HYPNOSIS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0118",
+   "unit_id": "ID § 1.12",
+   "kind": "recall",
+   "prompt": "If your Idaho license is suspended by the court, where must you apply for restricted driving privileges?",
+   "options": [
+    "From the Idaho Department of Health and Welfare",
+    "From the local county clerk's office",
+    "From the court that convicted you",
+    "From the Idaho Transportation Department in Boise"
+   ],
+   "correct_idx": 2,
+   "answer": "From the court that convicted you",
+   "quote": "If you are suspended by\nthe court, you must apply for restricted driving privileges from\nthe court that convicted you.",
+   "chip": "ID § 1.12 Manual excerpt 13",
+   "section": "license"
+  },
+  {
+   "id": "pm.0119",
+   "unit_id": "ID § 3.12",
+   "kind": "recall",
+   "prompt": "When may a driver turn left from a one-way street onto another one-way street at a steady red light?",
+   "options": [
+    "After stopping and yielding to traffic behind the vehicle, but not to oncoming traffic.",
+    "After stopping and yielding to pedestrians only, and ignoring all other traffic.",
+    "After stopping and yielding to oncoming traffic only, and ignoring traffic behind the vehicle.",
+    "After stopping and yielding to cross traffic, unless otherwise posted."
+   ],
+   "correct_idx": 3,
+   "answer": "After stopping and yielding to cross traffic, unless otherwise posted.",
+   "quote": "When turning left, from a one-way street, onto a one-way street, you may proceed from\na steady red light after stopping and yielding for cross-traffic, unless otherwise posted.\nU-Turns: U-turns are not legal if no U-turn signs are\nposted.",
+   "chip": "ID § 3.12 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0120",
+   "unit_id": "ID § 3.12",
+   "kind": "recall",
+   "prompt": "When making a left turn from a two-lane road, where should a driver position their vehicle before turning?",
+   "options": [
+    "As far to the left edge of the road as possible, then signal and turn sharply left while moving slowly.",
+    "As far to the right edge of the road as possible, then signal and turn sharply left while moving slowly.",
+    "In the middle of the lane, then signal and turn sharply left while moving slowly.",
+    "In the center of the road, then signal and turn sharply left while moving slowly."
+   ],
+   "correct_idx": 1,
+   "answer": "As far to the right edge of the road as possible, then signal and turn sharply left while moving slowly.",
+   "quote": "Pull to the far right edge\nof the road and stop.",
+   "chip": "ID § 3.12 Traffic Signals",
+   "section": "rules"
+  }
+ ]
+}

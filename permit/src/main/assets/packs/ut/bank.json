@@ -1,0 +1,2039 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "ut_driver_handbook",
+ "sections": {
+  "conditions": 31,
+  "license": 25,
+  "rules": 21,
+  "signs": 5,
+  "freeway": 1,
+  "laws": 24,
+  "vehicle": 12
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "UT § 6.0",
+   "kind": "recall",
+   "prompt": "When operating a bicycle on Utah roads, what responsibility does a bicycle operator have according to the Utah Driver Handbook?",
+   "options": [
+    "A bicycle operator has fewer rights and duties than a motor vehicle operator, and is not held to the same standards of road behavior.",
+    "A bicycle operator is not required to follow any traffic rules or signals, and may ride wherever they choose without regard for safety or legality.",
+    "A bicycle operator must obey the rules of the road and have the same rights and duties as the operator of a motor vehicle or other vehicle.",
+    "A bicycle operator is only required to follow rules that apply specifically to bicycles, and may ignore other traffic regulations when convenient."
+   ],
+   "correct_idx": 2,
+   "answer": "A bicycle operator must obey the rules of the road and have the same rights and duties as the operator of a motor vehicle or other vehicle.",
+   "quote": "A bicycle operator must obey the rules of the road and have the\nsame rights and duties as the operator of a motor vehicle or other vehicle.\nFor additional driver license information, forms, and to test your knowledge with our online written\nknowledge practice test, visit our website at dld.utah.gov.",
+   "chip": "UT § 6.0 STATE OF UTAH",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "UT § 6.0",
+   "kind": "recall",
+   "prompt": "What should a person do to avoid long wait times when visiting the Utah Department of Licensing and Regulation for services?",
+   "options": [
+    "Arrive early and wait in line regardless of appointment status.",
+    "Call the office the day before to request a special time slot.",
+    "Schedule an appointment in advance to reduce wait time.",
+    "Bring multiple forms of identification to expedite the process."
+   ],
+   "correct_idx": 2,
+   "answer": "Schedule an appointment in advance to reduce wait time.",
+   "quote": "Organ Donor Registration\nAppointments should be scheduled for all services to reduce your wait time. Walk-in service\nmay experience much longer wait times due to appointments taking priority. Visit our website\nat dld.utah.gov to schedule your appointment today!",
+   "chip": "UT § 6.0 STATE OF UTAH",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "UT § 1.0",
+   "kind": "recall",
+   "prompt": "Under Utah law, which of the following is a requirement for individuals under 21 operating a motorcycle?",
+   "options": [
+    "Completing a state-approved driving course before riding.",
+    "Obtaining a special permit for electric motorcycles only.",
+    "Registering the motorcycle with the Department of Government Operations.",
+    "Wearing a helmet at all times while operating the motorcycle."
+   ],
+   "correct_idx": 3,
+   "answer": "Wearing a helmet at all times while operating the motorcycle.",
+   "quote": "Requires individuals under 21 to wear a helmet.\nCreates a safety course for operation of certain electrical devices.",
+   "chip": "UT § 1.0 NEW 2026 LAWS",
+   "section": "license"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "UT § 3.0",
+   "kind": "recall",
+   "prompt": "According to the Utah Highway Safety statistics, which of the following is the leading cause of death on Utah highways?",
+   "options": [
+    "Ran off the road",
+    "Reckless driving",
+    "Failed to keep in proper lane",
+    "Failed to yield right-of-way"
+   ],
+   "correct_idx": 2,
+   "answer": "Failed to keep in proper lane",
+   "quote": "THE TOP FIVE LEADING CAUSES OF DEATH ON UTAH HIGHWAYS\n1. Failed to Keep in Proper Lane 23%",
+   "chip": "UT § 3.0 Work Zones",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "UT § 2.0",
+   "kind": "recall",
+   "prompt": "When approaching a railroad crossing with no gate, how far must you stop from the nearest rail before proceeding?",
+   "options": [
+    "Stop exactly 15 feet away from the nearest rail and wait for the gate to be raised, even though there is no gate present.",
+    "Stop more than 15 feet but not more than 50 feet away from the nearest rail until it is safe to continue.",
+    "Stop less than 15 feet from the nearest rail and proceed when the light turns green, ignoring any signals or signs.",
+    "Stop more than 50 feet away from the nearest rail and continue immediately, assuming it is safe to do so without checking for trains."
+   ],
+   "correct_idx": 1,
+   "answer": "Stop more than 15 feet but not more than 50 feet away from the nearest rail until it is safe to continue.",
+   "quote": "Stop\nmore than 15 feet (but not more than 50 feet) away from the nearest rail until it is safe to continue.",
+   "chip": "UT § 2.0 HAND-OVER-HAND STEERING",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "UT § 6.1",
+   "kind": "recall",
+   "prompt": "In Utah, when did driver license renewals change from a 5-year cycle to an 8-year cycle?",
+   "options": [
+    "July 2020",
+    "May 2015",
+    "January 2020",
+    "December 2018"
+   ],
+   "correct_idx": 2,
+   "answer": "January 2020",
+   "quote": "January 2020, driver license renewals extend from a 5-year renewal to an 8-year renewal.\nJuly 2020, the division transitioned to an appointment based system.",
+   "chip": "UT § 6.1 DRIVER LICENSE HISTORY",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "UT § 6.1",
+   "kind": "recall",
+   "prompt": "In Utah, when did the state suspend its renewal-by-mail program for driver licenses?",
+   "options": [
+    "In 1951",
+    "In 2005",
+    "In 1980",
+    "In January 2010"
+   ],
+   "correct_idx": 3,
+   "answer": "In January 2010",
+   "quote": "January 2010, the renewal-by-mail program was suspended.\nFebruary 13, 2013, the Driver License Division was notified by the Department of Homeland\nSecurity that Utah meets the licensing practices of the Federal REAL ID Act.",
+   "chip": "UT § 6.1 DRIVER LICENSE HISTORY",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "UT § 6.1",
+   "kind": "recall",
+   "prompt": "When did Utah first begin requiring drivers to have a license in order to operate a motor vehicle on state highways?",
+   "options": [
+    "In 1936, after the Bureau of Driver License Services was reorganized.",
+    "In 1934, when Utah adopted the Uniform Operator's and Chauffeurs' License Act.",
+    "In 1933, when the first driver license was issued in Utah.",
+    "In 1935, when the eye test and written knowledge test were introduced."
+   ],
+   "correct_idx": 1,
+   "answer": "In 1934, when Utah adopted the Uniform Operator's and Chauffeurs' License Act.",
+   "quote": "DRIVER LICENSE HISTORY\nThe Bureau of Driver License Services was created on January 1, 1934, when Utah officially\nadopted the \"Uniform Operator's and Chauffeurs' License Act.\" (Prior to this, the State of Utah\nhad no driver license law.)\nThis act required that \"every operator of a motor vehicle shall not drive any motor vehicle upon\na highway in this state unless such person was licensed to do so.\"\nOriginally, the Bureau of Driver License Services was an agency within the State Tax Commission.",
+   "chip": "UT § 6.1 DRIVER LICENSE HISTORY",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "UT § 7.1",
+   "kind": "recall",
+   "prompt": "Under what condition should a driver avoid taking side roads off the freeway or highway?",
+   "options": [
+    "When the side road is closed for construction",
+    "When you do not know where the side road leads",
+    "When the side road has a speed limit lower than the highway",
+    "When the side road is near a school zone"
+   ],
+   "correct_idx": 1,
+   "answer": "When you do not know where the side road leads",
+   "quote": "Do not take side roads off the freeway or highway unless you know where they go.\nD.",
+   "chip": "UT § 7.1 Fatigue & Sleep",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "UT § 5.0",
+   "kind": "recall",
+   "prompt": "Under Utah law, what is the definition of 'careless driving'?",
+   "options": [
+    "Committing two or more moving traffic violations within a single continuous period of driving or committing a moving traffic violation while being distracted by unrelated activities in the vehicle.",
+    "Failing to yield to a pedestrian in a crosswalk when the pedestrian is not in the process of crossing the street or has already completed crossing, and also failing to stop at a stop sign when required.",
+    "Operating a vehicle without a valid driver license and without any form of temporary or alternative legal authorization to drive, and also driving under the influence of alcohol or drugs without a valid medical exemption.",
+    "Driving at a speed exceeding the posted limit by more than 20 mph while failing to maintain a safe distance from other vehicles on the road, and also failing to signal before changing lanes or turning."
+   ],
+   "correct_idx": 0,
+   "answer": "Committing two or more moving traffic violations within a single continuous period of driving or committing a moving traffic violation while being distracted by unrelated activities in the vehicle.",
+   "quote": "Careless Driving--a person operating a motor vehicle is guilty of careless driving if the person commits two or more moving traffic violations within a single continuous period of driving or commits a\nmoving traffic violation while being distracted by one or more activities taking place within the vehicle\nthat are not related to the operation of a motor vehicle, including searching for an item in the vehicle\nor attending to personal hygiene, or grooming.",
+   "chip": "UT § 5.0 SECTION 1 Definitions",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "UT § 5.0",
+   "kind": "recall",
+   "prompt": "According to the Utah driver handbook, which of the following best defines a 'blind spot' when operating a vehicle?",
+   "options": [
+    "The area behind the vehicle that is always visible through the rearview mirror.",
+    "The area of roadway that can't be seen with mirrors while operating a vehicle.",
+    "The space between the vehicle and the lane markings that is visible when turning.",
+    "The area near the vehicle that is only visible when using side mirrors."
+   ],
+   "correct_idx": 1,
+   "answer": "The area of roadway that can't be seen with mirrors while operating a vehicle.",
+   "quote": "Blind Spots--the area of roadway that can't be seen with mirrors while operating a vehicle.\nCancellation--termination of a driver license issued through error, fraud, or upon application for a\nstate-issued driver license or ID card, or for which necessary consent has been withdrawn.",
+   "chip": "UT § 5.0 SECTION 1 Definitions",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "UT § 1.1",
+   "kind": "recall",
+   "prompt": "What is the term for checking your blind spot by turning your head and looking over your shoulder in the direction you plan on moving?",
+   "options": [
+    "Head Checks",
+    "Highway inspection",
+    "License verification",
+    "Ignition monitoring"
+   ],
+   "correct_idx": 0,
+   "answer": "Head Checks",
+   "quote": "Head Checks--checking your blind spot by turning your head and looking over your shoulder in the\ndirection you plan on moving.\nHighway--the entire width between property lines of every way or place as a matter of right for vehicular travel.",
+   "chip": "UT § 1.1 Motorcycles",
+   "section": "license"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "UT § 1.1",
+   "kind": "recall",
+   "prompt": "Which of the following best describes the term 'operator' as defined in the Utah driver's manual?",
+   "options": [
+    "A person in actual physical control of a motor vehicle.",
+    "A person who owns a motor vehicle.",
+    "A person who is legally allowed to operate a motor vehicle.",
+    "A person who is licensed to drive a motor vehicle."
+   ],
+   "correct_idx": 0,
+   "answer": "A person in actual physical control of a motor vehicle.",
+   "quote": "Operator--a person in actual physical control of a motor vehicle.",
+   "chip": "UT § 1.1 Motorcycles",
+   "section": "license"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "UT § 3.1",
+   "kind": "recall",
+   "prompt": "At what minimum age can a person take a driving skills test at the Driver License Division?",
+   "options": [
+    "18 years of age",
+    "17 years of age",
+    "16 years of age",
+    "19 years of age"
+   ],
+   "correct_idx": 2,
+   "answer": "16 years of age",
+   "quote": "You must:\nBe at least 16 years of age to take a driving skills test at the DLD. If you arrive for a scheduled\ntest and have not met the requirements, you will need to reschedule your test.",
+   "chip": "UT § 3.1 SECTION 6 Examinations",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "UT § 3.1",
+   "kind": "recall",
+   "prompt": "During a driving skills test in Utah, which of the following is allowed in the vehicle with the applicant?",
+   "options": [
+    "The applicant and two friends are allowed in the vehicle for support.",
+    "The applicant and a passenger are allowed in the vehicle during the test.",
+    "The applicant and the examiner are the only occupants allowed in the vehicle.",
+    "The applicant, the examiner, and a parent are allowed in the vehicle."
+   ],
+   "correct_idx": 2,
+   "answer": "The applicant and the examiner are the only occupants allowed in the vehicle.",
+   "quote": "The applicant and the examiner are the only occupants allowed in the vehicle during the driving skills\ntest. In addition to road rules and regulations, you will be scored on:\nGeneral behavior and attitude.",
+   "chip": "UT § 3.1 SECTION 6 Examinations",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "UT § 2.1",
+   "kind": "recall",
+   "prompt": "You see a white, X-shaped sign with 'Railroad Crossing' at an intersection. What must you do?",
+   "options": [
+    "Ignore the sign if there are no trains visible.",
+    "Slow down and look for a train, but do not stop.",
+    "Stop behind the stop line or before the intersection.",
+    "Drive through quickly without looking both ways."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop behind the stop line or before the intersection.",
+   "quote": "A white, X-shaped sign with \"Railroad Crossing\" cautions that a train or railroad vehicle is\ncoming and that you must stop behind the stop line or before the intersection.\nThe number of tracks may be posted at crossings with more than one track.",
+   "chip": "UT § 2.1 RAILROAD CROSSING SIGNS",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "UT § 2.1",
+   "kind": "recall",
+   "prompt": "What is the primary purpose of this sign?",
+   "options": [
+    "To signal the presence of a traffic signal ahead of a school area",
+    "To show that merging traffic is ahead of a school crossing location",
+    "To warn drivers that a school crossing is ahead and to exercise caution",
+    "To indicate the end of a divided highway near a school zone"
+   ],
+   "correct_idx": 2,
+   "answer": "To warn drivers that a school crossing is ahead and to exercise caution",
+   "quote": "WARNING SIGNS\nThese signs warn of possible danger ahead. They are usually diamond shaped and yellow with black\nlettering or symbols. Some common signs are.",
+   "chip": "UT § 2.1 RAILROAD CROSSING SIGNS",
+   "section": "signs",
+   "image": "sign_school_crossing.png"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "UT § 8.1",
+   "kind": "recall",
+   "prompt": "If your vehicle breaks down on a highway, what should you do first to ensure other drivers can see it?",
+   "options": [
+    "Call law enforcement immediately and wait for help.",
+    "Get your vehicle off the roadway and away from traffic.",
+    "Place a red flag on the roof of your vehicle.",
+    "Turn on your headlights and honk your horn repeatedly."
+   ],
+   "correct_idx": 1,
+   "answer": "Get your vehicle off the roadway and away from traffic.",
+   "quote": "If you have a breakdown, get your vehicle off the roadway and away from traffic.\nTurn on your emergency flashers, raise your hood, attach something white or orange to the\nantenna or door handle.",
+   "chip": "UT § 8.1 BRAKING AND BRAKE FAILURE",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "UT § 8.1",
+   "kind": "recall",
+   "prompt": "If you need to steer around a hazard to avoid a collision, what should you do immediately after avoiding the hazard?",
+   "options": [
+    "Increase your speed to clear the hazard quickly.",
+    "Steer in the opposite direction to ensure you do not hit anything else.",
+    "Continue driving at the same speed and steer sharply to the right.",
+    "Straighten your vehicle and slow down."
+   ],
+   "correct_idx": 3,
+   "answer": "Straighten your vehicle and slow down.",
+   "quote": "Once you have missed the hazard,\nstraighten your vehicle and slow down.",
+   "chip": "UT § 8.1 BRAKING AND BRAKE FAILURE",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "UT § 8.1",
+   "kind": "recall",
+   "prompt": "What should a driver do immediately if the brake warning light comes on while driving?",
+   "options": [
+    "Ignore the warning light and keep driving as usual.",
+    "Continue driving but drive more slowly.",
+    "Stop driving immediately and do not continue.",
+    "Use the parking brake and apply it quickly."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop driving immediately and do not continue.",
+   "quote": "Do not drive if you see this warning light.\nIf your brakes stop working while driving, use the parking brake.",
+   "chip": "UT § 8.1 BRAKING AND BRAKE FAILURE",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "UT § 6.3",
+   "kind": "recall",
+   "prompt": "What is the maximum speed a Pedestrian Vehicle may be capable of according to Utah law?",
+   "options": [
+    "35 miles per hour",
+    "40 miles per hour",
+    "30 miles per hour",
+    "25 miles per hour"
+   ],
+   "correct_idx": 2,
+   "answer": "30 miles per hour",
+   "quote": "The vehicle must not exceed 48 inches in width, have an engine over\n300 cubic centimeters (or 12 brake horsepower), or be capable of exceeding 30 m.p.h.\nPersonal Motorized Mobility Device--a self-propelled device with two non-tandem wheels in contact with the ground, a system of steering and stopping the unit under typical operating conditions,\na motor not exceeding one horsepower of 750 watts, and a deck design for a person to stand while\noperating the device.",
+   "chip": "UT § 6.3 Provisional License Rules",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "UT § 6.3",
+   "kind": "recall",
+   "prompt": "Under Utah driving rules, which of the following is a temporary license that allows driving privileges for up to six months?",
+   "options": [
+    "A vehicle used exclusively on stationary rails or tracks",
+    "A temporary driver license that allows driving privileges up to six months",
+    "A traffic check performed by a driver before starting a trip",
+    "A driving privilege card (DPC) that can be used for up to six months"
+   ],
+   "correct_idx": 1,
+   "answer": "A temporary driver license that allows driving privileges up to six months",
+   "quote": "Temporary Driver License--a temporary license allowing driving privileges up to six months, not\navailable for driving privilege card (DPC) holders.\nTraffic Check--a defensive driving scan for other traffic, pedestrians, or any other obstacles you may\nencounter while driving.",
+   "chip": "UT § 6.3 Provisional License Rules",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "UT § 1.7",
+   "kind": "recall",
+   "prompt": "Which of the following documents can be used to verify Utah residency and mailing address for a driver's permit application if the applicant does not have a social security card?",
+   "options": [
+    "A current utility bill that displays the applicant's name and address and is dated within 90 days",
+    "A photocopy of the applicant's birth certificate with the current address listed",
+    "A letter from the Social Security Administration explaining why the applicant cannot obtain a social security number",
+    "A signed statement from a Utah resident confirming the applicant's address"
+   ],
+   "correct_idx": 0,
+   "answer": "A current utility bill that displays the applicant's name and address and is dated within 90 days",
+   "quote": "~AND~\nUtah residency and mailing address verification (must provide two), and it must display your name;\naddress, and be dated within 90 days:\nBank statement\n\nCourt documents\n\n\nCurrent mortgage or rental contract\nMajor credit card bill\n\nProperty tax notice\n\nSchool transcript\n\nUtility bill",
+   "chip": "UT § 1.7 Manual excerpt 8",
+   "section": "license"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "UT § 1.8",
+   "kind": "recall",
+   "prompt": "Which of the following documents can be used as proof of identity and lawful status for a driving privilege card in Utah?",
+   "options": [
+    "Unexpired Employment Authorization (EAD) issued by DHS",
+    "Personal letter from a friend verifying identity",
+    "Expired driver license from another state",
+    "Photocopy of a foreign birth certificate without translation"
+   ],
+   "correct_idx": 0,
+   "answer": "Unexpired Employment Authorization (EAD) issued by DHS",
+   "quote": "~AND~\nProof of driving experience required for first Utah driver license (not required when obtaining a learner\npermit):\nEvidence of completion of a course in driver education if under the age of 19; or\nEvidence of a driving privilege issued in another state or country.\nF.",
+   "chip": "UT § 1.8 Utah Driving Privilege Card (DPC)",
+   "section": "license"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "UT § 1.2",
+   "kind": "recall",
+   "prompt": "What must an applicant 19 years or older do to obtain a driver's license if they have never been licensed before and do not complete a driver education course?",
+   "options": [
+    "Hold a learner permit for 60 days and complete at least 30 hours of driving, 5 of which must be after sunset.",
+    "Hold a learner permit for 90 days and complete at least 40 hours of driving, 10 of which must be after sunset.",
+    "Hold a learner permit for 90 days and complete at least 40 hours of driving, none of which must be after sunset.",
+    "Hold a learner permit for 120 days and complete at least 50 hours of driving, 10 of which must be after sunset."
+   ],
+   "correct_idx": 1,
+   "answer": "Hold a learner permit for 90 days and complete at least 40 hours of driving, 10 of which must be after sunset.",
+   "quote": "COMPLETION OF DRIVER EDUCATION AGE 19+\nApplicants 19 years of age or older who have never been licensed to drive a motor vehicle may be\nlicensed without completing a driver education course if they hold a learner permit for 90 days and\ncomplete at least 40 hours of driving (10 hours after sunset.) OR applicants may complete an approved driver education course and waive the 90-day learner permit requirement.",
+   "chip": "UT § 1.2 OUT-OF-STATE DRIVER EDUCATION",
+   "section": "license"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "UT § 2.2",
+   "kind": "recall",
+   "prompt": "When riding a bicycle at night or in low-light conditions, what must a rider have visible for at least 500 feet?",
+   "options": [
+    "A front light and a rear light only, but no side reflectors are required",
+    "A flashlight attached to the handlebars that may not meet the required visibility standards",
+    "A helmet with built-in lights that are not specifically mentioned in the manual",
+    "A white headlight, red taillight or reflector, and side reflectors"
+   ],
+   "correct_idx": 3,
+   "answer": "A white headlight, red taillight or reflector, and side reflectors",
+   "quote": "You are required to have a white headlight, red taillight or reflector, and side reflectors, all visible for at least 500 feet any time you ride earlier than a half-hour before sunrise, later than a\nhalf-hour after sunset, or whenever it is otherwise difficult to make out vehicles 1000 feet away.",
+   "chip": "UT § 2.2 Bicycles",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "UT § 2.2",
+   "kind": "recall",
+   "prompt": "When riding a bicycle on a sidewalk or crosswalk, what must a bicyclist do before overtaking and passing a pedestrian?",
+   "options": [
+    "Assume the pedestrian will move out of the way without needing a signal.",
+    "Give an audible signal before overtaking and passing any pedestrian.",
+    "Ride directly alongside the pedestrian without any warning.",
+    "Speed up to pass quickly and avoid blocking the pedestrian's path."
+   ],
+   "correct_idx": 1,
+   "answer": "Give an audible signal before overtaking and passing any pedestrian.",
+   "quote": "When riding a bicycle on a sidewalk or crosswalk, bicyclists must ride slowly, yield the right-of-way to any pedestrian, and give an audible signal before overtaking and passing any pedestrian.",
+   "chip": "UT § 2.2 Bicycles",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "UT § 8.2",
+   "kind": "recall",
+   "prompt": "If your vehicle is speeding out of control due to a stuck gas pedal, what should you do first?",
+   "options": [
+    "Shift to neutral and look for a safe place to pull off the road.",
+    "Press the gas pedal harder to increase speed and control.",
+    "Scream for help and wait for assistance to arrive.",
+    "Brake suddenly to stop the vehicle immediately."
+   ],
+   "correct_idx": 0,
+   "answer": "Shift to neutral and look for a safe place to pull off the road.",
+   "quote": "STUCK GAS PEDAL\nIf your vehicle is speeding out of control, shift to neutral and look for a safe place to pull off, steer\nsmoothly, brake gently, and pull off the road.",
+   "chip": "UT § 8.2 STUCK GAS PEDAL",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "UT § 6.4",
+   "kind": "recall",
+   "prompt": "Under what condition may a non-resident military service member drive in Utah with an out-of-state license?",
+   "options": [
+    "If they are under 18 and have completed a driver education course.",
+    "If they are a Utah resident and have a valid out-of-state license.",
+    "If they have a valid Utah driver license and are temporarily assigned.",
+    "If they are temporarily assigned in Utah and have a valid out-of-state license."
+   ],
+   "correct_idx": 3,
+   "answer": "If they are temporarily assigned in Utah and have a valid out-of-state license.",
+   "quote": "Non-resident military service personnel and dependents temporarily assigned in Utah may\ndrive with a valid out-of-state or out-of-country driver license.\nPERSONS WHO MAY NOT HAVE A UTAH DRIVER LICENSE:\nIf you are under the required age of 16.",
+   "chip": "UT § 6.4 SECTION 2 Licensing Requirements",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "UT § 6.4",
+   "kind": "recall",
+   "prompt": "Under what condition can a non-resident who is at least 16 years old legally drive in Utah without needing a Utah driver license?",
+   "options": [
+    "If they are visiting Utah for a vacation and have a valid out-of-state license",
+    "If they are enrolled in a Utah university and have a valid out-of-state license",
+    "If they are temporarily assigned by an employer or religious organization",
+    "If they are employed in Utah on a permanent basis with a valid out-of-state license"
+   ],
+   "correct_idx": 2,
+   "answer": "If they are temporarily assigned by an employer or religious organization",
+   "quote": "Are gainfully employed in Utah (this does not apply if you are on a temporary assignment in\nthe state.)\nPERSONS WHO DO NOT NEED A UTAH DRIVER LICENSE:\nNon-residents licensed by another state or country may drive in Utah if they are at least 16\nyears of age.\nNon-residents licensed by another state or country temporarily assigned by an employer, religious or private organization, or governmental entity.",
+   "chip": "UT § 6.4 SECTION 2 Licensing Requirements",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "UT § 6.4",
+   "kind": "recall",
+   "prompt": "What is the maximum time a visitor with a valid out-of-state driver license can legally drive in Utah without needing to obtain a Utah driver license?",
+   "options": [
+    "Twelve months",
+    "Six months",
+    "Three months",
+    "One year"
+   ],
+   "correct_idx": 1,
+   "answer": "Six months",
+   "quote": "Visitors with a valid out-of-state or out-of-country driver license may drive in Utah for up to six months.\nBy law, you may not possess more than one REAL ID-compliant certificate at a time (e.g., a Utah driver license and a Colorado ID.)",
+   "chip": "UT § 6.4 SECTION 2 Licensing Requirements",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "UT § 5.2",
+   "kind": "recall",
+   "prompt": "What is a requirement for a third-party tester when administering a driving skills test in Utah?",
+   "options": [
+    "The division provides all testing materials at no cost to the driver.",
+    "Third-party testers are not allowed to administer driving skills tests.",
+    "The testing fee is included in the licensing fees collected by the division.",
+    "A separate fee for testing will be required by the third-party tester."
+   ],
+   "correct_idx": 3,
+   "answer": "A separate fee for testing will be required by the third-party tester.",
+   "quote": "A separate fee for testing will be required by the\nthird-party tester, which is not part of the licensing fees collected by the division. For a current list of\ncertified third-party testers, visit dld.utah.gov/driving-test/.",
+   "chip": "UT § 5.2 THIRD-PARTY TESTERS",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "UT § 5.2",
+   "kind": "recall",
+   "prompt": "Under what condition would a driver automatically fail the driving skills test during the examination?",
+   "options": [
+    "If the driver puts the vehicle over sidewalks or curbs unnecessarily during the test but does not cause any damage or disruption.",
+    "If the driver completes the application process within six months of applying and is not required to retake the test.",
+    "If the driver is involved in an avoidable crash or if the vehicle has physical contact with other vehicles, objects, or pedestrians.",
+    "If the driver receives a traffic citation for a non-moving violation during the test but does not commit any unsafe act."
+   ],
+   "correct_idx": 2,
+   "answer": "If the driver is involved in an avoidable crash or if the vehicle has physical contact with other vehicles, objects, or pedestrians.",
+   "quote": "If you are involved in an avoidable crash or if your vehicle has physical contact with other vehicles, objects, or pedestrians.\nIf you commit any unsafe act or another driver is forced to take evasive action in order to prevent a crash.",
+   "chip": "UT § 5.2 THIRD-PARTY TESTERS",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "UT § 1.3",
+   "kind": "recall",
+   "prompt": "What is a requirement for someone who is 16 or 17 years old and applying for a 6-month learner permit renewal in Utah?",
+   "options": [
+    "They must have held a learner permit for at least six months.",
+    "They must have held a learner permit for at least nine months.",
+    "They must have completed a driver education course within the past year.",
+    "They must have passed the written knowledge test within the past six months."
+   ],
+   "correct_idx": 0,
+   "answer": "They must have held a learner permit for at least six months.",
+   "quote": "The person sitting next to you is a licensed parent, stepparent, foster parent, legal guardian, or\napproved driving instructor (passengers may be in the vehicle.)\nYou have completed driver education and held a learner permit for at least six months if you\nare 16 or 17 years of age. If you are 19 years or older, you must hold the learner permit for 90\ndays.",
+   "chip": "UT § 1.3 ENTRY-LEVEL LEARNER PERMIT",
+   "section": "license"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "UT § 3.3",
+   "kind": "recall",
+   "prompt": "When starting the engine of a vehicle with automatic transmission, what should a driver do first?",
+   "options": [
+    "Apply the brake, turn the ignition on, and check the lights and gauges.",
+    "Turn the ignition on, check the lights and gauges, and then apply the brake.",
+    "Shift to drive, apply the brake, and then check the lights and gauges.",
+    "Check the lights and gauges, then apply the brake and turn the ignition on."
+   ],
+   "correct_idx": 0,
+   "answer": "Apply the brake, turn the ignition on, and check the lights and gauges.",
+   "quote": "To start the engine, apply the brake, turn/push button on and check the lights and gauges (fuel level,\nABS, air bags, etc.)\nMOVING FORWARD:\nApply the brake, put the vehicle in gear.",
+   "chip": "UT § 3.3 SECTION 8 Basic Driving",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "UT § 3.3",
+   "kind": "recall",
+   "prompt": "When making a lane change during the driving skills test, what should you do first?",
+   "options": [
+    "Signal immediately and then check your mirrors.",
+    "Adjust your speed before checking your mirrors.",
+    "Check your mirrors before signaling or moving.",
+    "Look over your shoulder before checking your mirrors."
+   ],
+   "correct_idx": 2,
+   "answer": "Check your mirrors before signaling or moving.",
+   "quote": "You should make\nthe necessary traffic checks first by:\nChecking your mirrors.\nSignal for at least two seconds in the direction you intend to move.",
+   "chip": "UT § 3.3 SECTION 8 Basic Driving",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "UT § 8.3",
+   "kind": "recall",
+   "prompt": "When braking on a slippery surface, what should a driver do if their vehicle is equipped with ABS brakes?",
+   "options": [
+    "Pump the brake pedal rapidly to maintain control.",
+    "Release the brake pedal completely and reapply it slowly.",
+    "Hold the brake pedal halfway down to prevent skidding.",
+    "Apply constant and firm pressure to the brake pedal."
+   ],
+   "correct_idx": 3,
+   "answer": "Apply constant and firm pressure to the brake pedal.",
+   "quote": "Note: If your vehicle is equipped with ABS brakes, it is unnecessary to pump them when braking in a\nslippery situation; apply constant and firm pressure, and your vehicle will make a smooth, safe stop.\nConsult the Utah Highway Patrol or the U.S.",
+   "chip": "UT § 8.3 SECTION 15 Vehicle Equipment",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "UT § 8.3",
+   "kind": "recall",
+   "prompt": "During a driving skills test in Utah, which of the following safety features is allowed to be used?",
+   "options": [
+    "Automatic emergency braking",
+    "Cruise control",
+    "Forward collision warning",
+    "Lane keeping assistance"
+   ],
+   "correct_idx": 2,
+   "answer": "Forward collision warning",
+   "quote": "When taking your driving skills test, you cannot use certain safety features, such as parking assist\nand cruise control.\nSafety features are meant to assist you in driving; they are not there to drive the vehicle.",
+   "chip": "UT § 8.3 SECTION 15 Vehicle Equipment",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "UT § 6.5",
+   "kind": "recall",
+   "prompt": "According to the Utah Driver License Compact, which of the following states is NOT a member of the National Driver License Compact (NRVC)?",
+   "options": [
+    "Texas",
+    "Colorado",
+    "Florida",
+    "Alaska"
+   ],
+   "correct_idx": 3,
+   "answer": "Alaska",
+   "quote": "States NOT members of the NRVC are Alaska, California, Michigan, Montana, Oregon, and Wisconsin.",
+   "chip": "UT § 6.5 DRIVER LICENSE COMPACT",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "UT § 6.5",
+   "kind": "recall",
+   "prompt": "If a Utah driver is cited for a traffic offense in another state that is a member of the Driver License Compact, what will happen if they fail to comply with the citation terms?",
+   "options": [
+    "The driver will be fined by Utah but not have their license suspended.",
+    "Utah will suspend the driver's license until proof of compliance is received.",
+    "The citation will be ignored if the offense occurred outside Utah.",
+    "The out-of-state court will handle the suspension directly."
+   ],
+   "correct_idx": 1,
+   "answer": "Utah will suspend the driver's license until proof of compliance is received.",
+   "quote": "The driver's home state will suspend the driver's privilege to drive until satisfactory evidence is received that the driver has complied with the terms of the citation in the member's state.\nThis compact also facilitates the release of out-of-state drivers cited by law enforcement instead of\nincarcerating them or requiring the posting of bonds.",
+   "chip": "UT § 6.5 DRIVER LICENSE COMPACT",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "UT § 5.3",
+   "kind": "recall",
+   "prompt": "When wearing a safety belt correctly, where should the lap belt be positioned?",
+   "options": [
+    "Behind the back, not across the hips",
+    "Across the hips, not the stomach",
+    "Under the arm, not across the hips",
+    "Across the stomach, not the hips"
+   ],
+   "correct_idx": 1,
+   "answer": "Across the hips, not the stomach",
+   "quote": "To wear the safety belt correctly:\nPull the shoulder harness across your shoulder and chest until it is snug; the lap belt should fit\nacross the hips, not your stomach.\nThe shoulder harness should not be under your arm or behind your back.",
+   "chip": "UT § 5.3 SECTION 7 Preparing Your Vehicle",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "UT § 5.3",
+   "kind": "recall",
+   "prompt": "When adjusting your seat for safe driving, how far should your chest be from the steering wheel?",
+   "options": [
+    "Your chest should be exactly 5 inches away from the steering wheel.",
+    "Your chest should be at least 10 inches away from the steering wheel.",
+    "Your chest should be no more than 15 inches away from the steering wheel.",
+    "Your chest should be as close as possible to the steering wheel for better control."
+   ],
+   "correct_idx": 1,
+   "answer": "Your chest should be at least 10 inches away from the steering wheel.",
+   "quote": "You should leave 10 inches between your chest and the steering wheel. Do not lean the seat\nback.",
+   "chip": "UT § 5.3 SECTION 7 Preparing Your Vehicle",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "UT § 1.4",
+   "kind": "recall",
+   "prompt": "Under what condition can a licensed driver with a valid driver license (not permit) have a front seat passenger who is not a licensed parent, stepparent, foster parent, legal guardian, approved driving instructor, or responsible adult 21 or over?",
+   "options": [
+    "When driving during a state of emergency declared by local authorities",
+    "When transporting a minor for a school-sponsored activity",
+    "When driving to and from work on an agricultural assignment",
+    "When driving to a friend's house for a weekend trip"
+   ],
+   "correct_idx": 2,
+   "answer": "When driving to and from work on an agricultural assignment",
+   "quote": "Accompanied by a\nlicensed driver 21\nyears of age in the\nfront seat, on agricultural assignment,\ndriving to and from\nwork, driving to and\nfrom a school sponsored activity, emergency situations",
+   "chip": "UT § 1.4 Exceptions",
+   "section": "license"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "UT § 3.4",
+   "kind": "recall",
+   "prompt": "You are turning left onto a road with multiple lanes. Which lane should you finish your turn in?",
+   "options": [
+    "Any lane, as long as it is safe to do so.",
+    "The middle lane, if it is the most direct path.",
+    "The far-right lane, to avoid blocking traffic.",
+    "The far-left lane, closest to the curb."
+   ],
+   "correct_idx": 3,
+   "answer": "The far-left lane, closest to the curb.",
+   "quote": "Single left turn lanes: Finish your turn in the far-left lane\n(the lane closest to the curb.)\nOn multi-lane roads, always move to or remain in the far-right lane unless you are passing\nanother vehicle or the lane is blocked.",
+   "chip": "UT § 3.4 PROPER LANE USAGE",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "UT § 3.4",
+   "kind": "recall",
+   "prompt": "When merging into a lane of traffic, what must a driver do according to the rules?",
+   "options": [
+    "Speed up to quickly enter the lane and avoid slowing down traffic, even if it means cutting off other vehicles.",
+    "Merge without checking mirrors or traffic, assuming other drivers will yield and that there is no immediate danger.",
+    "Yield the right-of-way to all vehicles in the continuing traffic lane that are close enough to be an immediate threat.",
+    "Ignore the solid white line and cross into the gore area if no vehicles are visible, assuming it is safe to do so."
+   ],
+   "correct_idx": 2,
+   "answer": "Yield the right-of-way to all vehicles in the continuing traffic lane that are close enough to be an immediate threat.",
+   "quote": "MERGING AND GORE AREA\nIf you are merging into a lane of traffic, you must yield the right-of-way to all\nvehicles traveling the continuing traffic lane that are close enough to be an\nimmediate threat. It is against the law to cross over or to drive in the \"gore\narea.\" The gore area is between the solid white lines of a lane of traffic and\na lane used to either enter or exit from that traffic lane.",
+   "chip": "UT § 3.4 PROPER LANE USAGE",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "UT § 8.4",
+   "kind": "recall",
+   "prompt": "When must a vehicle be required to have mud flaps or guards behind the rearmost wheels?",
+   "options": [
+    "If the vehicle is driven only on private property and does not exceed 10,000 pounds in weight",
+    "If the vehicle is less than five years old and has not been modified in any way",
+    "If the vehicle has a gross vehicle weight rating of 10,500 pounds or more",
+    "If the vehicle is registered in a state other than Utah and is used for commercial purposes"
+   ],
+   "correct_idx": 2,
+   "answer": "If the vehicle has a gross vehicle weight rating of 10,500 pounds or more",
+   "quote": "MUD FLAPS OR GUARDS--Any vehicle with a gross vehicle weight rating of 10,500 pounds or\nmore, any vehicle with altered suspension or tire size, or any trailer with an unladed weight of 750\npounds or more shall be equipped with wheel covers, mudguards, flaps, or splash aprons behind\nthe rearmost wheels.",
+   "chip": "UT § 8.4 Traffic Signals",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "UT § 8.4",
+   "kind": "recall",
+   "prompt": "When must a vehicle display two flags or lights on the rear of a load that extends four feet or more beyond the bed or body of the vehicle?",
+   "options": [
+    "During nighttime, using lights that are visible for at least 500 feet.",
+    "During the day, using lights that are visible for at least 500 feet.",
+    "During nighttime, using flags that are at least 12 inches square.",
+    "During the day, using flags that are visible for at least 500 feet."
+   ],
+   "correct_idx": 0,
+   "answer": "During nighttime, using lights that are visible for at least 500 feet.",
+   "quote": "Lights are\nfor use during nighttime and must be visible for at least 500 feet. Some loads may also require red\nreflectors in addition to the lights.",
+   "chip": "UT § 8.4 Traffic Signals",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "UT § 8.4",
+   "kind": "recall",
+   "prompt": "What rule applies to the ground clearance on the rearmost axle of a vehicle?",
+   "options": [
+    "The ground clearance must not be more than 50% of the wheel's diameter on the rearmost axle.",
+    "The ground clearance must be at least one-fifth the distance from the center of the diameter of the rearmost axle to the flaps.",
+    "The ground clearance must not be more than one-fifth the distance from the center of the diameter of the rearmost axle to the flaps.",
+    "The ground clearance must be at least 50% of the wheel's diameter on the rearmost axle."
+   ],
+   "correct_idx": 0,
+   "answer": "The ground clearance must not be more than 50% of the wheel's diameter on the rearmost axle.",
+   "quote": "The ground clearance must not be more than 50% of the wheel's diameter on the\nrearmost axle, no more than one-fifth the distance from the center of the diameter of the rearmost\naxle to the flaps.",
+   "chip": "UT § 8.4 Traffic Signals",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "UT § 6.6",
+   "kind": "recall",
+   "prompt": "Which restriction applies to a driver who is only allowed to operate a motorcycle with 649 cc or less?",
+   "options": [
+    "Restricted to operating a motorcycle with 249 cc or less",
+    "Restricted to operating a motorcycle with 649 cc or less",
+    "Restricted to operating a motorcycle with 90 cc or less",
+    "Restricted to operating a motor vehicle on roads with a posted speed of 40 mph or less"
+   ],
+   "correct_idx": 1,
+   "answer": "Restricted to operating a motorcycle with 649 cc or less",
+   "quote": "RESTRICTIONS\n2 - Restricted to operating a motorcycle with 249cc or less\n3 - Restricted to operating a motorcycle with 649 cc or less\n4 - Restricted to operating a street legal ATV\n5 - Restricted to operating a motorcycle with 90 cc or less\n6 - Restricted to operating a motor vehicle on roads with a posted speed of 40 mph or less\n7 - Restricted to operating a motor vehicle with an automatic transmission\nA - No restrictions",
+   "chip": "UT § 6.6 RESTRICTIONS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "UT § 6.6",
+   "kind": "recall",
+   "prompt": "Which restriction applies to a driver who is not allowed to operate a commercial motor vehicle with non-fully equipped air brakes?",
+   "options": [
+    "U - Restricted to operating only three-wheeled motorcycles",
+    "Z - Restricts driver from driving a commercial motor vehicle with non-fully equipped air brakes",
+    "V - Indicates that the driver has been issued a variance by the Federal Motor Carrier Safety Administration in reference to the driver's medical certification status",
+    "C - Obtaining a driver license"
+   ],
+   "correct_idx": 1,
+   "answer": "Z - Restricts driver from driving a commercial motor vehicle with non-fully equipped air brakes",
+   "quote": "U - Restricted to operating only three-wheeled motorcycles\nV - Indicates that the driver has been issued a variance by the Federal Motor Carrier Safety Administration in reference to the driver's medical certification status\nZ - Restricts driver from driving a commercial motor vehicle with non-fully equipped air brakes\nC.",
+   "chip": "UT § 6.6 RESTRICTIONS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "UT § 1.5",
+   "kind": "recall",
+   "prompt": "What is the minimum age requirement for a driver holding a Class D license in Utah?",
+   "options": [
+    "18 years of age",
+    "16 years of age",
+    "21 years of age",
+    "20 years of age"
+   ],
+   "correct_idx": 1,
+   "answer": "16 years of age",
+   "quote": "Minimum age requirement: 16 years of age",
+   "chip": "UT § 1.5 REGULAR CLASS D DRIVER LICENSE",
+   "section": "license"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "UT § 1.5",
+   "kind": "recall",
+   "prompt": "What is a requirement for someone under the age of 19 who wants to obtain a regular Class D driver license in Utah?",
+   "options": [
+    "They must have completed an approved driver education course.",
+    "They must have lived in Utah for at least six months.",
+    "They must have a parent or guardian co-sign the application.",
+    "They must pass a written exam and a driving test on the same day."
+   ],
+   "correct_idx": 0,
+   "answer": "They must have completed an approved driver education course.",
+   "quote": "If you are younger than 19, you must have completed an approved driver education course or have proof of a license\nfrom another state or country. This driver license allows you to drive all personal vehicles (up to\n26,000 pounds.) Applicants younger than the age of 21 are issued a provisional Class D regular driver license for the purpose of using a separate point system.",
+   "chip": "UT § 1.5 REGULAR CLASS D DRIVER LICENSE",
+   "section": "license"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "UT § 1.5",
+   "kind": "recall",
+   "prompt": "What is a requirement for a person who receives a Driving Privilege Card (DPC) in Utah?",
+   "options": [
+    "The DPC expires each year on the applicant's birthday.",
+    "The DPC is valid for identification purposes.",
+    "The DPC can be used as proof of age.",
+    "The DPC is issued to U.S. citizens only."
+   ],
+   "correct_idx": 0,
+   "answer": "The DPC expires each year on the applicant's birthday.",
+   "quote": "The DPC expires each year on the applicant's birthday. Except as provided by law, the\nsame provisions, requirements, classes, endorsements, fees, restrictions, and sanctions apply to the\nDPC, as apply to the regular Class D driver license.",
+   "chip": "UT § 1.5 REGULAR CLASS D DRIVER LICENSE",
+   "section": "license"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "UT § 3.5",
+   "kind": "recall",
+   "prompt": "Where is it illegal to park your vehicle according to Utah traffic laws?",
+   "options": [
+    "Within 25 feet of a crosswalk",
+    "Within 20 feet of a crosswalk",
+    "Within 30 feet of a crosswalk",
+    "Within 10 feet of a crosswalk"
+   ],
+   "correct_idx": 1,
+   "answer": "Within 20 feet of a crosswalk",
+   "quote": "On a crosswalk, or within 20 feet of a crosswalk.\nWithin 20 feet of the driveway entrance to any fire station, if signs are posted, you may not\npark on the opposite side of the road if you are within 75 feet of the fire station entrance.",
+   "chip": "UT § 3.5 STOPPING AT STOP LINE, CROSSWALK, OR GAP",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "UT § 3.5",
+   "kind": "recall",
+   "prompt": "Under what condition is it allowed to stop on the shoulder of an interstate highway?",
+   "options": [
+    "To make a quick stop for a restroom break.",
+    "If you are waiting for a passenger to exit the vehicle.",
+    "When there is no traffic in the area.",
+    "Only if your vehicle breaks down or you are in physical distress."
+   ],
+   "correct_idx": 3,
+   "answer": "Only if your vehicle breaks down or you are in physical distress.",
+   "quote": "On the shoulder of any interstate highway--these areas may be used only if your vehicle\nbreaks down or you are in physical distress.\nRed-painted curbs or red zones.",
+   "chip": "UT § 3.5 STOPPING AT STOP LINE, CROSSWALK, OR GAP",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "UT § 8.5",
+   "kind": "recall",
+   "prompt": "When using flares or fuses during an emergency on the road, what should a driver do to ensure safety?",
+   "options": [
+    "Hold the flare or fuse close to your body to keep it from blowing away.",
+    "Attach the flare or fuse securely to the side of your vehicle for visibility.",
+    "Keep the lighted end of the flare or fuse away from your face and eyes.",
+    "Place the flare or fuse directly on the ground near fuel spills to alert others."
+   ],
+   "correct_idx": 2,
+   "answer": "Keep the lighted end of the flare or fuse away from your face and eyes.",
+   "quote": "Careful and safe use of these devices involves:\nKeep the lighted end well away from your face and eyes. Fuses, especially, can cause nasty\nburns.\nDo not attach any flare or fuse to your vehicle.",
+   "chip": "UT § 8.5 SAFE USE OF FLARES AND FUSES",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "UT § 8.5",
+   "kind": "recall",
+   "prompt": "What should a driver do if they notice a tire is hot but not flat?",
+   "options": [
+    "Use a flare to signal other drivers and continue driving.",
+    "Drive slowly to the nearest gas station to check the tire later.",
+    "Ignore the tire and continue driving as long as it is not flat.",
+    "Stay with the vehicle until the tire cools down or change the tire."
+   ],
+   "correct_idx": 3,
+   "answer": "Stay with the vehicle until the tire cools down or change the tire.",
+   "quote": "Never ignore a hot tire. Either stay with the vehicle until the tire is cool or change it.\nRemember to always release your parking brake before moving the vehicle.",
+   "chip": "UT § 8.5 SAFE USE OF FLARES AND FUSES",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "UT § 6.7",
+   "kind": "recall",
+   "prompt": "What must a driver do if their check is returned by the bank after scheduling a driving appointment?",
+   "options": [
+    "Submit a new check without any additional fees.",
+    "Reschedule the appointment under the correct service without any charge.",
+    "Contact the Department of Public Safety to request a refund.",
+    "Pay a $20 service charge to keep their driving privilege."
+   ],
+   "correct_idx": 3,
+   "answer": "Pay a $20 service charge to keep their driving privilege.",
+   "quote": "If the bank returns your\ncheck, you must pay a $20 service charge to keep your driving privilege.\nFor additional information on acceptable documentation, please visit dld.utah.gov/required-documents.",
+   "chip": "UT § 6.7 Windshield & Visibility",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "UT § 5.5",
+   "kind": "recall",
+   "prompt": "At what blood alcohol content (BAC) does the manual state that vision is impacted for all drivers?",
+   "options": [
+    "0.15 blood alcohol content (BAC)",
+    "0.05 blood alcohol content (BAC)",
+    "0.10 blood alcohol content (BAC)",
+    "0.02 blood alcohol content (BAC)"
+   ],
+   "correct_idx": 3,
+   "answer": "0.02 blood alcohol content (BAC)",
+   "quote": "Vision is impacted at\n0.02 blood alcohol content (BAC) for all drivers. The most important sense you use in driving\nis vision.",
+   "chip": "UT § 5.5 SECTION 10 AlcoholDrugs & Driving",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "UT § 5.5",
+   "kind": "recall",
+   "prompt": "What is the best advice for someone who has consumed alcohol or other drugs before driving?",
+   "options": [
+    "You can drive as long as you feel alert and in control.",
+    "Do not drive a vehicle if you have consumed alcohol or other drugs.",
+    "It is safe to drive if you only had one drink.",
+    "Driving is only impaired if you have consumed more than three drinks."
+   ],
+   "correct_idx": 1,
+   "answer": "Do not drive a vehicle if you have consumed alcohol or other drugs.",
+   "quote": "The best advice is not to drive a vehicle if you have consumed alcohol or other drugs. Impairment\nstarts with the first drink.",
+   "chip": "UT § 5.5 SECTION 10 AlcoholDrugs & Driving",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "UT § 1.6",
+   "kind": "recall",
+   "prompt": "What type of driver license can a person who is not a U.S. Citizen, U.S. National, or Legal Permanent Resident Alien apply for if they have proof of lawful presence in the United States?",
+   "options": [
+    "A regular driver license",
+    "A limited-term driver license",
+    "An identification card only",
+    "A driving privilege card"
+   ],
+   "correct_idx": 1,
+   "answer": "A limited-term driver license",
+   "quote": "Applicants not U.S. Citizens, U.S. Nationals, or Legal Permanent Resident Aliens who have proof of\nlawful presence in the United States can apply for a limited-term driver license, limited-term CDL, or a\nlimited-term identification card.",
+   "chip": "UT § 1.6 Photo",
+   "section": "license"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "UT § 3.6",
+   "kind": "recall",
+   "prompt": "When parking uphill next to a curb, how should the front wheel be positioned to secure the vehicle?",
+   "options": [
+    "Turn the wheel to the right and position the front tire parallel to the curb.",
+    "Turn the wheel away from the curb while ensuring the front tire touches the curb.",
+    "Turn the wheel to the left and ensure the front tire is at least 12 inches from the curb.",
+    "Turn the wheel toward the curb and keep the front tire slightly off the curb."
+   ],
+   "correct_idx": 1,
+   "answer": "Turn the wheel away from the curb while ensuring the front tire touches the curb.",
+   "quote": "Turn your wheel away from the curb while ensuring vehicle's front tire touches the curb to se-\n\ncure the vehicle's position (without a curb turn the wheel to the right.)\nPut the vehicle in park and set the parking brake.",
+   "chip": "UT § 3.6 HILL PARKING",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "UT § 3.6",
+   "kind": "recall",
+   "prompt": "When beginning to parallel park, what should a driver do first?",
+   "options": [
+    "Find a parking space and check traffic, signal, and head check.",
+    "Look for signs or painted curbs that may ban or limit parking.",
+    "Check the color of the curb to determine if parking is allowed.",
+    "Pull up perpendicular to the vehicle you are parking behind."
+   ],
+   "correct_idx": 0,
+   "answer": "Find a parking space and check traffic, signal, and head check.",
+   "quote": "PARALLEL PARKING\nWhen initiating a parallel park:\nFind a parking space. Check traffic, signal, and head check.\nPull up parallel to the vehicle you are parking behind.",
+   "chip": "UT § 3.6 HILL PARKING",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "UT § 8.6",
+   "kind": "recall",
+   "prompt": "When using a fire extinguisher to fight a fire, which action is recommended to increase effectiveness and safety?",
+   "options": [
+    "Waste the contents of the fire extinguisher to ensure the fire is fully extinguished.",
+    "Fight fires with the wind blowing directly into your face to improve visibility.",
+    "Fight fires with the wind at your back to avoid inhaling harmful gases.",
+    "Use water to fight a gasoline fire to quickly put it out."
+   ],
+   "correct_idx": 2,
+   "answer": "Fight fires with the wind at your back to avoid inhaling harmful gases.",
+   "quote": "Fight fires with the wind at your back. If you are using an extinguisher, your efforts will be more\neffective and you will avoid having poisonous or caustic gases blown into your face.",
+   "chip": "UT § 8.6 GENERAL FIRE INFORMATION",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "UT § 6.8",
+   "kind": "recall",
+   "prompt": "Under Utah's driver medical guidelines, which condition category requires special consideration for driving eligibility based on potential impacts on safety?",
+   "options": [
+    "Diabetes and metabolic conditions",
+    "Learning, memory, and communication disorders",
+    "Alcohol and other drugs",
+    "Musculoskeletal abnormality or chronic debility"
+   ],
+   "correct_idx": 0,
+   "answer": "Diabetes and metabolic conditions",
+   "quote": "The guidelines address 11 categories known to affect driving safety:\n(A) Diabetes and metabolic conditions\n(B) Cardiovascular (heart)\n(C) Pulmonary (lung)\n(D) Neurologic (nervous system)\n(E) Seizures and other episodic conditions\n(F) Learning, memory, and communication disorders\n(G) Mental health\n(H) Alcohol and other drugs\n(I) Visual disorders\n(J) Musculoskeletal abnormality or chronic debility\n(K) Alertness or sleep disorders\nIn some circumstances the guidelines encourage the Medical Advisory Board to review an individual's\ncase for driving eligibility.",
+   "chip": "UT § 6.8 SECTION 5 Vision and Health",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "UT § 6.8",
+   "kind": "recall",
+   "prompt": "What is the name of the guidelines created by the Medical Advisory Board to help healthcare professionals advise patients and the division about the effects of health on driving safety?",
+   "options": [
+    "Utah Vision and Health Standards: A Resource for Healthcare Professionals and Drivers",
+    "Functional Ability in Driving, Guidelines and Standards for Health Care Professionals",
+    "Utah Driver Health Assessment Manual: A Comprehensive Guide to Medical Standards for Safe Driving",
+    "Medical Advisory Board Safety Rules: An Overview of Health and Driving Regulations in Utah"
+   ],
+   "correct_idx": 1,
+   "answer": "Functional Ability in Driving, Guidelines and Standards for Health Care Professionals",
+   "quote": "for physicians and drivers based on studies, national safety standards and laws. The guidelines they\ncreated are called: Functional Ability in Driving, Guidelines and Standards for Health Care Professionals and can be found on the division's website.",
+   "chip": "UT § 6.8 SECTION 5 Vision and Health",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "UT § 5.6",
+   "kind": "recall",
+   "prompt": "What is the legal consequence for a 19-year-old in Utah who is convicted of consuming alcohol in a bar?",
+   "options": [
+    "They will be required to attend a 6-month alcohol education program.",
+    "They will receive a fine of $500 and no license suspension.",
+    "Their driver license will be suspended for two years immediately.",
+    "Their driver license will be suspended for one year for the first offense."
+   ],
+   "correct_idx": 3,
+   "answer": "Their driver license will be suspended for one year for the first offense.",
+   "quote": "An individual between the ages of 13 and 20 who are convicted in court for possession or consumption of alcohol or for being in a bar and being underage will have their driver license suspended for\none year for the first offense and two years for the second or subsequent offense as ordered by the\ncourt.",
+   "chip": "UT § 5.6 Manual excerpt 7",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "UT § 1.7",
+   "kind": "recall",
+   "prompt": "Which of the following documents can be used to verify your social security number if you do not have your social security card?",
+   "options": [
+    "A medical insurance card that lists your social security number, but is not issued by the Social Security Administration or a government agency.",
+    "A passport that includes your social security number, but is not issued by the Social Security Administration or a government agency.",
+    "A birth certificate that includes your full name and social security number, but is not issued by the Social Security Administration.",
+    "A letter from the Social Security Administration stating ineligibility to obtain a social security number due to lawful presence status."
+   ],
+   "correct_idx": 3,
+   "answer": "A letter from the Social Security Administration stating ineligibility to obtain a social security number due to lawful presence status.",
+   "quote": "Pay stub\nLetter from the Social Security Administration indicating ineligibility to obtain a social security\nnumber as a result of lawful presence status.\n~AND~\nUtah residency and mailing address verification (must provide two), and it must display your name;\naddress, and be dated within 90 days:\nBank statement",
+   "chip": "UT § 1.7 Manual excerpt 8",
+   "section": "license"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "UT § 3.7",
+   "kind": "recall",
+   "prompt": "When entering a perpendicular or angle parking space, what should a driver do after identifying the space and checking traffic?",
+   "options": [
+    "Move forward quickly and park as close to the front of the space as possible without signaling, ignoring the need to center the vehicle in the space.",
+    "Back into the space slowly without signaling, then center the vehicle and proceed to secure it without ensuring it is properly aligned.",
+    "Signal your intentions and move forward slowly, turning the steering wheel left or right as appropriate until the vehicle reaches the middle of the space.",
+    "Turn the steering wheel sharply to the left and stop immediately after entering the space, without signaling or checking for other vehicles around you."
+   ],
+   "correct_idx": 2,
+   "answer": "Signal your intentions and move forward slowly, turning the steering wheel left or right as appropriate until the vehicle reaches the middle of the space.",
+   "quote": "Signal your intentions.\nMove forward slowly, turning the steering wheel left or right as appropriate until the vehicle reaches the middle of the space.\nCenter the vehicle in the space.",
+   "chip": "UT § 3.7 PERPENDICULAR AND ANGLE PARKING",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "UT § 3.7",
+   "kind": "recall",
+   "prompt": "When exiting a perpendicular or angle parking space, what should a driver do immediately after their front bumper clears the vehicle parked beside them?",
+   "options": [
+    "Move straight back until the vehicle is fully out of the parking space and then begin turning the wheel.",
+    "Shift to drive and accelerate smoothly without turning the wheel, assuming no further maneuvering is needed.",
+    "Check for traffic in all directions and wait for a gap in traffic before proceeding further.",
+    "Turn the steering wheel sharply in the direction that the rear of your vehicle should move."
+   ],
+   "correct_idx": 3,
+   "answer": "Turn the steering wheel sharply in the direction that the rear of your vehicle should move.",
+   "quote": "Turn the steering wheel sharply in the direction that the rear of your vehicle should move.\nStop and shift to drive when the vehicle clears the parking area space.",
+   "chip": "UT § 3.7 PERPENDICULAR AND ANGLE PARKING",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "UT § 6.9",
+   "kind": "recall",
+   "prompt": "If you are feeling emotionally upset and having trouble focusing, what should you do before driving?",
+   "options": [
+    "Drive quickly to get things done and move on from the situation.",
+    "Try to drive immediately to prove to yourself that you are in control.",
+    "Listen to loud music to block out your emotions while driving.",
+    "Take a walk or talk to a friend to cool off before getting behind the wheel."
+   ],
+   "correct_idx": 3,
+   "answer": "Take a walk or talk to a friend to cool off before getting behind the wheel.",
+   "quote": "Tip 1: Give yourself time to cool off. Take a walk or talk to a friend. Do anything, but stay off the road\nuntil you have cooled down.\nTip 2: Do something that will allow you to concentrate on driving.",
+   "chip": "UT § 6.9 VISUAL DISORDERS (I)",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "UT § 6.9",
+   "kind": "recall",
+   "prompt": "If a driver has a vision condition that prevents them from reading highway signs at a distance, what action is likely to be taken by the Driver License Division?",
+   "options": [
+    "The driver will be required to take a driving test only if they request it.",
+    "A restricted license may be issued based on the evaluation of driving risk.",
+    "The driver will automatically be denied a license without further review.",
+    "A full unrestricted license will be issued without any additional testing."
+   ],
+   "correct_idx": 1,
+   "answer": "A restricted license may be issued based on the evaluation of driving risk.",
+   "quote": "For example, if there is a vision condition and you cannot read highway\nsigns at a distance, you may be considered unsafe to drive, and a restricted license would be issued.",
+   "chip": "UT § 6.9 VISUAL DISORDERS (I)",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "UT § 5.7",
+   "kind": "recall",
+   "prompt": "If a Utah driver under the age of 21 is convicted of a first alcohol-related offense, how long will their license be revoked?",
+   "options": [
+    "For one year or until the age of 21, whichever is longer.",
+    "For three years or until the age of 21, whichever is longer.",
+    "For two years or until the age of 21, whichever is longer.",
+    "For six months or until the age of 21, whichever is longer."
+   ],
+   "correct_idx": 2,
+   "answer": "For two years or until the age of 21, whichever is longer.",
+   "quote": "If under 21, the license will be revoked for two years\nor until 21 whichever is longer for the first offense, and for the second or subsequent offenses, it\nwould be 36 months or until the age of 21, whichever is longer.",
+   "chip": "UT § 5.7 IMPLIED CONSENT LAW",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "UT § 5.7",
+   "kind": "recall",
+   "prompt": "Under Utah's implied consent law, what happens if a driver refuses to take a chemical test after being arrested for driving under the influence?",
+   "options": [
+    "The driver's license would be revoked for 18 months for the first offense.",
+    "The driver would be fined $500 for the first offense.",
+    "The driver would receive a warning and no penalty for the first offense.",
+    "The driver would be required to attend a mandatory alcohol education program."
+   ],
+   "correct_idx": 0,
+   "answer": "The driver's license would be revoked for 18 months for the first offense.",
+   "quote": "If you refuse to do so, your driver license would be revoked for 18 months for the first offense and 36\nmonths for the second or subsequent offenses. If under 21, the license will be revoked for two years\nor until 21 whichever is longer for the first offense, and for the second or subsequent offenses, it\nwould be 36 months or until the age of 21, whichever is longer.",
+   "chip": "UT § 5.7 IMPLIED CONSENT LAW",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "UT § 5.7",
+   "kind": "recall",
+   "prompt": "If a Utah driver has their license reinstated after an alcohol offense and later is convicted of driving with any measurable amount of alcohol during the alcohol-restricted period, what happens to their license?",
+   "options": [
+    "The driver will have their license suspended for 30 days.",
+    "The driver's license will be revoked for one year.",
+    "The driver will be fined $250 but not lose their license.",
+    "The driver will receive a warning and no penalty."
+   ],
+   "correct_idx": 1,
+   "answer": "The driver's license will be revoked for one year.",
+   "quote": "Following the reinstatement of the driving privilege, the driver will retain full driving privileges; however, if convicted of driving with any measurable\namount of alcohol during the alcohol-restricted period, the driver license will be revoked for one year.\nE.",
+   "chip": "UT § 5.7 IMPLIED CONSENT LAW",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "UT § 1.7",
+   "kind": "recall",
+   "prompt": "When applying for a Utah Driving Privilege Card, which document can be used to verify your social security number if you do not have a signed social security card?",
+   "options": [
+    "A W-2 form that includes your name and full social security number",
+    "A medical insurance card that lists your social security number",
+    "A library card that includes your name and social security number",
+    "A birth certificate that includes your full social security number"
+   ],
+   "correct_idx": 0,
+   "answer": "A W-2 form that includes your name and full social security number",
+   "quote": "government that has been signed (stub will not be accepted.)\nIf the social security card is not available, you may present one of the following documents that\nincludes your name and full social security number:\nW-2 form\nSSA-1099 form\nNon SSA-1099 form",
+   "chip": "UT § 1.7 Manual excerpt 8",
+   "section": "license"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "UT § 1.8",
+   "kind": "recall",
+   "prompt": "When applying for an original Utah driver license for the first time, which of the following is required?",
+   "options": [
+    "A signed affidavit stating the applicant has never operated a motor vehicle before is not required when applying for an original Utah driver license.",
+    "A notarized statement confirming no prior traffic violations in any state is not a requirement for obtaining an original Utah driver license.",
+    "A completed vehicle inspection report from a certified mechanic is not required for an original Utah driver license application.",
+    "Proof of driving experience, such as a driver education course if under 19 or a valid license from another state or country."
+   ],
+   "correct_idx": 3,
+   "answer": "Proof of driving experience, such as a driver education course if under 19 or a valid license from another state or country.",
+   "quote": "~AND~\nProof of driving experience required for first Utah driver license (not required when obtaining a learner\npermit):\nEvidence of completion of a course in driver education if under the age of 19; or\nEvidence of a driving privilege issued in another state or country.\nF.",
+   "chip": "UT § 1.8 Utah Driving Privilege Card (DPC)",
+   "section": "license"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "UT § 1.8",
+   "kind": "recall",
+   "prompt": "What happens to a provisional license issued to someone under 21 in Utah five years after it is issued?",
+   "options": [
+    "It remains valid indefinitely if no traffic violations occur.",
+    "It automatically converts to a full driver license after five years.",
+    "It can be renewed for another five years without any restrictions.",
+    "It expires on the applicant's birthday five years after issue."
+   ],
+   "correct_idx": 3,
+   "answer": "It expires on the applicant's birthday five years after issue.",
+   "quote": "Provisional licenses (issued to an\napplicant under 21 years of age) will expire on the applicant's birthday five years after issue.\nNote: Your out-of-state driver license must be surrendered upon application for a Utah driver license.",
+   "chip": "UT § 1.8 Utah Driving Privilege Card (DPC)",
+   "section": "license"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "UT § 3.8",
+   "kind": "recall",
+   "prompt": "When being passed by another vehicle, what should a driver do to allow the passing vehicle to safely complete the maneuver?",
+   "options": [
+    "Slow down and move to the right edge of the roadway.",
+    "Stay in your lane and keep your speed steady.",
+    "Signal and move into the left lane to block the passing vehicle.",
+    "Speed up to make it harder for the passing vehicle to complete the pass."
+   ],
+   "correct_idx": 1,
+   "answer": "Stay in your lane and keep your speed steady.",
+   "quote": "If you are being passed, stay in your lane and keep your speed steady to allow the driver to pass.\nNever pass:\nIf there is an oncoming vehicle.",
+   "chip": "UT § 3.8 Railroad Crossings",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0079",
+   "unit_id": "UT § 5.8",
+   "kind": "recall",
+   "prompt": "What happens if an ignition interlock-restricted driver fails to have the device monitored as required?",
+   "options": [
+    "The driver will be immediately disqualified from driving for one year.",
+    "The ignition interlock requirement will be extended by 60 days for each occurrence.",
+    "The driver will be required to attend a mandatory alcohol education program.",
+    "The vehicle will be impounded for 30 days."
+   ],
+   "correct_idx": 1,
+   "answer": "The ignition interlock requirement will be extended by 60 days for each occurrence.",
+   "quote": "If a driver fails to have the device monitored or if they attempt to start the vehicle with a measurable\namount of alcohol of 0.02 or higher, the ignition interlock requirement will be extended by 60 days for\neach occurrence.\nG.",
+   "chip": "UT § 5.8 IGNITION INTERLOCK RESTRICTED DRIVER",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0080",
+   "unit_id": "UT § 5.8",
+   "kind": "recall",
+   "prompt": "Under what condition may a driver's impounded vehicle be subject to criminal forfeiture and sold after a DUI conviction?",
+   "options": [
+    "If the driver was involved in a minor fender-bender with no alcohol or drugs involved and had no prior traffic violations on record.",
+    "If the driver completed a substance abuse program and had no prior DUI convictions but was involved in a separate legal dispute unrelated to impaired driving.",
+    "If the driver was convicted of a traffic violation unrelated to alcohol or drugs and had no prior criminal history related to DUI or drug offenses.",
+    "If the driver was previously convicted of a felony DUI and had their license suspended or revoked in connection with the violation."
+   ],
+   "correct_idx": 3,
+   "answer": "If the driver was previously convicted of a felony DUI and had their license suspended or revoked in connection with the violation.",
+   "quote": "If a driver is convicted in court for a violation of DUI, driving with a controlled substance in the body,\nor automobile homicide, and was previously convicted for a felony DUI, a felony drug-related driving\nviolation, or automobile homicide for a violation that occurred after May 1, 2009, and had their license\nsuspended or revoked in connection with the violation, their impounded vehicle may be subject to\ncriminal forfeiture, and may be sold.",
+   "chip": "UT § 5.8 IGNITION INTERLOCK RESTRICTED DRIVER",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0081",
+   "unit_id": "UT § 5.8",
+   "kind": "recall",
+   "prompt": "What is the minimum length of an IID restriction for someone convicted of a felony DUI in Utah?",
+   "options": [
+    "One year",
+    "Three years",
+    "Two years",
+    "Ten years"
+   ],
+   "correct_idx": 1,
+   "answer": "Three years",
+   "quote": "Felony DUI carries a three-year IID restriction, and automobile homicide carries a 10-year IID restriction.",
+   "chip": "UT § 5.8 IGNITION INTERLOCK RESTRICTED DRIVER",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0082",
+   "unit_id": "UT § 1.9",
+   "kind": "recall",
+   "prompt": "Under what condition can a civilian employee of the U.S. Department of Defense or State Department and their dependents continue using their Utah driver license after their assignment ends?",
+   "options": [
+    "They are required to obtain a new license within 30 days of assignment termination, even if they remain in Utah.",
+    "They must surrender it immediately upon termination of their assignment, as it is no longer valid for any use.",
+    "They may continue using it for up to 90 days after the assignment has been terminated or changed.",
+    "They can use it indefinitely as long as they remain in Utah, regardless of the status of their assignment."
+   ],
+   "correct_idx": 2,
+   "answer": "They may continue using it for up to 90 days after the assignment has been terminated or changed.",
+   "quote": "A civilian employee of the United States Department of Defense or State Department and their dependents working outside the United States may continue using their Utah driver license up to 90\ndays after the assignment has been terminated or changed.\nLimited-term driver license holder must present acceptable proof of lawful presence documents when\nrenewing.",
+   "chip": "UT § 1.9 RENEWAL",
+   "section": "license"
+  },
+  {
+   "id": "pm.0083",
+   "unit_id": "UT § 1.9",
+   "kind": "recall",
+   "prompt": "When can a Utah driver license holder renew their license before it expires?",
+   "options": [
+    "Up to six months before the expiration date of the license.",
+    "Up to one month before the expiration date of the license.",
+    "Up to three months before the expiration date of the license.",
+    "Only after the license has expired."
+   ],
+   "correct_idx": 0,
+   "answer": "Up to six months before the expiration date of the license.",
+   "quote": "You may renew your driver license up to six months before the expiration of the license.\nAfter paying the fee and passing the required tests (if any), you will be issued a new driver license\nthat will expire on your birthday eight years after issue.",
+   "chip": "UT § 1.9 RENEWAL",
+   "section": "license"
+  },
+  {
+   "id": "pm.0084",
+   "unit_id": "UT § 3.9",
+   "kind": "recall",
+   "prompt": "When approaching a stopped school bus, what should a driver do to ensure safety?",
+   "options": [
+    "Assume it is safe to pass quickly since the bus is not moving and proceed without checking for children.",
+    "Ignore the bus and continue driving at the same speed, believing that no children are near the bus.",
+    "Be aware that children may be getting on or off the bus and adjust your speed accordingly.",
+    "Speed up to get past the bus quickly, assuming that the bus is not a hazard and that no children are present."
+   ],
+   "correct_idx": 2,
+   "answer": "Be aware that children may be getting on or off the bus and adjust your speed accordingly.",
+   "quote": "It is important to note that although you may not be required by law to stop when you see a stopped\nschool bus, you should be aware that students will be getting on and off the bus. Children are unpredictable and could run into the road at any time. Use caution while driving near school buses and\nadjust your speed accordingly.\nSchool bus drivers may report vehicles that improperly pass school buses.",
+   "chip": "UT § 3.9 SCHOOL BUS STOPPING",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0085",
+   "unit_id": "UT § 3.9",
+   "kind": "recall",
+   "prompt": "When stopping before turning because of traffic, a signal, or a sign, where should you stop to ensure safety and proper visibility?",
+   "options": [
+    "Stop so that your front wheels are angled toward the direction of the turn.",
+    "Stop just before the stop line, even if you cannot see the vehicle ahead.",
+    "Stop as close as possible to the crosswalk to minimize the distance traveled.",
+    "Stop where you can see the rear tires of the vehicle ahead of you."
+   ],
+   "correct_idx": 3,
+   "answer": "Stop where you can see the rear tires of the vehicle ahead of you.",
+   "quote": "If you must stop before turning because of traffic, signal, or signs, smoothly come to a complete stop\nwithout skidding behind the stop line, crosswalk, or stop sign (whichever comes first.) A safe gap\nwhen stopping behind another vehicle is to stop where you can see the vehicle's rear tires ahead of\nyou. Keep the front wheels aimed straight ahead.",
+   "chip": "UT § 3.9 SCHOOL BUS STOPPING",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0086",
+   "unit_id": "UT § 6.11",
+   "kind": "recall",
+   "prompt": "What should a driver do if they fail the driving skills test during their first attempt?",
+   "options": [
+    "Wait at least one week before retaking the test.",
+    "Pay an additional fee immediately to retake the test.",
+    "Practice before taking another test.",
+    "Take another test the same day if possible."
+   ],
+   "correct_idx": 2,
+   "answer": "Practice before taking another test.",
+   "quote": "If you fail the driving skills test, you will be expected to practice before taking another test. You may\nonly take one driving skills test daily and may have to wait several days or weeks before attempting\nadditional tests.",
+   "chip": "UT § 6.11 Motorcycles",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0087",
+   "unit_id": "UT § 6.11",
+   "kind": "recall",
+   "prompt": "What should a driver do if they have questions before taking the driving skills test?",
+   "options": [
+    "Review the manual on their own without asking anyone.",
+    "Wait until the test is over to ask questions.",
+    "Ask the examiner before the test begins.",
+    "Ignore the questions and proceed with the test."
+   ],
+   "correct_idx": 2,
+   "answer": "Ask the examiner before the test begins.",
+   "quote": "If you have any questions, please ask the examiner before your driving skills test begins. During the\ntest, the examiner will ask questions or give you directions, but will not engage in general conversation.",
+   "chip": "UT § 6.11 Motorcycles",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0088",
+   "unit_id": "UT § 5.9",
+   "kind": "recall",
+   "prompt": "What must a driver do immediately after being involved in a crash in Utah?",
+   "options": [
+    "Call a tow truck and leave the area to avoid legal trouble.",
+    "Move injured individuals to a safe location unless it is necessary to prevent further injury.",
+    "Leave the scene if no one is injured and return later.",
+    "Stop immediately and remain at the scene of the crash."
+   ],
+   "correct_idx": 3,
+   "answer": "Stop immediately and remain at the scene of the crash.",
+   "quote": "SECTION 12: Crashes and Insurance\nIf you are involved in a crash--stop immediately. You may be penalized severely for not remaining at\nthe scene of a crash in which you are involved. Your driver license may be suspended or revoked for\nup to one year.",
+   "chip": "UT § 5.9 SECTION 12 Crashes and Insurance",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0089",
+   "unit_id": "UT § 5.9",
+   "kind": "recall",
+   "prompt": "After a crash that causes only property damage and no injuries, what must the operator of a vehicle do immediately?",
+   "options": [
+    "Move the vehicle as soon as possible out of the travel lanes to a safe location that does not obstruct traffic and remain at the scene until all other requirements are fulfilled.",
+    "Move the vehicle to the nearest gas station and leave the scene immediately, without waiting for any other steps to be completed, even if it results in blocking traffic or delaying necessary procedures.",
+    "Call a tow truck and wait for assistance before moving the vehicle, even if it means delaying the process for an extended period and potentially obstructing traffic for hours.",
+    "Leave the scene immediately and report the crash to the police later, without taking any immediate action to move the vehicle or notify others involved, even if it creates a hazard for other drivers."
+   ],
+   "correct_idx": 0,
+   "answer": "Move the vehicle as soon as possible out of the travel lanes to a safe location that does not obstruct traffic and remain at the scene until all other requirements are fulfilled.",
+   "quote": "on an exit ramp shoulder, a frontage road, the nearest suitable cross street, or other suitable location\nthat does not obstruct traffic; and shall remain at the scene of the accident or the location described\nuntil all other requirements are fulfilled.",
+   "chip": "UT § 5.9 SECTION 12 Crashes and Insurance",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0090",
+   "unit_id": "UT § 1.10",
+   "kind": "recall",
+   "prompt": "If you move to a new address in Utah, how long do you have to notify the Driver License Division?",
+   "options": [
+    "Within 60 days of moving",
+    "Within 30 days of moving",
+    "Within 10 days of moving",
+    "Within 15 days of moving"
+   ],
+   "correct_idx": 2,
+   "answer": "Within 10 days of moving",
+   "quote": "ADDRESS CHANGE\nClass D: If you have a change of address, you are required by law to notify the division of the new\naddress within 10 DAYS of moving. This may be done online.",
+   "chip": "UT § 1.10 REGULAR DRIVER LICENSE HOLDERS",
+   "section": "license"
+  },
+  {
+   "id": "pm.0091",
+   "unit_id": "UT § 3.10",
+   "kind": "recall",
+   "prompt": "When performing a reverse two-point turn, what should a driver do immediately after signaling a right turn?",
+   "options": [
+    "Drive one car length past the driveway or alley.",
+    "Back into the driveway immediately without checking traffic.",
+    "Signal a left turn and proceed into the alley.",
+    "Shift to reverse and check for oncoming traffic from the front."
+   ],
+   "correct_idx": 0,
+   "answer": "Drive one car length past the driveway or alley.",
+   "quote": "Drive one car length past the driveway or alley.\nPut your right arm on the seat and look back over your right shoulder.",
+   "chip": "UT § 3.10 RIGHT TURNS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0092",
+   "unit_id": "UT § 6.12",
+   "kind": "recall",
+   "prompt": "Which of the following must be present and working on a vehicle during the driving skills test?",
+   "options": [
+    "A front license plate that shows current registration.",
+    "A working horn designed for the vehicle.",
+    "A rear window that rolls down.",
+    "A driver's side mirror that allows an unobstructed field of vision."
+   ],
+   "correct_idx": 1,
+   "answer": "A working horn designed for the vehicle.",
+   "quote": "A working horn designed for the vehicle.\nTires with no bald spots.",
+   "chip": "UT § 6.12 PREPARE FOR YOUR DRIVING SKILLS TEST",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0093",
+   "unit_id": "UT § 6.12",
+   "kind": "recall",
+   "prompt": "What must a driver ensure about their vehicle before a driving skills test in Utah?",
+   "options": [
+    "The vehicle must be driven by a licensed instructor during the test, and must have a valid inspection sticker.",
+    "The vehicle must be registered, clean, and free of unnecessary debris and odor, and safe to drive.",
+    "The vehicle must be insured, even if it is not registered, and must have valid emissions testing results.",
+    "The vehicle must have a special test sticker displayed on the windshield, and must be driven on a closed course only."
+   ],
+   "correct_idx": 1,
+   "answer": "The vehicle must be registered, clean, and free of unnecessary debris and odor, and safe to drive.",
+   "quote": "TEST VEHICLE REQUIREMENTS\nYou must provide the vehicle for your driving skills test. The vehicle must be registered, clean, and\nfree of unnecessary debris and odor, and safe to drive. To avoid having to reschedule your driving\nskills test, please ensure that your vehicle has:",
+   "chip": "UT § 6.12 PREPARE FOR YOUR DRIVING SKILLS TEST",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0094",
+   "unit_id": "UT § 5.10",
+   "kind": "recall",
+   "prompt": "What should a driver do if they need assistance while driving and do not have a mobile device?",
+   "options": [
+    "Drive to the nearest gas station and ask for help if it is safe to do so.",
+    "Lock the car and wait for someone to notice you are in trouble.",
+    "Call a tow truck using a mobile device if one is available nearby.",
+    "Leave the hood of the car up and turn on the hazard lights."
+   ],
+   "correct_idx": 3,
+   "answer": "Leave the hood of the car up and turn on the hazard lights.",
+   "quote": "If you do not have\naccess to a mobile device, leave the hood of your car up and your hazard lights on. This will\nadvise the traveling public that you need assistance.",
+   "chip": "UT § 5.10 Manual excerpt 11",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0095",
+   "unit_id": "UT § 5.10",
+   "kind": "recall",
+   "prompt": "If your vehicle experiences a malfunction while driving, what should you do first to ensure your safety?",
+   "options": [
+    "Call for help from the side of the road without moving your vehicle.",
+    "Continue driving to the nearest gas station for help.",
+    "Try to fix the problem while still on the road.",
+    "Pull off the road as far as possible or exit the freeway completely."
+   ],
+   "correct_idx": 3,
+   "answer": "Pull off the road as far as possible or exit the freeway completely.",
+   "quote": "If you experience a vehicle malfunction, pull off the road as far as possible or exit the freeway\ncompletely. A shredded tire or bent rim is better than risking your life.",
+   "chip": "UT § 5.10 Manual excerpt 11",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0096",
+   "unit_id": "UT § 1.11",
+   "kind": "recall",
+   "prompt": "What happens to a person who is designated as an interdicted person by a court in Utah?",
+   "options": [
+    "They are automatically banned from driving for life and cannot apply for any license ever.",
+    "They may be required to surrender their Utah driver license or identification card.",
+    "They can continue to purchase alcohol without restriction in any Utah establishment.",
+    "They must pay a $50 administrative fee to add the interdicted status when applying at a DLD office."
+   ],
+   "correct_idx": 1,
+   "answer": "They may be required to surrender their Utah driver license or identification card.",
+   "quote": "When a court designates an individual as an interdicted person, the court may require the individual\nto surrender their Utah driver license or Utah identification card.\nAn individual who voluntarily applies for a driver license or identification card with an interdicted person qualifier is not required to pay an administrative fee.",
+   "chip": "UT § 1.11 COURT ORDER",
+   "section": "license"
+  },
+  {
+   "id": "pm.0097",
+   "unit_id": "UT § 1.11",
+   "kind": "recall",
+   "prompt": "If a person voluntarily applies for an interdicted DL/IDC, how long must they keep it before reapplying for a non-interdicted DL/IDC?",
+   "options": [
+    "They must maintain it for at least 60 days before reapplying.",
+    "They must maintain it for at least 90 days before reapplying.",
+    "They must maintain it for at least 30 days before reapplying.",
+    "They must maintain it for at least 15 days before reapplying."
+   ],
+   "correct_idx": 2,
+   "answer": "They must maintain it for at least 30 days before reapplying.",
+   "quote": "The interdicted DL/IDC will need to be maintained for at least 30 days before reapplying for a non-interdicted\nDL/IDC.",
+   "chip": "UT § 1.11 COURT ORDER",
+   "section": "license"
+  },
+  {
+   "id": "pm.0098",
+   "unit_id": "UT § 6.13",
+   "kind": "recall",
+   "prompt": "When must a child who is 4 years old and weighs 40 pounds stop using a booster seat?",
+   "options": [
+    "When the safety belt fits correctly and the child is 57 inches tall.",
+    "When the child is 48 inches tall and can reach the dashboard.",
+    "When the child is 8 years old and can use a regular seatbelt.",
+    "When the child turns 5 years old and weighs 50 pounds."
+   ],
+   "correct_idx": 0,
+   "answer": "When the safety belt fits correctly and the child is 57 inches tall.",
+   "quote": "Children from approximately four years of age and 40 pounds need to be in a booster seat until\nthe safety belt fits correctly and they are 57 inches tall.\nChildren between eight and 12 years old must be properly restrained in an appropriate child\nrestraint device or by a safety belt.",
+   "chip": "UT § 6.13 SAFETY BELT VIOLATIONS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0099",
+   "unit_id": "UT § 6.13",
+   "kind": "recall",
+   "prompt": "Under Utah law, when must a child aged 8 years old be secured in a child safety seat?",
+   "options": [
+    "Until the child is 7 years old or 55 inches tall, whichever comes first.",
+    "Until the child is 6 years old or 50 inches tall, whichever comes first.",
+    "Until the child is 9 years old or 60 inches tall, whichever comes first.",
+    "Until the child is at least 57 inches tall or 8 years old, whichever comes first."
+   ],
+   "correct_idx": 3,
+   "answer": "Until the child is at least 57 inches tall or 8 years old, whichever comes first.",
+   "quote": "CAR SEATS\nMake sure child safety seats are used correctly:\nAll children aged eight and under must be properly secured in an approved child safety seat\nunless they are 57 inches tall.\nChildren must be rear-facing in the back seat until at least two years of age and 30 pounds or\nlonger if the car seat allows.",
+   "chip": "UT § 6.13 SAFETY BELT VIOLATIONS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0100",
+   "unit_id": "UT § 5.11",
+   "kind": "recall",
+   "prompt": "After a crash that results in a suspension or revocation, what is the most common way to provide proof of future insurance coverage?",
+   "options": [
+    "Providing a notarized statement of financial responsibility to demonstrate insurance compliance.",
+    "Paying a fine to the state transportation department in lieu of providing insurance documentation.",
+    "Furnishing evidence that you are covered by an SR22 automobile liability insurance policy.",
+    "Submitting a copy of your current driver's license to the court as proof of insurance coverage."
+   ],
+   "correct_idx": 2,
+   "answer": "Furnishing evidence that you are covered by an SR22 automobile liability insurance policy.",
+   "quote": "The most common way to file \"future proof\" is to furnish evidence that you are covered by an SR22\nautomobile liability insurance policy.",
+   "chip": "UT § 5.11 PROVIDING SECURITY AFTER A CRASH",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0101",
+   "unit_id": "UT § 5.11",
+   "kind": "recall",
+   "prompt": "Under what condition can a driver's suspended privilege be reinstated without completing the listed procedures?",
+   "options": [
+    "If the driver completes a defensive driving course within six months and no legal action has been taken",
+    "If the driver pays all outstanding fines related to the crash and no legal action has been initiated",
+    "If one year has passed since the suspension took effect and no civil action was started",
+    "If the driver provides a notarized statement of remorse and no legal action has been filed"
+   ],
+   "correct_idx": 2,
+   "answer": "If one year has passed since the suspension took effect and no civil action was started",
+   "quote": "If your driving privilege is suspended under this act, it may be reinstated by complying with one of the\nabove-listed procedures or one year following the effective date of suspension if no civil action arising\nout of the accident has been instituted.",
+   "chip": "UT § 5.11 PROVIDING SECURITY AFTER A CRASH",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0102",
+   "unit_id": "UT § 1.12",
+   "kind": "recall",
+   "prompt": "What happens if a driver operates a vehicle while their license is suspended?",
+   "options": [
+    "The driver may be sentenced to jail for 90 days and required to pay a fine.",
+    "The driver will receive a warning and a small fine.",
+    "The driver's license suspension period will be reduced by half.",
+    "The driver will be required to attend a defensive driving course."
+   ],
+   "correct_idx": 0,
+   "answer": "The driver may be sentenced to jail for 90 days and required to pay a fine.",
+   "quote": "DRIVING WHILE DENIED, SUSPENDED, OR REVOKED\nIf you drive while your driver license is denied, suspended, or revoked, you may be sentenced to jail\nfor 90 days and be required to pay a fine.\nAlso, the length of time your driver license was originally denied, suspended, or revoked will be increased by the amount of the original time period.",
+   "chip": "UT § 1.12 SECTION 13 Suspensions and Your Re-",
+   "section": "license"
+  },
+  {
+   "id": "pm.0103",
+   "unit_id": "UT § 3.12",
+   "kind": "recall",
+   "prompt": "When driving on a Utah freeway, under what condition is it legal to change lanes?",
+   "options": [
+    "To pick up a passenger",
+    "To make a U-turn",
+    "To get off the freeway",
+    "To drive faster than the speed limit"
+   ],
+   "correct_idx": 2,
+   "answer": "To get off the freeway",
+   "quote": "Change lanes only to pass, get off the freeway or enter the correct lane for an upcoming route\nseparation in the freeway.\nNote: You can be issued a citation for impeding traffic if a vehicle is following behind you in the left\nlane of travel on a multi-lane highway and you do not change lanes and allow the other vehicle to\npass.",
+   "chip": "UT § 3.12 Following Distance",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0104",
+   "unit_id": "UT § 3.12",
+   "kind": "recall",
+   "prompt": "You are driving in the left lane of a multi-lane highway when a vehicle begins to follow closely behind you. What should you do to avoid being cited for impeding traffic?",
+   "options": [
+    "Continue driving in the left lane without changing lanes.",
+    "Change lanes to allow the following vehicle to pass.",
+    "Signal the following vehicle to move into the right lane.",
+    "Speed up to increase the distance between your vehicle and the following vehicle."
+   ],
+   "correct_idx": 1,
+   "answer": "Change lanes to allow the following vehicle to pass.",
+   "quote": "Note: You can be issued a citation for impeding traffic if a vehicle is following behind you in the left\nlane of travel on a multi-lane highway and you do not change lanes and allow the other vehicle to\npass.",
+   "chip": "UT § 3.12 Following Distance",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0105",
+   "unit_id": "UT § 6.14",
+   "kind": "recall",
+   "prompt": "When a child must ride in a seating position with an air bag, what should the driver do to ensure their safety?",
+   "options": [
+    "Turn off the air bag and allow the child to sit in the front seat without a car seat, assuming the air bag is not active.",
+    "Place the child in a rear-facing car seat without adjusting the vehicle seat and leave the air bag enabled.",
+    "Move the vehicle seat as far back as possible and ensure they are correctly secured in an appropriate child car seat.",
+    "Move the child to the back seat and disable the air bag system, even if the child is not in a car seat."
+   ],
+   "correct_idx": 2,
+   "answer": "Move the vehicle seat as far back as possible and ensure they are correctly secured in an appropriate child car seat.",
+   "quote": "If a child must ride in a seating position with an air bag, move the vehicle seat as far back as\npossible and ensure they are correctly secured in an appropriate child car seat. Many vehicles\ncan also turn off the air bag when a child is present.",
+   "chip": "UT § 6.14 PROTECTION OF CHILDREN",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0106",
+   "unit_id": "UT § 5.12",
+   "kind": "recall",
+   "prompt": "Under Utah law, which of the following is a valid recipient of crash report information?",
+   "options": [
+    "A local business owner not involved in the crash",
+    "A licensed private investigator with proper authorization",
+    "A witness to the crash who requests the information",
+    "A friend of the driver who is not named as a representative"
+   ],
+   "correct_idx": 1,
+   "answer": "A licensed private investigator with proper authorization",
+   "quote": "A report may be released to persons involved in the crash, excluding witnesses; anyone they name as a representative,\nwith signed permission from the person involved in the crash; parents or legal guardian, attorney,\ninsurance company, licensed private investigator, or the media.\nInformation released to the news media is limited to name, age, sex, city of residence, vehicle make\nand model (whether or not the vehicles were insured), and the location and description of the crash.",
+   "chip": "UT § 5.12 UNINSURED MOTORIST",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0107",
+   "unit_id": "UT § 1.13",
+   "kind": "recall",
+   "prompt": "What must a person under 21 years of age do when riding or being a passenger on a motorcycle on Utah highways?",
+   "options": [
+    "Obtain a motorcycle endorsement on their driver license.",
+    "Complete a motorcycle education course.",
+    "Have a motorcycle learner permit.",
+    "Wear an approved DOT helmet."
+   ],
+   "correct_idx": 3,
+   "answer": "Wear an approved DOT helmet.",
+   "quote": "Any motorcycle operator or passenger who is under 21 years of age must\nwear an approved DOT helmet. Also, all motorcycles licensed for street use must have liability insurance coverage.",
+   "chip": "UT § 1.13 MOTOR-ASSISTED SCOOTERS",
+   "section": "license"
+  },
+  {
+   "id": "pm.0108",
+   "unit_id": "UT § 3.13",
+   "kind": "recall",
+   "prompt": "When exiting a roadway, what should a driver do to ensure a safe exit?",
+   "options": [
+    "Increase your speed on the main road before entering the exit lane.",
+    "Cancel your turn signal immediately after entering the exit lane.",
+    "Move to the exit lane early and keep a steady speed on the main road.",
+    "Signal your intention and make a quick lane change to the exit lane."
+   ],
+   "correct_idx": 2,
+   "answer": "Move to the exit lane early and keep a steady speed on the main road.",
+   "quote": "When exiting a roadway, you should plan ahead to make a safe\nexit. Move to the exit lane early to avoid making a quick lane\nchange, and keep a steady speed as long as you are on the main\nroad. Signal, move to the exit or deceleration lane, and slow the\nexit speed.",
+   "chip": "UT § 3.13 CARPOOL (EXPRESS) LANE",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0109",
+   "unit_id": "UT § 6.15",
+   "kind": "recall",
+   "prompt": "What should a driver do if they need to adjust their contact lenses while driving?",
+   "options": [
+    "Ask a passenger to help adjust the lenses while driving.",
+    "Pull over to a safe location and stop the vehicle before adjusting.",
+    "Adjust the lenses while keeping both hands on the steering wheel.",
+    "Use a mirror to adjust the lenses without taking eyes off the road."
+   ],
+   "correct_idx": 1,
+   "answer": "Pull over to a safe location and stop the vehicle before adjusting.",
+   "quote": "Sometimes, while driving, you may drop something, lose a contact lens, be stung by a bee, or be distracted in another way. Some people panic when something like this happens.",
+   "chip": "UT § 6.15 SECTION 11 Distractions and Driving Chal-",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0110",
+   "unit_id": "UT § 6.15",
+   "kind": "recall",
+   "prompt": "Under Utah law, which of the following best describes the definition of road rage?",
+   "options": [
+    "Honking your horn aggressively at another driver who is not following the speed limit, which is a common but not legally defined act of road rage.",
+    "Swerving into another lane to avoid a slow-moving vehicle on the highway, which is a defensive driving maneuver and not considered road rage under Utah law.",
+    "A sudden increase in speed when another driver cuts you off without warning, which may be a natural reaction but does not meet the legal definition of road rage.",
+    "The commission of a criminal offense by an operator of a vehicle in response to an incident on a roadway with the intent to endanger or intimidate another driver."
+   ],
+   "correct_idx": 3,
+   "answer": "The commission of a criminal offense by an operator of a vehicle in response to an incident on a roadway with the intent to endanger or intimidate another driver.",
+   "quote": "Utah law defines road rage as the commission of a criminal offense\nby:\nAn operator of a vehicle;\nIn response to an incident that occurs or escalates upon a roadway; and\nWith the intent to endanger or intimidate an individual in another vehicle\nThe court may order that your license be suspended for one year on the first conviction.",
+   "chip": "UT § 6.15 SECTION 11 Distractions and Driving Chal-",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0111",
+   "unit_id": "UT § 6.15",
+   "kind": "recall",
+   "prompt": "What should a driver do if they experience a problem or distraction while driving?",
+   "options": [
+    "Try to handle the problem while keeping both hands on the steering wheel.",
+    "Ignore the distraction and focus only on the road ahead.",
+    "Continue driving and address the problem later when it is more convenient.",
+    "Immediately pull over to the side of the roadway and take care of the problem."
+   ],
+   "correct_idx": 3,
+   "answer": "Immediately pull over to the side of the roadway and take care of the problem.",
+   "quote": "If you have a problem or there is a distraction, immediately pull\nover to the side of the roadway and take care of the problem.\nA.",
+   "chip": "UT § 6.15 SECTION 11 Distractions and Driving Chal-",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0112",
+   "unit_id": "UT § 5.13",
+   "kind": "recall",
+   "prompt": "Under what condition would a Utah driver's license be suspended without the possibility of a hearing?",
+   "options": [
+    "If the driver caused or contributed to a crash by reckless or unlawful conduct in which someone was injured or killed or which resulted in serious property damage.",
+    "If the driver failed to pay a traffic fine within 30 days of receiving it, which may lead to administrative actions but does not necessarily result in an automatic suspension without a hearing.",
+    "If the driver was caught using a mobile phone while driving, which is a traffic violation but does not meet the criteria for an automatic suspension without a hearing.",
+    "If the driver was issued a traffic ticket for speeding in a school zone and failed to appear in court within the required timeframe, but this does not automatically result in a suspension without a hearing."
+   ],
+   "correct_idx": 0,
+   "answer": "If the driver caused or contributed to a crash by reckless or unlawful conduct in which someone was injured or killed or which resulted in serious property damage.",
+   "quote": "You have caused or contributed to a crash by reckless or unlawful conduct in which someone\nwas injured or killed or which resulted in serious property damage.\nYou have unlawfully or fraudulently used or permitted your license by someone else.",
+   "chip": "UT § 5.13 Financial Responsibility & Insurance",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0113",
+   "unit_id": "UT § 5.13",
+   "kind": "recall",
+   "prompt": "Under Utah law, which of the following actions could result in a driver's license suspension for three months on the first conviction?",
+   "options": [
+    "Failing to signal when changing lanes on a multi-lane highway and causing another driver to swerve to avoid a collision.",
+    "Driving with a blood alcohol concentration below the legal limit but still impaired and causing an accident.",
+    "Using a vehicle to commit a non-violent misdemeanor that does not involve the use of a weapon.",
+    "Fleeing or refusing to stop after receiving a visual or audible signal from a police officer."
+   ],
+   "correct_idx": 3,
+   "answer": "Fleeing or refusing to stop after receiving a visual or audible signal from a police officer.",
+   "quote": "Attempting to flee or refusing to stop after receiving a visual or audible signal from a police\nofficer.",
+   "chip": "UT § 5.13 Financial Responsibility & Insurance",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0114",
+   "unit_id": "UT § 1.14",
+   "kind": "recall",
+   "prompt": "When applying for or renewing your driver license in Utah, how can you register your wish to be an organ, eye, or tissue donor?",
+   "options": [
+    "You are automatically registered unless you opt out of the process during your application.",
+    "You can register your wish when applying for or renewing your driver license or state ID.",
+    "You must complete a separate form at a hospital before the procedure is scheduled for you.",
+    "You can only register during a visit to a local government office for a specific appointment."
+   ],
+   "correct_idx": 1,
+   "answer": "You can register your wish when applying for or renewing your driver license or state ID.",
+   "quote": "When applying for or renewing your driver license or state ID, you can register your wish to be an\norgan, eye or tissue donor. You will then be registered on the Yes Utah Donor Registry.",
+   "chip": "UT § 1.14 APPENDIX A Optional Information",
+   "section": "license"
+  },
+  {
+   "id": "pm.0115",
+   "unit_id": "UT § 1.14",
+   "kind": "recall",
+   "prompt": "What is one way Utah residents can voluntarily contribute to vision screening programs?",
+   "options": [
+    "By donating to Friends For Sight through a local charity event",
+    "By volunteering at a vision screening clinic in Utah",
+    "By making a $2.00 contribution when applying for a driver license",
+    "By paying an extra fee when renewing a vehicle registration"
+   ],
+   "correct_idx": 2,
+   "answer": "By making a $2.00 contribution when applying for a driver license",
+   "quote": "FRIENDS FOR SIGHT\nUtah residents may make a voluntary contribution of $2.00 for vision screening when applying for a\nvehicle registration, a driver license, a driving privilege card, an identification card, or a renewal of any\nof the four.",
+   "chip": "UT § 1.14 APPENDIX A Optional Information",
+   "section": "license"
+  },
+  {
+   "id": "pm.0116",
+   "unit_id": "UT § 3.14",
+   "kind": "recall",
+   "prompt": "When passing through a single-point urban interchange, what is a legal maneuver that drivers may perform from an off-ramp?",
+   "options": [
+    "Stopping on the ramp to let pedestrians cross the freeway.",
+    "Changing lanes without using the dashed lines for guidance.",
+    "Entering the on-ramp against traffic if no other vehicles are present.",
+    "Making a U-turn and re-entering the freeway when facing a green arrow."
+   ],
+   "correct_idx": 3,
+   "answer": "Making a U-turn and re-entering the freeway when facing a green arrow.",
+   "quote": "It is legal to make a U-turn from the off-ramp at a single-point urban interchange and re-enter the\nfreeway as long as you face a green arrow when you begin the maneuver. When you re-enter the\nfreeway on the on-ramp, you will face a red arrow.",
+   "chip": "UT § 3.14 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0117",
+   "unit_id": "UT § 6.16",
+   "kind": "recall",
+   "prompt": "If you see a flooded roadway ahead, what should you do to avoid danger?",
+   "options": [
+    "Stop and wait for the water to recede before proceeding.",
+    "Turn around and find another route to get to your destination.",
+    "Drive slowly through the water to avoid losing control.",
+    "Try to drive through the water if it looks shallow."
+   ],
+   "correct_idx": 1,
+   "answer": "Turn around and find another route to get to your destination.",
+   "quote": "Do not drive through flooded areas:\nIf you see a flooded roadway ahead, turn around and find another route to get to your destination.",
+   "chip": "UT § 6.16 Flooding",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0118",
+   "unit_id": "UT § 6.16",
+   "kind": "recall",
+   "prompt": "While driving on a highway in Utah, which of the following actions is allowed while operating a moving motor vehicle?",
+   "options": [
+    "Using a handheld wireless communication device to manually dial a phone number.",
+    "Using a handheld wireless communication device to listen to a pre-recorded audiobook.",
+    "Using a handheld wireless communication device to send a text message.",
+    "Using a handheld wireless communication device to view a video."
+   ],
+   "correct_idx": 1,
+   "answer": "Using a handheld wireless communication device to listen to a pre-recorded audiobook.",
+   "quote": "HANDHELD WIRELESS COMMUNICATION DEVICE (HWC)\nA person may not use an HWC device while operating a moving motor vehicle on a highway in this\nstate to manually write, send, or read a written communication, including: a text message, instant\nmessenger, electronic email, dial a phone number, access the internet, view or record a video, take a",
+   "chip": "UT § 6.16 Flooding",
+   "section": "conditions"
+  }
+ ]
+}

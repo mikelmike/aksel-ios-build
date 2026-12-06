@@ -1,0 +1,129 @@
+{
+ "id": "realestate",
+ "name": "Real Estate Exam Prep",
+ "evalSize": 16,
+ "passPct": 75,
+ "milesGoal": 120,
+ "mock": {
+  "size": 85,
+  "minutes": 120,
+  "weights": {
+   "own": 8,
+   "landuse": 5,
+   "val": 6,
+   "fin": 8,
+   "agency": 10,
+   "disc": 6,
+   "contracts": 11,
+   "title": 8,
+   "practice": 10,
+   "math": 8,
+   "tx_state": 5
+  }
+ },
+ "sections": [
+  {
+   "id": "own",
+   "label": "Property Ownership",
+   "core": true,
+   "exam": 8,
+   "color": "2E7D32"
+  },
+  {
+   "id": "landuse",
+   "label": "Land Use Controls",
+   "core": true,
+   "exam": 5,
+   "color": "388E3C"
+  },
+  {
+   "id": "val",
+   "label": "Valuation & Appraisal",
+   "core": true,
+   "exam": 6,
+   "color": "00796B"
+  },
+  {
+   "id": "fin",
+   "label": "Financing Regulations",
+   "core": true,
+   "exam": 8,
+   "color": "0284C7"
+  },
+  {
+   "id": "agency",
+   "label": "Agency & Fiduciary Duties",
+   "core": true,
+   "exam": 10,
+   "color": "1E88E5"
+  },
+  {
+   "id": "disc",
+   "label": "Property Disclosures",
+   "core": true,
+   "exam": 6,
+   "color": "0D9488"
+  },
+  {
+   "id": "contracts",
+   "label": "Contracts & Agreements",
+   "core": true,
+   "exam": 11,
+   "color": "D97706"
+  },
+  {
+   "id": "title",
+   "label": "Title Transfer & Closing",
+   "core": true,
+   "exam": 8,
+   "color": "B45309"
+  },
+  {
+   "id": "practice",
+   "label": "Practice & Fair Housing",
+   "core": true,
+   "exam": 10,
+   "color": "E11D48"
+  },
+  {
+   "id": "math",
+   "label": "Real Estate Math",
+   "core": true,
+   "exam": 8,
+   "color": "4F46E5"
+  },
+  {
+   "id": "tx_state",
+   "label": "Texas law",
+   "core": true,
+   "exam": 5,
+   "color": "C2410C"
+  }
+ ],
+ "books": [
+  {
+   "id": "text",
+   "label": "National Reference",
+   "default": true,
+   "prefix": "RE §"
+  }
+ ],
+ "strings": {
+  "exam_name": "the Texas real estate licensing exam",
+  "unit": "pts",
+  "unit_long": "points",
+  "mascot": "🏡",
+  "setup_title": "Aksel",
+  "setup_tagline": "A little practice, every day.",
+  "setup_sub": "Offline, private, and account-free — national PSI and Pearson VUE real estate salesperson & broker exam prep with statutory receipts and worked math.",
+  "settings_sub": "Real Estate settings — goal, build info, reset",
+  "goal_unit": "questions",
+  "setup_coverage": "Complete national exam bank plus an isolated Texas state-law supplement drawn from the official Texas Real Estate License Act and TREC rules.",
+  "scope_prompt": "What are you testing for? — tap off what you don't need",
+  "disclaimer": "This app is an independent study aid and does NOT represent a government entity. It is not affiliated with, endorsed by, or sponsored by PSI, Pearson VUE, ARELLO, or any state real estate licensing commission.",
+  "sources": "Federal Fair Housing Act (42 U.S.C. Ch. 45): https://www.hud.gov/program_offices/fair_housing_equal_opp\nCFPB TILA-RESPA (TRID) Rules: https://www.consumerfinance.gov/compliance/compliance-resources/mortgage-resources/tila-respa-integrated-disclosures/\nTexas Real Estate License Act, Occupations Code Chapter 1101: https://statutes.capitol.texas.gov/\nTexas Real Estate Commission Rules: https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+  "footer_disclaimer": "Independent real estate study aid · Not affiliated with any licensing board",
+  "terms": "This app is an independent study aid and does NOT represent a government entity. It is not affiliated with, endorsed by, or sponsored by PSI, Pearson VUE, ARELLO, or any state real estate licensing commission.\n\nSources:\nFederal Fair Housing Act (42 U.S.C. Ch. 45): https://www.hud.gov/program_offices/fair_housing_equal_opp\nCFPB TILA-RESPA (TRID) Rules: https://www.consumerfinance.gov/compliance/compliance-resources/mortgage-resources/tila-respa-integrated-disclosures/\nTexas Real Estate License Act, Occupations Code Chapter 1101: https://statutes.capitol.texas.gov/\nTexas Real Estate Commission Rules: https://www.trec.texas.gov/agency-information/rules-and-laws/trec-rules",
+  "pick_sub": "National and state real-estate licensing content differ — pick your state to load its isolated state-law supplement."
+ }
+}

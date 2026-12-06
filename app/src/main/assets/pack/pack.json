@@ -1,0 +1,147 @@
+{
+ "id": "cdl",
+ "name": "CDL Prep",
+ "evalSize": 10,
+ "passPct": 80,
+ "milesGoal": 1000,
+ "mock": {
+  "size": 50,
+  "minutes": 60,
+  "weights": {
+   "general_knowledge": 50
+  }
+ },
+ "sections": [
+  {
+   "id": "general_knowledge",
+   "label": "General knowledge",
+   "core": true,
+   "exam": 50,
+   "color": "58A6FF"
+  },
+  {
+   "id": "air_brakes",
+   "label": "Air brakes",
+   "core": false,
+   "exam": 25,
+   "color": "4ECDC4"
+  },
+  {
+   "id": "combination",
+   "label": "Combination",
+   "core": false,
+   "exam": 20,
+   "color": "C77DFF"
+  },
+  {
+   "id": "passenger",
+   "label": "Passenger (P)",
+   "core": false,
+   "exam": 20,
+   "color": "FF8C5A"
+  },
+  {
+   "id": "school_bus",
+   "label": "School bus (S)",
+   "core": false,
+   "exam": 20,
+   "color": "F2D53B"
+  },
+  {
+   "id": "doubles",
+   "label": "Doubles/Triples (T)",
+   "core": false,
+   "exam": 20,
+   "color": "9B8AFB"
+  },
+  {
+   "id": "tank",
+   "label": "Tank (N)",
+   "core": false,
+   "exam": 20,
+   "color": "66D9A3"
+  },
+  {
+   "id": "hazmat",
+   "label": "HazMat (H)",
+   "core": false,
+   "exam": 30,
+   "color": "E06666"
+  },
+  {
+   "id": "pretrip",
+   "label": "Pre-trip inspection",
+   "core": true,
+   "exam": 10,
+   "color": "B8C0CC"
+  },
+  {
+   "id": "basic_skills",
+   "label": "Basic skills test",
+   "core": true,
+   "exam": 8,
+   "color": "7FD4F2"
+  },
+  {
+   "id": "road_test",
+   "label": "On-road test",
+   "core": true,
+   "exam": 10,
+   "color": "D4A373"
+  },
+  {
+   "id": "alabama",
+   "label": "Alabama rules",
+   "core": false,
+   "exam": 15,
+   "color": "F48FB1"
+  }
+ ],
+ "books": [
+  {
+   "id": "cdl",
+   "label": "CDL manual",
+   "title": "CDL Manual",
+   "sub": "official AAMVA · 163 pages",
+   "asset": "pack/manuals/cdl_manual.pdf",
+   "secLo": 1,
+   "secHi": 13
+  },
+  {
+   "id": "alabama",
+   "label": "AL handbook",
+   "title": "AL Driver Handbook",
+   "sub": "official ALEA · 92 pages",
+   "asset": "pack/manuals/al_driver_manual.pdf",
+   "prefix": "AL §"
+  },
+  {
+   "id": "fmcsr",
+   "label": "FMCSR",
+   "default": true
+  }
+ ],
+ "strings": {
+  "exam_name": "the DMV",
+  "unit": "mi",
+  "unit_long": "miles",
+  "mascot": "🚚",
+  "trainer": "Pre-trip trainer",
+  "setup_title": "Aksel",
+  "setup_tagline": "Every answer shows the public rule it comes from.",
+  "setup_sub": "Study offline for the CDL written tests. Right or wrong, every answer shows the exact regulation it comes from — and if the manual doesn't say it, the app tells you straight.",
+  "setup_coverage": "Every written CDL test — General Knowledge, all endorsements, plus pre-trip & skills prep.",
+  "scope_prompt": "What are you testing for? — tap off what you don't need",
+  "scope_label": "Endorsements",
+  "doc_desc": "CDL manual + FMCSA regs",
+  "share_pitch": "Offline CDL prep. Every answer shows the exact regulation quote it came from. No account, no ads, works fully offline.",
+  "terms": "This app is an independent study aid and does NOT represent a government entity. It is not affiliated with, endorsed by, or sponsored by the Federal Motor Carrier Safety Administration (FMCSA), the U.S. Department of Transportation (DOT), AAMVA, or any state licensing agency.\n\nOfficial Sources:\nFMCSA CDL Program: https://www.fmcsa.dot.gov/registration/commercial-drivers-license\n49 CFR Federal Motor Carrier Safety Regulations (eCFR): https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B\nAlabama Driver License Manuals (ALEA): https://www.alea.gov/dps/driver-license/driver-license-manuals",
+  "pass_sub": "that's the real bar. One step closer to the CDL.",
+  "goal_line": "$goal cards today — the rig keeps rolling",
+  "manual_prompt": "The regulation text itself — the source behind every answer",
+  "manual_hint": "or search the regulation text",
+  "disclaimer": "This app is an independent study aid and does NOT represent a government entity. It is not affiliated with, endorsed by, or sponsored by the Federal Motor Carrier Safety Administration (FMCSA), the U.S. Department of Transportation (DOT), AAMVA, or any state licensing agency.",
+  "sources": "FMCSA CDL Program: https://www.fmcsa.dot.gov/registration/commercial-drivers-license\n49 CFR Federal Motor Carrier Safety Regulations (eCFR): https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B\nAlabama Driver License Manuals (ALEA): https://www.alea.gov/dps/driver-license/driver-license-manuals",
+  "footer_disclaimer": "Independent CDL study aid · Does not represent FMCSA or any government entity"
+ }
+}

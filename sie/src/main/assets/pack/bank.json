@@ -1,0 +1,3486 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "sie_reference_compendium",
+ "sections": {
+  "markets": 44,
+  "products": 74,
+  "trading": 52,
+  "framework": 23
+ },
+ "items": [
+  {
+   "id": "sie.markets.001",
+   "unit_id": "SIE § 101 Securities Markets and Regulation Overview",
+   "kind": "recall",
+   "prompt": "Which security represents an ownership position in a corporation?",
+   "options": [
+    "A debenture",
+    "A Treasury bill",
+    "Common stock",
+    "A bond"
+   ],
+   "correct_idx": 2,
+   "answer": "Common stock",
+   "quote": "an ownership position (equity)",
+   "chip": "SIE § 101 Securities Markets and Regulation Overview",
+   "section": "markets",
+   "explanation": "Equity securities like common stock represent ownership; bonds and bills are debt."
+  },
+  {
+   "id": "sie.markets.002",
+   "unit_id": "SIE § 101 Securities Markets and Regulation Overview",
+   "kind": "recall",
+   "prompt": "The Securities Act of 1933 primarily governs:",
+   "options": [
+    "Margin lending rules",
+    "Secondary trading on exchanges",
+    "Municipal dealer conduct",
+    "New securities issuance"
+   ],
+   "correct_idx": 3,
+   "answer": "New securities issuance",
+   "quote": "governs the issuance of new securities (the primary market)",
+   "chip": "SIE § 101 Securities Markets and Regulation Overview",
+   "section": "markets",
+   "explanation": "The '33 Act covers new issues; the '34 Act covers secondary trading and created the SEC."
+  },
+  {
+   "id": "sie.markets.003",
+   "unit_id": "SIE § 101 Securities Markets and Regulation Overview",
+   "kind": "recall",
+   "prompt": "Which body was created by the Securities Exchange Act of 1934?",
+   "options": [
+    "The SEC",
+    "FINRA",
+    "The MSRB",
+    "The Federal Reserve"
+   ],
+   "correct_idx": 0,
+   "answer": "The SEC",
+   "quote": "created by the Securities Exchange Act of 1934",
+   "chip": "SIE § 101 Securities Markets and Regulation Overview",
+   "section": "markets",
+   "explanation": "The 1934 Act created the SEC and governs secondary-market trading."
+  },
+  {
+   "id": "sie.markets.004",
+   "unit_id": "SIE § 101 Securities Markets and Regulation Overview",
+   "kind": "recall",
+   "prompt": "Under SEC oversight, which entities write and enforce member conduct rules?",
+   "options": [
+    "Transfer agents",
+    "Issuing corporations",
+    "The Department of Justice",
+    "FINRA and the MSRB"
+   ],
+   "correct_idx": 3,
+   "answer": "FINRA and the MSRB",
+   "quote": "Self-regulatory organizations (SROs) such as FINRA and the MSRB write and enforce member conduct rules under SEC oversight",
+   "chip": "SIE § 101 Securities Markets and Regulation Overview",
+   "section": "markets",
+   "explanation": "SROs police their own members' conduct under SEC supervision."
+  },
+  {
+   "id": "sie.markets.005",
+   "unit_id": "SIE § 102 Primary and Secondary Markets",
+   "kind": "recall",
+   "prompt": "In the primary market, proceeds from a new issue go to:",
+   "options": [
+    "The exchange",
+    "The issuer",
+    "The selling shareholders only",
+    "The clearing broker"
+   ],
+   "correct_idx": 1,
+   "answer": "The issuer",
+   "quote": "where new securities are issued and sold to investors for the first time, with proceeds going to the issuer",
+   "chip": "SIE § 102 Primary and Secondary Markets",
+   "section": "markets",
+   "explanation": "Primary-market sales raise new capital for the issuing company."
+  },
+  {
+   "id": "sie.markets.006",
+   "unit_id": "SIE § 102 Primary and Secondary Markets",
+   "kind": "recall",
+   "prompt": "A company's first sale of stock to the public is called:",
+   "options": [
+    "An IPO",
+    "A follow-on offering",
+    "A private placement",
+    "A secondary trade"
+   ],
+   "correct_idx": 0,
+   "answer": "An IPO",
+   "quote": "An initial public offering (IPO) is a company's first sale of stock to the public",
+   "chip": "SIE § 102 Primary and Secondary Markets",
+   "section": "markets",
+   "explanation": "An IPO is the first public sale; later issuances are follow-on offerings."
+  },
+  {
+   "id": "sie.markets.007",
+   "unit_id": "SIE § 102 Primary and Secondary Markets",
+   "kind": "recall",
+   "prompt": "When an investor sells shares of a public company on an exchange, the issuing company:",
+   "options": [
+    "Must approve the sale",
+    "Receives a commission",
+    "Receives the sale proceeds",
+    "Receives no proceeds"
+   ],
+   "correct_idx": 3,
+   "answer": "Receives no proceeds",
+   "quote": "the issuing company receives no proceeds from secondary trades",
+   "chip": "SIE § 102 Primary and Secondary Markets",
+   "section": "markets",
+   "explanation": "Secondary trades move money between investors, not to the issuer."
+  },
+  {
+   "id": "sie.markets.008",
+   "unit_id": "SIE § 102 Primary and Secondary Markets",
+   "kind": "recall",
+   "prompt": "A primary-market sale to a limited group of investors that is exempt from full registration is a:",
+   "options": [
+    "Private placement",
+    "Public offering",
+    "Follow-on offering",
+    "Auction"
+   ],
+   "correct_idx": 0,
+   "answer": "Private placement",
+   "quote": "A private placement is a primary-market sale to a limited group of investors exempt from full registration",
+   "chip": "SIE § 102 Primary and Secondary Markets",
+   "section": "markets",
+   "explanation": "Private placements (typically Reg D) skip full registration but still occur in the primary market."
+  },
+  {
+   "id": "sie.markets.009",
+   "unit_id": "SIE § 103 Securities Offerings and Registration",
+   "kind": "recall",
+   "prompt": "Before a public offering, the issuer must file which document with the SEC?",
+   "options": [
+    "Form U4",
+    "A margin agreement",
+    "A trade confirmation receipt",
+    "A registration statement"
+   ],
+   "correct_idx": 3,
+   "answer": "A registration statement",
+   "quote": "the issuer must file a registration statement with the SEC",
+   "chip": "SIE § 103 Securities Offerings and Registration",
+   "section": "markets",
+   "explanation": "The registration statement plus prospectus delivery is the core '33 Act requirement."
+  },
+  {
+   "id": "sie.markets.010",
+   "unit_id": "SIE § 103 Securities Offerings and Registration",
+   "kind": "recall",
+   "prompt": "A preliminary prospectus distributed during the waiting period is known as a:",
+   "options": [
+    "Tombstone",
+    "Term sheet",
+    "Red herring",
+    "Final prospectus"
+   ],
+   "correct_idx": 2,
+   "answer": "Red herring",
+   "quote": "A preliminary prospectus distributed during the waiting period is called a red herring",
+   "chip": "SIE § 103 Securities Offerings and Registration",
+   "section": "markets",
+   "explanation": "The red-herring legend warns the offer is not yet final."
+  },
+  {
+   "id": "sie.markets.011",
+   "unit_id": "SIE § 103 Securities Offerings and Registration",
+   "kind": "recall",
+   "prompt": "SEC review of a registration statement means the SEC has:",
+   "options": [
+    "Guaranteed the offering price",
+    "Insured investors against loss",
+    "Reviewed disclosure adequacy only",
+    "Approved the securities as a good investment"
+   ],
+   "correct_idx": 2,
+   "answer": "Reviewed disclosure adequacy only",
+   "quote": "does not approve or endorse the securities or pass on their merit",
+   "chip": "SIE § 103 Securities Offerings and Registration",
+   "section": "markets",
+   "explanation": "The SEC reviews disclosure only — it never endorses an investment's merit."
+  },
+  {
+   "id": "sie.markets.012",
+   "unit_id": "SIE § 103 Securities Offerings and Registration",
+   "kind": "recall",
+   "prompt": "Purchasers of a new issue must receive a final prospectus:",
+   "options": [
+    "At or before sale confirmation",
+    "After the lockup expires",
+    "Within 30 days of the trade",
+    "Only if they request one"
+   ],
+   "correct_idx": 0,
+   "answer": "At or before sale confirmation",
+   "quote": "a final prospectus must be delivered to purchasers at or before confirmation of sale",
+   "chip": "SIE § 103 Securities Offerings and Registration",
+   "section": "markets",
+   "explanation": "Final prospectus delivery is required at or before the confirmation."
+  },
+  {
+   "id": "sie.markets.013",
+   "unit_id": "SIE § 104 Exchanges and Over-the-Counter Trading",
+   "kind": "recall",
+   "prompt": "Which is a decentralized dealer network for securities not listed on an exchange?",
+   "options": [
+    "Nasdaq",
+    "The New York Stock Exchange",
+    "DTCC",
+    "The OTC market"
+   ],
+   "correct_idx": 3,
+   "answer": "The OTC market",
+   "quote": "The over-the-counter market is a decentralized dealer network",
+   "chip": "SIE § 104 Exchanges and Over-the-Counter Trading",
+   "section": "markets",
+   "explanation": "OTC securities trade through market makers, not on a central exchange."
+  },
+  {
+   "id": "sie.markets.014",
+   "unit_id": "SIE § 104 Exchanges and Over-the-Counter Trading",
+   "kind": "recall",
+   "prompt": "A market maker's role is to:",
+   "options": [
+    "Clear all exchange trades",
+    "Underwrite new issues only",
+    "Post continuous bid and ask quotes",
+    "Set the official closing price"
+   ],
+   "correct_idx": 2,
+   "answer": "Post continuous bid and ask quotes",
+   "quote": "Market makers commit capital to buy and sell a security at publicly quoted prices",
+   "chip": "SIE § 104 Exchanges and Over-the-Counter Trading",
+   "section": "markets",
+   "explanation": "Market makers quote continuous bids and offers and provide liquidity."
+  },
+  {
+   "id": "sie.markets.015",
+   "unit_id": "SIE § 104 Exchanges and Over-the-Counter Trading",
+   "kind": "recall",
+   "prompt": "Customer orders in OTC securities generally must be executed at prices:",
+   "options": [
+    "Exactly at the prior close",
+    "Set by the dealer's cost basis",
+    "Whatever the market maker prefers",
+    "At the inside market or better"
+   ],
+   "correct_idx": 3,
+   "answer": "At the inside market or better",
+   "quote": "must execute customer orders at prices at least as favorable as the inside market",
+   "chip": "SIE § 104 Exchanges and Over-the-Counter Trading",
+   "section": "markets",
+   "explanation": "Best-execution duty requires prices no worse than the inside market."
+  },
+  {
+   "id": "sie.markets.016",
+   "unit_id": "SIE § 105 The Securities and Exchange Commission",
+   "kind": "recall",
+   "prompt": "The SEC's stated mission is to protect investors, maintain fair and orderly markets, and:",
+   "options": [
+    "Print prospectuses",
+    "Guarantee investment returns",
+    "Facilitate capital formation",
+    "Set interest rates"
+   ],
+   "correct_idx": 2,
+   "answer": "Facilitate capital formation",
+   "quote": "protect investors, maintain fair and orderly markets, and facilitate capital formation",
+   "chip": "SIE § 105 The Securities and Exchange Commission",
+   "section": "markets",
+   "explanation": "The three-part mission is investor protection, orderly markets, capital formation."
+  },
+  {
+   "id": "sie.markets.017",
+   "unit_id": "SIE § 105 The Securities and Exchange Commission",
+   "kind": "recall",
+   "prompt": "When the SEC finds securities-law violations, it can bring:",
+   "options": [
+    "Criminal prosecutions",
+    "Tax assessments",
+    "Class-action lawsuits on behalf of investors",
+    "Civil enforcement actions"
+   ],
+   "correct_idx": 3,
+   "answer": "Civil enforcement actions",
+   "quote": "It can bring civil enforcement actions for violations",
+   "chip": "SIE § 105 The Securities and Exchange Commission",
+   "section": "markets",
+   "explanation": "The SEC brings civil actions; criminal cases go to the DOJ."
+  },
+  {
+   "id": "sie.markets.018",
+   "unit_id": "SIE § 106 Market Participants",
+   "kind": "recall",
+   "prompt": "A broker-dealer acting as a dealer (principal) is:",
+   "options": [
+    "Acting as a transfer agent",
+    "Clearing trades for other firms",
+    "Trading only for customer accounts",
+    "Trading for its own account"
+   ],
+   "correct_idx": 3,
+   "answer": "Trading for its own account",
+   "quote": "dealer or principal function",
+   "chip": "SIE § 106 Market Participants",
+   "section": "markets",
+   "explanation": "Dealers trade from their own inventory; brokers act as customer agents."
+  },
+  {
+   "id": "sie.markets.019",
+   "unit_id": "SIE § 106 Market Participants",
+   "kind": "recall",
+   "prompt": "The firm that processes trades, maintains custody of customer assets, and carries accounts is the:",
+   "options": [
+    "Introducing broker",
+    "Clearing broker",
+    "Registrar",
+    "Market maker"
+   ],
+   "correct_idx": 1,
+   "answer": "Clearing broker",
+   "quote": "maintains custody of customer assets, and carries accounts",
+   "chip": "SIE § 106 Market Participants",
+   "section": "markets",
+   "explanation": "Clearing brokers carry accounts and custody; introducing brokers route orders to them."
+  },
+  {
+   "id": "sie.markets.020",
+   "unit_id": "SIE § 106 Market Participants",
+   "kind": "recall",
+   "prompt": "Which entity provides central depository, clearing, and settlement for most U.S. equity and debt trades?",
+   "options": [
+    "The Federal Reserve",
+    "FINRA",
+    "The SEC",
+    "The DTCC"
+   ],
+   "correct_idx": 3,
+   "answer": "The DTCC",
+   "quote": "provides central securities depository, clearing, and settlement services for most U.S. equity and debt trades",
+   "chip": "SIE § 106 Market Participants",
+   "section": "markets",
+   "explanation": "DTCC (through DTC) is the central clearing/settlement utility."
+  },
+  {
+   "id": "sie.products.001",
+   "unit_id": "SIE § 107 Common Stock",
+   "kind": "recall",
+   "prompt": "Common shareholders' voting power is typically:",
+   "options": [
+    "One vote per share",
+    "Proportional to dividends received",
+    "One vote per $1,000 invested",
+    "Fixed at board discretion"
+   ],
+   "correct_idx": 0,
+   "answer": "One vote per share",
+   "quote": "typically one vote per share",
+   "chip": "SIE § 107 Common Stock",
+   "section": "products",
+   "explanation": "Each common share generally carries one vote on matters put to shareholders."
+  },
+  {
+   "id": "sie.products.002",
+   "unit_id": "SIE § 107 Common Stock",
+   "kind": "recall",
+   "prompt": "In a corporate liquidation, common shareholders are paid:",
+   "options": [
+    "Only if the stock is voting",
+    "Last, after creditors",
+    "First, before creditors",
+    "At the same time as bondholders"
+   ],
+   "correct_idx": 1,
+   "answer": "Last, after creditors",
+   "quote": "In liquidation, common shareholders are paid last, after creditors and preferred shareholders",
+   "chip": "SIE § 107 Common Stock",
+   "section": "products",
+   "explanation": "Common equity is the residual claim — last in line."
+  },
+  {
+   "id": "sie.products.003",
+   "unit_id": "SIE § 107 Common Stock",
+   "kind": "recall",
+   "prompt": "Which voting method lets shareholders multiply shares by board seats and allocate votes freely?",
+   "options": [
+    "Class voting",
+    "Proxy voting",
+    "Statutory voting",
+    "Cumulative voting"
+   ],
+   "correct_idx": 3,
+   "answer": "Cumulative voting",
+   "quote": "cumulative voting allows multiplying shares by seats and allocating votes freely",
+   "chip": "SIE § 107 Common Stock",
+   "section": "products",
+   "explanation": "Cumulative voting concentrates minority votes and helps small shareholders win seats."
+  },
+  {
+   "id": "sie.products.004",
+   "unit_id": "SIE § 107 Common Stock",
+   "kind": "recall",
+   "prompt": "A stock split changes:",
+   "options": [
+    "Total company value",
+    "Share count and price",
+    "Dividend yield permanently",
+    "Voting rights per share"
+   ],
+   "correct_idx": 1,
+   "answer": "Share count and price",
+   "quote": "Stock splits change share count and price proportionally without changing total value",
+   "chip": "SIE § 107 Common Stock",
+   "section": "products",
+   "explanation": "A split changes the unit count, not the total investment value."
+  },
+  {
+   "id": "sie.products.005",
+   "unit_id": "SIE § 108 Preferred Stock",
+   "kind": "recall",
+   "prompt": "Preferred stock dividends are paid:",
+   "options": [
+    "After common dividends",
+    "At maturity",
+    "Before any common dividend",
+    "Only when the stock appreciates"
+   ],
+   "correct_idx": 2,
+   "answer": "Before any common dividend",
+   "quote": "a stated, typically fixed dividend paid before any common dividend",
+   "chip": "SIE § 108 Preferred Stock",
+   "section": "products",
+   "explanation": "Preferred dividends have priority over common dividends."
+  },
+  {
+   "id": "sie.products.006",
+   "unit_id": "SIE § 108 Preferred Stock",
+   "kind": "recall",
+   "prompt": "Cumulative preferred stock differs from noncumulative because unpaid dividends:",
+   "options": [
+    "Are forfeited forever",
+    "Accrue until paid",
+    "Are taxed immediately",
+    "Convert to common shares"
+   ],
+   "correct_idx": 1,
+   "answer": "Accrue until paid",
+   "quote": "Cumulative preferred accrues unpaid dividends (dividends in arrears) that must be paid before common dividends resume",
+   "chip": "SIE § 108 Preferred Stock",
+   "section": "products",
+   "explanation": "Dividends in arrears accumulate on cumulative preferred."
+  },
+  {
+   "id": "sie.products.007",
+   "unit_id": "SIE § 108 Preferred Stock",
+   "kind": "recall",
+   "prompt": "Convertible preferred stock gives the holder the right to:",
+   "options": [
+    "Convert into common shares",
+    "Vote at every board meeting",
+    "Redeem the issuer's bonds",
+    "Force liquidation"
+   ],
+   "correct_idx": 0,
+   "answer": "Convert into common shares",
+   "quote": "Convertible preferred can be exchanged for common shares at a set conversion ratio",
+   "chip": "SIE § 108 Preferred Stock",
+   "section": "products",
+   "explanation": "Convertible preferred adds equity upside to the fixed dividend."
+  },
+  {
+   "id": "sie.products.008",
+   "unit_id": "SIE § 109 Debt Securities and Bond Features",
+   "kind": "recall",
+   "prompt": "The face amount a bond pays back at maturity is called:",
+   "options": [
+    "The coupon",
+    "The spread",
+    "Par",
+    "The yield"
+   ],
+   "correct_idx": 2,
+   "answer": "Par",
+   "quote": "repay the face amount (par, typically $1,000) at a stated maturity date",
+   "chip": "SIE § 109 Debt Securities and Bond Features",
+   "section": "products",
+   "explanation": "Par is the principal repaid at maturity, usually $1,000."
+  },
+  {
+   "id": "sie.products.009",
+   "unit_id": "SIE § 109 Debt Securities and Bond Features",
+   "kind": "recall",
+   "prompt": "A zero-coupon bond is characterized by:",
+   "options": [
+    "Guaranteed appreciation",
+    "No maturity date",
+    "Semiannual interest payments",
+    "Deep discount, no coupons"
+   ],
+   "correct_idx": 3,
+   "answer": "Deep discount, no coupons",
+   "quote": "A zero-coupon bond pays no periodic interest and is issued at a deep discount to par",
+   "chip": "SIE § 109 Debt Securities and Bond Features",
+   "section": "products",
+   "explanation": "Zeros pay everything — principal plus imputed interest — at maturity."
+  },
+  {
+   "id": "sie.products.010",
+   "unit_id": "SIE § 109 Debt Securities and Bond Features",
+   "kind": "recall",
+   "prompt": "A bond backed only by the issuer's general credit, with no specific collateral, is a:",
+   "options": [
+    "Mortgage bond",
+    "Debenture",
+    "Secured bond",
+    "Revenue bond"
+   ],
+   "correct_idx": 1,
+   "answer": "Debenture",
+   "quote": "debentures are backed only by the issuer's general credit",
+   "chip": "SIE § 109 Debt Securities and Bond Features",
+   "section": "products",
+   "explanation": "Debentures are unsecured; secured bonds carry specific collateral."
+  },
+  {
+   "id": "sie.products.011",
+   "unit_id": "SIE § 109 Debt Securities and Bond Features",
+   "kind": "recall",
+   "prompt": "A call provision benefits:",
+   "options": [
+    "The trustee only",
+    "The underwriter",
+    "The bondholder, by locking in yield",
+    "The issuer"
+   ],
+   "correct_idx": 3,
+   "answer": "The issuer",
+   "quote": "A call provision lets the issuer redeem the bond before maturity",
+   "chip": "SIE § 109 Debt Securities and Bond Features",
+   "section": "products",
+   "explanation": "Issuers call bonds to refinance when rates fall; holders lose a high coupon."
+  },
+  {
+   "id": "sie.products.012",
+   "unit_id": "SIE § 110 U.S. Government and Agency Securities",
+   "kind": "recall",
+   "prompt": "Treasury bills are distinguished by:",
+   "options": [
+    "10-year maturities",
+    "State tax exemption",
+    "Inflation-adjusted principal",
+    "Discount, short maturity"
+   ],
+   "correct_idx": 3,
+   "answer": "Discount, short maturity",
+   "quote": "Treasury bills are short-term U.S. government securities sold at a discount with maturities of one year or less",
+   "chip": "SIE § 110 U.S. Government and Agency Securities",
+   "section": "products",
+   "explanation": "T-bills are discount instruments, not coupon payers."
+  },
+  {
+   "id": "sie.products.013",
+   "unit_id": "SIE § 110 U.S. Government and Agency Securities",
+   "kind": "recall",
+   "prompt": "Which Treasury security adjusts its principal for changes in the Consumer Price Index?",
+   "options": [
+    "Savings bonds",
+    "Treasury bills",
+    "Treasury notes",
+    "TIPS"
+   ],
+   "correct_idx": 3,
+   "answer": "TIPS",
+   "quote": "TIPS (Treasury Inflation-Protected Securities) adjust their principal for changes in the Consumer Price Index",
+   "chip": "SIE § 110 U.S. Government and Agency Securities",
+   "section": "products",
+   "explanation": "TIPS principal rises and falls with CPI — the inflation hedge."
+  },
+  {
+   "id": "sie.products.014",
+   "unit_id": "SIE § 110 U.S. Government and Agency Securities",
+   "kind": "recall",
+   "prompt": "Interest on most municipal bonds is exempt from:",
+   "options": [
+    "Federal tax",
+    "State sales tax",
+    "Capital gains tax",
+    "All taxation"
+   ],
+   "correct_idx": 0,
+   "answer": "Federal tax",
+   "quote": "interest on most municipal bonds is exempt from federal income tax",
+   "chip": "SIE § 110 U.S. Government and Agency Securities",
+   "section": "products",
+   "explanation": "Muni interest is generally federally tax-exempt, sometimes state-exempt for residents."
+  },
+  {
+   "id": "sie.products.015",
+   "unit_id": "SIE § 110 U.S. Government and Agency Securities",
+   "kind": "recall",
+   "prompt": "Agency securities issued by Fannie Mae carry:",
+   "options": [
+    "The full faith and credit of the U.S. government",
+    "State tax exemption",
+    "An implied but not explicit federal guarantee",
+    "FDIC insurance"
+   ],
+   "correct_idx": 2,
+   "answer": "An implied but not explicit federal guarantee",
+   "quote": "carry an implied but not explicit federal guarantee",
+   "chip": "SIE § 110 U.S. Government and Agency Securities",
+   "section": "products",
+   "explanation": "GSE debt has an implied guarantee only — unlike Treasuries."
+  },
+  {
+   "id": "sie.products.016",
+   "unit_id": "SIE § 111 Bond Pricing, Yields, and Interest-Rate Risk",
+   "kind": "recall",
+   "prompt": "If market interest rates rise, existing bond prices will:",
+   "options": [
+    "Stay unchanged",
+    "Rise",
+    "Reset to par",
+    "Fall"
+   ],
+   "correct_idx": 3,
+   "answer": "Fall",
+   "quote": "when rates rise, existing bond prices fall",
+   "chip": "SIE § 111 Bond Pricing, Yields, and Interest-Rate Risk",
+   "section": "products",
+   "explanation": "Bond prices and market rates move inversely — a core relationship."
+  },
+  {
+   "id": "sie.products.017",
+   "unit_id": "SIE § 111 Bond Pricing, Yields, and Interest-Rate Risk",
+   "kind": "recall",
+   "prompt": "A bond trading at a premium has a yield that is:",
+   "options": [
+    "Equal to its coupon",
+    "Always zero",
+    "Above its coupon",
+    "Below its coupon"
+   ],
+   "correct_idx": 3,
+   "answer": "Below its coupon",
+   "quote": "A bond trading above par is at a premium (yield below coupon)",
+   "chip": "SIE § 111 Bond Pricing, Yields, and Interest-Rate Risk",
+   "section": "products",
+   "explanation": "Premium price means the yield sits below the coupon rate."
+  },
+  {
+   "id": "sie.products.018",
+   "unit_id": "SIE § 111 Bond Pricing, Yields, and Interest-Rate Risk",
+   "kind": "recall",
+   "prompt": "Current yield on a bond equals:",
+   "options": [
+    "Interest divided by price",
+    "Price divided by coupon",
+    "Coupon divided by par",
+    "Maturity value minus price"
+   ],
+   "correct_idx": 0,
+   "answer": "Interest divided by price",
+   "quote": "Current yield equals annual interest divided by current price",
+   "chip": "SIE § 111 Bond Pricing, Yields, and Interest-Rate Risk",
+   "section": "products",
+   "explanation": "Current yield ignores time to maturity — just income over price."
+  },
+  {
+   "id": "sie.products.019",
+   "unit_id": "SIE § 111 Bond Pricing, Yields, and Interest-Rate Risk",
+   "kind": "recall",
+   "prompt": "All else equal, the bond most sensitive to interest-rate changes has:",
+   "options": [
+    "A long maturity and low coupon",
+    "A sinking fund",
+    "A short maturity and high coupon",
+    "A callable feature"
+   ],
+   "correct_idx": 0,
+   "answer": "A long maturity and low coupon",
+   "quote": "longer maturities and lower coupons mean greater interest-rate risk",
+   "chip": "SIE § 111 Bond Pricing, Yields, and Interest-Rate Risk",
+   "section": "products",
+   "explanation": "Long maturity and low coupon both raise duration/price sensitivity."
+  },
+  {
+   "id": "sie.products.020",
+   "unit_id": "SIE § 112 Packaged Products: Mutual Funds and ETFs",
+   "kind": "recall",
+   "prompt": "Mutual fund shares are priced:",
+   "options": [
+    "Continuously through the trading day",
+    "By auction each morning",
+    "By the fund's manager weekly",
+    "Once daily at net asset value"
+   ],
+   "correct_idx": 3,
+   "answer": "Once daily at net asset value",
+   "quote": "sells redeemable shares priced once daily at net asset value (NAV)",
+   "chip": "SIE § 112 Packaged Products: Mutual Funds and ETFs",
+   "section": "products",
+   "explanation": "Open-end funds transact at the end-of-day NAV, not intraday."
+  },
+  {
+   "id": "sie.products.021",
+   "unit_id": "SIE § 112 Packaged Products: Mutual Funds and ETFs",
+   "kind": "recall",
+   "prompt": "Unlike mutual funds, closed-end fund shares:",
+   "options": [
+    "Cannot pay distributions",
+    "Have unlimited share issuance",
+    "Trade on exchanges",
+    "Are redeemed by the fund daily"
+   ],
+   "correct_idx": 2,
+   "answer": "Trade on exchanges",
+   "quote": "trade on exchanges at market prices that may differ from NAV",
+   "chip": "SIE § 112 Packaged Products: Mutual Funds and ETFs",
+   "section": "products",
+   "explanation": "Closed-end shares trade in the market and can sit at a premium or discount to NAV."
+  },
+  {
+   "id": "sie.products.022",
+   "unit_id": "SIE § 112 Packaged Products: Mutual Funds and ETFs",
+   "kind": "recall",
+   "prompt": "An ETF can be bought or sold:",
+   "options": [
+    "Once per quarter",
+    "Intraday like a stock",
+    "Only at end-of-day NAV",
+    "Only directly from the fund"
+   ],
+   "correct_idx": 1,
+   "answer": "Intraday like a stock",
+   "quote": "An exchange-traded fund (ETF) trades intraday like a stock",
+   "chip": "SIE § 112 Packaged Products: Mutual Funds and ETFs",
+   "section": "products",
+   "explanation": "ETFs trade on exchanges throughout the day; mutual funds price once daily."
+  },
+  {
+   "id": "sie.products.023",
+   "unit_id": "SIE § 112 Packaged Products: Mutual Funds and ETFs",
+   "kind": "recall",
+   "prompt": "A 12b-1 fee in a mutual fund is:",
+   "options": [
+    "A management bonus",
+    "An ongoing marketing fee",
+    "A one-time purchase charge",
+    "A redemption penalty"
+   ],
+   "correct_idx": 1,
+   "answer": "An ongoing marketing fee",
+   "quote": "a 12b-1 fee is an ongoing distribution and marketing fee included in the expense ratio",
+   "chip": "SIE § 112 Packaged Products: Mutual Funds and ETFs",
+   "section": "products",
+   "explanation": "12b-1 fees fund distribution and are part of the annual expense ratio."
+  },
+  {
+   "id": "sie.products.024",
+   "unit_id": "SIE § 113 Packaged Products: UITs, REITs, and Annuities",
+   "kind": "recall",
+   "prompt": "A REIT must distribute at least what share of taxable income to shareholders?",
+   "options": [
+    "100%",
+    "90%",
+    "50%",
+    "75%"
+   ],
+   "correct_idx": 1,
+   "answer": "90%",
+   "quote": "must distribute at least 90% of taxable income to shareholders",
+   "chip": "SIE § 113 Packaged Products: UITs, REITs, and Annuities",
+   "section": "products",
+   "explanation": "The 90% distribution requirement is what qualifies the REIT structure."
+  },
+  {
+   "id": "sie.products.025",
+   "unit_id": "SIE § 113 Packaged Products: UITs, REITs, and Annuities",
+   "kind": "recall",
+   "prompt": "A unit investment trust is characterized by:",
+   "options": [
+    "An actively managed portfolio",
+    "Fixed, terminating portfolio",
+    "Intraday trading",
+    "Unlimited duration"
+   ],
+   "correct_idx": 1,
+   "answer": "Fixed, terminating portfolio",
+   "quote": "holds a fixed, unmanaged portfolio that terminates on a stated date",
+   "chip": "SIE § 113 Packaged Products: UITs, REITs, and Annuities",
+   "section": "products",
+   "explanation": "UITs are buy-and-hold portfolios with a termination date."
+  },
+  {
+   "id": "sie.products.026",
+   "unit_id": "SIE § 113 Packaged Products: UITs, REITs, and Annuities",
+   "kind": "recall",
+   "prompt": "Earnings in a variable annuity are taxed at distribution as:",
+   "options": [
+    "Dividend income",
+    "Capital gains",
+    "Ordinary income",
+    "Tax-free income"
+   ],
+   "correct_idx": 2,
+   "answer": "Ordinary income",
+   "quote": "earnings are taxed as ordinary income at distribution",
+   "chip": "SIE § 113 Packaged Products: UITs, REITs, and Annuities",
+   "section": "products",
+   "explanation": "Variable annuity growth is tax-deferred but taxed as ordinary income on payout."
+  },
+  {
+   "id": "sie.products.027",
+   "unit_id": "SIE § 114 Options Contracts",
+   "kind": "recall",
+   "prompt": "A call option gives the holder the right to:",
+   "options": [
+    "Buy 100 shares at the strike price",
+    "Sell 100 shares at the strike price",
+    "Receive the dividend early",
+    "Buy the stock at market price anytime"
+   ],
+   "correct_idx": 0,
+   "answer": "Buy 100 shares at the strike price",
+   "quote": "the right, but not the obligation, to buy (call) or sell (put) 100 shares of an underlying security at a fixed strike price",
+   "chip": "SIE § 114 Options Contracts",
+   "section": "products",
+   "explanation": "A call is the right to buy at the strike; a put is the right to sell."
+  },
+  {
+   "id": "sie.products.028",
+   "unit_id": "SIE § 114 Options Contracts",
+   "kind": "recall",
+   "prompt": "The writer (seller) of an option:",
+   "options": [
+    "Chooses whether to exercise",
+    "Bears the obligation",
+    "Pays the premium",
+    "Cannot be assigned"
+   ],
+   "correct_idx": 1,
+   "answer": "Bears the obligation",
+   "quote": "The buyer pays a premium; the seller (writer) receives the premium and takes the obligation",
+   "chip": "SIE § 114 Options Contracts",
+   "section": "products",
+   "explanation": "Writers collect the premium and must perform if assigned."
+  },
+  {
+   "id": "sie.products.029",
+   "unit_id": "SIE § 114 Options Contracts",
+   "kind": "recall",
+   "prompt": "A put option is in the money when the stock price is:",
+   "options": [
+    "Below the strike",
+    "Equal to the strike",
+    "Rising",
+    "Above the strike"
+   ],
+   "correct_idx": 0,
+   "answer": "Below the strike",
+   "quote": "a put below the strike",
+   "chip": "SIE § 114 Options Contracts",
+   "section": "products",
+   "explanation": "A put is profitable (in the money) when the stock sits below the strike price."
+  },
+  {
+   "id": "sie.products.030",
+   "unit_id": "SIE § 114 Options Contracts",
+   "kind": "recall",
+   "prompt": "The portion of an option's premium beyond its intrinsic value is:",
+   "options": [
+    "The exercise price",
+    "Open interest",
+    "Time value",
+    "The strike"
+   ],
+   "correct_idx": 2,
+   "answer": "Time value",
+   "quote": "time value is the portion of premium beyond intrinsic value and decays to zero at expiration",
+   "chip": "SIE § 114 Options Contracts",
+   "section": "products",
+   "explanation": "Time value erodes as expiration approaches — intrinsic value does not."
+  },
+  {
+   "id": "sie.products.031",
+   "unit_id": "SIE § 115 Investment Risks",
+   "kind": "recall",
+   "prompt": "Which risk CANNOT be eliminated by diversification?",
+   "options": [
+    "Credit risk",
+    "Business risk",
+    "Market risk",
+    "Company-specific risk"
+   ],
+   "correct_idx": 2,
+   "answer": "Market risk",
+   "quote": "Market (systematic) risk is the risk that the entire market declines; it cannot be eliminated by diversification",
+   "chip": "SIE § 115 Investment Risks",
+   "section": "products",
+   "explanation": "Systematic/market risk affects the whole market — diversification removes only unsystematic risk."
+  },
+  {
+   "id": "sie.products.032",
+   "unit_id": "SIE § 115 Investment Risks",
+   "kind": "recall",
+   "prompt": "The risk that bond payments get reinvested at lower rates is called:",
+   "options": [
+    "Inflation risk",
+    "Reinvestment risk",
+    "Interest-rate risk",
+    "Liquidity risk"
+   ],
+   "correct_idx": 1,
+   "answer": "Reinvestment risk",
+   "quote": "reinvestment risk is the risk that payments are reinvested at lower rates",
+   "chip": "SIE § 115 Investment Risks",
+   "section": "products",
+   "explanation": "Reinvestment risk hits income streams when rates decline."
+  },
+  {
+   "id": "sie.products.033",
+   "unit_id": "SIE § 115 Investment Risks",
+   "kind": "recall",
+   "prompt": "Inflation (purchasing-power) risk is the loss of real value when:",
+   "options": [
+    "The market crashes",
+    "An issuer defaults",
+    "Currency strengthens",
+    "Returns lag inflation"
+   ],
+   "correct_idx": 3,
+   "answer": "Returns lag inflation",
+   "quote": "Inflation (purchasing-power) risk is the loss of real value when returns lag inflation",
+   "chip": "SIE § 115 Investment Risks",
+   "section": "products",
+   "explanation": "If returns trail inflation, real purchasing power shrinks."
+  },
+  {
+   "id": "sie.trading.001",
+   "unit_id": "SIE § 116 Order Types and Trade Execution",
+   "kind": "recall",
+   "prompt": "A market order guarantees:",
+   "options": [
+    "No loss on the trade",
+    "A specific price",
+    "The opening price",
+    "Best available price"
+   ],
+   "correct_idx": 3,
+   "answer": "Best available price",
+   "quote": "execute immediately at the best available price; execution is certain but price is not",
+   "chip": "SIE § 116 Order Types and Trade Execution",
+   "section": "trading",
+   "explanation": "Market orders prioritize speed — the fill price is whatever the market gives."
+  },
+  {
+   "id": "sie.trading.002",
+   "unit_id": "SIE § 116 Order Types and Trade Execution",
+   "kind": "recall",
+   "prompt": "A buy limit order executes at:",
+   "options": [
+    "Any price above the limit",
+    "The market open only",
+    "The closing price",
+    "The limit or lower"
+   ],
+   "correct_idx": 3,
+   "answer": "The limit or lower",
+   "quote": "buy limits at or below the limit",
+   "chip": "SIE § 116 Order Types and Trade Execution",
+   "section": "trading",
+   "explanation": "Buy limits fill at the limit price or better (lower)."
+  },
+  {
+   "id": "sie.trading.003",
+   "unit_id": "SIE § 116 Order Types and Trade Execution",
+   "kind": "recall",
+   "prompt": "A sell stop order is placed:",
+   "options": [
+    "Only after hours",
+    "Exactly at the current price",
+    "Below the current market",
+    "Above the current market"
+   ],
+   "correct_idx": 2,
+   "answer": "Below the current market",
+   "quote": "a buy stop sits above the market and a sell stop below it",
+   "chip": "SIE § 116 Order Types and Trade Execution",
+   "section": "trading",
+   "explanation": "Sell stops sit below the market and trigger a market order if hit."
+  },
+  {
+   "id": "sie.trading.004",
+   "unit_id": "SIE § 116 Order Types and Trade Execution",
+   "kind": "recall",
+   "prompt": "The National Best Bid and Offer (NBBO) is:",
+   "options": [
+    "An options pricing model",
+    "The fund's daily NAV",
+    "Top displayed bid/ask",
+    "The Federal funds rate"
+   ],
+   "correct_idx": 2,
+   "answer": "Top displayed bid/ask",
+   "quote": "The National Best Bid and Offer (NBBO) is the best displayed bid and ask across exchanges",
+   "chip": "SIE § 116 Order Types and Trade Execution",
+   "section": "trading",
+   "explanation": "NBBO is the best displayed quote — orders generally must execute at it or better."
+  },
+  {
+   "id": "sie.trading.005",
+   "unit_id": "SIE § 117 Customer Accounts and Registration",
+   "kind": "recall",
+   "prompt": "Regulation T currently sets the initial margin requirement for most stock purchases at:",
+   "options": [
+    "50%",
+    "100%",
+    "25%",
+    "40%"
+   ],
+   "correct_idx": 0,
+   "answer": "50%",
+   "quote": "Regulation T currently sets the initial requirement at 50% for most stock purchases",
+   "chip": "SIE § 117 Customer Accounts and Registration",
+   "section": "trading",
+   "explanation": "Reg T initial margin is 50% — half the purchase can be borrowed."
+  },
+  {
+   "id": "sie.trading.006",
+   "unit_id": "SIE § 117 Customer Accounts and Registration",
+   "kind": "recall",
+   "prompt": "FINRA maintenance rules require at least what equity in a long margin account?",
+   "options": [
+    "25%",
+    "10%",
+    "75%",
+    "50%"
+   ],
+   "correct_idx": 0,
+   "answer": "25%",
+   "quote": "FINRA maintenance rules require at least 25% equity in a long account",
+   "chip": "SIE § 117 Customer Accounts and Registration",
+   "section": "trading",
+   "explanation": "Falling below 25% equity triggers a maintenance (margin) call."
+  },
+  {
+   "id": "sie.trading.007",
+   "unit_id": "SIE § 117 Customer Accounts and Registration",
+   "kind": "recall",
+   "prompt": "Buying stock in a cash account and selling before paying for the purchase is:",
+   "options": [
+    "Free riding",
+    "Arbitrage",
+    "Day trading",
+    "Short selling"
+   ],
+   "correct_idx": 0,
+   "answer": "Free riding",
+   "quote": "buying without paying (free riding) violates Regulation T",
+   "chip": "SIE § 117 Customer Accounts and Registration",
+   "section": "trading",
+   "explanation": "Free riding violates Reg T and can freeze the account for 90 days."
+  },
+  {
+   "id": "sie.trading.008",
+   "unit_id": "SIE § 117 Customer Accounts and Registration",
+   "kind": "recall",
+   "prompt": "A margin call is issued when:",
+   "options": [
+    "Equity drops below maintenance",
+    "The stock splits",
+    "A dividend is declared",
+    "The customer opens the account"
+   ],
+   "correct_idx": 0,
+   "answer": "Equity drops below maintenance",
+   "quote": "A margin call demands additional funds or securities when equity falls below maintenance",
+   "chip": "SIE § 117 Customer Accounts and Registration",
+   "section": "trading",
+   "explanation": "Maintenance calls demand more collateral to restore required equity."
+  },
+  {
+   "id": "sie.trading.009",
+   "unit_id": "SIE § 118 Settlement, Corporate Actions, and Record Dates",
+   "kind": "recall",
+   "prompt": "Regular-way settlement for U.S. equities is:",
+   "options": [
+    "T+1",
+    "T+3",
+    "One week",
+    "Trade date"
+   ],
+   "correct_idx": 0,
+   "answer": "T+1",
+   "quote": "Regular-way settlement for U.S. equities is trade date plus one business day (T+1)",
+   "chip": "SIE § 118 Settlement, Corporate Actions, and Record Dates",
+   "section": "trading",
+   "explanation": "U.S. markets moved to T+1 — settlement one business day after the trade."
+  },
+  {
+   "id": "sie.trading.010",
+   "unit_id": "SIE § 118 Settlement, Corporate Actions, and Record Dates",
+   "kind": "recall",
+   "prompt": "The ex-dividend date is significant because buyers on or after it:",
+   "options": [
+    "Must hold for a year",
+    "Do not get the dividend",
+    "Receive the declared dividend",
+    "Pay a lower price guaranteed"
+   ],
+   "correct_idx": 1,
+   "answer": "Do not get the dividend",
+   "quote": "buyers on or after the ex-date do not receive the declared dividend",
+   "chip": "SIE § 118 Settlement, Corporate Actions, and Record Dates",
+   "section": "trading",
+   "explanation": "The ex-date is when the stock trades without the dividend; the seller keeps it."
+  },
+  {
+   "id": "sie.trading.011",
+   "unit_id": "SIE § 118 Settlement, Corporate Actions, and Record Dates",
+   "kind": "recall",
+   "prompt": "With T+1 settlement, the ex-dividend date falls:",
+   "options": [
+    "After the payable date",
+    "Two days before the record date",
+    "One week before the payable date",
+    "On the record date"
+   ],
+   "correct_idx": 3,
+   "answer": "On the record date",
+   "quote": "With T+1 settlement, the ex-date is the same as the record date",
+   "chip": "SIE § 118 Settlement, Corporate Actions, and Record Dates",
+   "section": "trading",
+   "explanation": "At T+1, ex-date and record date coincide for regular-way trades."
+  },
+  {
+   "id": "sie.trading.012",
+   "unit_id": "SIE § 118 Settlement, Corporate Actions, and Record Dates",
+   "kind": "recall",
+   "prompt": "The payable date of a dividend is when:",
+   "options": [
+    "The dividend is distributed",
+    "The transfer agent closes its books",
+    "The board declares the dividend",
+    "The stock first trades without the dividend"
+   ],
+   "correct_idx": 0,
+   "answer": "The dividend is distributed",
+   "quote": "The payable date is when the dividend is actually distributed",
+   "chip": "SIE § 118 Settlement, Corporate Actions, and Record Dates",
+   "section": "trading",
+   "explanation": "Declaration, record, ex-date, payable: payable is when cash actually goes out."
+  },
+  {
+   "id": "sie.trading.013",
+   "unit_id": "SIE § 116 Order Types and Trade Execution",
+   "kind": "recall",
+   "prompt": "An order that expires at the end of the trading day if not executed is a:",
+   "options": [
+    "Day order",
+    "Market order",
+    "Stop order",
+    "Good-till-canceled order"
+   ],
+   "correct_idx": 0,
+   "answer": "Day order",
+   "quote": "day orders expire at the close",
+   "chip": "SIE § 116 Order Types and Trade Execution",
+   "section": "trading",
+   "explanation": "Day orders die at the close; GTC orders stay open until filled or canceled."
+  },
+  {
+   "id": "sie.trading.014",
+   "unit_id": "SIE § 119 Prohibited Practices",
+   "kind": "recall",
+   "prompt": "Trading on material nonpublic information in breach of a duty is:",
+   "options": [
+    "Churning",
+    "Interpositioning",
+    "Front running",
+    "Insider trading"
+   ],
+   "correct_idx": 3,
+   "answer": "Insider trading",
+   "quote": "Insider trading is buying or selling securities while in possession of material nonpublic information, in breach of a duty",
+   "chip": "SIE § 119 Prohibited Practices",
+   "section": "trading",
+   "explanation": "Both tippers and tippees can be liable for insider trading."
+  },
+  {
+   "id": "sie.trading.015",
+   "unit_id": "SIE § 119 Prohibited Practices",
+   "kind": "recall",
+   "prompt": "Trading ahead of a known customer order for the firm's benefit is:",
+   "options": [
+    "Insider trading",
+    "Painting the tape",
+    "Front running",
+    "Matching orders"
+   ],
+   "correct_idx": 2,
+   "answer": "Front running",
+   "quote": "Front running is trading ahead of a known customer order for the firm's or employee's benefit",
+   "chip": "SIE § 119 Prohibited Practices",
+   "section": "trading",
+   "explanation": "Front running exploits advance knowledge of customer order flow."
+  },
+  {
+   "id": "sie.trading.016",
+   "unit_id": "SIE § 119 Prohibited Practices",
+   "kind": "recall",
+   "prompt": "Excessive trading in a discretionary account to generate commissions is:",
+   "options": [
+    "Churning",
+    "Selling away",
+    "Interpositioning",
+    "Marking the close"
+   ],
+   "correct_idx": 0,
+   "answer": "Churning",
+   "quote": "Churning is excessive trading in a discretionary account to generate commissions",
+   "chip": "SIE § 119 Prohibited Practices",
+   "section": "trading",
+   "explanation": "Churning trades for the broker's commission benefit, not the customer's."
+  },
+  {
+   "id": "sie.trading.017",
+   "unit_id": "SIE § 119 Prohibited Practices",
+   "kind": "recall",
+   "prompt": "Trading near the close specifically to affect the closing price is called:",
+   "options": [
+    "Marking the close",
+    "Spoofing",
+    "A wash sale",
+    "Painting the tape"
+   ],
+   "correct_idx": 0,
+   "answer": "Marking the close",
+   "quote": "marking the close (trading near the close to affect the closing price)",
+   "chip": "SIE § 119 Prohibited Practices",
+   "section": "trading",
+   "explanation": "Marking the close manipulates the reported closing price."
+  },
+  {
+   "id": "sie.trading.018",
+   "unit_id": "SIE § 119 Prohibited Practices",
+   "kind": "recall",
+   "prompt": "Offering securities outside the firm's supervision without approval is:",
+   "options": [
+    "Front running",
+    "Selling away",
+    "Interpositioning",
+    "Churning"
+   ],
+   "correct_idx": 1,
+   "answer": "Selling away",
+   "quote": "Selling away is offering unapproved securities outside the firm's supervision",
+   "chip": "SIE § 119 Prohibited Practices",
+   "section": "trading",
+   "explanation": "Selling away bypasses firm supervision and is prohibited."
+  },
+  {
+   "id": "sie.trading.019",
+   "unit_id": "SIE § 120 Communications and Suitability",
+   "kind": "recall",
+   "prompt": "Retail communications must be fair, balanced, and complete and may not:",
+   "options": [
+    "Be sent by email",
+    "Reference the firm's name",
+    "Mention performance at all",
+    "Promise results"
+   ],
+   "correct_idx": 3,
+   "answer": "Promise results",
+   "quote": "may not include false or exaggerated claims or promissory language",
+   "chip": "SIE § 120 Communications and Suitability",
+   "section": "trading",
+   "explanation": "Communications can't promise results or mislead — fair, balanced, complete."
+  },
+  {
+   "id": "sie.trading.020",
+   "unit_id": "SIE § 120 Communications and Suitability",
+   "kind": "recall",
+   "prompt": "Statements about past performance in retail communications must disclose that:",
+   "options": [
+    "Past results don't guarantee future",
+    "The SEC approved the results",
+    "Fees are excluded from figures",
+    "Returns are typical for all clients"
+   ],
+   "correct_idx": 0,
+   "answer": "Past results don't guarantee future",
+   "quote": "stating that past performance does not guarantee future results",
+   "chip": "SIE § 120 Communications and Suitability",
+   "section": "trading",
+   "explanation": "The mandatory disclaimer: past performance doesn't guarantee future results."
+  },
+  {
+   "id": "sie.trading.021",
+   "unit_id": "SIE § 120 Communications and Suitability",
+   "kind": "recall",
+   "prompt": "A recommendation is suitable only if the firm has a reasonable basis to believe it suits:",
+   "options": [
+    "Every investor in the market",
+    "The firm's inventory needs",
+    "The specific customer",
+    "Only institutional accounts"
+   ],
+   "correct_idx": 2,
+   "answer": "The specific customer",
+   "quote": "believe it suits the specific customer given that customer's profile, objectives, and circumstances",
+   "chip": "SIE § 120 Communications and Suitability",
+   "section": "trading",
+   "explanation": "The three suitability obligations include customer-specific suitability."
+  },
+  {
+   "id": "sie.trading.022",
+   "unit_id": "SIE § 121 Account Documentation and Privacy",
+   "kind": "recall",
+   "prompt": "Under the Customer Identification Program, a new account requires:",
+   "options": [
+    "The customer's signature on the new account form",
+    "A credit check",
+    "Name, DOB, address, ID number",
+    "An existing account at another firm"
+   ],
+   "correct_idx": 2,
+   "answer": "Name, DOB, address, ID number",
+   "quote": "including name, date of birth, address, and identification number",
+   "chip": "SIE § 121 Account Documentation and Privacy",
+   "section": "trading",
+   "explanation": "CIP verifies identity with four data points; the signature card itself isn't required."
+  },
+  {
+   "id": "sie.trading.023",
+   "unit_id": "SIE § 121 Account Documentation and Privacy",
+   "kind": "recall",
+   "prompt": "Regulation S-P requires firms to provide customers with:",
+   "options": [
+    "Trade confirmations",
+    "Privacy notices",
+    "Annual tax forms",
+    "Margin agreements"
+   ],
+   "correct_idx": 1,
+   "answer": "Privacy notices",
+   "quote": "privacy notices describing what personal information is collected, with whom it is shared, and how to opt out",
+   "chip": "SIE § 121 Account Documentation and Privacy",
+   "section": "trading",
+   "explanation": "Reg S-P is the SEC privacy rule — notice plus opt-out rights."
+  },
+  {
+   "id": "sie.trading.024",
+   "unit_id": "SIE § 121 Account Documentation and Privacy",
+   "kind": "recall",
+   "prompt": "A Suspicious Activity Report must be filed for transactions of $5,000 or more that:",
+   "options": [
+    "Exceed $10,000",
+    "Are made entirely in physical cash",
+    "Appear designed to evade reporting",
+    "Occur on a Friday"
+   ],
+   "correct_idx": 2,
+   "answer": "Appear designed to evade reporting",
+   "quote": "filing Suspicious Activity Reports (SARs) for transactions of $5,000 or more that appear designed to evade reporting",
+   "chip": "SIE § 121 Account Documentation and Privacy",
+   "section": "trading",
+   "explanation": "SARs flag suspicious transactions of $5,000+; CTRs apply to cash over $10,000."
+  },
+  {
+   "id": "sie.framework.001",
+   "unit_id": "SIE § 122 Self-Regulatory Organizations",
+   "kind": "recall",
+   "prompt": "The largest U.S. self-regulatory organization for broker-dealers is:",
+   "options": [
+    "The SEC",
+    "The MSRB",
+    "FINRA",
+    "DTCC"
+   ],
+   "correct_idx": 2,
+   "answer": "FINRA",
+   "quote": "FINRA is the largest U.S. SRO and regulates broker-dealers",
+   "chip": "SIE § 122 Self-Regulatory Organizations",
+   "section": "framework",
+   "explanation": "FINRA writes rules, examines members, runs exams, and runs the biggest arbitration forum."
+  },
+  {
+   "id": "sie.framework.002",
+   "unit_id": "SIE § 122 Self-Regulatory Organizations",
+   "kind": "recall",
+   "prompt": "The MSRB writes rules for municipal securities dealers but:",
+   "options": [
+    "Doesn't enforce them",
+    "Can bring criminal charges",
+    "Also examines them directly",
+    "Registers representatives"
+   ],
+   "correct_idx": 0,
+   "answer": "Doesn't enforce them",
+   "quote": "does not examine or enforce them",
+   "chip": "SIE § 122 Self-Regulatory Organizations",
+   "section": "framework",
+   "explanation": "MSRB writes the rules; FINRA and other regulators enforce them."
+  },
+  {
+   "id": "sie.framework.003",
+   "unit_id": "SIE § 122 Self-Regulatory Organizations",
+   "kind": "recall",
+   "prompt": "Which penalty is beyond the power of a self-regulatory organization?",
+   "options": [
+    "Fining a member",
+    "Suspending a member",
+    "Criminal charges",
+    "Expelling a member"
+   ],
+   "correct_idx": 2,
+   "answer": "Criminal charges",
+   "quote": "may fine, suspend, or expel members but cannot bring criminal charges",
+   "chip": "SIE § 122 Self-Regulatory Organizations",
+   "section": "framework",
+   "explanation": "SROs discipline members; criminal prosecution belongs to the DOJ."
+  },
+  {
+   "id": "sie.framework.004",
+   "unit_id": "SIE § 123 Registration and Qualification",
+   "kind": "recall",
+   "prompt": "Registration for persons in the securities business runs through:",
+   "options": [
+    "FINRA's CRD system",
+    "State attorneys general",
+    "The SEC's EDGAR system",
+    "The Federal Reserve"
+   ],
+   "correct_idx": 0,
+   "answer": "FINRA's CRD system",
+   "quote": "register through the Central Registration Depository (CRD) system operated by FINRA",
+   "chip": "SIE § 123 Registration and Qualification",
+   "section": "framework",
+   "explanation": "CRD is FINRA's registration database; Form U4 is the application."
+  },
+  {
+   "id": "sie.framework.005",
+   "unit_id": "SIE § 123 Registration and Qualification",
+   "kind": "recall",
+   "prompt": "Passing the SIE exam alone allows a person to:",
+   "options": [
+    "Immediately trade securities for customers",
+    "Supervise registered representatives",
+    "Nothing — it's a corequisite",
+    "Operate a broker-dealer"
+   ],
+   "correct_idx": 2,
+   "answer": "Nothing — it's a corequisite",
+   "quote": "passing it is valid for four years and is a corequisite, not a license",
+   "chip": "SIE § 123 Registration and Qualification",
+   "section": "framework",
+   "explanation": "SIE alone doesn't license anyone — a person must also associate with a firm and pass a top-off exam."
+  },
+  {
+   "id": "sie.framework.006",
+   "unit_id": "SIE § 123 Registration and Qualification",
+   "kind": "recall",
+   "prompt": "Termination of a representative's registration is reported on:",
+   "options": [
+    "Form U4",
+    "Form 10-K",
+    "Form U5",
+    "A prospectus"
+   ],
+   "correct_idx": 2,
+   "answer": "Form U5",
+   "quote": "Termination of registration is reported on Form U5",
+   "chip": "SIE § 123 Registration and Qualification",
+   "section": "framework",
+   "explanation": "Form U5 ends the registration; the firm must file it promptly."
+  },
+  {
+   "id": "sie.framework.007",
+   "unit_id": "SIE § 124 Continuing Education and Compliance",
+   "kind": "recall",
+   "prompt": "FINRA's Regulatory Element continuing education must be completed:",
+   "options": [
+    "Every three years",
+    "Once per career",
+    "Only when changing firms",
+    "Annually"
+   ],
+   "correct_idx": 3,
+   "answer": "Annually",
+   "quote": "must complete FINRA's Regulatory Element continuing education annually",
+   "chip": "SIE § 124 Continuing Education and Compliance",
+   "section": "framework",
+   "explanation": "Regulatory Element CE is due annually; missing it triggers inactive status."
+  },
+  {
+   "id": "sie.framework.008",
+   "unit_id": "SIE § 124 Continuing Education and Compliance",
+   "kind": "recall",
+   "prompt": "A registered person who fails to complete Regulatory Element CE on time:",
+   "options": [
+    "Is terminated immediately",
+    "Is fined by the SEC",
+    "Goes CE-inactive",
+    "Must retake the SIE"
+   ],
+   "correct_idx": 2,
+   "answer": "Goes CE-inactive",
+   "quote": "places the person in an inactive status during which they may not perform registered functions or receive commissions",
+   "chip": "SIE § 124 Continuing Education and Compliance",
+   "section": "framework",
+   "explanation": "CE inactive status blocks registered work and commissions until completed."
+  },
+  {
+   "id": "sie.framework.009",
+   "unit_id": "SIE § 124 Continuing Education and Compliance",
+   "kind": "recall",
+   "prompt": "Member firms' supervisory obligations include maintaining:",
+   "options": [
+    "An oral-only supervision policy",
+    "Quarterly audits by the SEC",
+    "Written supervisory procedures",
+    "SEC-approved marketing copy"
+   ],
+   "correct_idx": 2,
+   "answer": "Written supervisory procedures",
+   "quote": "must establish and maintain a written supervisory system and written supervisory procedures",
+   "chip": "SIE § 124 Continuing Education and Compliance",
+   "section": "framework",
+   "explanation": "Firms need written supervisory systems, designated principals, inspections, and an annual compliance meeting."
+  },
+  {
+   "id": "sie.markets.021",
+   "unit_id": "SIE § 101 Securities Markets and Regulation Overview",
+   "kind": "recall",
+   "prompt": "Under the Securities Act of 1933, offers and sales of new securities must be registered with the SEC unless:",
+   "options": [
+    "The issue is under $1 million",
+    "The issuer is profitable",
+    "FINRA waives review",
+    "An exemption applies"
+   ],
+   "correct_idx": 3,
+   "answer": "An exemption applies",
+   "quote": "requires that offers and sales be registered with the SEC unless an exemption applies",
+   "chip": "SIE § 101 Securities Markets and Regulation Overview",
+   "section": "markets",
+   "explanation": "Registration is the default for public offerings; exemptions like Regulation D carve out limited sales."
+  },
+  {
+   "id": "sie.markets.022",
+   "unit_id": "SIE § 101 Securities Markets and Regulation Overview",
+   "kind": "recall",
+   "prompt": "The Securities Exchange Act of 1934 governs all of the following EXCEPT:",
+   "options": [
+    "Secondary trading",
+    "New-issue prospectus content",
+    "Brokers and dealers",
+    "Exchanges"
+   ],
+   "correct_idx": 1,
+   "answer": "New-issue prospectus content",
+   "quote": "governs secondary trading, created the SEC, and regulates brokers, dealers, exchanges, and market manipulation",
+   "chip": "SIE § 101 Securities Markets and Regulation Overview",
+   "section": "markets",
+   "explanation": "The '34 Act covers trading and market conduct; new-issue disclosure belongs to the '33 Act."
+  },
+  {
+   "id": "sie.markets.023",
+   "unit_id": "SIE § 101 Securities Markets and Regulation Overview",
+   "kind": "recall",
+   "prompt": "An option contract is classified as a security because it represents:",
+   "options": [
+    "A bank deposit",
+    "Rights to ownership",
+    "A loan to the issuer",
+    "A creditor relationship"
+   ],
+   "correct_idx": 1,
+   "answer": "Rights to ownership",
+   "quote": "rights to ownership (such as options or warrants)",
+   "chip": "SIE § 101 Securities Markets and Regulation Overview",
+   "section": "markets",
+   "explanation": "Options and warrants are securities because they convey rights tied to an underlying ownership interest."
+  },
+  {
+   "id": "sie.markets.024",
+   "unit_id": "SIE § 102 Primary and Secondary Markets",
+   "kind": "recall",
+   "prompt": "An already-public company issuing additional new shares is conducting:",
+   "options": [
+    "A reverse merger",
+    "A follow-on offering",
+    "A private placement",
+    "An IPO"
+   ],
+   "correct_idx": 1,
+   "answer": "A follow-on offering",
+   "quote": "A follow-on or secondary offering is a later issuance of additional shares by an already-public company",
+   "chip": "SIE § 102 Primary and Secondary Markets",
+   "section": "markets",
+   "explanation": "Follow-on offerings happen after the IPO; proceeds still go to the issuer in the primary market."
+  },
+  {
+   "id": "sie.markets.025",
+   "unit_id": "SIE § 104 Exchanges and Over-the-Counter Trading",
+   "kind": "recall",
+   "prompt": "Companies listed on national exchanges must meet standards covering:",
+   "options": [
+    "Employee headcount",
+    "Dividend payout ratios",
+    "Minimum price, market capitalization, and corporate governance",
+    "Federal registration"
+   ],
+   "correct_idx": 2,
+   "answer": "Minimum price, market capitalization, and corporate governance",
+   "quote": "Listed companies must meet exchange standards covering minimum price, market capitalization, and corporate governance",
+   "chip": "SIE § 104 Exchanges and Over-the-Counter Trading",
+   "section": "markets",
+   "explanation": "Exchange listing standards gate keep price, size, and governance — falling below risks delisting."
+  },
+  {
+   "id": "sie.markets.026",
+   "unit_id": "SIE § 104 Exchanges and Over-the-Counter Trading",
+   "kind": "recall",
+   "prompt": "The OTC market is best described as:",
+   "options": [
+    "A decentralized dealer network quoting bid and ask prices",
+    "A centralized auction floor",
+    "An options-only market",
+    "A government-run exchange"
+   ],
+   "correct_idx": 0,
+   "answer": "A decentralized dealer network quoting bid and ask prices",
+   "quote": "The over-the-counter market is a decentralized dealer network where securities not listed on an exchange trade through market makers quoting bid and ask prices",
+   "chip": "SIE § 104 Exchanges and Over-the-Counter Trading",
+   "section": "markets",
+   "explanation": "OTC trading runs through dealer quotes, not a central floor — the tiers are OTCQX, OTCQB, and Pink."
+  },
+  {
+   "id": "sie.markets.027",
+   "unit_id": "SIE § 105 The Securities and Exchange Commission",
+   "kind": "recall",
+   "prompt": "The SEC's mission includes all of the following EXCEPT:",
+   "options": [
+    "Protecting investors",
+    "Facilitating capital formation",
+    "Guaranteeing investment returns",
+    "Maintaining fair and orderly markets"
+   ],
+   "correct_idx": 2,
+   "answer": "Guaranteeing investment returns",
+   "quote": "Its mission is to protect investors, maintain fair and orderly markets, and facilitate capital formation",
+   "chip": "SIE § 105 The Securities and Exchange Commission",
+   "section": "markets",
+   "explanation": "Protect investors, fair markets, capital formation — guaranteeing returns is explicitly not part of it."
+  },
+  {
+   "id": "sie.markets.028",
+   "unit_id": "SIE § 105 The Securities and Exchange Commission",
+   "kind": "recall",
+   "prompt": "When the SEC finds criminal securities-law violations, prosecution is handled by:",
+   "options": [
+    "The MSRB",
+    "The Department of Justice",
+    "FINRA",
+    "State attorneys general only"
+   ],
+   "correct_idx": 1,
+   "answer": "The Department of Justice",
+   "quote": "Criminal prosecution is referred to the Department of Justice",
+   "chip": "SIE § 105 The Securities and Exchange Commission",
+   "section": "markets",
+   "explanation": "The SEC's own power is civil — fines, disgorgement, bars; criminal cases go to the DOJ."
+  },
+  {
+   "id": "sie.markets.029",
+   "unit_id": "SIE § 105 The Securities and Exchange Commission",
+   "kind": "recall",
+   "prompt": "Which remedy can the SEC impose directly in a civil enforcement action?",
+   "options": [
+    "Criminal fines",
+    "Prison sentences",
+    "Arrest warrants",
+    "Disgorgement and industry bars"
+   ],
+   "correct_idx": 3,
+   "answer": "Disgorgement and industry bars",
+   "quote": "can impose fines, disgorgement, and industry bars",
+   "chip": "SIE § 105 The Securities and Exchange Commission",
+   "section": "markets",
+   "explanation": "SEC enforcement is civil: fines, disgorgement of profits, and bars from the industry."
+  },
+  {
+   "id": "sie.markets.030",
+   "unit_id": "SIE § 106 Market Participants",
+   "kind": "recall",
+   "prompt": "When a firm trades securities for its own account, it is acting as a:",
+   "options": [
+    "Agent",
+    "Broker",
+    "Dealer",
+    "Transfer agent"
+   ],
+   "correct_idx": 2,
+   "answer": "Dealer",
+   "quote": "for its own account (dealer or principal function)",
+   "chip": "SIE § 106 Market Participants",
+   "section": "markets",
+   "explanation": "Dealer = principal trading for the firm's own book; broker = agent executing for customers."
+  },
+  {
+   "id": "sie.markets.031",
+   "unit_id": "SIE § 106 Market Participants",
+   "kind": "recall",
+   "prompt": "An introducing broker differs from a clearing broker in that it:",
+   "options": [
+    "Routes orders to a clearing firm",
+    "Maintains custody of assets",
+    "Holds customer cash",
+    "Processes trades itself"
+   ],
+   "correct_idx": 0,
+   "answer": "Routes orders to a clearing firm",
+   "quote": "an introducing broker routes orders to a clearing firm",
+   "chip": "SIE § 106 Market Participants",
+   "section": "markets",
+   "explanation": "Introducing firms take the customer relationship; the clearing firm does custody and processing."
+  },
+  {
+   "id": "sie.markets.032",
+   "unit_id": "SIE § 106 Market Participants",
+   "kind": "recall",
+   "prompt": "The entity that maintains records of registered shareholders and processes ownership changes is the:",
+   "options": [
+    "Custodian",
+    "Market maker",
+    "Clearing broker",
+    "Transfer agent"
+   ],
+   "correct_idx": 3,
+   "answer": "Transfer agent",
+   "quote": "A transfer agent maintains records of registered shareholders and processes changes of ownership",
+   "chip": "SIE § 106 Market Participants",
+   "section": "markets",
+   "explanation": "Transfer agents keep the shareholder registry current — custody itself sits with custodians."
+  },
+  {
+   "id": "sie.markets.033",
+   "unit_id": "SIE § 106 Market Participants",
+   "kind": "recall",
+   "prompt": "Central depository, clearing, and settlement services for most U.S. equity and debt trades are provided by:",
+   "options": [
+    "The Federal Reserve",
+    "The OCC",
+    "The DTCC through its DTC subsidiary",
+    "FINRA"
+   ],
+   "correct_idx": 2,
+   "answer": "The DTCC through its DTC subsidiary",
+   "quote": "The Depository Trust & Clearing Corporation (DTCC), through its DTC subsidiary, provides central securities depository, clearing, and settlement services",
+   "chip": "SIE § 106 Market Participants",
+   "section": "markets",
+   "explanation": "DTC is the central vault and book-entry system for U.S. securities settlement."
+  },
+  {
+   "id": "sie.products.034",
+   "unit_id": "SIE § 107 Common Stock",
+   "kind": "recall",
+   "prompt": "Common shareholders' voting rights typically provide:",
+   "options": [
+    "Votes only at liquidation",
+    "Veto power over dividends",
+    "One vote per share on matters like board elections",
+    "No votes"
+   ],
+   "correct_idx": 2,
+   "answer": "One vote per share on matters like board elections",
+   "quote": "voting rights on matters such as electing the board of directors and approving fundamental changes, typically one vote per share",
+   "chip": "SIE § 107 Common Stock",
+   "section": "products",
+   "explanation": "Common stock carries governance rights — board elections and fundamental changes, one vote per share."
+  },
+  {
+   "id": "sie.products.035",
+   "unit_id": "SIE § 107 Common Stock",
+   "kind": "recall",
+   "prompt": "Dividends on common stock:",
+   "options": [
+    "Can be changed or skipped at the board's discretion",
+    "Are guaranteed by the charter",
+    "Are set by the SEC",
+    "Must grow annually"
+   ],
+   "correct_idx": 0,
+   "answer": "Can be changed or skipped at the board's discretion",
+   "quote": "not guaranteed and may be increased, decreased, or omitted at the board's discretion",
+   "chip": "SIE § 107 Common Stock",
+   "section": "products",
+   "explanation": "Common dividends are discretionary — the board can raise, cut, or skip them entirely."
+  },
+  {
+   "id": "sie.products.036",
+   "unit_id": "SIE § 107 Common Stock",
+   "kind": "recall",
+   "prompt": "Cumulative voting benefits minority shareholders because it lets them:",
+   "options": [
+    "Vote preferred shares",
+    "Skip proxy filings",
+    "Multiply shares by seats and allocate votes freely",
+    "Vote after the record date"
+   ],
+   "correct_idx": 2,
+   "answer": "Multiply shares by seats and allocate votes freely",
+   "quote": "cumulative voting allows multiplying shares by seats and allocating votes freely, which benefits minority shareholders",
+   "chip": "SIE § 107 Common Stock",
+   "section": "products",
+   "explanation": "Pooling all votes onto one seat lets a minority block elect a director statutory voting would deny them."
+  },
+  {
+   "id": "sie.products.037",
+   "unit_id": "SIE § 108 Preferred Stock",
+   "kind": "recall",
+   "prompt": "Convertible preferred stock offers investors:",
+   "options": [
+    "Exchange into common shares at a set conversion ratio",
+    "Tax-free dividends",
+    "Voting control",
+    "A guaranteed maturity"
+   ],
+   "correct_idx": 0,
+   "answer": "Exchange into common shares at a set conversion ratio",
+   "quote": "Convertible preferred can be exchanged for common shares at a set conversion ratio, offering upside participation",
+   "chip": "SIE § 108 Preferred Stock",
+   "section": "products",
+   "explanation": "Convertibility trades some yield for participation if the common stock rises."
+  },
+  {
+   "id": "sie.products.038",
+   "unit_id": "SIE § 108 Preferred Stock",
+   "kind": "recall",
+   "prompt": "Preferred stock differs from common stock in that preferred holders generally:",
+   "options": [
+    "Receive variable dividends",
+    "Have stronger voting rights",
+    "Are paid after common holders",
+    "Have priority in dividends and liquidation but no voting rights"
+   ],
+   "correct_idx": 3,
+   "answer": "Have priority in dividends and liquidation but no voting rights",
+   "quote": "have priority over common stock in dividends and liquidation but generally have no voting rights",
+   "chip": "SIE § 108 Preferred Stock",
+   "section": "products",
+   "explanation": "Preferred trades governance for priority — first in line for dividends and liquidation, typically voteless."
+  },
+  {
+   "id": "sie.products.039",
+   "unit_id": "SIE § 108 Preferred Stock",
+   "kind": "recall",
+   "prompt": "Participating preferred stock entitles holders to:",
+   "options": [
+    "Double voting rights",
+    "Extra dividends if common dividends exceed a threshold",
+    "Guaranteed redemption at par",
+    "Automatic conversion"
+   ],
+   "correct_idx": 1,
+   "answer": "Extra dividends if common dividends exceed a threshold",
+   "quote": "Participating preferred receives extra dividends if common dividends exceed a threshold",
+   "chip": "SIE § 108 Preferred Stock",
+   "section": "products",
+   "explanation": "Participating shares get their fixed dividend plus a share of what common holders receive above a threshold."
+  },
+  {
+   "id": "sie.products.040",
+   "unit_id": "SIE § 109 Debt Securities and Bond Features",
+   "kind": "recall",
+   "prompt": "A bond's face amount, typically $1,000, repaid at maturity is called:",
+   "options": [
+    "The premium",
+    "Accrued interest",
+    "Par",
+    "The coupon"
+   ],
+   "correct_idx": 2,
+   "answer": "Par",
+   "quote": "the face amount (par, typically $1,000) at a stated maturity date",
+   "chip": "SIE § 109 Debt Securities and Bond Features",
+   "section": "products",
+   "explanation": "Par is the principal the issuer promises to repay at the stated maturity date."
+  },
+  {
+   "id": "sie.products.041",
+   "unit_id": "SIE § 109 Debt Securities and Bond Features",
+   "kind": "recall",
+   "prompt": "A bond's put provision benefits the holder by allowing:",
+   "options": [
+    "Coupon resets",
+    "Early redemption by the issuer",
+    "Conversion to stock",
+    "Selling the bond back to the issuer"
+   ],
+   "correct_idx": 3,
+   "answer": "Selling the bond back to the issuer",
+   "quote": "a put provision lets the holder sell the bond back to the issuer",
+   "chip": "SIE § 109 Debt Securities and Bond Features",
+   "section": "products",
+   "explanation": "The put is the investor's exit — force the issuer to buy the bond back at the stated terms."
+  },
+  {
+   "id": "sie.products.042",
+   "unit_id": "SIE § 111 Bond Pricing, Yields, and Interest-Rate Risk",
+   "kind": "recall",
+   "prompt": "A bond trading below par is said to trade at a discount, which means its yield is:",
+   "options": [
+    "Equal to the coupon",
+    "Negative",
+    "Below the coupon",
+    "Above the coupon"
+   ],
+   "correct_idx": 3,
+   "answer": "Above the coupon",
+   "quote": "a bond below par is at a discount (yield above coupon)",
+   "chip": "SIE § 111 Bond Pricing, Yields, and Interest-Rate Risk",
+   "section": "products",
+   "explanation": "Discount price pushes the effective yield above the stated coupon rate."
+  },
+  {
+   "id": "sie.products.043",
+   "unit_id": "SIE § 111 Bond Pricing, Yields, and Interest-Rate Risk",
+   "kind": "recall",
+   "prompt": "A bond paying $60 in annual interest trading at $1,200 has a current yield of:",
+   "options": [
+    "7.2%",
+    "5%",
+    "3%",
+    "6%"
+   ],
+   "correct_idx": 1,
+   "answer": "5%",
+   "quote": "Current yield equals annual interest divided by current price",
+   "chip": "SIE § 111 Bond Pricing, Yields, and Interest-Rate Risk",
+   "section": "products",
+   "explanation": "Current yield is the running return — annual coupon over what you actually paid."
+  },
+  {
+   "id": "sie.products.044",
+   "unit_id": "SIE § 111 Bond Pricing, Yields, and Interest-Rate Risk",
+   "kind": "recall",
+   "prompt": "Which measure captures total return if a bond is held to maturity with all payments reinvested?",
+   "options": [
+    "Yield to worst",
+    "Nominal yield",
+    "Current yield",
+    "Yield to maturity"
+   ],
+   "correct_idx": 3,
+   "answer": "Yield to maturity",
+   "quote": "Yield to maturity measures total return if the bond is held to maturity and all payments are reinvested",
+   "chip": "SIE § 111 Bond Pricing, Yields, and Interest-Rate Risk",
+   "section": "products",
+   "explanation": "YTM is the all-in internal rate of return — coupons, price change, and reinvestment included."
+  },
+  {
+   "id": "sie.products.045",
+   "unit_id": "SIE § 112 Packaged Products: Mutual Funds and ETFs",
+   "kind": "recall",
+   "prompt": "A closed-end fund differs from a mutual fund in that its shares:",
+   "options": [
+    "Trade on exchanges at market prices that may differ from NAV",
+    "Cannot trade at a discount",
+    "Are redeemed by the fund at NAV",
+    "Are issued continuously"
+   ],
+   "correct_idx": 0,
+   "answer": "Trade on exchanges at market prices that may differ from NAV",
+   "quote": "A closed-end fund issues a fixed number of shares that trade on exchanges at market prices that may differ from NAV",
+   "chip": "SIE § 112 Packaged Products: Mutual Funds and ETFs",
+   "section": "products",
+   "explanation": "Closed-end shares trade investor-to-investor — price is set by the market, not NAV."
+  },
+  {
+   "id": "sie.products.046",
+   "unit_id": "SIE § 112 Packaged Products: Mutual Funds and ETFs",
+   "kind": "recall",
+   "prompt": "ETF shares are created and redeemed in kind by:",
+   "options": [
+    "Authorized participants",
+    "The SEC",
+    "The fund's transfer agent",
+    "Retail investors"
+   ],
+   "correct_idx": 0,
+   "answer": "Authorized participants",
+   "quote": "authorized participants create and redeem shares in kind",
+   "chip": "SIE § 112 Packaged Products: Mutual Funds and ETFs",
+   "section": "products",
+   "explanation": "APs swap baskets of underlying securities for ETF shares — the mechanism keeping price near NAV."
+  },
+  {
+   "id": "sie.products.047",
+   "unit_id": "SIE § 113 Packaged Products: UITs, REITs, and Annuities",
+   "kind": "recall",
+   "prompt": "A unit investment trust differs from a mutual fund because a UIT:",
+   "options": [
+    "Trades intraday",
+    "Never distributes income to holders",
+    "Is actively managed",
+    "Holds a fixed, unmanaged portfolio"
+   ],
+   "correct_idx": 3,
+   "answer": "Holds a fixed, unmanaged portfolio",
+   "quote": "A unit investment trust (UIT) holds a fixed, unmanaged portfolio that terminates on a stated date",
+   "chip": "SIE § 113 Packaged Products: UITs, REITs, and Annuities",
+   "section": "products",
+   "explanation": "UITs buy a set portfolio and hold it to termination — no manager trading along the way."
+  },
+  {
+   "id": "sie.products.048",
+   "unit_id": "SIE § 113 Packaged Products: UITs, REITs, and Annuities",
+   "kind": "recall",
+   "prompt": "A variable annuity's value depends on:",
+   "options": [
+    "Treasury yields only",
+    "The insurer's surplus",
+    "Separate-account investments",
+    "A guaranteed fixed crediting rate"
+   ],
+   "correct_idx": 2,
+   "answer": "Separate-account investments",
+   "quote": "A variable annuity is an insurance contract whose value depends on separate-account investments",
+   "chip": "SIE § 113 Packaged Products: UITs, REITs, and Annuities",
+   "section": "products",
+   "explanation": "Variable annuity value floats with the separate account — growth is tax-deferred, not guaranteed."
+  },
+  {
+   "id": "sie.products.049",
+   "unit_id": "SIE § 114 Options Contracts",
+   "kind": "recall",
+   "prompt": "An options contract typically gives the holder rights over how many shares?",
+   "options": [
+    "1,000 shares",
+    "10 shares",
+    "100 shares",
+    "1 share"
+   ],
+   "correct_idx": 2,
+   "answer": "100 shares",
+   "quote": "to buy (call) or sell (put) 100 shares of an underlying security",
+   "chip": "SIE § 114 Options Contracts",
+   "section": "products",
+   "explanation": "The standard equity contract multiplier is 100 shares per contract."
+  },
+  {
+   "id": "sie.products.050",
+   "unit_id": "SIE § 114 Options Contracts",
+   "kind": "recall",
+   "prompt": "In an options trade, the writer:",
+   "options": [
+    "Has no obligations",
+    "Receives the premium and takes the obligation",
+    "Pays the premium",
+    "Chooses whether to exercise"
+   ],
+   "correct_idx": 1,
+   "answer": "Receives the premium and takes the obligation",
+   "quote": "the seller (writer) receives the premium and takes the obligation to deliver or buy shares if assigned",
+   "chip": "SIE § 114 Options Contracts",
+   "section": "products",
+   "explanation": "Writer = seller: premium in, obligation out — they must perform if the buyer exercises."
+  },
+  {
+   "id": "sie.products.051",
+   "unit_id": "SIE § 114 Options Contracts",
+   "kind": "recall",
+   "prompt": "A put buyer profits when the underlying stock:",
+   "options": [
+    "Rises above the strike",
+    "Pays a dividend",
+    "Falls below strike minus premium",
+    "Stays flat"
+   ],
+   "correct_idx": 2,
+   "answer": "Falls below strike minus premium",
+   "quote": "a put buyer profits when the stock falls below strike minus premium",
+   "chip": "SIE § 114 Options Contracts",
+   "section": "products",
+   "explanation": "The put pays on the downside — the stock must fall past the strike by more than the premium paid."
+  },
+  {
+   "id": "sie.products.052",
+   "unit_id": "SIE § 114 Options Contracts",
+   "kind": "recall",
+   "prompt": "A call option is in the money when the stock price is:",
+   "options": [
+    "Equal to the strike",
+    "Below the strike",
+    "Falling",
+    "Above the strike"
+   ],
+   "correct_idx": 3,
+   "answer": "Above the strike",
+   "quote": "a call above the strike, a put below the strike",
+   "chip": "SIE § 114 Options Contracts",
+   "section": "products",
+   "explanation": "In the money means exercising is profitable — calls need stock above strike, puts need it below."
+  },
+  {
+   "id": "sie.products.053",
+   "unit_id": "SIE § 115 Investment Risks",
+   "kind": "recall",
+   "prompt": "Diversification reduces which type of risk?",
+   "options": [
+    "Inflation risk",
+    "Market risk",
+    "Systematic risk",
+    "Unsystematic risk"
+   ],
+   "correct_idx": 3,
+   "answer": "Unsystematic risk",
+   "quote": "Diversification reduces unsystematic (company-specific) risk but not market risk",
+   "chip": "SIE § 115 Investment Risks",
+   "section": "products",
+   "explanation": "Spreading holdings kills company-specific risk; the market-wide component always remains."
+  },
+  {
+   "id": "sie.trading.025",
+   "unit_id": "SIE § 116 Order Types and Trade Execution",
+   "kind": "recall",
+   "prompt": "A buy limit order will execute only:",
+   "options": [
+    "Only at the opening price",
+    "At or below the limit price",
+    "Above the limit price",
+    "Only after the stop triggers"
+   ],
+   "correct_idx": 1,
+   "answer": "At or below the limit price",
+   "quote": "buy limits at or below the limit, sell limits at or above it",
+   "chip": "SIE § 116 Order Types and Trade Execution",
+   "section": "trading",
+   "explanation": "Buy limits cap what you'll pay — they only fill at the limit price or cheaper."
+  },
+  {
+   "id": "sie.trading.026",
+   "unit_id": "SIE § 117 Customer Accounts and Registration",
+   "kind": "recall",
+   "prompt": "Free riding — buying without paying — in a cash account can result in:",
+   "options": [
+    "A felony charge",
+    "A margin call",
+    "Automatic liquidation of the position",
+    "The account being frozen for 90 days"
+   ],
+   "correct_idx": 3,
+   "answer": "The account being frozen for 90 days",
+   "quote": "buying without paying (free riding) violates Regulation T and can freeze the account for 90 days",
+   "chip": "SIE § 117 Customer Accounts and Registration",
+   "section": "trading",
+   "explanation": "Reg T freezes the account 90 days — you must pay in full before selling an unpaid purchase."
+  },
+  {
+   "id": "sie.trading.027",
+   "unit_id": "SIE § 117 Customer Accounts and Registration",
+   "kind": "recall",
+   "prompt": "Under Regulation T, an investor opening a $10,000 stock purchase on margin must deposit at least:",
+   "options": [
+    "$7,500",
+    "$3,000",
+    "$2,500",
+    "$5,000"
+   ],
+   "correct_idx": 3,
+   "answer": "$5,000",
+   "quote": "Regulation T currently sets the initial requirement at 50% for most stock purchases",
+   "chip": "SIE § 117 Customer Accounts and Registration",
+   "section": "trading",
+   "explanation": "Reg T lets you borrow half — 50% down, 50% on margin for the opening purchase."
+  },
+  {
+   "id": "sie.trading.028",
+   "unit_id": "SIE § 117 Customer Accounts and Registration",
+   "kind": "recall",
+   "prompt": "Trading a discretionary account requires:",
+   "options": [
+    "A joint account",
+    "Verbal approval given each trading day",
+    "Written authorization before trades",
+    "A margin agreement only"
+   ],
+   "correct_idx": 2,
+   "answer": "Written authorization before trades",
+   "quote": "Discretionary accounts require written authorization before trades",
+   "chip": "SIE § 117 Customer Accounts and Registration",
+   "section": "trading",
+   "explanation": "No written discretion grant, no discretionary trading — verbal permission doesn't count."
+  },
+  {
+   "id": "sie.trading.029",
+   "unit_id": "SIE § 118 Settlement, Corporate Actions, and Record Dates",
+   "kind": "recall",
+   "prompt": "A U.S. equity trade executed on Monday settles regular-way on:",
+   "options": [
+    "Tuesday",
+    "Wednesday",
+    "Monday",
+    "Thursday"
+   ],
+   "correct_idx": 0,
+   "answer": "Tuesday",
+   "quote": "Regular-way settlement for U.S. equities is trade date plus one business day (T+1)",
+   "chip": "SIE § 118 Settlement, Corporate Actions, and Record Dates",
+   "section": "trading",
+   "explanation": "Since 2024, standard settlement moved to T+1 — money and shares change hands next business day."
+  },
+  {
+   "id": "sie.trading.030",
+   "unit_id": "SIE § 118 Settlement, Corporate Actions, and Record Dates",
+   "kind": "recall",
+   "prompt": "The ex-dividend date is:",
+   "options": [
+    "The first day a stock trades without the dividend",
+    "When the dividend is paid",
+    "The record date minus two",
+    "The declaration date"
+   ],
+   "correct_idx": 0,
+   "answer": "The first day a stock trades without the dividend",
+   "quote": "The ex-dividend date is the first day a stock trades without the dividend",
+   "chip": "SIE § 118 Settlement, Corporate Actions, and Record Dates",
+   "section": "trading",
+   "explanation": "Buy on or after the ex-date and the dividend goes to the seller — you're too late."
+  },
+  {
+   "id": "sie.trading.031",
+   "unit_id": "SIE § 118 Settlement, Corporate Actions, and Record Dates",
+   "kind": "recall",
+   "prompt": "The dividend is paid to shareholders determined as of the:",
+   "options": [
+    "Ex-date",
+    "Declaration date",
+    "Payable date",
+    "Record date"
+   ],
+   "correct_idx": 3,
+   "answer": "Record date",
+   "quote": "paid to shareholders of record on the record date",
+   "chip": "SIE § 118 Settlement, Corporate Actions, and Record Dates",
+   "section": "trading",
+   "explanation": "The record date fixes who gets the dividend; the payable date is just when the money moves."
+  },
+  {
+   "id": "sie.trading.032",
+   "unit_id": "SIE § 119 Prohibited Practices",
+   "kind": "recall",
+   "prompt": "Both a tipper and a tippee can be liable for insider trading when:",
+   "options": [
+    "Trading on material nonpublic information",
+    "Volume exceeds 1%",
+    "The stock is OTC",
+    "They trade the same day"
+   ],
+   "correct_idx": 0,
+   "answer": "Trading on material nonpublic information",
+   "quote": "tippers and tippees can both be liable",
+   "chip": "SIE § 119 Prohibited Practices",
+   "section": "trading",
+   "explanation": "Liability follows the information — passing it on and trading on it are both violations."
+  },
+  {
+   "id": "sie.trading.033",
+   "unit_id": "SIE § 120 Communications and Suitability",
+   "kind": "recall",
+   "prompt": "Correspondence is defined as communications sent to:",
+   "options": [
+    "Only institutions",
+    "Existing customers only",
+    "25 or fewer retail investors",
+    "More than 25 retail investors"
+   ],
+   "correct_idx": 2,
+   "answer": "25 or fewer retail investors",
+   "quote": "Correspondence includes written or electronic communications to 25 or fewer retail investors",
+   "chip": "SIE § 120 Communications and Suitability",
+   "section": "trading",
+   "explanation": "The 25-investor line splits correspondence from retail communication — different approval rules apply."
+  },
+  {
+   "id": "sie.trading.034",
+   "unit_id": "SIE § 120 Communications and Suitability",
+   "kind": "recall",
+   "prompt": "Retail communications must be:",
+   "options": [
+    "Sent only to institutions",
+    "Approved by FINRA before use",
+    "Filed with the SEC first",
+    "Fair, balanced, and complete"
+   ],
+   "correct_idx": 3,
+   "answer": "Fair, balanced, and complete",
+   "quote": "Retail communications must be fair, balanced, and complete, must not omit material facts",
+   "chip": "SIE § 120 Communications and Suitability",
+   "section": "trading",
+   "explanation": "Fair and balanced is the floor — no exaggerated claims, no promissory language, no material omissions."
+  },
+  {
+   "id": "sie.trading.035",
+   "unit_id": "SIE § 120 Communications and Suitability",
+   "kind": "recall",
+   "prompt": "The three suitability obligations require a firm to believe a recommendation suits:",
+   "options": [
+    "The product, some investors, and the specific customer",
+    "Only institutions",
+    "All investors",
+    "Only discretionary accounts"
+   ],
+   "correct_idx": 0,
+   "answer": "The product, some investors, and the specific customer",
+   "quote": "believe it suits at least some investors, and believe it suits the specific customer given that customer's profile",
+   "chip": "SIE § 120 Communications and Suitability",
+   "section": "trading",
+   "explanation": "Reasonable-basis (product), reasonable-basis (some investors), customer-specific — all three legs must hold."
+  },
+  {
+   "id": "sie.trading.036",
+   "unit_id": "SIE § 121 Account Documentation and Privacy",
+   "kind": "recall",
+   "prompt": "Regulation S-P requires firms to provide privacy notices that explain:",
+   "options": [
+    "Commission schedules",
+    "What data is collected and how to opt out",
+    "Investment risks",
+    "Margin rates"
+   ],
+   "correct_idx": 1,
+   "answer": "What data is collected and how to opt out",
+   "quote": "privacy notices describing what personal information is collected, with whom it is shared, and how to opt out of certain sharing",
+   "chip": "SIE § 121 Account Documentation and Privacy",
+   "section": "trading",
+   "explanation": "S-P gives customers the map of their data — what's collected, who gets it, and how to opt out."
+  },
+  {
+   "id": "sie.trading.037",
+   "unit_id": "SIE § 121 Account Documentation and Privacy",
+   "kind": "recall",
+   "prompt": "Currency Transaction Reports must be filed for cash transactions:",
+   "options": [
+    "Over $25,000",
+    "Over $50,000",
+    "Over $5,000",
+    "Over $10,000"
+   ],
+   "correct_idx": 3,
+   "answer": "Over $10,000",
+   "quote": "Currency Transaction Reports are required for cash transactions over $10,000",
+   "chip": "SIE § 121 Account Documentation and Privacy",
+   "section": "trading",
+   "explanation": "The $10,000 CTR threshold is the classic anti-money-laundering line — structuring to stay under it is itself reportable."
+  },
+  {
+   "id": "sie.framework.010",
+   "unit_id": "SIE § 122 Self-Regulatory Organizations",
+   "kind": "recall",
+   "prompt": "FINRA's role among SROs includes all of the following EXCEPT:",
+   "options": [
+    "Bringing criminal charges",
+    "Administering qualification exams",
+    "Writing rules",
+    "Examining members"
+   ],
+   "correct_idx": 0,
+   "answer": "Bringing criminal charges",
+   "quote": "writes rules, examines members, administers qualification exams, and operates the largest dispute-resolution forum",
+   "chip": "SIE § 122 Self-Regulatory Organizations",
+   "section": "framework",
+   "explanation": "FINRA can fine, suspend, and expel — but criminal charges are for the DOJ, not an SRO."
+  },
+  {
+   "id": "sie.framework.011",
+   "unit_id": "SIE § 122 Self-Regulatory Organizations",
+   "kind": "recall",
+   "prompt": "The MSRB's authority is limited in that it:",
+   "options": [
+    "Issues licenses",
+    "Regulates equities",
+    "Examines municipal dealers",
+    "Writes rules but does not examine or enforce them"
+   ],
+   "correct_idx": 3,
+   "answer": "Writes rules but does not examine or enforce them",
+   "quote": "writes rules for municipal securities dealers but does not examine or enforce them",
+   "chip": "SIE § 122 Self-Regulatory Organizations",
+   "section": "framework",
+   "explanation": "The MSRB is rulemaker only — FINRA and other regulators do the examining and enforcing."
+  },
+  {
+   "id": "sie.framework.012",
+   "unit_id": "SIE § 122 Self-Regulatory Organizations",
+   "kind": "recall",
+   "prompt": "SRO rules become effective only after they are:",
+   "options": [
+    "Voted on by members",
+    "Ratified by Congress",
+    "Published for 30 days",
+    "Filed with and approved by SEC"
+   ],
+   "correct_idx": 3,
+   "answer": "Filed with and approved by SEC",
+   "quote": "SRO rules are filed with and approved by the SEC",
+   "chip": "SIE § 122 Self-Regulatory Organizations",
+   "section": "framework",
+   "explanation": "SROs write their own conduct rules, but every rule still runs through SEC approval."
+  },
+  {
+   "id": "sie.framework.013",
+   "unit_id": "SIE § 122 Self-Regulatory Organizations",
+   "kind": "recall",
+   "prompt": "Sanctions an SRO may impose on members include:",
+   "options": [
+    "Asset seizure",
+    "Fines, suspension, or expulsion",
+    "Criminal fines",
+    "Imprisonment"
+   ],
+   "correct_idx": 1,
+   "answer": "Fines, suspension, or expulsion",
+   "quote": "SROs may fine, suspend, or expel members but cannot bring criminal charges",
+   "chip": "SIE § 122 Self-Regulatory Organizations",
+   "section": "framework",
+   "explanation": "SRO discipline tops out at industry sanctions — fine, suspend, expel; criminal power stays with DOJ."
+  },
+  {
+   "id": "sie.framework.014",
+   "unit_id": "SIE § 123 Registration and Qualification",
+   "kind": "recall",
+   "prompt": "Registration disclosures for securities professionals are filed on:",
+   "options": [
+    "Form U5",
+    "Form U4 through the CRD system",
+    "Form 10-K",
+    "Form BD"
+   ],
+   "correct_idx": 1,
+   "answer": "Form U4 through the CRD system",
+   "quote": "filing Form U4 with disclosures of employment, residences, and disciplinary events",
+   "chip": "SIE § 123 Registration and Qualification",
+   "section": "framework",
+   "explanation": "Form U4 through CRD is the registration filing; Form U5 reports the termination."
+  },
+  {
+   "id": "sie.framework.015",
+   "unit_id": "SIE § 123 Registration and Qualification",
+   "kind": "recall",
+   "prompt": "The SIE exam is distinctive because it:",
+   "options": [
+    "Expires in one year",
+    "Requires firm sponsorship",
+    "Grants a full license",
+    "Is open to anyone 18 or older without sponsorship"
+   ],
+   "correct_idx": 3,
+   "answer": "Is open to anyone 18 or older without sponsorship",
+   "quote": "an introductory exam open to anyone 18 or older that does not require firm sponsorship",
+   "chip": "SIE § 123 Registration and Qualification",
+   "section": "framework",
+   "explanation": "SIE is the foot in the door — no sponsor needed, but passing it alone doesn't make you registered."
+  },
+  {
+   "id": "sie.framework.016",
+   "unit_id": "SIE § 123 Registration and Qualification",
+   "kind": "recall",
+   "prompt": "A passing SIE result remains valid for:",
+   "options": [
+    "Two years",
+    "Four years",
+    "Life",
+    "Ten years"
+   ],
+   "correct_idx": 1,
+   "answer": "Four years",
+   "quote": "passing it is valid for four years and is a corequisite, not a license",
+   "chip": "SIE § 123 Registration and Qualification",
+   "section": "framework",
+   "explanation": "Four-year validity — pair it with firm association and a top-off exam before it lapses."
+  },
+  {
+   "id": "sie.framework.017",
+   "unit_id": "SIE § 123 Registration and Qualification",
+   "kind": "recall",
+   "prompt": "To act as a registered representative, a person must pass the SIE and also:",
+   "options": [
+    "Become associated with a member firm and pass a top-off exam",
+    "Complete a college degree",
+    "Register with the SEC directly",
+    "Pass the Series 24"
+   ],
+   "correct_idx": 0,
+   "answer": "Become associated with a member firm and pass a top-off exam",
+   "quote": "become associated with a member firm, and pass the appropriate representative-level top-off exam",
+   "chip": "SIE § 123 Registration and Qualification",
+   "section": "framework",
+   "explanation": "SIE + member-firm association + representative-level top-off (like Series 7) = registered rep."
+  },
+  {
+   "id": "sie.framework.018",
+   "unit_id": "SIE § 124 Continuing Education and Compliance",
+   "kind": "recall",
+   "prompt": "The annual Regulatory Element CE deadline is keyed to:",
+   "options": [
+    "The firm's review cycle",
+    "The registration anniversary date",
+    "FINRA's fiscal year",
+    "The calendar year end"
+   ],
+   "correct_idx": 3,
+   "answer": "The calendar year end",
+   "quote": "annually by December 31",
+   "chip": "SIE § 124 Continuing Education and Compliance",
+   "section": "framework",
+   "explanation": "Under FINRA Rule 1240, Regulatory Element is due December 31 each year — the old anniversary-date rule is gone."
+  },
+  {
+   "id": "sie.framework.019",
+   "unit_id": "SIE § 124 Continuing Education and Compliance",
+   "kind": "recall",
+   "prompt": "Reviewing and approving new accounts, communications, and transactions is the job of a:",
+   "options": [
+    "Principal such as a Series 24",
+    "Transfer agent",
+    "Registered representative",
+    "Clearing broker"
+   ],
+   "correct_idx": 0,
+   "answer": "Principal such as a Series 24",
+   "quote": "A principal (such as a Series 24 General Securities Principal) reviews and approves new accounts, communications, and transactions",
+   "chip": "SIE § 124 Continuing Education and Compliance",
+   "section": "framework",
+   "explanation": "Principals are the supervisory layer — accounts, communications, and trades all need their sign-off."
+  },
+  {
+   "id": "sie.trading.038",
+   "unit_id": "SIE § 120 Communications and Suitability",
+   "kind": "recall",
+   "prompt": "SEC Regulation Best Interest (Reg BI) requires broker-dealers making recommendations to retail customers to:",
+   "options": [
+    "Guarantee performance",
+    "Maximize firm revenue",
+    "Avoid all risk",
+    "Act in the customer's best interest"
+   ],
+   "correct_idx": 3,
+   "answer": "Act in the customer's best interest",
+   "quote": "requires broker-dealers to act in the retail customer's best interest when making recommendations and prohibits placing the firm's financial or other interests ahead of the customer's",
+   "chip": "SIE § 120 Communications and Suitability",
+   "section": "trading",
+   "explanation": "Reg BI puts the retail customer's interest ahead of the firm's — it sits on top of legacy suitability."
+  },
+  {
+   "id": "sie.markets.034",
+   "unit_id": "SIE § 125 Underwriting Arrangements and the Syndicate",
+   "kind": "recall",
+   "prompt": "In a firm-commitment underwriting, the underwriter:",
+   "options": [
+    "Sells only what it can",
+    "Buys the whole issue and resells it",
+    "Guarantees the issuer's share price",
+    "Acts only as agent"
+   ],
+   "correct_idx": 1,
+   "answer": "Buys the whole issue and resells it",
+   "quote": "the underwriter buys the entire issue from the issuer and resells it at the public offering price",
+   "chip": "SIE § 125 Underwriting Arrangements and the Syndicate",
+   "section": "markets",
+   "explanation": "Firm commitment means the underwriter owns the deal — it assumes the inventory risk of unsold shares."
+  },
+  {
+   "id": "sie.markets.035",
+   "unit_id": "SIE § 125 Underwriting Arrangements and the Syndicate",
+   "kind": "recall",
+   "prompt": "A best-efforts underwriting differs from a firm commitment because the underwriter:",
+   "options": [
+    "Buys all the shares",
+    "Sets the coupon",
+    "Holds the shares until maturity",
+    "Acts as agent, selling what it can"
+   ],
+   "correct_idx": 3,
+   "answer": "Acts as agent, selling what it can",
+   "quote": "the underwriter acts as agent and sells what it can without guaranteeing the full amount",
+   "chip": "SIE § 125 Underwriting Arrangements and the Syndicate",
+   "section": "markets",
+   "explanation": "Best efforts is agency selling — unsold shares go back; the syndicate doesn't eat them."
+  },
+  {
+   "id": "sie.markets.036",
+   "unit_id": "SIE § 125 Underwriting Arrangements and the Syndicate",
+   "kind": "recall",
+   "prompt": "A syndicate is formed in an underwriting primarily to:",
+   "options": [
+    "Trade the shares afterward",
+    "Spread the risk of a large offering",
+    "File the registration",
+    "Set the offering price"
+   ],
+   "correct_idx": 1,
+   "answer": "Spread the risk of a large offering",
+   "quote": "A syndicate is a group of underwriters formed to spread the risk of a large offering, led by a managing underwriter",
+   "chip": "SIE § 125 Underwriting Arrangements and the Syndicate",
+   "section": "markets",
+   "explanation": "Big deals get split across a syndicate led by a managing underwriter — no one firm carries all the risk."
+  },
+  {
+   "id": "sie.markets.037",
+   "unit_id": "SIE § 125 Underwriting Arrangements and the Syndicate",
+   "kind": "recall",
+   "prompt": "The underwriting spread represents:",
+   "options": [
+    "The syndicate's bond yield spread on the deal",
+    "The offering price minus issuer proceeds",
+    "The SEC filing fee",
+    "The bid-ask on the stock"
+   ],
+   "correct_idx": 1,
+   "answer": "The offering price minus issuer proceeds",
+   "quote": "The underwriting spread is the difference between the public offering price and the proceeds paid to the issuer",
+   "chip": "SIE § 125 Underwriting Arrangements and the Syndicate",
+   "section": "markets",
+   "explanation": "The spread is the syndicate's compensation — what buyers pay minus what the issuer receives."
+  },
+  {
+   "id": "sie.markets.038",
+   "unit_id": "SIE § 125 Underwriting Arrangements and the Syndicate",
+   "kind": "recall",
+   "prompt": "A tombstone advertisement for a new offering:",
+   "options": [
+    "Sets the final price",
+    "Constitutes a prospectus",
+    "Is an offer to sell",
+    "Announces the offering and lists syndicate members"
+   ],
+   "correct_idx": 3,
+   "answer": "Announces the offering and lists syndicate members",
+   "quote": "A tombstone advertisement announces an offering and lists syndicate members but is not an offer to sell",
+   "chip": "SIE § 125 Underwriting Arrangements and the Syndicate",
+   "section": "markets",
+   "explanation": "Tombstones are informational announcements only — the actual offer runs through the prospectus."
+  },
+  {
+   "id": "sie.markets.039",
+   "unit_id": "SIE § 125 Underwriting Arrangements and the Syndicate",
+   "kind": "recall",
+   "prompt": "Stabilizing bids during a distribution are placed:",
+   "options": [
+    "At or below offering price",
+    "Above the offering price",
+    "Only after pricing",
+    "By the issuer"
+   ],
+   "correct_idx": 0,
+   "answer": "At or below offering price",
+   "quote": "an underwriter may engage in stabilizing bids at or below the public offering price to prevent a price decline",
+   "chip": "SIE § 125 Underwriting Arrangements and the Syndicate",
+   "section": "markets",
+   "explanation": "Stabilizing is a permitted bid at or below the offering price while the deal is being distributed."
+  },
+  {
+   "id": "sie.products.054",
+   "unit_id": "SIE § 126 Direct Participation Programs and Limited Partnerships",
+   "kind": "recall",
+   "prompt": "A limited partner in a DPP has liability that is:",
+   "options": [
+    "Set by the SEC",
+    "Shared with the general partner",
+    "Limited to the amount invested",
+    "Unlimited"
+   ],
+   "correct_idx": 2,
+   "answer": "Limited to the amount invested",
+   "quote": "Limited partners have liability limited to their investment and may not participate in management",
+   "chip": "SIE § 126 Direct Participation Programs and Limited Partnerships",
+   "section": "products",
+   "explanation": "Limited partners risk only their stake — taking part in management can cost them that protection."
+  },
+  {
+   "id": "sie.products.055",
+   "unit_id": "SIE § 126 Direct Participation Programs and Limited Partnerships",
+   "kind": "recall",
+   "prompt": "In a limited partnership, management authority and unlimited liability rest with:",
+   "options": [
+    "The general partner",
+    "The syndicator's custodian",
+    "Limited partners",
+    "All partners equally"
+   ],
+   "correct_idx": 0,
+   "answer": "The general partner",
+   "quote": "the general partner manages the program and bears unlimited liability",
+   "chip": "SIE § 126 Direct Participation Programs and Limited Partnerships",
+   "section": "products",
+   "explanation": "The GP runs the program and carries unlimited liability; LPs stay passive and capped."
+  },
+  {
+   "id": "sie.products.056",
+   "unit_id": "SIE § 126 Direct Participation Programs and Limited Partnerships",
+   "kind": "recall",
+   "prompt": "A major drawback of DPP interests for investors is:",
+   "options": [
+    "Illiquidity — no established secondary market",
+    "Guaranteed losses",
+    "High minimum dividends",
+    "Entity-level taxation"
+   ],
+   "correct_idx": 0,
+   "answer": "Illiquidity — no established secondary market",
+   "quote": "DPP interests are illiquid because there is no established secondary market for them",
+   "chip": "SIE § 126 Direct Participation Programs and Limited Partnerships",
+   "section": "products",
+   "explanation": "There's no market to sell a partnership interest into — investors must accept that illiquidity."
+  },
+  {
+   "id": "sie.products.057",
+   "unit_id": "SIE § 126 Direct Participation Programs and Limited Partnerships",
+   "kind": "recall",
+   "prompt": "Limited partnerships are called direct participation programs because they:",
+   "options": [
+    "Are managed by the SEC",
+    "Pay corporate tax first",
+    "Flow income, losses, and deductions through to investors",
+    "Trade on exchanges"
+   ],
+   "correct_idx": 2,
+   "answer": "Flow income, losses, and deductions through to investors",
+   "quote": "passes income, gains, losses, deductions, and credits directly through to investors without an entity-level tax",
+   "chip": "SIE § 126 Direct Participation Programs and Limited Partnerships",
+   "section": "products",
+   "explanation": "DPP results flow straight through to the partners' own tax returns — the entity itself isn't taxed."
+  },
+  {
+   "id": "sie.products.058",
+   "unit_id": "SIE § 127 International Securities, ADRs, and Currency",
+   "kind": "recall",
+   "prompt": "An ADR represents:",
+   "options": [
+    "A U.S. bond held abroad",
+    "Foreign shares held on deposit by a U.S. bank",
+    "A municipal obligation",
+    "A long-term futures contract on foreign currency"
+   ],
+   "correct_idx": 1,
+   "answer": "Foreign shares held on deposit by a U.S. bank",
+   "quote": "a negotiable receipt issued by a U.S. bank representing shares of a foreign company held on deposit abroad",
+   "chip": "SIE § 127 International Securities, ADRs, and Currency",
+   "section": "products",
+   "explanation": "ADRs are bank-issued receipts backed by foreign shares held abroad — a wrapper for U.S. trading."
+  },
+  {
+   "id": "sie.products.059",
+   "unit_id": "SIE § 127 International Securities, ADRs, and Currency",
+   "kind": "recall",
+   "prompt": "A U.S. investor in an ADR still bears currency risk because:",
+   "options": [
+    "Dividends are always paid in foreign shares, never cash",
+    "The underlying shares are priced in a foreign currency",
+    "The bank sets exchange rates",
+    "ADRs cannot trade intraday"
+   ],
+   "correct_idx": 1,
+   "answer": "The underlying shares are priced in a foreign currency",
+   "quote": "the investor still bears currency risk because the underlying shares are priced in a foreign currency",
+   "chip": "SIE § 127 International Securities, ADRs, and Currency",
+   "section": "products",
+   "explanation": "The dollar wrapper doesn't remove FX exposure — the underlying position is still foreign-currency denominated."
+  },
+  {
+   "id": "sie.products.060",
+   "unit_id": "SIE § 127 International Securities, ADRs, and Currency",
+   "kind": "recall",
+   "prompt": "A sponsored ADR differs from an unsponsored ADR in that the sponsored one:",
+   "options": [
+    "Is issued with the foreign company's cooperation",
+    "Pays no dividends",
+    "Is created by a bank without the issuer's involvement",
+    "Trades only OTC"
+   ],
+   "correct_idx": 0,
+   "answer": "Is issued with the foreign company's cooperation",
+   "quote": "A sponsored ADR is issued with the foreign company's cooperation and may list on exchanges",
+   "chip": "SIE § 127 International Securities, ADRs, and Currency",
+   "section": "products",
+   "explanation": "Sponsored ADRs come with issuer cooperation and can list; unsponsored ones are bank-created and OTC."
+  },
+  {
+   "id": "sie.products.061",
+   "unit_id": "SIE § 127 International Securities, ADRs, and Currency",
+   "kind": "recall",
+   "prompt": "When the dollar strengthens against a foreign currency, an unhedged investment in that market:",
+   "options": [
+    "Is unaffected",
+    "Falls in U.S. dollar value",
+    "Converts to ADRs",
+    "Rises in U.S. dollar terms"
+   ],
+   "correct_idx": 1,
+   "answer": "Falls in U.S. dollar value",
+   "quote": "When the dollar strengthens against the foreign currency, the U.S. dollar value of an unhedged foreign investment falls",
+   "chip": "SIE § 127 International Securities, ADRs, and Currency",
+   "section": "products",
+   "explanation": "A stronger dollar buys more foreign currency — the same foreign position translates back into fewer dollars."
+  },
+  {
+   "id": "sie.markets.040",
+   "unit_id": "SIE § 128 Economic Indicators and the Federal Reserve",
+   "kind": "recall",
+   "prompt": "Building permits and stock prices are examples of which class of economic indicator?",
+   "options": [
+    "Countercyclical",
+    "Leading",
+    "Lagging",
+    "Coincident"
+   ],
+   "correct_idx": 1,
+   "answer": "Leading",
+   "quote": "leading (predicting future activity, such as building permits and stock prices)",
+   "chip": "SIE § 128 Economic Indicators and the Federal Reserve",
+   "section": "markets",
+   "explanation": "Leading indicators move before the economy does — permits and equity prices are classic examples."
+  },
+  {
+   "id": "sie.markets.041",
+   "unit_id": "SIE § 128 Economic Indicators and the Federal Reserve",
+   "kind": "recall",
+   "prompt": "The most-watched gauge of inflation is the:",
+   "options": [
+    "Producer surplus",
+    "Federal funds rate",
+    "Consumer Price Index",
+    "The GDP price deflator"
+   ],
+   "correct_idx": 2,
+   "answer": "Consumer Price Index",
+   "quote": "The Consumer Price Index measures changes in the price of a basket of goods and is the most-watched gauge of inflation",
+   "chip": "SIE § 128 Economic Indicators and the Federal Reserve",
+   "section": "markets",
+   "explanation": "CPI tracks the price of a consumer basket — the headline inflation number markets watch."
+  },
+  {
+   "id": "sie.markets.042",
+   "unit_id": "SIE § 128 Economic Indicators and the Federal Reserve",
+   "kind": "recall",
+   "prompt": "When the Federal Reserve buys government securities in open market operations, the effect is:",
+   "options": [
+    "Adding reserves and easing credit",
+    "Freezing the federal funds rate",
+    "Draining reserves and tightening credit",
+    "Raising the discount rate"
+   ],
+   "correct_idx": 0,
+   "answer": "Adding reserves and easing credit",
+   "quote": "When the Fed buys government securities it adds reserves and eases credit, pushing interest rates lower",
+   "chip": "SIE § 128 Economic Indicators and the Federal Reserve",
+   "section": "markets",
+   "explanation": "Fed purchases put reserves into the banking system — easier credit and downward pressure on rates."
+  },
+  {
+   "id": "sie.markets.043",
+   "unit_id": "SIE § 128 Economic Indicators and the Federal Reserve",
+   "kind": "recall",
+   "prompt": "The federal funds rate is:",
+   "options": [
+    "The overnight rate banks charge each other for reserves",
+    "The rate the Fed charges banks",
+    "The prime lending rate",
+    "The Treasury's borrowing rate"
+   ],
+   "correct_idx": 0,
+   "answer": "The overnight rate banks charge each other for reserves",
+   "quote": "The federal funds rate is the overnight rate banks charge each other for reserves",
+   "chip": "SIE § 128 Economic Indicators and the Federal Reserve",
+   "section": "markets",
+   "explanation": "Fed funds is interbank overnight lending — the rate the Fed targets with open market operations."
+  },
+  {
+   "id": "sie.markets.044",
+   "unit_id": "SIE § 128 Economic Indicators and the Federal Reserve",
+   "kind": "recall",
+   "prompt": "Monetary easing by the Fed generally causes existing bond prices to:",
+   "options": [
+    "Fall",
+    "Rise",
+    "Reset coupons",
+    "Hold at par"
+   ],
+   "correct_idx": 1,
+   "answer": "Rise",
+   "quote": "Easing policy tends to lower interest rates, which raises existing bond prices and supports stock prices",
+   "chip": "SIE § 128 Economic Indicators and the Federal Reserve",
+   "section": "markets",
+   "explanation": "Easier policy pushes rates down — and lower rates lift the price of existing fixed-rate bonds."
+  },
+  {
+   "id": "sie.trading.039",
+   "unit_id": "SIE § 129 Margin Mechanics and Short Sales",
+   "kind": "recall",
+   "prompt": "A short seller profits when:",
+   "options": [
+    "Dividends increase",
+    "The stock is bought back at a lower price than it was sold",
+    "The stock rises",
+    "Margin rates rise"
+   ],
+   "correct_idx": 1,
+   "answer": "The stock is bought back at a lower price than it was sold",
+   "quote": "profit occurs if the price falls and the position faces unlimited loss if the price rises",
+   "chip": "SIE § 129 Margin Mechanics and Short Sales",
+   "section": "trading",
+   "explanation": "Sell high first, buy back low later — the short's gain is the decline, and the upside loss is uncapped."
+  },
+  {
+   "id": "sie.trading.040",
+   "unit_id": "SIE § 129 Margin Mechanics and Short Sales",
+   "kind": "recall",
+   "prompt": "FINRA maintenance rules require equity of at least what level in a short account?",
+   "options": [
+    "25%",
+    "30%",
+    "75%",
+    "50%"
+   ],
+   "correct_idx": 1,
+   "answer": "30%",
+   "quote": "FINRA maintenance rules require at least 30% equity in a short account",
+   "chip": "SIE § 129 Margin Mechanics and Short Sales",
+   "section": "trading",
+   "explanation": "Short accounts carry a 30% maintenance floor — higher than the 25% long-account floor."
+  },
+  {
+   "id": "sie.trading.041",
+   "unit_id": "SIE § 129 Margin Mechanics and Short Sales",
+   "kind": "recall",
+   "prompt": "Hypothecation refers to:",
+   "options": [
+    "Freezing a cash account",
+    "Marking securities to market",
+    "Selling borrowed shares",
+    "Pledging customer securities as collateral for a margin loan"
+   ],
+   "correct_idx": 3,
+   "answer": "Pledging customer securities as collateral for a margin loan",
+   "quote": "Hypothecation is the pledging of customer securities as collateral for a margin loan",
+   "chip": "SIE § 129 Margin Mechanics and Short Sales",
+   "section": "trading",
+   "explanation": "Signing a margin agreement hypothecates the securities — the broker can pledge them against the debit."
+  },
+  {
+   "id": "sie.trading.042",
+   "unit_id": "SIE § 129 Margin Mechanics and Short Sales",
+   "kind": "recall",
+   "prompt": "A customer who is long stock can hedge downside risk by:",
+   "options": [
+    "Selling a short straddle",
+    "Buying a protective put",
+    "Buying a call",
+    "Writing a call"
+   ],
+   "correct_idx": 1,
+   "answer": "Buying a protective put",
+   "quote": "A customer who is long stock can hedge downside risk by buying a protective put",
+   "chip": "SIE § 129 Margin Mechanics and Short Sales",
+   "section": "trading",
+   "explanation": "The protective put sets a floor under the stock — the right to sell at the strike covers the decline."
+  },
+  {
+   "id": "sie.trading.043",
+   "unit_id": "SIE § 129 Margin Mechanics and Short Sales",
+   "kind": "recall",
+   "prompt": "A short seller can cap the position's unlimited upside loss by:",
+   "options": [
+    "Buying a call",
+    "Writing a call",
+    "Selling a straddle",
+    "Buying a put"
+   ],
+   "correct_idx": 0,
+   "answer": "Buying a call",
+   "quote": "a short seller can cap upside loss by buying a call",
+   "chip": "SIE § 129 Margin Mechanics and Short Sales",
+   "section": "trading",
+   "explanation": "A long call over the short locks a repurchase price — losses stop at the strike instead of running."
+  },
+  {
+   "id": "sie.products.062",
+   "unit_id": "SIE § 130 Taxation of Investment Returns",
+   "kind": "recall",
+   "prompt": "A gain on a security held more than one year is taxed:",
+   "options": [
+    "As ordinary income",
+    "At the corporate rate",
+    "Not at all",
+    "At lower long-term rates"
+   ],
+   "correct_idx": 3,
+   "answer": "At lower long-term rates",
+   "quote": "gains on securities held more than one year are long-term and taxed at lower preferential rates",
+   "chip": "SIE § 130 Taxation of Investment Returns",
+   "section": "products",
+   "explanation": "Crossing the one-year line flips the gain from ordinary rates to the lower long-term rate."
+  },
+  {
+   "id": "sie.products.063",
+   "unit_id": "SIE § 130 Taxation of Investment Returns",
+   "kind": "recall",
+   "prompt": "Qualified dividends are taxed at:",
+   "options": [
+    "Zero for all investors",
+    "Ordinary income rates",
+    "The same preferential rate as long-term gains",
+    "The corporate rate"
+   ],
+   "correct_idx": 2,
+   "answer": "The same preferential rate as long-term gains",
+   "quote": "Qualified dividends receive the same preferential rate as long-term gains",
+   "chip": "SIE § 130 Taxation of Investment Returns",
+   "section": "products",
+   "explanation": "Qualified dividends get capital-gains rates; nonqualified dividends and interest stay ordinary income."
+  },
+  {
+   "id": "sie.products.064",
+   "unit_id": "SIE § 130 Taxation of Investment Returns",
+   "kind": "recall",
+   "prompt": "The wash sale rule disallows a loss when the investor:",
+   "options": [
+    "Buys back identical securities in 30 days",
+    "Transfers shares to a joint account",
+    "Sells at a profit first",
+    "Holds the position over a year"
+   ],
+   "correct_idx": 0,
+   "answer": "Buys back identical securities in 30 days",
+   "quote": "A wash sale disallows a loss deduction if the investor repurchases substantially identical securities within 30 days before or after the sale",
+   "chip": "SIE § 130 Taxation of Investment Returns",
+   "section": "products",
+   "explanation": "Sell for a loss and buy back within the 30-day window either way — the loss deduction is disallowed."
+  },
+  {
+   "id": "sie.products.065",
+   "unit_id": "SIE § 130 Taxation of Investment Returns",
+   "kind": "recall",
+   "prompt": "Inherited securities receive a cost basis that is:",
+   "options": [
+    "Stepped up to the value at the date of death",
+    "Always zero",
+    "The decedent's full original purchase cost basis",
+    "The average of the estate"
+   ],
+   "correct_idx": 0,
+   "answer": "Stepped up to the value at the date of death",
+   "quote": "At death, inherited securities receive a stepped-up cost basis to the value at the date of death",
+   "chip": "SIE § 130 Taxation of Investment Returns",
+   "section": "products",
+   "explanation": "Step-up resets basis to the date-of-death value — the built-in gain during life is erased for heirs."
+  },
+  {
+   "id": "sie.products.066",
+   "unit_id": "SIE § 130 Taxation of Investment Returns",
+   "kind": "recall",
+   "prompt": "Which municipal bond income remains taxable at the federal level?",
+   "options": [
+    "Refunding proceeds",
+    "Capital gains on municipal bonds",
+    "Original issue discount interest",
+    "Coupon interest"
+   ],
+   "correct_idx": 1,
+   "answer": "Capital gains on municipal bonds",
+   "quote": "capital gains on municipal bonds remain taxable",
+   "chip": "SIE § 130 Taxation of Investment Returns",
+   "section": "products",
+   "explanation": "Muni coupon interest is federally exempt, but trading a muni for a gain still produces a taxable gain."
+  },
+  {
+   "id": "sie.trading.044",
+   "unit_id": "SIE § 131 Confirmations, Statements, and Account Transfers",
+   "kind": "recall",
+   "prompt": "A trade confirmation discloses all of the following EXCEPT:",
+   "options": [
+    "Commission or markup",
+    "The firm's next earnings date",
+    "Price and quantity",
+    "Whether the firm acted as agent or principal"
+   ],
+   "correct_idx": 1,
+   "answer": "The firm's next earnings date",
+   "quote": "discloses the security, price, quantity, commission or markup, trade date, settlement date, and whether the firm acted as agent or principal",
+   "chip": "SIE § 131 Confirmations, Statements, and Account Transfers",
+   "section": "trading",
+   "explanation": "The confirm covers the trade itself — security, price, quantity, charges, dates, and capacity."
+  },
+  {
+   "id": "sie.trading.045",
+   "unit_id": "SIE § 131 Confirmations, Statements, and Account Transfers",
+   "kind": "recall",
+   "prompt": "Customer account statements must be sent at least:",
+   "options": [
+    "Only on request",
+    "Weekly",
+    "Annually",
+    "Quarterly, and monthly in any month with activity"
+   ],
+   "correct_idx": 3,
+   "answer": "Quarterly, and monthly in any month with activity",
+   "quote": "Customer account statements must be sent at least quarterly, and monthly in any month with account activity",
+   "chip": "SIE § 131 Confirmations, Statements, and Account Transfers",
+   "section": "trading",
+   "explanation": "Quarterly is the floor — any month with activity automatically upgrades that month to a statement."
+  },
+  {
+   "id": "sie.trading.046",
+   "unit_id": "SIE § 131 Confirmations, Statements, and Account Transfers",
+   "kind": "recall",
+   "prompt": "In an ACATS account transfer, the transfer is initiated by:",
+   "options": [
+    "FINRA",
+    "The customer",
+    "The receiving firm",
+    "The carrying (old) firm"
+   ],
+   "correct_idx": 2,
+   "answer": "The receiving firm",
+   "quote": "the receiving firm initiates the transfer, which normally completes within a few business days of validation",
+   "chip": "SIE § 131 Confirmations, Statements, and Account Transfers",
+   "section": "trading",
+   "explanation": "The new firm pulls the account — the receiving broker starts ACATS and it settles in a few days."
+  },
+  {
+   "id": "sie.framework.020",
+   "unit_id": "SIE § 132 Dispute Resolution: Arbitration and Mediation",
+   "kind": "recall",
+   "prompt": "FINRA arbitration awards are:",
+   "options": [
+    "Advisory only",
+    "Final and binding with very limited grounds for appeal",
+    "Reviewed by the MSRB",
+    "Appealable to the SEC"
+   ],
+   "correct_idx": 1,
+   "answer": "Final and binding with very limited grounds for appeal",
+   "quote": "awards are final and binding with very limited grounds for appeal",
+   "chip": "SIE § 132 Dispute Resolution: Arbitration and Mediation",
+   "section": "framework",
+   "explanation": "Arbitration ends the dispute — awards are binding and courts disturb them only on narrow grounds."
+  },
+  {
+   "id": "sie.framework.021",
+   "unit_id": "SIE § 132 Dispute Resolution: Arbitration and Mediation",
+   "kind": "recall",
+   "prompt": "Mediation differs from arbitration in that mediation is:",
+   "options": [
+    "Required before arbitration",
+    "Voluntary and nonbinding, with either side free to walk away",
+    "Binding",
+    "Conducted by the SEC"
+   ],
+   "correct_idx": 1,
+   "answer": "Voluntary and nonbinding, with either side free to walk away",
+   "quote": "Mediation is a voluntary, nonbinding process in which a neutral mediator helps the parties negotiate a settlement and either side may walk away",
+   "chip": "SIE § 132 Dispute Resolution: Arbitration and Mediation",
+   "section": "framework",
+   "explanation": "Mediation facilitates a deal — nothing binds until the parties agree; arbitration imposes an award."
+  },
+  {
+   "id": "sie.framework.022",
+   "unit_id": "SIE § 132 Dispute Resolution: Arbitration and Mediation",
+   "kind": "recall",
+   "prompt": "A customer who never signed an arbitration agreement can still compel a member firm to:",
+   "options": [
+    "Litigate in state court only",
+    "Mediate",
+    "Accept an SEC hearing",
+    "Arbitrate the eligible dispute"
+   ],
+   "correct_idx": 3,
+   "answer": "Arbitrate the eligible dispute",
+   "quote": "firms must arbitrate eligible customer disputes even without a signed arbitration agreement",
+   "chip": "SIE § 132 Dispute Resolution: Arbitration and Mediation",
+   "section": "framework",
+   "explanation": "FINRA membership itself obligates the firm — customers can force arbitration even without a signed clause."
+  },
+  {
+   "id": "sie.framework.023",
+   "unit_id": "SIE § 132 Dispute Resolution: Arbitration and Mediation",
+   "kind": "recall",
+   "prompt": "A predispute arbitration clause in a customer agreement directs disputes to:",
+   "options": [
+    "The MSRB",
+    "Federal court",
+    "Arbitration rather than court",
+    "FINRA mediation first"
+   ],
+   "correct_idx": 2,
+   "answer": "Arbitration rather than court",
+   "quote": "a predispute arbitration clause requiring disputes to be resolved in arbitration rather than court",
+   "chip": "SIE § 132 Dispute Resolution: Arbitration and Mediation",
+   "section": "framework",
+   "explanation": "The clause signed at account opening routes future customer disputes into arbitration, not litigation."
+  },
+  {
+   "id": "sie.products.067",
+   "unit_id": "SIE § 108 Preferred Stock",
+   "kind": "recall",
+   "prompt": "Callable preferred stock gives which party the right to redeem the shares at a stated price after a stated date?",
+   "options": [
+    "The transfer agent",
+    "The exchange",
+    "The issuer",
+    "The holder"
+   ],
+   "correct_idx": 2,
+   "answer": "The issuer",
+   "quote": "Callable preferred may be redeemed by the issuer at a stated price after a date",
+   "chip": "SIE § 108 Preferred Stock",
+   "section": "products",
+   "explanation": "A call feature benefits the issuer, which can redeem the preferred shares when the stated conditions are met."
+  },
+  {
+   "id": "sie.products.068",
+   "unit_id": "SIE § 109 Debt Securities and Bond Features",
+   "kind": "recall",
+   "prompt": "A convertible bond allows the holder to exchange the bond for:",
+   "options": [
+    "A preferred share automatically at maturity",
+    "The issuer's common stock at a set ratio",
+    "Treasury bills at par",
+    "A variable annuity unit"
+   ],
+   "correct_idx": 1,
+   "answer": "The issuer's common stock at a set ratio",
+   "quote": "Convertible bonds can be exchanged for the issuer's common stock at a set ratio",
+   "chip": "SIE § 109 Debt Securities and Bond Features",
+   "section": "products",
+   "explanation": "Conversion is a holder feature tied to the issuer's common stock at a predetermined ratio."
+  },
+  {
+   "id": "sie.products.069",
+   "unit_id": "SIE § 110 U.S. Government and Agency Securities",
+   "kind": "recall",
+   "prompt": "Treasury notes pay semiannual interest and have maturities of:",
+   "options": [
+    "One year or less",
+    "Two to ten years",
+    "No stated maturity",
+    "Exactly 30 years"
+   ],
+   "correct_idx": 1,
+   "answer": "Two to ten years",
+   "quote": "Treasury notes pay semiannual interest with maturities of two to ten years",
+   "chip": "SIE § 110 U.S. Government and Agency Securities",
+   "section": "products",
+   "explanation": "Bills are one year or less, notes run two to ten years, and bonds extend beyond ten years."
+  },
+  {
+   "id": "sie.products.070",
+   "unit_id": "SIE § 111 Bond Pricing, Yields, and Interest-Rate Risk",
+   "kind": "recall",
+   "prompt": "Yield to call measures return using which redemption assumptions?",
+   "options": [
+    "The earliest call date and call price",
+    "The average market price and zero reinvestment",
+    "The final maturity date and par value",
+    "The original issue date and coupon"
+   ],
+   "correct_idx": 0,
+   "answer": "The earliest call date and call price",
+   "quote": "Yield to call uses the earliest call date and call price instead of maturity",
+   "chip": "SIE § 111 Bond Pricing, Yields, and Interest-Rate Risk",
+   "section": "products",
+   "explanation": "Yield to call substitutes the call schedule for maturity; yield to worst uses the least favorable possible date."
+  },
+  {
+   "id": "sie.products.071",
+   "unit_id": "SIE § 112 Packaged Products: Mutual Funds and ETFs",
+   "kind": "recall",
+   "prompt": "A front-end load in a mutual fund is a sales charge that is:",
+   "options": [
+    "Deducted at purchase",
+    "Deducted at redemption",
+    "Charged only when shares appreciate",
+    "Paid by the fund manager"
+   ],
+   "correct_idx": 0,
+   "answer": "Deducted at purchase",
+   "quote": "A front-end load is a sales charge deducted at purchase",
+   "chip": "SIE § 112 Packaged Products: Mutual Funds and ETFs",
+   "section": "products",
+   "explanation": "Front-end loads reduce the amount initially invested; back-end loads apply at redemption."
+  },
+  {
+   "id": "sie.products.072",
+   "unit_id": "SIE § 113 Packaged Products: UITs, REITs, and Annuities",
+   "kind": "recall",
+   "prompt": "Annuity surrender charges generally apply when the investor:",
+   "options": [
+    "Reinvests earnings inside the contract",
+    "Transfers after the surrender period",
+    "Elects lifetime income",
+    "Makes early withdrawals"
+   ],
+   "correct_idx": 3,
+   "answer": "Makes early withdrawals",
+   "quote": "Annuity surrender charges apply to early withdrawals",
+   "chip": "SIE § 113 Packaged Products: UITs, REITs, and Annuities",
+   "section": "products",
+   "explanation": "Surrender charges are the insurer's penalty for taking money out early."
+  },
+  {
+   "id": "sie.products.073",
+   "unit_id": "SIE § 114 Options Contracts",
+   "kind": "recall",
+   "prompt": "A call buyer begins to profit when the underlying stock rises above:",
+   "options": [
+    "The strike price plus the premium paid",
+    "The premium alone",
+    "The option's time value",
+    "The strike price alone"
+   ],
+   "correct_idx": 0,
+   "answer": "The strike price plus the premium paid",
+   "quote": "A call buyer profits when the stock rises above strike plus premium",
+   "chip": "SIE § 114 Options Contracts",
+   "section": "products",
+   "explanation": "The stock must cover both the strike price and the premium before the call buyer has a profit."
+  },
+  {
+   "id": "sie.products.074",
+   "unit_id": "SIE § 115 Investment Risks",
+   "kind": "recall",
+   "prompt": "Liquidity risk is the risk that an investor cannot:",
+   "options": [
+    "Sell quickly at a fair price",
+    "Avoid inflation over long periods",
+    "Diversify company-specific risk",
+    "Reinvest coupon payments at higher rates"
+   ],
+   "correct_idx": 0,
+   "answer": "Sell quickly at a fair price",
+   "quote": "Liquidity risk is the inability to sell quickly at a fair price",
+   "chip": "SIE § 115 Investment Risks",
+   "section": "products",
+   "explanation": "Liquidity risk concerns turning the investment into cash promptly without an unfair price concession."
+  },
+  {
+   "id": "sie.trading.047",
+   "unit_id": "SIE § 116 Order Types and Trade Execution",
+   "kind": "recall",
+   "prompt": "A sell limit order will execute only at:",
+   "options": [
+    "The limit price or higher",
+    "Any available price immediately",
+    "The prior closing price exactly",
+    "The limit price or lower"
+   ],
+   "correct_idx": 0,
+   "answer": "The limit price or higher",
+   "quote": "A limit order executes only at the specified price or better: buy limits at or below the limit, sell limits at or above it",
+   "chip": "SIE § 116 Order Types and Trade Execution",
+   "section": "trading",
+   "explanation": "For a seller, at the limit or higher is 'or better'; lower would violate the limit instruction."
+  },
+  {
+   "id": "sie.trading.048",
+   "unit_id": "SIE § 116 Order Types and Trade Execution",
+   "kind": "recall",
+   "prompt": "Once its stop price is reached, a stop-limit order becomes:",
+   "options": [
+    "A limit order",
+    "A market order",
+    "A day order",
+    "A fill-or-kill order"
+   ],
+   "correct_idx": 0,
+   "answer": "A limit order",
+   "quote": "A stop-limit order becomes a limit order at the stop price",
+   "chip": "SIE § 116 Order Types and Trade Execution",
+   "section": "trading",
+   "explanation": "The stop triggers the order, but the limit feature remains — unlike a plain stop order, it does not become a market order."
+  },
+  {
+   "id": "sie.trading.049",
+   "unit_id": "SIE § 117 Customer Accounts and Registration",
+   "kind": "recall",
+   "prompt": "A fiduciary managing assets for another person must act in:",
+   "options": [
+    "The fiduciary's own best interest",
+    "The custodian's best interest",
+    "That person's best interest",
+    "The executing broker's best interest"
+   ],
+   "correct_idx": 2,
+   "answer": "That person's best interest",
+   "quote": "A fiduciary manages assets for another and must act in that person's best interest",
+   "chip": "SIE § 117 Customer Accounts and Registration",
+   "section": "trading",
+   "explanation": "Fiduciary duty runs to the person whose assets are being managed, not to the manager or intermediary."
+  },
+  {
+   "id": "sie.trading.050",
+   "unit_id": "SIE § 119 Prohibited Practices",
+   "kind": "recall",
+   "prompt": "Interpositioning is prohibited because it:",
+   "options": [
+    "Separates research charges from commissions",
+    "Inserts a needless intermediary between the customer and the market",
+    "Executes customer orders at the inside market",
+    "Reports large trades after the close"
+   ],
+   "correct_idx": 1,
+   "answer": "Inserts a needless intermediary between the customer and the market",
+   "quote": "Interpositioning inserts a needless intermediary between customer and market",
+   "chip": "SIE § 119 Prohibited Practices",
+   "section": "trading",
+   "explanation": "The extra intermediary adds cost without benefit to the customer, making the practice manipulative and prohibited."
+  },
+  {
+   "id": "sie.trading.051",
+   "unit_id": "SIE § 119 Prohibited Practices",
+   "kind": "recall",
+   "prompt": "Which practice is prohibited in a customer account absent a limited exception?",
+   "options": [
+    "Guaranteeing the customer against loss",
+    "Explaining the risks of margin trading",
+    "Sending quarterly account statements",
+    "Providing written trade confirmations"
+   ],
+   "correct_idx": 0,
+   "answer": "Guaranteeing the customer against loss",
+   "quote": "Guarantees against loss and sharing in customer account gains are prohibited absent limited exceptions",
+   "chip": "SIE § 119 Prohibited Practices",
+   "section": "trading",
+   "explanation": "A representative cannot promise to absorb losses or improperly share gains in the customer's account."
+  },
+  {
+   "id": "sie.trading.052",
+   "unit_id": "SIE § 120 Communications and Suitability",
+   "kind": "recall",
+   "prompt": "Institutional communications are communications directed only to:",
+   "options": [
+    "Twenty-five or fewer retail investors",
+    "Prospective customers in one state",
+    "Institutions or intermediary accounts",
+    "All retail customers of the firm"
+   ],
+   "correct_idx": 2,
+   "answer": "Institutions or intermediary accounts",
+   "quote": "institutional communications go only to institutions or intermediary accounts",
+   "chip": "SIE § 120 Communications and Suitability",
+   "section": "trading",
+   "explanation": "Institutional communications are restricted to institutions or intermediaries; retail-facing material has stricter standards."
+  }
+ ]
+}

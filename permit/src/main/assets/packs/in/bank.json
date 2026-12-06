@@ -1,0 +1,1835 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "in_driver_handbook",
+ "sections": {
+  "conditions": 22,
+  "driver": 2,
+  "freeway": 2,
+  "laws": 18,
+  "rules": 23,
+  "signs": 13,
+  "vehicle": 12,
+  "license": 15
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "IN § 6.0",
+   "kind": "recall",
+   "prompt": "What must a person under 16 years of age provide to obtain a learner's permit in Indiana?",
+   "options": [
+    "A certificate of completion for an online theoretical training course is not an acceptable document for obtaining a learner's permit in Indiana.",
+    "A letter from a school principal confirming they are enrolled in driver education is not an acceptable form of proof for a learner's permit in Indiana.",
+    "A birth certificate showing they are at least 15 years old is not sufficient on its own to obtain a learner's permit in Indiana.",
+    "Proof of enrollment in a BMV licensed behind-the-wheel training provider with a certificate dated no earlier than three weeks before the start of the class."
+   ],
+   "correct_idx": 3,
+   "answer": "Proof of enrollment in a BMV licensed behind-the-wheel training provider with a certificate dated no earlier than three weeks before the start of the class.",
+   "quote": "Pass a knowledge exam\nIf you are under 16 years of age, you must meet the following requirements to obtain\na learner's permit:\nBe at least 15 years of age and show proof of your enrollment in a BMV licensed behind-the-wheel\ntraining provider by presenting a Certificate of Driver Education Enrollment from the driver training\nschool. The certificate must be dated no earlier than three weeks prior to the start of the class.",
+   "chip": "IN § 6.0 Manual excerpt 1",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "IN § 4.0",
+   "kind": "recall",
+   "prompt": "What must a person under 21 years of age do if they are convicted of two or more traffic offenses in Indiana?",
+   "options": [
+    "Receive a court order for a DSP course within 60 days of the offense.",
+    "Attend a DSP course only if ordered by a court within 30 days of the offense.",
+    "Complete a DSP course at a provider listed in the local phone directory.",
+    "Complete a BMV-approved DSP course within 90 days of receiving the BMV's notice."
+   ],
+   "correct_idx": 3,
+   "answer": "Complete a BMV-approved DSP course within 90 days of receiving the BMV's notice.",
+   "quote": "Failure to complete a DSP course within 90 days from the date of the BMV's mailed notice\nwill result in the suspension of your driving privileges. The suspension will be in effect until\nyou successfully complete the DSP course, and the completion is processed by the BMV.",
+   "chip": "IN § 4.0 DRIVER SAFETY PROGRAM",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "IN § 4.0",
+   "kind": "recall",
+   "prompt": "Under Indiana's Driver Safety Program, how many four-point credits can an Indiana driver earn within a three-year period?",
+   "options": [
+    "Four four-point credits",
+    "One four-point credit",
+    "Three four-point credits",
+    "Two four-point credits"
+   ],
+   "correct_idx": 1,
+   "answer": "One four-point credit",
+   "quote": "Each driver is allowed one four-point credit during a three-year period.\nThe BMV may require drivers 21 years of age and older who are convicted of two\nor more traffic offenses within a 12-month period to complete a BMV-approved\nDSP course.",
+   "chip": "IN § 4.0 DRIVER SAFETY PROGRAM",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "IN § 7.0",
+   "kind": "recall",
+   "prompt": "When driving on an interstate with three lanes in one direction, which lane is a truck allowed to use?",
+   "options": [
+    "All lanes are allowed",
+    "The left lane only",
+    "The middle lane only",
+    "The right two lanes only"
+   ],
+   "correct_idx": 3,
+   "answer": "The right two lanes only",
+   "quote": "Trucks are restricted to the right lane on sections of interstate with two lanes in one direction\nand restricted to the right two lanes of interstate with three lanes or more in one direction.",
+   "chip": "IN § 7.0 DRIVING ON RURAL ROADS",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "IN § 7.0",
+   "kind": "recall",
+   "prompt": "When approaching the crest of a steep hill on a rural road, what should a driver do to ensure safety?",
+   "options": [
+    "Slow down, move to the right side of the road, and watch for oncoming vehicles.",
+    "Speed up to clear the hill quickly and avoid delays, assuming no oncoming traffic is present.",
+    "Use high beams to signal your presence to other drivers while maintaining a steady speed.",
+    "Stay in the center of the lane to maintain visibility and ensure you are seen by other drivers."
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down, move to the right side of the road, and watch for oncoming vehicles.",
+   "quote": "Steep Hills or Crests-Before approaching the crest of a steep hill, slow down,\nmove to the right side of the road, and watch for oncoming vehicles. Never\nattempt to pass another vehicle when approaching a steep hill or crest.",
+   "chip": "IN § 7.0 DRIVING ON RURAL ROADS",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "IN § 5.0",
+   "kind": "recall",
+   "prompt": "How many points are assigned for disregarding a stop sign or yield sign in Indiana?",
+   "options": [
+    "2 points",
+    "4 points",
+    "6 points",
+    "8 points"
+   ],
+   "correct_idx": 1,
+   "answer": "4 points",
+   "quote": "Disregarding a stop sign or yield sign 4 points",
+   "chip": "IN § 5.0 POINTS, SUSPENSION, AND INSURANCE REQUIREMENTS",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "IN § 3.0",
+   "kind": "recall",
+   "prompt": "During a driving skills exam in Indiana, what must a driver do if their vehicle has interior cameras?",
+   "options": [
+    "Turn off the vehicle's engine before deactivating cameras.",
+    "Only deactivate backup cameras, not interior ones.",
+    "Keep all cameras active, including interior ones.",
+    "Deactivate any interior cameras for the duration of the exam."
+   ],
+   "correct_idx": 3,
+   "answer": "Deactivate any interior cameras for the duration of the exam.",
+   "quote": "Door inoperative\nIf you have any interior cameras in your vehicle, they must be deactivated for the\ndurationof the driving skills exam. This does not include any backup cameras.",
+   "chip": "IN § 3.0 Backing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "IN § 3.0",
+   "kind": "recall",
+   "prompt": "When being overtaken by another vehicle during the driving skills exam, what should a driver do to comply with the rules?",
+   "options": [
+    "Increase your speed to make it harder for the other vehicle to pass.",
+    "Signal the other driver to stop passing immediately.",
+    "Maintain your speed and provide enough room to pass.",
+    "Move to the left lane to block the passing vehicle."
+   ],
+   "correct_idx": 2,
+   "answer": "Maintain your speed and provide enough room to pass.",
+   "quote": "When taking the driving skills exam, you will be evaluated based on the following criteria:\nDriving in the proper lane by obeying the lane markings, looking\ncarefully, and signaling properly before changing lanes\nAllowing enough distance between your vehicle and the vehicle ahead\nReacting appropriately to being overtaken and passed by another vehicle\nby maintaining your speed and providing enough room to pass\nControlling your speed according to posted speed limits and varying traffic conditions",
+   "chip": "IN § 3.0 Backing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "IN § 2.0",
+   "kind": "recall",
+   "prompt": "Which color of traffic sign is used to indicate permitted movements and directions, such as highway entrances and exits?",
+   "options": [
+    "Green",
+    "Orange",
+    "Yellow",
+    "White"
+   ],
+   "correct_idx": 0,
+   "answer": "Green",
+   "quote": "Green Traffic Signs\nGreen traffic signs indicate permitted movements and directions\nor guidance, such as highway entrances and exits or distance to\nupcoming destinations. A sign showing distance is an example of a\ntraffic sign with a green background.",
+   "chip": "IN § 2.0 Indianapolis",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "IN § 8.0",
+   "kind": "recall",
+   "prompt": "When driving in bad weather or poor visibility, what is a good rule to follow to help maintain a safe distance from the vehicle ahead?",
+   "options": [
+    "Keep the vehicle directly behind the vehicle ahead at all times.",
+    "Stay at least two to three seconds behind the vehicle ahead.",
+    "Follow the vehicle ahead as closely as possible to avoid traffic delays.",
+    "Maintain a distance of one second behind the vehicle ahead."
+   ],
+   "correct_idx": 1,
+   "answer": "Stay at least two to three seconds behind the vehicle ahead.",
+   "quote": "Hazardous conditions on road surface\nCHAPTER 7 | Safe Vehicle Operation\nA good rule for drivers to follow is to stay at least two to three seconds behind\nthe vehicle ahead. When following a vehicle, watch for it to pass a fixed object\nand estimate how much time elapses before you pass the same object.",
+   "chip": "IN § 8.0 Slick or icy roads",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "IN § 6.1",
+   "kind": "recall",
+   "prompt": "If you are under 18 and under the care of the Department of Child Services, who can legally supervise you while you practice driving?",
+   "options": [
+    "A licensed driver who is 21 or older and not related to you.",
+    "A licensed driver who is 25 or older and seated in the back passenger seat.",
+    "A licensed driver who is 25 or older and related to you by blood, marriage, or legal status.",
+    "A licensed driver who is 20 or older and approved by the Department of Child Services."
+   ],
+   "correct_idx": 2,
+   "answer": "A licensed driver who is 25 or older and related to you by blood, marriage, or legal status.",
+   "quote": "You may also practice driving with a licensed driver who has valid (not expired,\nsuspended, or revoked) driving privileges and is 25 years of age or older. The licensed\ndriver must be related to you by blood, marriage, or legal status. You may also choose\nto practice driving with your spouse, who must be licensed and at least 21 years of\nage.",
+   "chip": "IN § 6.1 INDIANA DRIVER'S MANUAL  INgovBMV",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "IN § 6.1",
+   "kind": "recall",
+   "prompt": "Under what condition may a person under 18 who is not enrolled in a driver education program practice driving with a licensed driver who is not related to them by blood, marriage, or legal status?",
+   "options": [
+    "If the licensed driver is 25 years of age or older and seated in the back passenger seat.",
+    "If the licensed driver is 21 years of age or older and seated in the front passenger seat.",
+    "If the licensed driver is 21 years of age or older and seated in the back passenger seat.",
+    "If the licensed driver is 25 years of age or older and seated in the front passenger seat."
+   ],
+   "correct_idx": 3,
+   "answer": "If the licensed driver is 25 years of age or older and seated in the front passenger seat.",
+   "quote": "If you are under 18 years of age and you are not enrolled in a driver education program:\nYou may practice driving with a licensed driver who has valid (not expired, suspended,\nor revoked) driving privileges and is 25 years of age or older. The licensed driver\nmust be related to you by blood, marriage, or legal status.",
+   "chip": "IN § 6.1 INDIANA DRIVER'S MANUAL  INgovBMV",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "IN § 6.1",
+   "kind": "recall",
+   "prompt": "What must a learner's permit holder do if their permit has been expired for more than 180 days and they go to a BMV branch to renew it?",
+   "options": [
+    "Provide proof of residency to renew the permit",
+    "Submit a new application form to renew the permit",
+    "Retest to renew the permit",
+    "Pay a late fee to renew the permit"
+   ],
+   "correct_idx": 2,
+   "answer": "Retest to renew the permit",
+   "quote": "If you are visiting a BMV branch to renew your learner's permit and it has\nbeen expired more than 180 days, you are required to retest.",
+   "chip": "IN § 6.1 INDIANA DRIVER'S MANUAL  INgovBMV",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "IN § 5.1",
+   "kind": "recall",
+   "prompt": "What is the minimum liability insurance coverage required by Indiana law for a driver operating a motor vehicle in the state?",
+   "options": [
+    "15/30/15 coverage, which includes $15,000 for one person, $30,000 for two or more people, and $15,000 for property damage",
+    "25/50/25 coverage, which includes $25,000 for one person, $50,000 for two or more people, and $25,000 for property damage",
+    "10/20/10 coverage, which includes $10,000 for one person, $20,000 for two or more people, and $10,000 for property damage",
+    "50/100/50 coverage, which includes $50,000 for one person, $100,000 for two or more people, and $50,000 for property damage"
+   ],
+   "correct_idx": 1,
+   "answer": "25/50/25 coverage, which includes $25,000 for one person, $50,000 for two or more people, and $25,000 for property damage",
+   "quote": "The state minimum insurance standard is $25,000 for bodily injury\nto, or the death of, one individual; $50,000 for bodily injury to, or the death of, two or more people\nin any one accident; and $25,000 for property damages in any one accident.",
+   "chip": "IN § 5.1 INSURANCE REQUIREMENTS",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "IN § 5.1",
+   "kind": "recall",
+   "prompt": "Under Indiana law, when must a driver immediately contact their insurance provider to submit proof of financial responsibility?",
+   "options": [
+    "After receiving a traffic ticket for a non-moving violation",
+    "After completing a defensive driving course",
+    "When a family member is involved in an accident",
+    "When notified by the BMV to provide proof of insurance"
+   ],
+   "correct_idx": 3,
+   "answer": "When notified by the BMV to provide proof of insurance",
+   "quote": "Proof of Financial Responsibility\nDo not delay when you receive a notification from the BMV to provide proof of financial responsibility\n(proof of insurance). Immediately contact your automobile insurance provider and request that\nthey electronically submit a Certificate of Compliance (COC) to the BMV.",
+   "chip": "IN § 5.1 INSURANCE REQUIREMENTS",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "IN § 1.1",
+   "kind": "recall",
+   "prompt": "Which of the following is a type of credential issued by the Indiana Bureau of Motor Vehicles?",
+   "options": [
+    "Insurance Verification Cards",
+    "Vehicle Registration Certificates",
+    "Identification Cards",
+    "Driver Education Certificates"
+   ],
+   "correct_idx": 2,
+   "answer": "Identification Cards",
+   "quote": "CREDENTIAL OVERVIEW\nThe Indiana Bureau of Motor Vehicles (BMV) issues three types of credentials, as outlined below:\n1. Identification Cards\nThese are available to any qualified Indiana resident.",
+   "chip": "IN § 1.1 INDIANA DRIVER'S MANUAL  INgovBMV",
+   "section": "license"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "IN § 1.1",
+   "kind": "recall",
+   "prompt": "Under Indiana's credential rules, what must a person do if they already have a valid driver's license from another U.S. state or territory?",
+   "options": [
+    "They must surrender the out-of-state credential before applying for an Indiana credential.",
+    "They can keep the out-of-state credential and apply for an Indiana credential at the same time.",
+    "They can apply for an Indiana credential without any action regarding the out-of-state credential.",
+    "They must pay an additional fee to keep both credentials valid."
+   ],
+   "correct_idx": 0,
+   "answer": "They must surrender the out-of-state credential before applying for an Indiana credential.",
+   "quote": "If during verification, the BMV discovers another credential has been\nissued to an applicant in another state, territory, or possession of the United States, the District\nof Columbia, or the Commonwealth of Puerto Rico, the applicant will be required to surrender the\nout-of-state credential before the BMV will process an application for an Indiana credential.",
+   "chip": "IN § 1.1 INDIANA DRIVER'S MANUAL  INgovBMV",
+   "section": "license"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "IN § 3.1",
+   "kind": "recall",
+   "prompt": "Under Indiana law, which of the following must be done by a minor applicant for a learner's permit or probationary driver's license regarding financial liability?",
+   "options": [
+    "A minor must sign a sworn statement of financial liability at a local bank and submit it electronically.",
+    "A parent must submit a notarized financial liability form online through the Indiana DMV website.",
+    "An adult must sign a sworn or affirmed statement of financial liability in person at a BMV branch.",
+    "A minor must verbally confirm financial liability to a DMV employee during a routine license interview."
+   ],
+   "correct_idx": 2,
+   "answer": "An adult must sign a sworn or affirmed statement of financial liability in person at a BMV branch.",
+   "quote": "FINANCIAL LIABILITY FOR INJURY OR DAMAGE\nApplicants for a learner's permit or probationary driver's license who are less than 18 years\nof age must have one of the following adults sign a sworn or affirmed statement of financial\nliability in person at a BMV branch. The lawful (IC 9-24-9-3) order of preference is:",
+   "chip": "IN § 3.1 Failure to yield the right of way",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "IN § 3.1",
+   "kind": "recall",
+   "prompt": "What must a driver do if they fail a driving skills exam for the third time while holding a learner's permit?",
+   "options": [
+    "Retake the exam immediately after the failure.",
+    "Wait two months from the date of the last failed exam before retaking the exam.",
+    "Wait seven days from the date of the last failed exam before retaking the exam.",
+    "Wait one month from the date of the last failed exam before retaking the exam."
+   ],
+   "correct_idx": 1,
+   "answer": "Wait two months from the date of the last failed exam before retaking the exam.",
+   "quote": "Upon failure of a third driving skills exam while holding a learner's permit, you must wait for two\nmonths from the date of the last failed driving skills exam before taking the exam again.",
+   "chip": "IN § 3.1 Failure to yield the right of way",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "IN § 2.1",
+   "kind": "recall",
+   "prompt": "What shape of traffic sign is used to warn drivers of hazardous conditions such as an advisory speed for a sharp curve?",
+   "options": [
+    "Rectangular",
+    "Diamond-shaped",
+    "Circular",
+    "Five-sided"
+   ],
+   "correct_idx": 1,
+   "answer": "Diamond-shaped",
+   "quote": "Diamond-shaped traffic signs warn drivers of upcoming road\nconditions and hazards. A \"slippery when wet\" sign is an example\nof a diamond-shaped traffic sign.",
+   "chip": "IN § 2.1 Red Traffic Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "IN § 2.1",
+   "kind": "recall",
+   "prompt": "You see an eight-sided traffic sign that says 'Stop Ahead.' What must you do when approaching this sign?",
+   "options": [
+    "Continue driving at the same speed without changing lanes and assume other drivers will yield.",
+    "Be prepared to stop and yield the appropriate right of way at the intersection ahead.",
+    "Accelerate to pass the intersection before the sign and avoid slowing down at all costs.",
+    "Signal other drivers to stop before the intersection and take control of the right of way yourself."
+   ],
+   "correct_idx": 1,
+   "answer": "Be prepared to stop and yield the appropriate right of way at the intersection ahead.",
+   "quote": "Eight-Sided Traffic Signs\nEight-sided traffic signs warn drivers that they must stop and yield\nthe appropriate right of way at an intersection.",
+   "chip": "IN § 2.1 Red Traffic Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "IN § 2.1",
+   "kind": "recall",
+   "prompt": "What shape of traffic sign is used to warn drivers not to pass other vehicles on the left side of a two-way road?",
+   "options": [
+    "Square",
+    "Triangular",
+    "Pennant-shaped",
+    "Circular"
+   ],
+   "correct_idx": 2,
+   "answer": "Pennant-shaped",
+   "quote": "Pennant-Shaped Traffic Signs\nPennant-shaped traffic signs are posted on the left-hand side of two-way roads to warn drivers not to pass other vehicles on the left.",
+   "chip": "IN § 2.1 Red Traffic Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "IN § 8.1",
+   "kind": "recall",
+   "prompt": "When driving on rural roads, what should a driver do to reduce the risk of a rollover?",
+   "options": [
+    "Slow down on curves and ramps and follow advisory speeds provided at these locations.",
+    "Driving at the same speed as other vehicles is a reliable approach regardless of road conditions.",
+    "Increasing speed on curves can help maintain control of the vehicle, especially on rural roads.",
+    "Ignoring advisory speed signs is acceptable since they are not legally enforceable on rural roads."
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down on curves and ramps and follow advisory speeds provided at these locations.",
+   "quote": "Slow down on curves and ramps - Advisory speeds are provided at\nthese locations - these advisory speeds should not be exceeded.\nThe rollover risk of a 15-passenger van increases dramatically as the number of occupants\nincreases.",
+   "chip": "IN § 8.1 Rollover",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "IN § 8.1",
+   "kind": "recall",
+   "prompt": "What should a driver do if their vehicle begins to leave the roadway?",
+   "options": [
+    "Immediately steer sharply back toward the center of the lane to regain control.",
+    "Hold the steering wheel firmly and wait for the vehicle to return to the road on its own.",
+    "Increase speed to stabilize the vehicle and quickly re-enter the roadway.",
+    "Ease up on the gas pedal and gradually turn back onto the road when it is safe to do so."
+   ],
+   "correct_idx": 3,
+   "answer": "Ease up on the gas pedal and gradually turn back onto the road when it is safe to do so.",
+   "quote": "Know proper maneuvering-If your vehicle leaves the roadway, do\nnot turn back onto the pavement right away. Ease up on the gas pedal.\nWhen it's safe to do so, gradually turn back onto the road.\nMaintain your tires-Improperly inflated and worn tires inhibit your ability to maintain\nvehicle control, which is the most important factor in reducing the chance of rollover.",
+   "chip": "IN § 8.1 Rollover",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "IN § 6.2",
+   "kind": "recall",
+   "prompt": "Under what condition is a knowledge exam required for an Indiana resident who is renewing their driver's license?",
+   "options": [
+    "If they have a valid out-of-country driver's license with no points",
+    "If they have a valid out-of-state driver's license with no points",
+    "If they have a valid Indiana driver's license with no points",
+    "If they have six or more active points on their Indiana driving record"
+   ],
+   "correct_idx": 3,
+   "answer": "If they have six or more active points on their Indiana driving record",
+   "quote": "A driver who has six or more active points on an Indiana driving\nrecord and is renewing their driver's license",
+   "chip": "IN § 6.2 KNOWLEDGE EXAM",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "IN § 6.2",
+   "kind": "recall",
+   "prompt": "What must a driver do if they fail the computer-based knowledge exam at a branch?",
+   "options": [
+    "Contact the branch manager to schedule a retake the same day.",
+    "Reschedule the exam for the following week.",
+    "Wait until the next business day to retake the exam.",
+    "Retake the exam immediately after failing."
+   ],
+   "correct_idx": 2,
+   "answer": "Wait until the next business day to retake the exam.",
+   "quote": "If you fail the knowledge exam, you must wait until the next business day to retake it.",
+   "chip": "IN § 6.2 KNOWLEDGE EXAM",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "IN § 6.2",
+   "kind": "recall",
+   "prompt": "What must a driver demonstrate to pass the Indiana driver's knowledge exam?",
+   "options": [
+    "A minimum of 10 years of driving experience in any state",
+    "The ability to repair common vehicle mechanical issues",
+    "A basic understanding of Indiana traffic laws and safe driving techniques",
+    "The ability to perform complex driving maneuvers in a controlled environment"
+   ],
+   "correct_idx": 2,
+   "answer": "A basic understanding of Indiana traffic laws and safe driving techniques",
+   "quote": "Passing the driver's knowledge exam\nis one step in the process of obtaining driving privileges in Indiana. To pass the knowledge exam,\nyou must demonstrate a basic understanding of Indiana traffic laws and safe driving techniques.\nYou must also be able to read and understand regulatory, warning, and traffic signs and signals.",
+   "chip": "IN § 6.2 KNOWLEDGE EXAM",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "IN § 5.2",
+   "kind": "recall",
+   "prompt": "What must a driver do within 90 days of receiving a request from the BMV to verify financial responsibility in order to avoid a suspension of driving privileges?",
+   "options": [
+    "Mail a paper copy of the insurance policy directly to the BMV.",
+    "Submit a Certificate of Coverage (COC) electronically from the insurance provider to the BMV.",
+    "Provide a notarized statement confirming insurance coverage was in effect at the time of the incident.",
+    "Contact the insurance provider to verbally confirm coverage was active at the time of the incident."
+   ],
+   "correct_idx": 1,
+   "answer": "Submit a Certificate of Coverage (COC) electronically from the insurance provider to the BMV.",
+   "quote": "A serious traffic violation such as a misdemeanor or felony\nAny pointable moving traffic violation by a driver who was previously\nsuspended for failing to provide proof of financial responsibility\nA properly filed COC will demonstrate that the vehicle you were operating at the time of the incident\nor accident was insured to the state's minimum motor vehicle liability protection (25/50/25). The COC\nmust be received electronically from your insurer and processed by the BMV within 90 days of the\nBMV's mailing of a request to verify financial responsibility, or your driving privileges will be suspended.",
+   "chip": "IN § 5.2 Financial Responsibility & Insurance",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "IN § 1.2",
+   "kind": "recall",
+   "prompt": "What must a person do if they want to upgrade their Indiana driver's license to a Real ID-compliant credential?",
+   "options": [
+    "Submit a completed application form and pay a $25 fee online through the BMV website, but do not bring any documents to verify identity or residency.",
+    "Schedule an appointment with a local law enforcement agency to verify their identity, but this is not part of the Real ID upgrade process at the BMV.",
+    "Attend a driver's education course and pass a written test at a local DMV office, which is not required for Real ID compliance.",
+    "Provide original or certified copies of identity, lawful status, Social Security number, and Indiana residency documents during a visit to a BMV branch."
+   ],
+   "correct_idx": 3,
+   "answer": "Provide original or certified copies of identity, lawful status, Social Security number, and Indiana residency documents during a visit to a BMV branch.",
+   "quote": "If you do not yet have a Real ID-compliant\ncredential, you can upgrade to a Real ID-compliant credential\nwhen renewing, amending, or replacing a current Indiana\ncredential, you must provide original versions or certified copies\n\nINDIANA DRIVER'S MANUAL | IN.gov/BMV\nof your identity, lawful status, Social Security number, and proof\nof Indiana residency documents during a visit to a BMV branch.",
+   "chip": "IN § 1.2 REAL ID",
+   "section": "license"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "IN § 3.2",
+   "kind": "recall",
+   "prompt": "Under Indiana law, who is eligible to apply for a parking placard that allows use of disability-designated parking spaces?",
+   "options": [
+    "An individual with a permanent or temporary disability, or a Disabled Hoosier Veteran license plate holder",
+    "A business owner who provides general public transportation services and has no employees with disabilities",
+    "A person who has never had a medical condition and is not a veteran, but works in a healthcare facility",
+    "A family member of someone with a disability who does not have their own disability and is not a veteran"
+   ],
+   "correct_idx": 0,
+   "answer": "An individual with a permanent or temporary disability, or a Disabled Hoosier Veteran license plate holder",
+   "quote": "The placard is available for individuals with a permanent or temporary disability as well as a person\nwho has been issued or is otherwise eligible to receive a Disabled Hoosier Veteran (DHV) license plate.\nAlso, any company empowered by the state or a political subdivision to operate programs, including the\nprovision of transportation or facilities for persons with physical disabilities, may apply for a placard.",
+   "chip": "IN § 3.2 PARKING PLACARDS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "IN § 3.2",
+   "kind": "recall",
+   "prompt": "Under what condition would a permanent parking placard in Indiana expire?",
+   "options": [
+    "If the person is no longer a Disabled Hoosier Veteran but has not received certification from the Indiana Department of Veteran Affairs",
+    "If the placard is not renewed every two years and the person does not qualify for a Disabled Hoosier Veteran license plate",
+    "If the person moves out of state and does not apply for a new placard in their new state",
+    "If a health care provider certifies that the disability is no longer considered permanent"
+   ],
+   "correct_idx": 3,
+   "answer": "If a health care provider certifies that the disability is no longer considered permanent",
+   "quote": "If you have a permanent disability, your parking placard does not expire unless your\nhealth care provider certifies that the disability is no longer considered permanent\nor the Indiana Department of Veteran Affairs (IDVA) certifies that you are no longer a\nDisabled Hoosier Veteran.",
+   "chip": "IN § 3.2 PARKING PLACARDS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "IN § 2.2",
+   "kind": "recall",
+   "prompt": "You see a flagger holding a signal paddle displaying the word 'STOP'. What must you do?",
+   "options": [
+    "Merge to the right and proceed at normal speed.",
+    "Ignore the signal and continue without changing speed.",
+    "Slow down and continue through the work zone carefully.",
+    "Stop immediately until the flagger signals you to proceed."
+   ],
+   "correct_idx": 3,
+   "answer": "Stop immediately until the flagger signals you to proceed.",
+   "quote": "You must stop when a flagger extends a fluorescent orange/red flag in a horizontal position into\nthe line of traffic. You may proceed at a reduced speed only when directed to by the flagger.",
+   "chip": "IN § 2.2 WORK ZONES",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "IN § 2.2",
+   "kind": "recall",
+   "prompt": "What should a driver do when encountering a flashing arrow board that is not indicating a direction either way in a work zone?",
+   "options": [
+    "Immediately change lanes to avoid the work zone.",
+    "Exercise caution but do not move to another lane.",
+    "Follow the flashing arrow board's signal to move to the nearest lane.",
+    "Stop completely and wait for further instructions."
+   ],
+   "correct_idx": 1,
+   "answer": "Exercise caution but do not move to another lane.",
+   "quote": "A flashing arrow board not indicating a direction either way\nis a signal to use caution but does not require a driver to move to another lane.",
+   "chip": "IN § 2.2 WORK ZONES",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "IN § 2.2",
+   "kind": "recall",
+   "prompt": "When approaching a work zone, what should a driver do to help traffic flow more smoothly?",
+   "options": [
+    "Merge only when traffic comes to a complete stop.",
+    "Ignore signs and continue driving at the posted speed limit.",
+    "Merge early when first seeing signs indicating a lane closure.",
+    "Wait until the last possible moment to merge into the open lane."
+   ],
+   "correct_idx": 2,
+   "answer": "Merge early when first seeing signs indicating a lane closure.",
+   "quote": "Merge early. If merging at first sight of signs, traffic will generally flow more",
+   "chip": "IN § 2.2 WORK ZONES",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "IN § 8.2",
+   "kind": "recall",
+   "prompt": "When checking tire pressure, when should you measure the pressure to ensure the most accurate reading?",
+   "options": [
+    "Immediately after driving on a long trip",
+    "Before you've driven or at least three hours after you've driven",
+    "While the tires are still warm from driving",
+    "After parking the vehicle for 15 minutes following a short drive"
+   ],
+   "correct_idx": 1,
+   "answer": "Before you've driven or at least three hours after you've driven",
+   "quote": "Check your tires \"cold\"-before you've driven or at least three hours after you've driven.\nInsert the pressure gauge into the valve stem on your tire.",
+   "chip": "IN § 8.2 FUEL ECONOMY",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "IN § 6.3",
+   "kind": "recall",
+   "prompt": "Under what condition must a driver retake the knowledge exam to renew their learner's permit in Indiana?",
+   "options": [
+    "If they fail the driving skills exam at a BMV branch",
+    "If their learner's permit has been expired for more than 180 days",
+    "If they do not provide their own vehicle for the exam",
+    "If they schedule the exam less than 48 business hours in advance"
+   ],
+   "correct_idx": 1,
+   "answer": "If their learner's permit has been expired for more than 180 days",
+   "quote": "You must take the driving skills exam at a BMV branch if any of the following situations occur:\nYou receive a failing grade in either portion of the driver education course\nYour driver training school does not participate in the driving skills test program for the driving skills exam\nIf your learner's permit has been expired for more than 180 days you will need to retake the knowledge\nexam to be issued a renewed learner's permit. The period of time you hold a valid (not expired,\nsuspended, or revoked) learner's permit will count toward the required 180-day holding period.",
+   "chip": "IN § 6.3 DRIVING SKILLS EXAM",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "IN § 6.3",
+   "kind": "recall",
+   "prompt": "Under what condition can a person with a learner's permit take the driving skills exam through a BMV licensed driver training school in Indiana?",
+   "options": [
+    "After successfully completing a course that includes 30 hours of theoretical training and six hours of behind-the-wheel training.",
+    "After completing only six hours of behind-the-wheel training and no theoretical training, but passing a written test administered by the school.",
+    "After obtaining a driver's license and completing a refresher course at a BMV licensed driver training school.",
+    "After attending a driver training school for at least one month, but without completing any required training hours or passing any exams."
+   ],
+   "correct_idx": 0,
+   "answer": "After successfully completing a course that includes 30 hours of theoretical training and six hours of behind-the-wheel training.",
+   "quote": "DRIVING SKILLS EXAM\nIf you have a learner's permit and attend a BMV licensed driver training school that participates\nin the BMV's driving skills test program, you may take the driving skills exam with the school\nafter successful completion of the course, which includes 30 hours of theoretical training\nand six hours of behind-the-wheel training. If you successfully complete a driving skills exam\nadministered by the driver training school, the results of your exam will remain valid until your\nlearner's permit expires.",
+   "chip": "IN § 6.3 DRIVING SKILLS EXAM",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "IN § 6.3",
+   "kind": "recall",
+   "prompt": "What is the policy regarding the driving skills exam administered by the BMV in Indiana?",
+   "options": [
+    "The driving skills exam is charged at a standard fee set by the BMV.",
+    "The driving skills exam requires a separate payment for each attempt.",
+    "The driving skills exam is only free for first-time applicants.",
+    "There is no charge for the driving skills exam administered by the BMV."
+   ],
+   "correct_idx": 3,
+   "answer": "There is no charge for the driving skills exam administered by the BMV.",
+   "quote": "There is no charge for the driving skills exam administered by the BMV.",
+   "chip": "IN § 6.3 DRIVING SKILLS EXAM",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "IN § 1.3",
+   "kind": "recall",
+   "prompt": "If you are an 18-year-old new Indiana resident with a valid out-of-state driver's license, what must you bring to the BMV when applying for an Indiana driver's license?",
+   "options": [
+    "Your current out-of-state driver's license",
+    "A notarized statement of residency",
+    "A letter from your previous employer",
+    "A copy of your Indiana vehicle registration"
+   ],
+   "correct_idx": 0,
+   "answer": "Your current out-of-state driver's license",
+   "quote": "If You Are 18 Years of Age or Older\nIf you are at least 18 years of age and you hold a valid out-of-state driver's\nlicense, you must bring one of the following three items to the branch:\nYour current out-of-state driver's license,\na copy of your official driving record, or\na verification letter.",
+   "chip": "IN § 1.3 Being a registered voter in Indiana",
+   "section": "license"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "IN § 1.3",
+   "kind": "recall",
+   "prompt": "Under what condition must a person who is moving to Indiana and has an expired out-of-state driver's license take both a knowledge exam and a driving skills test to get an Indiana driver's license?",
+   "options": [
+    "If the out-of-state driver's license has been expired for less than five years",
+    "If the person has held an unrevoked out-of-state driver's license for less than one year",
+    "If the out-of-state driver's license has been expired for more than five years",
+    "If the person has held an unrevoked out-of-state driver's license for more than one year"
+   ],
+   "correct_idx": 2,
+   "answer": "If the out-of-state driver's license has been expired for more than five years",
+   "quote": "If your out-of-state driver's license has been expired for more than five years, you must\npass a knowledge exam and a driving skills test to obtain an Indiana driver's license.\nIndividuals in all the above listed categories must also present documentation proving your\nidentity, lawful status, Social Security number, and Indiana residency when visiting the branch to\nobtain an Indiana driver's license.",
+   "chip": "IN § 1.3 Being a registered voter in Indiana",
+   "section": "license"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "IN § 1.3",
+   "kind": "recall",
+   "prompt": "Under what condition would a person not be considered an Indiana resident for the purpose of obtaining a credential?",
+   "options": [
+    "A student enrolled at a post-secondary educational institution who does not claim Indiana as their state of residence",
+    "An individual who was born in Indiana and has never moved out of the state but currently resides abroad for work purposes",
+    "A full-time employee working in Indiana but living in another state and does not intend for Indiana to be their permanent home",
+    "A person who has lived in Indiana for five years and owns property there but claims another state as their primary residence"
+   ],
+   "correct_idx": 0,
+   "answer": "A student enrolled at a post-secondary educational institution who does not claim Indiana as their state of residence",
+   "quote": "Being a registered voter in Indiana\nHaving a dependent who is enrolled in an elementary or secondary school located in Indiana\nFor the purposes of obtaining a credential, the following individuals are not considered Indiana residents:\nStudents enrolled at a post-secondary educational institution who do not claim Indiana as their\nstate of residence\nActive-duty military personnel in the armed forces who do not claim Indiana as their state of residence",
+   "chip": "IN § 1.3 Being a registered voter in Indiana",
+   "section": "license"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "IN § 3.3",
+   "kind": "recall",
+   "prompt": "You approach a traffic signal with a sign that says 'Left on Green Arrow Only.' What must you do when the signal shows a green arrow for left turns?",
+   "options": [
+    "You must wait for the green light to turn red before turning left.",
+    "You may turn left only when the green arrow is showing.",
+    "You may turn left as soon as the light turns green, even if the arrow is not showing.",
+    "You may turn left only if there is no oncoming traffic."
+   ],
+   "correct_idx": 1,
+   "answer": "You may turn left only when the green arrow is showing.",
+   "quote": "LEFT ON\n\nGREEN\n\nARROW\nONLY",
+   "chip": "IN § 3.3 When Wet",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "IN § 3.3",
+   "kind": "recall",
+   "prompt": "You see a sign with an orange, fluorescent center and red reflective borders. What does this sign indicate?",
+   "options": [
+    "A railroad crossing ahead",
+    "A school zone where children may be crossing the road",
+    "A pay parking area with one-hour time limit",
+    "A slow-moving vehicle that cannot exceed 25 miles per hour"
+   ],
+   "correct_idx": 3,
+   "answer": "A slow-moving vehicle that cannot exceed 25 miles per hour",
+   "quote": "Slow-Moving Vehicle Emblem\nA slow-moving vehicle emblem has an orange, fluorescent center and red reflective\nborders, and indicates a slow-moving vehicle which cannot exceed 25 miles per hour.\nSlow Moving",
+   "chip": "IN § 3.3 When Wet",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "IN § 2.3",
+   "kind": "recall",
+   "prompt": "When transporting a load that extends more than four feet beyond the rear of a vehicle, what must be visible from both sides and the rear at a distance of 500 feet between sunset and sunrise?",
+   "options": [
+    "A white flag mounted at the extreme rear end of the vehicle's load",
+    "A red lamp mounted on the front of the vehicle's load",
+    "A red lamp mounted at the extreme rear end of the vehicle's load",
+    "A red flag mounted on the side of the vehicle near the rear"
+   ],
+   "correct_idx": 2,
+   "answer": "A red lamp mounted at the extreme rear end of the vehicle's load",
+   "quote": "Vehicles transporting loads extending farther than four feet beyond the rear of\nthe motor vehicle, or which have tailboards or tailgates extending farther than\nfour feet beyond the vehicle, must have the following projections visible:\nOne red lamp must be mounted at the extreme rear end of the vehicle's load between sunset and sunrise.\nThe red lamp must be mounted and visible from both sides and the rear at a distance of 500 feet.",
+   "chip": "IN § 2.3 Child Safety Restraints",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "IN § 2.3",
+   "kind": "recall",
+   "prompt": "When must the two front turn signals and two rear signals of a tractor-trailer flash simultaneously as a vehicular traffic signal warning?",
+   "options": [
+    "At any time when the ignition is on or off, as long as the signaling system is activated.",
+    "Only when the ignition is off and the vehicle is parked, but not when it is moving or in motion.",
+    "Only when the ignition is on and the vehicle is moving, but not when it is parked or stationary.",
+    "Only when the vehicle is stopped and the hazard lights are manually turned on, but not when the ignition is on."
+   ],
+   "correct_idx": 0,
+   "answer": "At any time when the ignition is on or off, as long as the signaling system is activated.",
+   "quote": "The signal must be capable of flashing simultaneously with the ignition on or off.",
+   "chip": "IN § 2.3 Child Safety Restraints",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "IN § 8.3",
+   "kind": "recall",
+   "prompt": "If your vehicle breaks down on a two-lane road and you need to exit the vehicle, which side should you exit from?",
+   "options": [
+    "The side facing oncoming traffic, to signal for help.",
+    "Either side, as long as you are wearing a reflective safety vest.",
+    "The driver's side, as it is easier to get out quickly.",
+    "The passenger side, after checking the immediate area for hazards."
+   ],
+   "correct_idx": 3,
+   "answer": "The passenger side, after checking the immediate area for hazards.",
+   "quote": "If you must exit the vehicle while on a roadside shoulder, exit the vehicle on\nthe passenger side and only after checking your immediate vicinity for other\nmotor vehicles, obstructions, or dangerous drop-offs or inclines.",
+   "chip": "IN § 8.3 INDIANA DRIVER'S MANUAL  INgovBMV",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "IN § 8.3",
+   "kind": "recall",
+   "prompt": "What should a driver do if their vehicle has a steering wheel interlock system and they are in an emergency on the highway?",
+   "options": [
+    "Never turn the ignition to the lock position while the vehicle is in motion.",
+    "Remove the keys and leave the vehicle to prevent theft.",
+    "Lock the steering wheel manually to prevent further movement.",
+    "Turn the ignition to the lock position to disable the vehicle immediately."
+   ],
+   "correct_idx": 0,
+   "answer": "Never turn the ignition to the lock position while the vehicle is in motion.",
+   "quote": "When operating a vehicle with a steering wheel interlock system,\nnever turn the ignition to the lock position while the vehicle is in motion. The steering\nwill lock as the steering wheel is turned, causing a loss of control of the vehicle.",
+   "chip": "IN § 8.3 INDIANA DRIVER'S MANUAL  INgovBMV",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "IN § 8.3",
+   "kind": "recall",
+   "prompt": "If you experience a tire blowout while driving, what should you do immediately to maintain control of the vehicle?",
+   "options": [
+    "Shift to a lower gear and pump the brake pedal several times to regain control, which is more appropriate for brake failure than a tire blowout.",
+    "Apply the brakes immediately to slow down and steer the car to the side of the road, even though this may cause the vehicle to lose stability.",
+    "Turn on your hazard lights and pull off the road without slowing down, which could increase the risk of losing control of the vehicle.",
+    "Hold the steering wheel firmly and keep the car going straight, then gradually slow down by taking your foot off the gas pedal."
+   ],
+   "correct_idx": 3,
+   "answer": "Hold the steering wheel firmly and keep the car going straight, then gradually slow down by taking your foot off the gas pedal.",
+   "quote": "Tire Blowout\nIn a situation with a flat tire or blowout, you should hold the steering wheel firmly and keep the car\ngoing straight. Slow down gradually. Take your foot off the gas pedal, but do not apply the brakes.",
+   "chip": "IN § 8.3 INDIANA DRIVER'S MANUAL  INgovBMV",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "IN § 6.4",
+   "kind": "recall",
+   "prompt": "Under what condition is a driving skills exam required by an Indiana BMV examiner for a new Indiana resident?",
+   "options": [
+    "If they are 18 or older and have never held a driver's license before",
+    "If they have held an unrevoked out-of-state license for at least 180 days but less than one year",
+    "If their out-of-state driver's license has been expired for more than five years",
+    "If they have completed a skills exam with an approved driver training school"
+   ],
+   "correct_idx": 2,
+   "answer": "If their out-of-state driver's license has been expired for more than five years",
+   "quote": "INDIANA DRIVER'S MANUAL | IN.gov/BMV\nA driving skills exam given by a BMV examiner is required for the following:\nDrivers with an Indiana learner's permit, unless the driver has successfully\ncompleted a skills exam with an approved driver training school\nNew Indiana residents who are less than 18 years old and have held an unrevoked\nout-of-state driver's license for at least 180 days but less than one year\nNew Indiana residents whose out-of-state driver's license has been expired for more than five years\nNew Indiana residents who hold an out-of-country driver's license\nIndiana residents whose Indiana driver's license has been expired for more than five years",
+   "chip": "IN § 6.4 INDIANA DRIVER'S MANUAL  INgovBMV",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "IN § 6.4",
+   "kind": "recall",
+   "prompt": "Under what condition may the BMV require a driver to complete a driving skills exam?",
+   "options": [
+    "If a driver has been cited for a traffic violation within the last six months and is applying for a license after a period of suspension, but only if the violation was not related to alcohol or drug use",
+    "If a driver has not completed a defensive driving course in the past three years and is applying for a license renewal due to a suspended license, and has not been involved in any traffic violations or accidents in the last five years",
+    "If an individual's Indiana driver's license has been expired for more than five years and they have been returned from active duty military service outside of Indiana for more than 90 days prior to renewal",
+    "If a driver is under the age of 18 and applying for a first-time license but has not completed a driver education course, and has not completed any other required state-mandated training programs"
+   ],
+   "correct_idx": 2,
+   "answer": "If an individual's Indiana driver's license has been expired for more than five years and they have been returned from active duty military service outside of Indiana for more than 90 days prior to renewal",
+   "quote": "BMV may require the driver to complete a driving skills exam\nActive-duty military personnel and his or her spouse and/or dependent, if applicable, whose\nIndiana driver's license has been expired for more than five years, and who has been returned\nfrom active duty military service outside of Indiana for more than 90 days prior to the renewal\nDischarged military personnel who hold an out-of-state driver's license which has been expired\nfor more than five years, and is beyond their old state of record's allowed military extension\nNo one other than the BMV examiner(s) conducting the skills exam or other authorized\nBMV personnel is allowed in your vehicle when you take the driving skills exam.",
+   "chip": "IN § 6.4 INDIANA DRIVER'S MANUAL  INgovBMV",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "IN § 6.4",
+   "kind": "recall",
+   "prompt": "Which of the following is a valid reason a vehicle might be rejected during the driving skills exam in Indiana?",
+   "options": [
+    "Fully functional mirrors",
+    "Complete bumper",
+    "Properly registered vehicle",
+    "Unsafe tires"
+   ],
+   "correct_idx": 3,
+   "answer": "Unsafe tires",
+   "quote": "Examples of reasons vehicles may be rejected for the driving skills exam include but are not limited to:",
+   "chip": "IN § 6.4 INDIANA DRIVER'S MANUAL  INgovBMV",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "IN § 5.4",
+   "kind": "recall",
+   "prompt": "What is the reinstatement fee for a first no-insurance suspension that occurred after January 1, 2015, when a driver wants to reinstate their driving privileges in Indiana?",
+   "options": [
+    "The reinstatement fee is $150.",
+    "The reinstatement fee is $300.",
+    "The reinstatement fee is $250.",
+    "The reinstatement fee is $500."
+   ],
+   "correct_idx": 2,
+   "answer": "The reinstatement fee is $250.",
+   "quote": "Reinstatement fees are $250 for a first no-insurance suspension, $500 for a\nsecond no-insurance suspension, and $1,000 for a third and subsequent no-insurance suspension(s)\nthat occurred after Jan.",
+   "chip": "IN § 5.4 No-Insurance Reinstatement Fees",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "IN § 5.4",
+   "kind": "recall",
+   "prompt": "Under what condition can a driver in Indiana reinstate their driving privileges without paying a no-insurance reinstatement fee?",
+   "options": [
+    "By providing a notarized letter of financial responsibility to the BMV and submitting it within 30 days of the suspension notice.",
+    "By paying the reinstatement fee directly to the court that issued the suspension and providing a letter of explanation to the BMV.",
+    "By having their insurance provider electronically submit proof of future financial responsibility (SR22 form) and maintain it for 180 days.",
+    "By maintaining continuous insurance coverage for 365 days without any gaps and submitting a completed SR26 form to the BMV."
+   ],
+   "correct_idx": 2,
+   "answer": "By having their insurance provider electronically submit proof of future financial responsibility (SR22 form) and maintain it for 180 days.",
+   "quote": "A driver may reinstate\ntheir driving privileges without having to pay a no-insurance reinstatement fee by having their\ninsurance provider electronically submit proof of future financial responsibility (SR22 form)\nand maintain SR22 continuously for 180-days. If the BMV receives an SR26 during the 180-day\nSR22 stay period, the fees will be placed back into an active status until payment or SR22 is received.",
+   "chip": "IN § 5.4 No-Insurance Reinstatement Fees",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "IN § 5.4",
+   "kind": "recall",
+   "prompt": "What must a driver do to stay a suspension caused by failing to appear in court or pay traffic offenses?",
+   "options": [
+    "Submit a written request to the court for a temporary stay of the suspension, and wait for approval before resuming driving privileges.",
+    "Attend a driver safety course and provide a certificate to the court, then request the court to lift the suspension based on completion of the course.",
+    "Pay a reinstatement fee directly to the BMV within 30 days, and provide documentation of payment to the court for review.",
+    "Have their insurance provider electronically submit proof of future financial responsibility (SR22 form) and maintain it for the duration of the suspension."
+   ],
+   "correct_idx": 3,
+   "answer": "Have their insurance provider electronically submit proof of future financial responsibility (SR22 form) and maintain it for the duration of the suspension.",
+   "quote": "You may stay the\nsuspension by having your insurance provider electronically submit proof of future financial\nresponsibility (SR22 form) and maintaining SR22 for the duration of the suspension.",
+   "chip": "IN § 5.4 No-Insurance Reinstatement Fees",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "IN § 1.4",
+   "kind": "recall",
+   "prompt": "Under what condition can an Indiana resident apply for an MDC endorsement on their identification card?",
+   "options": [
+    "By being at least 15 years old and passing an MDC knowledge exam",
+    "By being at least 16 years old and having a valid driver's license",
+    "By being at least 14 years old and completing a driver's education course",
+    "By being at least 15 years old and providing proof of insurance"
+   ],
+   "correct_idx": 0,
+   "answer": "By being at least 15 years old and passing an MDC knowledge exam",
+   "quote": "Identification cards may also provide privileges to operate a Motor Driven Cycle (MDC) as long as\nyou are at least 15 years of age and pass an MDC knowledge exam. If both requirements are met,\nan MDC endorsement will be placed on your identification card to signify your operating authority.",
+   "chip": "IN § 1.4 CHAPTER 1  Obtaining a New Credential",
+   "section": "license"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "IN § 1.4",
+   "kind": "recall",
+   "prompt": "What is the validity period for an Indiana identification card that does not have an MDC endorsement?",
+   "options": [
+    "It depends on the applicant's age at issuance",
+    "Five years for all residents",
+    "Ten years for lawful permanent residents only",
+    "Six years, unless issued to a lawful temporary resident"
+   ],
+   "correct_idx": 3,
+   "answer": "Six years, unless issued to a lawful temporary resident",
+   "quote": "Identification Card Validity\nAn identification card and an MDC endorsement are valid for six years\nIdentification cards issued to lawful temporary residents expire on the applicant's\nend of stay date and may not reflect standard periods of validity\nLEARNER'S PERMITS\nA learner's permit allows an Indiana resident to practice driving before applying for a\ndriver's license.",
+   "chip": "IN § 1.4 CHAPTER 1  Obtaining a New Credential",
+   "section": "license"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "IN § 3.4",
+   "kind": "recall",
+   "prompt": "When approaching a traffic signal with a green light, what must a driver do according to Indiana's rules?",
+   "options": [
+    "Proceed through the intersection with caution, yielding to pedestrians and other vehicles as necessary.",
+    "Stop immediately and wait for the light to turn red before moving forward, even if the way is clear and no pedestrians are present.",
+    "Make a left turn without yielding to oncoming traffic, assuming they will stop to let you pass.",
+    "Ignore the signal and continue driving as if the light were not present, disregarding any other vehicles or pedestrians in the intersection."
+   ],
+   "correct_idx": 0,
+   "answer": "Proceed through the intersection with caution, yielding to pedestrians and other vehicles as necessary.",
+   "quote": "TRAFFIC SIGNALS\nTraffic control devices such as stop lights and signs are used to control traffic flow and indicate right of\nway at intersections and pedestrian crossings.",
+   "chip": "IN § 3.4 Do Not Enter Do Not Pass Emergency",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "IN § 3.4",
+   "kind": "recall",
+   "prompt": "You are approaching an intersection with a steady yellow light. What should you do?",
+   "options": [
+    "You should accelerate to clear the intersection quickly.",
+    "If you are too close to stop safely, you may complete your movement.",
+    "You must come to a complete stop immediately.",
+    "You may enter the intersection only if another vehicle is also stopping."
+   ],
+   "correct_idx": 1,
+   "answer": "If you are too close to stop safely, you may complete your movement.",
+   "quote": "If you are approaching the intersection and are\ntoo close to stop safely, you may complete your movement.\nA red light means stop.",
+   "chip": "IN § 3.4 Do Not Enter Do Not Pass Emergency",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "IN § 6.5",
+   "kind": "recall",
+   "prompt": "What is a requirement for applying for a driver's license in Indiana if you are at least 16 years old but have not completed a BMV licensed driver education program?",
+   "options": [
+    "You must be at least 16 years and 250 days of age",
+    "You must be at least 16 years and 180 days of age",
+    "You must be at least 16 years and 300 days of age",
+    "You must be at least 16 years and 270 days of age"
+   ],
+   "correct_idx": 3,
+   "answer": "You must be at least 16 years and 270 days of age",
+   "quote": "CHAPTER 1 | Obtaining a New Credential\nYou must be at least 16 years old with completion of a BMV licensed\ndriver education program\nYou must be at least 16 years and 270 days of age without completion of a",
+   "chip": "IN § 6.5 Driver's License Age and Experience Requirements",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "IN § 5.5",
+   "kind": "recall",
+   "prompt": "What is a serious traffic violation that can result in a misdemeanor or felony conviction if committed with a prior offense?",
+   "options": [
+    "Failing to yield to a school bus",
+    "Driving while suspended",
+    "Exceeding the speed limit by 15 mph",
+    "Using a mobile phone while driving"
+   ],
+   "correct_idx": 1,
+   "answer": "Driving while suspended",
+   "quote": "Driving While Suspended\nDriving while suspended is a serious traffic violation. Driving while suspended with a prior offense\ncan result in a misdemeanor or felony conviction on your driving record. The penalties imposed\nby the court can be significant and convictions can result in increased insurance premiums.",
+   "chip": "IN § 5.5 Driving While Suspended",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "IN § 3.5",
+   "kind": "recall",
+   "prompt": "When facing a green arrow with a red or green light, what may a driver do?",
+   "options": [
+    "Yield to oncoming traffic before turning.",
+    "Wait for a green light before turning.",
+    "Turn through the intersection if it is clear.",
+    "Only turn if there is no oncoming traffic."
+   ],
+   "correct_idx": 2,
+   "answer": "Turn through the intersection if it is clear.",
+   "quote": "Turning through an Intersection\nIf you are facing a green arrow displayed with a red or green light, you have the right of way and may\nturn through an intersection, as long as the intersection is clear.\nIf you are facing a green light displayed without an arrow, you may turn through an intersection as long\nas the intersection is clear.",
+   "chip": "IN § 3.5 Marker",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "IN § 3.5",
+   "kind": "recall",
+   "prompt": "When turning on a red light at a hospital rest area road in Indiana, what must a driver do before proceeding?",
+   "options": [
+    "Look for a green arrow and proceed if it is illuminated, even if there are vehicles or pedestrians in the path of your turn.",
+    "Come to a full stop, check for vehicles and pedestrians, and ensure there is no 'No Turn on Red' sign.",
+    "Signal your turn and proceed if no vehicles are visible in the rearview mirror, but do not check for pedestrians or signs.",
+    "Check the speed limit sign and proceed if it is below 35 mph, without stopping or checking for other traffic."
+   ],
+   "correct_idx": 1,
+   "answer": "Come to a full stop, check for vehicles and pedestrians, and ensure there is no 'No Turn on Red' sign.",
+   "quote": "You must also come to a full stop, check to make sure that there are no\nvehicles and pedestrians in the path of your turn or about to enter the path of your turn, check that there\nis not a \"No Turn on Red\" sign, and use the correct lanes.",
+   "chip": "IN § 3.5 Marker",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "IN § 3.5",
+   "kind": "recall",
+   "prompt": "Under what condition is it permissible to turn right through an intersection with a red light or arrow?",
+   "options": [
+    "You must come to a full stop, check for vehicles and pedestrians, ensure there is no 'No Turn on Red' sign, and use the correct lane.",
+    "You may turn right immediately after stopping, even if there are vehicles or pedestrians in your path, as long as there is no 'No Turn on Red' sign.",
+    "You may turn right through the intersection without stopping, as long as there is no oncoming traffic and no 'No Turn on Red' sign is visible.",
+    "You may turn right as long as there is no 'No Turn on Red' sign, even if the intersection is not clear and there are vehicles or pedestrians present."
+   ],
+   "correct_idx": 0,
+   "answer": "You must come to a full stop, check for vehicles and pedestrians, ensure there is no 'No Turn on Red' sign, and use the correct lane.",
+   "quote": "To turn right through an intersection with a red light or arrow, when permissible, you must come to a full\nstop, check to make sure that there are no vehicles and pedestrians in the path of your turn or about to\nenter the path of your turn, check that there is not a \"No Turn on Red\" sign and use the correct lane.\nYou may turn left through an intersection with a red light or arrow if you are turning from a one-way\nstreet onto a one-way street.",
+   "chip": "IN § 3.5 Marker",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "IN § 3.5",
+   "kind": "recall",
+   "prompt": "When facing a yellow flashing arrow for a turning movement, what must a driver do before proceeding with the turn?",
+   "options": [
+    "Proceed immediately without checking for oncoming traffic.",
+    "Signal other drivers before making the turn.",
+    "Stop completely and wait for the light to turn green.",
+    "Yield the right of way to pedestrians and oncoming traffic."
+   ],
+   "correct_idx": 3,
+   "answer": "Yield the right of way to pedestrians and oncoming traffic.",
+   "quote": "Yellow Flashing Arrows for Turning Movements\nA yellow flashing arrow for a turning movement means that you may proceed with the turn\nonly after you have yielded the right of way to pedestrians and oncoming traffic.\nIf you are facing a steady yellow light or arrow, your right of way is ending.",
+   "chip": "IN § 3.5 Marker",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "IN § 2.5",
+   "kind": "recall",
+   "prompt": "You are driving near a traffic signal that shows a green light, but a law enforcement officer is directing traffic and giving a different command. What should you do?",
+   "options": [
+    "Continue on without reducing speed",
+    "Submit an alert on social media",
+    "Obey the command of the officer",
+    "Obey the traffic sign or signal"
+   ],
+   "correct_idx": 2,
+   "answer": "Obey the command of the officer",
+   "quote": "When a law enforcement officer is directing traffic, but the officer's\ncommand is different from a traffic signal or sign, you should:\na. Continue on without reducing speed\nb. Obey the command of the officer\nc.",
+   "chip": "IN § 2.5 MOTOR DRIVEN CYCLE ENDORSEMENT SAMPLE EXAM QUESTIONS",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "IN § 8.5",
+   "kind": "recall",
+   "prompt": "Which of the following documents can be used to prove Indiana residency for a driver's permit application if it contains your name and residential address and was issued within 60 days of the application date?",
+   "options": [
+    "A post office box address listed on a government-issued ID",
+    "A rental agreement dated more than 60 days before the application date",
+    "A computer-generated bill from a utility company",
+    "A handwritten letter from a friend confirming your residence in Indiana"
+   ],
+   "correct_idx": 2,
+   "answer": "A computer-generated bill from a utility company",
+   "quote": "Documents that you can use to prove your Indiana residency include:\nComputer-generated bill from a utility company, credit card company, doctor, or hospital, issued\nwithin 60 days of the application date and containing your name and residential address.",
+   "chip": "IN § 8.5 SOCIAL SECURITY NUMBER DOCUMENTS",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "IN § 6.6",
+   "kind": "recall",
+   "prompt": "What must a disabled applicant who has completed driver rehabilitation training do before applying for a driver's license in Indiana?",
+   "options": [
+    "Submit a medical certificate from a general physician",
+    "Pass a driving skills exam with a BMV examiner",
+    "Complete a driver's education course at a local high school",
+    "Attend a driver safety seminar hosted by the DMV"
+   ],
+   "correct_idx": 1,
+   "answer": "Pass a driving skills exam with a BMV examiner",
+   "quote": "passes a driving skills exam with a BMV examiner",
+   "chip": "IN § 6.6 Applicants With Disabilities",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "IN § 6.6",
+   "kind": "recall",
+   "prompt": "If you are applying for a probationary driver's license and are under 18 years of age, how many hours of supervised driving practice must you complete?",
+   "options": [
+    "At least 60 hours of supervised driving practice",
+    "At least 30 hours of supervised driving practice",
+    "At least 50 hours of supervised driving practice",
+    "At least 40 hours of supervised driving practice"
+   ],
+   "correct_idx": 2,
+   "answer": "At least 50 hours of supervised driving practice",
+   "quote": "Probationary Driving Requirements\nIf you are applying for a probationary driver's license and are under 18 years of\nage, you must complete at least 50 hours of supervised driving practice with:",
+   "chip": "IN § 6.6 Applicants With Disabilities",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "IN § 5.6",
+   "kind": "recall",
+   "prompt": "Under Indiana law, which of the following would result in a 10-year suspension of driving privileges if a driver accumulates three such judgments within a 10-year period?",
+   "options": [
+    "Operating a motor vehicle while under the influence of a controlled substance",
+    "Operating a motor vehicle with a blood alcohol content of .15 percent or more",
+    "Driving while intoxicated or with a blood alcohol content of .08 percent or more",
+    "Driving without a valid license for a period of 30 days or more"
+   ],
+   "correct_idx": 2,
+   "answer": "Driving while intoxicated or with a blood alcohol content of .08 percent or more",
+   "quote": "Driving while intoxicated or with a blood alcohol content of .08 percent or more\nPrior to June 30, 2001, drivers who were convicted of operating a motor vehicle with\nblood alcohol content of .10 percent and 210 liters of their breath or more\nPrior to July 1, 1997, drivers who were convicted of operating a motor vehicle\nwhile intoxicated resulting in death, or operating a motor vehicle with blood\nCHAPTER 5 | Points, Suspension, and Insurance Requirements",
+   "chip": "IN § 5.6 Manual excerpt 7",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "IN § 5.6",
+   "kind": "recall",
+   "prompt": "Under Indiana law, which of the following actions can result in a charge of reckless homicide if committed while operating a motor vehicle?",
+   "options": [
+    "Exceeding the speed limit by 10 mph in a school zone",
+    "Driving with a blood alcohol content of .10 percent or higher",
+    "Failing to stop at a stop sign when no one is present",
+    "Changing lanes without using a turn signal in a residential area"
+   ],
+   "correct_idx": 1,
+   "answer": "Driving with a blood alcohol content of .10 percent or higher",
+   "quote": "Prior to June 30, 2001, drivers who accumulated two judgments within a 10- year\nperiod for operating a motor vehicle while intoxicated resulting in death or operating a\nmotor vehicle with blood alcohol content of .10 percent and 210 liters of their breath\nor more resulting in death, had their driving privileges suspended for life.",
+   "chip": "IN § 5.6 Manual excerpt 7",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "IN § 5.6",
+   "kind": "recall",
+   "prompt": "Under Indiana law, what is the consequence for a driver who accumulates two judgments within a 10-year period for operating a motor vehicle while intoxicated resulting in death?",
+   "options": [
+    "They will receive a fine of $1,000 and have their license suspended for 2 years.",
+    "Their driving privileges will be suspended for 5 years.",
+    "They will be required to attend a 6-month alcohol education program.",
+    "Their driving privileges will be suspended for life."
+   ],
+   "correct_idx": 3,
+   "answer": "Their driving privileges will be suspended for life.",
+   "quote": "Drivers who accumulate two judgments within a 10-year period for operating a motor vehicle\nwhile intoxicated resulting in death or operating a motor vehicle with blood alcohol content of\n.08 percent or more resulting in death, will have their driving privileges suspended for life.\nPrior to June 30, 2001, drivers who accumulated two judgments within a 10- year\nperiod for operating a motor vehicle while intoxicated resulting in death or operating a\nmotor vehicle with blood alcohol content of .10 percent and 210 liters of their breath\nor more resulting in death, had their driving privileges suspended for life.",
+   "chip": "IN § 5.6 Manual excerpt 7",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "IN § 1.6",
+   "kind": "recall",
+   "prompt": "What must an adult who co-signs for financial liability do if they wish to withdraw their financial liability for a minor applying for a learner's permit?",
+   "options": [
+    "Contact the Indiana BMV by phone to request cancellation of the minor's permit",
+    "Notify the minor's school in writing that the adult is no longer financially responsible",
+    "File State Form 55834 - Written Request to Cancel Financial Liability",
+    "Submit a new application for the minor's learner's permit with a different adult co-signer"
+   ],
+   "correct_idx": 2,
+   "answer": "File State Form 55834 - Written Request to Cancel Financial Liability",
+   "quote": "If at any time, and for any reason, the adult\nwho co-signs for financial liability wishes to withdraw financial liability for the minor, the adult\ncan file State Form 55834 - Written Request to Cancel Financial Liability, which is available on\nthe Indiana BMV's website.",
+   "chip": "IN § 1.6 INDIANA DRIVER'S MANUAL  INgovBMV",
+   "section": "license"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "IN § 1.6",
+   "kind": "recall",
+   "prompt": "Under what condition is an adult's signature not required on a minor's application for a driver's permit in Indiana?",
+   "options": [
+    "If the minor is 18 years of age or older and is applying for a learner's permit.",
+    "If the minor is under the care and supervision of the Department of Child Services (DCS).",
+    "If the minor provides proof of a motor vehicle insurance policy but is not under the care of the Department of Child Services (DCS).",
+    "If the minor is applying for a commercial driver's license (CDL) and is under the age of 18."
+   ],
+   "correct_idx": 1,
+   "answer": "If the minor is under the care and supervision of the Department of Child Services (DCS).",
+   "quote": "The signature of an adult on a minor's application for a driver's license or learner's permit is not required\nif the applicant is less than 18 years of age and can provide proof that he or she is under the care and\nsupervision of the Department of Child Services (DCS). If the DCS applicant is applying for a driver's\nlicense or learner's permit, the applicant must also provide proof of a motor vehicle insurance policy\nthat meets the minimum liability standards set forth in Indiana law.",
+   "chip": "IN § 1.6 INDIANA DRIVER'S MANUAL  INgovBMV",
+   "section": "license"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "IN § 1.6",
+   "kind": "recall",
+   "prompt": "What is the minimum age requirement to apply for a CDL with a school bus endorsement in Indiana?",
+   "options": [
+    "20 years of age",
+    "21 years of age",
+    "18 years of age",
+    "22 years of age"
+   ],
+   "correct_idx": 1,
+   "answer": "21 years of age",
+   "quote": "You must be at least 18 years of age to apply for a CDL and 21 years\nof age to apply for a CDL with school bus endorsement.\nA brief description of each type of driver's license and various requirements, endorsements, and\nrestrictions follow.",
+   "chip": "IN § 1.6 INDIANA DRIVER'S MANUAL  INgovBMV",
+   "section": "license"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "IN § 3.6",
+   "kind": "recall",
+   "prompt": "You are approaching an intersection with a red flashing light. All traffic is required to stop at this intersection. What must you do before proceeding?",
+   "options": [
+    "You may proceed immediately if no other vehicles are present, but only after coming to a complete stop and checking for cross-traffic.",
+    "You must stop and yield the right of way to any vehicle already in the intersection or that stopped before entering it.",
+    "You must wait for a green light before entering the intersection, even though the red flashing light is in effect.",
+    "You may proceed if you arrive first and no one else is in the intersection, but only after stopping and yielding to any vehicle that has already entered the intersection."
+   ],
+   "correct_idx": 1,
+   "answer": "You must stop and yield the right of way to any vehicle already in the intersection or that stopped before entering it.",
+   "quote": "If you are facing a red flashing light at an intersection at which all traffic is required\nto stop, you may proceed only after you have stopped and yielded the right of way\nto any vehicle that is already in the intersection, and any vehicle that stopped before entering the\nintersection.",
+   "chip": "IN § 3.6 Yellow Flashing Lights",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "IN § 3.6",
+   "kind": "recall",
+   "prompt": "You approach an intersection with a yellow flashing light that has no arrow. What should you do?",
+   "options": [
+    "Slow down and use caution when traveling through the intersection.",
+    "Accelerate through the intersection quickly to avoid stopping.",
+    "Stop completely and wait for all traffic to clear before proceeding.",
+    "Ignore the light and proceed as if it were not there."
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down and use caution when traveling through the intersection.",
+   "quote": "Yellow Flashing Lights\nA yellow flashing light displayed without an arrow at an intersection means that you\nshould slow down and use caution when traveling through an intersection. If turning\nleft, you must yield to oncoming traffic and pedestrians.",
+   "chip": "IN § 3.6 Yellow Flashing Lights",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "IN § 3.6",
+   "kind": "recall",
+   "prompt": "When approaching an intersection controlled by a bicycle traffic signal, under what condition may a bicyclist proceed through a steady red light?",
+   "options": [
+    "After waiting for 30 seconds and checking for oncoming traffic, but not stopping completely for two minutes.",
+    "After honking the horn and signaling to other drivers, even if the signal remains red.",
+    "After coming to a complete stop for at least two minutes and exercising due caution.",
+    "After the signal changes to green, but only if the bicyclist had already stopped for less than two minutes."
+   ],
+   "correct_idx": 2,
+   "answer": "After coming to a complete stop for at least two minutes and exercising due caution.",
+   "quote": "The operator approaching an intersection controlled by a bicycle traffic signal\nmay proceed through a steady red light if the operator comes to a complete stop for at\nleast two minutes and exercises due caution.",
+   "chip": "IN § 3.6 Yellow Flashing Lights",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "IN § 2.6",
+   "kind": "recall",
+   "prompt": "When applying for an Indiana driver's permit and living with a relative or friend, who must sign the Indiana Residency Affidavit at a BMV branch?",
+   "options": [
+    "The relative or friend with whom you live",
+    "A government official from the state of Indiana",
+    "A not-for-profit organization representative",
+    "A postal service employee"
+   ],
+   "correct_idx": 0,
+   "answer": "The relative or friend with whom you live",
+   "quote": "An Indiana Residency Affidavit must be signed at a BMV\nbranch by the relative or friend with whom you live. The relative or friend must be at least 18 years\nof age and submit his or her valid Indiana credential reflecting the current residential address, one\ndocument proving his or her identity, and two documents displaying an Indiana residential address.",
+   "chip": "IN § 2.6 Indiana Residency Affidavit",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "IN § 2.6",
+   "kind": "recall",
+   "prompt": "Under what condition may an applicant who is homeless submit an Indiana Residency Affidavit?",
+   "options": [
+    "If it is signed by a legal representative of the government entity or not-for-profit organization where they receive services and can receive mail.",
+    "If it is signed by a family member who lives in Indiana and is at least 18 years old, and can provide proof of their own Indiana residency.",
+    "If it is signed by a friend who can verify their Indiana residency and has a valid Indiana driver's license or state ID.",
+    "If it is signed by a local business owner who knows them personally and can provide documentation of their business address in Indiana."
+   ],
+   "correct_idx": 0,
+   "answer": "If it is signed by a legal representative of the government entity or not-for-profit organization where they receive services and can receive mail.",
+   "quote": "An Indiana Residency Affidavit must\nbe signed by a legal representative of the government entity or not-for-profit organization\nwhere you receive services and can receive mail. You must also provide a letter from\nthe government entity or not-for-profit organization on its letterhead showing its name,\naddress, and telephone number and showing the legal representative's name, signature,\nand signature date.",
+   "chip": "IN § 2.6 Indiana Residency Affidavit",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0079",
+   "unit_id": "IN § 2.6",
+   "kind": "recall",
+   "prompt": "When completing an Indiana Residency Affidavit, which requirement must the person signing the affidavit meet?",
+   "options": [
+    "They must be a licensed Indiana driver with no traffic violations.",
+    "They must have lived in Indiana for at least ten years.",
+    "They must provide proof of Indiana vehicle registration from five years ago.",
+    "They must submit two documents proving their Indiana residential address."
+   ],
+   "correct_idx": 3,
+   "answer": "They must submit two documents proving their Indiana residential address.",
+   "quote": "The\nperson signing the affidavit must submit two documents proving his or her Indiana residential\naddress. You must provide proof of paying Indiana income taxes for the current year or year\nimmediately prior and have current motor vehicle title and registration records with the BMV.",
+   "chip": "IN § 2.6 Indiana Residency Affidavit",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0080",
+   "unit_id": "IN § 8.6",
+   "kind": "recall",
+   "prompt": "When applying for a non-compliant Indiana credential, what must be printed on the frontside of the credential?",
+   "options": [
+    "ONLY FOR REAL ID USE",
+    "NOT FOR REAL ID PURPOSES",
+    "REAL ID COMPLIANT",
+    "VALID FOR REAL ID PURPOSES"
+   ],
+   "correct_idx": 1,
+   "answer": "NOT FOR REAL ID PURPOSES",
+   "quote": "Non-compliant\ncredentials print with the words \"NOT FOR REAL ID PURPOSES\" on the frontside of the credential.\nAPPENDIX B | TEENS BEHIND THE WHEEL",
+   "chip": "IN § 8.6 SUBMITTING ACCEPTABLE DOCUMENTS",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0081",
+   "unit_id": "IN § 8.6",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in Indiana, which of the following is an acceptable way to submit a document that is not in English?",
+   "options": [
+    "Send a digital scan of the document with no translation attached, regardless of the language it is in.",
+    "Provide a certified copy of the document along with a verifiably accurate English translation.",
+    "Submit the original document without any translation, even if it is not in English.",
+    "Use a photocopy of the document with a handwritten English summary instead of a certified translation."
+   ],
+   "correct_idx": 1,
+   "answer": "Provide a certified copy of the document along with a verifiably accurate English translation.",
+   "quote": "Translation of documents that are in a language other than English and without English\nsubheadings, submitted in support of an application or petition, must include complete",
+   "chip": "IN § 8.6 SUBMITTING ACCEPTABLE DOCUMENTS",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0082",
+   "unit_id": "IN § 6.7",
+   "kind": "recall",
+   "prompt": "Under Indiana's probationary driver's license rules, which of the following is allowed for the first 180 days after obtaining the license?",
+   "options": [
+    "Driving with a parent who is 20 years old and has a valid driver's license seated in the front passenger seat.",
+    "Driving with a sibling who is 16 years old and has a valid driver's license seated in the front passenger seat.",
+    "Driving with a friend who is 19 years old and has a valid driver's license seated in the front passenger seat.",
+    "Driving with a spouse who is 21 or older and has a valid driver's license seated in the front passenger seat."
+   ],
+   "correct_idx": 3,
+   "answer": "Driving with a spouse who is 21 or older and has a valid driver's license seated in the front passenger seat.",
+   "quote": "Your spouse with valid driving privileges who is 21 years of age or older, or",
+   "chip": "IN § 6.7 INDIANA DRIVER'S MANUAL  INgovBMV",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0083",
+   "unit_id": "IN § 5.7",
+   "kind": "recall",
+   "prompt": "When driving at night on an unfamiliar road, what should a driver do to improve visibility and safety?",
+   "options": [
+    "Use high beams when following another vehicle within 200 feet.",
+    "Ignore the glare from oncoming headlights and continue driving normally.",
+    "Reduce speed and avoid looking directly into the headlights of oncoming vehicles.",
+    "Increase speed to cover more ground quickly."
+   ],
+   "correct_idx": 2,
+   "answer": "Reduce speed and avoid looking directly into the headlights of oncoming vehicles.",
+   "quote": "Under nighttime driving conditions, you should reduce normal speed, especially on unfamiliar roads.\nThe glare of oncoming headlights may also reduce vision. To avoid glare, do not look directly\ninto the lights of an approaching vehicle, and instead focus on the right side of the road.",
+   "chip": "IN § 5.7 Visibility",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0084",
+   "unit_id": "IN § 1.7",
+   "kind": "recall",
+   "prompt": "Under what condition would a person who has been issued a probationary driver's license be eligible to receive an unrestricted driver's license upon turning 21?",
+   "options": [
+    "If they have been determined to be a habitual truant but have completed a truancy program",
+    "If they have been determined to be a habitual truant and have been enrolled in school for at least one year",
+    "If they have not been determined to be a habitual truant and have not withdrawn from school",
+    "If they have been determined to be a habitual truant and have not completed any required school attendance"
+   ],
+   "correct_idx": 2,
+   "answer": "If they have not been determined to be a habitual truant and have not withdrawn from school",
+   "quote": "The juvenile has been determined to be a habitual truant, or\nThe juvenile has withdrawn from school.\nRenewing a Probationary Driver's License to an Unrestricted Driver's License\nWhen you renew your probationary driver's license after turning 21 years of age, you will receive\nan unrestricted driver's license.",
+   "chip": "IN § 1.7 Manual excerpt 8",
+   "section": "license"
+  },
+  {
+   "id": "pm.0085",
+   "unit_id": "IN § 1.7",
+   "kind": "recall",
+   "prompt": "Under what condition must a person visit a BMV branch to have their photo taken for a renewed or amended credential?",
+   "options": [
+    "If they previously had a photo exemption and want to remove it",
+    "If they are under 18 and have never held a driver's license",
+    "If they are applying for a learner's permit for the first time",
+    "If they are applying for a photo-exempt credential for religious reasons"
+   ],
+   "correct_idx": 0,
+   "answer": "If they previously had a photo exemption and want to remove it",
+   "quote": "To remove\nthe photo exemption, you must visit a BMV branch to have your photo taken for a renewed or amended\ncredential. If a photo exemption is allowed, a photo must still be captured to be kept on file by the BMV.",
+   "chip": "IN § 1.7 Manual excerpt 8",
+   "section": "license"
+  },
+  {
+   "id": "pm.0086",
+   "unit_id": "IN § 3.7",
+   "kind": "recall",
+   "prompt": "You are driving out of a driveway and approaching an intersection with no traffic signs or signals. What should you do before entering the street?",
+   "options": [
+    "Check for traffic only if there are pedestrians nearby.",
+    "Stop and yield the right of way to other vehicles.",
+    "Accelerate quickly to enter the street before others notice you.",
+    "Honk your horn to signal your presence to other drivers."
+   ],
+   "correct_idx": 1,
+   "answer": "Stop and yield the right of way to other vehicles.",
+   "quote": "Approaching an Intersection with No Sign or Signal\nBefore entering a street from an alley or driveway, you should stop and yield the right of way to\nother vehicles.\nCHAPTER 6 | Traffic Signs and Signals",
+   "chip": "IN § 3.7 Approaching a Red Light or Stop Sign",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0087",
+   "unit_id": "IN § 3.7",
+   "kind": "recall",
+   "prompt": "You are approaching an intersection with a non-operating signal. What must you do before proceeding into the intersection?",
+   "options": [
+    "Continue through the intersection without stopping if no vehicles are visible, assuming other drivers will yield to you.",
+    "Honk your horn to signal your presence to other drivers, and proceed into the intersection if no one appears to be coming.",
+    "Speed up to clear the intersection quickly before other vehicles arrive, even if it means reducing your ability to see oncoming traffic.",
+    "Stop before entering the intersection and yield the right of way to cross-traffic that has already entered the intersection."
+   ],
+   "correct_idx": 3,
+   "answer": "Stop before entering the intersection and yield the right of way to cross-traffic that has already entered the intersection.",
+   "quote": "Approaching an Intersection with Non-Operating Signal\nIf you are approaching an intersection with a non-operating signal, you should stop before entering the\nintersection. After stopping, you may proceed with caution only after you have yielded the right of way\nto:\n\nCross-traffic that has already entered the intersection\nAny vehicle that stopped before you and is entering the intersection\nAny vehicle that arrived at the same time as you and is to your right\nAny pedestrian traffic",
+   "chip": "IN § 3.7 Approaching a Red Light or Stop Sign",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0088",
+   "unit_id": "IN § 8.7",
+   "kind": "recall",
+   "prompt": "When applying for a new driver's permit in Indiana, under what condition can an individual also apply to register to vote?",
+   "options": [
+    "If the individual is applying for a learner's permit only and is not eligible to vote",
+    "If the individual is applying by mail and not at a BMV branch and is not eligible to vote",
+    "If the individual is under 18 and has a parent's signature and is applying for a learner's permit",
+    "If the individual is eligible to vote and completing a credential transaction at a BMV branch"
+   ],
+   "correct_idx": 3,
+   "answer": "If the individual is eligible to vote and completing a credential transaction at a BMV branch",
+   "quote": "Application for Voter Registration\nAny individual obtaining a new, renewed, replacement, or amended credential may also apply\nto register to vote if that individual is eligible to vote. This may be done when completing a\ncredential transaction at a BMV branch, on myBMV.com, or at a BMV Connect kiosk.",
+   "chip": "IN § 8.7 Tips for Parents of Teens",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0089",
+   "unit_id": "IN § 8.7",
+   "kind": "recall",
+   "prompt": "What is one important action parents should take to help their teen develop safe driving skills?",
+   "options": [
+    "Allow your teen to drive alone immediately after getting a learner's permit without any supervision or guidance from a parent or licensed driver.",
+    "Practice driving with your teen while he or she has a learner's permit and during the first year of licensed driving.",
+    "Ignore the importance of seat belt use when driving with your teen and fail to enforce their use at all times.",
+    "Avoid discussing driving rules and responsibilities with your teen and leave all instruction to formal driver education programs only."
+   ],
+   "correct_idx": 1,
+   "answer": "Practice driving with your teen while he or she has a learner's permit and during the first year of licensed driving.",
+   "quote": "Practice driving with your teen while he or she has a learner's\npermit and during the first year of licensed driving.\nExpose your teen to different driving conditions, including wet roads, snow, highways,\nrural roads, night driving, etc.",
+   "chip": "IN § 8.7 Tips for Parents of Teens",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0090",
+   "unit_id": "IN § 6.8",
+   "kind": "recall",
+   "prompt": "Under Indiana law, which of the following individuals may legally accompany a probationary driver during their first 12 months of holding a driver's license?",
+   "options": [
+    "A person who is 20 years of age and has valid driving privileges",
+    "A person who is 21 years of age and has a suspended driving license",
+    "A person who is at least 25 years of age and has valid driving privileges",
+    "A person who is 22 years of age and has never held a driver's license"
+   ],
+   "correct_idx": 2,
+   "answer": "A person who is at least 25 years of age and has valid driving privileges",
+   "quote": "A religious event, or\nIf you are accompanied by an individual with valid (not expired, suspended, or\nrevoked) driving privileges who is at least 25 years of age, or your spouse\nwith valid driving privileges who is at least 21 years of age.",
+   "chip": "IN § 6.8 Manual excerpt 9",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0091",
+   "unit_id": "IN § 6.8",
+   "kind": "recall",
+   "prompt": "Under what condition can a student driver be suspended from school during one school year according to the rules?",
+   "options": [
+    "Failing a major exam",
+    "Participation in a religious event",
+    "Violation of school dress code",
+    "Missing three or more days of school"
+   ],
+   "correct_idx": 1,
+   "answer": "Participation in a religious event",
+   "quote": "CHAPTER 1 | Obtaining a New Credential\nsuspension from school during one school year",
+   "chip": "IN § 6.8 Manual excerpt 9",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0092",
+   "unit_id": "IN § 5.8",
+   "kind": "recall",
+   "prompt": "Under what condition must a driver involved in an accident move their vehicle off the highway as close to the accident as possible?",
+   "options": [
+    "If the accident involves a vehicle carrying hazardous materials and occurs on the traveled portion of a highway",
+    "If the accident occurs on the traveled portion of a highway and does not involve hazardous materials or injuries",
+    "If the accident occurs on private property near a highway and the vehicle is not involved in transporting hazardous materials or causing injuries",
+    "If the driver is not injured but the pedestrian is and the accident occurs on the traveled portion of a highway"
+   ],
+   "correct_idx": 1,
+   "answer": "If the accident occurs on the traveled portion of a highway and does not involve hazardous materials or injuries",
+   "quote": "If the accident occurs\non the traveled portion of a highway, the driver must move the vehicle off the highway to a location\nas close to the accident as possible. However, the driver should not move the motor vehicle if the\naccident involves the transportation of hazardous materials or results in injury, death, or entrapment.",
+   "chip": "IN § 5.8 INDIANA DRIVER'S MANUAL  INgovBMV",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0093",
+   "unit_id": "IN § 5.8",
+   "kind": "recall",
+   "prompt": "After being involved in a traffic accident in Indiana, what must a driver do immediately?",
+   "options": [
+    "Provide their name, address, and vehicle registration number to all involved parties.",
+    "Only give their driver's license to the other driver involved.",
+    "Leave the scene and return later to report the accident.",
+    "Call a police officer and wait for them to arrive before giving any information."
+   ],
+   "correct_idx": 0,
+   "answer": "Provide their name, address, and vehicle registration number to all involved parties.",
+   "quote": "The driver must remain at the scene of the accident, giving their name, address, and registration\nnumber of the motor vehicle to everyone involved, in addition to showing his or her driver's license.",
+   "chip": "IN § 5.8 INDIANA DRIVER'S MANUAL  INgovBMV",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0094",
+   "unit_id": "IN § 5.8",
+   "kind": "recall",
+   "prompt": "After an accident in Indiana, what is the most common factor that contributes to collisions?",
+   "options": [
+    "Driving under the influence of alcohol",
+    "Speeding in a residential area",
+    "Failing to signal before changing lanes",
+    "Failure to yield the right of way"
+   ],
+   "correct_idx": 3,
+   "answer": "Failure to yield the right of way",
+   "quote": "INDIANA DRIVER'S MANUAL | IN.gov/BMV\nCHAPTER EIGHT | ACCIDENTS AND EMERGENCY SITUATIONS\nAmong all collisions in Indiana, failure to yield the right of way is the most common factor. Accidents are\noften caused by a driver's lack of attention, a driver's failure to observe the rules of the road, or both.",
+   "chip": "IN § 5.8 INDIANA DRIVER'S MANUAL  INgovBMV",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0095",
+   "unit_id": "IN § 1.8",
+   "kind": "recall",
+   "prompt": "What is a requirement for someone holding a motorcycle learner's permit in Indiana if they choose to operate a motorcycle?",
+   "options": [
+    "They must wear a helmet when operating the vehicle.",
+    "They are allowed to ride without a helmet after sunset.",
+    "They can operate a motorcycle without any restrictions.",
+    "They may ride with one passenger during the day."
+   ],
+   "correct_idx": 0,
+   "answer": "They must wear a helmet when operating the vehicle.",
+   "quote": "To obtain a motorcycle learner's permit you must:\nHold a valid Indiana driver's license\nPass a knowledge exam based on the Motorcycle Operator's Manual\nMotorcycle Learner's Permit Driving Privileges\nIf you hold a motorcycle learner's permit and choose to operate a motorcycle, you must\nwear a helmet when you operate the vehicle and may only ride without passengers\nduring the period of one-half hour before sunrise and one-half hour after sunset.\nMotorcycle Learner's Permit Validity\nA motorcycle learner's permit is valid for one year from the date of issuance.",
+   "chip": "IN § 1.8 INDIANA DRIVER'S MANUAL  INgovBMV",
+   "section": "license"
+  },
+  {
+   "id": "pm.0096",
+   "unit_id": "IN § 3.8",
+   "kind": "recall",
+   "prompt": "What happens after the pedestrian hybrid beacon displays two steady red lights during the pedestrian clearance interval?",
+   "options": [
+    "The two red lights will flash to allow drivers to proceed if the crossing is clear.",
+    "The two red lights will turn dark and stay dark until a pedestrian activates the beacon again.",
+    "The two red lights will switch to a steady yellow light immediately.",
+    "The two red lights will remain on until a pedestrian finishes crossing."
+   ],
+   "correct_idx": 0,
+   "answer": "The two red lights will flash to allow drivers to proceed if the crossing is clear.",
+   "quote": "Then, two steady red lights will be displayed while the pedestrian\ncrosses, and then the two red lights will flash to allow drivers to proceed through if the crossing is clear\nof pedestrians.",
+   "chip": "IN § 3.8 Pedestrian Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0097",
+   "unit_id": "IN § 6.9",
+   "kind": "recall",
+   "prompt": "Under Indiana law, when may a driver use a telecommunications device to type, transmit, or read a text or email message while operating a moving motor vehicle?",
+   "options": [
+    "If the device is mounted on the dashboard and not touched, but only when the vehicle is parked.",
+    "At any time, as long as the device is not held in the hand and the vehicle is stationary.",
+    "When the vehicle is stopped and the engine is off, but only if the device is not being used for texting.",
+    "Only when using hands-free or voice-operated technology or making a 911 emergency call."
+   ],
+   "correct_idx": 3,
+   "answer": "Only when using hands-free or voice-operated technology or making a 911 emergency call.",
+   "quote": "Telecommunications Device Prohibition\nIndiana Law prohibits individuals from using a telecommunications device to\ntype, transmit, or read a text or an email message while operating a moving motor\nvehicle unless the device is used in conjunction with hands-free or voice-operated\ntechnology, or unless the device is used to make a 911 emergency call.",
+   "chip": "IN § 6.9 RECEIVING YOUR CREDENTIAL BY MAIL",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0098",
+   "unit_id": "IN § 6.9",
+   "kind": "recall",
+   "prompt": "If you change your mailing address with the United States Postal Service, what must you do to ensure your Indiana BMV credential is delivered to you?",
+   "options": [
+    "You can ignore the change since the BMV tracks all postal updates automatically.",
+    "You may update your address only if you apply for a new credential.",
+    "You must also update your mailing address with the Indiana BMV.",
+    "You should wait for the BMV to contact you about the change."
+   ],
+   "correct_idx": 2,
+   "answer": "You must also update your mailing address with the Indiana BMV.",
+   "quote": "Please note, credentials will only be mailed to the mailing address on file with the BMV and\nwill not be forwarded. If you have temporarily or permanently changed your mailing\naddress with the United States Postal Service, you must also update this with the Indiana\nBMV.",
+   "chip": "IN § 6.9 RECEIVING YOUR CREDENTIAL BY MAIL",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0099",
+   "unit_id": "IN § 5.9",
+   "kind": "recall",
+   "prompt": "What should a driver do if the BMV requests verification of financial responsibility after an accident?",
+   "options": [
+    "Ask the insurance provider to electronically send a Certificate of Compliance to the BMV.",
+    "Ignore the request and wait for the insurance company to act without contacting them directly.",
+    "Submit a handwritten statement to the BMV confirming insurance coverage and wait for approval.",
+    "Contact the DMV directly to request a waiver of the requirement and provide personal financial details."
+   ],
+   "correct_idx": 0,
+   "answer": "Ask the insurance provider to electronically send a Certificate of Compliance to the BMV.",
+   "quote": "If you receive a request for financial responsibility verification\nfrom the BMV, do not delay in asking your insurance provider to electronically send a COC to\nthe BMV on your behalf. For more information on Financial Responsibility, see Chapter 5.",
+   "chip": "IN § 5.9 Provide Reasonable Assistance",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0100",
+   "unit_id": "IN § 1.9",
+   "kind": "recall",
+   "prompt": "Under what condition can a new Indiana resident add a motorcycle endorsement to their Indiana driver's license?",
+   "options": [
+    "After completing a motorcycle safety course",
+    "After passing the motorcycle knowledge exam",
+    "At the age of 16 or older",
+    "After holding an Indiana driver's license for one year"
+   ],
+   "correct_idx": 1,
+   "answer": "After passing the motorcycle knowledge exam",
+   "quote": "New Indiana residents who hold a valid motorcycle endorsement or motorcycle\ndriver's license from another state may add a motorcycle endorsement to their valid\nIndiana driver's license after passing the motorcycle knowledge exam.\nYour Indiana motorcycle endorsement is valid for the same period of time as your Indiana\ndriver's license.",
+   "chip": "IN § 1.9 MOTORCYCLE ENDORSEMENT",
+   "section": "license"
+  },
+  {
+   "id": "pm.0101",
+   "unit_id": "IN § 3.9",
+   "kind": "recall",
+   "prompt": "When passing another vehicle, what must a driver do before returning to the original lane?",
+   "options": [
+    "Accelerate to at least 65 mph before changing lanes to ensure safe passing.",
+    "Check behind and to the right of your vehicle for oncoming traffic before changing lanes.",
+    "Use the appropriate turn signal before returning to the lane in which you were originally driving.",
+    "Ensure that the vehicle you are passing has already moved completely out of your way before returning to your lane."
+   ],
+   "correct_idx": 2,
+   "answer": "Use the appropriate turn signal before returning to the lane in which you were originally driving.",
+   "quote": "Passing Other Vehicles\nFollow these rules when you are passing other vehicles:\nMake sure the passing lane is clear of traffic, as you must return to the right\nside of the road no less than 100 feet before any oncoming vehicle\nCheck behind and to the left of your vehicle to make sure that another vehicle is not\nattempting to pass you\nUse your turn signals to alert other drivers of your intention to change lanes\nMove into the passing lane, accelerate, and continue to move forward until\nyou can see the vehicle you are passing in your rearview mirror\nBefore returning to the lane in which you were originally driving, use the appropriate turn signal",
+   "chip": "IN § 3.9 Yellow Lane Markings",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0102",
+   "unit_id": "IN § 3.9",
+   "kind": "recall",
+   "prompt": "When preparing to change lanes on a highway, what should a driver do immediately before moving into the adjacent lane?",
+   "options": [
+    "Signal your intention to change lanes as soon as you decide to move.",
+    "Ensure there is no traffic ahead in the lane you are entering by looking in your rearview mirror.",
+    "Briefly turn your head toward the lane you are entering to check for vehicles in your blind spot.",
+    "Check your mirrors for vehicles that are preparing to pass you."
+   ],
+   "correct_idx": 2,
+   "answer": "Briefly turn your head toward the lane you are entering to check for vehicles in your blind spot.",
+   "quote": "Follow these rules when you are changing lanes:\nMake sure that there is no traffic ahead of you in the lane you would like to enter\nCheck your mirrors for any vehicles that are preparing to pass you\nBriefly turn your head toward the lane that you are entering to make sure that there is no\nvehicle in your blind spot and that there is sufficient room to move into the adjacent lane\nUse your turn signal to alert other drivers of your intention to change lanes",
+   "chip": "IN § 3.9 Yellow Lane Markings",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0103",
+   "unit_id": "IN § 3.9",
+   "kind": "recall",
+   "prompt": "You are driving on a two-lane road with a solid yellow line on your side. What should you do if you want to pass a slow-moving vehicle ahead?",
+   "options": [
+    "You may cross the line if there is no oncoming traffic for at least 10 seconds.",
+    "You can cross the line anytime it is safe to do so.",
+    "You should wait until the line changes to broken yellow before passing.",
+    "You should not cross the solid yellow line to pass, except to make a turn."
+   ],
+   "correct_idx": 3,
+   "answer": "You should not cross the solid yellow line to pass, except to make a turn.",
+   "quote": "You may cross a broken yellow line to pass another vehicle when\nit is safe, but you should not cross a solid yellow line except to turn.\nTwo-lane road with a solid yellow line Two-lane road with a broken\nyellow line for no passing zones in\none direction at a time.",
+   "chip": "IN § 3.9 Yellow Lane Markings",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0104",
+   "unit_id": "IN § 6.10",
+   "kind": "recall",
+   "prompt": "Which restriction requires a driver to use outside mirrors or a rearview camera while driving?",
+   "options": [
+    "Restriction F",
+    "Restriction C",
+    "Restriction G",
+    "Restriction B"
+   ],
+   "correct_idx": 0,
+   "answer": "Restriction F",
+   "quote": "Some of the common\nrestrictions placed on learner's permits and driver's license due to vision include:\nRestriction B: Glasses or contact lenses required when driving\nRestriction F: Outside mirrors or rearview camera required when driving\nRestriction G: Daylight driving only",
+   "chip": "IN § 6.10 RESTRICTIONS AND ENDORSEMENTS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0105",
+   "unit_id": "IN § 5.10",
+   "kind": "recall",
+   "prompt": "You notice a driver making wide turns and frequently straddling the center line. What is a clear sign that the driver may be impaired?",
+   "options": [
+    "The driver is making wide turns and straddling the center line.",
+    "The driver is maintaining a steady position in the right lane.",
+    "The driver is driving at a consistent speed and keeping both hands on the wheel.",
+    "The driver is signaling clearly and following all traffic signs."
+   ],
+   "correct_idx": 0,
+   "answer": "The driver is making wide turns and straddling the center line.",
+   "quote": "A driver may be impaired if the vehicle:\nMakes wide turns\n\n\nStraddles the center line or weaves back and forth",
+   "chip": "IN § 5.10 IMPAIRED DRIVING",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0106",
+   "unit_id": "IN § 5.10",
+   "kind": "recall",
+   "prompt": "Which factor is most directly related to determining a person's blood alcohol concentration (BAC)?",
+   "options": [
+    "The color of the driver's clothing",
+    "The type of vehicle being driven",
+    "The amount of alcohol consumed",
+    "The time of day the alcohol was consumed"
+   ],
+   "correct_idx": 2,
+   "answer": "The amount of alcohol consumed",
+   "quote": "The primary factors in determining\nan individual's blood alcohol concentration (BAC) are: the amount of alcohol consumed,\nhow quickly the alcohol is consumed, and the individual's body weight.",
+   "chip": "IN § 5.10 IMPAIRED DRIVING",
+   "section": "laws"
+  }
+ ]
+}

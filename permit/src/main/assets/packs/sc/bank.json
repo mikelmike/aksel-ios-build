@@ -1,0 +1,1341 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "sc_driver_handbook",
+ "sections": {
+  "conditions": 18,
+  "driver": 1,
+  "laws": 7,
+  "license": 21,
+  "rules": 19,
+  "signs": 5,
+  "vehicle": 7
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "SC § 6.0",
+   "kind": "recall",
+   "prompt": "If you need to contact the South Carolina Department of Motor Vehicles for assistance, which of the following is the correct way to reach them?",
+   "options": [
+    "By sending a letter to PO Box 1498, Blythewood, SC 29016",
+    "By using the AAMVA Model Driver's License Manual website",
+    "By contacting the South Carolina legislature directly",
+    "By calling 803-896-5000 or visiting dmv.sc.gov"
+   ],
+   "correct_idx": 3,
+   "answer": "By calling 803-896-5000 or visiting dmv.sc.gov",
+   "quote": "SC Department of Motor Vehicles\nPO BOX 1498\nBlythewood, SC 29016\n803-896-5000\ndmv.sc.gov\nRevised 06/2024 dmv.sc.gov\nSouth Carolina",
+   "chip": "SC § 6.0 SC Department of Motor Vehicles",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "SC § 4.0",
+   "kind": "recall",
+   "prompt": "What should a driver do if they start feeling tired while driving on a long trip?",
+   "options": [
+    "Turn on the radio to stay alert and keep driving, but make sure to take frequent breaks to stretch and move around.",
+    "Continue driving but reduce the speed significantly and try to stay focused by keeping your eyes on the road ahead.",
+    "Drink a caffeinated beverage and push through the fatigue while keeping the vehicle's air conditioning on to stay alert.",
+    "Stop driving and pull off at the next exit or rest area to take a 15 to 20 minute nap or find a place to sleep for the night."
+   ],
+   "correct_idx": 3,
+   "answer": "Stop driving and pull off at the next exit or rest area to take a 15 to 20 minute nap or find a place to sleep for the night.",
+   "quote": "If you start feeling tired stop driving and pull off\nat the next exit or rest area to take a 15 to 20\nminute nap or find a place to sleep for the night.\nTry not to drive late at night.",
+   "chip": "SC § 4.0 Distracted Driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "SC § 5.0",
+   "kind": "recall",
+   "prompt": "What is the legal consequence for a person under 21 who has any alcohol in their system while driving?",
+   "options": [
+    "It is only illegal if the person is driving with a passenger under 18.",
+    "It is only illegal if the person is visibly impaired.",
+    "It is only illegal if the person is over the legal limit.",
+    "It is illegal and violates zero tolerance laws."
+   ],
+   "correct_idx": 3,
+   "answer": "It is illegal and violates zero tolerance laws.",
+   "quote": "All states have \"zero\ntolerance\" laws (no alcohol in the circulatory system) or\nsimilar laws for drivers under the age of 21.",
+   "chip": "SC § 5.0 Alcohol, Other Drugs, and Driving",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "SC § 5.0",
+   "kind": "recall",
+   "prompt": "What should a person do if they have consumed even a small amount of alcohol before driving?",
+   "options": [
+    "Avoid driving any vehicle, even if they feel capable of operating it safely.",
+    "Let a friend who has also been drinking drive instead of them.",
+    "Drive carefully if they believe they are still in control of their actions.",
+    "Drink more alcohol to help them relax and feel more confident behind the wheel."
+   ],
+   "correct_idx": 0,
+   "answer": "Avoid driving any vehicle, even if they feel capable of operating it safely.",
+   "quote": "The best advice is not to drive a vehicle of any kind if\nyou have consumed alcohol or other drugs. Impairment\nstarts with the first drink.",
+   "chip": "SC § 5.0 Alcohol, Other Drugs, and Driving",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "SC § 1.0",
+   "kind": "recall",
+   "prompt": "Which type of license allows a driver to operate a non-commercial vehicle with a gross vehicle weight rating (GVWR) of 27,000 pounds?",
+   "options": [
+    "Class E",
+    "Class C",
+    "Class F",
+    "Class D"
+   ],
+   "correct_idx": 0,
+   "answer": "Class E",
+   "quote": "Class E: Allows you to operate non-commercial, single unit vehicles that exceed\n26,000 pounds GVW.",
+   "chip": "SC § 1.0 Permits",
+   "section": "license"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "SC § 1.0",
+   "kind": "recall",
+   "prompt": "What is required to obtain a moped license in South Carolina if you already have a valid driver's license in another classification?",
+   "options": [
+    "Passing the knowledge test and road test",
+    "Passing the road test and vision test",
+    "Passing the vision test and a written driving test",
+    "Passing the vision and knowledge test"
+   ],
+   "correct_idx": 3,
+   "answer": "Passing the vision and knowledge test",
+   "quote": "You are only required to\npass the vision and knowledge test to get a\nmoped license. Reference SC's Motorcycle and\nMoped Operator's Manual for specific\ninformation to get this type of license.",
+   "chip": "SC § 1.0 Permits",
+   "section": "license"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "SC § 3.0",
+   "kind": "recall",
+   "prompt": "When driving, you notice you have trouble seeing the sides of the road. What should you do to improve your visibility?",
+   "options": [
+    "Ignore the issue since it is normal for all drivers.",
+    "Adjust your mirrors to cover the areas you cannot see directly.",
+    "Turn your head frequently to check blind spots without using mirrors.",
+    "Rely more on your side vision and less on mirrors."
+   ],
+   "correct_idx": 1,
+   "answer": "Adjust your mirrors to cover the areas you cannot see directly.",
+   "quote": "When you are looking straight ahead in the\ndriver's seat, you have difficulty seeing the sides\nof the road.",
+   "chip": "SC § 3.0 Judgment may be slower",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "SC § 2.0",
+   "kind": "recall",
+   "prompt": "You see a round yellow warning sign with an 'X' symbol and black 'RR' letters ahead. What should you do?",
+   "options": [
+    "Continue driving at the same speed without changing your course, ignoring any potential signs of an approaching train or railroad vehicle.",
+    "Stop immediately and wait for the train to pass, even if there is no visible train or railroad vehicle in the area.",
+    "Slow down, look, and listen for a train or railroad vehicle, and be prepared to stop if a train is approaching.",
+    "Speed up to cross the railroad tracks before the train arrives, assuming there is no immediate danger from an oncoming train."
+   ],
+   "correct_idx": 2,
+   "answer": "Slow down, look, and listen for a train or railroad vehicle, and be prepared to stop if a train is approaching.",
+   "quote": "A round yellow warning sign with an \"X\" symbol\nand black \"RR\" letters is placed along the road\nbefore a highway-railroad grade\ncrossing. The sign cautions you\nto slow down, look, and listen for\na train or railroad vehicle, and be\nprepared to stop if a train is\napproaching.\nA white, X-shaped sign with \"Railroad Crossing\"\nprinted on it is located at the highway-railroad\ngrade crossing.",
+   "chip": "SC § 2.0 Railroad Crossings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "SC § 8.0",
+   "kind": "recall",
+   "prompt": "When adjusting your seat for safe driving, what is one important consideration regarding the steering wheel position?",
+   "options": [
+    "The top of the steering wheel should be aligned with the center of your chest.",
+    "The top of the steering wheel should be at least 12 inches below your shoulders.",
+    "The top of the steering wheel should be slightly higher than your shoulders for better control.",
+    "The top of the steering wheel should be no higher than the top of your shoulders."
+   ],
+   "correct_idx": 3,
+   "answer": "The top of the steering wheel should be no higher than the top of your shoulders.",
+   "quote": "The top of the steering wheel should be no\nhigher than the top of your shoulders.\nThere should be at least 10 inches between\nyour chest and the steering wheel.",
+   "chip": "SC § 8.0 Inspecting Your Vehicle",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "SC § 8.0",
+   "kind": "recall",
+   "prompt": "What should a driver do if the tire pressure gauge reading is lower than the number on the doorframe?",
+   "options": [
+    "Let air out of the tires until the numbers match.",
+    "Inflate the tires until the numbers match.",
+    "Ignore the difference and continue driving.",
+    "Replace the tires immediately."
+   ],
+   "correct_idx": 1,
+   "answer": "Inflate the tires until the numbers match.",
+   "quote": "If the number\non your gauge is lower than the number on the\ndoorframe, inflate your tires until the numbers\nmatch.",
+   "chip": "SC § 8.0 Inspecting Your Vehicle",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "SC § 5.1",
+   "kind": "recall",
+   "prompt": "Under South Carolina law, what is the minimum blood alcohol concentration (BAC) that can result in immediate suspension of driving privileges for someone under 21 years of age?",
+   "options": [
+    "0.10 percent",
+    "0.05 percent",
+    "0.02 percent",
+    "0.08 percent"
+   ],
+   "correct_idx": 2,
+   "answer": "0.02 percent",
+   "quote": "If you are under 21 years of age and register a BAC of\n0.02 percent or greater, your privilege to drive will be\nsuspended immediately for at least three months. If\nyou refuse to take the test(s) for intoxicants, you will",
+   "chip": "SC § 5.1 Alcohol and the Law",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "SC § 5.1",
+   "kind": "recall",
+   "prompt": "How can over-the-counter drugs affect a driver's ability to drive safely?",
+   "options": [
+    "Over-the-counter drugs only affect driving ability if combined with alcohol.",
+    "Over-the-counter drugs have no effect on driving ability when taken as directed.",
+    "Over-the-counter drugs improve driving ability by reducing stress.",
+    "Over-the-counter drugs can affect driving ability similarly to or worse than alcohol."
+   ],
+   "correct_idx": 3,
+   "answer": "Over-the-counter drugs can affect driving ability similarly to or worse than alcohol.",
+   "quote": "These drugs can have effects\nsimilar to, or worse than, those of alcohol. This is true\nof many prescription drugs and many of the drugs you\ncan buy over the counter without a prescription.",
+   "chip": "SC § 5.1 Alcohol and the Law",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "SC § 5.1",
+   "kind": "recall",
+   "prompt": "Under South Carolina's implied consent law, what must a driver do if a police officer requests an alcohol concentration test?",
+   "options": [
+    "Take a breath, blood, or urine test if asked by a police officer.",
+    "Request a lawyer before taking any test.",
+    "Refuse the test to avoid legal consequences.",
+    "Only take a breath test if the officer is from South Carolina."
+   ],
+   "correct_idx": 0,
+   "answer": "Take a breath, blood, or urine test if asked by a police officer.",
+   "quote": "You are\nrequired to take breath, blood,\nand urine tests if asked by a\npolice officer due to SC's\nimplied consent law. SC's\nimplied consent law is based\non the principle that when you\nget your driver's license, you have implicitly consented\nto a lawfully- requested test to determine the alcohol\ncontent of your blood, breath, or urine if suspected of\nimpaired driving.",
+   "chip": "SC § 5.1 Alcohol and the Law",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "SC § 1.1",
+   "kind": "recall",
+   "prompt": "If a driver fails the skills test for the first time, how long must they wait before being re-tested?",
+   "options": [
+    "They must wait three business days before being re-tested.",
+    "They must wait one business day before being re-tested.",
+    "They must wait seven calendar days before being re-tested.",
+    "They must wait two business days before being re-tested."
+   ],
+   "correct_idx": 3,
+   "answer": "They must wait two business days before being re-tested.",
+   "quote": "If you fail the skills test on your first attempt, you must\nwait two business days before you can be re-tested,\nregardless of age or driving experience.",
+   "chip": "SC § 1.1 Knowledge Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "SC § 1.1",
+   "kind": "recall",
+   "prompt": "If you move to South Carolina and have a valid driver's license from another state, what must you do within 45 days?",
+   "options": [
+    "Take the knowledge and skills tests immediately, regardless of your out-of-state license status.",
+    "Apply for an SC license or ID and turn in your out-of-state license.",
+    "Only apply for an SC license if your out-of-state license is expired for more than one year.",
+    "Keep your out-of-state license and apply for an SC ID after 60 days."
+   ],
+   "correct_idx": 1,
+   "answer": "Apply for an SC license or ID and turn in your out-of-state license.",
+   "quote": "Moving to South Carolina\nIf you have a valid driver's license or identification (ID)\ncard from another state and permanently move to SC,\nyou must apply for an SC license or ID within forty-five\n(45) days of moving to SC unless you are active-duty\nmilitary or an employee of the US Government. You\nmust turn in your out-of-state license or ID in order to\nreceive a new one in SC.",
+   "chip": "SC § 1.1 Knowledge Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "SC § 1.1",
+   "kind": "recall",
+   "prompt": "What must a driver do during the skills test if they are required to check their vehicle's brake lights?",
+   "options": [
+    "Take a vision test",
+    "Show your insurance card",
+    "Test your brake lights",
+    "Turn on your windshield wipers"
+   ],
+   "correct_idx": 2,
+   "answer": "Test your brake lights",
+   "quote": "During the skills test, you could be required to:\n\nTurn on your headlights, windshield wipers,\nand turn signals (including four-way flashers)\nTest your brake lights",
+   "chip": "SC § 1.1 Knowledge Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "SC § 3.1",
+   "kind": "recall",
+   "prompt": "When steering a vehicle, where should your hands be positioned on the steering wheel?",
+   "options": [
+    "Both hands gripping the steering wheel with the palms facing inward.",
+    "Both hands on the inside of the steering wheel on the same side.",
+    "One hand on the top of the steering wheel and one on the bottom.",
+    "Both hands on the outside of the steering wheel on opposite sides."
+   ],
+   "correct_idx": 3,
+   "answer": "Both hands on the outside of the steering wheel on opposite sides.",
+   "quote": "Place both hands on the outside of the steering wheel\non opposite sides. Your grip on the steering wheel\nshould be firm but gentle.",
+   "chip": "SC § 3.1 Check the vehicle",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "SC § 2.1",
+   "kind": "recall",
+   "prompt": "You see a work zone with orange signs and a flagger directing traffic. What must you do?",
+   "options": [
+    "Ignore the flagger and proceed at your own speed.",
+    "Drive around the barrier if it is not fully closed.",
+    "Stop your vehicle and wait for the workers to finish.",
+    "Follow the flagger's instructions for traffic control."
+   ],
+   "correct_idx": 3,
+   "answer": "Follow the flagger's instructions for traffic control.",
+   "quote": "In work zones, traffic may be controlled by a person\nwith a sign or flag to tell you which direction to travel or\nto slow down or stop. You must follow their instructions.",
+   "chip": "SC § 2.1 Work Zones",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "SC § 2.1",
+   "kind": "recall",
+   "prompt": "What should a driver do if there is a white line at a highway-railroad grade crossing?",
+   "options": [
+    "Stop at the white line if it is present.",
+    "Continue through the crossing without stopping.",
+    "Look for a traffic signal before deciding whether to stop.",
+    "Slow down but do not stop unless a train is approaching."
+   ],
+   "correct_idx": 0,
+   "answer": "Stop at the white line if it is present.",
+   "quote": "Stop at the white line, if it is present.\nRules of the Road 6-9",
+   "chip": "SC § 2.1 Work Zones",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "SC § 2.1",
+   "kind": "recall",
+   "prompt": "When approaching a highway-railroad grade crossing with more than one train track, what should a driver do?",
+   "options": [
+    "Rely solely on the presence of lights to determine the number of tracks.",
+    "Check for more than one track, train, or railroad vehicle at each crossing.",
+    "Assume only one train track is present unless a sign indicates otherwise.",
+    "Ignore the number of tracks since they do not affect driving safety."
+   ],
+   "correct_idx": 1,
+   "answer": "Check for more than one track, train, or railroad vehicle at each crossing.",
+   "quote": "Not all\nhighway-railroad grade\ncrossings with more than one train track will\nhave these signs, so it is important to check\nfor more than one track, train, or railroad\nvehicle at each highway-railroad grade\ncrossing.",
+   "chip": "SC § 2.1 Work Zones",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "SC § 2.1",
+   "kind": "recall",
+   "prompt": "You are approaching a highway-railroad grade crossing and need to stop for traffic. What should you do before stopping?",
+   "options": [
+    "Stop at the stop line before the railroad tracks.",
+    "Stop near the blue sign with the emergency phone number.",
+    "Stop directly on the railroad tracks to avoid blocking traffic.",
+    "Stop just beyond the railroad tracks to ensure you are not on the tracks."
+   ],
+   "correct_idx": 0,
+   "answer": "Stop at the stop line before the railroad tracks.",
+   "quote": "If you are\napproaching railroad tracks and you need to stop for\ntraffic or a signal, stop at the stop line before the\nrailroad tracks. If your vehicle ever gets stuck on a\ntrack, contact the emergency phone number listed on\nthe blue sign and provide the crossing information.",
+   "chip": "SC § 2.1 Work Zones",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "SC § 8.1",
+   "kind": "recall",
+   "prompt": "Before driving, a driver should check if their load is secured in a way that prevents any part of it from sliding, shifting, falling, or becoming airborne. Which of the following actions best fulfills this requirement?",
+   "options": [
+    "Place the load in the center of the vehicle without any restraints.",
+    "Tie the load down with straps directly to the vehicle or trailer.",
+    "Ensure the load is stacked tightly but not fastened with any ropes or nets.",
+    "Cover the load with a tarp but do not fasten it to the vehicle."
+   ],
+   "correct_idx": 1,
+   "answer": "Tie the load down with straps directly to the vehicle or trailer.",
+   "quote": "A load must be securely fastened and is\nonly considered secure when nothing can slide, shift,\nfall, or sift onto the roadway or become airborne.\nTo secure a load in or on your vehicle or trailer:",
+   "chip": "SC § 8.1 Before You Drive 4-8",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "SC § 6.2",
+   "kind": "recall",
+   "prompt": "What is a requirement for someone who is not a U.S. citizen applying for a beginner's permit in South Carolina?",
+   "options": [
+    "Providing a valid U.S. passport as the only form of identification.",
+    "Passing the road test before holding the permit for 180 days.",
+    "Applying at a branch office that processes applications for international customers.",
+    "Being at least 16 years old and having completed a driver education course."
+   ],
+   "correct_idx": 2,
+   "answer": "Applying at a branch office that processes applications for international customers.",
+   "quote": "If you are not a US citizen, you may apply for an SC\nbeginner's permit, driver's license, or identification card\nat one of the branch offices that processes applications\nfor international customers. Reference the\nInternational Customers' Checklist (SCDMV form MV-\n94) for a complete list of required documents.",
+   "chip": "SC § 6.2 International Customers' Checklist (SCDMV form MV-",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "SC § 6.2",
+   "kind": "recall",
+   "prompt": "If you are 17 years old and applying for your first driver's license in South Carolina, how long must you hold a beginner's permit before you can take the skills test for full driving privileges?",
+   "options": [
+    "You must hold a beginner's permit for exactly 180 days.",
+    "You must hold a beginner's permit for at least 120 days.",
+    "You must hold a beginner's permit for more than 180 days.",
+    "You must hold a beginner's permit for less than 180 days."
+   ],
+   "correct_idx": 2,
+   "answer": "You must hold a beginner's permit for more than 180 days.",
+   "quote": "SC Code 56-1-100 and -110\nFirst-Time Driver's License\nIf you are 17 or older and applying for your first driver's\nlicense you must hold a beginner's permit for more than\n180 days before attempting to take the skills test for full\ndriving privileges.",
+   "chip": "SC § 6.2 International Customers' Checklist (SCDMV form MV-",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "SC § 5.2",
+   "kind": "recall",
+   "prompt": "What should a driver know about combining alcohol with over-the-counter drugs when driving?",
+   "options": [
+    "Combining alcohol with over-the-counter drugs is legal as long as you are under 21.",
+    "Combining alcohol with over-the-counter drugs is safe if you feel alert.",
+    "Combining alcohol with over-the-counter drugs can multiply their effects and impair driving ability.",
+    "Combining alcohol with over-the-counter drugs only affects your vision, not your reflexes."
+   ],
+   "correct_idx": 2,
+   "answer": "Combining alcohol with over-the-counter drugs can multiply their effects and impair driving ability.",
+   "quote": "Never drink alcohol while you are taking other drugs,\nincluding prescription or over-the-counter drugs. These\ndrugs could multiply the effects of alcohol or have\nadditional effects of their own.",
+   "chip": "SC § 5.2 Manual excerpt 3",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "SC § 5.2",
+   "kind": "recall",
+   "prompt": "What should a driver do before taking an over-the-counter drug if they are unsure whether it is safe to drive while taking it?",
+   "options": [
+    "Ignore the label and assume it is safe to drive.",
+    "Ask a doctor or pharmacist about any known side effects.",
+    "Take the drug and see how it affects them.",
+    "Check the label for warnings about its effect on driving."
+   ],
+   "correct_idx": 1,
+   "answer": "Ask a doctor or pharmacist about any known side effects.",
+   "quote": "If you are not\nsure if it is safe to take the drug and drive, ask your\ndoctor or pharmacist about any known side effects.\nPrescription Drugs",
+   "chip": "SC § 5.2 Manual excerpt 3",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "SC § 1.2",
+   "kind": "recall",
+   "prompt": "If you are moving to South Carolina temporarily, what must you do to legally drive in the state?",
+   "options": [
+    "You must apply for an SC driver's license within 30 days.",
+    "You must have a valid out-of-state driver's license.",
+    "You must surrender your current license to the SCDMV before driving.",
+    "You must register your vehicle with the SCDMV immediately."
+   ],
+   "correct_idx": 1,
+   "answer": "You must have a valid out-of-state driver's license.",
+   "quote": "However, you must have a valid out-of-state license to\ndrive in SC.",
+   "chip": "SC § 1.2 The Driver's License 1-14",
+   "section": "license"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "SC § 3.2",
+   "kind": "recall",
+   "prompt": "When using hand-to-hand steering during normal driving, where should the left hand be positioned on the steering wheel?",
+   "options": [
+    "Between 1 and 2 o'clock",
+    "Between 7 and 8 o'clock",
+    "Between 9 and 10 o'clock",
+    "Between 11 and 12 o'clock"
+   ],
+   "correct_idx": 1,
+   "answer": "Between 7 and 8 o'clock",
+   "quote": "When using\nhand-to-hand steering your left hand grasps the wheel\nbetween 7 and 8 o'clock and your right hand grasps the\nwheel between 4 and 5 o'clock. Depending on the\ndirection of the turn, your right or left hand pushes the\nwheel up and the opposite hand slides up, grasps the\nwheel and pulls down to continue the turn.",
+   "chip": "SC § 3.2 Windshield & Visibility",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "SC § 3.2",
+   "kind": "recall",
+   "prompt": "What is the recommended steering wheel grip position to reduce muscle stress and prevent lane weaving?",
+   "options": [
+    "Left hand between 9 and 11 o'clock, right hand between 1 and 3 o'clock",
+    "Left hand between 7 and 9 o'clock, right hand between 3 and 5 o'clock",
+    "Left hand between 8 and 10 o'clock, right hand between 2 and 4 o'clock",
+    "Left hand between 10 and 12 o'clock, right hand between 2 and 4 o'clock"
+   ],
+   "correct_idx": 1,
+   "answer": "Left hand between 7 and 9 o'clock, right hand between 3 and 5 o'clock",
+   "quote": "With your left hand positioned in\nthe area between 7 and 9 o'clock\nand your right hand positioned in\nthe area between 3 and 5 o'clock\nthere tends to be less muscle\nstress; therefore, less steering to\ncause any weaving in a lane.",
+   "chip": "SC § 3.2 Windshield & Visibility",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "SC § 3.2",
+   "kind": "recall",
+   "prompt": "When driving, where should your left hand be positioned on the steering wheel?",
+   "options": [
+    "At the 7 to 9 o'clock position",
+    "At the 1 to 3 o'clock position",
+    "At the 2 to 4 o'clock position",
+    "At the 10 to 12 o'clock position"
+   ],
+   "correct_idx": 0,
+   "answer": "At the 7 to 9 o'clock position",
+   "quote": "Place your left hand at the 7 to 9 o'clock\nposition and your right hand at the 3 to 5 o'clock\nposition. Your grip should be firm but not too tight.",
+   "chip": "SC § 3.2 Windshield & Visibility",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "SC § 8.2",
+   "kind": "recall",
+   "prompt": "If your vehicle's engine suddenly shuts off while driving, what should you do first?",
+   "options": [
+    "Turn on the emergency flashers and stop the vehicle right away.",
+    "Brake hard to stop the vehicle immediately.",
+    "Keep a strong grip on the steering wheel and look for an escape path.",
+    "Shift to neutral and try to restart the engine immediately."
+   ],
+   "correct_idx": 2,
+   "answer": "Keep a strong grip on the steering wheel and look for an escape path.",
+   "quote": "Power Failure\nIf the engine shuts off while you are driving:\n1) Keep a strong grip on the steering wheel. Be\naware that the steering wheel may be difficult\nto turn, but it is still able to be turned.\n2) Look for an escape path.",
+   "chip": "SC § 8.2 Parking",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "SC § 8.2",
+   "kind": "recall",
+   "prompt": "What should a driver do immediately after a tire blows out while driving?",
+   "options": [
+    "Brake hard to bring the vehicle to a quick stop.",
+    "Immediately pull over and change the tire on the road.",
+    "Steer sharply in the direction of the blowout to regain control.",
+    "Grip the steering wheel firmly and keep the vehicle going straight."
+   ],
+   "correct_idx": 3,
+   "answer": "Grip the steering wheel firmly and keep the vehicle going straight.",
+   "quote": "If a tire blows out or suddenly\ngoes flat:\n1) Grip the steering wheel firmly and keep the\nvehicle going straight.\n2) Slow down gradually.",
+   "chip": "SC § 8.2 Parking",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "SC § 8.2",
+   "kind": "recall",
+   "prompt": "If your brakes stop working while driving, what should you do first?",
+   "options": [
+    "Ignore the warning light and keep driving as usual.",
+    "Continue driving to the nearest service station.",
+    "Turn off the engine and immediately stop on the roadway.",
+    "Use the parking brake slowly to help slow the vehicle down."
+   ],
+   "correct_idx": 3,
+   "answer": "Use the parking brake slowly to help slow the vehicle down.",
+   "quote": "In the event your brakes stop\nworking while driving:\nUse the parking brake. Pull on the parking brake\nhandle in the center console or push the parking\nbrake foot pedal slowly so you will not lock the\nrear wheels and cause a skid. Be ready to\nrelease the parking brake if the vehicle does\nstart to skid.",
+   "chip": "SC § 8.2 Parking",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "SC § 6.3",
+   "kind": "recall",
+   "prompt": "Which of the following must be true for a 16-year-old applying for their first driver's license in South Carolina?",
+   "options": [
+    "They must have practiced driving for at least 40 hours, including ten hours of night driving with a sibling.",
+    "They must have practiced driving for at least 30 hours, including ten hours of night driving with a parent or legal guardian.",
+    "They must have practiced driving for at least 40 hours, including ten hours of night driving with a parent or legal guardian.",
+    "They must have practiced driving for at least 40 hours, including ten hours of night driving with a friend."
+   ],
+   "correct_idx": 2,
+   "answer": "They must have practiced driving for at least 40 hours, including ten hours of night driving with a parent or legal guardian.",
+   "quote": "You have practiced driving for at least 40 hours,\nincluding ten hours of night driving with one of\nthe individuals listed below:\n1) Your father\n2) Your mother\n3) Your legal guardian\n4) An individual who has custody, care, and\ncontrol of you\n5) A person with written approval by the\nDepartment of Social Services.",
+   "chip": "SC § 6.3 The Driver's License 1-6",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "SC § 6.3",
+   "kind": "recall",
+   "prompt": "What must a 15-year-old driver do to earn full driving privileges after obtaining a conditional license?",
+   "options": [
+    "Complete a driver's education course and pass the vision test while maintaining a clean driving record for six months",
+    "Drive unsupervised for six months without any violations and complete a defensive driving course",
+    "Pass a written exam and complete 50 hours of supervised driving while adhering to all nighttime driving restrictions",
+    "Hold the conditional license for one year with no traffic offenses and no at-fault collisions"
+   ],
+   "correct_idx": 3,
+   "answer": "Hold the conditional license for one year with no traffic offenses and no at-fault collisions",
+   "quote": "You will earn full\ndriving privileges once you have held your conditional\nlicense for one year with no traffic offenses and no at-fault in any collisions.",
+   "chip": "SC § 6.3 The Driver's License 1-6",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "SC § 1.3",
+   "kind": "recall",
+   "prompt": "Which of the following is a requirement for renewing a driver's license online in South Carolina?",
+   "options": [
+    "You must submit a completed application form by mail along with your payment, which is only required if you are not renewing online.",
+    "An SC-licensed eye care professional must electronically submit a Certificate of Vision Examination through SCDMV's online portal.",
+    "You must schedule an in-person appointment at a local SCDMV office before starting the renewal process, which is not required for online renewals.",
+    "You must provide a notarized statement confirming your identity during the renewal process, but only if you are renewing in person at an SCDMV office."
+   ],
+   "correct_idx": 1,
+   "answer": "An SC-licensed eye care professional must electronically submit a Certificate of Vision Examination through SCDMV's online portal.",
+   "quote": "You must have an SC-licensed eye care\nprofessional electronically submit a Certificate\nof Vision Examination, dated within the past 36\nmonths, through SCDMV's online portal.\nTo renew your Driver's License online at\ndmv.sc.gov, you must provide identifying information\nto log in.",
+   "chip": "SC § 1.3 Certificate of Vision Examination through SCDMV's",
+   "section": "license"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "SC § 1.3",
+   "kind": "recall",
+   "prompt": "If you are a US citizen in South Carolina and want to renew your driver's license by mail, what is the maximum length of time your new license will be valid for?",
+   "options": [
+    "Three years",
+    "Ten years",
+    "Five years",
+    "Eight years"
+   ],
+   "correct_idx": 3,
+   "answer": "Eight years",
+   "quote": "If you are a US citizen, you may choose to renew your\ndriver's license through the mail for an eight-year\nlicense. If you are not a US citizen, you cannot renew\nyour driver's license by mail.",
+   "chip": "SC § 1.3 Certificate of Vision Examination through SCDMV's",
+   "section": "license"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "SC § 8.3",
+   "kind": "recall",
+   "prompt": "If a trailer begins to sway or whip while being towed, what should the driver do first?",
+   "options": [
+    "Increase speed to counteract the swaying motion.",
+    "Apply the brakes immediately to stabilize the trailer.",
+    "Steer straight and reduce speed gradually.",
+    "Check the cargo and reload if necessary immediately."
+   ],
+   "correct_idx": 2,
+   "answer": "Steer straight and reduce speed gradually.",
+   "quote": "If the trailer begins to sway or whip, steer straight and\nreduce speed gradually; do not apply the brakes.\nNever increase speed.",
+   "chip": "SC § 8.3 Manual excerpt 4",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "SC § 6.4",
+   "kind": "recall",
+   "prompt": "Under what condition can a 16-year-old with a special restricted license have more than two passengers under 21 in the vehicle?",
+   "options": [
+    "If a licensed adult who is at least 21 is present in the vehicle.",
+    "If the driver is transporting passengers to a job interview.",
+    "If the passengers are siblings who live in the same household.",
+    "If the driver is driving during the daytime hours."
+   ],
+   "correct_idx": 0,
+   "answer": "If a licensed adult who is at least 21 is present in the vehicle.",
+   "quote": "You cannot have more than two passengers\nunder 21 in the vehicle with you unless you are\nwith a licensed adult who is at least 21. The only\nexception is if you are transporting family\nmembers or students to and from school.",
+   "chip": "SC § 6.4 Manual excerpt 5",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "SC § 6.4",
+   "kind": "recall",
+   "prompt": "A 16-year-old with a special restricted license and a waiver is driving to work after 10 p.m. What is the latest time they can legally drive alone?",
+   "options": [
+    "They can drive alone until 1 a.m.",
+    "They can drive alone until 11:30 p.m.",
+    "They can drive alone until 12:30 a.m.",
+    "They can drive alone until midnight."
+   ],
+   "correct_idx": 3,
+   "answer": "They can drive alone until midnight.",
+   "quote": "The special restricted\nlicense with a waiver allows you to drive by yourself\nuntil midnight if you work or participate in certain\nextracurricular activities. The waiver will not allow you\nto drive after midnight.",
+   "chip": "SC § 6.4 Manual excerpt 5",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "SC § 1.4",
+   "kind": "recall",
+   "prompt": "When renewing a driver's license by mail in South Carolina, what must you include with your application if your vision examination was performed by an out-of-state licensed eye care professional?",
+   "options": [
+    "A completed Application for a Beginner's Permit.",
+    "A copy of your current driver's license photograph and signature.",
+    "The Certificate of Vision Examination receipt number from an SC-licensed eye care professional.",
+    "The Certificate of Vision Examination with the renewal application."
+   ],
+   "correct_idx": 3,
+   "answer": "The Certificate of Vision Examination with the renewal application.",
+   "quote": "Include\nthe Certificate of Vision Examination receipt number if\nperformed by an SC-licensed eye care professional. If\nperformed by an out-of-state licensed eye care\nprofessional, include the Certificate of Vision\nExamination with the renewal application.",
+   "chip": "SC § 1.4 Application for a Beginner's Permit, Driver's License,",
+   "section": "license"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "SC § 1.4",
+   "kind": "recall",
+   "prompt": "If your South Carolina driver's license has been expired for six months, what must you do to renew it?",
+   "options": [
+    "You must take a vision, knowledge, and skills test at an SCDMV branch.",
+    "You must pay $25 and provide proof of insurance to renew it.",
+    "You must provide a Certificate of Vision Examination from an out-of-state eye care professional.",
+    "You may renew it at an SCDMV branch without testing."
+   ],
+   "correct_idx": 3,
+   "answer": "You may renew it at an SCDMV branch without testing.",
+   "quote": "If your\nlicense has been expired for nine months or less, you\nmay renew it at an SCDMV branch without testing.\nIf your driver's license is expired for more than nine\nmonths, you must visit an SCDMV branch, pass a\nvision, knowledge, and a skills test, provide current\nproof of address, and any proof of identity documents\nthat may not be on file.",
+   "chip": "SC § 1.4 Application for a Beginner's Permit, Driver's License,",
+   "section": "license"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "SC § 3.4",
+   "kind": "recall",
+   "prompt": "You are at a four-way intersection controlled by stop signs, and you arrive at the same time as another driver. Who should yield the right-of-way?",
+   "options": [
+    "The driver on your right should yield the right-of-way.",
+    "The driver on your left should yield the right-of-way.",
+    "The driver who is already in the intersection should yield the right-of-way.",
+    "The driver who arrived first should yield the right-of-way."
+   ],
+   "correct_idx": 0,
+   "answer": "The driver on your right should yield the right-of-way.",
+   "quote": "Rules of the Road 6-2\ndrivers in the opposing traffic lane when you are\nmaking a left turn;\nthe driver on\nyour right at a\nfour-way\nintersection\ncontrolled by\nstop signs if\nboth of you\narrive at the\nintersection at\nthe same time\n(see Same",
+   "chip": "SC § 3.4 Vehicle Control",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "SC § 6.5",
+   "kind": "recall",
+   "prompt": "What must a driver do to take advantage of full driving privileges after receiving a special restricted license with a waiver?",
+   "options": [
+    "Submit a completed application form to the SCDMV",
+    "Display the license in a visible location in the vehicle",
+    "Keep the license wrapped in the sleeve received in the mail",
+    "Register the license with the SCDMV online portal"
+   ],
+   "correct_idx": 2,
+   "answer": "Keep the license wrapped in the sleeve received in the mail",
+   "quote": "You must\nkeep your license in this sleeve to take advantage of\nyour full driving privileges. For more information,\nreference SCDMV's brochure Ready for the Road?",
+   "chip": "SC § 6.5 Complete the Application for a Beginner's",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "SC § 6.5",
+   "kind": "recall",
+   "prompt": "What is allowed in the knowledge test area during the special restricted license with a waiver process?",
+   "options": [
+    "Written materials can be brought in if they are not in the test taker's possession.",
+    "A cell phone may be used as long as it is not turned on.",
+    "No electronic devices or written materials are allowed in the knowledge test area.",
+    "A laptop may be used if it is not connected to the internet."
+   ],
+   "correct_idx": 2,
+   "answer": "No electronic devices or written materials are allowed in the knowledge test area.",
+   "quote": "Written material or electronic devices of any kind\nare not allowed in the knowledge test area.",
+   "chip": "SC § 6.5 Complete the Application for a Beginner's",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "SC § 1.5",
+   "kind": "recall",
+   "prompt": "Under South Carolina law, what happens if a driver who is 17 or older accumulates six or more points on their driving record?",
+   "options": [
+    "You will receive a warning but no further action will be taken.",
+    "Your license will be suspended immediately.",
+    "The SCDMV will send you a letter to drive more carefully.",
+    "You will be required to attend a defensive driving course."
+   ],
+   "correct_idx": 2,
+   "answer": "The SCDMV will send you a letter to drive more carefully.",
+   "quote": "If you are 17 or older and have six or more points on\nyour driving record, the SCDMV will send you a letter\nto drive more carefully. If your point total reaches 12 or\nmore, your license will be suspended.",
+   "chip": "SC § 1.5 Manual excerpt 6",
+   "section": "license"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "SC § 1.5",
+   "kind": "recall",
+   "prompt": "Under South Carolina law, which of the following is a valid way to reduce points on a driver's license after a violation?",
+   "options": [
+    "Attending a defensive driving course that is not certified by the SCDMV but is offered by a local community college.",
+    "Taking an online defensive driving course that is approved by the National Safety Council.",
+    "Paying a fine for the violation and requesting a point reduction through the court system.",
+    "Completing an eight-hour classroom defensive driving course offered by an SCDMV-certified school in South Carolina."
+   ],
+   "correct_idx": 3,
+   "answer": "Completing an eight-hour classroom defensive driving course offered by an SCDMV-certified school in South Carolina.",
+   "quote": "The course must be eight hours of classroom\ntraining.\n\nThe course must be taken after the date of\nviolation(s).",
+   "chip": "SC § 1.5 Manual excerpt 6",
+   "section": "license"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "SC § 3.5",
+   "kind": "recall",
+   "prompt": "You are approaching a traffic light that turns yellow. What should you do if you are already in the intersection?",
+   "options": [
+    "Clear the intersection as quickly as possible.",
+    "Continue through the intersection without changing speed.",
+    "Slow down and prepare to stop before the crosswalk.",
+    "Stop immediately and wait for the green light."
+   ],
+   "correct_idx": 0,
+   "answer": "Clear the intersection as quickly as possible.",
+   "quote": "If you are already in the intersection, clear the\nintersection as quickly as possible. You must observe\nand allow for errors made by other drivers - side, front\nand rear - when you are approaching a yellow light.",
+   "chip": "SC § 3.5 Rules of the Road 6-3",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "SC § 3.5",
+   "kind": "recall",
+   "prompt": "You approach an intersection with a flashing red traffic light. What must you do before entering the intersection?",
+   "options": [
+    "Turn right without stopping, as flashing red lights only apply to left turns.",
+    "Slow down and proceed with caution, preparing to stop for any traffic entering the intersection.",
+    "Stop behind the stop line, crosswalk, or intersection and yield the right-of-way if applicable.",
+    "Continue through the intersection without stopping, as the light is not solid red."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop behind the stop line, crosswalk, or intersection and yield the right-of-way if applicable.",
+   "quote": "Flashing RED Traffic Light--This means you must\nstop behind a stop line, crosswalk, or intersection",
+   "chip": "SC § 3.5 Rules of the Road 6-3",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "SC § 3.5",
+   "kind": "recall",
+   "prompt": "You approach an intersection with a traffic signal that has only a green light. What should you do?",
+   "options": [
+    "Ignore the light and continue driving as usual.",
+    "Turn right without stopping, as the green light allows all movement.",
+    "Proceed through the intersection only if it is clear to do so, with caution.",
+    "Stop immediately and wait for a red light to appear."
+   ],
+   "correct_idx": 2,
+   "answer": "Proceed through the intersection only if it is clear to do so, with caution.",
+   "quote": "GREEN Traffic Light--This means you may go\nthrough the intersection if it is clear to do so, with\ncaution.",
+   "chip": "SC § 3.5 Rules of the Road 6-3",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "SC § 6.6",
+   "kind": "recall",
+   "prompt": "What should a first-time applicant be prepared for if they take the skills test through a third-party tester?",
+   "options": [
+    "They could be randomly selected to retake the skills test before receiving their license.",
+    "They will automatically receive their license after passing the test once.",
+    "They will not be required to take any additional tests after the initial skills test.",
+    "They will be exempt from the knowledge test if they pass the skills test."
+   ],
+   "correct_idx": 0,
+   "answer": "They could be randomly selected to retake the skills test before receiving their license.",
+   "quote": "You can find a list of these third-party testers\nthat participate in the One Stop Driver Training\nPrograms on SCDMV's website\ndmv.sc.gov\nNOTICE: Be prepared because you could be randomly\nselected by the SCDMV to pass the skills test again\nbefore you are issued a driver's license (SC Code 56-\n1-15).",
+   "chip": "SC § 6.6 SCDMV",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "SC § 6.6",
+   "kind": "recall",
+   "prompt": "Which of the following must be in working condition in a vehicle before a driver can legally operate it in South Carolina?",
+   "options": [
+    "The vehicle's radio must be in working condition.",
+    "The vehicle's headlights and brakes must be in working condition.",
+    "The vehicle's power windows must be in working condition.",
+    "The vehicle's air conditioning must be in working condition."
+   ],
+   "correct_idx": 1,
+   "answer": "The vehicle's headlights and brakes must be in working condition.",
+   "quote": "The vehicle must be safe and have all of\nthe following in working condition:\nHeadlights & Brakes",
+   "chip": "SC § 6.6 SCDMV",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "SC § 6.6",
+   "kind": "recall",
+   "prompt": "Which of the following is required for someone applying for a motorcycle license for the first time?",
+   "options": [
+    "A skills test and a knowledge test, but not a vision test",
+    "A vision test, a knowledge test, and a skills test",
+    "A vision test and a skills test, but not a knowledge test",
+    "A vision test and a knowledge test, but not a skills test"
+   ],
+   "correct_idx": 1,
+   "answer": "A vision test, a knowledge test, and a skills test",
+   "quote": "The first test for every type of license includes a vision,\nknowledge, and skills test, except for a moped license.",
+   "chip": "SC § 6.6 SCDMV",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "SC § 1.6",
+   "kind": "recall",
+   "prompt": "Under what condition is a provisional driver's license not available for a DUI or DUAC violation in South Carolina?",
+   "options": [
+    "If the DUI or DUAC violation occurred on or after May 19, 2024",
+    "If the DUI or DUAC violation occurred before May 19, 2024",
+    "If the DUI or DUAC violation occurred before October 1, 2014",
+    "If the DUI or DUAC violation occurred on or after October 1, 2014"
+   ],
+   "correct_idx": 0,
+   "answer": "If the DUI or DUAC violation occurred on or after May 19, 2024",
+   "quote": "The provisional DL is not available for any DUI\nor DUAC that takes place on or after May 19,\n2024.\nRoute Restricted Driver's License",
+   "chip": "SC § 1.6 License Reinstatement",
+   "section": "license"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "SC § 1.6",
+   "kind": "recall",
+   "prompt": "If your driving privileges are suspended due to a first offense DUI, under what condition might you be eligible for a six-month provisional driver's license?",
+   "options": [
+    "You must pay all reinstatement fees in full before applying.",
+    "You must complete a defensive driving course before applying.",
+    "You must be under the age of 21 at the time of the violation.",
+    "You must have or have had a valid SC driver's license or be exempt."
+   ],
+   "correct_idx": 3,
+   "answer": "You must have or have had a valid SC driver's license or be exempt.",
+   "quote": "If your driving privileges are suspended for first offense\nDriving Under the Influence (DUI) or Driving with an\nUnlawful Alcohol Concentration (DUAC), you may be\neligible for a six-month provisional driver's license as\nlong as you meet all of the following requirements,\nbased on when the violation happened:\nYou must have or have had a valid SC driver's\nlicense or be exempt.",
+   "chip": "SC § 1.6 License Reinstatement",
+   "section": "license"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "SC § 1.6",
+   "kind": "recall",
+   "prompt": "If your license is in danger of being suspended and you take a defensive driving course, when must you complete it to avoid the suspension?",
+   "options": [
+    "After the suspension has been fully served",
+    "At the same time the suspension begins",
+    "After the suspension begins but before the suspension ends",
+    "Before the suspension begins"
+   ],
+   "correct_idx": 3,
+   "answer": "Before the suspension begins",
+   "quote": "If you take a defensive driving course because\nyour license is in danger of being suspended,\nyou must complete the course before the\nsuspension begins. Once the suspension\nbegins, the point reduction will not cancel or\nreduce the suspension.",
+   "chip": "SC § 1.6 License Reinstatement",
+   "section": "license"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "SC § 3.6",
+   "kind": "recall",
+   "prompt": "What should a driver do when approaching a work zone with a Barrel Cone Tube Barrier sign?",
+   "options": [
+    "Increase speed to clear the area quickly.",
+    "Tailgate the vehicle ahead to maintain traffic flow.",
+    "Ignore the sign and proceed at the posted speed limit.",
+    "Reduce speed and be prepared to stop suddenly."
+   ],
+   "correct_idx": 3,
+   "answer": "Reduce speed and be prepared to stop suddenly.",
+   "quote": "Barrel Cone Tube Barrier Road Closed\nGive construction workers a \"brake.\" Reduce your\nspeed in work zones and be prepared to stop suddenly.\nDo not tailgate in work zones.",
+   "chip": "SC § 3.6 Barrel Cone Tube Barrier Road Closed",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "SC § 6.7",
+   "kind": "recall",
+   "prompt": "Under South Carolina law, where may a person legally operate a golf cart during the day?",
+   "options": [
+    "On highways with posted speed limits of fifty-five miles per hour or more.",
+    "Within four miles of the address listed on the registration certificate.",
+    "On any public road within the city limits of a municipality.",
+    "Within four miles of the entrance to a public park."
+   ],
+   "correct_idx": 1,
+   "answer": "Within four miles of the address listed on the registration certificate.",
+   "quote": "You may operate a golf cart during the day\nas follows:\nwithin four miles of the address on the\nregistration certificate",
+   "chip": "SC § 6.7 Golf Carts",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "SC § 1.7",
+   "kind": "recall",
+   "prompt": "Under what condition may a person be eligible for a route-restricted license in South Carolina?",
+   "options": [
+    "If they have been suspended for not paying child support or driving under suspension (1st or 2nd offense within five years)",
+    "If they have completed a driver education course, and have no prior traffic violations on their record",
+    "If they have never been convicted of a traffic violation, and have held a valid driver's license for at least ten years",
+    "If they have a suspended license due to a DUI conviction within the last year, and have completed a substance abuse program as required by the court"
+   ],
+   "correct_idx": 0,
+   "answer": "If they have been suspended for not paying child support or driving under suspension (1st or 2nd offense within five years)",
+   "quote": "If you have been suspended for not paying child\nsupport or driving under suspension (1st or 2nd\noffense within five years), you may be eligible for\nmore than one route restricted license in your lifetime.",
+   "chip": "SC § 1.7 The Driver's License 1-22",
+   "section": "license"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "SC § 1.7",
+   "kind": "recall",
+   "prompt": "Under what condition can a non-US citizen obtain a driver's license in South Carolina?",
+   "options": [
+    "If they have permanent resident alien status.",
+    "If they are visiting on a tourist visa.",
+    "If they have a valid visa from another country.",
+    "If they are enrolled in a temporary work program."
+   ],
+   "correct_idx": 0,
+   "answer": "If they have permanent resident alien status.",
+   "quote": "If you are not a US citizen, you are not eligible for this\nlicense unless you have permanent resident alien\nstatus.",
+   "chip": "SC § 1.7 The Driver's License 1-22",
+   "section": "license"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "SC § 1.7",
+   "kind": "recall",
+   "prompt": "What must a person do if their license suspension is rescinded or overturned and they have a temporary alcohol license (TAL)?",
+   "options": [
+    "Apply for a regular license immediately without returning the TAL.",
+    "Donate the TAL to a local SCDMV office.",
+    "Keep the TAL until the suspension is fully resolved.",
+    "Return the TAL before applying for a regular license."
+   ],
+   "correct_idx": 3,
+   "answer": "Return the TAL before applying for a regular license.",
+   "quote": "If your suspension is rescinded or overturned, you\nmust return the TAL before you are able to apply for\nyour regular license.",
+   "chip": "SC § 1.7 The Driver's License 1-22",
+   "section": "license"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "SC § 3.7",
+   "kind": "recall",
+   "prompt": "When may a driver legally pass another vehicle on a two-direction roadway?",
+   "options": [
+    "When the dashed line is on the driver's side of the road",
+    "When the solid line is on the driver's side of the road",
+    "When the center line is painted yellow",
+    "When the center line is painted white"
+   ],
+   "correct_idx": 0,
+   "answer": "When the dashed line is on the driver's side of the road",
+   "quote": "Two-direction roadway--\npassing permitted when\ndashed line is on your side\nRules of the Road 6-14",
+   "chip": "SC § 3.7 Interstate Route US Route State Route",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "SC § 3.7",
+   "kind": "recall",
+   "prompt": "What is the intended use of a secondary system road in a rural area?",
+   "options": [
+    "It is reserved for pedestrians and cyclists only and is not intended for use by motor vehicles in rural areas.",
+    "It is not intended as a through route and should not normally be used by drivers unfamiliar with the area.",
+    "It is designed for high-speed travel between major cities and is often used by through traffic despite being in rural areas.",
+    "It is primarily used for emergency vehicle access only and is not available for regular traffic use in rural regions."
+   ],
+   "correct_idx": 1,
+   "answer": "It is not intended as a through route and should not normally be used by drivers unfamiliar with the area.",
+   "quote": "Secondary system roads are local roads built to serve\ntraffic in both rural and urban areas. In rural areas they\nare not intended as through routes and should not\nnormally be used by drivers who are not familiar with\nthe area.",
+   "chip": "SC § 3.7 Interstate Route US Route State Route",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "SC § 3.7",
+   "kind": "recall",
+   "prompt": "What should a driver do to avoid getting lost on an unfamiliar route during a trip?",
+   "options": [
+    "Assume all secondary roads are clearly marked on state primary system maps.",
+    "Rely only on the route number signs once the trip has already begun.",
+    "Ignore route number signs and follow local landmarks instead.",
+    "Use a road map or GPS device to determine the route before starting the trip."
+   ],
+   "correct_idx": 3,
+   "answer": "Use a road map or GPS device to determine the route before starting the trip.",
+   "quote": "When planning a\ntrip, use a road map or GPS device to determine the\nroute. During the trip, follow the route signs to prevent\ngetting lost in an unfamiliar area.",
+   "chip": "SC § 3.7 Interstate Route US Route State Route",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "SC § 6.8",
+   "kind": "recall",
+   "prompt": "When adjusting the left side mirror, where should the driver position their head to ensure proper visibility?",
+   "options": [
+    "Rest the head against the closed window on the left side of the vehicle.",
+    "Hold the head above the center console while adjusting the mirror.",
+    "Place the head against the right side window for better alignment.",
+    "Lean forward so the head is directly below the rearview mirror."
+   ],
+   "correct_idx": 0,
+   "answer": "Rest the head against the closed window on the left side of the vehicle.",
+   "quote": "To set the left side mirror, the driver must rest\nhis or her head against the closed window on\nthe left and adjust the mirror so the rear edge of\nthe vehicle barely shows.",
+   "chip": "SC § 6.8 Adjusting Your Mirrors",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "SC § 6.8",
+   "kind": "recall",
+   "prompt": "When adjusting your head restraint, where should it be positioned to best prevent whiplash?",
+   "options": [
+    "So that it is positioned below the level of your shoulders",
+    "So that it is level with the top of your ears",
+    "So that it contacts the back of your head",
+    "So that it is fully extended upward"
+   ],
+   "correct_idx": 2,
+   "answer": "So that it contacts the back of your head",
+   "quote": "Adjust head restraints so the head\nrestraint contacts the back of your head and not\nbelow the level of your ears.",
+   "chip": "SC § 6.8 Adjusting Your Mirrors",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "SC § 3.8",
+   "kind": "recall",
+   "prompt": "When approaching an intersection with no stop line or crosswalk markings, where must you stop?",
+   "options": [
+    "Behind the stop line if one is present, even if there is no crosswalk, but only if the crosswalk is clearly marked.",
+    "At the center line of the roadway if there is no crosswalk or stop line, but only if there is no visible traffic in either direction.",
+    "Before the crosswalk if it is marked but not visible, even though there is no stop line present.",
+    "At the point nearest the intersection where you can see in both directions without entering the cross traffic in front of you."
+   ],
+   "correct_idx": 3,
+   "answer": "At the point nearest the intersection where you can see in both directions without entering the cross traffic in front of you.",
+   "quote": "When required to stop because of\na sign or signal you must stop behind the stop line or\ncrosswalk, but if there are neither, then you must stop\nat the point nearest the intersection where you can see\nin both directions without entering the cross traffic in\nfront of you. You must yield to pedestrians entering or\nin a crosswalk.",
+   "chip": "SC § 3.8 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "SC § 3.8",
+   "kind": "recall",
+   "prompt": "When making a right turn, from which part of your lane should you begin the turn?",
+   "options": [
+    "The right-most portion of your lane",
+    "The left-most portion of your lane",
+    "The center of your lane",
+    "The farthest point along the intended path"
+   ],
+   "correct_idx": 0,
+   "answer": "The right-most portion of your lane",
+   "quote": "Always turn right from the right-most portion of\nyour lane.\nLeft turns",
+   "chip": "SC § 3.8 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "SC § 3.8",
+   "kind": "recall",
+   "prompt": "When performing a reverse two-point turnabout, what should a driver do after moving back until the rear bumper reaches the near edge of the driveway?",
+   "options": [
+    "While backing slowly, steer rapidly all the way to the left.",
+    "While backing slowly, keep the wheels straight and centered.",
+    "While backing slowly, steer rapidly all the way to the right.",
+    "While backing slowly, steer rapidly to the right and then to the left."
+   ],
+   "correct_idx": 2,
+   "answer": "While backing slowly, steer rapidly all the way to the right.",
+   "quote": "While backing\nslowly, steer rapidly all the way\nto the right. As the vehicle\ncenters in the driveway,\nstraighten the wheels and stop.",
+   "chip": "SC § 3.8 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "SC § 6.9",
+   "kind": "recall",
+   "prompt": "When installing a rear-facing child safety seat, what must a driver avoid doing?",
+   "options": [
+    "Using it for a child who is at least two years old.",
+    "Placing it in the front seat if there is an air bag.",
+    "Putting it in the back seat with a forward-facing car seat.",
+    "Securing it with a seat belt instead of a harness."
+   ],
+   "correct_idx": 1,
+   "answer": "Placing it in the front seat if there is an air bag.",
+   "quote": "You must never\nplace a rear-facing child safety seat in front of an air\nbag.",
+   "chip": "SC § 6.9 Manual excerpt 10",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "SC § 6.9",
+   "kind": "recall",
+   "prompt": "What should a driver do to ensure the lap belt is properly positioned for maximum safety in a collision?",
+   "options": [
+    "Loosen the lap belt slightly to allow for more comfort during the drive.",
+    "Adjust the lap belt so it is snug and lies low across your hips after fastening.",
+    "Cross the lap belt over your abdomen for a more secure fit.",
+    "Place the lap belt across your chest to help distribute impact force."
+   ],
+   "correct_idx": 1,
+   "answer": "Adjust the lap belt so it is snug and lies low across your hips after fastening.",
+   "quote": "Adjust the lap belt so it is snug and lies low\nacross your hips after fastening. Otherwise, in a\ncollision, you could slide out of the belt, resulting\nin possible injury or death.",
+   "chip": "SC § 6.9 Manual excerpt 10",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "SC § 1.9",
+   "kind": "recall",
+   "prompt": "Under what condition would a corrective lens restriction code 'A' be added to a beginner's permit or driver's license in South Carolina?",
+   "options": [
+    "If you have a medical condition that affects your hearing and require special accommodations for driving.",
+    "If you are under the age of 18 and have not completed a vision screening as required by law.",
+    "If your vision is corrected to meet the minimum standards with the use of corrective lenses.",
+    "If you have a history of traffic violations that involve the use of corrective lenses."
+   ],
+   "correct_idx": 2,
+   "answer": "If your vision is corrected to meet the minimum standards with the use of corrective lenses.",
+   "quote": "A\nrestriction will be added to your beginner's permit or\ndriver's license if your vision is corrected to meet the\nminimum standards with the use of corrective lenses\n(glasses or contact lenses). It is unlawful for you to\ndrive a motor vehicle without the use of corrective\nlenses if they are required to meet the minimum\nstandards.",
+   "chip": "SC § 1.9 Fatigue & Sleep",
+   "section": "license"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "SC § 1.9",
+   "kind": "recall",
+   "prompt": "Under what condition is a vision screening required for non-commercial drivers in South Carolina?",
+   "options": [
+    "The first time you apply for an SC beginner's permit or driver's license.",
+    "Whenever you renew your driver's license.",
+    "When you are over the age of 65 and applying for a driver's license.",
+    "If you have a medical condition that affects your vision."
+   ],
+   "correct_idx": 0,
+   "answer": "The first time you apply for an SC beginner's permit or driver's license.",
+   "quote": "A vision screening is required for non-commercial drivers under these conditions:\nThe first time you apply for an SC beginner's\npermit or driver's license.",
+   "chip": "SC § 1.9 Fatigue & Sleep",
+   "section": "license"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "SC § 1.9",
+   "kind": "recall",
+   "prompt": "What must a driver do if their vision improves to the point where corrective lenses are no longer needed?",
+   "options": [
+    "Provide a certificate of vision examination from a licensed eye care professional showing the new vision readings.",
+    "Notify the Department of Motor Vehicles in writing within 30 days and schedule an eye exam through a non-licensed optician.",
+    "Submit a medical report from a general physician confirming improved vision and request a vision test at a DMV office.",
+    "Complete a vision improvement course approved by the state and submit it along with a self-reported vision assessment form."
+   ],
+   "correct_idx": 0,
+   "answer": "Provide a certificate of vision examination from a licensed eye care professional showing the new vision readings.",
+   "quote": "If your vision improves to the extent that corrective\nlenses are no longer necessary you must provide a\ncertificate of vision examination from a licensed eye\ncare professional showing the new vision readings.",
+   "chip": "SC § 1.9 Fatigue & Sleep",
+   "section": "license"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "SC § 3.9",
+   "kind": "recall",
+   "prompt": "When making a U-turn on a two-lane road, what should a driver do after placing the vehicle in reverse and checking traffic?",
+   "options": [
+    "Check blind spots on both sides by looking over the shoulders and then turn hard right to the other side of the road and stop.",
+    "Check blind spots on both sides using the rearview mirror and then turn hard left to the other side of the road and stop.",
+    "Check blind spots on both sides using the rearview mirror and then turn hard right to the other side of the road and stop.",
+    "Check blind spots on both sides by looking over the shoulders and then turn hard left to the other side of the road and stop."
+   ],
+   "correct_idx": 0,
+   "answer": "Check blind spots on both sides by looking over the shoulders and then turn hard right to the other side of the road and stop.",
+   "quote": "Place the vehicle in reverse, check traffic, and\ncheck blind spots on both sides by looking over\nyour shoulders. Do not depend on your rearview\nmirror alone. When traffic is clear, turn hard right\nto the other side of the road and stop.",
+   "chip": "SC § 3.9 General Driving 7-3",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "SC § 3.9",
+   "kind": "recall",
+   "prompt": "When performing a three-point turnabout on a two-lane roadway, what should a driver do first after stopping on the right edge of the road?",
+   "options": [
+    "Activate the left turn signal, check traffic, and check the blind spot by looking over the left shoulder.",
+    "Move to the left lane immediately and signal for a left turn, even though the road is not wide enough for safe maneuvering.",
+    "Turn hard right and proceed across the road without signaling, while ignoring traffic and blind spots to save time.",
+    "Check the mirrors and signal for a right turn before moving forward, assuming it is safe to proceed without checking traffic or blind spots."
+   ],
+   "correct_idx": 0,
+   "answer": "Activate the left turn signal, check traffic, and check the blind spot by looking over the left shoulder.",
+   "quote": "Activate your left turn signal, check traffic, and\ncheck blind spot by looking over your left\nshoulder. When traffic is clear, turn hard left to",
+   "chip": "SC § 3.9 General Driving 7-3",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "SC § 3.9",
+   "kind": "recall",
+   "prompt": "When performing a forward two-point turnabout, what should a driver do immediately after moving close to the center of the road?",
+   "options": [
+    "Turn the steering wheel quickly to the left while moving forward.",
+    "Signal your intention to turn left and check your mirrors.",
+    "Accelerate forward into the nearest lane without signaling.",
+    "Shift to reverse and check for traffic behind the vehicle."
+   ],
+   "correct_idx": 1,
+   "answer": "Signal your intention to turn left and check your mirrors.",
+   "quote": "Forward Two-Point Turnabout--Check your\nmirrors and signal your intention to turn left.",
+   "chip": "SC § 3.9 General Driving 7-3",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "SC § 6.10",
+   "kind": "recall",
+   "prompt": "During your driving test, which statement accurately describes the use of driver assistance safety features?",
+   "options": [
+    "You may use any safety feature as long as it helps you avoid a potential crash.",
+    "You are not allowed to use certain safety features such as parking assist and cruise control.",
+    "You can use all safety features to help you drive the vehicle automatically.",
+    "You are required to use all safety features during the driving test to ensure safety."
+   ],
+   "correct_idx": 1,
+   "answer": "You are not allowed to use certain safety features such as parking assist and cruise control.",
+   "quote": "When taking your driving test,\nyou will not be allowed to use\ncertain safety features, such\nas parking assist and cruise\ncontrol.",
+   "chip": "SC § 6.10 Braking & ABS",
+   "section": "conditions"
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "id": "pilot",
+ "name": "Private Pilot Prep",
+ "evalSize": 15,
+ "passPct": 70,
+ "milesGoal": 120,
+ "ui": "tabs",
+ "accent": "1D4ED8",
+ "mock": {
+  "size": 60,
+  "minutes": 150,
+  "weights": {
+   "regs": 12,
+   "airspace": 10,
+   "weather": 10,
+   "aero": 10,
+   "nav": 8,
+   "perf": 10
+  }
+ },
+ "sections": [
+  {
+   "id": "regs",
+   "label": "Federal Aviation Regulations",
+   "core": true,
+   "exam": 12,
+   "color": "1D4ED8"
+  },
+  {
+   "id": "airspace",
+   "label": "Airspace & VFR Charts",
+   "core": true,
+   "exam": 10,
+   "color": "0284C7"
+  },
+  {
+   "id": "weather",
+   "label": "Aviation Weather",
+   "core": true,
+   "exam": 10,
+   "color": "0EA5E9"
+  },
+  {
+   "id": "aero",
+   "label": "Aerodynamics & Airport Ops",
+   "core": true,
+   "exam": 10,
+   "color": "0D9488"
+  },
+  {
+   "id": "nav",
+   "label": "Navigation & Human Factors",
+   "core": true,
+   "exam": 8,
+   "color": "6366F1"
+  },
+  {
+   "id": "perf",
+   "label": "Performance, W&B & Math",
+   "core": true,
+   "exam": 10,
+   "color": "D97706"
+  }
+ ],
+ "books": [
+  {
+   "id": "phak",
+   "label": "Pilot's Handbook",
+   "default": true,
+   "prefix": "PHAK §"
+  },
+  {
+   "id": "ecfr",
+   "label": "Federal Regulations",
+   "title": "14 CFR Parts 61 & 91 (eCFR)",
+   "sub": "official regulation text",
+   "prefix": "FAA §"
+  },
+  {
+   "id": "ntsb",
+   "label": "NTSB Part 830",
+   "title": "49 CFR Part 830 — Accident Reporting (eCFR)",
+   "sub": "official regulation text",
+   "prefix": "NTSB §"
+  }
+ ],
+ "focus": {
+  "buckets": [
+   {
+    "id": "acs_regs",
+    "label": "ACS · Federal Aviation Regulations",
+    "sections": [
+     "regs"
+    ],
+    "units": [
+     "FAA § 61.1 Applicability and definitions",
+     "FAA § 61.103 Eligibility requirements: General",
+     "FAA § 61.105 Aeronautical knowledge",
+     "FAA § 61.109 Aeronautical experience",
+     "FAA § 61.113 Private pilot privileges and limitations: Pilot in command",
+     "FAA § 61.15 Offenses involving alcohol or drugs",
+     "FAA § 61.16 Refusal to submit to an alcohol test or to furnish test results",
+     "FAA § 61.19 Duration of pilot and instructor certificates and privileges",
+     "FAA § 61.23 Medical certificates: Requirement and duration",
+     "FAA § 61.3 Requirement for certificates, ratings, privileges, and authorizations",
+     "FAA § 61.31 Type rating requirements, additional training, and authorization requirements",
+     "FAA § 61.35 Knowledge test: Prerequisites and passing grades",
+     "FAA § 61.39 Prerequisites for practical tests",
+     "FAA § 61.43 Practical tests: General procedures",
+     "FAA § 61.45 Practical tests: Required aircraft and equipment",
+     "FAA § 61.51 Pilot logbooks",
+     "FAA § 61.53 Prohibition on operations during medical deficiency",
+     "FAA § 61.56 Flight review",
+     "FAA § 61.57 Recent flight experience: Pilot in command",
+     "FAA § 61.60 Change of address",
+     "FAA § 61.69 Glider and unpowered ultralight vehicle towing: Experience and training requirements",
+     "FAA § 61.83 Eligibility requirements for student pilots",
+     "FAA § 61.87 Solo requirements for student pilots",
+     "FAA § 61.89 General limitations",
+     "FAA § 61.93 Solo cross-country flight requirements",
+     "FAA § 68.3 Medical education course requirements",
+     "FAA § 68.5 Comprehensive medical examination",
+     "FAA § 91.103 Preflight action",
+     "FAA § 91.105 Flight crewmembers at stations",
+     "FAA § 91.107 Use of safety belts, shoulder harnesses, and child restraint systems",
+     "FAA § 91.109 Flight instruction; Simulated instrument flight and certain flight tests",
+     "FAA § 91.11 Prohibition on interference with crewmembers",
+     "FAA § 91.111 Operating near other aircraft",
+     "FAA § 91.113 Right-of-way rules: Except water operations",
+     "FAA § 91.115 Right-of-way rules: Water operations",
+     "FAA § 91.117 Aircraft speed",
+     "FAA § 91.119 Minimum safe altitudes: General",
+     "FAA § 91.121 Altimeter settings",
+     "FAA § 91.123 Compliance with ATC clearances and instructions",
+     "FAA § 91.13 Careless or reckless operation",
+     "FAA § 91.15 Dropping objects",
+     "FAA § 91.151 Fuel requirements for flight in VFR conditions",
+     "FAA § 91.153 VFR flight plan: Information required",
+     "FAA § 91.159 VFR cruising altitude or flight level",
+     "FAA § 91.17 Alcohol or drugs",
+     "FAA § 91.19 Carriage of narcotic drugs, marihuana, and depressant or stimulant drugs or substances",
+     "FAA § 91.203 Civil aircraft: Certifications required",
+     "FAA § 91.205 Powered civil aircraft with standard U.S. airworthiness certificates: Instrument and equipment requirements",
+     "FAA § 91.207 Emergency locator transmitters",
+     "FAA § 91.209 Aircraft lights",
+     "FAA § 91.21 Portable electronic devices",
+     "FAA § 91.211 Supplemental oxygen",
+     "FAA § 91.213 Inoperative instruments and equipment",
+     "FAA § 91.215 ATC transponder and altitude reporting equipment and use",
+     "FAA § 91.25 Aviation Safety Reporting Program: Prohibition against use of reports for enforcement purposes",
+     "FAA § 91.3 Responsibility and authority of the pilot in command",
+     "FAA § 91.303 Aerobatic flight",
+     "FAA § 91.307 Parachutes and parachuting",
+     "FAA § 91.309 Towing: Gliders and unpowered ultralight vehicles",
+     "FAA § 91.313 Restricted category civil aircraft: Operating limitations",
+     "FAA § 91.319 Aircraft having experimental certificates: Operating limitations",
+     "FAA § 91.403 General",
+     "FAA § 91.405 Maintenance required",
+     "FAA § 91.407 Operation after maintenance, preventive maintenance, rebuilding, or alteration",
+     "FAA § 91.409 Inspections",
+     "FAA § 91.411 Altimeter system and altitude reporting equipment tests and inspections",
+     "FAA § 91.413 ATC transponder tests and inspections",
+     "FAA § 91.417 Maintenance records",
+     "FAA § 91.7 Civil aircraft airworthiness",
+     "FAA § 91.9 Civil aircraft flight manual, marking, and placard requirements",
+     "NTSB § 830.10 Preservation of aircraft wreckage, mail, cargo, and records",
+     "NTSB § 830.15 Reports and statements to be filed",
+     "NTSB § 830.2 Definitions",
+     "NTSB § 830.5 Immediate notification"
+    ]
+   },
+   {
+    "id": "acs_airspace",
+    "label": "ACS · Airspace & VFR Charts",
+    "sections": [
+     "airspace"
+    ],
+    "units": [
+     "FAA § 91.117 Aircraft speed",
+     "FAA § 91.126 Operating on or in the vicinity of an airport in Class G airspace",
+     "FAA § 91.129 Operations in Class D airspace",
+     "FAA § 91.130 Operations in Class C airspace",
+     "FAA § 91.131 Operations in Class B airspace",
+     "FAA § 91.135 Operations in Class A airspace",
+     "FAA § 91.137 Temporary flight restrictions in the vicinity of disaster/hazard areas",
+     "FAA § 91.155 Basic VFR weather minimums",
+     "FAA § 91.157 Special VFR weather minimums",
+     "PHAK § 201 National Airspace System — Class A and Class B Airspace",
+     "PHAK § 202 Class C and Class D Airspace Operations",
+     "PHAK § 203 Class E and Class G Airspace and VFR Weather Minimums",
+     "PHAK § 204 Special VFR Clearances and Transponder, Mode C Veil, and ADS-B Out",
+     "PHAK § 205 Special Use Airspace — Prohibited, Restricted, Warning, MOA, Alert, and CFA",
+     "PHAK § 206 Other Airspace Areas — TFRs, MTRs, TRSA, NSA, and ADIZ",
+     "PHAK § 207 VFR Sectional Chart Symbology, Airport Data, and Topography",
+     "PHAK § 208 Sectional Chart Frequencies, Obstructions, MEF, and Isogonic Lines",
+     "PHAK § 215 Decoding METAR, SPECI, and TAF Surface Weather Reports"
+    ]
+   },
+   {
+    "id": "acs_weather",
+    "label": "ACS · Aviation Weather",
+    "sections": [
+     "weather"
+    ],
+    "units": [
+     "PHAK § 209 Atmosphere Composition, Standard Lapse Rates, and Altimetry Errors",
+     "PHAK § 210 Pressure Systems, Coriolis Force, Surface Friction, and Wind Circulation",
+     "PHAK § 211 Air Masses, Fronts, Stability, and Cloud Families",
+     "PHAK § 212 Moisture, Dewpoint, Fog Formation Types, and Temperature Inversions",
+     "PHAK § 213 Structural Airframe Icing, Turbulence, Mountain Waves, and Wind Shear",
+     "PHAK § 214 Thunderstorms, Life Cycle Stages, Microbursts, and Squall Lines",
+     "PHAK § 215 Decoding METAR, SPECI, and TAF Surface Weather Reports",
+     "PHAK § 216 Aviation Weather Advisories — AIRMET, SIGMET, Convective SIGMET, PIREP, and GFA"
+    ]
+   },
+   {
+    "id": "acs_aero",
+    "label": "ACS · Aerodynamics & Airport Ops",
+    "sections": [
+     "aero"
+    ],
+    "units": [
+     "FAA § 91.125 ATC light signals",
+     "PHAK § 217 Four Forces of Flight, Airfoils, Bernoulli, and Angle of Attack",
+     "PHAK § 218 Aerodynamic Stalls, Spins, Center of Gravity Effects, and Stability",
+     "PHAK § 219 Load Factor in Banked Turns, V-Speeds, and Maneuvering Speed (Va)",
+     "PHAK § 220 Left-Turning Tendencies — Torque, P-Factor, Slipstream, and Gyroscopic Precession",
+     "PHAK § 221 Wake Turbulence Characteristics and Avoidance Procedures",
+     "PHAK § 222 Pitot-Static Flight Instruments and Blockage Errors",
+     "PHAK § 223 Gyroscopic Instruments, Precession, Vacuum Systems, and Electrical and Magnetos",
+     "PHAK § 224 Reciprocating Engines, Carburetor Icing, Mixture Leaning, and Detonation",
+     "PHAK § 225 Airport Markings, Signs, Lighting (PAPI/VASI), Light Gun Signals, and Traffic Patterns"
+    ]
+   },
+   {
+    "id": "acs_nav",
+    "label": "ACS · Navigation & Human Factors",
+    "sections": [
+     "nav"
+    ],
+    "units": [
+     "PHAK § 226 VOR Navigation, Radials, OBS Orientation, Reverse Sensing, and VOR Checks",
+     "PHAK § 227 GPS Navigation, WAAS, RAIM, and RNAV Operations",
+     "PHAK § 228 Magnetic Compass Errors — UNOS, ANDS, Variation, Deviation, and Dip",
+     "PHAK § 229 Pilotage, Dead Reckoning, Lost Procedures (5 Cs), and VFR Flight Plans",
+     "PHAK § 230 Radio Communications, ATC Radar Services, Flight Following, and Transponder Codes",
+     "PHAK § 231 Aeromedical Factors — Hypoxia, Hyperventilation, Carbon Monoxide, and Scuba",
+     "PHAK § 232 Spatial Disorientation, Vestibular Illusions, and Night Vision Physiology",
+     "PHAK § 233 Aeronautical Decision-Making (ADM), PAVE, IMSAFE, DECIDE, and Hazardous Attitudes"
+    ]
+   },
+   {
+    "id": "acs_perf",
+    "label": "ACS · Performance, W&B & Math",
+    "sections": [
+     "perf"
+    ],
+    "units": [
+     "PHAK § 234 Pressure Altitude and Density Altitude Calculations and Performance Effects",
+     "PHAK § 235 Crosswind and Headwind Component Trigonometry",
+     "PHAK § 236 Weight and Balance — Datum, Arm, Moment, CG Limits, and CG Envelope",
+     "PHAK § 237 Weight-Shift Formula and Adding or Removing Weight Calculations",
+     "PHAK § 238 Airspeed Conversions (IAS, CAS, EAS, TAS) and Groundspeed Factors",
+     "PHAK § 239 Cross-Country Time, Speed, Distance, and Fuel Burn Calculations",
+     "PHAK § 240 True Course to Compass Heading (TVMDC) and Wind Correction Angle"
+    ]
+   }
+  ]
+ },
+ "strings": {
+  "exam_name": "the FAA Private Pilot knowledge test",
+  "unit": "pts",
+  "unit_long": "points",
+  "mascot": "✈️",
+  "setup_title": "Aksel",
+  "setup_tagline": "Every answer shows the rule it comes from.",
+  "setup_sub": "Offline, private, and account-free prep for the FAA Private Pilot Airplane (PAR) knowledge test — every answer carries a regulation receipt and a worked explanation.",
+  "settings_sub": "Private Pilot settings — goal, build info, reset",
+  "goal_unit": "questions",
+  "setup_coverage": "All 6 FAA ACS knowledge domains: regulations, airspace & charts, weather, aerodynamics & airport ops, navigation & human factors, and performance, weight & balance math. Every answer carries a reference receipt and worked explanation.",
+  "scope_prompt": "What are you testing for? — tap off what you don't need",
+  "scope_label": "Domains",
+  "doc_desc": "eCFR 14 CFR 61/91 + 49 CFR 830 + PHAK reference compendium",
+  "share_pitch": "Offline FAA Private Pilot (PAR) prep. Every answer shows the exact regulation or handbook quote it came from plus a worked explanation. No account, no ads, works fully offline.",
+  "pass_sub": "that's the real bar. One step closer to the checkride.",
+  "goal_line": "$goal cards today — keep the streak alive",
+  "manual_prompt": "The regulation and handbook text itself — the source behind every answer",
+  "manual_hint": "or search the reference text",
+  "explain_title": "Worked explanation:",
+  "wrong_says": "The answer:",
+  "flashcards": "Flashcards",
+  "ask": "Ask",
+  "disclaimer": "This app is an independent educational study aid and does NOT represent a government entity or the Federal Aviation Administration (FAA). Not for operational flight navigation.",
+  "sources": "14 CFR Part 61 Certification: Pilots, Flight Instructors, and Ground Instructors (eCFR): https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61\n14 CFR Part 91 General Operating and Flight Rules (eCFR): https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91\nFAA Aviation Handbooks & Manuals (PHAK, AFH, AWH): https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+  "footer_disclaimer": "Independent Private Pilot study aid · Does not represent the FAA or any government entity",
+  "terms": "This app is an independent educational study aid and does NOT represent a government entity or the Federal Aviation Administration (FAA). Not for operational flight navigation.\n\nPublic Reference Sources:\n14 CFR Part 61 Certification: Pilots, Flight Instructors, and Ground Instructors (eCFR): https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61\n14 CFR Part 91 General Operating and Flight Rules (eCFR): https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91\nFAA Aviation Handbooks & Manuals (PHAK, AFH, AWH): https://www.faa.gov/regulations_policies/handbooks_manuals/aviation"
+ }
+}

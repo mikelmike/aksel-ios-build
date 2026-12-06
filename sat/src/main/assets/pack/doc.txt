@@ -1,0 +1,287 @@
+SAT Prep — Reference Text
+==========================
+
+Original study reference for Aksel SAT Prep. Written to support the
+digital SAT format: two sections, Reading & Writing and Math, each
+reported on a 200–800 scale for a total of 400–1600.
+
+This app is a study aid. It is not affiliated with or endorsed by the
+College Board, and its questions are original works written to the
+same specifications — they are not official SAT questions.
+
+
+=== SAT § 1 The digital SAT at a glance ===
+
+Reading and Writing: 54 questions in two 32-minute modules. All
+multiple choice with four options. Passages are short — roughly
+25–150 words — drawn from literature, history, social studies,
+humanities, and science, plus skill-based texts (rhetorical synthesis
+notes, cross-text pairs, data tables).
+
+Math: 44 questions in two 35-minute modules. About three quarters are
+four-option multiple choice; about a quarter are student-produced
+responses where you type a numeric answer. A calculator (the
+Desmos-style graphing calculator built into Bluebook, or your own) is
+permitted on every math question.
+
+Both sections use multistage adaptive testing in the real exam: module
+1 performance routes you to a harder or easier module 2, which is what
+the 200–800 scale measures. Practice in this app builds the underlying
+skills; official score conversion tables are not public.
+
+Reported domains:
+
+Reading & Writing
+  Information and Ideas — central ideas, command of evidence,
+    inferences (about 26%)
+  Craft and Structure — words in context, text structure and purpose,
+    cross-text connections (about 28%)
+  Expression of Ideas — rhetorical synthesis, transitions (about 20%)
+  Standard English Conventions — boundaries, form/structure/sense
+    (about 26%)
+
+Math
+  Algebra — linear equations, linear functions, systems, linear
+    inequalities (about 35%)
+  Advanced Math — equivalent expressions, nonlinear equations and
+    functions (about 35%)
+  Problem-Solving and Data Analysis — ratios, rates, percents,
+    one- and two-variable data, probability, inference (about 15%)
+  Geometry and Trigonometry — area and volume, lines/angles/triangles,
+    right-triangle trig, circles (about 15%)
+
+
+=== SAT § 2 Reading & Writing question types ===
+
+Words in Context — choose the word or phrase that completes a sentence
+so it conforms to the text's meaning and style. The correct choice
+must fit BOTH meaning and tone; near-synonyms that are slightly off in
+register are the classic distractor.
+
+Text Structure and Purpose — identify the main purpose of a text, the
+function of a sentence or paragraph, or how the text is organized
+(chronological, compare/contrast, problem/solution, claim/evidence).
+
+Cross-Text Connections — two short texts (often paired students'
+responses or two sources) and a question about how they relate:
+agreement, tension, or a synthesis of both.
+
+Central Ideas and Details — the main idea or a supporting detail.
+Detail questions are answered verbatim-ish from the passage; main-idea
+questions require seeing what the WHOLE text is doing, not one line.
+
+Command of Evidence — pick the quotation or data point that best
+supports a claim, or identify which finding supports a researcher's
+conclusion. Match the SPECIFIC claim, not a generally related fact.
+
+Inferences — draw the conclusion the passage most strongly supports.
+The correct inference stays inside what the text says; overreaching
+options add claims the author never made.
+
+Rhetorical Synthesis — "While researching a topic, a student has
+found the following notes..." Then pick the option that uses the
+notes most effectively for a stated goal. The correct option uses
+RELEVANT notes only, in a focused way; distractors include irrelevant
+notes, distorted notes, or notes that contradict the goal.
+
+Transitions — pick the word or phrase that best connects two
+sentences: logical (therefore, however, for example, specifically),
+temporal (meanwhile, subsequently), or additive. Match the LOGIC of
+the relationship, not just whether the word "sounds right."
+
+Boundaries — punctuation that marks where one sentence ends and
+another begins, or where clauses join: periods, semicolons, commas,
+colons, dashes. Two independent clauses need a period, semicolon, or
+comma + coordinating conjunction. A comma alone between them is a
+comma splice; no punctuation is a run-on.
+
+Form, Structure, and Sense — subject-verb agreement, pronoun case
+and number, verb tense and mood, modifier placement, parallel
+structure, and standard comparison forms.
+
+
+=== SAT § 3 Standard English Conventions rules ===
+
+Subject-verb agreement
+  The verb agrees with the head noun of the subject — ignore words
+  between subject and verb ("The box of samples IS ready", not "are").
+  Collective and indefinite subjects are usually singular: "each",
+  "everybody", "neither", "the team" (as a unit).
+  "Either/or" and "neither/nor" take a verb agreeing with the nearer
+  subject.
+
+Pronouns
+  Pronouns agree with their antecedents in number and person.
+  After a preposition, use objective case: "between you and me",
+  "shared by Maya and me" — test by deleting the other noun.
+  "Who" is subject case; "whom" is object case (SAT rarely pushes
+  "whom" hard, but "whom" follows prepositions).
+  Reflexive pronouns (myself, themselves) need a matching subject:
+  "She taught herself", not "She taught her."
+
+Verb tense and mood
+  Keep tense consistent within a sequence unless time actually shifts.
+  Past perfect ("had finished") marks an action completed before
+  another past action.
+  Conditional sentences: "If I were..." for unreal present;
+  "would have" pairs with "had".
+
+Modifiers
+  A modifier must sit next to the word it describes. A dangling
+  modifier describes nothing in the sentence: "Running down the
+  street, the ball was kicked" — the ball wasn't running.
+
+Parallel structure
+  Items in a series or compound predicate share the same grammatical
+  form: "hiking, swimming, and painting" — not "hiking, to swim, and
+  painted."
+
+Comparisons
+  Use "-er" for short adjectives and "more" for long ones — never
+  both ("more taller" is wrong). Use "than" for comparisons, "then"
+  for time. "Between" for two items; "among" for three or more.
+
+Sentence boundaries
+  Two independent clauses may be joined by: a period, a semicolon, a
+  comma + coordinating conjunction (and, but, or, nor, for, yet,
+  so), or a conjunctive adverb set off by semicolon + comma
+  ("results were mixed; however, the team continued").
+  A dependent clause at the start of a sentence takes a comma after
+  it: "Although it rained, the game continued."
+  Colons introduce lists, explanations, or quotations after a
+  complete thought. Semicolons join related independent clauses or
+  separate complex list items.
+
+
+=== SAT § 4 Math: essential formulas ===
+
+Linear equations and functions
+  Slope: m = (y2 − y1) / (x2 − x1)
+  Slope-intercept form: y = mx + b  (m = slope, b = y-intercept)
+  Point-slope form: y − y1 = m(x − x1)
+  Standard form: Ax + By = C
+  Parallel lines share slope; perpendicular slopes are negative
+  reciprocals (m1 · m2 = −1), except horizontal/vertical pairs.
+  A linear function has constant rate of change; f(x) = mx + b.
+
+Systems
+  Solve by substitution or elimination. No solution = parallel
+  lines; infinite solutions = same line.
+  Systems in context: define variables, write two equations, solve,
+  then ANSWER THE QUESTION ASKED (it may ask for a sum, difference,
+  or a variable's value — not just x and y).
+
+Quadratics and nonlinear functions
+  Standard form: ax² + bx + c = 0
+  Quadratic formula: x = (−b ± √(b² − 4ac)) / 2a
+  Factored form: a(x − r1)(x − r2); vertex form: a(x − h)² + k
+  Discriminant b² − 4ac: >0 two real roots, =0 one root, <0 none.
+  Vertex of a parabola: x = −b/2a; max/min value = f(−b/2a).
+  Exponential: y = a·bˣ — constant percent growth/decay; b > 1 growth.
+
+Exponent and radical rules
+  xᵃ·xᵇ = xᵃ⁺ᵇ;  xᵃ/xᵇ = xᵃ⁻ᵇ;  (xᵃ)ᵇ = xᵃᵇ;  x⁰ = 1
+  √(xy) = √x·√y;  √(x/y) = √x/√y
+  Rationalize denominators with radicals when an answer choice
+  demands it.
+
+Ratios, rates, and percents
+  Unit rate = quantity / units; convert units with factor-label
+  (multiply by conversion fractions that cancel units).
+  Percent change = (new − old) / old × 100 — the denominator is
+  the ORIGINAL amount.
+  "Percent of a percent": take percents of the CURRENT value
+  sequentially.
+  Proportions: cross-multiply; scale factors apply to ALL
+  corresponding parts.
+
+Data analysis
+  Mean = sum / count; median = middle value (average the two
+  middle values for even counts); mode = most frequent.
+  Range = max − min; standard deviation measures spread (SAT mostly
+  asks comparative, not computed).
+  Two-variable data: line of best fit y = mx + b — m = predicted
+  change in y per 1-unit change in x; residual = actual − predicted.
+  Scatterplot association: direction (positive/negative/none) and
+  strength (linear/nonlinear, clustering, outliers).
+  Probability = favorable / total outcomes; independent events
+  multiply; "at least one" often works best via 1 − P(none).
+  Margin of error describes sampling uncertainty — conclusions
+  about POPULATIONS require random samples; can't generalize from
+  convenience samples.
+
+Geometry and trigonometry
+  Triangle angle sum = 180°; exterior angle = sum of two remote
+  interior angles. Similar triangles: proportional sides, equal
+  angles. Pythagorean theorem: a² + b² = c² (right triangles).
+  Special right triangles: 30-60-90 sides 1 : √3 : 2;
+  45-45-90 sides 1 : 1 : √2.
+  Area: triangle = ½bh; rectangle = lw; circle = πr²;
+  trapezoid = ½(b1 + b2)h.
+  Volume: prism/cylinder = Bh; pyramid/cone = ⅓Bh;
+  sphere = (4/3)πr³.
+  Circle: circumference = 2πr = πd; arc length and sector area are
+  the same fraction of the whole as the central angle is of 360°.
+  Right-triangle trig: sin = opposite/hypotenuse,
+  cos = adjacent/hypotenuse, tan = opposite/adjacent — and their
+  reciprocals (csc, sec, cot).
+  SOH-CAH-TOA works for ANY right triangle; pick the ratio that
+  matches the sides named in the question.
+
+
+=== SAT § 5 Strategy notes ===
+
+Math
+  The calculator is allowed everywhere — use it for arithmetic,
+  graphing systems, and checking. But set up the equation FIRST;
+  the calculator computes, it doesn't think.
+  Student-produced responses: grid in the answer (or type it in the
+  digital test). Fractions, decimals, and mixed numbers are usually
+  all accepted if equivalent — but check whether the question wants
+  an exact value.
+  Backsolve: plug the answer choices into the equation when the
+  algebra is messy. Estimate first for numeric-entry items.
+  Units matter: rates problems often want "per hour" or "per
+  minute" — convert before answering.
+
+Reading & Writing
+  Read the QUESTION first, then the passage with that target in
+  mind — you are not trying to understand everything, only what
+  the question asks.
+  Process of elimination is your main tool: eliminate options that
+  are too extreme ("always", "never", "entirely"), unsupported, or
+  contradicted by one detail.
+  For evidence questions, find the sentence that SAYS the claim —
+  the best quotation usually echoes the claim's specific words.
+  For transitions, name the relationship (contrast, cause, example,
+  continuation) before looking at the options.
+  For conventions items, read the whole sentence aloud in your head
+  — most agreement and boundary errors sound wrong.
+
+
+=== SAT § 6 Score scales and readiness ===
+
+Official SAT scores: each section 200–800, total 400–1600. The real
+exam is multistage adaptive, so module 2 difficulty affects the
+scale — there is no public raw-to-scaled table.
+
+This app reports practice readiness by section instead of fake
+precision. A high readiness percentage means the skills in that
+section are consistently demonstrated across your practice history;
+it is a study signal, not a score prediction.
+
+Rough skill benchmarks for self-assessment:
+  400–800 section score ≈ college-ready benchmark territory varies
+  by college; many four-year colleges expect 480+ per section.
+
+
+=== SAT § 7 Study habits that transfer ===
+
+  Short daily sessions beat weekend cramming — the planner spaces
+  questions you missed back into future sessions.
+  Review every explanation, especially after a wrong answer: the
+  value is in WHY each wrong option fails, not just the right one.
+  Track readiness by focus area; a strong overall score can hide a
+  weak subskill that a harder module will expose.
+  For math, redo missed problems without looking at the explanation
+  first — retrieval practice is what moves scores.

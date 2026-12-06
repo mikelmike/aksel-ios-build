@@ -1,0 +1,1859 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		016B1B1E88B4F59E2D78D813 /* pack in Resources */ = {isa = PBXBuildFile; fileRef = A878360CA3BBA673ACE1366B /* pack */; };
+		078BB3339EA5D74D0B68FBA2 /* pack in Resources */ = {isa = PBXBuildFile; fileRef = 5828EF3E02805242FD337EAF /* pack */; };
+		0ACD50A7FC7562EA05C1FFA9 /* pack in Resources */ = {isa = PBXBuildFile; fileRef = A67D1C233DEFB27770109581 /* pack */; };
+		21B76AC9A4F1437DEFE4FEB7 /* packs in Resources */ = {isa = PBXBuildFile; fileRef = D55F00CAE061FC57B3FD7A56 /* packs */; };
+		249A663A794A5E79F1343356 /* pack in Resources */ = {isa = PBXBuildFile; fileRef = F8643BA069BC2D7947A6125E /* pack */; };
+		2F7A354BF2A01E21FB503B03 /* pack in Resources */ = {isa = PBXBuildFile; fileRef = 7B25DE75876CA9248C289D70 /* pack */; };
+		35F8EA2E1D4179581018A50F /* pack in Resources */ = {isa = PBXBuildFile; fileRef = 87D1FEC9146DBCDB98B6781F /* pack */; };
+		39B2DAC6FE3D6EF4DB954C28 /* pack in Resources */ = {isa = PBXBuildFile; fileRef = 95A9316D538E24A994E82D56 /* pack */; };
+		56E7ACD7E263B5722FB229F1 /* pack in Resources */ = {isa = PBXBuildFile; fileRef = 6B0D41C93AF0EB450363A8C0 /* pack */; };
+		A07BA76B3617302788F0C94C /* pack in Resources */ = {isa = PBXBuildFile; fileRef = D0355A3F5E4DCB55AE752BAC /* pack */; };
+		A231942EF2D239D38F3D70A9 /* pack in Resources */ = {isa = PBXBuildFile; fileRef = 18DC36D94BA6BC8DD653283F /* pack */; };
+		A94144E29641E2CE308D1C90 /* pack in Resources */ = {isa = PBXBuildFile; fileRef = F3DD3D1714E7604D7A3EE04B /* pack */; };
+		B51D4BCF707C863D20E1CE02 /* pack in Resources */ = {isa = PBXBuildFile; fileRef = EDFA751604FD118D0635886E /* pack */; };
+		B7060F83425E5DB87981B9FD /* packs in Resources */ = {isa = PBXBuildFile; fileRef = 89499BA4E1D858EE1C57A3C0 /* packs */; };
+		C79BF051280DF9FE9C25AC74 /* pack in Resources */ = {isa = PBXBuildFile; fileRef = 43DE11760838DA910588BF77 /* pack */; };
+		C7E4D644AD5E1DE6BB29941D /* pack in Resources */ = {isa = PBXBuildFile; fileRef = 85E6D8A0E62AE111988B7607 /* pack */; };
+		C9E27935037D67C1ACE3D1DA /* packs in Resources */ = {isa = PBXBuildFile; fileRef = 571B26B504A3E413E0680C6E /* packs */; };
+		E0073991B38BB5478857A06F /* pack in Resources */ = {isa = PBXBuildFile; fileRef = 54636212CFFF97A7C8976431 /* pack */; };
+		E83E42E096B0A92050F2C6F6 /* pack in Resources */ = {isa = PBXBuildFile; fileRef = 4AF15DBD818B3B0B6D3E8DA0 /* pack */; };
+		E902AEEF2108662974627DE1 /* pack in Resources */ = {isa = PBXBuildFile; fileRef = BA16E77322A01A8F8CBE566D /* pack */; };
+		EA86AE0E1AA690F30A962D78 /* pack in Resources */ = {isa = PBXBuildFile; fileRef = 1F57F506E3C335C37781971F /* pack */; };
+		F1E12049D33667BF7CE08F00 /* pack in Resources */ = {isa = PBXBuildFile; fileRef = 17B3E45BDB300B92A6BEAE14 /* pack */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4A2A419C1A74832202F03B2C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B88F556075F84AC674053DFF /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2C99876032FA02B92F04C29D;
+			remoteInfo = AkselCDL;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0295803FA5766A526887A374 /* AkselEmt.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AkselEmt.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0915644F291F53A738CC56E9 /* AkselSie.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AkselSie.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0ABE2E0F3B359EDA97499AB3 /* AkselSAT.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AkselSAT.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		17B3E45BDB300B92A6BEAE14 /* pack */ = {isa = PBXFileReference; lastKnownFileType = folder; name = pack; path = ../drone/src/main/assets/pack; sourceTree = SOURCE_ROOT; };
+		18DC36D94BA6BC8DD653283F /* pack */ = {isa = PBXFileReference; lastKnownFileType = folder; name = pack; path = ../sat/src/main/assets/pack; sourceTree = SOURCE_ROOT; };
+		192C115773EAFAEF87DD155C /* AkselBoating.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AkselBoating.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1F57F506E3C335C37781971F /* pack */ = {isa = PBXFileReference; lastKnownFileType = folder; name = pack; path = ../permit/src/main/assets/pack; sourceTree = SOURCE_ROOT; };
+		20A8CD1DE477BB634CA987C1 /* AkselGED.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AkselGED.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		28A49680209EFD0048A6C585 /* AkselEPA608.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AkselEPA608.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2FB3D740389C5A65CE929724 /* AkselFood.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AkselFood.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2FD01358264B4F8A3ADBC104 /* AkselHamRadio.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AkselHamRadio.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3949C862B385CA8DA2637D16 /* AkselPilot.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AkselPilot.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3FB2DD64066C104162F54030 /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
+		43DE11760838DA910588BF77 /* pack */ = {isa = PBXFileReference; lastKnownFileType = folder; name = pack; path = ../osha/src/main/assets/pack; sourceTree = SOURCE_ROOT; };
+		4AF15DBD818B3B0B6D3E8DA0 /* pack */ = {isa = PBXFileReference; lastKnownFileType = folder; name = pack; path = ../realestate/src/main/assets/pack; sourceTree = SOURCE_ROOT; };
+		54636212CFFF97A7C8976431 /* pack */ = {isa = PBXFileReference; lastKnownFileType = folder; name = pack; path = ../nursing/src/main/assets/pack; sourceTree = SOURCE_ROOT; };
+		55D67F73DC62EA215D87AF0A /* AkselPtce.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AkselPtce.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		571B26B504A3E413E0680C6E /* packs */ = {isa = PBXFileReference; lastKnownFileType = folder; name = packs; path = ../hamradio/src/main/assets/packs; sourceTree = SOURCE_ROOT; };
+		5828EF3E02805242FD337EAF /* pack */ = {isa = PBXFileReference; lastKnownFileType = folder; name = pack; path = ../hamradio/src/main/assets/pack; sourceTree = SOURCE_ROOT; };
+		5853C8D057C81451110193AD /* AkselPermit.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AkselPermit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6B0D41C93AF0EB450363A8C0 /* pack */ = {isa = PBXFileReference; lastKnownFileType = folder; name = pack; path = ../app/src/main/assets/pack; sourceTree = SOURCE_ROOT; };
+		7B25DE75876CA9248C289D70 /* pack */ = {isa = PBXFileReference; lastKnownFileType = folder; name = pack; path = ../asvab/src/main/assets/pack; sourceTree = SOURCE_ROOT; };
+		855B793F244A59DCC9E76087 /* AkselNursing.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AkselNursing.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		85E6D8A0E62AE111988B7607 /* pack */ = {isa = PBXFileReference; lastKnownFileType = folder; name = pack; path = ../act/src/main/assets/pack; sourceTree = SOURCE_ROOT; };
+		864A5B901013D289C7F4E03C /* AkselACT.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AkselACT.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		87D1FEC9146DBCDB98B6781F /* pack */ = {isa = PBXFileReference; lastKnownFileType = folder; name = pack; path = ../sie/src/main/assets/pack; sourceTree = SOURCE_ROOT; };
+		89499BA4E1D858EE1C57A3C0 /* packs */ = {isa = PBXFileReference; lastKnownFileType = folder; name = packs; path = ../permit/src/main/assets/packs; sourceTree = SOURCE_ROOT; };
+		95A9316D538E24A994E82D56 /* pack */ = {isa = PBXFileReference; lastKnownFileType = folder; name = pack; path = ../boating/src/main/assets/pack; sourceTree = SOURCE_ROOT; };
+		99B815850D7846E789482054 /* AkselCDL.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AkselCDL.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9D6514E2629521EE55BD0AE4 /* AkselAsvab.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AkselAsvab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A67D1C233DEFB27770109581 /* pack */ = {isa = PBXFileReference; lastKnownFileType = folder; name = pack; path = ../civics/src/main/assets/pack; sourceTree = SOURCE_ROOT; };
+		A7A28C2CBCEF054527CD1078 /* .gitkeep */ = {isa = PBXFileReference; path = .gitkeep; sourceTree = "<group>"; };
+		A878360CA3BBA673ACE1366B /* pack */ = {isa = PBXFileReference; lastKnownFileType = folder; name = pack; path = ../pilot/src/main/assets/pack; sourceTree = SOURCE_ROOT; };
+		A9CA72B5D8C129FAF51523D8 /* AkselRealEstate.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AkselRealEstate.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BA16E77322A01A8F8CBE566D /* pack */ = {isa = PBXFileReference; lastKnownFileType = folder; name = pack; path = ../ged/src/main/assets/pack; sourceTree = SOURCE_ROOT; };
+		BDA69BD37588C0810F7D5740 /* AkselCDLUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = AkselCDLUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D0355A3F5E4DCB55AE752BAC /* pack */ = {isa = PBXFileReference; lastKnownFileType = folder; name = pack; path = ../food/src/main/assets/pack; sourceTree = SOURCE_ROOT; };
+		D4C059A254BDC99EB12F9DA6 /* AkselCivics.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AkselCivics.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D55F00CAE061FC57B3FD7A56 /* packs */ = {isa = PBXFileReference; lastKnownFileType = folder; name = packs; path = ../realestate/src/main/assets/packs; sourceTree = SOURCE_ROOT; };
+		D8B0568D6F860D0E39B1A5B3 /* AkselDrone.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AkselDrone.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DF4972A05AD0F51FE0F0B284 /* AkselOSHA.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AkselOSHA.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EDFA751604FD118D0635886E /* pack */ = {isa = PBXFileReference; lastKnownFileType = folder; name = pack; path = ../ptce/src/main/assets/pack; sourceTree = SOURCE_ROOT; };
+		F3DD3D1714E7604D7A3EE04B /* pack */ = {isa = PBXFileReference; lastKnownFileType = folder; name = pack; path = ../emt/src/main/assets/pack; sourceTree = SOURCE_ROOT; };
+		F8643BA069BC2D7947A6125E /* pack */ = {isa = PBXFileReference; lastKnownFileType = folder; name = pack; path = ../epa608/src/main/assets/pack; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0388F636705E4FA8F4AF6E75 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				864A5B901013D289C7F4E03C /* AkselACT.app */,
+				9D6514E2629521EE55BD0AE4 /* AkselAsvab.app */,
+				192C115773EAFAEF87DD155C /* AkselBoating.app */,
+				99B815850D7846E789482054 /* AkselCDL.app */,
+				BDA69BD37588C0810F7D5740 /* AkselCDLUITests.xctest */,
+				D4C059A254BDC99EB12F9DA6 /* AkselCivics.app */,
+				D8B0568D6F860D0E39B1A5B3 /* AkselDrone.app */,
+				0295803FA5766A526887A374 /* AkselEmt.app */,
+				28A49680209EFD0048A6C585 /* AkselEPA608.app */,
+				2FB3D740389C5A65CE929724 /* AkselFood.app */,
+				20A8CD1DE477BB634CA987C1 /* AkselGED.app */,
+				2FD01358264B4F8A3ADBC104 /* AkselHamRadio.app */,
+				855B793F244A59DCC9E76087 /* AkselNursing.app */,
+				DF4972A05AD0F51FE0F0B284 /* AkselOSHA.app */,
+				5853C8D057C81451110193AD /* AkselPermit.app */,
+				3949C862B385CA8DA2637D16 /* AkselPilot.app */,
+				55D67F73DC62EA215D87AF0A /* AkselPtce.app */,
+				A9CA72B5D8C129FAF51523D8 /* AkselRealEstate.app */,
+				0ABE2E0F3B359EDA97499AB3 /* AkselSAT.app */,
+				0915644F291F53A738CC56E9 /* AkselSie.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8124305E7BC76F24C9D0EA6D = {
+			isa = PBXGroup;
+			children = (
+				85E6D8A0E62AE111988B7607 /* pack */,
+				6B0D41C93AF0EB450363A8C0 /* pack */,
+				7B25DE75876CA9248C289D70 /* pack */,
+				95A9316D538E24A994E82D56 /* pack */,
+				A67D1C233DEFB27770109581 /* pack */,
+				17B3E45BDB300B92A6BEAE14 /* pack */,
+				F3DD3D1714E7604D7A3EE04B /* pack */,
+				F8643BA069BC2D7947A6125E /* pack */,
+				D0355A3F5E4DCB55AE752BAC /* pack */,
+				BA16E77322A01A8F8CBE566D /* pack */,
+				5828EF3E02805242FD337EAF /* pack */,
+				54636212CFFF97A7C8976431 /* pack */,
+				43DE11760838DA910588BF77 /* pack */,
+				1F57F506E3C335C37781971F /* pack */,
+				A878360CA3BBA673ACE1366B /* pack */,
+				EDFA751604FD118D0635886E /* pack */,
+				4AF15DBD818B3B0B6D3E8DA0 /* pack */,
+				18DC36D94BA6BC8DD653283F /* pack */,
+				87D1FEC9146DBCDB98B6781F /* pack */,
+				571B26B504A3E413E0680C6E /* packs */,
+				89499BA4E1D858EE1C57A3C0 /* packs */,
+				D55F00CAE061FC57B3FD7A56 /* packs */,
+				9985767FC6CD00E5485F6DC8 /* AkselCDLUITests */,
+				CDEAF22171AAE07E393EC0EE /* AkselCore */,
+				0388F636705E4FA8F4AF6E75 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9985767FC6CD00E5485F6DC8 /* AkselCDLUITests */ = {
+			isa = PBXGroup;
+			children = (
+				A7A28C2CBCEF054527CD1078 /* .gitkeep */,
+			);
+			path = AkselCDLUITests;
+			sourceTree = "<group>";
+		};
+		CDEAF22171AAE07E393EC0EE /* AkselCore */ = {
+			isa = PBXGroup;
+			children = (
+				3FB2DD64066C104162F54030 /* .gitkeep */,
+			);
+			path = AkselCore;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		024E2C5A17C1023939E9E764 /* AkselHamRadio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C4D1DBE5ABF76A5F68198945 /* Build configuration list for PBXNativeTarget "AkselHamRadio" */;
+			buildPhases = (
+				9D0B00127961F9DA1BA0E298 /* Sources */,
+				25E9D05C0AEFDFCD30BC767C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AkselHamRadio;
+			packageProductDependencies = (
+			);
+			productName = AkselHamRadio;
+			productReference = 2FD01358264B4F8A3ADBC104 /* AkselHamRadio.app */;
+			productType = "com.apple.product-type.application";
+		};
+		2C99876032FA02B92F04C29D /* AkselCDL */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DC192FE7B827BA1B737454AB /* Build configuration list for PBXNativeTarget "AkselCDL" */;
+			buildPhases = (
+				6A6A7CA4A8A547EF1F79BC35 /* Sources */,
+				5005C7AE213B8854195677CA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AkselCDL;
+			packageProductDependencies = (
+			);
+			productName = AkselCDL;
+			productReference = 99B815850D7846E789482054 /* AkselCDL.app */;
+			productType = "com.apple.product-type.application";
+		};
+		619413F63674A84B1B07FE10 /* AkselEmt */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 39DAA9E1CCCF75F5B947611E /* Build configuration list for PBXNativeTarget "AkselEmt" */;
+			buildPhases = (
+				34509BBA22473ECEE907206A /* Sources */,
+				D38103F0647C71D86A206D12 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AkselEmt;
+			packageProductDependencies = (
+			);
+			productName = AkselEmt;
+			productReference = 0295803FA5766A526887A374 /* AkselEmt.app */;
+			productType = "com.apple.product-type.application";
+		};
+		798ACAFC3BE69F3A272A3A8F /* AkselACT */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8252792DE60925B707FB1E2D /* Build configuration list for PBXNativeTarget "AkselACT" */;
+			buildPhases = (
+				91E82E3E00452B63985552F1 /* Sources */,
+				4941BEF006EFB66DF0038A59 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AkselACT;
+			packageProductDependencies = (
+			);
+			productName = AkselACT;
+			productReference = 864A5B901013D289C7F4E03C /* AkselACT.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7D2F06E20C0190A89C2B126B /* AkselEPA608 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A424B92F09F1F5CEC4B3BFE7 /* Build configuration list for PBXNativeTarget "AkselEPA608" */;
+			buildPhases = (
+				8123986111C2AC84B917E925 /* Sources */,
+				3A8BB4465F6C651A4F7D15C4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AkselEPA608;
+			packageProductDependencies = (
+			);
+			productName = AkselEPA608;
+			productReference = 28A49680209EFD0048A6C585 /* AkselEPA608.app */;
+			productType = "com.apple.product-type.application";
+		};
+		967ABDED8E034583BD4D0566 /* AkselSie */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B3A3E3FBFB138DB9D7858ED2 /* Build configuration list for PBXNativeTarget "AkselSie" */;
+			buildPhases = (
+				E61DBCC4F4B3D7EACFF12657 /* Sources */,
+				B39E36CEDE1E45C2181C1854 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AkselSie;
+			packageProductDependencies = (
+			);
+			productName = AkselSie;
+			productReference = 0915644F291F53A738CC56E9 /* AkselSie.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9F4DD3F51B393C2D71BD9AE9 /* AkselDrone */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9A85E259F37D9E642EF67834 /* Build configuration list for PBXNativeTarget "AkselDrone" */;
+			buildPhases = (
+				0E10BF213BCDBAEC6A816470 /* Sources */,
+				4DCD398A06475EDDFDADB719 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AkselDrone;
+			packageProductDependencies = (
+			);
+			productName = AkselDrone;
+			productReference = D8B0568D6F860D0E39B1A5B3 /* AkselDrone.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AEB4A51949EA8A507C90F88F /* AkselPilot */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0689DFCF8ACC0CDE6D3DA14B /* Build configuration list for PBXNativeTarget "AkselPilot" */;
+			buildPhases = (
+				43A90701E68BB93CF9B61950 /* Sources */,
+				11D6A5D684249F43A40E1249 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AkselPilot;
+			packageProductDependencies = (
+			);
+			productName = AkselPilot;
+			productReference = 3949C862B385CA8DA2637D16 /* AkselPilot.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AFA45ABF1371582C22CE8182 /* AkselNursing */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 04A802A97C5DA1BE6DFEE26C /* Build configuration list for PBXNativeTarget "AkselNursing" */;
+			buildPhases = (
+				98BF091BED0F1D6EA5EB8E89 /* Sources */,
+				46022579CDDA462AF43D0EAB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AkselNursing;
+			packageProductDependencies = (
+			);
+			productName = AkselNursing;
+			productReference = 855B793F244A59DCC9E76087 /* AkselNursing.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B21AF8510820A3B91A1DCB83 /* AkselCDLUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 03CC64754C335AB868F25D56 /* Build configuration list for PBXNativeTarget "AkselCDLUITests" */;
+			buildPhases = (
+				7853D33AFF62BE08DD7444EC /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				80F33F0A503E452A1FDAA477 /* PBXTargetDependency */,
+			);
+			name = AkselCDLUITests;
+			packageProductDependencies = (
+			);
+			productName = AkselCDLUITests;
+			productReference = BDA69BD37588C0810F7D5740 /* AkselCDLUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		B3D7DB9E2F9DF94EA8F3F422 /* AkselGED */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E49A0816E5011AB7C9372E2D /* Build configuration list for PBXNativeTarget "AkselGED" */;
+			buildPhases = (
+				75DF387AE037EB269F511EE8 /* Sources */,
+				2749E741CEF8422733EC9870 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AkselGED;
+			packageProductDependencies = (
+			);
+			productName = AkselGED;
+			productReference = 20A8CD1DE477BB634CA987C1 /* AkselGED.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BF8618A1BBCB47CC7C33C131 /* AkselBoating */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8CFEF9C2AB291F72BF3B8D7A /* Build configuration list for PBXNativeTarget "AkselBoating" */;
+			buildPhases = (
+				98E321073E49FFF492EDA2BD /* Sources */,
+				95392A4563CAF07145B45535 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AkselBoating;
+			packageProductDependencies = (
+			);
+			productName = AkselBoating;
+			productReference = 192C115773EAFAEF87DD155C /* AkselBoating.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C2A89082EA9B10898FE0F965 /* AkselOSHA */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6322A9C148FEE8558EF9C82D /* Build configuration list for PBXNativeTarget "AkselOSHA" */;
+			buildPhases = (
+				EC8C8C7C52A51899B78D602F /* Sources */,
+				8BB0C6023AD0D24CB9687766 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AkselOSHA;
+			packageProductDependencies = (
+			);
+			productName = AkselOSHA;
+			productReference = DF4972A05AD0F51FE0F0B284 /* AkselOSHA.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D2D4AF865709E525161638EB /* AkselFood */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 53B25F535966F758C691414F /* Build configuration list for PBXNativeTarget "AkselFood" */;
+			buildPhases = (
+				F0F4B0E0455236FB5210A21E /* Sources */,
+				C3206A70F3EF6F7C4FA1AF67 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AkselFood;
+			packageProductDependencies = (
+			);
+			productName = AkselFood;
+			productReference = 2FB3D740389C5A65CE929724 /* AkselFood.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D463791B93BCC7F1A67B38E2 /* AkselSAT */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2FAD1D24DE3BC47F7C9EC533 /* Build configuration list for PBXNativeTarget "AkselSAT" */;
+			buildPhases = (
+				2DAAE42B51D47FCD9A4393C7 /* Sources */,
+				255FF21EAD67610F88575589 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AkselSAT;
+			packageProductDependencies = (
+			);
+			productName = AkselSAT;
+			productReference = 0ABE2E0F3B359EDA97499AB3 /* AkselSAT.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E0A302B88169541B7A262414 /* AkselRealEstate */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7338F3DEFD7E5A52530055CA /* Build configuration list for PBXNativeTarget "AkselRealEstate" */;
+			buildPhases = (
+				57912AB10FBF5B3AE6939EFE /* Sources */,
+				8318483C5AD717A041780AE5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AkselRealEstate;
+			packageProductDependencies = (
+			);
+			productName = AkselRealEstate;
+			productReference = A9CA72B5D8C129FAF51523D8 /* AkselRealEstate.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EB6D4F4F5D450FCB1CB1846F /* AkselPtce */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AE2F0F820682AC28AA7854F9 /* Build configuration list for PBXNativeTarget "AkselPtce" */;
+			buildPhases = (
+				0AB39967033F9C0C326B2290 /* Sources */,
+				DE167FF88AE188C1F46AB25B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AkselPtce;
+			packageProductDependencies = (
+			);
+			productName = AkselPtce;
+			productReference = 55D67F73DC62EA215D87AF0A /* AkselPtce.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EE4588000ECF4F5296E58EDD /* AkselPermit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3CFE3CFEA37E3F09183AEFA8 /* Build configuration list for PBXNativeTarget "AkselPermit" */;
+			buildPhases = (
+				618D1697CB02770149FE843C /* Sources */,
+				7D309B15E4882E67C7B08A4D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AkselPermit;
+			packageProductDependencies = (
+			);
+			productName = AkselPermit;
+			productReference = 5853C8D057C81451110193AD /* AkselPermit.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EFA540C80939D2370E671ECB /* AkselCivics */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 05893BBFE00D7E061621436C /* Build configuration list for PBXNativeTarget "AkselCivics" */;
+			buildPhases = (
+				60BC3A778CD8787F3917FFAF /* Sources */,
+				0061AF057A434E23C4974F04 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AkselCivics;
+			packageProductDependencies = (
+			);
+			productName = AkselCivics;
+			productReference = D4C059A254BDC99EB12F9DA6 /* AkselCivics.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F7576729DB7A43655972EE33 /* AkselAsvab */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3C40B4A38DF1B6FFE9F3B79E /* Build configuration list for PBXNativeTarget "AkselAsvab" */;
+			buildPhases = (
+				DD1EAC483B2DF9115AAF044D /* Sources */,
+				8D099C3EBE57FE299D235454 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AkselAsvab;
+			packageProductDependencies = (
+			);
+			productName = AkselAsvab;
+			productReference = 9D6514E2629521EE55BD0AE4 /* AkselAsvab.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B88F556075F84AC674053DFF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					B21AF8510820A3B91A1DCB83 = {
+						TestTargetID = 2C99876032FA02B92F04C29D;
+					};
+				};
+			};
+			buildConfigurationList = AB86C36B467A92C7241721B4 /* Build configuration list for PBXProject "AkselShelf" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 8124305E7BC76F24C9D0EA6D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 54;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				798ACAFC3BE69F3A272A3A8F /* AkselACT */,
+				F7576729DB7A43655972EE33 /* AkselAsvab */,
+				BF8618A1BBCB47CC7C33C131 /* AkselBoating */,
+				2C99876032FA02B92F04C29D /* AkselCDL */,
+				B21AF8510820A3B91A1DCB83 /* AkselCDLUITests */,
+				EFA540C80939D2370E671ECB /* AkselCivics */,
+				9F4DD3F51B393C2D71BD9AE9 /* AkselDrone */,
+				7D2F06E20C0190A89C2B126B /* AkselEPA608 */,
+				619413F63674A84B1B07FE10 /* AkselEmt */,
+				D2D4AF865709E525161638EB /* AkselFood */,
+				B3D7DB9E2F9DF94EA8F3F422 /* AkselGED */,
+				024E2C5A17C1023939E9E764 /* AkselHamRadio */,
+				AFA45ABF1371582C22CE8182 /* AkselNursing */,
+				C2A89082EA9B10898FE0F965 /* AkselOSHA */,
+				EE4588000ECF4F5296E58EDD /* AkselPermit */,
+				AEB4A51949EA8A507C90F88F /* AkselPilot */,
+				EB6D4F4F5D450FCB1CB1846F /* AkselPtce */,
+				E0A302B88169541B7A262414 /* AkselRealEstate */,
+				D463791B93BCC7F1A67B38E2 /* AkselSAT */,
+				967ABDED8E034583BD4D0566 /* AkselSie */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0061AF057A434E23C4974F04 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0ACD50A7FC7562EA05C1FFA9 /* pack in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		11D6A5D684249F43A40E1249 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				016B1B1E88B4F59E2D78D813 /* pack in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		255FF21EAD67610F88575589 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A231942EF2D239D38F3D70A9 /* pack in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		25E9D05C0AEFDFCD30BC767C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				078BB3339EA5D74D0B68FBA2 /* pack in Resources */,
+				C9E27935037D67C1ACE3D1DA /* packs in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2749E741CEF8422733EC9870 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E902AEEF2108662974627DE1 /* pack in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A8BB4465F6C651A4F7D15C4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				249A663A794A5E79F1343356 /* pack in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46022579CDDA462AF43D0EAB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E0073991B38BB5478857A06F /* pack in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4941BEF006EFB66DF0038A59 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C7E4D644AD5E1DE6BB29941D /* pack in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4DCD398A06475EDDFDADB719 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F1E12049D33667BF7CE08F00 /* pack in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5005C7AE213B8854195677CA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				56E7ACD7E263B5722FB229F1 /* pack in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7D309B15E4882E67C7B08A4D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EA86AE0E1AA690F30A962D78 /* pack in Resources */,
+				B7060F83425E5DB87981B9FD /* packs in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8318483C5AD717A041780AE5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E83E42E096B0A92050F2C6F6 /* pack in Resources */,
+				21B76AC9A4F1437DEFE4FEB7 /* packs in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8BB0C6023AD0D24CB9687766 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C79BF051280DF9FE9C25AC74 /* pack in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8D099C3EBE57FE299D235454 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2F7A354BF2A01E21FB503B03 /* pack in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		95392A4563CAF07145B45535 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				39B2DAC6FE3D6EF4DB954C28 /* pack in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B39E36CEDE1E45C2181C1854 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				35F8EA2E1D4179581018A50F /* pack in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C3206A70F3EF6F7C4FA1AF67 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A07BA76B3617302788F0C94C /* pack in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D38103F0647C71D86A206D12 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A94144E29641E2CE308D1C90 /* pack in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DE167FF88AE188C1F46AB25B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B51D4BCF707C863D20E1CE02 /* pack in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0AB39967033F9C0C326B2290 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		0E10BF213BCDBAEC6A816470 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2DAAE42B51D47FCD9A4393C7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		34509BBA22473ECEE907206A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		43A90701E68BB93CF9B61950 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		57912AB10FBF5B3AE6939EFE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		60BC3A778CD8787F3917FFAF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		618D1697CB02770149FE843C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A6A7CA4A8A547EF1F79BC35 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		75DF387AE037EB269F511EE8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7853D33AFF62BE08DD7444EC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8123986111C2AC84B917E925 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		91E82E3E00452B63985552F1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		98BF091BED0F1D6EA5EB8E89 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		98E321073E49FFF492EDA2BD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9D0B00127961F9DA1BA0E298 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DD1EAC483B2DF9115AAF044D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E61DBCC4F4B3D7EACFF12657 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EC8C8C7C52A51899B78D602F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F0F4B0E0455236FB5210A21E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		80F33F0A503E452A1FDAA477 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2C99876032FA02B92F04C29D /* AkselCDL */;
+			targetProxy = 4A2A419C1A74832202F03B2C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1AEEED467658905B2BEBE380 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Nursing Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.nursing;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		2092CB5A444E0B759355A9F2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "SAT Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.sat;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2A26349ED43C9DAE5A0A0B98 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "SIE Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.sie;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2A587A58D9488C209412C88B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "EPA 608 Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.epa608;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3867F9B9DD336ECBE4BFCADC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Food Handler";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.food;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3FB21A3A23D166D07F7D19D7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Part 107 Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.drone;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3FBF3F4A286A141A58E73BA1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "ACT Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.act;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4CADD1B2FCBD0144808768AC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "OSHA 10 Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.osha;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4CBEF8F74CE2C194E2CE35FC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "ASVAB Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.asvab;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4F3239F1446B12337920CF19 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Pilot Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.pilot;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		50D441F81DEC5B7B4EDD4657 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "ACT Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.act;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		53EB88BF70B33FB7C13E02C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.cdl.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AkselCDL;
+			};
+			name = Debug;
+		};
+		59936EF2ECCCE43D060C0CDD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "ASVAB Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.asvab;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		599A7E8727557456145E92D6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "CDL Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.cdl;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5AF65B812435ED35DC54F203 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "CDL Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.cdl;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5C85D24955462AAE6F4378E9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "GED Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.ged;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		66A8A140BE411BD20A0E96DB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Real Estate";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.realestate;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		70C1653BC9D809D467C1C209 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Boating Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.boating;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		773C2DEDE8FA0E70E5F09D66 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		8C958331EFCE7BD7331C87CA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Pharmacy Tech";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.ptce;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8D500FBA8DD8D05DA0BA14E3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "SIE Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.sie;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		924E0C544C728976E062CB91 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Food Handler";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.food;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		935BAC7854602A282F92D06C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Real Estate";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.realestate;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9ACA314D7A18697EAC93DD3C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Civics Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.civics;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9ACA4454AD6103F27E7491C1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "EMT Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.emt;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9F79D47AD070BD8AA251DEB9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "EMT Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.emt;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A06A1A598BB11BD3E3E19F09 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.cdl.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AkselCDL;
+			};
+			name = Release;
+		};
+		A3ECD15BB8134227067E0CBF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Ham Radio";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.hamradio;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A97F46EBE7BBFF21C61F0998 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Pilot Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.pilot;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B34D6EBFA3A83DC32D8481BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Boating Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.boating;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B74458CBF6048DF94297D7F2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "GED Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.ged;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BCD0627AB1E27ABFCE31ECC2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "SAT Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.sat;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C1212A7CA23287904FBDE04F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Ham Radio";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.hamradio;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CE6CC3AC8F22C09F9E980DB8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Permit Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.permit;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E442BE1BDADF747DC1DA87AF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		E52D50F98892218381DB44FF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Nursing Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.nursing;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E66050F2AF3A59972D4E3054 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Pharmacy Tech";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.ptce;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E76B66125987C7CC58DF1A94 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Civics Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.civics;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E8A2EEC1438FD411C8A2200B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "OSHA 10 Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.osha;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		ED02497AA69E8E79A21E2EBE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "EPA 608 Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.epa608;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		EF2FD3CE04277CA6C3DEA672 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Permit Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.permit;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FA412F45E2B8898D52146260 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_CFBundleDisplayName = "Part 107 Prep";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.aksel.drone;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		03CC64754C335AB868F25D56 /* Build configuration list for PBXNativeTarget "AkselCDLUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				53EB88BF70B33FB7C13E02C0 /* Debug */,
+				A06A1A598BB11BD3E3E19F09 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		04A802A97C5DA1BE6DFEE26C /* Build configuration list for PBXNativeTarget "AkselNursing" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E52D50F98892218381DB44FF /* Debug */,
+				1AEEED467658905B2BEBE380 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		05893BBFE00D7E061621436C /* Build configuration list for PBXNativeTarget "AkselCivics" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9ACA314D7A18697EAC93DD3C /* Debug */,
+				E76B66125987C7CC58DF1A94 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		0689DFCF8ACC0CDE6D3DA14B /* Build configuration list for PBXNativeTarget "AkselPilot" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4F3239F1446B12337920CF19 /* Debug */,
+				A97F46EBE7BBFF21C61F0998 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		2FAD1D24DE3BC47F7C9EC533 /* Build configuration list for PBXNativeTarget "AkselSAT" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2092CB5A444E0B759355A9F2 /* Debug */,
+				BCD0627AB1E27ABFCE31ECC2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		39DAA9E1CCCF75F5B947611E /* Build configuration list for PBXNativeTarget "AkselEmt" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9F79D47AD070BD8AA251DEB9 /* Debug */,
+				9ACA4454AD6103F27E7491C1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3C40B4A38DF1B6FFE9F3B79E /* Build configuration list for PBXNativeTarget "AkselAsvab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4CBEF8F74CE2C194E2CE35FC /* Debug */,
+				59936EF2ECCCE43D060C0CDD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3CFE3CFEA37E3F09183AEFA8 /* Build configuration list for PBXNativeTarget "AkselPermit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CE6CC3AC8F22C09F9E980DB8 /* Debug */,
+				EF2FD3CE04277CA6C3DEA672 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		53B25F535966F758C691414F /* Build configuration list for PBXNativeTarget "AkselFood" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				924E0C544C728976E062CB91 /* Debug */,
+				3867F9B9DD336ECBE4BFCADC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6322A9C148FEE8558EF9C82D /* Build configuration list for PBXNativeTarget "AkselOSHA" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4CADD1B2FCBD0144808768AC /* Debug */,
+				E8A2EEC1438FD411C8A2200B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7338F3DEFD7E5A52530055CA /* Build configuration list for PBXNativeTarget "AkselRealEstate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				935BAC7854602A282F92D06C /* Debug */,
+				66A8A140BE411BD20A0E96DB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8252792DE60925B707FB1E2D /* Build configuration list for PBXNativeTarget "AkselACT" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				50D441F81DEC5B7B4EDD4657 /* Debug */,
+				3FBF3F4A286A141A58E73BA1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8CFEF9C2AB291F72BF3B8D7A /* Build configuration list for PBXNativeTarget "AkselBoating" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				70C1653BC9D809D467C1C209 /* Debug */,
+				B34D6EBFA3A83DC32D8481BC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9A85E259F37D9E642EF67834 /* Build configuration list for PBXNativeTarget "AkselDrone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3FB21A3A23D166D07F7D19D7 /* Debug */,
+				FA412F45E2B8898D52146260 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A424B92F09F1F5CEC4B3BFE7 /* Build configuration list for PBXNativeTarget "AkselEPA608" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2A587A58D9488C209412C88B /* Debug */,
+				ED02497AA69E8E79A21E2EBE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AB86C36B467A92C7241721B4 /* Build configuration list for PBXProject "AkselShelf" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				773C2DEDE8FA0E70E5F09D66 /* Debug */,
+				E442BE1BDADF747DC1DA87AF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AE2F0F820682AC28AA7854F9 /* Build configuration list for PBXNativeTarget "AkselPtce" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8C958331EFCE7BD7331C87CA /* Debug */,
+				E66050F2AF3A59972D4E3054 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B3A3E3FBFB138DB9D7858ED2 /* Build configuration list for PBXNativeTarget "AkselSie" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2A26349ED43C9DAE5A0A0B98 /* Debug */,
+				8D500FBA8DD8D05DA0BA14E3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C4D1DBE5ABF76A5F68198945 /* Build configuration list for PBXNativeTarget "AkselHamRadio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A3ECD15BB8134227067E0CBF /* Debug */,
+				C1212A7CA23287904FBDE04F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DC192FE7B827BA1B737454AB /* Build configuration list for PBXNativeTarget "AkselCDL" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				599A7E8727557456145E92D6 /* Debug */,
+				5AF65B812435ED35DC54F203 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E49A0816E5011AB7C9372E2D /* Build configuration list for PBXNativeTarget "AkselGED" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B74458CBF6048DF94297D7F2 /* Debug */,
+				5C85D24955462AAE6F4378E9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B88F556075F84AC674053DFF /* Project object */;
+}

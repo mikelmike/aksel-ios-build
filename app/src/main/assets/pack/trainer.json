@@ -1,0 +1,147 @@
+{
+  "title": "CDL pre-trip inspection trainer",
+  "shape": "tractor-trailer",
+  "zones": [
+    {
+      "id": "cab",
+      "title": "In-cab / engine start",
+      "chip": "§ 11.1.1 In-Vehicle/Engine Start",
+      "x": 73, "y": 15,
+      "steps": [
+        {"id": "cab-indicators", "title": "Dashboard lighting indicators", "detail": "Check left and right turn indicators, four-way indicator, high-beam indicator, ABS indicator, and DEF/DPF indicators where equipped."},
+        {"id": "cab-emergency", "title": "Emergency equipment", "detail": "Check three red reflective triangles or accepted alternatives, a properly charged and secured fire extinguisher, and spare fuses or circuit breakers."},
+        {"id": "cab-glass", "title": "Windshield, mirrors, and cameras", "detail": "Windshield is clean and undamaged; mirrors are clean and adjusted; rear or side monitoring devices are clean, operable, and adjusted where equipped."},
+        {"id": "cab-wipers", "title": "Wipers and washers", "detail": "Wiper arms and blades are secure and not damaged; washer fluid is present and the washers operate."},
+        {"id": "cab-heat", "title": "Heater and defroster", "detail": "Identify, describe, and demonstrate that heater and defroster controls work correctly."},
+        {"id": "cab-horn", "title": "Horns", "detail": "Check that the air horn and/or electric horn works."},
+        {"id": "cab-parking-brake", "title": "Parking and trailer brakes", "detail": "Confirm the parking brake holds the vehicle; on a combination vehicle, confirm the trailer parking brake holds by gently pulling forward."},
+        {"id": "cab-service-brake", "title": "Service brake", "detail": "Pull forward at about 5 mph, apply the foot brake, and confirm the vehicle stops without pulling to either side."}
+      ]
+    },
+    {
+      "id": "brakecheck",
+      "title": "Air / hydraulic brake check",
+      "chip": "§ 11.1.2 Air Brake or Hydraulic Brake",
+      "x": 76, "y": 29,
+      "steps": [
+        {"id": "brake-four", "title": "Complete air-brake sequence", "detail": "Explain and demonstrate all four parts of the air brake check when testing an air-brake-equipped combination vehicle."},
+        {"id": "brake-tractor-protection", "title": "Tractor protection system", "detail": "On air-operated trailers, identify and check the tractor protection system as required for the test vehicle."},
+        {"id": "brake-warning", "title": "Warning systems", "detail": "Inspect that indicators and warning systems function as specified by the manufacturer."},
+        {"id": "brake-hydraulic", "title": "Hydraulic power assist", "detail": "For hydraulic brakes, place the transmission in park and inspect the hydraulic power assist system where equipped."}
+      ]
+    },
+    {
+      "id": "lights",
+      "title": "Lights operations check",
+      "chip": "§ 11.4 Lights Operations Check (All Vehicles)",
+      "x": 50, "y": 5,
+      "steps": [
+        {"id": "lights-front", "title": "Front lights", "detail": "Check headlights, high beams, turn signals, four-way flashers, and clearance lights on the front of the vehicle."},
+        {"id": "lights-side", "title": "Side lights", "detail": "Check required clearance and side lights on the vehicle and trailer."},
+        {"id": "lights-rear", "title": "Rear lights", "detail": "Check taillights, brake lights, turn signals, four-way flashers, and clearance lights at the rear."},
+        {"id": "lights-trailer", "title": "Trailer lights", "detail": "On a combination vehicle, confirm required trailer lights operate with the tractor controls."}
+      ]
+    },
+    {
+      "id": "front",
+      "title": "Front / engine area",
+      "chip": "§ 11.5.1 Front of Vehicle / Engine Area",
+      "x": 91, "y": 15,
+      "steps": [
+        {"id": "front-lenses", "title": "Front lenses", "detail": "Light lenses or covers are the proper color, clean, not broken, and not missing."},
+        {"id": "front-fluids", "title": "Critical fluid levels", "detail": "Check engine oil, coolant, power steering fluid, and brake fluid on hydraulic-brake vehicles; identify dipsticks or sight glasses and correct levels."},
+        {"id": "front-leaks", "title": "Leaks", "detail": "Look for puddles on the ground and dripping fluids around or under the engine and transmission."},
+        {"id": "front-hoses", "title": "Hoses and air lines", "detail": "Inspect hoses and air lines for condition, damage, and leaks."},
+        {"id": "front-steering", "title": "Steering system", "detail": "Steering box is secure and not leaking; hoses and connections are not cracked, worn, or leaking; no fasteners or cotter keys are missing; visible linkage is not bent or damaged."}
+      ]
+    },
+    {
+      "id": "axles",
+      "title": "Axles, tires, suspension, brakes",
+      "chip": "§ 11.5.2 Axle Components/Steering Axle",
+      "x": 31, "y": 34,
+      "steps": [
+        {"id": "axle-inflation", "title": "Tire inflation", "detail": "Check inflation with a tire gauge and make sure valve stems are accessible."},
+        {"id": "axle-tread", "title": "Tire condition and tread", "detail": "Inspect for cuts and damage; measure tread depth in major grooves — at least 4/32 inch on steering-axle tires and 2/32 inch on other tires."},
+        {"id": "axle-rims", "title": "Rims and fasteners", "detail": "Rims are not damaged, cracked, or bent; stud holes are not elongated; no nuts, bolts, or studs are missing, loose, or broken."},
+        {"id": "axle-lugnuts", "title": "Lug nuts", "detail": "All lug nuts are present and tight, with no rust trails, shiny threads, or broken studs."},
+        {"id": "axle-suspension", "title": "Springs, air bags, and shocks", "detail": "Check for missing, shifted, cracked, or broken springs; secure and leak-free air suspension and shock absorbers; vehicle sits level."},
+        {"id": "axle-brake-lines", "title": "Brake hoses and lines", "detail": "Brake hoses or lines are secure, not cracked, worn, frayed, or leaking; couplings and fittings are secure."},
+        {"id": "axle-contamination", "title": "Brake contamination", "detail": "Where accessible, inspect for grease, oil, or other contamination on brake components."}
+      ]
+    },
+    {
+      "id": "side",
+      "title": "Side of vehicle",
+      "chip": "§ 11.5.3 Side of Vehicle",
+      "x": 37, "y": 16,
+      "steps": [
+        {"id": "side-lenses", "title": "Side lenses and reflectors", "detail": "Lenses, covers, and reflectors are the proper color, clean, not broken, and not missing."},
+        {"id": "side-mirrors", "title": "Traffic monitoring devices", "detail": "Side mirrors are clean, not cracked, and properly adjusted; cameras or monitoring devices are clean and usable where equipped."},
+        {"id": "side-battery", "title": "Battery and electrical system", "detail": "Batteries are secure; connections are tight and not excessively corroded; cables and lines are secure and not cracked or worn; battery box or door is secure."},
+        {"id": "side-fuel", "title": "Fuel and DEF tanks", "detail": "Fuel and DEF tanks are securely mounted, caps are tight, and there are no leaks from tanks or lines."},
+        {"id": "side-frame", "title": "Frame and cargo area", "detail": "Inspect frame members, cargo area, and floor for cracks, broken welds, holes, or other damage; trailer tandem release lever and pins are secure where applicable."}
+      ]
+    },
+    {
+      "id": "rear",
+      "title": "Rear of vehicle / trailer",
+      "chip": "§ 11.5.4 Rear of Vehicle or Trailer",
+      "x": 4, "y": 15,
+      "steps": [
+        {"id": "rear-lenses", "title": "Rear lenses", "detail": "Rear light lenses or covers are the proper color, clean, not broken, and not missing."},
+        {"id": "rear-reflectors", "title": "Rear reflectors", "detail": "Rear reflectors are the proper color, clean, not broken, and not missing."}
+      ]
+    },
+    {
+      "id": "coupling",
+      "title": "Coupling system",
+      "chip": "§ 11.6.1 Combination Vehicles Only",
+      "x": 61, "y": 17,
+      "steps": [
+        {"id": "couple-lines", "title": "Air and electric lines", "detail": "Connectors are secure; hoses and lines are not cut, cracked, chafed, spliced, taped, or worn; listen for air leaks."},
+        {"id": "couple-fifth", "title": "Fifth wheel skid plate", "detail": "For fifth-wheel combinations, the skid plate is securely mounted, not cracked, broken, or excessively worn, and properly lubricated if applicable."},
+        {"id": "couple-kingpin", "title": "Kingpin, apron, and gap", "detail": "Kingpin is in place and not bent, damaged, or worn; apron is not bent, cracked, or broken; trailer lies flat on the fifth wheel."},
+        {"id": "couple-pintle", "title": "Pintle hook or other hitch", "detail": "For pintle-hook or other combinations, the hitch is securely mounted with no loose or missing parts and no cracks, breaks, or excessive wear."},
+        {"id": "couple-locking", "title": "Locking and safety devices", "detail": "Locking jaws or mechanism are engaged; release arm and safety latch are in place; sliding fifth-wheel pins are fully engaged where equipped."},
+        {"id": "couple-safety", "title": "Safety chains or cables", "detail": "Safety cables or chains are secure and not missing where required."}
+      ]
+    },
+    {
+      "id": "trailer",
+      "title": "Trailer-specific checks",
+      "chip": "§ 11.6.2 Trailers Only",
+      "x": 19, "y": 17,
+      "steps": [
+        {"id": "trailer-landing", "title": "Landing gear and clearance", "detail": "Landing gear is fully raised and undamaged; power-operated gear has no air or hydraulic leaks; tractor frame will clear it during turns."},
+        {"id": "trailer-tape", "title": "Reflective tape", "detail": "Reflective tape on the sides and rear is present, clean, secure, and not damaged where required."},
+        {"id": "trailer-body", "title": "Trailer body and doors", "detail": "Inspect the trailer body, floor, doors, ties, and fasteners for damage or insecure parts that could affect the load or other road users."}
+      ]
+    },
+    {
+      "id": "passenger",
+      "title": "Passenger vehicle checks",
+      "chip": "§ 11.2 Passenger and School Bus Only",
+      "x": 73, "y": 5,
+      "steps": [
+        {"id": "pass-door", "title": "Entry doors, handrails, and steps", "detail": "Doors operate smoothly and close securely; handrails are secure; step lights work where equipped; steps are clear and tread is not loose or worn."},
+        {"id": "pass-lift", "title": "Passenger lift", "detail": "Lift components are not leaking or damaged, operate correctly, and the lift is fully retracted and latched where equipped."},
+        {"id": "pass-exits", "title": "Emergency exits", "detail": "Exits are labeled and unobstructed; release handles operate from inside and outside; warning devices work with the key on or charged."},
+        {"id": "pass-seats", "title": "Passenger seating", "detail": "Seat frames are not broken and are firmly attached to the floor; cushions are attached securely."},
+        {"id": "pass-monitoring", "title": "Passenger mirrors and monitors", "detail": "Internal and external passenger mirrors are clean and adjusted; monitoring devices work where equipped."}
+      ]
+    },
+    {
+      "id": "schoolbus",
+      "title": "School bus checks",
+      "chip": "§ 11.3 School Bus Only",
+      "x": 43, "y": 28,
+      "steps": [
+        {"id": "school-lights", "title": "Student lights", "detail": "Strobe light and alternating amber and red lights operate and are not broken; dashboard red-light indicator works."},
+        {"id": "school-stoparm", "title": "Stop arm and safety arm", "detail": "Stop arm operates correctly; safety arm is securely mounted, undamaged, and extends fully with the stop arm where equipped."},
+        {"id": "school-firstaid", "title": "First aid kit", "detail": "Emergency first aid kit is present and its seal is intact."},
+        {"id": "school-fluidkit", "title": "Body fluid cleanup kit", "detail": "Body fluid cleanup kit is present and its seal is intact."}
+      ]
+    }
+  ]
+}

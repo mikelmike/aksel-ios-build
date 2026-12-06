@@ -1,0 +1,1376 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "wa_driver_handbook",
+ "sections": {
+  "license": 7,
+  "vehicle": 11,
+  "laws": 10,
+  "rules": 7,
+  "signs": 11,
+  "freeway": 5,
+  "driver": 14,
+  "conditions": 15
+ },
+ "items": [
+  {
+   "id": "pm.0001",
+   "unit_id": "WA § 1.9",
+   "kind": "recall",
+   "prompt": "What must a parent or guardian show when signing the parental authorization form at the licensing office?",
+   "options": [
+    "A signed statement from the driver's instructor",
+    "A copy of the driver's school records",
+    "Proof of identity and their relationship to you",
+    "A completed application form"
+   ],
+   "correct_idx": 2,
+   "answer": "Proof of identity and their relationship to you",
+   "quote": "Your parent or guardian must show proof of identity and their relationship to you. If your last names are different, bring documents that show your relationship.",
+   "chip": "WA § 1.9 Getting a personal driver license",
+   "section": "license"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "WA § 1.16",
+   "kind": "recall",
+   "prompt": "Where must a name change be processed for a driver's license in Washington state?",
+   "options": [
+    "In a driver licensing office",
+    "Through the Secretary of State website",
+    "At a local voter registration center",
+    "Via the Washington State Twin Registry"
+   ],
+   "correct_idx": 0,
+   "answer": "In a driver licensing office",
+   "quote": "Name changes must be made in a driver licensing office.",
+   "chip": "WA § 1.16 Additional services",
+   "section": "license"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "WA § 8.7",
+   "kind": "recall",
+   "prompt": "When should you switch from high beams to regular headlights?",
+   "options": [
+    "500 feet in front of an oncoming vehicle",
+    "500 feet behind an oncoming vehicle",
+    "500 feet before making a turn",
+    "500 feet after making a turn"
+   ],
+   "correct_idx": 0,
+   "answer": "500 feet in front of an oncoming vehicle",
+   "quote": "You can use your high beams on open roads without streetlights, but remember to switch back to regular headlights when you are:\n\n• 500 feet in front of an oncoming vehicle.",
+   "chip": "WA § 8.7 Vehicle maintenance",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "WA § 8.8",
+   "kind": "recall",
+   "prompt": "What should every person in a moving vehicle do to comply with occupant protection rules?",
+   "options": [
+    "Wear a seat belt or be securely fastened into an approved child restraint device",
+    "Put the seat belt behind your back or under your arm",
+    "Leave the seat belt unbuckled if the vehicle is moving slowly",
+    "Use a child restraint system that does not meet federal safety standards"
+   ],
+   "correct_idx": 0,
+   "answer": "Wear a seat belt or be securely fastened into an approved child restraint device",
+   "quote": "Every person in a moving vehicle must wear a seat belt or be securely fastened into an approved child restraint device.",
+   "chip": "WA § 8.8 Occupant protection",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "WA § 5.1",
+   "kind": "recall",
+   "prompt": "When must drivers traveling behind a school bus on a multilane road stop?",
+   "options": [
+    "When the stop sign extends but the red lights are off",
+    "When the red lights flash and the stop sign extends",
+    "When the bus is moving and the lights are not flashing",
+    "When the red lights flash but the stop sign is retracted"
+   ],
+   "correct_idx": 1,
+   "answer": "When the red lights flash and the stop sign extends",
+   "quote": "Drivers traveling behind the bus must stop when the red lights flash and the stop sign extends.",
+   "chip": "WA § 5.1 Sharing with school buses",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "WA § 3.6",
+   "kind": "recall",
+   "prompt": "When passing a bicyclist, how much space should you leave between your vehicle and the bicyclist?",
+   "options": [
+    "At least 3 feet",
+    "More than 5 feet",
+    "Exactly 4 feet",
+    "Less than 2 feet"
+   ],
+   "correct_idx": 0,
+   "answer": "At least 3 feet",
+   "quote": "When you’re driving behind a bicyclist, leave at least 3 feet of space.",
+   "chip": "WA § 3.6 Sharing with bicyclists",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "WA § 3.7",
+   "kind": "recall",
+   "prompt": "What should a driver do when the lights are flashing and bells are ringing at a train crossing?",
+   "options": [
+    "Drive through quickly if the gate is up",
+    "Try to beat the train across the tracks",
+    "Stop whether the gate is down or not",
+    "Ignore the signals if no train is visible"
+   ],
+   "correct_idx": 2,
+   "answer": "Stop whether the gate is down or not",
+   "quote": "When lights are flashing and bells are ringing at a train crossing, you must stop — whether the gate is down or not. Never drive around the gate.",
+   "chip": "WA § 3.7 Sharing the road with trains",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "WA § 3.9",
+   "kind": "recall",
+   "prompt": "When turning at a 2-way stop, which rule must you follow?",
+   "options": [
+    "You may turn without yielding.",
+    "You must wait for a green light.",
+    "You have the right-of-way over all vehicles.",
+    "You must yield to the vehicle going straight."
+   ],
+   "correct_idx": 3,
+   "answer": "You must yield to the vehicle going straight.",
+   "quote": "Turning vehicles must yield to the vehicle going straight. The vehicle going straight has the right-of-way.",
+   "chip": "WA § 3.9 Common intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "WA § 2.3",
+   "kind": "recall",
+   "prompt": "When approaching a crosswalk, what should a driver do?",
+   "options": [
+    "You should speed up to clear the crosswalk quickly",
+    "You can use the crosswalk as a passing lane",
+    "You must yield to people in or about to enter a crosswalk",
+    "You may proceed without stopping if no one is visible"
+   ],
+   "correct_idx": 2,
+   "answer": "You must yield to people in or about to enter a crosswalk",
+   "quote": "You must yield to people in or about to enter a crosswalk.",
+   "chip": "WA § 2.3 Road markings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "WA § 5.6",
+   "kind": "recall",
+   "prompt": "What should you do immediately after a collision if someone is injured or killed?",
+   "options": [
+    "Use flares or other warning devices",
+    "Move the vehicle to the side of the road",
+    "Call 911 and notify law enforcement",
+    "Do not stand or walk in traffic lanes"
+   ],
+   "correct_idx": 2,
+   "answer": "Call 911 and notify law enforcement",
+   "quote": "If anyone is injured or killed, call 911. Law enforcement must be notified.",
+   "chip": "WA § 5.6 Collisions",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "WA § 5.1",
+   "kind": "recall",
+   "prompt": "You are driving on a multilane road and see a school bus with its red lights flashing and stop sign extended. When must you stop?",
+   "options": [
+    "When you are in the opposite lane and the bus has no stop sign extended",
+    "When you are in a 2-lane road and the bus is stopped",
+    "When you are in the opposite lane and there are 3 or more lanes separated by a median",
+    "When you are traveling in the same direction as the bus"
+   ],
+   "correct_idx": 3,
+   "answer": "When you are traveling in the same direction as the bus",
+   "quote": "• All drivers traveling in the same direction as the bus must stop when the red lights flash, and the stop sign is extended.",
+   "chip": "WA § 5.1 Sharing with school buses",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "WA § 1.1",
+   "kind": "recall",
+   "prompt": "What is an important reason to take time developing driving knowledge and skills before becoming a driver?",
+   "options": [
+    "To form healthy habits and set a foundation for a lifetime of driving",
+    "To reduce the number of driving tests required by the state",
+    "To ensure that driving becomes a temporary phase in your life",
+    "To make driving a less serious responsibility than other adult duties"
+   ],
+   "correct_idx": 0,
+   "answer": "To form healthy habits and set a foundation for a lifetime of driving",
+   "quote": "They will help you form healthy habits and set a foundation for a lifetime of driving.",
+   "chip": "WA § 1.1 Deciding to drive",
+   "section": "license"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "WA § 7.2",
+   "kind": "recall",
+   "prompt": "When may a driver use a reversible lane on a highway in Washington?",
+   "options": [
+    "When the overhead sign shows no indication but the lane is marked with double-dashed white lines",
+    "When the overhead sign shows a steady yellow X indicating the lane is changing direction",
+    "When the overhead sign shows a green arrow indicating the lane is open",
+    "When the overhead sign shows a red X indicating the lane is closed"
+   ],
+   "correct_idx": 2,
+   "answer": "When the overhead sign shows a green arrow indicating the lane is open",
+   "quote": "Check with the overhead signs before you start driving in a reversible lane. A green arrow means you can use the lane, and, a red X means you can’t. A steady yellow X means the lane is changing direction, and you should move out of the lane as soon as it’s safe.",
+   "chip": "WA § 7.2 HOV, Reversible, Reserved & Toll Lanes",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "WA § 4.2",
+   "kind": "recall",
+   "prompt": "What should a driver do if they start to feel tired while driving alone on a long trip?",
+   "options": [
+    "Talk on the phone to a friend to help stay awake.",
+    "Drink a caffeinated beverage and keep driving for at least 2 more hours.",
+    "Pull off the road and take a 20-minute nap.",
+    "Continue driving but increase the volume of the radio to stay alert."
+   ],
+   "correct_idx": 2,
+   "answer": "Pull off the road and take a 20-minute nap.",
+   "quote": "If you’re traveling alone and start to feel tired, pull off the road and take a 20-minute nap. It’s better to stop and sleep than to risk causing an accident.",
+   "chip": "WA § 4.2 Impaired driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "WA § 2.2",
+   "kind": "recall",
+   "prompt": "You see a sign that is yellow in color. What type of information does this sign most likely provide?",
+   "options": [
+    "General and unexpected road conditions warning",
+    "Motorist services guidance",
+    "Warning of school, pedestrian, and bicycling activity",
+    "Construction and maintenance warning"
+   ],
+   "correct_idx": 0,
+   "answer": "General and unexpected road conditions warning",
+   "quote": "• Yellow = General and unexpected road conditions warning",
+   "chip": "WA § 2.2 Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "WA § 1.2",
+   "kind": "recall",
+   "prompt": "What is a key feature of the Washington number assigned to all Washington licenses, permits, and ID cards?",
+   "options": [
+    "It is the same for all residents of the same city.",
+    "It is specific to the individual and often starts with the letters WDL.",
+    "It changes every time a new license or permit is issued.",
+    "It is assigned randomly and has no connection to the individual."
+   ],
+   "correct_idx": 1,
+   "answer": "It is specific to the individual and often starts with the letters WDL.",
+   "quote": "All Washington licenses, permits, and ID cards have an assigned Washington number. This number is specific to you. It often starts with the letters WDL.",
+   "chip": "WA § 1.2 Assigned WA Number (WDL Number)",
+   "section": "license"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "WA § 8.2",
+   "kind": "recall",
+   "prompt": "What is one way an experienced driving mentor can help a new driver learn safe driving habits?",
+   "options": [
+    "By completing a driver training course on behalf of the new driver",
+    "By enforcing strict curfew rules during the first year of driving",
+    "By modeling safe driving behaviors and clear communication",
+    "By taking over driving responsibilities during the first 100 hours of practice"
+   ],
+   "correct_idx": 2,
+   "answer": "By modeling safe driving behaviors and clear communication",
+   "quote": "Modeling safe driving behaviors and clear communication are 2 ways mentors can get involved in a young driver’s learning.",
+   "chip": "WA § 8.2 For guardians of new drivers",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "WA § 6.3",
+   "kind": "recall",
+   "prompt": "When driving at night, what should you do to help avoid being distracted by oncoming headlights?",
+   "options": [
+    "Keep your eyes focused on the dashboard to avoid being distracted by the road.",
+    "Look toward the right side of the road when a vehicle approaches with its high beams on.",
+    "Stare directly into the oncoming headlights to ensure you can see any potential hazards.",
+    "Switch to high beams even when there is approaching traffic to improve visibility."
+   ],
+   "correct_idx": 1,
+   "answer": "Look toward the right side of the road when a vehicle approaches with its high beams on.",
+   "quote": "If a vehicle comes toward you with its high beams on, look toward the right side of the road to keep from being distracted by the headlights.",
+   "chip": "WA § 6.3 Road and driving conditions",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "WA § 6.3",
+   "kind": "recall",
+   "prompt": "You are driving on a cold, wet day and notice a shady spot on the road. What should you do?",
+   "options": [
+    "Drive through it without changing your speed or following distance.",
+    "Increase your speed to clear the area quickly.",
+    "Slow down and leave extra space around your vehicle.",
+    "Ignore the shady spot since it's unlikely to be icy."
+   ],
+   "correct_idx": 2,
+   "answer": "Slow down and leave extra space around your vehicle.",
+   "quote": "• During winter months, you can improve traction by adding chains to your tires or changing to studded tires.",
+   "chip": "WA § 6.3 Road and driving conditions",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "WA § 7.3",
+   "kind": "recall",
+   "prompt": "When driving near another vehicle, how much space should you leave between your vehicle and the one ahead to reduce risk and allow time for alternative actions?",
+   "options": [
+    "At least twice the length of your vehicle",
+    "At least three car lengths",
+    "At least one car length",
+    "At least half the length of your vehicle"
+   ],
+   "correct_idx": 0,
+   "answer": "At least twice the length of your vehicle",
+   "quote": "When you’re driving near other vehicles, it’s important to leave a distance that’s at least twice the length of your vehicle between you and the vehicle ahead. When merging, give yourself enough space so you safely apply your hazard management routine to plan, communicate, check, execute , and evaluate .",
+   "chip": "WA § 7.3 Space",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "WA § 6.1",
+   "kind": "recall",
+   "prompt": "When making a change in your driving path, what should you do first to ensure it is safe?",
+   "options": [
+    "Make the change without looking over your shoulder for pedestrians or bicyclists.",
+    "Adjust your speed only after completing the maneuver.",
+    "Immediately signal your intention to other drivers without checking your surroundings.",
+    "Scan your environment and check your rearview mirror to know what’s happening around you."
+   ],
+   "correct_idx": 3,
+   "answer": "Scan your environment and check your rearview mirror to know what’s happening around you.",
+   "quote": "• Plan. Scan your environment to know what’s happening around you. Be sure you also look in your rearview mirror to see what’s happening behind you. Decide if the change you want to make is safe.",
+   "chip": "WA § 6.1 Dangers of driving",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "WA § 4.1",
+   "kind": "recall",
+   "prompt": "When driving at night, how should you adjust your driving to avoid glare from oncoming vehicles?",
+   "options": [
+    "Look directly into the oncoming headlights to improve visibility.",
+    "Increase your speed to reduce the time you're exposed to glare.",
+    "Watch the right edge of the road and use it as a steering guide.",
+    "Use your phone's flashlight to help see the road ahead."
+   ],
+   "correct_idx": 2,
+   "answer": "Watch the right edge of the road and use it as a steering guide.",
+   "quote": "• Avoid the glare of oncoming lights by watching the right edge of the road and using it as a steering guide.",
+   "chip": "WA § 4.1 You behind the wheel",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "WA § 2.1",
+   "kind": "recall",
+   "prompt": "You are driving and approach an intersection with a solid red light. There is no 'no turn on red' sign, and you have enough space to enter traffic. What can you do?",
+   "options": [
+    "You may turn left onto a two-way street after coming to a complete stop.",
+    "You may turn right after coming to a complete stop.",
+    "You may turn left onto a one-way street without stopping.",
+    "You may proceed straight through the intersection without stopping."
+   ],
+   "correct_idx": 1,
+   "answer": "You may turn right after coming to a complete stop.",
+   "quote": "• After coming to a complete stop at a red light, you can turn right if you don’t see a “no turn on red” sign and you have plenty of room to enter traffic.",
+   "chip": "WA § 2.1 Traffic light signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "WA § 2.1",
+   "kind": "recall",
+   "prompt": "What should a driver do when the green arrow is showing at an intersection?",
+   "options": [
+    "Stop and wait for the light to turn red before moving.",
+    "Speed up to get through before the light changes.",
+    "Proceed in the direction of the arrow if the way is clear.",
+    "Turn left against the arrow if no vehicles are present."
+   ],
+   "correct_idx": 2,
+   "answer": "Proceed in the direction of the arrow if the way is clear.",
+   "quote": "• A green arrow gives you the right-of-way to travel in that direction.",
+   "chip": "WA § 2.1 Traffic light signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "WA § 8.1",
+   "kind": "recall",
+   "prompt": "What restriction applies to a 17-year-old driving between 1 a.m. and 5 a.m. with an intermediate driver license in Washington?",
+   "options": [
+    "They can drive during this time with any number of passengers under age 20.",
+    "They can drive during this time only if accompanied by a parent, guardian, or licensed driver at least age 25.",
+    "They can drive during this time as long as they are not using a cell phone.",
+    "They can drive during this time without any restrictions if they have completed 1 year of safe driving."
+   ],
+   "correct_idx": 1,
+   "answer": "They can drive during this time only if accompanied by a parent, guardian, or licensed driver at least age 25.",
+   "quote": "• No driving between 1 a.m. and 5 a.m. unless accompanied by a parent, guardian, or licensed driver at least age 25",
+   "chip": "WA § 8.1 Intermediate Driver License (Teen GDL Restrictions)",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "WA § 8.1",
+   "kind": "recall",
+   "prompt": "What happens to intermediate driver license restrictions in Washington when a driver turns 18?",
+   "options": [
+    "The restrictions are lifted only after completing a driver education course.",
+    "The restrictions are lifted only after the driver reaches 21 years old.",
+    "The restrictions are lifted only if the driver applies for a new license.",
+    "The restrictions are automatically lifted without needing a new license."
+   ],
+   "correct_idx": 3,
+   "answer": "The restrictions are automatically lifted without needing a new license.",
+   "quote": "You don’t need to get a new license when you turn 18. Intermediate driver license restrictions are automatically lifted. You can wait until you renew your license to get an updated physical copy of your driver license.",
+   "chip": "WA § 8.1 Intermediate Driver License (Teen GDL Restrictions)",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "WA § 7.2",
+   "kind": "recall",
+   "prompt": "When driving in a reversible lane, what should a driver do if the overhead sign shows a steady yellow X?",
+   "options": [
+    "Continue driving in the lane until the next sign.",
+    "Stop immediately and wait for the sign to change.",
+    "Move out of the lane as soon as it is safe.",
+    "Speed up to exit the lane quickly."
+   ],
+   "correct_idx": 2,
+   "answer": "Move out of the lane as soon as it is safe.",
+   "quote": "A steady yellow X means the lane is changing direction, and you should move out of the lane as soon as it’s safe.",
+   "chip": "WA § 7.2 HOV, Reversible, Reserved & Toll Lanes",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "WA § 4.2",
+   "kind": "recall",
+   "prompt": "You are driving and notice another driver acting aggressively toward you. What should you do first?",
+   "options": [
+    "Move out of the way and take a deep breath.",
+    "Yell at the driver through your window.",
+    "Give the driver a threatening hand gesture.",
+    "Speed up to get away from the driver."
+   ],
+   "correct_idx": 0,
+   "answer": "Move out of the way and take a deep breath.",
+   "quote": "• Take a deep breath and move out of the way.",
+   "chip": "WA § 4.2 Impaired driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "WA § 4.2",
+   "kind": "recall",
+   "prompt": "According to Washington state law, what is true about driving after using cannabis products that are legal for adults 21 or older?",
+   "options": [
+    "It is legal to drive if you are over 21 and use cannabis in small amounts.",
+    "It is legal to drive as long as you feel alert and in control.",
+    "It is illegal to drive after consuming any cannabis, regardless of the amount.",
+    "It is legal to drive if you only use cannabis edibles and not other forms."
+   ],
+   "correct_idx": 2,
+   "answer": "It is illegal to drive after consuming any cannabis, regardless of the amount.",
+   "quote": "Recreational use of marijuana, THC, and other cannabis products (edibles, patches, vapes, tinctures, and topicals) is legal for those 21 years or over, but driving after consuming any cannabis is illegal for all ages.",
+   "chip": "WA § 4.2 Impaired driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "WA § 6.3",
+   "kind": "recall",
+   "prompt": "When driving on a cold, wet day, which of the following is a correct action to take?",
+   "options": [
+    "Be especially cautious of shady spots, as they can be icy.",
+    "Ignore the temperature and drive as you normally would.",
+    "Assume that ice is only present if you can see it on the road.",
+    "Increase your speed to quickly pass through potentially icy areas."
+   ],
+   "correct_idx": 0,
+   "answer": "Be especially cautious of shady spots, as they can be icy.",
+   "quote": "• On cold, wet days, shady spots can be icy.",
+   "chip": "WA § 6.3 Road and driving conditions",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "WA § 6.3",
+   "kind": "recall",
+   "prompt": "When driving at night, what should you do to ensure you can stop within the range of your headlights?",
+   "options": [
+    "Drive at a speed that will allow you to stop within the glow of your headlights (usually 400 feet).",
+    "Drive at a speed that will allow you to stop within the glow of your headlights (usually 500 feet).",
+    "Drive at a speed that will allow you to stop within the glow of your headlights (usually 300 feet).",
+    "Drive at a speed that will allow you to stop beyond the glow of your headlights (usually 400 feet)."
+   ],
+   "correct_idx": 0,
+   "answer": "Drive at a speed that will allow you to stop within the glow of your headlights (usually 400 feet).",
+   "quote": "• Drive at a speed that will allow you to stop within the glow of your headlights (usually 400 feet).",
+   "chip": "WA § 6.3 Road and driving conditions",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "WA § 6.3",
+   "kind": "recall",
+   "prompt": "You are driving in icy conditions and your vehicle begins to skid. What should you do to regain control?",
+   "options": [
+    "Keep the steering wheel steady and look where you want to go.",
+    "Turn the steering wheel sharply in the direction of the skid.",
+    "Make quick, sharp turns to correct the skid immediately.",
+    "Stomp on the brakes to stop the skid as soon as possible."
+   ],
+   "correct_idx": 0,
+   "answer": "Keep the steering wheel steady and look where you want to go.",
+   "quote": "• Keep the steering wheel steady . Avoid overcorrecting or jerking the steering wheel.",
+   "chip": "WA § 6.3 Road and driving conditions",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "WA § 6.3",
+   "kind": "recall",
+   "prompt": "If your vehicle begins to skid, what is the first action you should take to help regain control?",
+   "options": [
+    "Increase speed to stabilize the vehicle.",
+    "Take your foot off the accelerator.",
+    "Press the brake pedal firmly and hold it down.",
+    "Steer sharply in the opposite direction of the skid."
+   ],
+   "correct_idx": 1,
+   "answer": "Take your foot off the accelerator.",
+   "quote": "If you’re skidding, do the following:\n\n• Take your foot off the accelerator .",
+   "chip": "WA § 6.3 Road and driving conditions",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "WA § 2.3",
+   "kind": "recall",
+   "prompt": "You see a dashed yellow line on the road. What does this indicate about passing?",
+   "options": [
+    "You must not pass under any circumstances.",
+    "You may only pass during daylight hours.",
+    "You may pass if it is safe to do so.",
+    "You may pass only if there is no oncoming traffic."
+   ],
+   "correct_idx": 2,
+   "answer": "You may pass if it is safe to do so.",
+   "quote": "A dashed yellow line shows the center of a 2-way, 2-lane road. If it’s safe, you may use the oncoming lane to pass another vehicle.",
+   "chip": "WA § 2.3 Road markings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "WA § 2.3",
+   "kind": "recall",
+   "prompt": "You see a dashed white line between lanes of traffic. What does this indicate?",
+   "options": [
+    "You must not cross it under any circumstances.",
+    "You can cross it to change lanes if it is safe.",
+    "You must stay in your lane unless signaled by a traffic light.",
+    "You must stop before crossing it."
+   ],
+   "correct_idx": 1,
+   "answer": "You can cross it to change lanes if it is safe.",
+   "quote": "A dashed white line between lanes of traffic means you can cross it to change lanes if it is safe.",
+   "chip": "WA § 2.3 Road markings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "WA § 2.3",
+   "kind": "recall",
+   "prompt": "When approaching a crosswalk with no visible markings, what must a driver do?",
+   "options": [
+    "Only stop if there are in-pavement lights flashing.",
+    "Ignore the crosswalk since it is not marked.",
+    "Assume the crosswalk is not legally defined because there are no markings.",
+    "Yield to pedestrians and bicyclists who are in or about to enter the crosswalk."
+   ],
+   "correct_idx": 3,
+   "answer": "Yield to pedestrians and bicyclists who are in or about to enter the crosswalk.",
+   "quote": "Not all crosswalks are marked! Every intersection is legally defined as a crosswalk regardless of whether a crosswalk marking is present.",
+   "chip": "WA § 2.3 Road markings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "WA § 2.3",
+   "kind": "recall",
+   "prompt": "When approaching an intersection with a bicycle box, what should a driver do when the light turns green?",
+   "options": [
+    "Move into the bicycle box to let bicyclists pass on the right.",
+    "Stay behind the white line until the bicycle box is clear.",
+    "Turn right on red immediately after the light turns green.",
+    "Speed up to clear the intersection quickly."
+   ],
+   "correct_idx": 1,
+   "answer": "Stay behind the white line until the bicycle box is clear.",
+   "quote": "You can’t turn right on red near a bicycle box. Stay behind the white line until the bicycle box is clear.",
+   "chip": "WA § 2.3 Road markings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "WA § 5.3",
+   "kind": "recall",
+   "prompt": "When driving on a two-lane road in Washington state, under what condition is it legal to drive on the left side of the road?",
+   "options": [
+    "To make a U-turn when there is no oncoming traffic",
+    "To park temporarily on the left side of the road",
+    "To avoid a traffic jam in the right lane",
+    "To safely and legally pass another vehicle"
+   ],
+   "correct_idx": 3,
+   "answer": "To safely and legally pass another vehicle",
+   "quote": "The only time you might temporarily travel on the left is if you are safely and legally passing another vehicle on a 2-lane road.",
+   "chip": "WA § 5.3 Traffic laws",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "WA § 5.3",
+   "kind": "recall",
+   "prompt": "You approach an intersection where the traffic signal is not working. What should you do first?",
+   "options": [
+    "Come to a complete stop and yield to traffic on your right.",
+    "Follow any directions given by a nearby pedestrian, even if they are not a traffic officer.",
+    "Proceed slowly without stopping if no other vehicles are present.",
+    "Assume the signal will soon be fixed and wait for it to change."
+   ],
+   "correct_idx": 0,
+   "answer": "Come to a complete stop and yield to traffic on your right.",
+   "quote": "If a traffic signal isn’t working, treat the intersection like a 4-way stop. Come to a complete stop. Yield to traffic on your right. Proceed cautiously when it’s safe.",
+   "chip": "WA § 5.3 Traffic laws",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "WA § 8.3",
+   "kind": "recall",
+   "prompt": "What must a driver have in order to register a vehicle in Washington?",
+   "options": [
+    "A current Certificate of Ownership (title)",
+    "A notarized statement from the previous owner",
+    "A valid Washington vehicle inspection report",
+    "A completed Vehicle Registration Driver License Exemption form for all owners"
+   ],
+   "correct_idx": 0,
+   "answer": "A current Certificate of Ownership (title)",
+   "quote": "To register your vehicle, you’ll need:\n\n• Current Certificate of Ownership (title).",
+   "chip": "WA § 8.3 Vehicle services",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "WA § 8.3",
+   "kind": "recall",
+   "prompt": "When renewing your vehicle tabs in Washington, what should you do with the new registration document?",
+   "options": [
+    "Store it in a safe place at home, not in the vehicle.",
+    "Display it on the dashboard for inspection.",
+    "Sign each new registration and keep it in your vehicle.",
+    "Mail it to the Department of Licensing immediately."
+   ],
+   "correct_idx": 2,
+   "answer": "Sign each new registration and keep it in your vehicle.",
+   "quote": "A new registration document will be given each year, when you renew your tabs. Sign each new registration and keep it in your vehicle.",
+   "chip": "WA § 8.3 Vehicle services",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "WA § 1.3",
+   "kind": "recall",
+   "prompt": "How can a new driver in Washington state set up a License Express account?",
+   "options": [
+    "By calling the DOL driver licensing customer service directly to set up the account.",
+    "By using a friend’s License Express account to apply for a driver license.",
+    "By creating a new customer account on License Express with a username and password.",
+    "By visiting a driver licensing office and requesting the account be created for them."
+   ],
+   "correct_idx": 2,
+   "answer": "By creating a new customer account on License Express with a username and password.",
+   "quote": "New drivers need to set up their own account. You can’t get services for yourself by using someone else’s account. The account must belong to you.",
+   "chip": "WA § 1.3 License Express",
+   "section": "license"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "WA § 6.4",
+   "kind": "recall",
+   "prompt": "If your tire suddenly goes flat while driving, what should you do first?",
+   "options": [
+    "Grip the steering wheel firmly and keep the vehicle going straight.",
+    "Turn on your hazard lights and pull off the road immediately.",
+    "Get out of the vehicle and check the tire right away.",
+    "Brake hard to stop the vehicle immediately."
+   ],
+   "correct_idx": 0,
+   "answer": "Grip the steering wheel firmly and keep the vehicle going straight.",
+   "quote": "• Grip the steering wheel firmly and keep the vehicle going straight.",
+   "chip": "WA § 6.4 Vehicle failures",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "WA § 4.4",
+   "kind": "recall",
+   "prompt": "You notice a car swerving suddenly ahead of you. What should you do first to ensure your safety and the safety of others?",
+   "options": [
+    "Signal your intentions to other drivers and continue driving at the same speed.",
+    "Immediately brake hard and stop in place without checking for other vehicles around you.",
+    "Change lanes without checking your blind spots to get out of the way quickly.",
+    "Observe the situation and assess what changed, such as the swerving car or any sudden obstacles."
+   ],
+   "correct_idx": 3,
+   "answer": "Observe the situation and assess what changed, such as the swerving car or any sudden obstacles.",
+   "quote": "• Observe. Observe the situation. What changed? Is there a car swerving, a sudden obstacle, or a change in traffic flow?",
+   "chip": "WA § 4.4 Problem solving on the road",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "WA § 3.4",
+   "kind": "recall",
+   "prompt": "When driving near a vehicle carrying hazardous materials, what should you do?",
+   "options": [
+    "Avoid driving near them when possible.",
+    "Speed up to get past them quickly.",
+    "Signal them to move out of your way.",
+    "Drive closely to check for any leaks."
+   ],
+   "correct_idx": 0,
+   "answer": "Avoid driving near them when possible.",
+   "quote": "As you’re driving, be aware of vehicles with signs indicating they’re carrying hazardous materials. Avoid driving near them when possible.",
+   "chip": "WA § 3.4 Sharing with large vehicles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "WA § 2.4",
+   "kind": "recall",
+   "prompt": "When driving near a school zone, what should a driver do to help reduce the risk for children?",
+   "options": [
+    "Use your phone to check for updates while driving through the zone.",
+    "Ignore any signs or markings and continue at your normal speed.",
+    "Slow down and watch out for students who may be near the road.",
+    "Increase your speed to pass through the area quickly."
+   ],
+   "correct_idx": 2,
+   "answer": "Slow down and watch out for students who may be near the road.",
+   "quote": "Slow down and watch out when you’re driving near a school. Any effort to reduce the risk for children is worth your time and attention.",
+   "chip": "WA § 2.4 Zones",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "WA § 5.4",
+   "kind": "recall",
+   "prompt": "When transporting a load in a vehicle or trailer in Washington, what is a required method to ensure the load is secure?",
+   "options": [
+    "Place the load on the floor without any restraints.",
+    "Stack items loosely to allow for shifting during transit.",
+    "Use only the vehicle’s built-in cargo nets.",
+    "Tie everything down with rope, netting, or straps."
+   ],
+   "correct_idx": 3,
+   "answer": "Tie everything down with rope, netting, or straps.",
+   "quote": "To secure the load in your vehicle or trailer:\n\n• Tie everything down with rope, netting, or straps.",
+   "chip": "WA § 5.4 Transporting",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "WA § 1.4",
+   "kind": "recall",
+   "prompt": "Where should a driver go to get help with vehicle registration?",
+   "options": [
+    "To a local library",
+    "To a state tax office",
+    "To a vehicle licensing office",
+    "To a city hall office"
+   ],
+   "correct_idx": 2,
+   "answer": "To a vehicle licensing office",
+   "quote": "Visit a vehicle licensing office for help related to vehicle licensing and registration. Be sure to contact the appropriate office for the service you need.",
+   "chip": "WA § 1.4 Licensing and vehicle offices",
+   "section": "license"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "WA § 4.5",
+   "kind": "recall",
+   "prompt": "Under Washington State law, which of the following is allowed while driving?",
+   "options": [
+    "Holding a phone to send a text message",
+    "Using a hands-free device to make a call",
+    "Using a gaming device while stopped at a red light",
+    "Looking at your phone for navigation directions"
+   ],
+   "correct_idx": 1,
+   "answer": "Using a hands-free device to make a call",
+   "quote": "Using hands-free devices is permitted, but anything that takes your eyes and mind off the road can still be dangerous. The notifications, bright lights, and visual cues of your phone are all significant distractions.",
+   "chip": "WA § 4.5 Avoiding distracted driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "WA § 3.5",
+   "kind": "recall",
+   "prompt": "When following a motorcycle on a wet road surface, what should a driver do to stay safe?",
+   "options": [
+    "Follow closely to ensure the motorcycle stays in your line of sight.",
+    "Leave extra space in front of the motorcycle to allow for sudden stops.",
+    "Ignore the motorcycle since it is small and can easily avoid hazards.",
+    "Assume the motorcycle can stop quickly and reduce your following distance."
+   ],
+   "correct_idx": 1,
+   "answer": "Leave extra space in front of the motorcycle to allow for sudden stops.",
+   "quote": "Allow even more following room when it’s raining or the road surface is slick.",
+   "chip": "WA § 3.5 Sharing with motorcycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "WA § 5.5",
+   "kind": "recall",
+   "prompt": "When driving in a residential area, what should a driver do to ensure safety according to the rules?",
+   "options": [
+    "Maintain the posted speed limit regardless of the presence of people.",
+    "Reduce your speed to account for pedestrians and other residents who may be nearby.",
+    "Increase your speed to avoid traffic congestion.",
+    "Only adjust your speed if there are visible children playing on the street."
+   ],
+   "correct_idx": 1,
+   "answer": "Reduce your speed to account for pedestrians and other residents who may be nearby.",
+   "quote": "Reduce your speed in conditions like the following:",
+   "chip": "WA § 5.5 Speed",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "WA § 1.5",
+   "kind": "recall",
+   "prompt": "Which of the following would make someone a Washington resident for driver's permit purposes?",
+   "options": [
+    "They use a Washington address for federal or state taxes.",
+    "They are temporarily staying in Washington while visiting family.",
+    "They own property in Washington but live elsewhere full-time.",
+    "They are employed in Washington but live in another state."
+   ],
+   "correct_idx": 0,
+   "answer": "They use a Washington address for federal or state taxes.",
+   "quote": "You are a Washington resident if any of the following are true:\n\n• You maintain a residence in Washington for personal use.",
+   "chip": "WA § 1.5 Washington state residents",
+   "section": "license"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "WA § 3.6",
+   "kind": "recall",
+   "prompt": "When turning right at an intersection, what should a driver do if a bicyclist is present?",
+   "options": [
+    "Make the turn immediately, even if the bicyclist is still in the intersection.",
+    "Pass the bicyclist just before the turn to make space.",
+    "Let the bicyclist clear the intersection before making the turn.",
+    "Signal the bicyclist to stop before proceeding."
+   ],
+   "correct_idx": 2,
+   "answer": "Let the bicyclist clear the intersection before making the turn.",
+   "quote": "• Let the bicyclist clear the intersection before making a turn. If you’re going to turn right, don’t pass a bicyclist just before the turn.",
+   "chip": "WA § 3.6 Sharing with bicyclists",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "WA § 5.6",
+   "kind": "recall",
+   "prompt": "After a car crash in Washington, what must a driver do if a law enforcement officer does not file a collision report form?",
+   "options": [
+    "Submit a written statement to the Department of Licensing immediately.",
+    "Wait for the officer to file the report at a later time.",
+    "File the collision report form within 4 days of the crash.",
+    "Call 911 and ask them to file the report on your behalf."
+   ],
+   "correct_idx": 2,
+   "answer": "File the collision report form within 4 days of the crash.",
+   "quote": "• File a collision report form , within 4 days of a crash, if a law enforcement officer doesn’t do this for you. The form is required by state law.",
+   "chip": "WA § 5.6 Collisions",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "WA § 5.6",
+   "kind": "recall",
+   "prompt": "You are involved in a collision where a power line has fallen on your vehicle. What should you do immediately after the crash?",
+   "options": [
+    "Try to move the power line away from your vehicle to reduce the risk of fire.",
+    "Turn off your engine, call 911, and stay inside your vehicle until emergency responders arrive.",
+    "Exit the vehicle and use your phone to take pictures of the damage before calling 911.",
+    "Get out of the vehicle immediately to check for injuries and call for help."
+   ],
+   "correct_idx": 1,
+   "answer": "Turn off your engine, call 911, and stay inside your vehicle until emergency responders arrive.",
+   "quote": "If a collision involves power lines, you need to take special precautions. Turn off your engine, call 911, and stay inside your vehicle until emergency responders arrive. You never know how, when, or if a power line is charged, but assume they’re all energized.",
+   "chip": "WA § 5.6 Collisions",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "WA § 8.6",
+   "kind": "recall",
+   "prompt": "When driving a vehicle with advanced safety technologies, what is your responsibility according to the rules of the road?",
+   "options": [
+    "You should turn off all safety features unless the weather is extremely poor, as they may cause distractions.",
+    "You can rely fully on the vehicle's systems to detect all potential hazards, including pedestrians and merging vehicles.",
+    "You must still use your hazard awareness and yield according to state law, as these systems have limitations.",
+    "You are not responsible for yielding, as the vehicle's systems will handle all traffic situations."
+   ],
+   "correct_idx": 2,
+   "answer": "You must still use your hazard awareness and yield according to state law, as these systems have limitations.",
+   "quote": "Even with VST and ADAS, you still need to use your hazard awareness skills and knowledge of the rules of the road because these systems do have limitations. For example, these systems can alert you if there is a vehicle in your blind spot; however, they can’t detect if there is a vehicle 2 lanes over that is also preparing to merge.",
+   "chip": "WA § 8.6 Know your vehicle",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "WA § 8.6",
+   "kind": "recall",
+   "prompt": "Which feature helps a driver avoid unintended lane departures by providing steering input or alerts?",
+   "options": [
+    "Lane keeping assistance",
+    "Blind spot detection",
+    "Traffic sign recognition",
+    "Parking assistance"
+   ],
+   "correct_idx": 0,
+   "answer": "Lane keeping assistance",
+   "quote": "• Lane keeping assistance . Monitors lane markings and provides steering input or alerts if the vehicle drifts out of its lane. This feature also enhances safety by preventing unintended lane departures.",
+   "chip": "WA § 8.6 Know your vehicle",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "WA § 4.7",
+   "kind": "recall",
+   "prompt": "When parked for a while, what should a driver do to help reduce vehicle emissions?",
+   "options": [
+    "Idling the engine for warmth",
+    "Turn off the engine",
+    "Leaving the engine running in a garage",
+    "Driving in a low gear while parked"
+   ],
+   "correct_idx": 1,
+   "answer": "Turn off the engine",
+   "quote": "• Turn off your engine if you’re parked for a while.",
+   "chip": "WA § 4.7 Respect and Responsibility",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0079",
+   "unit_id": "WA § 7.1",
+   "kind": "recall",
+   "prompt": "When approaching a diverging diamond interchange in Washington, what should a driver expect to do as they enter the interchange?",
+   "options": [
+    "Make a left turn directly from the right lane onto the freeway ramp.",
+    "Cross over to the left side of the roadway, as guided by markings and signals.",
+    "Stop completely and wait for all traffic to clear before proceeding.",
+    "Continue driving on the right side of the roadway without changing lanes."
+   ],
+   "correct_idx": 1,
+   "answer": "Cross over to the left side of the roadway, as guided by markings and signals.",
+   "quote": "As you approach the interchange, you’ll be guided to cross over to the left side of the roadway. This might feel strange initially, as you’ll be driving on the opposite side of the road, but clear markings and signals will guide you.",
+   "chip": "WA § 7.1 Diverging Diamond Freeway Interchanges",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0080",
+   "unit_id": "WA § 6.1",
+   "kind": "recall",
+   "prompt": "What is an important approach to reducing the potential for a fatal crash?",
+   "options": [
+    "Using electronic devices while driving to stay connected",
+    "Ignoring speed limits when no one is around",
+    "Driving aggressively to avoid traffic delays",
+    "Developing safe driving habits as a default style"
+   ],
+   "correct_idx": 3,
+   "answer": "Developing safe driving habits as a default style",
+   "quote": "To drive well and without incidents, you need to intentionally develop and use safe driving habits as your default driving style.",
+   "chip": "WA § 6.1 Dangers of driving",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0081",
+   "unit_id": "WA § 6.1",
+   "kind": "recall",
+   "prompt": "When approaching a potential hazard, what should a driver do to increase their ability to make safe decisions?",
+   "options": [
+    "Ignore the hazard and continue at the same speed.",
+    "Signal to other drivers but keep the same speed.",
+    "Speed up to get through the hazard quickly.",
+    "Drive slower to give yourself more time and space to react."
+   ],
+   "correct_idx": 3,
+   "answer": "Drive slower to give yourself more time and space to react.",
+   "quote": "Drive slower when approaching hazards to give yourself more space and time to make safe decisions.",
+   "chip": "WA § 6.1 Dangers of driving",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0082",
+   "unit_id": "WA § 4.1",
+   "kind": "recall",
+   "prompt": "As a driver in Washington, what is one key responsibility that helps maintain safety and harmony on the road?",
+   "options": [
+    "Disregarding the impact of your driving on others",
+    "Ignoring how your vehicle takes up space",
+    "Focusing only on your own goals",
+    "Being responsible for the rules of the road"
+   ],
+   "correct_idx": 3,
+   "answer": "Being responsible for the rules of the road",
+   "quote": "The harmony of this community relies on drivers interacting with their environment and each other safely and responsibly. There are a lot of personal factors that influence your driving, but most people have the same goal: to get where they are going safely.",
+   "chip": "WA § 4.1 You behind the wheel",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0083",
+   "unit_id": "WA § 2.1",
+   "kind": "recall",
+   "prompt": "You approach an intersection with a yellow traffic light. What should you do?",
+   "options": [
+    "Slow down and prepare to stop, giving the right-of-way to oncoming traffic.",
+    "Accelerate to clear the intersection quickly before the light turns red.",
+    "Continue through the intersection at the posted speed limit.",
+    "Stop immediately and wait for the light to turn green."
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down and prepare to stop, giving the right-of-way to oncoming traffic.",
+   "quote": "• A yellow arrow means the light is going to turn red soon.\n\n• Prepare to stop and give the right-of-way to oncoming traffic.",
+   "chip": "WA § 2.1 Traffic light signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0084",
+   "unit_id": "WA § 8.1",
+   "kind": "recall",
+   "prompt": "If an intermediate driver license holder in Washington receives their second traffic violation, what happens to their license?",
+   "options": [
+    "The license is suspended for 6 months or until they turn 18, whichever comes first.",
+    "The license is suspended for 12 months regardless of age.",
+    "The license is suspended for 3 months or until they turn 18, whichever comes first.",
+    "The license is suspended until they complete a driver education course."
+   ],
+   "correct_idx": 0,
+   "answer": "The license is suspended for 6 months or until they turn 18, whichever comes first.",
+   "quote": "• 2nd Violation: License is suspended for 6 months or until you turn 18, whichever comes first.",
+   "chip": "WA § 8.1 Intermediate Driver License (Teen GDL Restrictions)",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0085",
+   "unit_id": "WA § 7.2",
+   "kind": "recall",
+   "prompt": "Which of the following is allowed to use an HOV lane according to the rules in Washington State?",
+   "options": [
+    "A single-occupant vehicle that is late for work",
+    "A vehicle with two passengers during peak hours",
+    "A delivery truck carrying goods but no passengers",
+    "A motorcycle that is traveling alone on the highway"
+   ],
+   "correct_idx": 3,
+   "answer": "A motorcycle that is traveling alone on the highway",
+   "quote": "Motorcycles are also allowed to use HOV lanes.",
+   "chip": "WA § 7.2 HOV, Reversible, Reserved & Toll Lanes",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0086",
+   "unit_id": "WA § 3.2",
+   "kind": "recall",
+   "prompt": "You see a person walking with a service animal. What should you do?",
+   "options": [
+    "Honk your horn to get their attention if they are in danger.",
+    "Drive slowly and make loud noises to alert them of your presence.",
+    "Wave at the service animal to show you are friendly.",
+    "Avoid making any sudden noises, like honking your horn."
+   ],
+   "correct_idx": 3,
+   "answer": "Avoid making any sudden noises, like honking your horn.",
+   "quote": "Don’t honk. It could confuse or frighten the animal or pedestrian.",
+   "chip": "WA § 3.2 Sharing with people",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0087",
+   "unit_id": "WA § 6.2",
+   "kind": "recall",
+   "prompt": "When turning into the flow of traffic, what should a driver consider to ensure the turn is completed safely and without disrupting traffic?",
+   "options": [
+    "You should wait until the vehicle ahead of you has completely passed before turning.",
+    "You should only consider the distance to the nearest vehicle when deciding to turn.",
+    "You need enough time to make the turn and reach the speed of oncoming traffic.",
+    "You should turn as quickly as possible to minimize the time you're in the intersection."
+   ],
+   "correct_idx": 2,
+   "answer": "You need enough time to make the turn and reach the speed of oncoming traffic.",
+   "quote": "You need enough time to make the turn and reach the speed of oncoming traffic.",
+   "chip": "WA § 6.2 Time",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0088",
+   "unit_id": "WA § 6.1",
+   "kind": "recall",
+   "prompt": "While driving, you notice a child running into the street ahead and a trash can blocking part of the road. What should you do first?",
+   "options": [
+    "Ignore the trash can and focus only on the child since it's more dangerous.",
+    "Slow down slightly to check the trash can before making a decision.",
+    "Wait for traffic signals to change before responding to either hazard.",
+    "Immediately take action to avoid the child, as they are the most urgent hazard."
+   ],
+   "correct_idx": 3,
+   "answer": "Immediately take action to avoid the child, as they are the most urgent hazard.",
+   "quote": "It’s your responsibility as a driver to determine which hazard requires the most urgent response.",
+   "chip": "WA § 6.1 Dangers of driving",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0089",
+   "unit_id": "WA § 6.1",
+   "kind": "recall",
+   "prompt": "When driving, what should you do to maintain risk awareness and identify potential hazards around you?",
+   "options": [
+    "Focus only on the road ahead and avoid looking at your mirrors to reduce distractions, even though this limits your awareness of surrounding traffic and potential dangers.",
+    "Keep scanning your surroundings using your peripheral vision and mirrors to stay aware of what is happening in front, beside, and behind you.",
+    "Ignore potential hazards unless they are immediately in front of your vehicle, which may result in delayed reactions and increased risk of collision.",
+    "Check your mirrors only when changing lanes or making turns, not continuously, which can lead to missing important changes in traffic conditions or hazards."
+   ],
+   "correct_idx": 1,
+   "answer": "Keep scanning your surroundings using your peripheral vision and mirrors to stay aware of what is happening in front, beside, and behind you.",
+   "quote": "• Keep your head scanning continually. Stay aware of what’s happening in front of you, beside you, and behind you. You can do this by using your peripheral vision and mirrors.",
+   "chip": "WA § 6.1 Dangers of driving",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0090",
+   "unit_id": "WA § 4.1",
+   "kind": "recall",
+   "prompt": "Under Washington law, which of the following is allowed for a driver with an instruction permit while operating a vehicle?",
+   "options": [
+    "Wearing earbuds to listen to music while driving even if it is for navigation purposes",
+    "Using a hands-free device in one ear that complies with Washington Administrative Code statute 204-10-045",
+    "Using a cell phone to make a call with both hands free while keeping both hands on the wheel",
+    "Using a headband-style headset to cancel outside noise while also using a hands-free device in the other ear"
+   ],
+   "correct_idx": 1,
+   "answer": "Using a hands-free device in one ear that complies with Washington Administrative Code statute 204-10-045",
+   "quote": "You can use a hands-free device in one ear if it complies with Washington Administrative Code statute 204-10-045.",
+   "chip": "WA § 4.1 You behind the wheel",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0091",
+   "unit_id": "WA § 4.1",
+   "kind": "recall",
+   "prompt": "Why is it important to develop safe driving habits like checking blind zones while driving?",
+   "options": [
+    "These habits become automatic, allowing you to focus on the changing driving environment.",
+    "They ensure you can drive longer distances without needing to take breaks.",
+    "They help you avoid getting into situations where you might need to make sudden stops or swerves.",
+    "They help you stay aware of other vehicles and pedestrians even when your mirrors don't show them."
+   ],
+   "correct_idx": 0,
+   "answer": "These habits become automatic, allowing you to focus on the changing driving environment.",
+   "quote": "This will allow you to focus more on the ever-changing driving environment. It can feel overwhelming at first, but the more experience you have behind the wheel, the better driver you’ll be.",
+   "chip": "WA § 4.1 You behind the wheel",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0092",
+   "unit_id": "WA § 8.1",
+   "kind": "recall",
+   "prompt": "What restriction applies to a Washington teen with an intermediate driver license during the first 6 months after receiving it?",
+   "options": [
+    "They can drive between 1 a.m. and 5 a.m. without any restrictions.",
+    "They cannot have passengers under age 20 except for immediate family members.",
+    "They can use their phone for any purpose as long as it is hands-free.",
+    "They can have up to 3 passengers under age 20 if they are not immediate family members."
+   ],
+   "correct_idx": 1,
+   "answer": "They cannot have passengers under age 20 except for immediate family members.",
+   "quote": "• No passengers under age 20 except immediate family members",
+   "chip": "WA § 8.1 Intermediate Driver License (Teen GDL Restrictions)",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0093",
+   "unit_id": "WA § 6.2",
+   "kind": "recall",
+   "prompt": "When practicing eye-lead time, what should a driver do to help identify potential hazards early?",
+   "options": [
+    "Count the number of vehicles passing in the next 30 seconds and adjust speed accordingly.",
+    "Look only at the vehicle's rearview mirror for 15 seconds before making a turn.",
+    "Focus only on the road directly in front of the vehicle for the next 10 seconds.",
+    "Scan as far ahead and to the sides as possible, and use mirrors to check behind."
+   ],
+   "correct_idx": 3,
+   "answer": "Scan as far ahead and to the sides as possible, and use mirrors to check behind.",
+   "quote": "Scan as far as you can see ahead and to the sides. Use your mirrors to scan behind. The earlier you identify a hazard, the more time you have to prepare for it and the more time those around you have to adjust to your changes.",
+   "chip": "WA § 6.2 Time",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0094",
+   "unit_id": "WA § 6.2",
+   "kind": "recall",
+   "prompt": "When turning into a road with oncoming traffic, how can a driver best judge the time needed to safely complete the turn?",
+   "options": [
+    "Turn as soon as you see oncoming vehicles slowing down, without checking how close they are.",
+    "Watch oncoming vehicles pass a marker and count the seconds until they clear the road you want to turn onto.",
+    "Estimate the time based on how fast your vehicle is moving, ignoring the speed and distance of oncoming traffic.",
+    "Assume you have enough time if the oncoming vehicles are far away, even if they are approaching quickly."
+   ],
+   "correct_idx": 1,
+   "answer": "Watch oncoming vehicles pass a marker and count the seconds until they clear the road you want to turn onto.",
+   "quote": "You can watch oncoming vehicles pass a marker on the side of the road, like a tree, and count how many seconds it takes until they clear the road you want to turn onto.",
+   "chip": "WA § 6.2 Time",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0095",
+   "unit_id": "WA § 4.2",
+   "kind": "recall",
+   "prompt": "What is a common effect of impaired driving caused by medications, as described in the manual?",
+   "options": [
+    "Increased drowsiness",
+    "Improved reaction time",
+    "Enhanced vision clarity",
+    "Greater motor coordination"
+   ],
+   "correct_idx": 0,
+   "answer": "Increased drowsiness",
+   "quote": "Over-the-counter drugs taken for headaches, colds, or allergies can make a person drowsy, which could affect your driving. Like alcohol, prescription drugs can affect your reflexes, judgment, vision, and alertness.",
+   "chip": "WA § 4.2 Impaired driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0096",
+   "unit_id": "WA § 4.2",
+   "kind": "recall",
+   "prompt": "What should a driver do if they are feeling stressed or frustrated while driving, to help prevent road rage?",
+   "options": [
+    "Ignore the feelings and continue driving as usual, hoping the frustration will pass on its own.",
+    "Yell at other drivers to express frustration, believing it will help release tension and make you feel better.",
+    "Speed to get to your destination faster and relieve stress, thinking it will help you escape the situation.",
+    "Give yourself plenty of time to travel and create safe space margins around your vehicle."
+   ],
+   "correct_idx": 3,
+   "answer": "Give yourself plenty of time to travel and create safe space margins around your vehicle.",
+   "quote": "Give yourself plenty of time to travel, create safe space margins around your vehicle, and try to show grace to other people.",
+   "chip": "WA § 4.2 Impaired driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0097",
+   "unit_id": "WA § 4.2",
+   "kind": "recall",
+   "prompt": "What should a driver do if they feel strong disapproval or anger toward other drivers on the road?",
+   "options": [
+    "Honk your horn aggressively to express your frustration.",
+    "Flash your headlights at the other driver repeatedly.",
+    "Take a deep breath and move out of the way.",
+    "Speed up to show the other driver you are not afraid."
+   ],
+   "correct_idx": 2,
+   "answer": "Take a deep breath and move out of the way.",
+   "quote": "• When you see other drivers around you acting or reacting in anger, distance yourself from the situation physically and mentally.",
+   "chip": "WA § 4.2 Impaired driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0098",
+   "unit_id": "WA § 2.2",
+   "kind": "recall",
+   "prompt": "You see a sign that tells you the maximum safe speed allowed. What should you do if road conditions are poor, like when it is foggy and hard to see?",
+   "options": [
+    "Ignore the sign since it only applies to ideal conditions.",
+    "Increase your speed to make up for the reduced visibility.",
+    "Continue driving at the posted speed limit since it is legally allowed.",
+    "Reduce your speed even if you are below the posted speed limit."
+   ],
+   "correct_idx": 3,
+   "answer": "Reduce your speed even if you are below the posted speed limit.",
+   "quote": "Reduce your speed when road conditions require it — like the roadway is slippery or it’s foggy and difficult to see. Even if you’re driving under the posted speed limit, you can get a ticket for traveling too fast for road conditions.",
+   "chip": "WA § 2.2 Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0099",
+   "unit_id": "WA § 5.3",
+   "kind": "recall",
+   "prompt": "When driving on a Washington freeway, what should a driver do if they miss their exit?",
+   "options": [
+    "Use the carpool lane to go back to the missed exit.",
+    "Stop in the travel lane and wait for assistance.",
+    "Keep moving forward and do not drive in reverse.",
+    "Pull over to the shoulder and back up to the exit."
+   ],
+   "correct_idx": 2,
+   "answer": "Keep moving forward and do not drive in reverse.",
+   "quote": "• Keep moving forward. Don’t drive in reverse on the road, even if you miss your turn or exit. It’s illegal to back up on a shoulder or freeway.",
+   "chip": "WA § 5.3 Traffic laws",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0100",
+   "unit_id": "WA § 4.3",
+   "kind": "recall",
+   "prompt": "When making informed decisions while driving, what is one key benefit that helps improve safety for all road users?",
+   "options": [
+    "It allows drivers to ignore traffic signals when they are busy.",
+    "It encourages drivers to follow the speed limit only when police are present.",
+    "It lets drivers change lanes without checking blind spots.",
+    "It increases awareness by constantly analyzing the surroundings."
+   ],
+   "correct_idx": 3,
+   "answer": "It increases awareness by constantly analyzing the surroundings.",
+   "quote": "Making informed decisions requires constant analysis of your surroundings. This improves your overall situational awareness.",
+   "chip": "WA § 4.3 Informed decisions on the road",
+   "section": "driver"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "id": "nursing",
+ "name": "NCLEX-RN Exam Prep",
+ "evalSize": 20,
+ "passPct": 75,
+ "milesGoal": 500,
+ "mock": {
+  "size": 85,
+  "minutes": 120,
+  "weights": {
+   "mgmt": 13,
+   "safety": 11,
+   "health": 9,
+   "psych": 9,
+   "basic": 9,
+   "pharm": 13,
+   "reduc": 10,
+   "physio": 11
+  }
+ },
+ "sections": [
+  {
+   "id": "mgmt",
+   "label": "Management of Care",
+   "core": true,
+   "exam": 15,
+   "color": "0284C7"
+  },
+  {
+   "id": "safety",
+   "label": "Safety & Infection Control",
+   "core": true,
+   "exam": 12,
+   "color": "0EA5E9"
+  },
+  {
+   "id": "health",
+   "label": "Health Promotion",
+   "core": true,
+   "exam": 10,
+   "color": "14B8A6"
+  },
+  {
+   "id": "psych",
+   "label": "Psychosocial Integrity",
+   "core": true,
+   "exam": 10,
+   "color": "8B5CF6"
+  },
+  {
+   "id": "basic",
+   "label": "Basic Care & Comfort",
+   "core": true,
+   "exam": 10,
+   "color": "10B981"
+  },
+  {
+   "id": "pharm",
+   "label": "Pharmacological Therapies",
+   "core": true,
+   "exam": 14,
+   "color": "F59E0B"
+  },
+  {
+   "id": "reduc",
+   "label": "Reduction of Risk",
+   "core": true,
+   "exam": 12,
+   "color": "EC4899"
+  },
+  {
+   "id": "physio",
+   "label": "Physiological Adaptation",
+   "core": true,
+   "exam": 12,
+   "color": "EF4444"
+  }
+ ],
+ "books": [
+  {
+   "id": "text",
+   "label": "Open RN Reference",
+   "default": true,
+   "prefix": "NURSE \u00a7"
+  }
+ ],
+ "strings": {
+  "exam_name": "the NCLEX-RN Examination",
+  "unit": "pts",
+  "unit_long": "points",
+  "mascot": "\ud83e\ude7a",
+  "setup_title": "Aksel",
+  "setup_tagline": "A little practice, every day.",
+  "setup_sub": "Offline, private, and account-free \u2014 full NCLEX-RN licensure prep backed by the Open RN clinical compendium.",
+  "settings_sub": "NCLEX-RN settings \u2014 goal, build info, reset",
+  "goal_unit": "questions",
+  "setup_coverage": "All 8 NCSBN Client Needs categories covering management of care, safety, health promotion, psychosocial integrity, basic care, pharmacology & dosage math, risk reduction & ABGs, and acute physiology. Every answer carries an Open RN receipt and clinical rationale.",
+  "scope_prompt": "What are you testing for? \u2014 tap off what you don't need",
+  "disclaimer": "This app is an independent study aid and does NOT represent a government entity. NCLEX-RN\u00ae is a registered trademark of the National Council of State Boards of Nursing (NCSBN), which is not affiliated with and does not endorse this product. Educational study content only \u2014 not medical advice.",
+  "sources": "Open RN Project (CC-BY 4.0 Nursing Compendium): https://wtcs.pressbooks.pub\nCDC Immunization Schedules: https://www.cdc.gov/vaccines/hcp/imz-schedules/index.html",
+  "footer_disclaimer": "Independent NCLEX-RN study aid \u00b7 Not affiliated with NCSBN",
+  "terms": "This app is an independent study aid and does NOT represent a government entity. NCLEX-RN\u00ae is a registered trademark of the National Council of State Boards of Nursing (NCSBN), which is not affiliated with and does not endorse this product. Educational study content only \u2014 not medical advice.\n\nSources:\nOpen RN Project (CC-BY 4.0 Nursing Compendium): https://wtcs.pressbooks.pub\nCDC Immunization Schedules: https://www.cdc.gov/vaccines/hcp/imz-schedules/index.html"
+ }
+}

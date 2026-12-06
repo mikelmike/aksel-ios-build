@@ -1,0 +1,321 @@
+GED Reference — the formulas, rules, and facts the exam actually tests.
+Every section is written to be read in under two minutes.
+
+=== GED § Math: Order of Operations ===
+PEMDAS: Parentheses, Exponents, Multiplication/Division (left to right),
+Addition/Subtraction (left to right). "Please Excuse My Dear Aunt Sally."
+Example: 2 + 3 × 4 = 14, not 20. Exponents before multiplication:
+2³ = 8. A negative base keeps its sign inside the power: (−3)² = 9,
+but −3² = −9.
+
+=== GED § Math: Integers and the Number Line ===
+Adding a negative is subtracting; subtracting a negative is adding.
+(−4) + 9 = 5. (−4) − (−9) = 5. On the number line, absolute value is
+distance from zero: |−7| = 7. Compare negatives carefully: −2 > −5.
+
+=== GED § Math: Fractions ===
+Add/subtract only with common denominators. Multiply straight across;
+divide by flipping the second fraction (keep-change-flip). Simplify
+before computing when possible: 2/3 × 9/10 = 2/3 × 9/10 → cancel 3 and 9.
+Mixed numbers convert to improper fractions first.
+
+=== GED § Math: Decimals and Percents ===
+Multiply decimals then count places; divide by moving the decimal.
+Percent means "per hundred": 15% = 0.15 = 15/100. To find a percent of a
+number, multiply: 20% of 80 = 0.20 × 80 = 16. Percent change =
+(new − old) / old × 100. Percent increase vs decrease checks the sign.
+
+=== GED § Math: Ratios, Rates, Proportions ===
+A ratio compares quantities (3:2). A rate adds units (60 miles per hour).
+A proportion sets two ratios equal: a/b = c/d, solved by cross-multiplying.
+Unit rates divide to get "per 1": $12 for 3 lb → $4/lb.
+
+=== GED § Math: Solving Linear Equations ===
+Isolate the variable with inverse operations: undo addition by
+subtracting, multiplication by dividing — the same operation on BOTH
+sides. 3x + 7 = 22 → 3x = 15 → x = 5. Always check by substituting back.
+Formulas rearrange the same way: d = rt → r = d/t.
+
+=== GED § Math: Slope and Linear Functions ===
+Slope = rise/run = (y₂ − y₁)/(x₂ − x₁). Positive slopes rise left to
+right; zero is flat; undefined is vertical. Slope-intercept form:
+y = mx + b (m = slope, b = y-intercept). From a graph, pick two clear
+points. From a table, slope = change in y over change in x.
+
+=== GED § Math: Exponents and Roots ===
+xᵃ·xᵇ = xᵃ⁺ᵇ. (xᵃ)ᵇ = xᵃᵇ. x⁰ = 1 (x ≠ 0). Negative exponents are
+reciprocals: x⁻² = 1/x². √(a·b) = √a·√b. √16 = 4. Estimate roots by
+squaring nearby integers.
+
+=== GED § Math: Geometry — Area and Perimeter ===
+Rectangle: A = l·w, P = 2(l + w). Triangle: A = ½bh (height is
+perpendicular to the base). Circle: A = πr², C = 2πr = πd. Trapezoid:
+A = ½(b₁ + b₂)h. Composite figures: break into rectangles/triangles and
+add. Perimeter is a length — keep units straight.
+
+=== GED § Math: Pythagorean Theorem ===
+a² + b² = c² for right triangles, c the hypotenuse. 3-4-5 and its
+multiples (6-8-10, 9-12-15) appear constantly — memorize them. To find a
+missing leg: a² = c² − b². Applies only to right triangles.
+
+=== GED § Math: Similarity and Scale ===
+Similar figures have equal angles and proportional sides. Set up a
+proportion: side1/side2 = side1'/side2'. Scale factor applies to lengths;
+areas scale by its square, volumes by its cube.
+
+=== GED § Math: Mean, Median, Mode, Range ===
+Mean = sum ÷ count. Median = middle value when sorted (average the two
+middles for even counts). Mode = most frequent. Range = max − min.
+Outliers drag the mean but not the median — the exam loves asking which
+measure resists outliers (median).
+
+=== GED § Math: Probability ===
+P(event) = favorable / total, always between 0 and 1. Simple events only
+when outcomes are equally likely. "Or" adds probabilities of mutually
+exclusive events; "and" for independent events multiplies. Odds =
+favorable : unfavorable. Expected value = Σ(value × probability).
+
+=== GED § Math: Data Interpretation ===
+Read axes, units, and titles before the numbers — half of wrong answers
+come from misread scales. Bar/line graphs show change over categories;
+pie charts show parts of a whole (percents sum to 100). For "how many"
+questions, multiply percent × total. Scatter plots: trend up = positive
+correlation, down = negative, none = no correlation — correlation is not
+causation.
+
+=== GED § Math: Measurement and Unit Conversion ===
+Metric ladder: km → m → cm → mm (×1000, ×100, ×10 going down); grams and
+liters work the same. U.S. customary: 1 ft = 12 in, 1 yd = 3 ft,
+1 mi = 5280 ft, 1 lb = 16 oz, 1 gal = 4 qt = 8 pt = 16 cups.
+Convert by multiplying by a fraction equal to 1 (e.g., 12 in / 1 ft).
+
+=== GED § Math: Number Sense and Estimation ===
+Estimate before computing — the exam rewards reasonableness. Round to
+friendly numbers (487 ≈ 500). Know place value: in 4,502.17 the 5 is in
+the tens place... actually hundreds: 4,502 → digits 4(thousands)
+5(hundreds) 0(tens) 2(ones). Scientific notation: a × 10ⁿ with 1 ≤ a < 10.
+
+=== GED § Math: Algebraic Expressions ===
+Translate words to symbols: "twice a number plus 5" = 2n + 5; "less
+than" reverses order: "5 less than x" = x − 5. Combine like terms
+(same variable power). Distribute carefully: −3(x − 4) = −3x + 12 —
+the minus flips the second sign.
+
+=== GED § Math: Inequalities ===
+Solve like equations, EXCEPT multiplying or dividing by a negative
+flips the sign: −2x < 10 → x > −5. Test a value in the solution set to
+verify. Compound inequalities: "and" = overlap, "or" = union.
+Absolute value: |x| < 3 means −3 < x < 3; |x| > 3 means x < −3 or x > 3.
+
+=== GED § RLA: Main Idea and Supporting Details ===
+The main idea is what the WHOLE passage argues — not a detail, not a
+single paragraph. Ask: "What would the title be?" Details support it;
+examples illustrate it. Eliminate options that are true-but-too-narrow
+(one detail) or too-broad (beyond the passage). Inference answers must be
+guaranteed by the text — the safest inference restates what the author
+implies without adding outside facts.
+
+=== GED § RLA: Vocabulary in Context ===
+Don't know the word? Use context clues: definition nearby, contrast
+("unlike..."), example, or logic. Test each option in the sentence —
+the right meaning must fit BOTH the sentence and the passage's tone.
+Watch for secondary meanings: "crane" the bird vs the machine.
+
+=== GED § RLA: Author's Purpose and Tone ===
+Purpose = why the author wrote it: to inform, persuade, entertain,
+explain, warn, or call to action. Tone = the author's attitude:
+objective, critical, sarcastic, nostalgic, urgent, humorous.
+Match evidence: a call-to-action ending signals persuasive purpose;
+neutral reporting signals informative. Evidence answers must come from
+the passage — the "best evidence" question pairs with a claim question.
+
+=== GED § RLA: Text Structure ===
+Common structures: problem→solution, cause→effect, chronological,
+compare/contrast, claim→evidence. Signal words reveal them: "however"
+(contrast), "therefore" (conclusion), "first...then" (sequence),
+"for example" (illustration). Questions ask WHY the author organized
+information a certain way — answer in terms of the reader's need.
+
+=== GED § RLA: Editing and Conventions ===
+Comma before coordinating conjunction joining independent clauses
+(FANBOYS). Its/it's: "it's" = it is. Their/there/they're likewise.
+Subject-verb agreement: ignore prepositional phrases between subject
+and verb ("The box of pens IS..."). Parallel structure in lists.
+Pronoun reference must be unambiguous. Apostrophes show possession or
+contraction — never plurals.
+
+=== GED § RLA: Reading Strategies ===
+Read the questions FIRST to know what to hunt for, then skim for
+answers — GED passages are short enough that full careful reading
+usually wins anyway. Underline the claim and evidence. For two-passage
+items, note where authors agree and where they diverge — comparison
+questions target the relationship, not each author separately.
+
+=== GED § Science: The Scientific Method ===
+Observation → question → hypothesis (testable prediction) → experiment
+→ data → conclusion. A hypothesis must be falsifiable — "ghosts exist"
+isn't scientific, "plants grow faster with X" is. Variables: independent
+(manipulated), dependent (measured), controlled (kept constant),
+control group (no treatment — the baseline).
+
+=== GED § Science: Reading Experiments and Data ===
+The conclusion must match the DATA, not what the researcher hoped.
+"Supported by the data" = the numbers actually show it. Correlation
+(two things change together) ≠ causation (one causes the other) —
+confounding variables break the link. Graphs: read axes and units;
+trends show direction, individual points show variation.
+
+=== GED § Science: Cells and Genetics ===
+Cell theory: all living things are cells; cells are the basic unit;
+cells come from cells. Organelles: nucleus (DNA control), mitochondria
+(energy/ATP), ribosomes (protein), cell membrane (boundary/transport),
+chloroplasts (photosynthesis, plants only), cell wall (support, plants).
+DNA → RNA → protein (central dogma). Dominant alleles mask recessive;
+Punnett squares predict offspring ratios. Mutation = DNA change;
+evolution acts on populations, not individuals.
+
+=== GED § Science: Evolution and Natural Selection ===
+Mechanism: variation exists → environment selects → advantageous
+traits become common → population changes over generations. Evidence:
+fossil record, comparative anatomy (homologous structures), DNA
+similarity, observed speciation. Evolution is NOT "organisms try to
+adapt" — it's selection acting on existing variation. Descent with
+modification: all life shares common ancestors.
+
+=== GED § Science: Ecology and Ecosystems ===
+Energy flows one way: sun → producers (plants) → consumers →
+decomposers (matter cycles). Food chains/ web pyramids: ~10% of energy
+passes each level, so top predators are rare. Carrying capacity = max
+population an environment sustains. Niches reduce competition;
+keystone species have outsized effects. Symbiosis: mutualism (both win),
+commensalism (one wins, other unaffected), parasitism (one wins, other
+harms). Succession: pioneer species → climax community after
+disturbance.
+
+=== GED § Science: Earth's Systems ===
+Plate tectonics: lithosphere plates move on the mantle; boundaries make
+earthquakes/volcanoes/mountains. Rock cycle: igneous (cooled magma),
+sedimentary (compacted sediments), metamorphic (heat/pressure). Weather
+vs climate: weather is short-term local, climate is long-term regional
+averages. Water cycle: evaporation → condensation → precipitation →
+collection; the sun drives it. Ocean currents redistribute heat;
+upwelling brings nutrients.
+
+=== GED § Science: Human Body Systems ===
+Circulatory: heart pumps blood; arteries carry away, veins return,
+capillaries exchange. Respiratory: lungs exchange O₂/CO₂; diaphragm
+does the work. Digestive: mouth → esophagus → stomach → small intestine
+(absorption) → large intestine; liver/pancreas add enzymes. Nervous:
+neurons carry signals; brain/spinal cord integrate. Immune: white blood
+cells fight pathogens; vaccines train the immune system. Homeostasis =
+keeping internal conditions stable (temperature, pH, glucose).
+
+=== GED § Science: Forces, Motion, Energy ===
+Newton's laws: inertia (objects resist change), F=ma (force changes
+motion), action-reaction pairs. Speed = distance/time; velocity adds
+direction; acceleration = change in velocity/time. Work = force ×
+distance; power = work/time. Kinetic = moving energy (½mv²); potential
+= stored (mgh). Energy transforms but never disappears (conservation).
+Friction opposes motion; gravity pulls down at ~9.8 m/s².
+
+=== GED § Science: Chemistry Basics ===
+Matter = anything with mass and volume; atoms → molecules → compounds.
+States: solid (fixed), liquid (fixed volume, flows), gas (fills
+container), plasma. Chemical change makes NEW substances (rust, burn);
+physical change alters form only (melt, dissolve). pH: 0-6 acidic,
+7 neutral, 8-14 basic; each step is ×10 (pH 3 is 10× more acidic than
+pH 4). Solutions: solute dissolves in solvent. Periodic table groups
+share properties; metals lose electrons, nonmetals gain them.
+
+=== GED § Science: Designing Investigations ===
+A fair test changes ONE variable and measures ONE outcome. Sample size
+matters — 5 plants prove little, 50 is better. Replicates (repeat trials)
+beat single runs. Placebo/control groups isolate the treatment effect.
+Bias sources: measurement error, observer bias, sampling bias (only
+testing one group), confirmation bias. Precision = repeatability;
+accuracy = closeness to true value.
+
+=== GED § Social: The Constitution and Government ===
+Seven articles establish three branches: Legislative (Congress: House by
+population, Senate 2 per state, 6-year terms; makes laws), Executive
+(President: 4-year term, max 2; enforces laws, veto power, commander in
+chief), Judicial (Supreme Court + federal courts; interprets laws,
+judicial review from Marbury v. Madison). Checks and balances: each
+branch can limit the others. Amendments: 27 total; Bill of Rights =
+first 10. Federalism divides power federal vs state; the Supremacy
+Clause makes federal law supreme.
+
+=== GED § Social: Rights and Civic Participation ===
+Bill of Rights highlights: 1st (speech, religion, press, assembly,
+petition), 4th (no unreasonable searches), 5th (due process, no
+double jeopardy, right to remain silent), 6th (speedy trial, jury,
+counsel), 8th (no cruel/unusual punishment), 10th (powers not given to
+federal go to states). Voting rights expanded: 15th (race, 1870),
+19th (sex, 1920), 26th (age 18, 1971). Civic duties: jury service,
+voting, informed participation, obeying laws.
+
+=== GED § Social: US History — Founding to Civil War ===
+Revolution causes: taxation without representation, British mercantilism,
+Enlightenment ideas (locke, Rousseau). Declaration of Independence
+(1776) = grievances + natural rights. Articles of Confederation failed:
+no taxing power, no executive, weak central government. Constitution
+(1787) replaced it; Federalists (strong central govt) vs Anti-Federalists
+(states' rights, demanded Bill of Rights). Louisiana Purchase 1803
+doubled territory. Industrial Revolution: factories, railroads,
+urbanization; North industrial vs South agricultural set up sectional
+tension. Slavery debates → Compromise of 1850, Kansas-Nebraska Act,
+Dred Scott → Civil War 1861-65: Union victory preserved the union and
+ended slavery (13th Amendment).
+
+=== GED § Social: Reconstruction to Modern Era ===
+Reconstruction (1865-77): 13th (abolished slavery), 14th (equal
+protection, citizenship), 15th (voting regardless of race) amendments;
+failed to secure lasting equality. Jim Crow era: segregation laws,
+Plessy v. Ferguson "separate but equal." Progressive Era: muckrakers,
+trust-busting, workers' rights. WWI (1917-18), Great Depression (1929)
+→ New Deal (FDR: Social Security, federal regulation, jobs programs),
+WWII (1939-45) → US superpower. Cold War (1945-91): containment,
+NATO vs Warsaw Pact, Korean/Vietnam wars, space race, Cuban Missile
+Crisis. Civil Rights Movement: Brown v. Board (1954), Montgomery bus
+boycott, March on Washington 1963, Civil Rights Act 1964, Voting Rights
+Act 1965, MLK assassination 1968.
+
+=== GED § Social: Economics — Supply, Demand, Markets ===
+Law of demand: price up → quantity demanded down (ceteris paribus).
+Law of supply: price up → quantity supplied up. Equilibrium where they
+meet. Shifts vs movements: a price change moves ALONG the curve;
+anything else (income, tastes, costs, substitutes) SHIFTS the whole
+curve. Elasticity: how responsive quantity is to price. Market failure:
+externalities (third-party costs/benefits), public goods, monopolies.
+GDP measures total output; inflation = rising price level (CPI tracks
+it); unemployment rate = jobless / labor force. Fiscal policy =
+government spending/taxes; monetary policy = Fed interest rates and
+money supply. Opportunity cost = best alternative forgone — the
+foundational trade-off concept.
+
+=== GED § Social: Government Programs and Policy ===
+Entitlement programs: Social Security (retirement), Medicare (65+),
+Medicaid (low-income), unemployment insurance. Means-tested vs universal.
+Federal budget: revenue (taxes) vs spending; deficit = annual shortfall;
+debt = accumulated deficits. Tax types: progressive (rate rises with
+income), regressive (hits low incomes harder — sales tax), flat. Policy
+tools: regulation, subsidies, taxes, direct provision. Interest groups
+and lobbying shape policy; bureaucracies implement it.
+
+=== GED § Social: Geography and Demography ===
+US regions: Northeast (dense, old industrial), Midwest (agriculture,
+manufacturing), South (growing population, Sun Belt migration), West
+(tech, Pacific Rim trade). Migration drivers: jobs, climate, cost of
+living, family. Urban vs rural: cities concentrate jobs/services,
+face congestion/inequality; suburbs grew post-WWII. Physical geography
+shapes settlement: rivers, coastlines, resources, climate. Population
+pyramid shows age/gender structure; dependency ratio matters for
+Social Security debates. Push factors (leave) vs pull factors (arrive).
+
+=== GED § Social: Reading Primary Sources ===
+Primary = created at the time (speeches, letters, photos, laws, data).
+Secondary = analyzed later (textbooks, documentaries). Bias exists in
+every source — ask WHO made it, WHEN, FOR WHOM, and WHAT they wanted
+the audience to believe. Corroborate claims across sources; absence of
+evidence isn't evidence of absence. Cartoons and political art use
+symbolism — identify the symbols before judging the message.

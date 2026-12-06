@@ -1,0 +1,1155 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "ar_driver_handbook",
+ "sections": {
+  "conditions": 16,
+  "laws": 9,
+  "license": 12,
+  "signs": 6,
+  "rules": 15,
+  "vehicle": 9
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "AR § 6.0",
+   "kind": "recall",
+   "prompt": "What is a possible penalty for a first-time littering offense in Arkansas?",
+   "options": [
+    "A fine of $1,000 and 50 hours of community service",
+    "A fine of $1,000 and 100 hours of community service",
+    "A fine of $2,000 and 100 hours of community service",
+    "A fine of $500 and 50 hours of community service"
+   ],
+   "correct_idx": 1,
+   "answer": "A fine of $1,000 and 100 hours of community service",
+   "quote": "(c) Any person who violates any provision of 8-\n6-408 shall be guilty of:\n(1) An unclassified misdemeanor for a first offense and\nshall be fined one thousand dollars ($1,000) and sentenced\nto one hundred (100) hours of community service; and\n(2) A Class A misdemeanor for a second or subsequent\noffense.",
+   "chip": "AR § 6.0 LITTERING",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "AR § 6.0",
+   "kind": "recall",
+   "prompt": "Under Arkansas law, what type of offense is it if someone is found littering as part of a commercial enterprise?",
+   "options": [
+    "A civil infraction",
+    "A Class B misdemeanor",
+    "A Class A misdemeanor",
+    "A Class C felony"
+   ],
+   "correct_idx": 2,
+   "answer": "A Class A misdemeanor",
+   "quote": "(b) Any person who violates 8-6-406 or 8-6-407 and\nwho is found to have committed the prohibited acts in\nfurtherance of or as a part of a commercial enterprise,\nwhether or not that enterprise is the disposal of wastes,\nshall be guilty of commercial littering and shall be guilty of a\nClass A misdemeanor. Additionally, those convicted may be\nrequired to remove any litter disposed of in violation of this\nsubchapter.",
+   "chip": "AR § 6.0 LITTERING",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "AR § 6.0",
+   "kind": "recall",
+   "prompt": "Under Arkansas law, what is a driver responsible for regarding items thrown from their vehicle onto a city street or state highway?",
+   "options": [
+    "They are only responsible if the item is hazardous material, and only if it is thrown by the driver themselves.",
+    "They are legally accountable for any items thrown from their vehicle onto a city street or state highway.",
+    "They are only responsible if the item is thrown during a traffic violation, and only if it causes immediate harm to others.",
+    "They are not responsible if the item is thrown by a passenger, as long as the driver did not know about it and did not encourage it."
+   ],
+   "correct_idx": 1,
+   "answer": "They are legally accountable for any items thrown from their vehicle onto a city street or state highway.",
+   "quote": "As a driver you are accountable for what may\nbe thrown from the vehicle onto a city street or state highway.\n8-6-404 PENALTIES\n(a)(1)(A)(i) A person convicted of a violation of 8-6-406 or 8-6-407 for a first\noffense shall be guilty of an unclassified misdemeanor and shall be fined in an\namount of not less than one hundred dollars ($100) and not more than one thousand\ndollars ($1,000).",
+   "chip": "AR § 6.0 LITTERING",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "AR § 5.0",
+   "kind": "recall",
+   "prompt": "Under Arkansas law, which of the following actions would be considered unlawful if done on public property or private property not owned or controlled by the person performing the action?",
+   "options": [
+    "Leaving an inoperative motor vehicle on private property that the person owns.",
+    "Dumping an old vehicle tire on the right-of-way of a public highway.",
+    "Placing a household appliance at a permitted disposal site.",
+    "Storing a junk motor vehicle at a licensed salvage yard."
+   ],
+   "correct_idx": 1,
+   "answer": "Dumping an old vehicle tire on the right-of-way of a public highway.",
+   "quote": "It shall be unlawful for any person to place or cause to be\nplaced any junk motor vehicle, old vehicle tire, or\ninoperative or abandoned household appliance, or part\nthereof, upon the right-of-way of any public highway, upon\nany other public property, or upon any private property\nwhich he does not own, lease, rent, or otherwise control,\nunless it is at a salvage yard, a permitted disposal site, or at\nthe business establishment of a demolisher.",
+   "chip": "AR § 5.0 UNCOVERED VEHICLES",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "AR § 1.0",
+   "kind": "recall",
+   "prompt": "What must a person have before taking the Motorcycle Skills Exam at the Fort Smith or Warren testing center?",
+   "options": [
+    "A valid driver's license and a motorcycle registered in the applicant's name but not yet inspected for safety compliance",
+    "A signed application form and a valid insurance certificate for the motorcycle that has not been completed for the Knowledge Exam",
+    "A completed Knowledge Exam and a motorcycle transported to the testing center or driven by someone with an 'M' endorsement",
+    "A medical certificate and a completed motorcycle safety course certificate that does not fulfill the Knowledge Exam requirement"
+   ],
+   "correct_idx": 2,
+   "answer": "A completed Knowledge Exam and a motorcycle transported to the testing center or driven by someone with an 'M' endorsement",
+   "quote": "Motorcycles- You must have a completed Knowledge Exam and your\nmotorcycle must be transported to the testing center or driven by a person with an \"M\" endorsement.",
+   "chip": "AR § 1.0 Definition of Appointment Types",
+   "section": "license"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "AR § 2.0",
+   "kind": "recall",
+   "prompt": "You are approaching an intersection with a steady red arrow on the traffic light. What must you do?",
+   "options": [
+    "Ignore the arrow and continue straight through the intersection.",
+    "Proceed carefully if no other vehicles are present.",
+    "Stop before entering the intersection and wait for the light to change.",
+    "Turn in the direction of the arrow if the way is clear."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop before entering the intersection and wait for the light to change.",
+   "quote": "A steady red arrow means stop. Drivers turning left must\nstop. A red arrow on a traffic light means you may not turn\nin the direction of the arrow.",
+   "chip": "AR § 2.0 Work Zone Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "AR § 2.0",
+   "kind": "recall",
+   "prompt": "You are stopped at a controlled intersection on a green light. What should you do before proceeding?",
+   "options": [
+    "Check for pedestrians but ignore opposing traffic and proceed when safe.",
+    "Signal to other drivers that you are waiting to go but do not check for opposing traffic.",
+    "Wait until the opposing traffic already in the intersection has cleared.",
+    "Proceed immediately since the light is green and there is no traffic in the intersection."
+   ],
+   "correct_idx": 2,
+   "answer": "Wait until the opposing traffic already in the intersection has cleared.",
+   "quote": "A green light allows you to proceed through an intersection if there is no\nopposing traffic. If a driver is stopped at a controlled intersection on a green\nlight, the driver must allow opposing traffic already in the intersection to\nclear before proceeding.",
+   "chip": "AR § 2.0 Work Zone Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "AR § 6.1",
+   "kind": "recall",
+   "prompt": "When stopped by a law enforcement officer at night, what should a driver do to help the officer see them more clearly?",
+   "options": [
+    "Turn on the interior lights of the vehicle.",
+    "Turn off all vehicle lights.",
+    "Use the dashboard flashlight to illuminate the face.",
+    "Keep the headlights on high beam."
+   ],
+   "correct_idx": 0,
+   "answer": "Turn on the interior lights of the vehicle.",
+   "quote": "If you are stopped at night, turn on the interior lights, so that the officer can see you more clearly.",
+   "chip": "AR § 6.1 Manual excerpt 2",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "AR § 6.1",
+   "kind": "recall",
+   "prompt": "You are stopped by a law enforcement officer. What should you do immediately after pulling over to the right side of the road?",
+   "options": [
+    "Call 9-1-1 to confirm the officer's identity before proceeding.",
+    "Immediately exit the vehicle to show cooperation.",
+    "Ensure both hands are visible to the officer as he or she approaches.",
+    "Turn off the engine and lock the doors until the officer gives further instructions."
+   ],
+   "correct_idx": 2,
+   "answer": "Ensure both hands are visible to the officer as he or she approaches.",
+   "quote": "Ensure that both hands are visible to the officer as he or she approaches (ex: always place your\nhands at the top of the steering wheel) during the stop.",
+   "chip": "AR § 6.1 Manual excerpt 2",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "AR § 6.1",
+   "kind": "recall",
+   "prompt": "If you are stopped by a law enforcement officer and you have a concealed carry permit, what should you do?",
+   "options": [
+    "Refuse to show your concealed carry permit unless the officer shows identification.",
+    "Only present your concealed carry permit if the officer specifically requests it.",
+    "Keep your concealed carry permit hidden until the officer asks for it.",
+    "Present your concealed carry permit to the officer along with your driver's license."
+   ],
+   "correct_idx": 3,
+   "answer": "Present your concealed carry permit to the officer along with your driver's license.",
+   "quote": "If you have a concealed carry permit, present it to the officer with your driver's license.",
+   "chip": "AR § 6.1 Manual excerpt 2",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "AR § 5.1",
+   "kind": "recall",
+   "prompt": "Under Arkansas law, which of the following is a requirement for a child under the age of 14 in a motor vehicle?",
+   "options": [
+    "A child under 14 years of age must be seated in the back seat.",
+    "A child under 14 years of age must be wearing a helmet while in the vehicle.",
+    "A child under 14 years of age must not be present in a vehicle if someone is smoking tobacco.",
+    "A child under 14 years of age must be held by an adult while the vehicle is in motion."
+   ],
+   "correct_idx": 2,
+   "answer": "A child under 14 years of age must not be present in a vehicle if someone is smoking tobacco.",
+   "quote": "20-27-1903- Tobacco Use\nA person shall not knowingly smoke tobacco in any motor vehicle in which a child who is less than\nfourteen (14) years of age is a passenger.\nBeginning June 30, 2009, Arkansas' seat belt law changed to permit a law enforcement\ntraffic stop based on the primary violation of a motor vehicle driver or the front-seat\npassenger who is buckled up.",
+   "chip": "AR § 5.1 CHAPTER 1 ARKANSAS LAW",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "AR § 5.1",
+   "kind": "recall",
+   "prompt": "If you cannot appear with your child for a driver's permit exam, what must you do according to the Arkansas law?",
+   "options": [
+    "You must contact the local court to reschedule the exam and request a new appointment date.",
+    "You must complete and submit the ASP-33 Form (Financial Responsibility Acceptance Form).",
+    "You must bring a notarized statement from a family member explaining your inability to appear with your child.",
+    "You must provide a doctor's note explaining your absence and requesting a special accommodation."
+   ],
+   "correct_idx": 1,
+   "answer": "You must complete and submit the ASP-33 Form (Financial Responsibility Acceptance Form).",
+   "quote": "Visit: https://dps.arkansas.gov/wp-content/uploads/ASP-33-DL-Financial-Responsibility-Acceptance-\nForm.pdf to print a copy of the ASP-33 Form (Financial Responsibility Acceptance Form), if you cannot\nappear with your child.\nCHAPTER 1: ARKANSAS LAW",
+   "chip": "AR § 5.1 CHAPTER 1 ARKANSAS LAW",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "AR § 5.1",
+   "kind": "recall",
+   "prompt": "What is the maximum fine for a first-time offender in Arkansas for littering on a roadway?",
+   "options": [
+    "A fine of up to $500",
+    "A fine of up to $1,000",
+    "A fine of up to $1,500",
+    "A fine of up to $2,000"
+   ],
+   "correct_idx": 1,
+   "answer": "A fine of up to $1,000",
+   "quote": "Upon conviction, first offenders are subject to a fine of up to\n$1,000 and not more than eight hours of community service. Subsequent convictions can result in fines up\nto $2,000 and twenty-four hours of community service.",
+   "chip": "AR § 5.1 CHAPTER 1 ARKANSAS LAW",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "AR § 1.1",
+   "kind": "recall",
+   "prompt": "Under Arkansas law, when must a person who has moved to the state obtain an Arkansas driver's license?",
+   "options": [
+    "After living in the state for 90 days as a non-resident",
+    "Within 30 calendar days of becoming a resident",
+    "After working in the state for six months",
+    "Only if they own property in the state"
+   ],
+   "correct_idx": 1,
+   "answer": "Within 30 calendar days of becoming a resident",
+   "quote": "When residents and nonresidents to obtain state registration and license\n(a) Within thirty (30) calendar days of becoming a resident, any person who is a resident of this state\nshall obtain an Arkansas driver's license in order to drive upon the streets and highways of this\nstate.",
+   "chip": "AR § 1.1 THE DRIVER'S LICENSE",
+   "section": "license"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "AR § 1.1",
+   "kind": "recall",
+   "prompt": "Under what condition can a 16-year-old in Arkansas obtain a driver's license?",
+   "options": [
+    "If they are 16 and have completed a driver's education course.",
+    "If they are 16 and have no prior traffic violations.",
+    "If they are 16 and have a valid out-of-state license that is not expired.",
+    "If they have a parent or legal guardian to consent and pass the required tests."
+   ],
+   "correct_idx": 3,
+   "answer": "If they have a parent or legal guardian to consent and pass the required tests.",
+   "quote": "You have a parent or legal guardian to consent, if under eighteen (18) years of age.\nYou pass a driver's knowledge and skills test.",
+   "chip": "AR § 1.1 THE DRIVER'S LICENSE",
+   "section": "license"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "AR § 1.1",
+   "kind": "recall",
+   "prompt": "Under what condition can a person who is at least sixteen years old legally drive on Arkansas streets and roadways without needing an Arkansas driver's license?",
+   "options": [
+    "If they are a student who has not yet reached the age of 18.",
+    "If they are a full-time employee of a state agency.",
+    "If they are a member of the U.S. military on active duty.",
+    "If they are a tourist visiting Arkansas for less than 30 days."
+   ],
+   "correct_idx": 2,
+   "answer": "If they are a member of the U.S. military on active duty.",
+   "quote": "The following individuals can drive on Arkansas streets and roadways provided they have a valid license\nfrom another state or an individual, who is at least sixteen years old.\n\nMilitary - Members of the Armed Forces on active duty, or\nmembers of foreign military on temporary duty with the U.S.",
+   "chip": "AR § 1.1 THE DRIVER'S LICENSE",
+   "section": "license"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "AR § 3.1",
+   "kind": "recall",
+   "prompt": "When driving on a multilane highway, which lane should you use for passing other vehicles?",
+   "options": [
+    "The right lane for passing and staying there for long periods",
+    "The left lane for passing and for regular driving",
+    "The middle lane for passing slower vehicles",
+    "The left lane, but only for passing and not for extended driving"
+   ],
+   "correct_idx": 3,
+   "answer": "The left lane, but only for passing and not for extended driving",
+   "quote": "Left Lane on a Multilane Highway for Passing Only (Subject to Change) 57",
+   "chip": "AR § 3.1 Chapter 5 See and Be Seen 45",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "AR § 2.1",
+   "kind": "recall",
+   "prompt": "What does this round yellow advance warning sign mean?",
+   "options": [
+    "To show that there is a stop sign ahead requiring drivers to come to a complete stop and yield to pedestrians.",
+    "To warn drivers that they are approaching a railroad crossing and that passing is not allowed in this area.",
+    "To indicate that drivers may pass other vehicles safely ahead on the road, but only after checking for oncoming traffic.",
+    "To signal the presence of a school zone where speed limits are reduced and special caution is required for children."
+   ],
+   "correct_idx": 1,
+   "answer": "To warn drivers that they are approaching a railroad crossing and that passing is not allowed in this area.",
+   "quote": "Pavement Markings\nPavement markings mean the same as the Advance Warning sign. They\nconsist of an \"X\" with the letters \"RR\" and a no-passing marking on two-lane roads.",
+   "chip": "AR § 2.1 ROADWAY SIGNS",
+   "section": "signs",
+   "image": "sign_railroad_advance.png"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "AR § 2.1",
+   "kind": "recall",
+   "prompt": "What is the primary purpose of this sign?",
+   "options": [
+    "To show the direction to the nearest hospital or emergency service",
+    "To indicate the speed limit for the upcoming road segment",
+    "To inform drivers of a nearby rest area or gas station",
+    "To warn drivers of a potential hazard or special condition ahead"
+   ],
+   "correct_idx": 3,
+   "answer": "To warn drivers of a potential hazard or special condition ahead",
+   "quote": "ROADWAY SIGNS\nWarning Signs- These signs are yellow with black lettering or symbols, and most are diamond-shaped. These signs warn a driver to slow down and be prepared to stop, if necessary, or provide\ninformation about a special situation or a hazard that may be along the road ahead. The most\ncommon warning signs are shown below.",
+   "chip": "AR § 2.1 ROADWAY SIGNS",
+   "section": "signs",
+   "image": "sign_warning_diamond.png"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "AR § 8.1",
+   "kind": "recall",
+   "prompt": "If you see that a collision may happen, what is one action you can take to avoid or reduce the results of the crash?",
+   "options": [
+    "Ignore the situation and continue driving as usual.",
+    "Lock your brakes and steer sharply to the side.",
+    "Stop immediately if it is safe to do so.",
+    "Increase your speed to get out of the way quickly."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop immediately if it is safe to do so.",
+   "quote": "In avoiding a collision, drivers have three options: (1)\nStop, (2) Turn, and (3) Speed Up.",
+   "chip": "AR § 8.1 CHAPTER 9 EMERGENCIES",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "AR § 8.1",
+   "kind": "recall",
+   "prompt": "If your brakes stop working, what should you do first to try to stop the vehicle?",
+   "options": [
+    "Try to steer the vehicle off the road while keeping the brakes completely released.",
+    "Pump the brake pedal several times to build up brake pressure.",
+    "Immediately apply the parking brake as hard as possible.",
+    "Shift to a lower gear and look for a safe place to stop."
+   ],
+   "correct_idx": 1,
+   "answer": "Pump the brake pedal several times to build up brake pressure.",
+   "quote": "Brake Failure\nIf your brakes stop working:\nPump the brake pedal several times. This will often build up enough brake pressure to allow you\nto stop.\nIf that does not work, use the parking brake.",
+   "chip": "AR § 8.1 CHAPTER 9 EMERGENCIES",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "AR § 8.1",
+   "kind": "recall",
+   "prompt": "If your vehicle experiences a sudden tire blowout while driving, what should you do first?",
+   "options": [
+    "Shift to neutral and let the vehicle coast to a stop.",
+    "Hold the steering wheel tightly and keep the vehicle going straight.",
+    "Turn on your hazard lights and pull off the road immediately.",
+    "Immediately slam on the brakes to stop the vehicle as quickly as possible."
+   ],
+   "correct_idx": 1,
+   "answer": "Hold the steering wheel tightly and keep the vehicle going straight.",
+   "quote": "Blowouts\nIf you have a sudden tire blowout:\nHold the steering wheel tightly and keep the vehicle going straight.\nSlow gradually.",
+   "chip": "AR § 8.1 CHAPTER 9 EMERGENCIES",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "AR § 5.2",
+   "kind": "recall",
+   "prompt": "According to the rules, what must a driver do if they see a school bus stopped with its red lights flashing?",
+   "options": [
+    "Slow down but continue through the crossing if no children are present.",
+    "Change lanes to avoid stopping if there is a median present.",
+    "Stop behind the school bus and remain stopped until the red lights stop flashing.",
+    "Speed up to clear the intersection quickly before the bus can move."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop behind the school bus and remain stopped until the red lights stop flashing.",
+   "quote": "Drivers passing a stopped school bus with red lights\nflashing will be charged with a Misdemeanor and upon\nconviction, fined a minimum of $250, not to exceed\n$1,000, up to ninety (90) days in jail, and/or both.",
+   "chip": "AR § 5.2 Traffic Signals",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "AR § 1.2",
+   "kind": "recall",
+   "prompt": "What is a requirement for someone holding a Learner's License in Arkansas?",
+   "options": [
+    "They must be accompanied by a licensed driver who is at least 16 years of age.",
+    "They must be accompanied by a licensed driver who is at least 21 years of age.",
+    "They must be accompanied by a licensed driver who is at least 25 years of age.",
+    "They must be accompanied by a licensed driver who is at least 18 years of age."
+   ],
+   "correct_idx": 1,
+   "answer": "They must be accompanied by a licensed driver who is at least 21 years of age.",
+   "quote": "A person operating a motor vehicle with a Learner's License must be accompanied by a licensed driver\nwho is at least twenty-one (21) years of age, and all passengers must wear seat belts.",
+   "chip": "AR § 1.2 TYPES OF GRADUATED DRIVER'S LICENSES",
+   "section": "license"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "AR § 1.2",
+   "kind": "recall",
+   "prompt": "What is a requirement for someone with a restricted Intermediate License in Arkansas?",
+   "options": [
+    "They must be accompanied by a licensed driver who is at least 20 years of age.",
+    "They must be accompanied by a licensed driver who is at least 18 years of age.",
+    "They must be accompanied by a licensed driver who is at least 16 years of age.",
+    "They must be accompanied by a licensed driver who is at least 21 years of age."
+   ],
+   "correct_idx": 3,
+   "answer": "They must be accompanied by a licensed driver who is at least 21 years of age.",
+   "quote": "A person operating a motor vehicle with a restricted Intermediate\nLicense must be accompanied by a licensed driver who is at least twenty-one (21) years of age until the\nrestricted time is complete, and all passengers must wear seat belts.",
+   "chip": "AR § 1.2 TYPES OF GRADUATED DRIVER'S LICENSES",
+   "section": "license"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "AR § 1.2",
+   "kind": "recall",
+   "prompt": "What is the minimum age requirement for an applicant to obtain an instruction permit in Arkansas?",
+   "options": [
+    "Seventeen years of age",
+    "Fifteen years of age",
+    "Fourteen years of age",
+    "Sixteen years of age"
+   ],
+   "correct_idx": 2,
+   "answer": "Fourteen years of age",
+   "quote": "To apply for an instruction, permit, the applicant must be at least fourteen (14) years of age. The applicant\nmust pass the knowledge exam and vision test to receive the instruction permit.",
+   "chip": "AR § 1.2 TYPES OF GRADUATED DRIVER'S LICENSES",
+   "section": "license"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "AR § 1.2",
+   "kind": "recall",
+   "prompt": "Under Arkansas law, when is the use of a cell phone allowed while driving?",
+   "options": [
+    "At any time as long as the driver is not texting.",
+    "Only when it is necessary to contact emergency services.",
+    "If the call is related to work and not personal matters.",
+    "When the driver is parked and not in motion."
+   ],
+   "correct_idx": 1,
+   "answer": "Only when it is necessary to contact emergency services.",
+   "quote": "The use of a cell\nphone, whether it is talking or texting, is prohibited by law except for an emergency. The applicant cannot\nbe involved in any traffic crash or be convicted of a serious traffic violation within the preceding six (6)\nmonths prior to application.",
+   "chip": "AR § 1.2 TYPES OF GRADUATED DRIVER'S LICENSES",
+   "section": "license"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "AR § 3.2",
+   "kind": "recall",
+   "prompt": "When approaching a stopped school bus with its red lights flashing, what must a driver do?",
+   "options": [
+    "Speed up to clear the intersection before the bus begins moving.",
+    "Make a complete stop until the red lights are turned off.",
+    "Stop only if the school bus is in the same lane of traffic.",
+    "Slow down but continue through the intersection carefully."
+   ],
+   "correct_idx": 1,
+   "answer": "Make a complete stop until the red lights are turned off.",
+   "quote": "When approaching a stopped school bus with its red lights\nflashing, a driver is required to make a complete stop until the\nlights are turned off. No matter where your vehicle is positioned\nwith the bus whether it's in the same lane of traffic, the opposing\nlane, or at an intersection, YOU MUST MAKE A COMPLETE\nSTOP!",
+   "chip": "AR § 3.2 UNATTENDED CHILDREN AND PETS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "AR § 3.2",
+   "kind": "recall",
+   "prompt": "What should a driver do when leaving a vehicle on a hot day with children or pets inside?",
+   "options": [
+    "Leaving children or pets in the car is acceptable if the air conditioner is on and the engine is off.",
+    "Children and pets can be left in the car as long as the vehicle is parked in the shade.",
+    "It is safe to leave children or pets in the car for a short time if the windows are cracked open.",
+    "Never leave children or pets unattended in a vehicle, as temperatures can rise rapidly even after exiting."
+   ],
+   "correct_idx": 3,
+   "answer": "Never leave children or pets unattended in a vehicle, as temperatures can rise rapidly even after exiting.",
+   "quote": "UNATTENDED CHILDREN AND PETS\nNever leave children and pets unattended in a vehicle. Though we may think prior air-conditioning will\nhelp to keep the car cool after exiting, you should know that within five minutes on a 90-degree day, the\ntemperature within a vehicle reaches that of the outdoors, and for every nine (9) minutes the interior\ntemperature increases fifteen (15) degrees.",
+   "chip": "AR § 3.2 UNATTENDED CHILDREN AND PETS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "AR § 3.2",
+   "kind": "recall",
+   "prompt": "You are driving on a multilane highway and see a stopped law enforcement vehicle with its lights on. What should you do?",
+   "options": [
+    "Stay in your current lane and slightly reduce your speed, but do not change lanes.",
+    "Increase your speed to quickly pass the stopped vehicle and avoid delaying traffic.",
+    "Move over to the farthest lane away from the stopped law enforcement vehicle whenever possible.",
+    "Use your turn signal to alert other drivers to move over, but continue driving in your current lane."
+   ],
+   "correct_idx": 2,
+   "answer": "Move over to the farthest lane away from the stopped law enforcement vehicle whenever possible.",
+   "quote": "Arkansas law requires any motor vehicle on a multilane highway to move over, whenever possible, to the\nfarthest lane away from any stopped law enforcement vehicle with its lights turned on. This law protects\npolice officers and individuals involved in the traffic stop from being injured or killed by traffic moving\ntoo close to the edge of the highway.",
+   "chip": "AR § 3.2 UNATTENDED CHILDREN AND PETS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "AR § 2.2",
+   "kind": "recall",
+   "prompt": "What should a driver do if the seat belt does not come unlatched when attempting to fasten it?",
+   "options": [
+    "Unfasten the belt from the buckle and reattach it.",
+    "The seat belt is secure and does not need further action.",
+    "Try pulling the belt harder to unlatch it.",
+    "Use a tool to force the belt open."
+   ],
+   "correct_idx": 1,
+   "answer": "The seat belt is secure and does not need further action.",
+   "quote": "If the belt doesn't come\nunlatched, the seat belt is secure.",
+   "chip": "AR § 2.2 Operating the Motor Vehicle",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "AR § 2.2",
+   "kind": "recall",
+   "prompt": "When adjusting a seat belt for proper use, where should the lower strap be positioned?",
+   "options": [
+    "Across the upper thighs, not the abdominal region",
+    "Behind the back for comfort",
+    "Over the shoulders and across the chest only",
+    "Tightened as much as possible to prevent movement"
+   ],
+   "correct_idx": 0,
+   "answer": "Across the upper thighs, not the abdominal region",
+   "quote": "Adjust the lower strap, so it fits across the upper thighs and not the abdominal\nregion. This belt is designed to distribute force to the pelvic area and needs to sit properly\non the upper thigh to accomplish this goal.",
+   "chip": "AR § 2.2 Operating the Motor Vehicle",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "AR § 8.2",
+   "kind": "recall",
+   "prompt": "When turning quickly without ABS, what should a driver do to avoid skidding and maintain control?",
+   "options": [
+    "Step on the brake pedal, then let up and turn the steering wheel.",
+    "Lock up the front wheels to increase traction during the turn.",
+    "Keep the brake pedal fully pressed while turning the steering wheel.",
+    "Turn the steering wheel sharply before applying any brakes."
+   ],
+   "correct_idx": 0,
+   "answer": "Step on the brake pedal, then let up and turn the steering wheel.",
+   "quote": "Without ABS - If you do not have ABS, use a different procedure to turn quickly. Step on the brake\npedal, then let up and turn the steering wheel. Braking will somewhat slow the vehicle, by putting\nmore weight on the front tires for a quicker turn.",
+   "chip": "AR § 8.2 Stopping",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "AR § 6.3",
+   "kind": "recall",
+   "prompt": "According to Arkansas law, what is required for each written examination for a driver's license?",
+   "options": [
+    "A $5.00 fee is only required if the examination is taken online.",
+    "No fee is required for the first written examination.",
+    "A $5.00 fee must be paid for each written examination.",
+    "A $10.00 fee must be paid for each written examination."
+   ],
+   "correct_idx": 2,
+   "answer": "A $5.00 fee must be paid for each written examination.",
+   "quote": "ACT 1289 of 2015\nTHIS ACT REQUIRES A $5.00 FEE FOR EACH WRITTEN EXAMINATION. THERE SHALL\nBE NO LIMIT TO THE NUMBER OF EXAMS CHARGED AT THE TIME OF LICENSE.",
+   "chip": "AR § 6.3 Drinking and Driving 67",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "AR § 6.3",
+   "kind": "recall",
+   "prompt": "When a driver needs to take a duplicate exam, how is the exam fee handled in relation to the duplicate fee?",
+   "options": [
+    "The exam fee is collected separately from the duplicate fee.",
+    "The exam fee is included in the duplicate fee and charged together.",
+    "The exam fee is waived when a duplicate is issued.",
+    "The exam fee is only charged if the duplicate is requested online."
+   ],
+   "correct_idx": 0,
+   "answer": "The exam fee is collected separately from the duplicate fee.",
+   "quote": "THE EXAM FEE SHALL BE SEPARATE FROM THE DUPLICATE FEE.",
+   "chip": "AR § 6.3 Drinking and Driving 67",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "AR § 5.3",
+   "kind": "recall",
+   "prompt": "When driving near a tractor-trailer, what is the best way to ensure the truck driver can see you?",
+   "options": [
+    "Stay out of the areas where the truck driver cannot see you in their side mirrors.",
+    "Drive directly alongside the tractor-trailer to make eye contact with the driver.",
+    "Stay in the truck's blind spot for a few seconds to test their reaction time.",
+    "Signal frequently to let the truck driver know you are nearby."
+   ],
+   "correct_idx": 0,
+   "answer": "Stay out of the areas where the truck driver cannot see you in their side mirrors.",
+   "quote": "An excellent rule\nfor motorists sharing the road with a tractor-trailer is, \"if you can't see the truck driver in the tractor side\nmirror, the driver can't see you.\"",
+   "chip": "AR § 5.3 AVOIDING THE TRACTOR-TRAILER NO ZONE",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "AR § 1.3",
+   "kind": "recall",
+   "prompt": "What is the minimum uncorrected visual acuity required for an unrestricted driver's license in Arkansas?",
+   "options": [
+    "20/40",
+    "20/50",
+    "20/70",
+    "20/60"
+   ],
+   "correct_idx": 0,
+   "answer": "20/40",
+   "quote": "A minimum uncorrected\nvisual acuity of 20/40 is required for an unrestricted license, or a minimum corrected visual acuity of\n20/70 is required for a restricted license (must wear glasses or contact lenses when driving).",
+   "chip": "AR § 1.3 Motorized Bicycle (MB) Certificate",
+   "section": "license"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "AR § 1.3",
+   "kind": "recall",
+   "prompt": "What must a person between the ages of 14 and 16 do to legally operate a motorized bicycle in Arkansas if they do not already hold a valid Class D license?",
+   "options": [
+    "Pass a driver's license knowledge exam and a motorcycle knowledge exam, along with a vision test and a motorcycle skills exam.",
+    "Complete a motorcycle safety course and obtain a certificate from a licensed instructor, but do not take any required knowledge exams or vision test.",
+    "Pass a motorcycle skills exam and a vision test, but skip both knowledge exams required for a driver's license and motorcycle operation.",
+    "Pass only a driver's license knowledge exam and a vision test, but not a motorcycle knowledge exam or a motorcycle skills exam."
+   ],
+   "correct_idx": 0,
+   "answer": "Pass a driver's license knowledge exam and a motorcycle knowledge exam, along with a vision test and a motorcycle skills exam.",
+   "quote": "To receive a\nMotorized Bicycle Certificate, if the applicant does not hold a valid Class D, he/she must complete two\nknowledge exams: (1) a knowledge exam for a driver's license, (no skills required) and (2) a motorcycle\nknowledge exam. The applicant must pass a vision test and a motorcycle skills exam.",
+   "chip": "AR § 1.3 Motorized Bicycle (MB) Certificate",
+   "section": "license"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "AR § 1.3",
+   "kind": "recall",
+   "prompt": "Which document is accepted as a primary form of identification for an applicant who is 18 years or older when applying for an Arkansas driver's license?",
+   "options": [
+    "A school ID card",
+    "A U.S. Birth Certificate",
+    "A passport from another country",
+    "A foreign birth certificate"
+   ],
+   "correct_idx": 1,
+   "answer": "A U.S. Birth Certificate",
+   "quote": "Accepted Primary Documents\nU.S. Birth Certificate (No Foreign Birth Certificates are accepted)",
+   "chip": "AR § 1.3 Motorized Bicycle (MB) Certificate",
+   "section": "license"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "AR § 3.3",
+   "kind": "recall",
+   "prompt": "When using an accessible parking space in Arkansas, what must the registered owner of a special certificate do?",
+   "options": [
+    "Keep the special certificate in the glove compartment of the vehicle.",
+    "Allow someone else to use the special certificate without supervision.",
+    "Park the vehicle without displaying the special certificate.",
+    "Exit the vehicle when utilizing a designated space."
+   ],
+   "correct_idx": 3,
+   "answer": "Exit the vehicle when utilizing a designated space.",
+   "quote": "The registered owner of the special certificate or vehicle with an appropriate license plate must exit\nthe vehicle when utilizing a designated space.\nThe issued or endorsed photo identification card must be present on the person at all times when\nusing an accessible parking space.",
+   "chip": "AR § 3.3 AR GOVERNOR'S COMMISSION ON PEOPLE WITH DISABILITIES",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "AR § 3.3",
+   "kind": "recall",
+   "prompt": "According to the rules for handicap parking in Arkansas, who is eligible to use an accessible parking space?",
+   "options": [
+    "A person who has a valid driver's license but no disability.",
+    "A person who purchases a photo identification card for $5.00 but has no disability.",
+    "A person who owns a vehicle with a special certificate but is not disabled.",
+    "A person with a mobility disability or other disability as defined under state law."
+   ],
+   "correct_idx": 3,
+   "answer": "A person with a mobility disability or other disability as defined under state law.",
+   "quote": "The marked handicapped parking spaces\nshould be used by persons with a mobility disability or other disability as defined under state law not by\npersons without a handicap. Accessible Parking spaces were created to help individuals with disabilities\naccomplish the same task(s) as other individuals without disabilities.",
+   "chip": "AR § 3.3 AR GOVERNOR'S COMMISSION ON PEOPLE WITH DISABILITIES",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "AR § 3.3",
+   "kind": "recall",
+   "prompt": "What must a driver do with a Special Certificate if they move to a new address in Arkansas?",
+   "options": [
+    "Display it on the dashboard of their vehicle for 30 days after moving.",
+    "Renew it at the Department of Motor Vehicles within 30 days of moving.",
+    "Mail it to the Governor's Commission on People with Disabilities within 30 days of moving.",
+    "Return it to the Department of Motor Vehicles, Special Division within 30 days of moving."
+   ],
+   "correct_idx": 3,
+   "answer": "Return it to the Department of Motor Vehicles, Special Division within 30 days of moving.",
+   "quote": "Special Certificates must be returned to the Department\nof Motor Vehicles, Special Division within thirty (30) days of moving or in case of death.",
+   "chip": "AR § 3.3 AR GOVERNOR'S COMMISSION ON PEOPLE WITH DISABILITIES",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "AR § 8.3",
+   "kind": "recall",
+   "prompt": "When inspecting a vehicle's windshield and windows for safety, under what condition would a driver be required to reject the vehicle?",
+   "options": [
+    "If the windshield wipers are less than six months old and show no signs of wear.",
+    "If the driver's view to the front left, right, or rear of the vehicle is obscured due to damaged glass.",
+    "If the windshield is clean and free of chips or cracks.",
+    "If the vehicle has safety glass in all doors, windows, and windshields installed after July 1, 1951."
+   ],
+   "correct_idx": 1,
+   "answer": "If the driver's view to the front left, right, or rear of the vehicle is obscured due to damaged glass.",
+   "quote": "Rule: Inspect for and reject if:\n1. Glass in the windshield, side, or rear window areas is damaged to the extent that the driver's view to\nthe front left, right or rear of the vehicle is obscured.",
+   "chip": "AR § 8.3 Braking System",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "AR § 8.3",
+   "kind": "recall",
+   "prompt": "When checking for potential brake issues, what should a driver be aware of if they notice a noise coming from underneath the vehicle when the brake pedal is pressed?",
+   "options": [
+    "This could indicate a potential brake problem and should be inspected by a licensed mechanic.",
+    "This is a normal sound that occasionally occurs and does not require any action unless it becomes frequent or louder.",
+    "This is a sign that the brake pedal itself is worn and needs immediate replacement, but it does not affect braking performance.",
+    "This is caused by wind resistance and is unrelated to the braking system, so no action is needed."
+   ],
+   "correct_idx": 0,
+   "answer": "This could indicate a potential brake problem and should be inspected by a licensed mechanic.",
+   "quote": "1) A noise from underneath the vehicle when the brake pedal is depressed.\n2) Foul smell during heavy braking.",
+   "chip": "AR § 8.3 Braking System",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "AR § 8.3",
+   "kind": "recall",
+   "prompt": "How should a driver check if their brake lights are working properly?",
+   "options": [
+    "Step outside the vehicle and look for red lights on each side while a partner presses the brake.",
+    "Check the brake lights by looking at the dashboard while the vehicle is in motion.",
+    "Use a flashlight to inspect the brake light bulbs from the outside of the vehicle.",
+    "Turn on the brake lights from inside the vehicle and look at them in the rearview mirror."
+   ],
+   "correct_idx": 0,
+   "answer": "Step outside the vehicle and look for red lights on each side while a partner presses the brake.",
+   "quote": "When inspecting your brake lights, you will need a partner to depress\nthe brake while you inspect the rear of your vehicle for red lights on each side.",
+   "chip": "AR § 8.3 Braking System",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "AR § 6.4",
+   "kind": "recall",
+   "prompt": "What must an applicant between the ages of 16 and 17 do to obtain a motorcycle driver's permit in Arkansas?",
+   "options": [
+    "Submit an original birth certificate and have a sibling sign the application.",
+    "Submit an original birth certificate and have a friend sign the application.",
+    "Submit a copy of a birth certificate and have a parent or legal guardian sign the application.",
+    "Submit an original birth certificate and have a parent or legal guardian sign the application."
+   ],
+   "correct_idx": 3,
+   "answer": "Submit an original birth certificate and have a parent or legal guardian sign the application.",
+   "quote": "All applicants between the ages of sixteen (16) to seventeen (17) must submit an original birth certificate,\nand a parent or legal guardian to sign the application. The knowledge exam will be valid for (one) year.",
+   "chip": "AR § 6.4 Class D License",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "AR § 6.4",
+   "kind": "recall",
+   "prompt": "Under Arkansas law, which of the following is allowed for a driver who is 19 years old while operating a vehicle?",
+   "options": [
+    "Using a hand-held wireless telephone for sending a text message.",
+    "Using a hands-free wireless telephone for interactive communication.",
+    "Using a hands-free wireless telephone for sending a text message.",
+    "Using a hand-held wireless telephone for non-emergency conversation."
+   ],
+   "correct_idx": 1,
+   "answer": "Using a hands-free wireless telephone for interactive communication.",
+   "quote": "A Class D driver who is at least eighteen (18) but less than twenty-one (21) years of age may use a hands-free wireless telephone or device for interactive communication while driving. A hand-held wireless\ntelephone can only be used for emergencies.",
+   "chip": "AR § 6.4 Class D License",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "AR § 6.4",
+   "kind": "recall",
+   "prompt": "What is required for a motor-driven skill exam waiver when applying for a motorcycle license in Arkansas?",
+   "options": [
+    "Passing a written exam on motorcycle safety within six months.",
+    "Successfully completing a Motorcycle Safety Foundation Riders Course.",
+    "Submitting a certificate from an Arkansas State Police Examiner within 60 days.",
+    "Providing proof of at least two years of motorcycle experience."
+   ],
+   "correct_idx": 1,
+   "answer": "Successfully completing a Motorcycle Safety Foundation Riders Course.",
+   "quote": "The motor-driven skill exam can be waived with the successful completion of a Motorcycle Safety\nFoundation Riders Course. The certificate received must be returned to an Arkansas State Police\nExaminer within ninety (90) days of course completion.",
+   "chip": "AR § 6.4 Class D License",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "AR § 5.4",
+   "kind": "recall",
+   "prompt": "When sharing the road with motorcyclists, what is one reason why drivers may not always see them?",
+   "options": [
+    "Motorcyclists are more visible in heavy traffic.",
+    "Many drivers tend to look for other cars - not for motorcyclists.",
+    "Motorcyclists often ride in the far right lane.",
+    "Motorcyclists are required to use turn signals at all times."
+   ],
+   "correct_idx": 1,
+   "answer": "Many drivers tend to look for other cars - not for motorcyclists.",
+   "quote": "Many drivers tend to look for other cars - not for motorcyclists.",
+   "chip": "AR § 5.4 Sharing the Road with Motorcyclists",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "AR § 5.4",
+   "kind": "recall",
+   "prompt": "When sharing the road with motorcyclists, why should a driver be especially cautious about judging distance and speed?",
+   "options": [
+    "Because motorcycles are more visible in traffic and can be easily seen by drivers at all times.",
+    "Because estimating the distance and speed of a motorcycle is more difficult than estimating that of a car.",
+    "Because motorcycles are always slower than cars and can easily be misjudged in traffic situations.",
+    "Because motorcyclists rarely change lanes and tend to stay in one lane for long distances."
+   ],
+   "correct_idx": 1,
+   "answer": "Because estimating the distance and speed of a motorcycle is more difficult than estimating that of a car.",
+   "quote": "Estimating the distance and speed of a motorcycle is more difficult than estimating that of a car.",
+   "chip": "AR § 5.4 Sharing the Road with Motorcyclists",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "AR § 1.4",
+   "kind": "recall",
+   "prompt": "Which of the following documents is an accepted primary document for proving identity when applying for a driver's permit in Arkansas?",
+   "options": [
+    "INS Permanent Resident Card (I-551, I-151, AR-3, AR-3A, or AR-103)",
+    "A U.S. Social Security Card alone without additional identification",
+    "An Arkansas Driver's License that has already been expired for more than one year",
+    "An Expired U.S. Passport that is no longer valid for international travel"
+   ],
+   "correct_idx": 0,
+   "answer": "INS Permanent Resident Card (I-551, I-151, AR-3, AR-3A, or AR-103)",
+   "quote": "Visa and I-94, can be printed online https://i94.cbp.dhs.gov/I94/#/home\nINS Certificate of Citizenship (N-560, N-561, or N-645)\nINS Naturalization Certificate (N-550, N-570, or N-578)\nINS Permanent Resident Card (I-551, I-151, AR-3, AR-3A, or AR-103)\nU.S.",
+   "chip": "AR § 1.4 Birth Abroad Certificate",
+   "section": "license"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "AR § 3.2",
+   "kind": "recall",
+   "prompt": "If you see a law enforcement vehicle with its emergency lights on on a multilane highway, what should you do?",
+   "options": [
+    "Stay in your current lane and continue driving normally, as long as you maintain a safe speed and distance.",
+    "Speed up to pass the vehicle quickly, as it is important to avoid delaying emergency responders.",
+    "Signal other drivers to move over for the law enforcement vehicle, even if it means changing lanes or adjusting your speed.",
+    "Move over to the farthest lane away from the stopped law enforcement vehicle whenever possible."
+   ],
+   "correct_idx": 3,
+   "answer": "Move over to the farthest lane away from the stopped law enforcement vehicle whenever possible.",
+   "quote": "Arkansas law requires any motor vehicle on a multilane highway to move over, whenever possible, to the\nfarthest lane away from any stopped law enforcement vehicle with its lights turned on.",
+   "chip": "AR § 3.2 UNATTENDED CHILDREN AND PETS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "AR § 3.4",
+   "kind": "recall",
+   "prompt": "When approaching a law enforcement vehicle with its emergency lights activated, what should a driver do?",
+   "options": [
+    "Speed up to get past the vehicle quickly, ignoring the need to yield or slow down.",
+    "Ignore the emergency lights and continue driving at the same speed, assuming no immediate danger.",
+    "Slow down and prepare to stop if necessary, yielding to the emergency vehicle.",
+    "Change lanes abruptly to avoid the vehicle, even if it causes sudden movement or risk to others."
+   ],
+   "correct_idx": 2,
+   "answer": "Slow down and prepare to stop if necessary, yielding to the emergency vehicle.",
+   "quote": "CHAPTER 2: ARKANSAS RULES AND REGULATIONS\nThere are traffic laws, rules, and regulations that dictate where, when, and how fast you can drive, and\neach is designed to help keep traffic moving safely. Rules of the road include traffic controls, lane\ncontrols, right-of-way laws, and parking rules.",
+   "chip": "AR § 3.4 Work Zones",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "AR § 3.4",
+   "kind": "recall",
+   "prompt": "If you are driving through a highway work zone in Arkansas and see warning signs, what must you do?",
+   "options": [
+    "You are not required to slow down unless a police officer is present and actively directing traffic.",
+    "You can ignore the signs if there are no workers present, but you must still follow all other traffic laws.",
+    "You must obey the speed limit and be especially cautious of workers and traffic control devices.",
+    "You may exceed the speed limit by 10 mph if traffic is moving slowly, as long as you do not pass other vehicles."
+   ],
+   "correct_idx": 2,
+   "answer": "You must obey the speed limit and be especially cautious of workers and traffic control devices.",
+   "quote": "In Arkansas, fines for all moving traffic violations occurring in\na highway work zone are doubled if workers are present and\nwarning signs are present in advance of the work zone.",
+   "chip": "AR § 3.4 Work Zones",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "AR § 8.4",
+   "kind": "recall",
+   "prompt": "What should a driver do to prevent toxic exhaust fumes from entering the vehicle during cold weather?",
+   "options": [
+    "Occasionally open a window to allow fresh air into the vehicle.",
+    "Run the engine with the garage door closed to avoid noise.",
+    "Keep all windows closed to prevent cold air from entering.",
+    "Use an air freshener to mask the smell of exhaust fumes."
+   ],
+   "correct_idx": 0,
+   "answer": "Occasionally open a window to allow fresh air into the vehicle.",
+   "quote": "During\nthe winter it is a good idea to occasionally open a window and allow fresh air to fill the cabin of\nthe vehicle, which will reduce any risk of toxic exhaust fumes filtering into the moving vehicle.",
+   "chip": "AR § 8.4 Tires",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "AR § 6.5",
+   "kind": "recall",
+   "prompt": "What document must a person under the age of 18 provide as proof of birth when applying for a driver's license in Arkansas?",
+   "options": [
+    "A laminated copy of a birth certificate",
+    "A translated birth certificate from another country",
+    "An original or certified copy of a U.S. birth certificate",
+    "A hospital birth registration card"
+   ],
+   "correct_idx": 2,
+   "answer": "An original or certified copy of a U.S. birth certificate",
+   "quote": "Original or Certified Copy of a US BIRTH CERTIFICATE\nNo Hospital Birth Certificates or Birth Registration Cards.\n(No Laminated or Photocopied or Scanned Documents are accepted.)\nBorn in Arkansas and need a copy of your birth certificate?",
+   "chip": "AR § 6.5 Arkansas State Police Driver's Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "AR § 6.5",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit for an underage applicant who was adopted from another country, which of the following is required for the parent or legal guardian to sign the application?",
+   "options": [
+    "A copy of the application where the parent applied for their Permanent Resident Card or any other USCIS document indicating the parent's name",
+    "A photocopy of the parent's U.S. Passport or Permanent Resident Card, even though the manual explicitly states that photocopies will not be accepted",
+    "A translated foreign birth certificate from the applicant's home country without any additional documentation, but only if the parent is not present with a valid State Driver's License",
+    "A notarized statement from the stepparent confirming the adoption without any other proof, despite the requirement that a stepparent must provide proof of adoption to sign"
+   ],
+   "correct_idx": 0,
+   "answer": "A copy of the application where the parent applied for their Permanent Resident Card or any other USCIS document indicating the parent's name",
+   "quote": "OR\nParent may sign an ASP-33 - Note: If you have a Permanent Resident Card, Employment Authorization\nCard (with Social Security Card), or a Foreign Passport: Please bring a copy of the application where you\napplied for the document or any other USCIS document - indicating the parent(s) name to sign for the\nunder-aged applicant or a translated foreign birth certificate from your home country.",
+   "chip": "AR § 6.5 Arkansas State Police Driver's Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "AR § 5.5",
+   "kind": "recall",
+   "prompt": "What is a direct result of increased alcohol consumption that affects a driver's ability to operate a vehicle safely?",
+   "options": [
+    "It increases the driver's ability to judge distances accurately.",
+    "It helps the driver focus better on the road ahead.",
+    "It improves the driver's reaction time to sudden changes.",
+    "It impairs the driver's ability to control the vehicle."
+   ],
+   "correct_idx": 3,
+   "answer": "It impairs the driver's ability to control the vehicle.",
+   "quote": "An\neven more dangerous problem is not being able to control your vehicle.",
+   "chip": "AR § 5.5 DRINKING AND DRIVING",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "AR § 3.5",
+   "kind": "recall",
+   "prompt": "You are in a turn lane with a light green arrow on the traffic light. What should you do?",
+   "options": [
+    "Make your turn after the green arrow has appeared and it is safe to do so.",
+    "Make your turn immediately when the light turns green, regardless of the arrow.",
+    "Make your turn only if there is no opposing traffic.",
+    "Wait for a solid green light before making your turn."
+   ],
+   "correct_idx": 0,
+   "answer": "Make your turn after the green arrow has appeared and it is safe to do so.",
+   "quote": "If you are in a turn lane and there is a traffic arrow for your\nlane on the traffic light, you should make your turn after\nthe green arrow has appeared and it is safe to do so.\nFlashing Lights",
+   "chip": "AR § 3.5 Flashing Lights",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "AR § 3.5",
+   "kind": "recall",
+   "prompt": "When turning right on a red light, what must a driver do before proceeding?",
+   "options": [
+    "Check for pedestrians only if there is a crosswalk sign present.",
+    "Come to a complete stop and check for opposing traffic before turning.",
+    "Signal other drivers and proceed without stopping.",
+    "Turn immediately after slowing down slightly."
+   ],
+   "correct_idx": 1,
+   "answer": "Come to a complete stop and check for opposing traffic before turning.",
+   "quote": "When approaching an intersection with a red\nlight and the driver intends to turn right, a complete stop and a check for opposing traffic must be made\nbefore turning right. Drivers must always look for pedestrians in or about the crosswalks.",
+   "chip": "AR § 3.5 Flashing Lights",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "AR § 3.5",
+   "kind": "recall",
+   "prompt": "When may a driver turn right on a red light in Arkansas?",
+   "options": [
+    "When there is no sign prohibiting a right turn on red",
+    "When the light is red and there is a green arrow",
+    "When the light is yellow and there is no traffic",
+    "When the light is green and there is a speed limit sign"
+   ],
+   "correct_idx": 0,
+   "answer": "When there is no sign prohibiting a right turn on red",
+   "quote": "A speed limit sign indicates the minimum and maximum speed allowed for a\nparticular section of highway or street. The maximum speed should be used in ideal\nconditions and reduced as conditions arise such as slippery roads or poor visibility.",
+   "chip": "AR § 3.5 Flashing Lights",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "AR § 8.5",
+   "kind": "recall",
+   "prompt": "Before starting the engine of your vehicle, what should you ensure is in place to prevent unintended movement?",
+   "options": [
+    "Ensure the headlights are turned on.",
+    "Check that the air conditioning is working.",
+    "Make sure your parking brake is set.",
+    "Verify that the radio is functioning."
+   ],
+   "correct_idx": 2,
+   "answer": "Make sure your parking brake is set.",
+   "quote": "Always make sure your parking brake is set before starting the engine.\nAlways follow the prescribed procedures for routine maintenance found in the vehicle\nowner/operator handbook.",
+   "chip": "AR § 8.5 Engine",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "AR § 6.6",
+   "kind": "recall",
+   "prompt": "What is the purpose of the information on an ENS sign at a highway-rail grade crossing?",
+   "options": [
+    "To show the speed limit near a railroad crossing and remind drivers to reduce speed when approaching",
+    "To warn drivers of an upcoming railroad crossing with flashing lights and provide directions to the nearest emergency services",
+    "To enable the public to contact the railroad responsible and identify the specific crossing in an emergency",
+    "To indicate that the crossing is temporarily closed for maintenance and inform drivers of alternative routes"
+   ],
+   "correct_idx": 2,
+   "answer": "To enable the public to contact the railroad responsible and identify the specific crossing in an emergency",
+   "quote": "The\ninformation contained on the ENS sign enables the public to reach the\nrailroad responsible for the crossing and to identify the specific crossing in\nthe event of an emergency.",
+   "chip": "AR § 6.6 Traffic Signals",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "AR § 6.6",
+   "kind": "recall",
+   "prompt": "What should a driver do if the railroad crossing gates begin to come down as they are entering the crossing?",
+   "options": [
+    "Stop immediately and wait for the gates to fully close.",
+    "Call the emergency number on the ENS sign.",
+    "Try to reverse out of the crossing quickly.",
+    "Keep going even if it means breaking the gate."
+   ],
+   "correct_idx": 3,
+   "answer": "Keep going even if it means breaking the gate.",
+   "quote": "If the gates begin to come down as you begin to cross, keep going\neven if it means you will break the gate.\nIf you are approaching a railroad crossing and there is no safety barrier you should\ncross the tracks after checking both directions.",
+   "chip": "AR § 6.6 Traffic Signals",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "AR § 6.6",
+   "kind": "recall",
+   "prompt": "What should a driver do when approaching a railroad crossing with multiple tracks?",
+   "options": [
+    "Always look up and down the track to make sure a train is not approaching.",
+    "Try to beat the train if it is far away.",
+    "Ignore any warning signs that indicate the number of tracks.",
+    "Assume a train is not coming if you haven't seen one at that crossing."
+   ],
+   "correct_idx": 0,
+   "answer": "Always look up and down the track to make sure a train is not approaching.",
+   "quote": "When approaching a railroad crossing, look up and down the track to make sure a train\nis not approaching.\nAlways expect a train.",
+   "chip": "AR § 6.6 Traffic Signals",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "AR § 3.6",
+   "kind": "recall",
+   "prompt": "What is the default speed limit on a county road in Arkansas if a county judge has not set a specific speed limit?",
+   "options": [
+    "The default speed limit is thirty miles per hour (30 m.p.h.).",
+    "The default speed limit is fifty miles per hour (50 m.p.h.).",
+    "The default speed limit is forty miles per hour (40 m.p.h.).",
+    "The default speed limit is thirty-five miles per hour (35 m.p.h.)."
+   ],
+   "correct_idx": 2,
+   "answer": "The default speed limit is forty miles per hour (40 m.p.h.).",
+   "quote": "(2) If a county judge has not established a speed limit on a county road within the jurisdictional boundaries of his\nor her county, then the speed limit shall be forty miles per hour (40 m.p.h.) on the county road.",
+   "chip": "AR § 3.6 Manual excerpt 7",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "AR § 3.6",
+   "kind": "recall",
+   "prompt": "When would a driver be required to display a reflective orange triangle bordered with red on their vehicle?",
+   "options": [
+    "When the vehicle is parked on the shoulder of a highway and not moving",
+    "When the vehicle is carrying hazardous materials and is stopped on the road",
+    "When the vehicle is traveling slower than the normal speed of traffic",
+    "When the vehicle is being driven at night on a rural road with no other lights visible"
+   ],
+   "correct_idx": 2,
+   "answer": "When the vehicle is traveling slower than the normal speed of traffic",
+   "quote": "A reflective orange triangle bordered with red\nwarns other road users that the vehicle is traveling\nslower than the normal speed of traffic.",
+   "chip": "AR § 3.6 Manual excerpt 7",
+   "section": "rules"
+  }
+ ]
+}

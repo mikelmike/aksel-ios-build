@@ -1,0 +1,1359 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "az_driver_handbook",
+ "sections": {
+  "license": 15,
+  "signs": 5,
+  "rules": 21,
+  "driver": 9,
+  "laws": 8,
+  "conditions": 5,
+  "freeway": 4,
+  "vehicle": 12
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "AZ § 1.2",
+   "kind": "recall",
+   "prompt": "Which civilian military technicians are included in Arizona's military driver-license exemption?",
+   "options": [
+    "Military family members who hold dependent identification cards",
+    "Civilian Army and Air National Guard technicians who must wear uniforms",
+    "Civilian contractors who occasionally drive on military bases",
+    "Retired National Guard members who no longer serve in any capacity"
+   ],
+   "correct_idx": 1,
+   "answer": "Civilian Army and Air National Guard technicians who must wear uniforms",
+   "quote": "(d) United States army national guard and United States air national guard military technicians who are civilians and who are required to wear military uniforms.",
+   "chip": "AZ § 1.2 A.R.S. 28-3152 Driver license; exemptions; limitation",
+   "section": "license"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "AZ § 1.3",
+   "kind": "recall",
+   "prompt": "Who must send the required court notification to the Arizona department?",
+   "options": [
+    "The driver named in the court case",
+    "The driver's automobile insurance company",
+    "The magistrate or the clerk of the court",
+    "The police officer who issued the citation"
+   ],
+   "correct_idx": 2,
+   "answer": "The magistrate or the clerk of the court",
+   "quote": "The magistrate or the clerk of the court shall provide the notification to the department prescribed by subsection B of this section.",
+   "chip": "AZ § 1.3 A.R.S. 28-3153 Driver license issuance; prohibitions",
+   "section": "license"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "AZ § 1.8",
+   "kind": "recall",
+   "prompt": "When Arizona accepts a driver examination conducted by a third party, what must be true of that third party?",
+   "options": [
+    "It must be operated by a municipal police department",
+    "It may be any driving school that advertises license preparation",
+    "It may be any licensed driver who has driven for five years",
+    "It must be authorized under the applicable Arizona licensing statutes"
+   ],
+   "correct_idx": 3,
+   "answer": "It must be authorized under the applicable Arizona licensing statutes",
+   "quote": "Beginning July 1, 2014, the third party must be authorized pursuant to section 28-5101.01 or 28-5101.03.",
+   "chip": "AZ § 1.8 A.R.S. 28-3164 Original applicants; examination",
+   "section": "license"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "AZ § 1.9",
+   "kind": "recall",
+   "prompt": "What examination requirement applies to an Arizona nonoperating identification license?",
+   "options": [
+    "The department may not require an examination",
+    "The applicant must pass the standard driving examination",
+    "The applicant must pass a written rules examination",
+    "The applicant must complete a third-party road test"
+   ],
+   "correct_idx": 0,
+   "answer": "The department may not require an examination",
+   "quote": "The department shall adopt rules and establish fees for issuance of a nonoperating identification license, except that the department shall not require an examination.",
+   "chip": "AZ § 1.9 A.R.S. 28-3165 Nonoperating identification license",
+   "section": "license"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "AZ § 1.9",
+   "kind": "recall",
+   "prompt": "What address may an applicant use on an Arizona nonoperating identification license?",
+   "options": [
+    "A post office box address that the applicant regularly uses",
+    "An out-of-state mailing address chosen for convenience",
+    "Only a business address registered with the department",
+    "Only the street address of the applicant's permanent home"
+   ],
+   "correct_idx": 0,
+   "answer": "A post office box address that the applicant regularly uses",
+   "quote": "The department shall allow the applicant to provide on the nonoperating identification license a post office box address that is regularly used by the applicant.",
+   "chip": "AZ § 1.9 A.R.S. 28-3165 Nonoperating identification license",
+   "section": "license"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "AZ § 1.10",
+   "kind": "recall",
+   "prompt": "What must a driver carry while operating a motor vehicle in Arizona?",
+   "options": [
+    "Only a digital photograph of the license on a mobile phone",
+    "A photocopy of the license kept anywhere inside the vehicle",
+    "The license only when driving outside the driver's home county",
+    "A legible driver license in the driver's immediate possession"
+   ],
+   "correct_idx": 3,
+   "answer": "A legible driver license in the driver's immediate possession",
+   "quote": "A licensee shall have a legible driver license in the licensee's immediate possession at all times when operating a motor vehicle.",
+   "chip": "AZ § 1.10 A.R.S. 28-3169 Possession and display of driver license; defense",
+   "section": "license"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "AZ § 1.11",
+   "kind": "recall",
+   "prompt": "When is an Arizona certificate of license extension valid?",
+   "options": [
+    "By itself as a permanent replacement for the license",
+    "Only when presented together with a vehicle registration",
+    "Whether or not the applicant still possesses the old license",
+    "Only when accompanied by the applicant's previous license"
+   ],
+   "correct_idx": 3,
+   "answer": "Only when accompanied by the applicant's previous license",
+   "quote": "On payment by the applicant of the fee prescribed in section 28-3002, the department shall issue a certificate of extension that is valid only if accompanied by the applicant's previous license.",
+   "chip": "AZ § 1.11 A.R.S. 28-3171 Driver license expiration and renewal; exception; extension",
+   "section": "license"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "AZ § 1.12",
+   "kind": "recall",
+   "prompt": "When may Arizona require a licensee to update the photograph on a driver license?",
+   "options": [
+    "Every time the licensee renews vehicle registration",
+    "Whenever the licensee receives any traffic warning",
+    "Only after the licensee reaches seventy years of age",
+    "If the license photograph has not been updated in the preceding sixteen years"
+   ],
+   "correct_idx": 3,
+   "answer": "If the license photograph has not been updated in the preceding sixteen years",
+   "quote": "By written notice the department shall require a licensee to update the licensee's photograph if the license has not been updated in the preceding sixteen years.",
+   "chip": "AZ § 1.12 A.R.S. 28-3173 License update",
+   "section": "license"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "AZ § 1.14",
+   "kind": "recall",
+   "prompt": "Before a suspended or revoked Arizona license is reinstated, what must the person pay?",
+   "options": [
+    "No fee if the suspension lasted less than one year",
+    "Only the ordinary license renewal fee",
+    "The appropriate reinstatement fees required by law",
+    "A single flat fee set by the local court"
+   ],
+   "correct_idx": 2,
+   "answer": "The appropriate reinstatement fees required by law",
+   "quote": "The person shall pay the appropriate reinstatement fees that are required under section 28-3002 when conducting a transaction with the department.",
+   "chip": "AZ § 1.14 A.R.S. 28-3306 Discretionary license suspension or revocation",
+   "section": "license"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "AZ § 1.16",
+   "kind": "recall",
+   "prompt": "After a revocation covered by the twelve-month rule, when may Arizona accept a reinstatement application?",
+   "options": [
+    "Immediately after the revocation order is issued",
+    "After the twelve-month revocation period has elapsed",
+    "Thirty days after the revocation begins",
+    "Only after five full years have passed"
+   ],
+   "correct_idx": 1,
+   "answer": "After the twelve-month revocation period has elapsed",
+   "quote": "The department shall not accept an application for reinstatement of a driver license until after the twelve month period prescribed in subsection B of this section has elapsed.",
+   "chip": "AZ § 1.16 A.R.S. 28-3315 Period of suspension, revocation or disqualification",
+   "section": "license"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "AZ § 1.18",
+   "kind": "recall",
+   "prompt": "What happens after a second qualifying moving violation by a driver under eighteen in Arizona?",
+   "options": [
+    "The department suspends the person's driving privilege for one month",
+    "The department suspends the person's driving privilege for three months",
+    "The person receives only a warning letter from the department",
+    "The department revokes the person's license until age twenty-one"
+   ],
+   "correct_idx": 1,
+   "answer": "The department suspends the person's driving privilege for three months",
+   "quote": "On receipt of the second record of judgment or conviction, the department shall suspend the person's driving privilege for three months.",
+   "chip": "AZ § 1.18 A.R.S. 28-3321 Moving violations by persons under eighteen years of age",
+   "section": "license"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "AZ § 1.19",
+   "kind": "recall",
+   "prompt": "What must you do if a person's privilege to drive is restricted as prescribed in subsection b of this section?",
+   "options": [
+    "When approaching the crest of a grade or on a curve in the highway where the driver's view is obstructed within such distance as to create a hazard in the event another vehicle might approach from the opposite direction",
+    "A reduction in the speed limit for operational efficiency is necessary as determined by a department-approved third-party engineering study or road safety assessment",
+    "If a person's privilege to drive is restricted as prescribed in subsection B of this section, the department shall issue a special ignition interlock restricted driver license to the person pursuant to section 28-1401",
+    "On receipt of the first record of judgment or conviction, the department shall order the person to attend and successfully complete traffic survival school educational sessions"
+   ],
+   "correct_idx": 2,
+   "answer": "If a person's privilege to drive is restricted as prescribed in subsection B of this section, the department shall issue a special ignition interlock restricted driver license to the person pursuant to section 28-1401",
+   "quote": "If a person's privilege to drive is restricted as prescribed in subsection B of this section, the department shall issue a special ignition interlock restricted driver license to the person pursuant to section 28-1401.",
+   "chip": "AZ § 1.19 A.R.S. 28-3322 Suspension of license for persons eighteen, nineteen and twenty years of age",
+   "section": "license"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "AZ § 1.20",
+   "kind": "recall",
+   "prompt": "What must an Arizona motor vehicle liability policy identify?",
+   "options": [
+    "Only the vehicle the owner drives most often",
+    "Only vehicles that are less than ten years old",
+    "Only vehicles worth more than ten thousand dollars",
+    "All motor vehicles for which coverage is granted"
+   ],
+   "correct_idx": 3,
+   "answer": "All motor vehicles for which coverage is granted",
+   "quote": "The policy shall designate by explicit description or by appropriate reference all motor vehicles for which coverage is granted.",
+   "chip": "AZ § 1.20 A.R.S. 28-4009 Motor vehicle liability policy requirements",
+   "section": "license"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "AZ § 1.20",
+   "kind": "recall",
+   "prompt": "When does the term \"motor vehicle liability policy\" apply to an excess or additional coverage policy in Arizona?",
+   "options": [
+    "The use of traffic control devices that indicate that the driver is approaching a state highway work zone and that are required to be posted at least one thousand feet before entering a state highway work zone",
+    "The driver of a vehicle intending to turn left shall approach the turn in the extreme left-hand lane lawfully available to traffic moving in the direction of travel of the vehicle",
+    "With respect to a policy that grants the excess or additional coverage, the term \"motor vehicle liability policy\" applies only to that part of the coverage that is required by this section",
+    "If there was at that time 0.08 or more alcohol concentration in the defendant's blood, breath or other bodily substance, it may be presumed that the defendant was under the influence of intoxicating liquor"
+   ],
+   "correct_idx": 2,
+   "answer": "With respect to a policy that grants the excess or additional coverage, the term \"motor vehicle liability policy\" applies only to that part of the coverage that is required by this section",
+   "quote": "With respect to a policy that grants the excess or additional coverage, the term \"motor vehicle liability policy\" applies only to that part of the coverage that is required by this section.",
+   "chip": "AZ § 1.20 A.R.S. 28-4009 Motor vehicle liability policy requirements",
+   "section": "license"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "AZ § 1.21",
+   "kind": "recall",
+   "prompt": "What minimum civil penalty must an Arizona court impose for a first financial-responsibility violation?",
+   "options": [
+    "One thousand dollars",
+    "Five hundred dollars",
+    "Two hundred fifty dollars",
+    "One hundred dollars"
+   ],
+   "correct_idx": 1,
+   "answer": "Five hundred dollars",
+   "quote": "The court shall impose a minimum civil penalty of five hundred dollars for the first violation.",
+   "chip": "AZ § 1.21 A.R.S. 28-4135 Motor vehicle financial responsibility requirement",
+   "section": "license"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "AZ § 2.1",
+   "kind": "recall",
+   "prompt": "If an Arizona traffic law does not say signs are required, when is that law effective?",
+   "options": [
+    "Only where temporary signs are visible",
+    "Even when no signs are erected or in place",
+    "Only after warning signs are posted",
+    "Only after police give individual notice"
+   ],
+   "correct_idx": 1,
+   "answer": "Even when no signs are erected or in place",
+   "quote": "If a particular section of law does not state that signs are required, that section is effective even though no signs are erected or in place.",
+   "chip": "AZ § 2.1 A.R.S. 28-644 Obedience to and required traffic control devices",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "AZ § 2.2",
+   "kind": "recall",
+   "prompt": "Where must a driver stop at a traffic signal outside an intersection?",
+   "options": [
+    "Exactly one car length beyond the traffic signal",
+    "Anywhere within fifty feet after passing the signal",
+    "At the sign or pavement marking indicating where the stop must be made",
+    "Only after the vehicle has entered the nearest crosswalk"
+   ],
+   "correct_idx": 2,
+   "answer": "At the sign or pavement marking indicating where the stop must be made",
+   "quote": "Any stop required shall be made at a sign or marking on the pavement indicating where the stop shall be made, but in the absence of a sign or marking the stop shall be made at the signal.",
+   "chip": "AZ § 2.2 A.R.S. 28-645 Traffic control signal legend",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "AZ § 2.3",
+   "kind": "recall",
+   "prompt": "After traffic stops to give a pedestrian the right-of-way, what must the pedestrian avoid doing?",
+   "options": [
+    "Continuing across after the signal changes",
+    "Crossing the roadway in a reasonably direct line",
+    "Loitering or unduly delaying while crossing the roadway",
+    "Looking both ways before stepping into the crosswalk"
+   ],
+   "correct_idx": 2,
+   "answer": "Loitering or unduly delaying while crossing the roadway",
+   "quote": "A pedestrian shall not loiter or unduly delay crossing the roadway after traffic has stopped to give the right-of-way.",
+   "chip": "AZ § 2.3 A.R.S. 28-646 Pedestrian control signals; loitering prohibited",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "AZ § 2.7",
+   "kind": "recall",
+   "prompt": "May a driver cut through private property, a road, or a driveway to avoid a traffic rule or signal?",
+   "options": [
+    "Yes, if the driver uses the vehicle's hazard warning lights",
+    "Yes, unless the property owner is present and objects",
+    "No, driving through private property to avoid traffic rules is prohibited",
+    "Yes, whenever the maneuver saves more than one minute"
+   ],
+   "correct_idx": 2,
+   "answer": "No, driving through private property to avoid traffic rules is prohibited",
+   "quote": "A person shall not drive on or through any private property, road or driveway to avoid obedience to traffic rules or traffic control devices.",
+   "chip": "AZ § 2.7 A.R.S. 28-651 Use of private property to avoid traffic control device prohibited",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "AZ § 2.9",
+   "kind": "recall",
+   "prompt": "What must a driver do when official no-passing signs or markings are clearly visible?",
+   "options": [
+    "Follow them only during daylight hours",
+    "Ignore them if no other vehicles are visible",
+    "Obey the directions of the signs or markings",
+    "Pass only when the center line appears broken"
+   ],
+   "correct_idx": 2,
+   "answer": "Obey the directions of the signs or markings",
+   "quote": "When the signs or markings are in place and clearly visible to an ordinarily observant person, every driver of a vehicle shall obey the directions of the signs or markings.",
+   "chip": "AZ § 2.9 A.R.S. 28-727 No passing zones",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "AZ § 3.1",
+   "kind": "recall",
+   "prompt": "Where should a slower-moving vehicle generally be driven on an Arizona roadway?",
+   "options": [
+    "On the shoulder whenever traffic is moving faster",
+    "In the left lane except when another vehicle approaches",
+    "In the center lane so faster traffic can pass on both sides",
+    "In the right-hand lane or as close as practicable to the right edge"
+   ],
+   "correct_idx": 3,
+   "answer": "In the right-hand lane or as close as practicable to the right edge",
+   "quote": "On all roadways, a person driving a vehicle proceeding at less than the normal speed of traffic at the time and place and under the conditions then existing shall drive the vehicle in the right-hand lane then available for traffic or as close as practicable to the right-hand curb or edge of the roadway, except when overtaking and passing another vehicle proceeding in the same direction or when preparing for a left turn at an intersection or into a private road or driveway.",
+   "chip": "AZ § 3.1 A.R.S. 28-721 Driving on right side of roadway; driving on shoulder; exceptions; education",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "AZ § 3.4",
+   "kind": "recall",
+   "prompt": "When passing another vehicle on the right, where may the driver not make the movement?",
+   "options": [
+    "Off the pavement or main traveled portion of the roadway",
+    "In a marked lane lawfully open to traffic",
+    "Within a lane wide enough for two lines of traffic",
+    "On the right side when the vehicle ahead turns left"
+   ],
+   "correct_idx": 0,
+   "answer": "Off the pavement or main traveled portion of the roadway",
+   "quote": "The driver shall not make the movement by driving off the pavement or main traveled portion of the roadway.",
+   "chip": "AZ § 3.4 A.R.S. 28-724 Overtaking on the right",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "AZ § 3.5",
+   "kind": "recall",
+   "prompt": "When passing on the left, when must the overtaking vehicle return to the right side?",
+   "options": [
+    "After coming within one hundred feet of an approaching vehicle",
+    "Only after the overtaken vehicle flashes its headlights",
+    "Within fifty feet of the next intersection or driveway",
+    "Before coming within one hundred feet of an approaching vehicle"
+   ],
+   "correct_idx": 3,
+   "answer": "Before coming within one hundred feet of an approaching vehicle",
+   "quote": "The overtaking vehicle shall return to the right-hand side of the roadway before coming within one hundred feet of any vehicle approaching from the opposite direction.",
+   "chip": "AZ § 3.5 A.R.S. 28-725 Limitations on overtaking on the left",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "AZ § 3.7",
+   "kind": "recall",
+   "prompt": "On which side of a rotary traffic island must a driver pass?",
+   "options": [
+    "On either side when no traffic is approaching",
+    "On the side with the widest opening",
+    "Only to the left of the island",
+    "Only to the right of the island"
+   ],
+   "correct_idx": 3,
+   "answer": "Only to the right of the island",
+   "quote": "A person shall drive a vehicle passing around a rotary traffic island only to the right of the island.",
+   "chip": "AZ § 3.7 A.R.S. 28-728 One-way roadways and rotary traffic islands",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "AZ § 3.9",
+   "kind": "recall",
+   "prompt": "What is the Arizona rule for following another vehicle?",
+   "options": [
+    "Stay within one car length for every ten miles per hour",
+    "Do not follow more closely than is reasonable and prudent",
+    "Keep exactly two seconds behind in every road condition",
+    "Follow closely enough to prevent other vehicles from merging"
+   ],
+   "correct_idx": 1,
+   "answer": "Do not follow more closely than is reasonable and prudent",
+   "quote": "The driver of a motor vehicle shall not follow another vehicle more closely than is reasonable and prudent and shall have due regard for the speed of the vehicles on, the traffic on and the condition of the highway.",
+   "chip": "AZ § 3.9 A.R.S. 28-730 Following too closely",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "AZ § 3.11",
+   "kind": "recall",
+   "prompt": "When turn markers, buttons, or signs are placed at an intersection, what must a driver do?",
+   "options": [
+    "Follow them only when a police officer is present",
+    "Turn only as directed and required by those markers or signs",
+    "Obey them only if they are accompanied by traffic signals",
+    "Choose any lane if the turn can be completed safely"
+   ],
+   "correct_idx": 1,
+   "answer": "Turn only as directed and required by those markers or signs",
+   "quote": "When markers, buttons or signs are so placed, a driver of a vehicle shall not turn a vehicle other than as directed and required by the markers, buttons or signs.",
+   "chip": "AZ § 3.11 A.R.S. 28-751 Required position and method of turning",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "AZ § 3.11",
+   "kind": "recall",
+   "prompt": "In Arizona, when may a driver use a center lane reserved for left turns?",
+   "options": [
+    "Except as provided in subsection F of this section, the operator of a motorcycle shall not overtake and pass in the same lane occupied by the vehicle being overtaken",
+    "A driver shall not drive a vehicle in the lane except if preparing for or making a left turn from or into the roadway or if preparing for or making a u-turn if otherwise permitted by law",
+    "Required by the department, on receipt of the report of conviction, to equip any motor vehicle the person operates with a certified ignition interlock device pursuant to section 28-3319",
+    "When the signs or markings are in place and clearly visible to an ordinarily observant person, every driver of a vehicle shall obey the directions of the signs or markings"
+   ],
+   "correct_idx": 1,
+   "answer": "A driver shall not drive a vehicle in the lane except if preparing for or making a left turn from or into the roadway or if preparing for or making a u-turn if otherwise permitted by law",
+   "quote": "(b) A driver shall not drive a vehicle in the lane except if preparing for or making a left turn from or into the roadway or if preparing for or making a u-turn if otherwise permitted by law.",
+   "chip": "AZ § 3.11 A.R.S. 28-751 Required position and method of turning",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "AZ § 3.13",
+   "kind": "recall",
+   "prompt": "How long must a required Arizona turn signal be given before turning?",
+   "options": [
+    "For at least three hundred feet in every type of roadway",
+    "Only during the instant the steering wheel is turned",
+    "For at least fifty feet after beginning the turn",
+    "Continuously during at least the last one hundred feet traveled"
+   ],
+   "correct_idx": 3,
+   "answer": "Continuously during at least the last one hundred feet traveled",
+   "quote": "A signal of intention to turn right or left when required shall be given continuously during not less than the last one hundred feet traveled by the vehicle before turning.",
+   "chip": "AZ § 3.13 A.R.S. 28-754 Turning movements and required signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "AZ § 3.15",
+   "kind": "recall",
+   "prompt": "Where one street or highway terminates into another, which vehicle must yield?",
+   "options": [
+    "The vehicle approaching from the left",
+    "The vehicle on the continuing street or highway",
+    "The larger or slower vehicle",
+    "The vehicle on the terminating street or highway"
+   ],
+   "correct_idx": 3,
+   "answer": "The vehicle on the terminating street or highway",
+   "quote": "The vehicle on the terminating street or highway shall yield to the vehicle on the continuing street or highway.",
+   "chip": "AZ § 3.15 A.R.S. 28-771 Vehicle at intersection; exception; entering freeway",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "AZ § 3.18",
+   "kind": "recall",
+   "prompt": "What must a driver do before entering or crossing a highway from a private road or driveway?",
+   "options": [
+    "Yield to all closely approaching vehicles on the highway",
+    "Yield only to trucks and emergency vehicles",
+    "Enter quickly because highway traffic must yield",
+    "Stop only if the private road has a posted sign"
+   ],
+   "correct_idx": 0,
+   "answer": "Yield to all closely approaching vehicles on the highway",
+   "quote": "The driver of a vehicle about to enter or cross a highway from a private road or driveway shall yield the right-of-way to all closely approaching vehicles on the highway.",
+   "chip": "AZ § 3.18 A.R.S. 28-774 Highway access from private road or driveway",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "AZ § 3.19",
+   "kind": "recall",
+   "prompt": "What identifying feature must a funeral escort's uniform contain?",
+   "options": [
+    "A police badge issued by the nearest municipality",
+    "A reflective vest with no identifying wording",
+    "The insignia of the funeral home's insurance company",
+    "Insignia identifying the wearer as a funeral escort"
+   ],
+   "correct_idx": 3,
+   "answer": "Insignia identifying the wearer as a funeral escort",
+   "quote": "Beginning October 1, 2008, the uniform shall contain insignia that identifies the wearer as a funeral escort.",
+   "chip": "AZ § 3.19 A.R.S. 28-776 Funeral or military procession right-of-way",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "AZ § 3.21",
+   "kind": "recall",
+   "prompt": "What may a pedestrian not do at a curb or other place of safety?",
+   "options": [
+    "Cross the roadway when the driver is able to stop safely",
+    "Enter a crosswalk after checking that traffic has stopped",
+    "Suddenly walk or run into the path of a vehicle too close to yield",
+    "Leave the curb when traffic control signals permit crossing"
+   ],
+   "correct_idx": 2,
+   "answer": "Suddenly walk or run into the path of a vehicle too close to yield",
+   "quote": "A pedestrian shall not suddenly leave any curb or other place of safety and walk or run into the path of a vehicle that is so close that it is impossible for the driver to yield.",
+   "chip": "AZ § 3.21 A.R.S. 28-792 Right-of-way at crosswalk",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "AZ § 3.22",
+   "kind": "recall",
+   "prompt": "Between adjacent intersections with operating traffic signals, where may pedestrians cross?",
+   "options": [
+    "Only in the middle of the block",
+    "Anywhere outside the vehicle lanes",
+    "Only in a marked crosswalk",
+    "Anywhere if they look both ways first"
+   ],
+   "correct_idx": 2,
+   "answer": "Only in a marked crosswalk",
+   "quote": "Between adjacent intersections at which traffic control signals are in operation, pedestrians shall not cross at any place except in a marked crosswalk.",
+   "chip": "AZ § 3.22 A.R.S. 28-793 Crossing at other than crosswalk",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "AZ § 3.23",
+   "kind": "recall",
+   "prompt": "If no sidewalk is provided, where should a pedestrian walk along a highway when practicable?",
+   "options": [
+    "On the left side or shoulder, facing approaching traffic",
+    "On the right side, with traffic approaching from behind",
+    "In the center of the nearest traffic lane",
+    "On either side, regardless of the traffic direction"
+   ],
+   "correct_idx": 0,
+   "answer": "On the left side or shoulder, facing approaching traffic",
+   "quote": "If sidewalks are not provided, a pedestrian walking along and on a highway shall walk when practicable only on the left side of the roadway or its shoulder facing traffic that may approach from the opposite direction.",
+   "chip": "AZ § 3.23 A.R.S. 28-796 Pedestrian on roadways",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "AZ § 3.24",
+   "kind": "recall",
+   "prompt": "What may a court not send to the department after a bicycle traffic violation?",
+   "options": [
+    "A record of the fine actually paid",
+    "A copy of the citation issued to the cyclist",
+    "An abstract of the record of the violation",
+    "Notice of the court where the case was heard"
+   ],
+   "correct_idx": 2,
+   "answer": "An abstract of the record of the violation",
+   "quote": "A court may not transmit an abstract of the record of the violation to the department of transportation.",
+   "chip": "AZ § 3.24 A.R.S. 28-812 Applicability of traffic laws to bicycle riders",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "AZ § 3.25",
+   "kind": "recall",
+   "prompt": "How many bicycles may ride abreast on an ordinary Arizona roadway?",
+   "options": [
+    "Only single file in every situation",
+    "Four abreast when traffic is light",
+    "No more than three abreast",
+    "No more than two abreast"
+   ],
+   "correct_idx": 3,
+   "answer": "No more than two abreast",
+   "quote": "Persons riding bicycles on a roadway shall not ride more than two abreast except on paths or parts of roadways set aside for the exclusive use of bicycles.",
+   "chip": "AZ § 3.25 A.R.S. 28-815 Riding on roadway and bicycle path; bicycle path usage",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "AZ § 3.28",
+   "kind": "recall",
+   "prompt": "What is the effect of an official parking-restriction sign?",
+   "options": [
+    "Drivers may stop briefly regardless of the posted restriction",
+    "The sign is advisory unless a police officer is present",
+    "A person may not stop, stand, or park in violation of the sign",
+    "Only commercial vehicles must obey the restriction"
+   ],
+   "correct_idx": 2,
+   "answer": "A person may not stop, stand, or park in violation of the sign",
+   "quote": "The signs shall be official signs, and a person shall not stop, stand or park a vehicle in violation of the restrictions stated on the signs.",
+   "chip": "AZ § 3.28 A.R.S. 28-874 Additional parking rules",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "AZ § 3.29",
+   "kind": "recall",
+   "prompt": "Where may even a vehicle displaying a disability plate or placard not park?",
+   "options": [
+    "In a disability space while transporting the placard holder",
+    "In any marked parking space outside the access aisle",
+    "In the access aisle of a disability parking space",
+    "In a disability space when the placard is validly displayed"
+   ],
+   "correct_idx": 2,
+   "answer": "In the access aisle of a disability parking space",
+   "quote": "A person shall not stop, stand or park a motor vehicle, including a vehicle displaying an international symbol of access special plate or placard, in the access aisle of a parking space described in section 28-882.",
+   "chip": "AZ § 3.29 A.R.S. 28-884 Parking space for persons with physical disabilities",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "AZ § 3.30",
+   "kind": "recall",
+   "prompt": "When may a driver back a vehicle on a roadway?",
+   "options": [
+    "Only when the movement is reasonably safe and does not interfere with traffic",
+    "Whenever no police officer or traffic camera is visible",
+    "Only when the vehicle is moving at walking speed",
+    "Only when backing into the nearest available lane"
+   ],
+   "correct_idx": 0,
+   "answer": "Only when the movement is reasonably safe and does not interfere with traffic",
+   "quote": "The driver of a vehicle shall not back the vehicle unless the movement can be made with reasonable safety and without interfering with other traffic.",
+   "chip": "AZ § 3.30 A.R.S. 28-891 Backing limitations",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "AZ § 3.31",
+   "kind": "recall",
+   "prompt": "When may a person drive a vehicle on a sidewalk area?",
+   "options": [
+    "Whenever traffic on the adjacent roadway is stopped",
+    "Only to pass vehicles traveling in the same direction",
+    "Whenever the driver uses hazard warning lights",
+    "Only on a permanent or authorized temporary driveway"
+   ],
+   "correct_idx": 3,
+   "answer": "Only on a permanent or authorized temporary driveway",
+   "quote": "A person shall not drive a vehicle on a sidewalk area except on a permanent or duly authorized temporary driveway.",
+   "chip": "AZ § 3.31 A.R.S. 28-904 Driving on sidewalk",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "AZ § 3.32",
+   "kind": "recall",
+   "prompt": "When may a person open a motor vehicle door into traffic?",
+   "options": [
+    "Whenever the door can be opened without touching another vehicle",
+    "Only when it is reasonably safe and will not interfere with traffic",
+    "Only after passengers on both sides are ready to exit",
+    "Whenever the vehicle is legally parked or stopped"
+   ],
+   "correct_idx": 1,
+   "answer": "Only when it is reasonably safe and will not interfere with traffic",
+   "quote": "A person shall not open a door on a motor vehicle unless it is reasonably safe to do so and can be done without interfering with the movement of other traffic.",
+   "chip": "AZ § 3.32 A.R.S. 28-905 Opening vehicle door",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "AZ § 4.1",
+   "kind": "recall",
+   "prompt": "What license consequence follows receipt of a reckless-driving conviction abstract?",
+   "options": [
+    "The driving privilege is suspended for thirty days",
+    "The driving privilege is suspended for one year",
+    "Only a warning is entered on the driving record",
+    "The license is revoked permanently with no reinstatement"
+   ],
+   "correct_idx": 1,
+   "answer": "The driving privilege is suspended for one year",
+   "quote": "On receipt of the abstract of conviction, the department shall suspend the driving privilege of the person for one year.",
+   "chip": "AZ § 4.1 A.R.S. 28-693 Reckless driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "AZ § 4.4",
+   "kind": "recall",
+   "prompt": "What is the minimum fine for a subsequent highway-racing conviction?",
+   "options": [
+    "Five hundred dollars",
+    "One hundred dollars",
+    "Two hundred fifty dollars",
+    "One thousand dollars"
+   ],
+   "correct_idx": 0,
+   "answer": "Five hundred dollars",
+   "quote": "A person who is convicted of a subsequent violation of this section shall pay a fine of not less than $500 and may be ordered by the court to perform community restitution.",
+   "chip": "AZ § 4.4 A.R.S. 28-708 Racing on highways",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "AZ § 4.5",
+   "kind": "recall",
+   "prompt": "What does Arizona law say about using a portable wireless communication device while driving?",
+   "options": [
+    "It is prohibited only for drivers under eighteen",
+    "It is permitted for reading but not for writing messages",
+    "Using it while operating a motor vehicle is prohibited",
+    "It is permitted whenever the vehicle is under thirty-five mph"
+   ],
+   "correct_idx": 2,
+   "answer": "Using it while operating a motor vehicle is prohibited",
+   "quote": "The use of a portable wireless communication device while operating a motor vehicle is prohibited in this state.",
+   "chip": "AZ § 4.5 A.R.S. 28-914 Use of portable wireless communication device while driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "AZ § 4.6",
+   "kind": "recall",
+   "prompt": "What must you do if the department determines the person is otherwise entitled to the license or permit?",
+   "options": [
+    "Design a uniform and standard sign to convey the information that large trucks have the right-of-way or that vehicles should yield to large trucks in a roundabout",
+    "Only those brakes on the vehicle being towed need to be operative as may be necessary to ensure compliance with the performance requirements",
+    "A second violation for which a conviction occurs as provided in this section shall not include a conviction for an offense arising out of the same series of acts",
+    "If the department determines the person is otherwise entitled to the license or permit, the department shall issue and retain a restricted license or permit subject to this section"
+   ],
+   "correct_idx": 3,
+   "answer": "If the department determines the person is otherwise entitled to the license or permit, the department shall issue and retain a restricted license or permit subject to this section",
+   "quote": "If the department determines the person is otherwise entitled to the license or permit, the department shall issue and retain a restricted license or permit subject to this section.",
+   "chip": "AZ § 4.6 A.R.S. 28-1321 Implied consent",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "AZ § 4.6",
+   "kind": "recall",
+   "prompt": "Under Arizona implied-consent law, when may a blood or other test generally not be given?",
+   "options": [
+    "Without the required legal authority or a search warrant",
+    "Only after the driver refuses a field sobriety test",
+    "Unless the driver has already been convicted",
+    "Whenever the driver asks for an attorney first"
+   ],
+   "correct_idx": 0,
+   "answer": "Without the required legal authority or a search warrant",
+   "quote": "The test shall not be given, except as provided in section 28-1388, subsection E or pursuant to a search warrant.",
+   "chip": "AZ § 4.6 A.R.S. 28-1321 Implied consent",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "AZ § 4.7",
+   "kind": "recall",
+   "prompt": "What limit applies to a religious program used in a DUI case?",
+   "options": [
+    "Participation must be voluntary and may not coerce religious belief or affiliation",
+    "The program must require a permanent change of religious affiliation",
+    "The program may require adoption of its stated religious beliefs",
+    "Participation is valid only when ordered by the person's clergy"
+   ],
+   "correct_idx": 0,
+   "answer": "Participation must be voluntary and may not coerce religious belief or affiliation",
+   "quote": "The person's participation in a religious program must be voluntary, and the purpose of the religious program may not include any effort to coerce the person to adopt or change any religious affiliation or beliefs.",
+   "chip": "AZ § 4.7 A.R.S. 28-1381 Driving or actual physical control while under the influence",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "AZ § 4.8",
+   "kind": "recall",
+   "prompt": "After certain DUI convictions, what equipment must be installed on vehicles the person operates?",
+   "options": [
+    "A dashboard camera that records every trip",
+    "An additional rear-view mirror and backup alarm",
+    "A speed-limiting governor approved by the court",
+    "A certified ignition interlock device"
+   ],
+   "correct_idx": 3,
+   "answer": "A certified ignition interlock device",
+   "quote": "Shall be required by the department, on receipt of the report of conviction, to equip any motor vehicle the person operates with a certified ignition interlock device pursuant to section 28-3319.",
+   "chip": "AZ § 4.8 A.R.S. 28-1382 Driving or actual physical control while under the extreme influence of intoxicating liquor",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "AZ § 4.9",
+   "kind": "recall",
+   "prompt": "For the specified aggravated DUI conviction, what minimum incarceration applies?",
+   "options": [
+    "Only overnight incarceration unless injury occurred",
+    "At least the minimum term required for the related extreme DUI offense",
+    "Exactly one year regardless of the underlying offense",
+    "No incarceration if the person completes alcohol treatment"
+   ],
+   "correct_idx": 1,
+   "answer": "At least the minimum term required for the related extreme DUI offense",
+   "quote": "A person who is convicted under subsection A, paragraph 3, subdivision (b) of this section shall serve at least the minimum term of incarceration required pursuant to section 28-1382.",
+   "chip": "AZ § 4.9 A.R.S. 28-1383 Aggravated driving or actual physical control while under the influence",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "AZ § 4.10",
+   "kind": "recall",
+   "prompt": "What must you do if a valid license or permit is surrendered?",
+   "options": [
+    "If a valid license or permit is surrendered, the officer shall issue a temporary driving permit that is valid for thirty days",
+    "If a valid license or permit is surrendered, the officer shall issue a temporary driving permit that is valid for fifteen days",
+    "School crossings on unpaved highways and streets shall be marked by the use of signs as prescribed in the manual prescribed in section 28-641",
+    "On the receipt of the person's request for a hearing, the department shall set the hearing within sixty days"
+   ],
+   "correct_idx": 0,
+   "answer": "If a valid license or permit is surrendered, the officer shall issue a temporary driving permit that is valid for thirty days",
+   "quote": "If a valid license or permit is surrendered, the officer shall issue a temporary driving permit that is valid for thirty days.",
+   "chip": "AZ § 4.10 A.R.S. 28-1385 Administrative license suspension for driving under the influence or for homicide or assault involving a motor vehicle",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "AZ § 5.1",
+   "kind": "recall",
+   "prompt": "How is a sentence for a qualifying hit-and-run conviction served relative to related accident charges?",
+   "options": [
+    "Only if the sentencing judge orders separate trials",
+    "Only after every related sentence has been fully completed",
+    "At the same time as all related accident sentences",
+    "Consecutively to sentences for other related convictions"
+   ],
+   "correct_idx": 3,
+   "answer": "Consecutively to sentences for other related convictions",
+   "quote": "The sentence imposed on a person for a conviction under this section shall run consecutively to any sentence imposed on the person for other convictions on any other charge related to the accident.",
+   "chip": "AZ § 5.1 A.R.S. 28-661 Accidents involving death or physical injuries",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "AZ § 5.8",
+   "kind": "recall",
+   "prompt": "What is Arizona's basic speed rule?",
+   "options": [
+    "Always drive within five miles per hour of surrounding traffic",
+    "Never drive faster than is reasonable and prudent for existing conditions and hazards",
+    "Never exceed the posted limit even when passing another vehicle",
+    "Always reduce speed by half whenever pavement is wet"
+   ],
+   "correct_idx": 1,
+   "answer": "Never drive faster than is reasonable and prudent for existing conditions and hazards",
+   "quote": "A person shall not drive a vehicle on a highway at a speed greater than is reasonable and prudent under the circumstances, conditions and actual and potential hazards then existing.",
+   "chip": "AZ § 5.8 A.R.S. 28-701 Reasonable and prudent speed; prima facie evidence; exceptions",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "AZ § 5.9",
+   "kind": "recall",
+   "prompt": "If a driver is charged with excessive speed, what restriction applies to a civil basic-speed complaint from the same circumstances?",
+   "options": [
+    "Both complaints must always be issued together",
+    "The civil complaint automatically replaces the criminal charge",
+    "The driver may not also be issued that civil complaint",
+    "The civil complaint must be issued before the criminal charge"
+   ],
+   "correct_idx": 2,
+   "answer": "The driver may not also be issued that civil complaint",
+   "quote": "A person who is charged with a violation of this section may not be issued a civil complaint for a violation of section 28-701 if the civil complaint alleges a violation arising out of the same circumstances.",
+   "chip": "AZ § 5.9 A.R.S. 28-701.02 Excessive speeds; classification",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "AZ § 5.10",
+   "kind": "recall",
+   "prompt": "What rule applies where a maximum interstate speed limit is prescribed?",
+   "options": [
+    "A driver may exceed it by ten miles per hour when passing",
+    "It is advisory when traffic is light and weather is clear",
+    "A driver may not exceed that maximum speed limit",
+    "It applies only to trucks and commercial vehicles"
+   ],
+   "correct_idx": 2,
+   "answer": "A driver may not exceed that maximum speed limit",
+   "quote": "A person shall not drive a motor vehicle at a speed in excess of the maximum speed limit prescribed by this section.",
+   "chip": "AZ § 5.10 A.R.S. 28-702.04 Maximum speed limit on interstate highways outside urbanized areas and within certain counties",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "AZ § 5.12",
+   "kind": "recall",
+   "prompt": "Where does a city or county treasurer send money collected for the additional work-zone assessment?",
+   "options": [
+    "To the city or county general fund",
+    "To the driver education provider directly",
+    "To the court that imposed the penalty",
+    "To the state treasurer"
+   ],
+   "correct_idx": 3,
+   "answer": "To the state treasurer",
+   "quote": "Notwithstanding section 28-1554, the city or county treasurer shall transmit the monies received to pay the additional assessment to the state treasurer.",
+   "chip": "AZ § 5.12 A.R.S. 28-710 State highway work zone safety; civil penalty; fund",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "AZ § 5.13",
+   "kind": "recall",
+   "prompt": "When approaching a stationary emergency vehicle, what should a driver do first if a lane change is possible and safe?",
+   "options": [
+    "Move into a lane not adjacent to the stationary vehicle",
+    "Stop completely in the lane nearest the stationary vehicle",
+    "Continue at the posted speed without changing lanes",
+    "Drive onto the shoulder opposite the stationary vehicle"
+   ],
+   "correct_idx": 0,
+   "answer": "Move into a lane not adjacent to the stationary vehicle",
+   "quote": "If on a highway having at least four lanes with at least two lanes proceeding in the same direction as the approaching vehicle, proceed with due caution and if possible, with due regard to safety and traffic conditions, yield the right-of-way by making a lane change into a lane not adjacent to that of the stationary vehicle.",
+   "chip": "AZ § 5.13 A.R.S. 28-775 Authorized emergency vehicles",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "AZ § 5.15",
+   "kind": "recall",
+   "prompt": "What shape and size is a school-bus stop signal?",
+   "options": [
+    "An eighteen-inch reflectorized octagon",
+    "A circular sign eighteen inches wide",
+    "A rectangular red-and-white sign",
+    "A twelve-inch yellow diamond"
+   ],
+   "correct_idx": 0,
+   "answer": "An eighteen-inch reflectorized octagon",
+   "quote": "The signal shall be an eighteen inch reflectorized octagon.",
+   "chip": "AZ § 5.15 A.R.S. 28-857 School bus signs",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "AZ § 5.16",
+   "kind": "recall",
+   "prompt": "When may a driver cross an unprotected fire hose laid on a street for firefighting?",
+   "options": [
+    "Whenever the hose is not being used",
+    "Only when driving under ten mph",
+    "Whenever no fire is visible",
+    "Only with the fire department official in command consenting"
+   ],
+   "correct_idx": 3,
+   "answer": "Only with the fire department official in command consenting",
+   "quote": "A person shall not drive a vehicle over an unprotected hose of a fire department if the hose is laid down on a street or private driveway to be used at a fire or alarm of fire.",
+   "chip": "AZ § 5.16 A.R.S. 28-897 Crossing fire hose",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "AZ § 6.1",
+   "kind": "recall",
+   "prompt": "What must a driver not do at a closed or closing railroad-crossing gate?",
+   "options": [
+    "Stop behind the gate until it fully opens",
+    "Proceed through, around, over, or under the gate or barrier",
+    "Wait until the warning lights stop flashing",
+    "Cross only after the gate is completely raised"
+   ],
+   "correct_idx": 1,
+   "answer": "Proceed through, around, over, or under the gate or barrier",
+   "quote": "A person shall not proceed through, around, over or under a crossing gate or barrier at a railroad crossing while the gate or barrier is closed or is being opened or closed.",
+   "chip": "AZ § 6.1 A.R.S. 28-851 Railroad crossing; safety",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "AZ § 6.2",
+   "kind": "recall",
+   "prompt": "What must you do if the stop signs are erected?",
+   "options": [
+    "If the stop signs are erected, the driver of a vehicle shall stop within fifty feet but not less than ten feet from the nearest rail of the railroad and shall proceed only on exercising due care",
+    "If the stop signs are erected, the driver of a vehicle shall stop within fifty feet but not less than fifteen feet from the nearest rail of the railroad and shall proceed only on exercising due care",
+    "Either a tail lamp or a separate lamp shall be constructed and placed in a manner that illuminates with a white light the rear license plate and renders it clearly legible from a distance of fifty feet to the rear",
+    "If the stop signs are erected, the driver of a vehicle shall stop within fifty feet but not more than fifteen feet from the nearest rail of the railroad and shall proceed only on exercising due care"
+   ],
+   "correct_idx": 1,
+   "answer": "If the stop signs are erected, the driver of a vehicle shall stop within fifty feet but not less than fifteen feet from the nearest rail of the railroad and shall proceed only on exercising due care",
+   "quote": "If the stop signs are erected, the driver of a vehicle shall stop within fifty feet but not less than fifteen feet from the nearest rail of the railroad and shall proceed only on exercising due care.",
+   "chip": "AZ § 6.2 A.R.S. 28-852 Dangerous railroad grade crossing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "AZ § 6.5",
+   "kind": "recall",
+   "prompt": "On a mountain highway, where should a driver keep the vehicle?",
+   "options": [
+    "Centered across both available lanes",
+    "Under control and as near the right edge as reasonably possible",
+    "As close as practicable to the left edge",
+    "In the lane with the steepest downhill grade"
+   ],
+   "correct_idx": 1,
+   "answer": "Under control and as near the right edge as reasonably possible",
+   "quote": "The driver of a motor vehicle traveling through defiles or canyons or on mountain highways shall hold the motor vehicle under control and as near the right-hand edge of the roadway as reasonably possible.",
+   "chip": "AZ § 6.5 A.R.S. 28-894 Driving on mountain highways",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "AZ § 6.6",
+   "kind": "recall",
+   "prompt": "What does Arizona prohibit when driving downhill?",
+   "options": [
+    "Coasting with the vehicle gears in neutral",
+    "Using a lower gear to control speed",
+    "Applying the brakes intermittently",
+    "Driving below the posted speed limit"
+   ],
+   "correct_idx": 0,
+   "answer": "Coasting with the vehicle gears in neutral",
+   "quote": "The driver of a motor vehicle traveling on a downgrade shall not coast with the gears of the vehicle in neutral.",
+   "chip": "AZ § 6.6 A.R.S. 28-895 Coasting prohibited",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "AZ § 6.11",
+   "kind": "recall",
+   "prompt": "What condition must a vehicle windshield wiper be kept in?",
+   "options": [
+    "Operational condition only on highways",
+    "Good working order",
+    "Good working order only during rain",
+    "New condition every twelve months"
+   ],
+   "correct_idx": 1,
+   "answer": "Good working order",
+   "quote": "A windshield wiper on a motor vehicle shall be maintained in good working order.",
+   "chip": "AZ § 6.11 A.R.S. 28-957 Windshield wipers required; exceptions",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "AZ § 7.2",
+   "kind": "recall",
+   "prompt": "Where may a vehicle enter or leave a controlled-access roadway?",
+   "options": [
+    "At any opening wide enough for the vehicle",
+    "Anywhere traffic can cross the median safely",
+    "Only where no fence or barrier is present",
+    "Only at entrances and exits established by public authority"
+   ],
+   "correct_idx": 3,
+   "answer": "Only at entrances and exits established by public authority",
+   "quote": "A person shall not drive a vehicle onto or from a controlled access roadway except at entrances and exits established by public authority.",
+   "chip": "AZ § 7.2 A.R.S. 28-732 Restricted access",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "AZ § 7.3",
+   "kind": "recall",
+   "prompt": "What must a driver do when restriction signs are erected on a controlled-access roadway?",
+   "options": [
+    "Obey the restrictions stated on the signs",
+    "Treat them as advisory guidance",
+    "Obey them only when traffic is heavy",
+    "Follow them only in construction zones"
+   ],
+   "correct_idx": 0,
+   "answer": "Obey the restrictions stated on the signs",
+   "quote": "When the signs are erected, a person shall not disobey the restrictions stated on the signs.",
+   "chip": "AZ § 7.3 A.R.S. 28-733 Restrictions on use of controlled access highway",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "AZ § 7.4",
+   "kind": "recall",
+   "prompt": "What does Arizona law prohibit in a safety zone?",
+   "options": [
+    "Driving a vehicle through or within the safety zone",
+    "Entering the zone only at walking speed",
+    "Driving through when no pedestrians are present",
+    "Stopping for pedestrians within the zone"
+   ],
+   "correct_idx": 0,
+   "answer": "Driving a vehicle through or within the safety zone",
+   "quote": "A person shall not drive a vehicle through or within a safety zone.",
+   "chip": "AZ § 7.4 A.R.S. 28-734 Driving through safety zone",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "AZ § 7.8",
+   "kind": "recall",
+   "prompt": "Where may a motorcycle operator generally not overtake and pass?",
+   "options": [
+    "In a lane lawfully open to passing",
+    "In an adjacent lane after signaling",
+    "In the same lane occupied by the vehicle being overtaken",
+    "On the left when the lane is clear"
+   ],
+   "correct_idx": 2,
+   "answer": "In the same lane occupied by the vehicle being overtaken",
+   "quote": "Except as provided in subsection F of this section, the operator of a motorcycle shall not overtake and pass in the same lane occupied by the vehicle being overtaken.",
+   "chip": "AZ § 7.8 A.R.S. 28-903 Operation of motorcycle on laned roadway; exceptions",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "AZ § 8.1",
+   "kind": "recall",
+   "prompt": "When must Class G license penalties or restrictions be satisfied?",
+   "options": [
+    "Only when ordered after age twenty-one",
+    "Only until the licensee turns eighteen",
+    "Only if the licensee still holds a permit",
+    "Even if the licensee turns eighteen before completing them"
+   ],
+   "correct_idx": 3,
+   "answer": "Even if the licensee turns eighteen before completing them",
+   "quote": "Any penalties or restrictions imposed pursuant to subsection H of this section shall be fully satisfied even if the licensee is eighteen years of age or older.",
+   "chip": "AZ § 8.1 A.R.S. 28-3174 Class G driver licenses; restrictions; civil penalties; motorcycles",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "AZ § 8.2",
+   "kind": "recall",
+   "prompt": "What must you do if a responsible agency requests child restraint systems and if they are available?",
+   "options": [
+    "If a responsible agency requests child restraint systems and if they are available, the department of child safety shall distribute child restraint systems to the requesting responsible agency",
+    "If a person violates this section a second time within a period of thirty-six months, the court shall impose a minimum civil penalty of seven hundred fifty dollars",
+    "If the blood test result is unavailable at the time the test is administered, the result shall be forwarded to the department before the hearing held pursuant to this section in a form prescribed by the director",
+    "If both the father and mother of the applicant are living, have custody of the applicant and are married to each other, either the father or the mother of the applicant"
+   ],
+   "correct_idx": 0,
+   "answer": "If a responsible agency requests child restraint systems and if they are available, the department of child safety shall distribute child restraint systems to the requesting responsible agency",
+   "quote": "If a responsible agency requests child restraint systems and if they are available, the department of child safety shall distribute child restraint systems to the requesting responsible agency.",
+   "chip": "AZ § 8.2 A.R.S. 28-907 Child restraint system",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "AZ § 8.3",
+   "kind": "recall",
+   "prompt": "What may an insurer not do solely because of a vehicle-restraint violation?",
+   "options": [
+    "Report the violation to the department",
+    "Charge the statutory court fee",
+    "Cancel or refuse to renew a policy of insurance",
+    "Require the driver to repair the restraint"
+   ],
+   "correct_idx": 2,
+   "answer": "Cancel or refuse to renew a policy of insurance",
+   "quote": "An insurer shall not cancel or refuse to renew any policy of insurance because of the violation.",
+   "chip": "AZ § 8.3 A.R.S. 28-909 Vehicle restraints required; exceptions; civil penalty",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "AZ § 8.4",
+   "kind": "recall",
+   "prompt": "How many head lamps must a motorcycle, ATV, or motor-driven cycle have?",
+   "options": [
+    "At least two and not more than four lamps",
+    "One lamp only when operated after sunset",
+    "Exactly three compliant head lamps",
+    "At least one and not more than two compliant head lamps"
+   ],
+   "correct_idx": 3,
+   "answer": "At least one and not more than two compliant head lamps",
+   "quote": "A motorcycle, an all-terrain vehicle and a motor driven cycle shall be equipped with at least one and not more than two head lamps that comply with the requirements and limitations of this article.",
+   "chip": "AZ § 8.4 A.R.S. 28-924 Motor vehicle head lamps",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "AZ § 8.5",
+   "kind": "recall",
+   "prompt": "What must illuminate the rear license plate?",
+   "options": [
+    "A tail lamp or separate lamp using white light",
+    "An amber lamp visible from the front",
+    "The vehicle brake lamps only",
+    "A red reflector mounted beside the plate"
+   ],
+   "correct_idx": 0,
+   "answer": "A tail lamp or separate lamp using white light",
+   "quote": "Either a tail lamp or a separate lamp shall be constructed and placed in a manner that illuminates with a white light the rear license plate and renders it clearly legible from a distance of fifty feet to the rear.",
+   "chip": "AZ § 8.5 A.R.S. 28-925 Tail lamps",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "AZ § 8.6",
+   "kind": "recall",
+   "prompt": "What equipment is required before a covered new motor vehicle may be sold in Arizona?",
+   "options": [
+    "A backup camera and parking sensors",
+    "An automatic collision-warning system",
+    "Two fog lamps and a center brake light",
+    "A compliant stop lamp"
+   ],
+   "correct_idx": 3,
+   "answer": "A compliant stop lamp",
+   "quote": "A person shall not sell a new motor vehicle, including a motorcycle or motor driven cycle, in this state unless it is equipped with a stop lamp and every stop lamp on the vehicle meets the requirements of section 28-939.",
+   "chip": "AZ § 8.6 A.R.S. 28-927 Stop lamps; peace officers; warnings",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "AZ § 8.7",
+   "kind": "recall",
+   "prompt": "How must the warning flag or cloth on a projecting load be displayed?",
+   "options": [
+    "So it is visible only from the vehicle sides",
+    "So its entire area is visible to a driver approaching from the rear",
+    "Inside the cab until the load extends four feet",
+    "Only when the load is carried after sunset"
+   ],
+   "correct_idx": 1,
+   "answer": "So its entire area is visible to a driver approaching from the rear",
+   "quote": "The flag or cloth shall be displayed so that the entire area is visible to the driver of a vehicle approaching from the rear.",
+   "chip": "AZ § 8.7 A.R.S. 28-935 Lamp or flag on projecting load",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "AZ § 8.8",
+   "kind": "recall",
+   "prompt": "What brake equipment must a motorcycle, ATV, or motor-driven cycle have when operated on a highway?",
+   "options": [
+    "A brake on every wheel without exception",
+    "Only a parking brake for emergency stops",
+    "At least one brake that can be operated by hand or foot",
+    "Two independent hydraulic braking systems"
+   ],
+   "correct_idx": 2,
+   "answer": "At least one brake that can be operated by hand or foot",
+   "quote": "A motorcycle, an all-terrain vehicle and every motor driven cycle when operated on a highway shall be equipped with at least one brake that may be operated by hand or foot.",
+   "chip": "AZ § 8.8 A.R.S. 28-952 Required brake equipment",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "AZ § 8.9",
+   "kind": "recall",
+   "prompt": "Except as otherwise permitted, what warning devices may a vehicle not have or use?",
+   "options": [
+    "A theft alarm that does not sound while driving",
+    "A standard horn audible under normal conditions",
+    "A siren, whistle, or bell",
+    "A backup warning required on a work vehicle"
+   ],
+   "correct_idx": 2,
+   "answer": "A siren, whistle, or bell",
+   "quote": "A vehicle shall not be equipped with and a person shall not use on a vehicle a siren, whistle or bell, except as otherwise permitted in this section.",
+   "chip": "AZ § 8.9 A.R.S. 28-954 Horns and warning devices",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "AZ § 8.10",
+   "kind": "recall",
+   "prompt": "What must a vehicle engine and power mechanism prevent?",
+   "options": [
+    "Any noise above normal conversation",
+    "The escape of excessive fumes or smoke",
+    "The escape of ordinary radiator steam",
+    "All visible vapor in cold weather"
+   ],
+   "correct_idx": 1,
+   "answer": "The escape of excessive fumes or smoke",
+   "quote": "The engine and power mechanism of a motor vehicle shall be equipped and adjusted to prevent the escape of excessive fumes or smoke.",
+   "chip": "AZ § 8.10 A.R.S. 28-955 Mufflers",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "AZ § 8.12",
+   "kind": "recall",
+   "prompt": "How much rubber must a solid rubber tire have above the flange edge?",
+   "options": [
+    "At least one-quarter inch on one side",
+    "At least one inch thick across the traction surface",
+    "Exactly two inches across the center only",
+    "Any amount if the tire is not worn flat"
+   ],
+   "correct_idx": 1,
+   "answer": "At least one inch thick across the traction surface",
+   "quote": "A solid rubber tire on a vehicle shall have rubber on its entire traction surface at least one inch thick above the edge of the flange of the entire periphery.",
+   "chip": "AZ § 8.12 A.R.S. 28-958 Tire equipment restrictions",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "AZ § 8.13",
+   "kind": "recall",
+   "prompt": "What must a manufacturer certify about covered window material?",
+   "options": [
+    "That it complies with applicable reflectivity requirements",
+    "That it is sold only for rear windows",
+    "That it was installed by a licensed dealer",
+    "That it blocks all sunlight completely"
+   ],
+   "correct_idx": 0,
+   "answer": "That it complies with applicable reflectivity requirements",
+   "quote": "Each manufacturer shall certify to the director that the product or material the manufacturer manufactures or assembles complies with the reflectivity and transmittance requirements of this section.",
+   "chip": "AZ § 8.13 A.R.S. 28-959.01 Materials on windows or windshield",
+   "section": "vehicle"
+  }
+ ]
+}

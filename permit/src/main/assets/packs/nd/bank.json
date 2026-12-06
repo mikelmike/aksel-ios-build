@@ -1,0 +1,1272 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "nd_driver_handbook",
+ "sections": {
+  "conditions": 14,
+  "laws": 9,
+  "license": 14,
+  "rules": 19,
+  "signs": 11,
+  "vehicle": 7
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "ND § 6.0",
+   "kind": "recall",
+   "prompt": "If your child is under the age of 18 and needs a driver's permit in North Dakota, what should a parent do before the child begins driving?",
+   "options": [
+    "Attend a parent-teen driving seminar hosted by the North Dakota Department of Transportation.",
+    "Submit a notarized statement confirming the child's maturity and responsibility.",
+    "Read pages 1 through 6 and pages 40 through 45 of the North Dakota Driver License Manual.",
+    "Complete a driver education course before the child takes the permit test."
+   ],
+   "correct_idx": 2,
+   "answer": "Read pages 1 through 6 and pages 40 through 45 of the North Dakota Driver License Manual.",
+   "quote": "Parent, if your child is under the age of 18, please\nread pages 1 through 6 and pages 40 through 45.\n2025-2027\nClass D",
+   "chip": "ND § 6.0 Class D",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "ND § 5.0",
+   "kind": "recall",
+   "prompt": "Which factor directly affects how long it takes for alcohol to leave the bloodstream?",
+   "options": [
+    "The number of people present during alcohol consumption.",
+    "The type of beverage consumed, such as beer, wine, or whiskey.",
+    "The time of day the alcohol was consumed.",
+    "The period of time over which the alcohol was consumed."
+   ],
+   "correct_idx": 3,
+   "answer": "The period of time over which the alcohol was consumed.",
+   "quote": "The\nmore alcohol you consume the longer it\ntakes to sober up. Time is the only way to\neliminate alcohol from the blood stream.",
+   "chip": "ND § 5.0 Manual excerpt 1",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "ND § 1.0",
+   "kind": "recall",
+   "prompt": "If you move to North Dakota and have lived there for 90 consecutive days, how long can you legally drive a Class D vehicle with an out-of-state operator's license before needing a North Dakota license?",
+   "options": [
+    "You can drive for 90 days before needing a North Dakota license.",
+    "You can drive indefinitely with an out-of-state license.",
+    "You can drive for 60 days before needing a North Dakota license.",
+    "You can drive for 30 days before needing a North Dakota license."
+   ],
+   "correct_idx": 2,
+   "answer": "You can drive for 60 days before needing a North Dakota license.",
+   "quote": "You may operate a Class D or M vehicle with an operator's license from another\nstate for a period of 60 days after you become\na resident of North Dakota. Then you are required to take the necessary tests to obtain a\nNorth Dakota operator's license.",
+   "chip": "ND § 1.0 Manual excerpt 1",
+   "section": "license"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "ND § 1.0",
+   "kind": "recall",
+   "prompt": "What must a driver do to ensure their operator's license or permit is valid in North Dakota?",
+   "options": [
+    "Have it notarized by a licensed official.",
+    "Display it on the dashboard while driving.",
+    "Keep it in a secure wallet at all times.",
+    "Sign the license or permit themselves."
+   ],
+   "correct_idx": 3,
+   "answer": "Sign the license or permit themselves.",
+   "quote": "For your operator's\nlicense or permit to be valid, it must be signed\nby you. You must have this license or permit\nin your possession every time you drive.",
+   "chip": "ND § 1.0 Manual excerpt 1",
+   "section": "license"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "ND § 3.0",
+   "kind": "recall",
+   "prompt": "You approach an intersection with a flashing red signal. What must you do before proceeding?",
+   "options": [
+    "Stop completely, then proceed when the intersection is clear of pedestrians and vehicles.",
+    "Stop only if there are pedestrians in the intersection, but continue if there are no pedestrians.",
+    "Proceed immediately as long as no vehicles are visible, even if pedestrians are present.",
+    "Slow down and proceed carefully without stopping, assuming no one else is present in the intersection."
+   ],
+   "correct_idx": 0,
+   "answer": "Stop completely, then proceed when the intersection is clear of pedestrians and vehicles.",
+   "quote": "Flashing red means the same\nthing as a stop sign--STOP. Proceed when the intersection is clear\nof pedestrians and vehicles.",
+   "chip": "ND § 3.0 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "ND § 3.0",
+   "kind": "recall",
+   "prompt": "When driving on a multi-lane, two-way roadway with a divider, when is it permitted to cross the centerline?",
+   "options": [
+    "To pass a slower vehicle in the left lane.",
+    "At any time when traffic is clear.",
+    "When changing lanes to the right.",
+    "Only when making a left turn."
+   ],
+   "correct_idx": 3,
+   "answer": "Only when making a left turn.",
+   "quote": "Multi-lane, two-way roadway, crossing the center-line is permitted only as\npart of a left-turn maneuver.",
+   "chip": "ND § 3.0 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "ND § 3.0",
+   "kind": "recall",
+   "prompt": "You are turning left on a two-lane, two-way road with a broken yellow center line. What must you do before making the turn?",
+   "options": [
+    "You may cross the line only if there is no oncoming traffic.",
+    "You may cross the line only if the traffic light is green.",
+    "You may cross the broken yellow line only to turn left or pass another vehicle.",
+    "You may cross the line only if you are in the lane with the solid line."
+   ],
+   "correct_idx": 2,
+   "answer": "You may cross the broken yellow line only to turn left or pass another vehicle.",
+   "quote": "Broken yellow center lines are\nused on two-lane, two-way\nroads. You may cross them\nonly to turn left or to pass another vehicle.",
+   "chip": "ND § 3.0 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "ND § 2.0",
+   "kind": "recall",
+   "prompt": "Under what condition can a covered farm vehicle with a GVW or GVWR of more than 26,001 pounds be operated outside the state where it is registered?",
+   "options": [
+    "If it is registered in a state with no farm vehicle restrictions.",
+    "If it is traveling to a neighboring state for a short trip.",
+    "If it is operated on highways with no weight restrictions.",
+    "If it is within 150 air miles of the owner or operator's farm or ranch."
+   ],
+   "correct_idx": 3,
+   "answer": "If it is within 150 air miles of the owner or operator's farm or ranch.",
+   "quote": "GVWR, whichever is greater, of more than\n26,001 pounds may be operated within the\nstate where it is registered, or if travelling\noutside of the state, within 150 air miles of\nthe owner or operator's farm or ranch.\nClass M: Any two- or three-wheeled motorcycle.",
+   "chip": "ND § 2.0 Weight Rating (GVWR), whichever is",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "ND § 2.0",
+   "kind": "recall",
+   "prompt": "When approaching a Stop sign, what must a driver do before entering the intersection?",
+   "options": [
+    "Slow down but do not stop unless traffic is approaching.",
+    "Yield to traffic but do not come to a complete stop.",
+    "Come to a complete stop before the stop line or crosswalk area.",
+    "Stop only if there is a stop line or crosswalk present."
+   ],
+   "correct_idx": 2,
+   "answer": "Come to a complete stop before the stop line or crosswalk area.",
+   "quote": "The Stop sign is the only eight-sided sign. The Stop sign tells\nyou that you must come to a\ncomplete stop before the stop\nline or crosswalk area. If there\nis no stop line or crosswalk,\nstop as near as possible before the intersection where you\ncan safely see traffic approaching from all directions.",
+   "chip": "ND § 2.0 Weight Rating (GVWR), whichever is",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "ND § 2.0",
+   "kind": "recall",
+   "prompt": "What type of sign prohibits a driver from entering a restricted road section?",
+   "options": [
+    "A No trucks sign",
+    "A No left turn sign",
+    "A Do Not Enter sign",
+    "A No U-turn sign"
+   ],
+   "correct_idx": 2,
+   "answer": "A Do Not Enter sign",
+   "quote": "The Do Not Enter sign prohibits the driver from entering a restricted road section.",
+   "chip": "ND § 2.0 Weight Rating (GVWR), whichever is",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "ND § 8.1",
+   "kind": "recall",
+   "prompt": "When driving in very cold weather with ice on the roadway, what should a driver do to adjust their speed and maintain control?",
+   "options": [
+    "Increase your speed to melt the ice on the road surface quickly.",
+    "Slow down and adjust your speed based on how much traction you have on the roadway.",
+    "Maintain your usual speed and rely on snow tires for full traction.",
+    "Ignore the ice and focus only on the road ahead without changing your speed."
+   ],
+   "correct_idx": 1,
+   "answer": "Slow down and adjust your speed based on how much traction you have on the roadway.",
+   "quote": "Get the feel of the roadway. Try your brakes\nwhile driving slowly and adjust your speed\nto how much traction you have.\nSlow down.",
+   "chip": "ND § 8.1 Noncommercial Driver License Manual",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "ND § 6.1",
+   "kind": "recall",
+   "prompt": "What must a person do if they need to take the knowledge test for a North Dakota operator's license?",
+   "options": [
+    "Take the test without any prior registration",
+    "Take the test during lunch hours at any location",
+    "Contact a local law enforcement office for scheduling",
+    "Book an appointment before taking the test"
+   ],
+   "correct_idx": 3,
+   "answer": "Book an appointment before taking the test",
+   "quote": "An appointment is\nrequired. Please visit our website to book an appointment or obtain appointment information at\ndot.nd.gov.\nPlease note: You will receive a failed test score if you leave the testing area while your test is\nin progress.",
+   "chip": "ND § 6.1 North Dakota Driver License and Testing Locations",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "ND § 6.1",
+   "kind": "recall",
+   "prompt": "Which day is observed as a holiday in North Dakota if December 25th falls on a Saturday?",
+   "options": [
+    "December 24th",
+    "The preceding Friday",
+    "The following Monday",
+    "The next Tuesday"
+   ],
+   "correct_idx": 1,
+   "answer": "The preceding Friday",
+   "quote": "If these holidays fall on a Saturday, the preceding Friday is the holiday.",
+   "chip": "ND § 6.1 North Dakota Driver License and Testing Locations",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "ND § 5.1",
+   "kind": "recall",
+   "prompt": "If a driver under the age of 21 has an alcohol concentration of .02 percent or more, how long will their license be suspended for a first offense within seven years?",
+   "options": [
+    "91 days",
+    "180 days",
+    "two years",
+    "365 days"
+   ],
+   "correct_idx": 0,
+   "answer": "91 days",
+   "quote": "If you have an alcohol concentration (AC) of\n.08 percent or more or .02 percent or more\nif you are under age 21, your license will be\nsuspended for:\n91 days, first offense in seven years\n180 days, first offense, AC .18 or greater\nin seven years\n365 days, second offense in seven years\ntwo years, second offense, AC .18 or\ngreater in seven years\ntwo years, third and subsequent offense\nin seven years\nthree years, third and subsequent offense, AC .18 or greater in seven years",
+   "chip": "ND § 5.1 EFFECTS OF ALCOHOL",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "ND § 5.1",
+   "kind": "recall",
+   "prompt": "What happens to your driving privileges if you refuse to take a chemical test after being arrested for driving under the influence in North Dakota?",
+   "options": [
+    "Your license will be revoked for 180 days to three years.",
+    "Your license will be suspended for 30 days.",
+    "You will be fined $500 and required to attend a driving class.",
+    "You will receive a warning and no action will be taken."
+   ],
+   "correct_idx": 0,
+   "answer": "Your license will be revoked for 180 days to three years.",
+   "quote": "If you refuse to\ntake the test, your license will be revoked for\n180 days to three years. Remember: A chemical test can help you.",
+   "chip": "ND § 5.1 EFFECTS OF ALCOHOL",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "ND § 1.0",
+   "kind": "recall",
+   "prompt": "Under what condition can a non-resident who is at least 16 years old legally drive in North Dakota without needing a North Dakota driver's permit?",
+   "options": [
+    "If they are a member of the North Dakota National Guard on official business.",
+    "If they are employed by a North Dakota government agency.",
+    "If they are visiting for a short trip and have no intention of staying long-term.",
+    "If they have a valid license from their home state or country in their possession."
+   ],
+   "correct_idx": 3,
+   "answer": "If they have a valid license from their home state or country in their possession.",
+   "quote": "Non-residents at least 16 years of age who\nhave in their possession valid licenses\nfrom their home state or country, including members of the Armed Forces while\nstationed in North Dakota.",
+   "chip": "ND § 1.0 Manual excerpt 1",
+   "section": "license"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "ND § 1.1",
+   "kind": "recall",
+   "prompt": "Under what condition can a person with a history of seizures be eligible for a driver's permit in North Dakota?",
+   "options": [
+    "If they have had no seizures for at least six consecutive months and have a doctor's note stating they are fit to drive.",
+    "If they have had no seizures for at least three consecutive months and are willing to submit to the required medical examination.",
+    "If they have had no seizures for at least one year and are willing to submit to the required medical examination.",
+    "If they have had no seizures for at least six consecutive months and are willing to submit to the required medical examination."
+   ],
+   "correct_idx": 3,
+   "answer": "If they have had no seizures for at least six consecutive months and are willing to submit to the required medical examination.",
+   "quote": "Exception to #4: The person in question has\nhad no seizures for at least six consecutive\nmonths, and is willing to submit to the required\nmedical examination.\nPERMITS",
+   "chip": "ND § 1.1 PEOPLE WHO CANNOT GET A LICENSE",
+   "section": "license"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "ND § 1.1",
+   "kind": "recall",
+   "prompt": "When driving with an instruction permit in North Dakota, who must be in the front seat beside the permit holder?",
+   "options": [
+    "A person who is 18 years old but has no driving experience, and therefore does not meet the experience requirement.",
+    "A person with a valid license, at least 18 years old, and with at least three years of driving experience.",
+    "A person who is not the supervising driver and is not in the front seat, but is allowed to sit in the back seat if the vehicle has more than one row of seats.",
+    "A person who is 16 years old and has a valid license, but has not reached the age requirement for supervision."
+   ],
+   "correct_idx": 1,
+   "answer": "A person with a valid license, at least 18 years old, and with at least three years of driving experience.",
+   "quote": "Any time you operate with an instruction permit, a person with a valid license\nfor the class of vehicle being driven, who is\nat least 18 years of age and has had at least\nthree years of driving experience, must ride in\nthe seat beside you.",
+   "chip": "ND § 1.1 PEOPLE WHO CANNOT GET A LICENSE",
+   "section": "license"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "ND § 3.1",
+   "kind": "recall",
+   "prompt": "When approaching a railroad crossing where a school bus is stopped, what must a driver do?",
+   "options": [
+    "Honk the horn and proceed if the bus does not move.",
+    "Stop at least 15 feet but no more than 50 feet from the tracks.",
+    "Pass the bus quickly if it is stopped for less than a minute.",
+    "Drive slowly through the crossing if no train is visible."
+   ],
+   "correct_idx": 1,
+   "answer": "Stop at least 15 feet but no more than 50 feet from the tracks.",
+   "quote": "School buses, vehicles carrying explosives\nor flammable liquids such as gasoline trucks,\nand buses carrying passengers must stop\nat railroad crossings. These vehicles must\nstop within 50 feet and not less than 15 feet\nfrom the tracks. Watch out for them and do\nnot pass them when they are stopped at the\ncrossing.",
+   "chip": "ND § 3.1 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "ND § 3.1",
+   "kind": "recall",
+   "prompt": "You are approaching an intersection with a stop line and crosswalk lines. What must you do before entering the intersection?",
+   "options": [
+    "Stop your vehicle before crossing the stop line.",
+    "Stop your vehicle only if there is no crosswalk.",
+    "Stop your vehicle after crossing the stop line.",
+    "Stop your vehicle before entering the crosswalk."
+   ],
+   "correct_idx": 0,
+   "answer": "Stop your vehicle before crossing the stop line.",
+   "quote": "When stop lines and crosswalk lines are used together,\nyou must stop your vehicle\nbefore crossing the stop line.\nUNMARKED CROSSWALK:",
+   "chip": "ND § 3.1 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "ND § 2.1",
+   "kind": "recall",
+   "prompt": "You approach an intersection with a sign that prohibits a right turn on a red light. What should you do if the light turns red?",
+   "options": [
+    "Stop and wait for the light to turn green before proceeding.",
+    "Make a right turn as long as there are no pedestrians in the crosswalk.",
+    "Make a right turn immediately if no vehicles are present.",
+    "Make a right turn only if there is a sign allowing it."
+   ],
+   "correct_idx": 0,
+   "answer": "Stop and wait for the light to turn green before proceeding.",
+   "quote": "This sign prohibits a right turn on a red light at\nselected intersections. Some intersections\ndisplay this sign electronically.",
+   "chip": "ND § 2.1 Two-way Left Turn Only signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "ND § 2.1",
+   "kind": "recall",
+   "prompt": "You see a sign that warns of a reduction in the number of traffic lanes ahead. What should you do?",
+   "options": [
+    "Move safely into the proper lane.",
+    "Continue in your current lane without changing.",
+    "Speed up to pass the area quickly.",
+    "Stop immediately and wait for traffic to clear."
+   ],
+   "correct_idx": 0,
+   "answer": "Move safely into the proper lane.",
+   "quote": "These signs warn you of a reduction in the\nnumber of traffic lanes ahead. Be sure to\nmove safely into the proper lane.\nMerge left.",
+   "chip": "ND § 2.1 Two-way Left Turn Only signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "ND § 2.1",
+   "kind": "recall",
+   "prompt": "What should a driver do when they see a triangular, orange sign with a red, reflective border on the back of a vehicle?",
+   "options": [
+    "Slow down and use caution.",
+    "Speed up to pass quickly.",
+    "Ignore the sign and continue driving.",
+    "Make a right turn on a red light."
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down and use caution.",
+   "quote": "Slow-moving vehicle signs are shaped\nlike a triangle. They are\norange with a red, reflective border.",
+   "chip": "ND § 2.1 Two-way Left Turn Only signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "ND § 8.2",
+   "kind": "recall",
+   "prompt": "If your headlights suddenly fail while driving at night, what should you do first?",
+   "options": [
+    "Immediately pull over to the left side of the road and turn on your hazard lights.",
+    "Try your parking lights and reduce your speed to maintain control of the vehicle.",
+    "Speed up to reach the nearest exit and turn on your headlights as soon as possible.",
+    "Use your phone to call for help while continuing to drive at your current speed."
+   ],
+   "correct_idx": 1,
+   "answer": "Try your parking lights and reduce your speed to maintain control of the vehicle.",
+   "quote": "As an operator, you must adjust your speed\nto fit the weather, traffic conditions, and the\ncondition of the road. Slow down when you\nare driving where there are ruts, holes, broken pavement, or other objects on the road.",
+   "chip": "ND § 8.2 Distracted Driving",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "ND § 6.1",
+   "kind": "recall",
+   "prompt": "After passing the knowledge test, what must a driver do next to obtain a permit in North Dakota?",
+   "options": [
+    "Take the road test immediately at the testing center.",
+    "Call the Department of Transportation to schedule a permit delivery.",
+    "Make an appointment at a North Dakota Driver License office.",
+    "Submit the application online without visiting an office."
+   ],
+   "correct_idx": 2,
+   "answer": "Make an appointment at a North Dakota Driver License office.",
+   "quote": "Reminder: Must make an appointment\nat a North Dakota Driver License office\nto obtain your permit upon successful\ncompletion of the knowledge test.\nPlease review pages 1-7 for appointment\ninformation and required documents.",
+   "chip": "ND § 6.1 North Dakota Driver License and Testing Locations",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "ND § 6.2",
+   "kind": "recall",
+   "prompt": "What must a person do before being allowed to take the driver's permit test in North Dakota?",
+   "options": [
+    "Make an appointment at a driver license office in a designated city.",
+    "Bring a friend or family member as a witness during the test.",
+    "Submit a completed application form at the testing center.",
+    "Pay the testing fee in advance through the official website."
+   ],
+   "correct_idx": 0,
+   "answer": "Make an appointment at a driver license office in a designated city.",
+   "quote": "Fargo, Jamestown, Bismarck, Dickinson, Williston, Minot, Devils Lake, and Grand Forks\ndriver license offices.\nThe motorcycle (Class M) knowledge test is\noffered in English and Spanish.",
+   "chip": "ND § 6.2 Russian, Vietnamese, Turkish, Swahili, Ne-",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "ND § 5.2",
+   "kind": "recall",
+   "prompt": "What is the minimum fine for a first conviction of driving under the influence if the alcohol concentration is .16% or greater in North Dakota?",
+   "options": [
+    "A fine of $1,000",
+    "A fine of $500",
+    "A fine of $2,000",
+    "A fine of at least $750"
+   ],
+   "correct_idx": 3,
+   "answer": "A fine of at least $750",
+   "quote": "First conviction if the AC is .16% or greater\n--at least $750 fine and two days imprisonment.",
+   "chip": "ND § 5.2 Financial Responsibility & Insurance",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "ND § 5.2",
+   "kind": "recall",
+   "prompt": "What must a driver do to be eligible for a temporary restricted license in North Dakota if they have not participated in the 24/7 Sobriety Program?",
+   "options": [
+    "Serve at least 20 days of license suspension before being eligible for a temporary restricted license.",
+    "Serve at least 15 days of license suspension before being eligible for a temporary restricted license.",
+    "Serve at least 10 days of license suspension before being eligible for a temporary restricted license.",
+    "Serve at least 30 days of license suspension before being eligible for a temporary restricted license."
+   ],
+   "correct_idx": 3,
+   "answer": "Serve at least 30 days of license suspension before being eligible for a temporary restricted license.",
+   "quote": "Temporary restricted license can be issued\nafter serving at least 30 days of suspension\nor after serving at least 14 days if participating in the 24/7 Sobriety Program.",
+   "chip": "ND § 5.2 Financial Responsibility & Insurance",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "ND § 5.2",
+   "kind": "recall",
+   "prompt": "What additional penalty is imposed if a driver causes serious injury in a crash involving a DUI?",
+   "options": [
+    "The driver must attend a 30-day alcohol education program.",
+    "The driver must install an ignition interlock device for one year.",
+    "The driver must spend an additional 90 days in jail.",
+    "The driver must pay a $500 fine."
+   ],
+   "correct_idx": 2,
+   "answer": "The driver must spend an additional 90 days in jail.",
+   "quote": "In addition to the minimum penalties for DUI,\nif you are involved in a crash and cause a serious injury to another, you will spend an additional 90 days in jail. If you cause the death\nof another, your time in jail is extended by one\nyear.",
+   "chip": "ND § 5.2 Financial Responsibility & Insurance",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "ND § 1.2",
+   "kind": "recall",
+   "prompt": "Under what condition may a student enrolled in a high school driver education program operate a driver education vehicle without an operator's license or permit?",
+   "options": [
+    "If the student is enrolled in a driver education program and has passed the knowledge test, but does not have insurance coverage or a certified instructor present.",
+    "If the student has a valid instruction permit and is accompanied by a licensed driver, but is not enrolled in a driver education program.",
+    "If the student is 16 years of age or older and has completed a driver education course, and is not required to have insurance coverage.",
+    "If the student is under the supervision of a certified operator training instructor and the school district has appropriate insurance coverage."
+   ],
+   "correct_idx": 3,
+   "answer": "If the student is under the supervision of a certified operator training instructor and the school district has appropriate insurance coverage.",
+   "quote": "A student enrolled in the high school driver education program may operate the driver education vehicle without an operator's license or\npermit while under the supervision of a certified\noperator training instructor, if the school district\nsponsoring the training program has appropriate insurance coverage for the student operator.",
+   "chip": "ND § 1.2 Public Instruction Student Completion Certifi-",
+   "section": "license"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "ND § 1.2",
+   "kind": "recall",
+   "prompt": "What penalty is applied to a driver who violates the conditions of an instruction permit in North Dakota?",
+   "options": [
+    "No penalty is added to the driver's record.",
+    "A two-point penalty is added to the driver's record.",
+    "A one-point penalty is added to the driver's record.",
+    "A three-point penalty is added to the driver's record."
+   ],
+   "correct_idx": 1,
+   "answer": "A two-point penalty is added to the driver's record.",
+   "quote": "It is a two-point penalty on your driving record\nfor driving in violation of the conditions of an\ninstruction permit.",
+   "chip": "ND § 1.2 Public Instruction Student Completion Certifi-",
+   "section": "license"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "ND § 1.2",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in North Dakota, which of the following is an acceptable form of proof of legal presence in the United States?",
+   "options": [
+    "A utility bill with a U.S. address",
+    "A driver's license from another state",
+    "A school transcript showing U.S. residency",
+    "A valid, unexpired U.S. passport"
+   ],
+   "correct_idx": 3,
+   "answer": "A valid, unexpired U.S. passport",
+   "quote": "Territory Birth Certificate (certified by\nissuing authority)\nValid, unexpired U.S. passport or valid, unexpired U.S. passport card\nReport of Birth Abroad issued by the U.S.",
+   "chip": "ND § 1.2 Public Instruction Student Completion Certifi-",
+   "section": "license"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "ND § 3.2",
+   "kind": "recall",
+   "prompt": "You are turning left at an intersection and see a vehicle approaching from the opposite direction. What must you do?",
+   "options": [
+    "Speed up to complete the turn before the oncoming vehicle arrives.",
+    "Assume the oncoming vehicle will stop for you.",
+    "Yield to the oncoming traffic before completing your turn.",
+    "Signal your turn and proceed without yielding."
+   ],
+   "correct_idx": 2,
+   "answer": "Yield to the oncoming traffic before completing your turn.",
+   "quote": "Vehicles turning left\nmust yield to oncoming traffic.",
+   "chip": "ND § 3.2 Railroad Crossings",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "ND § 3.2",
+   "kind": "recall",
+   "prompt": "When a pedestrian with a guide dog is beginning to cross the street, what should a driver do to ensure safety and compliance with the rules?",
+   "options": [
+    "Wait until the pedestrian reaches the middle of the street before stopping.",
+    "Honk the horn to alert the pedestrian of the approaching vehicle.",
+    "Drive slowly through the crosswalk to avoid blocking traffic.",
+    "Stop behind the crosswalk to allow the pedestrian an unobstructed path."
+   ],
+   "correct_idx": 3,
+   "answer": "Stop behind the crosswalk to allow the pedestrian an unobstructed path.",
+   "quote": "When stopping at an intersection, be sure to stop behind the crosswalk to allow the visually-impaired traveler\nan unobstructed path. At times the person\nwho is blind may choose to wait for optimal\ntraffic conditions.",
+   "chip": "ND § 3.2 Railroad Crossings",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "ND § 2.2",
+   "kind": "recall",
+   "prompt": "You see a large flashing arrow panel in a work zone that says 'Pass to the Left.' What should you do?",
+   "options": [
+    "Follow the direction indicated by the arrow panel.",
+    "Ignore the arrow panel and continue in your current lane.",
+    "Stop immediately and wait for further instructions.",
+    "Turn around and take a different route."
+   ],
+   "correct_idx": 0,
+   "answer": "Follow the direction indicated by the arrow panel.",
+   "quote": "Large flashing or sequencing arrow panels\nmay be used in work zones both day and\nnight to direct drivers into certain traffic lanes\nand to inform them that part of the road or\nstreet ahead of them is closed.",
+   "chip": "ND § 2.2 Special Warning Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "ND § 2.2",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'School crosswalk.' What should you do when approaching this area?",
+   "options": [
+    "Speed up to clear the area quickly and avoid delays.",
+    "Continue at the same speed since the sign only warns of a crosswalk.",
+    "Honk your horn to alert children of your presence.",
+    "Slow down and be prepared to stop for children crossing the street."
+   ],
+   "correct_idx": 3,
+   "answer": "Slow down and be prepared to stop for children crossing the street.",
+   "quote": "This sign warns you of a crosswalk for school\nchildren. (School crosswalk.",
+   "chip": "ND § 2.2 Special Warning Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "ND § 2.2",
+   "kind": "recall",
+   "prompt": "When approaching a work zone with a flagperson, what should a driver do first?",
+   "options": [
+    "Slow down and be prepared to stop or follow the flagperson's signals.",
+    "Ignore the flagperson and follow the traffic signs instead.",
+    "Speed up to pass through the work zone quickly and avoid delays.",
+    "Continue at the same speed and only stop if the flagperson raises a red flag."
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down and be prepared to stop or follow the flagperson's signals.",
+   "quote": "Flagpersons are often provided in highway\nand street work zones to stop, slow, or guide\ntraffic safely through the area. Flagpersons\nwear orange, yellow, strong yellow-green, or\nfluorescent vests, shirts, or jackets and use\nred flags or stop/slow paddles to direct traffic\nthrough work zones.",
+   "chip": "ND § 2.2 Special Warning Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "ND § 8.3",
+   "kind": "recall",
+   "prompt": "If a driver accumulates 13 points on their record in North Dakota, how long is their total period of suspension?",
+   "options": [
+    "7 days for each point over 11",
+    "7 days total for all points accumulated",
+    "10 days if no prior violations are on record",
+    "14 days for the first 12 points only"
+   ],
+   "correct_idx": 0,
+   "answer": "7 days for each point over 11",
+   "quote": "Driving under the influence of alcohol or\ndrugs: Drinking any -- yes, any -- amount\nAccumulated Point\n\n\nTotal Period of Suspension\n12 7 days\n13 and above\n7 days for each point\nover 11",
+   "chip": "ND § 8.3 Risky Driving Behaviors Teenagers may",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "ND § 6.2",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in North Dakota, which of the following is required for applicants under 18 years of age?",
+   "options": [
+    "A parent, legal guardian, or designated person must provide a medical certificate.",
+    "A parent, legal guardian, or designated person must provide a school transcript.",
+    "A parent, legal guardian, or designated person must sign the application.",
+    "A parent, legal guardian, or designated person must provide a birth certificate."
+   ],
+   "correct_idx": 2,
+   "answer": "A parent, legal guardian, or designated person must sign the application.",
+   "quote": "All applicants less than 18 years of age\nmust have a parent, legal guardian, or\ndesignated person sign approval and\nsponsorship on the application. Legal\nguardian must present guardianship\npapers.",
+   "chip": "ND § 6.2 Russian, Vietnamese, Turkish, Swahili, Ne-",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "ND § 8.0",
+   "kind": "recall",
+   "prompt": "What requirement must an applicant under the age of 16 meet when taking a road test in North Dakota?",
+   "options": [
+    "Provide a valid driver's license from another state",
+    "Be accompanied by a parent or legal guardian",
+    "Have a certified mechanic inspect the vehicle",
+    "Submit a completed application for a commercial driver's license"
+   ],
+   "correct_idx": 1,
+   "answer": "Be accompanied by a parent or legal guardian",
+   "quote": "Applicants under 16 must be accompanied by a parent or legal guardian.",
+   "chip": "ND § 8.0 Noncommercial Driver License Manual",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "ND § 8.0",
+   "kind": "recall",
+   "prompt": "What must a driver do during a road test if their vehicle has a self-parking feature?",
+   "options": [
+    "Ignore the self-parking feature as it does not affect the test.",
+    "Use the self-parking feature to demonstrate advanced driving skills.",
+    "Test in a different vehicle or deactivate the self-parking feature.",
+    "Request permission from the examiner to keep the self-parking feature active."
+   ],
+   "correct_idx": 2,
+   "answer": "Test in a different vehicle or deactivate the self-parking feature.",
+   "quote": "Self-parking vehicles are not allowed. The applicant must test in a different vehicle or deactivate the self-parking feature.\nVEHICLE INSPECTION",
+   "chip": "ND § 8.0 Noncommercial Driver License Manual",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "ND § 6.2",
+   "kind": "recall",
+   "prompt": "What should a driver do if they arrive at a testing office that closes for lunch?",
+   "options": [
+    "Arrive no later than one hour before the office opens.",
+    "Arrive no later than one hour after noon.",
+    "Arrive no later than one hour before noon.",
+    "Arrive no later than one hour before the office reopens after lunch."
+   ],
+   "correct_idx": 2,
+   "answer": "Arrive no later than one hour before noon.",
+   "quote": "Arrive no later than one hour prior to\nnoon, if testing at an office that closes\nfor lunch, and no later than one hour\nprior to closing. You may not be allowed\nto test otherwise.",
+   "chip": "ND § 6.2 Russian, Vietnamese, Turkish, Swahili, Ne-",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "ND § 5.3",
+   "kind": "recall",
+   "prompt": "Under North Dakota law, what must a person do if they find someone driving while impaired by alcohol?",
+   "options": [
+    "Offer the driver a ride home if they appear to be slightly impaired.",
+    "Call 911 to report the impaired driving immediately.",
+    "Ignore the situation unless the driver is a family member.",
+    "Check the driver's license to confirm their age before taking action."
+   ],
+   "correct_idx": 1,
+   "answer": "Call 911 to report the impaired driving immediately.",
+   "quote": "If you exhibit or encounter out-of-the-ordinary\ndriving that would indicate alcohol impairment, anyone can report this to law enforcement by dialing 911.\nOPEN CONTAINER LAW",
+   "chip": "ND § 5.3 REPORTING IMPAIRED DRIVING",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "ND § 5.3",
+   "kind": "recall",
+   "prompt": "When walking near a road without sidewalks, what should a pedestrian do to stay safe?",
+   "options": [
+    "Walk directly in the middle of the road.",
+    "Ignore traffic and walk facing away from oncoming vehicles.",
+    "Cross the road diagonally whenever possible.",
+    "Get as far off the road as possible."
+   ],
+   "correct_idx": 3,
+   "answer": "Get as far off the road as possible.",
+   "quote": "Use sidewalks when you\ncan; if there are no sidewalks, get as far off\nthe road as possible.\nYou have the right of way only in crosswalks.",
+   "chip": "ND § 5.3 REPORTING IMPAIRED DRIVING",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "ND § 5.3",
+   "kind": "recall",
+   "prompt": "When crossing a road without a crosswalk, what must a pedestrian do according to the rules?",
+   "options": [
+    "Signal to vehicles to stop before crossing.",
+    "Yield the right of way to all vehicles on the roadway.",
+    "Cross immediately without checking for vehicles.",
+    "Assume vehicles will yield to them automatically."
+   ],
+   "correct_idx": 1,
+   "answer": "Yield the right of way to all vehicles on the roadway.",
+   "quote": "If you cross a road where there is no crosswalk, you must yield the right of way to all vehicles on the roadway.",
+   "chip": "ND § 5.3 REPORTING IMPAIRED DRIVING",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "ND § 1.3",
+   "kind": "recall",
+   "prompt": "What document is required for someone with a valid, unexpired foreign passport and I-94 card to obtain a North Dakota driver's permit?",
+   "options": [
+    "A photocopy of a foreign passport and a hospital certificate.",
+    "A temporary status visa and a court order for name change.",
+    "A certified marriage certificate with a photocopy of a passport.",
+    "A valid, unexpired foreign passport with a stamped I-94 card."
+   ],
+   "correct_idx": 3,
+   "answer": "A valid, unexpired foreign passport with a stamped I-94 card.",
+   "quote": "Valid, unexpired Foreign Passport with\nI-94 (Temporary Status)\nValid I-94 Card Stamped Refugee, Parole,\nor Asylee (Temporary Status)\nNo photocopies.",
+   "chip": "ND § 1.3 I-94 (Temporary Status)",
+   "section": "license"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "ND § 3.3",
+   "kind": "recall",
+   "prompt": "When entering a roadway from a private drive, what must a driver do before proceeding?",
+   "options": [
+    "Come to a complete stop immediately prior to crossing a sidewalk area or before entering the roadway if there is no sidewalk.",
+    "Speed up to clear the intersection quickly if an emergency vehicle is approaching, even if it means reducing the distance between vehicles.",
+    "Make a U-turn as long as there is no oncoming traffic and the road is wide enough to accommodate the maneuver safely.",
+    "Yield to oncoming traffic but may proceed without stopping if the road is clear, as long as there are no pedestrians present."
+   ],
+   "correct_idx": 0,
+   "answer": "Come to a complete stop immediately prior to crossing a sidewalk area or before entering the roadway if there is no sidewalk.",
+   "quote": "Vehicles emerging from a driveway, alley,\nprivate road, or building within a business\nor residential district must come to a complete stop immediately prior to crossing a\nsidewalk area and, if no sidewalk, vehicles\nmust stop before entering the roadway.",
+   "chip": "ND § 3.3 Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "ND § 3.3",
+   "kind": "recall",
+   "prompt": "When two vehicles approach an unsigned intersection at approximately the same time, which vehicle must yield?",
+   "options": [
+    "Both vehicles must yield to each other simultaneously.",
+    "The vehicle on the right must yield to the vehicle on the left.",
+    "The vehicle on the left must yield to the vehicle on the right.",
+    "Neither vehicle must yield; the first to arrive has the right of way."
+   ],
+   "correct_idx": 2,
+   "answer": "The vehicle on the left must yield to the vehicle on the right.",
+   "quote": "When two vehicles\napproach an unsigned intersection\nat approximately\nthe same time, the\nvehicle on the left\nside must yield to\nthe vehicle on the\nright. When entering an intersection,",
+   "chip": "ND § 3.3 Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "ND § 2.3",
+   "kind": "recall",
+   "prompt": "When driving near a work zone, what should a driver focus on most to help avoid serious injuries?",
+   "options": [
+    "Focus on the speed limit signs only.",
+    "Check the radio for traffic updates.",
+    "Watch for signs and stay alert to workers nearby.",
+    "Look for road construction equipment ahead."
+   ],
+   "correct_idx": 2,
+   "answer": "Watch for signs and stay alert to workers nearby.",
+   "quote": "Remember, workers are just inches away\nfrom traffic.\nWatch for signs. Over 25,000 serious injuries occur nationally in work zones each\nyear.",
+   "chip": "ND § 2.3 Traffic Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "ND § 2.3",
+   "kind": "recall",
+   "prompt": "Under what condition may a driver turn left on a red light from a one-way street onto another one-way street?",
+   "options": [
+    "When there is no sign prohibiting the turn.",
+    "When the traffic signal is flashing red late at night.",
+    "When the traffic signal is dark due to a power outage.",
+    "When there are no vehicles in the intersection."
+   ],
+   "correct_idx": 0,
+   "answer": "When there is no sign prohibiting the turn.",
+   "quote": "You may turn left on a red light from a one-way street onto a one-way street, unless there\nis a sign prohibiting this. If the traffic signals\nare dark, for example in the event of a power\noutage, the driver of a vehicle shall stop and\nyield the right of way to any vehicle in the intersection.",
+   "chip": "ND § 2.3 Traffic Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "ND § 8.4",
+   "kind": "recall",
+   "prompt": "According to the Parent-Teen Driving Agreement, which rule must be followed by the teen driver at all times while operating a vehicle?",
+   "options": [
+    "Require Seat Belt Use for all passengers only",
+    "Require Seat Belt Use for the teen only",
+    "Prohibit Alcohol and/or Drug Use",
+    "Prohibit Riding with Someone Who Has Used Alcohol or Drugs only when the teen is the driver"
+   ],
+   "correct_idx": 2,
+   "answer": "Prohibit Alcohol and/or Drug Use",
+   "quote": "Prohibit Alcohol and/or Drug Use: This\napplies to your teen as the driver of any vehicle.",
+   "chip": "ND § 8.4 Use a Parent-Teen Driving Agreement to de-",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "ND § 8.4",
+   "kind": "recall",
+   "prompt": "According to the parent-teen driving agreement, what must a parent require their teen to do before each trip?",
+   "options": [
+    "Share their driving route with friends via social media and update them in real-time during the trip",
+    "Keep a detailed record of all destinations, estimated travel times, and expected return dates for each trip.",
+    "Agree to only drive during daylight hours and avoid all nighttime travel.",
+    "Provide a full report about where the teen is going, with whom, and when they will return."
+   ],
+   "correct_idx": 3,
+   "answer": "Provide a full report about where the teen is going, with whom, and when they will return.",
+   "quote": "Require a Full Report: Require information about each trip before leaving, including where your teen is going, with whom,\nand when they will return so that you know\nwhere they are.",
+   "chip": "ND § 8.4 Use a Parent-Teen Driving Agreement to de-",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "ND § 6.3",
+   "kind": "recall",
+   "prompt": "How long must a 15-year-old hold an instruction permit before being eligible to take the road test?",
+   "options": [
+    "For 6 months or until they turn 18, whichever comes first",
+    "For 6 months or until they turn 16, whichever comes first",
+    "For 12 months or until they turn 16, whichever comes first",
+    "For 12 months or until they turn 18, whichever comes first"
+   ],
+   "correct_idx": 2,
+   "answer": "For 12 months or until they turn 16, whichever comes first",
+   "quote": "Individuals who are 14 or 15 years old must\nhold the instruction permit for 12 months or\nto the age of 16, whichever comes first, but\nno less than six months, prior to completing\nthe road test or waiving the road test for an\noperator's license.",
+   "chip": "ND § 6.3 Manual excerpt 4",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "ND § 6.3",
+   "kind": "recall",
+   "prompt": "What must a person under 18 years of age do to obtain a driver's permit in North Dakota?",
+   "options": [
+    "Submit a notarized document from a sibling confirming their responsibility.",
+    "Have their parent or legal guardian sign the sponsorship form.",
+    "Be at least 16 years of age and have a valid school ID.",
+    "Pass the permit test at a Driver License office without any additional steps."
+   ],
+   "correct_idx": 1,
+   "answer": "Have their parent or legal guardian sign the sponsorship form.",
+   "quote": "Applicants under 18 years\nof age must have parent or legal guardian\napproval and sponsorship. The sponsorship\nmust be signed by the father, mother, or legal\nguardian (guardianship papers required).",
+   "chip": "ND § 6.3 Manual excerpt 4",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "ND § 1.4",
+   "kind": "recall",
+   "prompt": "What must happen if a person under the age of 18 wants to be an organ, tissue, or eye donor?",
+   "options": [
+    "The person must have a closed-casket funeral if they are a donor.",
+    "The person must be at least 18 years old to make the decision.",
+    "The person's parents will be asked to affirm the decision.",
+    "The person must pay a fee to register as a donor."
+   ],
+   "correct_idx": 2,
+   "answer": "The person's parents will be asked to affirm the decision.",
+   "quote": "If you are under the age of 18, your\nparents will be asked to affirm your decision.",
+   "chip": "ND § 1.4 ORGAN, TISSUE, AND EYE DONATION",
+   "section": "license"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "ND § 1.4",
+   "kind": "recall",
+   "prompt": "How can a person in North Dakota indicate their decision to donate organs, tissues, or eyes for transplantation?",
+   "options": [
+    "By verbally informing a DMV employee during the licensing process.",
+    "By checking the 'Yes' box on the driver license application form.",
+    "By signing a separate donor registration form at the Department of Transportation.",
+    "By completing a donor registration form online at a third-party website."
+   ],
+   "correct_idx": 1,
+   "answer": "By checking the 'Yes' box on the driver license application form.",
+   "quote": "Licensed drivers, or those at least\n14 years of age and applying for their driver license permit in the state of North Dakota, can\nmake a personal commitment to organ, tissue\nand eye donation by checking the \"Yes\" box\non the application form. You may also register\nonline at donor.nd.gov.",
+   "chip": "ND § 1.4 ORGAN, TISSUE, AND EYE DONATION",
+   "section": "license"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "ND § 3.4",
+   "kind": "recall",
+   "prompt": "What is the maximum speed limit in North Dakota when approaching an intersection if your view of the intersection is obstructed?",
+   "options": [
+    "25 miles per hour",
+    "35 miles per hour",
+    "20 miles per hour",
+    "30 miles per hour"
+   ],
+   "correct_idx": 2,
+   "answer": "20 miles per hour",
+   "quote": "20 miles per hour when approaching an intersection when your view of the intersection is in any way obstructed, unless otherwise posted.",
+   "chip": "ND § 3.4 Manual excerpt 5",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "ND § 3.4",
+   "kind": "recall",
+   "prompt": "When passing another vehicle on a two-way road, when should you return to your lane?",
+   "options": [
+    "After you have passed the vehicle and the road is clear.",
+    "As soon as you can see the front of the vehicle in your rear-view mirror.",
+    "At least 200 feet before meeting an approaching vehicle.",
+    "Once you have passed the vehicle completely."
+   ],
+   "correct_idx": 2,
+   "answer": "At least 200 feet before meeting an approaching vehicle.",
+   "quote": "Give yourself enough time to get completely\nbeyond the vehicle that you are passing,\nand return to your proper lane at least 200\nfeet before meeting an approaching vehicle.",
+   "chip": "ND § 3.4 Manual excerpt 5",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "ND § 3.4",
+   "kind": "recall",
+   "prompt": "Under what condition must a driver avoid passing another vehicle according to North Dakota traffic rules?",
+   "options": [
+    "When the vehicle you are passing is traveling below the speed limit.",
+    "When the vehicle you are passing is signaling to turn right.",
+    "When the vehicle you are passing is traveling in the left lane.",
+    "When your view of the road is reduced or obstructed by fog, snow, or rain."
+   ],
+   "correct_idx": 3,
+   "answer": "When your view of the road is reduced or obstructed by fog, snow, or rain.",
+   "quote": "When you see any pavement marking orsign indicating NO PASSING.",
+   "chip": "ND § 3.4 Manual excerpt 5",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "ND § 6.4",
+   "kind": "recall",
+   "prompt": "Under what condition may a 15-year-old operate a vehicle that is not their parent's or guardian's?",
+   "options": [
+    "If they are operating the vehicle on private property with no other vehicles present.",
+    "If they have completed 30 hours of classroom training and passed a written exam.",
+    "If they have a permit issued by the Department of Transportation and are taking the road test.",
+    "If they are accompanied by a licensed driver who is at least 21 years old."
+   ],
+   "correct_idx": 2,
+   "answer": "If they have a permit issued by the Department of Transportation and are taking the road test.",
+   "quote": "You may operate a vehicle that is not your\nparent's or guardian's to take the road test.",
+   "chip": "ND § 6.4 Current Relief Agency or Shelter Certification",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "ND § 6.4",
+   "kind": "recall",
+   "prompt": "What must a driver applicant do during the road test to ensure they are allowed to take it?",
+   "options": [
+    "Provide their own vehicle that is in good working condition and has current registration.",
+    "Bring a pet to the road test to help manage stress and stay focused during the examination.",
+    "Allow passengers to be present in the vehicle during the test to provide support and guidance.",
+    "Use electronic devices during the road test to play music and help maintain concentration."
+   ],
+   "correct_idx": 0,
+   "answer": "Provide their own vehicle that is in good working condition and has current registration.",
+   "quote": "License applicants must furnish their own\nvehicle for the road test. The vehicle equipment will be inspected. All equipment must\nbe in good working order and display current\nregistration.\nPets (except medical alert/service animals),\npassengers, and electronic devices will not\nbe allowed in the vehicle during the road\ntest.",
+   "chip": "ND § 6.4 Current Relief Agency or Shelter Certification",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "ND § 6.4",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in North Dakota, which of the following must be included on any document provided as proof of residence?",
+   "options": [
+    "Your full name and physical residence address",
+    "A letter from a local government official",
+    "A photocopy of your identification card",
+    "A post office box number as your residence address"
+   ],
+   "correct_idx": 0,
+   "answer": "Your full name and physical residence address",
+   "quote": "All documents must contain your name and\nphysical residence address. Post Office boxes\nare NOT acceptable for residence address.\nEXAMINATIONS",
+   "chip": "ND § 6.4 Current Relief Agency or Shelter Certification",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "ND § 1.5",
+   "kind": "recall",
+   "prompt": "What must a minor under 18 do to obtain an instruction permit after their license is cancelled due to a violation that would be ineffective to prevent future risk to another individual?",
+   "options": [
+    "Complete 30 hours of behind-the-wheel training without classroom instruction.",
+    "Complete the knowledge and vision tests before receiving an instruction permit.",
+    "Pass a road test immediately after the cancellation.",
+    "Submit a written appeal to the Department of Transportation."
+   ],
+   "correct_idx": 1,
+   "answer": "Complete the knowledge and vision tests before receiving an instruction permit.",
+   "quote": "An Instruction permit will be\nissued after successful completion of the\nknowledge and vision tests. A road test will\nbe administered after successful completion of driver's education and the required\nholding period of the permit (see page 1).",
+   "chip": "ND § 1.5 Noncommercial Driver License Manual Revised 2025",
+   "section": "license"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "ND § 3.5",
+   "kind": "recall",
+   "prompt": "When making a right turn at an intersection, where should you position your vehicle?",
+   "options": [
+    "Directly behind the vehicle in front of you, with no space between",
+    "As far to the left as possible, close to the left curb",
+    "As far to the right as possible, close to the right curb",
+    "In the center of the lane, near the middle of the road"
+   ],
+   "correct_idx": 2,
+   "answer": "As far to the right as possible, close to the right curb",
+   "quote": "When approaching an intersection to make a\nright turn, stay as far to the right as possible.\nMake the turn close to the right curb.",
+   "chip": "ND § 3.5 LANE CHANGES",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "ND § 3.5",
+   "kind": "recall",
+   "prompt": "When changing lanes on a four-lane highway, what should a driver do to ensure safety?",
+   "options": [
+    "Assume other drivers will make space for you when you signal, even if they are not paying attention.",
+    "Change lanes without signaling if traffic is light, assuming other drivers will notice your movement in time.",
+    "Check mirrors and look over the shoulder for vehicles in the target lane before changing lanes.",
+    "Change two lanes at once if it will save time, as long as there are no vehicles in the adjacent lanes."
+   ],
+   "correct_idx": 2,
+   "answer": "Check mirrors and look over the shoulder for vehicles in the target lane before changing lanes.",
+   "quote": "Check your mirrors and look over your shoulder for vehicles behind you and already in the\nother lane. Be aware of \"blind spots\" or areas\nwhere mirrors fail to pick up approaching traffic.",
+   "chip": "ND § 3.5 LANE CHANGES",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "ND § 3.5",
+   "kind": "recall",
+   "prompt": "When turning left from a two-way road onto another two-way road, where should you begin your turn to ensure safety and proper positioning?",
+   "options": [
+    "As far to the left as possible",
+    "As close to the edge of the road as possible",
+    "As close to the centerline as possible",
+    "As far to the right as possible"
+   ],
+   "correct_idx": 2,
+   "answer": "As close to the centerline as possible",
+   "quote": "When turning left from a two-way road onto\na two-way road, begin as close to the centerline as possible and complete the turn as\nindicated in the picture.\nyou suddenly stops, you should be far enough\nbehind so that you can come to a stop safely.",
+   "chip": "ND § 3.5 LANE CHANGES",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "ND § 6.5",
+   "kind": "recall",
+   "prompt": "A 15-year-old with a restricted Class D operator's license is allowed to drive without a supervising adult under which condition?",
+   "options": [
+    "When driving directly to or from work, an official school activity, or a religious activity",
+    "When driving alone on a highway with no traffic, as long as the speed limit is 45 mph or lower",
+    "When driving between 9:00 p.m. and 5:00 a.m. on weekends, provided there are no other passengers",
+    "When driving to a friend's house after sunset, but only if the friend is a family member"
+   ],
+   "correct_idx": 0,
+   "answer": "When driving directly to or from work, an official school activity, or a religious activity",
+   "quote": "The only exception to this is driving directly to or from work, an official school\nactivity or a religious activity.",
+   "chip": "ND § 6.5 MINORS DRIVER LICENSE",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "ND § 6.5",
+   "kind": "recall",
+   "prompt": "What is prohibited for a minor under 18 operating a vehicle with an instruction permit in North Dakota?",
+   "options": [
+    "They may use electronic communication devices for sending messages anytime, even during routine driving conditions.",
+    "They can use electronic communication devices if they are over 16 years old, regardless of the situation.",
+    "They are allowed to use electronic communication devices for school-related tasks only, even when not in an emergency.",
+    "They are prohibited from using electronic communication devices while driving, except in emergencies."
+   ],
+   "correct_idx": 3,
+   "answer": "They are prohibited from using electronic communication devices while driving, except in emergencies.",
+   "quote": "Anyone, regardless of age who is operating a vehicle with an instruction permit and\nlicensed drivers under the age of 18 are\nprohibited from using electronic communication devices while driving. This includes\na device to talk, compose, read or send\nelectronic messages.",
+   "chip": "ND § 6.5 MINORS DRIVER LICENSE",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "ND § 1.6",
+   "kind": "recall",
+   "prompt": "What must a driver do if they change their name or address in North Dakota?",
+   "options": [
+    "Notify the Driver License Division within 15 days and provide proof of residency.",
+    "Notify the Driver License Division within 10 days and provide a notarized statement.",
+    "Notify the Driver License Division within 30 days and provide a copy of their new driver's license.",
+    "Notify the Driver License Division within 10 days and provide documentary evidence of the change."
+   ],
+   "correct_idx": 3,
+   "answer": "Notify the Driver License Division within 10 days and provide documentary evidence of the change.",
+   "quote": "If you change your name or address, you\nmust notify the Driver License Division within\n10 days. You must provide documentary evidence of the change. Please visit our website at www.dot.nd.gov for a list of acceptable\ndocuments.",
+   "chip": "ND § 1.6 Manual excerpt 7",
+   "section": "license"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "ND § 1.6",
+   "kind": "recall",
+   "prompt": "When can a driver in North Dakota renew their license without losing any time remaining on the old license?",
+   "options": [
+    "On the day the license expires",
+    "10 months before the license expires",
+    "Only after the license has expired",
+    "6 months before the license expires"
+   ],
+   "correct_idx": 1,
+   "answer": "10 months before the license expires",
+   "quote": "You may renew your license 10\nmonths prior to expiration without losing\nany time remaining on the old license.",
+   "chip": "ND § 1.6 Manual excerpt 7",
+   "section": "license"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "ND § 3.6",
+   "kind": "recall",
+   "prompt": "When entering a roundabout, what should a driver do to ensure safety and proper traffic flow?",
+   "options": [
+    "Ignore any signs or pavement markings that indicate lane usage.",
+    "Speed up to quickly merge into the roundabout.",
+    "Yield to circulating traffic when entering the roundabout.",
+    "Assume you have the right of way over all vehicles already in the roundabout."
+   ],
+   "correct_idx": 2,
+   "answer": "Yield to circulating traffic when entering the roundabout.",
+   "quote": "Yield to circulating traffic when entering the\nroundabout.",
+   "chip": "ND § 3.6 Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "ND § 3.6",
+   "kind": "recall",
+   "prompt": "When should a driver begin counting seconds to determine if they are following too closely?",
+   "options": [
+    "When the rear bumper of the vehicle ahead passes the mark",
+    "When the vehicle ahead begins to slow down",
+    "When the front bumper of the vehicle ahead passes the mark",
+    "When the vehicle ahead comes to a complete stop"
+   ],
+   "correct_idx": 0,
+   "answer": "When the rear bumper of the vehicle ahead passes the mark",
+   "quote": "When the rear bumper of the vehicle ahead\nof you passes the mark, start counting the\nseconds it takes you to reach the same\nspot. Count \"one-thousand-and-one, one-thousand-and-two, one-thousand-and-three.\"\nIf you reach the spot before you count \"one-thousand-and-three,\" you are following too\nclosely.",
+   "chip": "ND § 3.6 Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "ND § 3.6",
+   "kind": "recall",
+   "prompt": "When driving through a roundabout, what feature is specifically included to help large trucks navigate safely?",
+   "options": [
+    "A separate lane for trucks to merge into after the first exit",
+    "An apron on the center island to accommodate the rear wheels of the vehicle",
+    "Extra wide lanes for large vehicles to use when entering the roundabout",
+    "A raised center divider to prevent trucks from crossing the median"
+   ],
+   "correct_idx": 1,
+   "answer": "An apron on the center island to accommodate the rear wheels of the vehicle",
+   "quote": "To assist large trucks, the center island includes an apron to accommodate\nthe rear wheels of the vehicle.\nINTERSTATE DRIVING",
+   "chip": "ND § 3.6 Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "ND § 3.6",
+   "kind": "recall",
+   "prompt": "When turning left from a two-way road onto a four-lane highway, where should you position your vehicle as you approach the turn?",
+   "options": [
+    "In the right lane, staying far from the centerline",
+    "Close to the centerline of the road with your left wheels",
+    "As far to the left as possible, near the shoulder",
+    "In the middle of the road, equidistant from both lanes"
+   ],
+   "correct_idx": 1,
+   "answer": "Close to the centerline of the road with your left wheels",
+   "quote": "To turn left from a two-way road onto a four-lane highway, approach the turn with your left\nwheels close to the centerline of the road.",
+   "chip": "ND § 3.6 Bicycles",
+   "section": "rules"
+  }
+ ]
+}

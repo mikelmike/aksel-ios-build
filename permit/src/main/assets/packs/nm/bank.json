@@ -1,0 +1,1069 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "nm_driver_handbook",
+ "sections": {
+  "conditions": 15,
+  "license": 4,
+  "rules": 22,
+  "signs": 7,
+  "vehicle": 6,
+  "laws": 8
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "NM § 6.0",
+   "kind": "recall",
+   "prompt": "What must a driver have done before applying for an unrestricted driver license in New Mexico?",
+   "options": [
+    "Been adjudicated guilty of an alcohol or drug offense during the provisional period",
+    "Held a provisional license for the 12-month period immediately before applying",
+    "Had a traffic violation pending at the time of application",
+    "Been convicted of a traffic violation within 90 days of applying"
+   ],
+   "correct_idx": 1,
+   "answer": "Held a provisional license for the 12-month period immediately before applying",
+   "quote": "Unrestricted Driver License\nThe requirements and restrictions for an unrestricted driver license are as follows:\nThe driver must have held a provisional license for the 12- month period immediately preceding\nthe date of application for a driver license.\nThe driver must not have been convicted of a traffic violation 90 days prior to applying for a\ndriver license.",
+   "chip": "NM § 6.0 New Mexico Driver Manual",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "NM § 6.0",
+   "kind": "recall",
+   "prompt": "Under New Mexico law, which of the following actions can result in losing your driver license?",
+   "options": [
+    "Using a mobile phone while driving with hands-free technology",
+    "Driving 10 mph over the speed limit in a residential area",
+    "Refusing to be tested for alcohol or drugs if asked by a police officer",
+    "Failing to signal before changing lanes on a highway"
+   ],
+   "correct_idx": 2,
+   "answer": "Refusing to be tested for alcohol or drugs if asked by a police officer",
+   "quote": "You can lose your driving privileges for\nany of the following:\nA conviction for driving under the influence of alcohol or drugs,\nRefusing to be tested for alcohol or drugs if you are asked to do so by a police officer,\nLeaving the scene of an accident in which you are involved, without identifying yourself,",
+   "chip": "NM § 6.0 New Mexico Driver Manual",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "NM § 1.0",
+   "kind": "recall",
+   "prompt": "What type of license must a person under the age of 18 obtain before they can get an unrestricted driver license in New Mexico?",
+   "options": [
+    "Full Commercial License",
+    "Senior Driver License",
+    "International Driver Permit",
+    "Provisional License"
+   ],
+   "correct_idx": 3,
+   "answer": "Provisional License",
+   "quote": "TYPES OF DRIVER LICENSES -- GRADU ATED LICENSE SYSTEM\nIf you are under the age of 18, you must participate in the graduated driver license system until you meet\nthe requirements for an unrestricted license. The three different levels of Graduated driver license (GDL)\nare:\nInstructional Permit -- also known as a \"learners permit\"\nProvisional License",
+   "chip": "NM § 1.0 New Mexico Driver Manual",
+   "section": "license"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "NM § 3.0",
+   "kind": "recall",
+   "prompt": "You are waiting at a red traffic light and it turns green. What should you do before proceeding through the intersection?",
+   "options": [
+    "Allow crossing traffic to clear the intersection before you go ahead.",
+    "Immediately proceed through the intersection without checking for other vehicles.",
+    "Signal to other drivers that you are about to enter the intersection.",
+    "Wait for the light to turn yellow before entering the intersection."
+   ],
+   "correct_idx": 0,
+   "answer": "Allow crossing traffic to clear the intersection before you go ahead.",
+   "quote": "If you are stopped and then the light turns green, you must allow\ncrossing traffic to clear the intersection before you go ahead. A GREEN arrow means you can safely turn\nin the direction of the arrow.",
+   "chip": "NM § 3.0 New Mexico Driver Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "NM § 3.0",
+   "kind": "recall",
+   "prompt": "What should a driver do when a red arrow is displayed at a traffic signal?",
+   "options": [
+    "Ignore the red arrow and continue driving as usual.",
+    "Proceed immediately in the direction of the red arrow.",
+    "Turn in the direction of the red arrow if no other vehicles are present.",
+    "Stop and wait until the red arrow turns off and a green arrow or light appears."
+   ],
+   "correct_idx": 3,
+   "answer": "Stop and wait until the red arrow turns off and a green arrow or light appears.",
+   "quote": "A RED arrow means you must stop and you cannot go in the direction of the\narrow. You may proceed when the red arrow goes off and a green arrow or light goes on.",
+   "chip": "NM § 3.0 New Mexico Driver Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "NM § 2.0",
+   "kind": "recall",
+   "prompt": "When approaching a traffic signal that shows a green light, what should a driver do?",
+   "options": [
+    "Proceed through the intersection only if it is safe to do so.",
+    "Stop immediately and wait for the light to change.",
+    "Accelerate quickly to clear the intersection before the light turns red.",
+    "Ignore the light and continue driving as usual."
+   ],
+   "correct_idx": 0,
+   "answer": "Proceed through the intersection only if it is safe to do so.",
+   "quote": "A \"green\" light means you can go if\nit is safe. A \"yellow\" light means caution and a \"red\" light means stop.",
+   "chip": "NM § 2.0 TRAFFIC CONTROL DEVICES",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "NM § 8.0",
+   "kind": "recall",
+   "prompt": "What should a driver do if they feel too tired to continue driving safely?",
+   "options": [
+    "Drink a cup of coffee and push through the fatigue, believing it will fully restore your alertness and ability to drive safely.",
+    "Turn on the radio and sing along to stay alert and awake, thinking it will help you maintain focus and avoid drowsiness.",
+    "Continue driving slowly and carefully to reach the next rest area, hoping to feel more alert once you arrive.",
+    "Stop and sleep for a few hours if possible, and switch driving tasks with another driver if available."
+   ],
+   "correct_idx": 3,
+   "answer": "Stop and sleep for a few hours if possible, and switch driving tasks with another driver if available.",
+   "quote": "It is better to stop and sleep for a few hours than to take a chance\nthinking you can stay awake. If possible switch driving tasks with another driver so you can sleep\nwhile they drive.",
+   "chip": "NM § 8.0 FATIGUE",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "NM § 8.0",
+   "kind": "recall",
+   "prompt": "What should a driver do if they feel sleepy while driving on a long trip?",
+   "options": [
+    "Ignore the feeling of sleepiness and push through the trip.",
+    "Continue driving but reduce the speed significantly.",
+    "Stop every hour or so to take a break and get some fresh air.",
+    "Drink a large cup of coffee and keep driving without stopping."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop every hour or so to take a break and get some fresh air.",
+   "quote": "Take breaks. Stop every hour or so or when you need to. Walk around, get some fresh air and\nhave some coffee, soda or juice. The few minutes spent on a rest break can save your life.",
+   "chip": "NM § 8.0 FATIGUE",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "NM § 6.1",
+   "kind": "recall",
+   "prompt": "When securing a child under 24 months in a vehicle, where should they be placed for safety?",
+   "options": [
+    "In the back seat with an adult holding them",
+    "In the rear seat, using an approved safety device",
+    "In the front passenger seat, if the air bag is disabled",
+    "In a car seat placed on the floor of the front seat"
+   ],
+   "correct_idx": 1,
+   "answer": "In the rear seat, using an approved safety device",
+   "quote": "Children should be secured in the rear seat. Never secure a child in the front\npassenger side, especially if your vehicle has an air bag. If you are in a crash and the bag deploys, your\nchild could be injured.",
+   "chip": "NM § 6.1 New Mexico Driver Manual",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "NM § 6.1",
+   "kind": "recall",
+   "prompt": "Under New Mexico law, which of the following actions could result in the suspension or revocation of your driver license?",
+   "options": [
+    "Driving with a cracked windshield that does not impair vision",
+    "Failing to report a traffic accident to the police within 24 hours",
+    "Giving false information when you apply for a driver license",
+    "Using a mobile phone while stopped at a red light"
+   ],
+   "correct_idx": 2,
+   "answer": "Giving false information when you apply for a driver license",
+   "quote": "Giving false information when you apply for a driver license,\nFailing to settle a financial judgment made against you for damages resulting from a motor vehicle\naccident,\nAttempting to change the information on your license or using someone else's license when\nattempting to purchase an alcoholic beverage,\nFailing to appear for a re-examination when requested to do so by the MVD,",
+   "chip": "NM § 6.1 New Mexico Driver Manual",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "NM § 5.1",
+   "kind": "recall",
+   "prompt": "What should a driver do if they plan to attend a social event where alcohol will be served?",
+   "options": [
+    "Drink one alcoholic beverage to reduce nervousness before driving.",
+    "Rely on coffee or cold showers to sober up quickly before driving.",
+    "Assume that one drink will not affect their ability to drive safely.",
+    "Use a designated driver or public transportation if available."
+   ],
+   "correct_idx": 3,
+   "answer": "Use a designated driver or public transportation if available.",
+   "quote": "If you are going to a social situation where alcohol will be served, use a designated driver or use public\ntransportation or a cab, if available.",
+   "chip": "NM § 5.1 New Mexico Driver Manual",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "NM § 1.1",
+   "kind": "recall",
+   "prompt": "Under New Mexico law, what is the minimum age to receive a provisional license if the driver has held an instructional permit for 6 months?",
+   "options": [
+    "16 years and 3 months",
+    "15 years and 6 months",
+    "15 years and 3 months",
+    "16 years and 6 months"
+   ],
+   "correct_idx": 1,
+   "answer": "15 years and 6 months",
+   "quote": "The minimum age to receive a provisional license is 15 years and 6 months if the driver has held\nan instructional permit for 6 months.",
+   "chip": "NM § 1.1 Instructional Permit",
+   "section": "license"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "NM § 1.1",
+   "kind": "recall",
+   "prompt": "What is a requirement for obtaining an instructional permit in New Mexico?",
+   "options": [
+    "You must be at least 18 years of age and have a parent's consent form.",
+    "You must be at least 15 years of age and pass the knowledge and vision tests.",
+    "You must be at least 16 years of age and have a valid high school diploma.",
+    "You must be at least 17 years of age and have completed a driver education course."
+   ],
+   "correct_idx": 1,
+   "answer": "You must be at least 15 years of age and pass the knowledge and vision tests.",
+   "quote": "To obtain an instructional permit you must be at least 15 years of age and pass the knowledge test and\nvision test. If you are under the age of 18, you must also have a consent form signed by your parent or\nguardian.",
+   "chip": "NM § 1.1 Instructional Permit",
+   "section": "license"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "NM § 1.1",
+   "kind": "recall",
+   "prompt": "Under New Mexico law, which of the following must be true for someone holding an instructional permit to legally drive?",
+   "options": [
+    "The driver must have an approved instructor in the passenger seat or be accompanied by a licensed driver who is at least 21 years old and has been licensed for five or more years.",
+    "The driver must have an approved instructor in the passenger seat or be accompanied by a licensed driver who is at least 21 years old and has been licensed for three or more years.",
+    "The driver must have an approved instructor in the passenger seat or be accompanied by a licensed driver who is at least 18 years old and has been licensed for three or more years.",
+    "The driver must have an approved instructor in the passenger seat or be accompanied by a licensed driver who is at least 21 years old and has been licensed for one or more years."
+   ],
+   "correct_idx": 1,
+   "answer": "The driver must have an approved instructor in the passenger seat or be accompanied by a licensed driver who is at least 21 years old and has been licensed for three or more years.",
+   "quote": "The driver must have an approved instructor occupying the seat beside the driver; or,\nThe driver is with a licensed driver 21years of age or older who has been licensed for at least three\nyears in this state or any other state.",
+   "chip": "NM § 1.1 Instructional Permit",
+   "section": "license"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "NM § 3.1",
+   "kind": "recall",
+   "prompt": "You see a dashed yellow line between opposing lanes of traffic. Under what condition may you cross it to pass another vehicle?",
+   "options": [
+    "If you are in a hurry",
+    "If it is safe to do so",
+    "If the other driver signals you to pass",
+    "If there is no oncoming traffic"
+   ],
+   "correct_idx": 1,
+   "answer": "If it is safe to do so",
+   "quote": "A dashed\nyellow line between opposing lanes of traffic means that you may cross it to pass if it safe to do so. Some\npassing zones have signs that tell you where passing is permitted and where you cannot pass.",
+   "chip": "NM § 3.1 Pavement Markings",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "NM § 2.1",
+   "kind": "recall",
+   "prompt": "You see a white, X-shaped sign with 'Railroad Crossing' on it. What must you do?",
+   "options": [
+    "Shift into a higher gear to cross quickly.",
+    "Speed up to cross before the train arrives.",
+    "Yield to any train that is approaching the crossing.",
+    "Assume the train will stop for you."
+   ],
+   "correct_idx": 2,
+   "answer": "Yield to any train that is approaching the crossing.",
+   "quote": "This sign has the same meaning as a \"Yield\" sign. You must yield to crossing trains.",
+   "chip": "NM § 2.1 Traffic Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "NM § 8.1",
+   "kind": "recall",
+   "prompt": "What should a driver do if they are feeling overly angry or excited before driving?",
+   "options": [
+    "Listen to the radio to distract themselves while driving.",
+    "Use a cellular phone to calm down while driving.",
+    "Drive immediately but try to focus on the road.",
+    "Take a short walk to cool off before getting into the vehicle."
+   ],
+   "correct_idx": 3,
+   "answer": "Take a short walk to cool off before getting into the vehicle.",
+   "quote": "If you are angry or excited, give yourself time to cool off. If necessary take a short walk, but stay\noff the road until you have calmed down.\nIf you are worried, down or are upset about something, try to keep your mind on your driving.",
+   "chip": "NM § 8.1 EMOTIONS",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "NM § 8.1",
+   "kind": "recall",
+   "prompt": "What should a driver do immediately after a tire suddenly goes flat?",
+   "options": [
+    "Immediately apply heavy braking to stop the vehicle quickly.",
+    "Try to change the tire on the road as soon as possible.",
+    "Hold the steering wheel tightly and keep the vehicle going straight.",
+    "Steer sharply to the side to avoid any obstacles."
+   ],
+   "correct_idx": 2,
+   "answer": "Hold the steering wheel tightly and keep the vehicle going straight.",
+   "quote": "Tire Blowout\nIf a tire suddenly goes flat:\nHold the steering wheel tightly and keep the vehicle going straight.\nSlow down gradually.",
+   "chip": "NM § 8.1 EMOTIONS",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "NM § 8.1",
+   "kind": "recall",
+   "prompt": "If your brakes stop working while driving, what should you do first?",
+   "options": [
+    "Drive the vehicle off the roadway and stop without using the brakes.",
+    "Shift to a lower gear and look for a safe place to stop.",
+    "Pump the brake pedal several times to build up brake pressure.",
+    "Immediately apply the parking brake fully to stop the vehicle."
+   ],
+   "correct_idx": 2,
+   "answer": "Pump the brake pedal several times to build up brake pressure.",
+   "quote": "Brake Failure\nIf your brakes stop working:\nPump the brake pedal several times. This will often build up enough brake pressure to allow you\nto stop.\nIf that does not work, use the parking brake.",
+   "chip": "NM § 8.1 EMOTIONS",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "NM § 6.2",
+   "kind": "recall",
+   "prompt": "When steering a vehicle, where should your hands be placed on the steering wheel for proper control?",
+   "options": [
+    "At the 1 and 11 o'clock positions, with knuckles outside the rim of the wheel",
+    "At the 9 o'clock and 3 o'clock positions, with knuckles inside the rim of the wheel",
+    "At the 12 o'clock and 6 o'clock positions, with knuckles inside the rim of the wheel",
+    "At the 10 o'clock and 2 o'clock positions, with knuckles outside the rim of the wheel"
+   ],
+   "correct_idx": 3,
+   "answer": "At the 10 o'clock and 2 o'clock positions, with knuckles outside the rim of the wheel",
+   "quote": "Steering\nPlace both hands on the steering wheel firmly on each side, in an even or balanced position. Imagining the\nsteering wheel is a face on a clock. One balanced position for steering control is at the 10 o'clock and 2\no'clock positions. Some drivers prefer placing their hands at 9 and 3 o'clock.",
+   "chip": "NM § 6.2 New Mexico Driver Manual",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "NM § 6.2",
+   "kind": "recall",
+   "prompt": "When starting a vehicle with an automatic transmission, what must the driver do before starting the engine?",
+   "options": [
+    "Put the shift selector in 'park'.",
+    "Depress the clutch pedal.",
+    "Shift into first gear.",
+    "Make sure the parking brake is off."
+   ],
+   "correct_idx": 0,
+   "answer": "Put the shift selector in 'park'.",
+   "quote": "For a vehicle that has an automatic transmission, you must put the\nshift selector in \"park.\"",
+   "chip": "NM § 6.2 New Mexico Driver Manual",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "NM § 6.2",
+   "kind": "recall",
+   "prompt": "You see a red-painted curb along the side of the road. What does this indicate about parking in that area?",
+   "options": [
+    "This area is reserved for loading vehicles only.",
+    "No parking or standing is permitted in this area.",
+    "This area is designated for handicapped parking only.",
+    "Only short stops are allowed in this area."
+   ],
+   "correct_idx": 1,
+   "answer": "No parking or standing is permitted in this area.",
+   "quote": "red--indicates a fire zone with no parking or standing permitted.\nblue--indicates handicap parking only.",
+   "chip": "NM § 6.2 New Mexico Driver Manual",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "NM § 5.2",
+   "kind": "recall",
+   "prompt": "How long will a DWI conviction remain on a driver's record in New Mexico?",
+   "options": [
+    "Fifteen years",
+    "Ten years",
+    "Twenty-five years",
+    "Five years"
+   ],
+   "correct_idx": 2,
+   "answer": "Twenty-five years",
+   "quote": "Any DWI\nconviction will remain on your driving record for twenty-five years.",
+   "chip": "NM § 5.2 Alcohol and The Law",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "NM § 3.2",
+   "kind": "recall",
+   "prompt": "You see a lane marked with a white diamond and a sign that says 'HOV 3'. What is the correct use of this lane?",
+   "options": [
+    "The lane is for bicycles and pedestrians during certain hours.",
+    "The lane is for buses and transit vehicles at all times.",
+    "The lane is for vehicles with at least three people inside them.",
+    "The lane is for emergency vehicles only during rush hour."
+   ],
+   "correct_idx": 2,
+   "answer": "The lane is for vehicles with at least three people inside them.",
+   "quote": "For example, \"HOV 3\" means there must be at least\nthree people in the vehicle.",
+   "chip": "NM § 3.2 Reversible Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "NM § 3.2",
+   "kind": "recall",
+   "prompt": "When driving in New Mexico and encountering a shared center lane with alternating left-turn arrows, which statement is correct regarding its use?",
+   "options": [
+    "The lane must be used by all drivers for making U-turns regardless of traffic direction.",
+    "The lane can be used for making left turns or U-turns when permitted, but only if it is safe to do so.",
+    "The lane is reserved exclusively for traffic turning left from one direction only.",
+    "The lane can be used for passing vehicles traveling in the same direction during rush hours."
+   ],
+   "correct_idx": 1,
+   "answer": "The lane can be used for making left turns or U-turns when permitted, but only if it is safe to do so.",
+   "quote": "Shared Center Lane\nThese center lanes are reserved for making left turns (or U-turns when they are\npermitted) but can be used by vehicles traveling in both directions. On the\npavement, left-turn arrows for traffic in one direction alternate with left-turn\narrows for traffic coming from the other direction.",
+   "chip": "NM § 3.2 Reversible Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "NM § 2.2",
+   "kind": "recall",
+   "prompt": "When approaching a work area with orange signs and a person with a flag, what must a driver do?",
+   "options": [
+    "Stop immediately and wait for the construction workers to clear the road.",
+    "Slow down but do not stop unless the flag is fully lowered.",
+    "Obey the person with the flag and follow their directions.",
+    "Ignore the person with the flag and continue at the posted speed limit."
+   ],
+   "correct_idx": 2,
+   "answer": "Obey the person with the flag and follow their directions.",
+   "quote": "You must obey these people.\nRegulatory Signs--These signs are square, rectangular, or have a special shape and are usually white, red\nor black with black, red, white or green letters or symbols.",
+   "chip": "NM § 2.2 New Mexico Driver Manual",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "NM § 6.3",
+   "kind": "recall",
+   "prompt": "When driving at night, what should a driver do to help other road users see and understand their intentions?",
+   "options": [
+    "Rely on other drivers to see and understand your actions.",
+    "Use your headlights properly and signal your turns clearly.",
+    "Use your hazard lights constantly to show you are present.",
+    "Keep your headlights off to avoid blinding other drivers."
+   ],
+   "correct_idx": 1,
+   "answer": "Use your headlights properly and signal your turns clearly.",
+   "quote": "It is important that drivers let other road users know they are there and\nwhat they plan to do.",
+   "chip": "NM § 6.3 Use Your Lights",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "NM § 5.3",
+   "kind": "recall",
+   "prompt": "What should a driver do if they are unsure whether a drug they are taking is safe to use while driving?",
+   "options": [
+    "Take the drug as directed and assume it is safe for driving, even if the label warns against driving.",
+    "Ignore the label and rely on personal experience with the drug, assuming it will not affect driving ability.",
+    "Check the drug's label for warnings about its effects and consult a doctor or pharmacist if unsure.",
+    "Only take the drug if it is prescribed by a doctor for a medical condition, without checking for driving warnings."
+   ],
+   "correct_idx": 2,
+   "answer": "Check the drug's label for warnings about its effects and consult a doctor or pharmacist if unsure.",
+   "quote": "New Mexico Driver Manual\nIf you are driving, check the label before you take a drug for warnings about its effect. If you are not sure\nit is safe to take the drug and drive, ask your doctor or pharmacist about any side effects.",
+   "chip": "NM § 5.3 New Mexico Driver Manual",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "NM § 5.3",
+   "kind": "recall",
+   "prompt": "If you are being treated for a heart condition, what should you consider before driving?",
+   "options": [
+    "Drive as long as you can pass a vision test at the DMV.",
+    "Only drive if you feel no pain during the day.",
+    "Drive only if you have taken your medication within the last hour.",
+    "Ask your doctor if the condition could affect your ability to drive safely."
+   ],
+   "correct_idx": 3,
+   "answer": "Ask your doctor if the condition could affect your ability to drive safely.",
+   "quote": "If you are\nseeing a doctor for a heart condition, ask if the condition could affect your driving safely.",
+   "chip": "NM § 5.3 New Mexico Driver Manual",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "NM § 3.3",
+   "kind": "recall",
+   "prompt": "You are driving on a multi-lane road and need to pass a slower vehicle. Which lane should you use for passing?",
+   "options": [
+    "The right-most lane",
+    "The center lane",
+    "The left-most lane",
+    "Any lane, depending on traffic"
+   ],
+   "correct_idx": 2,
+   "answer": "The left-most lane",
+   "quote": "Passing--On multi-lane roads, the left-most lane is intended to be used for passing slower vehicles. If\nyou pass on the right, the other driver may have difficulty seeing you and might suddenly change lanes in\nfront of you.",
+   "chip": "NM § 3.3 New Mexico Driver Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "NM § 3.3",
+   "kind": "recall",
+   "prompt": "What should a driver avoid doing when completing a turn to prevent confusion with other drivers?",
+   "options": [
+    "Swinging wide as you complete the turn",
+    "Maintaining a steady position in the lane",
+    "Signaling your turn early and clearly",
+    "Checking your blind spots before turning"
+   ],
+   "correct_idx": 0,
+   "answer": "Swinging wide as you complete the turn",
+   "quote": "If you swing wide as you complete the turn, drivers who are in the far lane will not\nexpect to see you there.\nNew Mexico Driver Manual",
+   "chip": "NM § 3.3 New Mexico Driver Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "NM § 2.3",
+   "kind": "recall",
+   "prompt": "What does this sign require you to do?",
+   "options": [
+    "You must not enter the roadway under any circumstances, even if the road is completely empty and there are no other vehicles nearby.",
+    "Come to a full stop and wait for pedestrians and vehicles to clear the intersection, but only if there is no traffic in the opposite direction.",
+    "Slow down and yield the right-of-way to traffic in the intersection you are crossing or roadway you are entering.",
+    "You may enter the roadway as long as there is no traffic present, even if there are pedestrians crossing the street."
+   ],
+   "correct_idx": 2,
+   "answer": "Slow down and yield the right-of-way to traffic in the intersection you are crossing or roadway you are entering.",
+   "quote": "Yield Sign--A yield sign is a downward pointing triangle. It is red and white with red letters. It means\nyou must slow down and yield the right-of-way to traffic in the intersection you are crossing or roadway\nyou are entering.\nDo Not Enter Sign--A square sign with a white horizontal line inside a red ball means you cannot enter.",
+   "chip": "NM § 2.3 New Mexico Driver Manual",
+   "section": "signs",
+   "image": "sign_yield.png"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "NM § 2.3",
+   "kind": "recall",
+   "prompt": "When driving on a high-speed road with a minimum speed limit, what should a driver do if the speed is too fast for them?",
+   "options": [
+    "Signal other drivers that they are driving too slowly.",
+    "Ignore the speed limit and drive as slowly as they feel comfortable.",
+    "Drive at the minimum speed even if it is unsafe for them.",
+    "Use another road if the minimum speed is too fast for them."
+   ],
+   "correct_idx": 3,
+   "answer": "Use another road if the minimum speed is too fast for them.",
+   "quote": "If the minimum posted speed is too fast for you, you should use\nanother road.\nLane Use Control Signs--These signs tell you where you can go, where you can turn and often use an\narrow symbol.",
+   "chip": "NM § 2.3 New Mexico Driver Manual",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "NM § 2.3",
+   "kind": "recall",
+   "prompt": "What does the presence of a decal on a vehicle in rural New Mexico most likely indicate about the vehicle's purpose or use?",
+   "options": [
+    "The vehicle may be a farm vehicle, horse-drawn wagon, or carriage.",
+    "The vehicle is operating under a special permit for commercial use.",
+    "The vehicle is a construction vehicle operating outside of city limits.",
+    "The vehicle is registered for use in urban areas only."
+   ],
+   "correct_idx": 0,
+   "answer": "The vehicle may be a farm vehicle, horse-drawn wagon, or carriage.",
+   "quote": "You may see this decal on construction equipment, in rural areas on farm vehicles or horse\ndrawn wagons or carriages.\nCommon types of Guide Signs are:",
+   "chip": "NM § 2.3 New Mexico Driver Manual",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "NM § 8.3",
+   "kind": "recall",
+   "prompt": "When passing parked cars, what should a driver do to avoid being cut off by a vehicle suddenly pulling away from the curb?",
+   "options": [
+    "Move as close to the parked cars as possible to minimize the space between you and them.",
+    "Speed up to get past the parked cars quickly and reduce the time you're near them.",
+    "Stay toward the left of your lane and be prepared to slow down or change lanes if needed.",
+    "Assume the driver pulling away will see you and continue driving without changing speed or position."
+   ],
+   "correct_idx": 2,
+   "answer": "Stay toward the left of your lane and be prepared to slow down or change lanes if needed.",
+   "quote": "Slow\ndown or change lanes to make room for someone cutting in.\nCars making a sudden U-turn are the most dangerous.",
+   "chip": "NM § 8.3 Braking",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "NM § 6.4",
+   "kind": "recall",
+   "prompt": "When driving on a road that has started to get wet, what is the best action to take to maintain control of your vehicle?",
+   "options": [
+    "Ignore the wet conditions and continue driving at your usual speed.",
+    "Reduce your speed by about 10 mph to account for reduced tire grip.",
+    "Brake hard if you begin to lose traction.",
+    "Increase your speed slightly to maintain momentum."
+   ],
+   "correct_idx": 1,
+   "answer": "Reduce your speed by about 10 mph to account for reduced tire grip.",
+   "quote": "On a wet road you should reduce your speed about 10 mph. On packed snow you should\ncut your speed in half.",
+   "chip": "NM § 6.4 ADJUSTING TO RO AD CONDITIONS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "NM § 5.4",
+   "kind": "recall",
+   "prompt": "If your vehicle is about to be hit from the front, what should you do to reduce the risk of serious injury?",
+   "options": [
+    "Try to turn the vehicle to create a glancing blow rather than being hit head-on.",
+    "Steer toward the side of the road to increase the distance between your vehicle and the other car.",
+    "Brake hard to stop the vehicle immediately and avoid any movement.",
+    "Keep the vehicle straight and rely solely on the air bag to protect you."
+   ],
+   "correct_idx": 0,
+   "answer": "Try to turn the vehicle to create a glancing blow rather than being hit head-on.",
+   "quote": "Hit From the Front\nIf your vehicle is about to be hit from the front it is important to try and have a \"glancing blow\" rather\nthan being struck head on. This means that if a collision is going to happen, you should try to turn the\nvehicle.",
+   "chip": "NM § 5.4 PROTECT YOURSELF IN COLLISIONS",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "NM § 5.4",
+   "kind": "recall",
+   "prompt": "If your vehicle is hit from the side, what should you do to help keep yourself behind the wheel?",
+   "options": [
+    "Immediately steer toward the side that was hit.",
+    "Press yourself against the back of your seat and keep your head against the head restraint.",
+    "Apply your brakes as hard as possible to stop the vehicle immediately.",
+    "Use your lap and shoulder belts to help keep you behind the wheel."
+   ],
+   "correct_idx": 3,
+   "answer": "Use your lap and shoulder belts to help keep you behind the wheel.",
+   "quote": "Your lap and\nshoulder belts are needed to help keep you behind the wheel. Get ready to steer or brake to prevent your\nvehicle from hitting something else.",
+   "chip": "NM § 5.4 PROTECT YOURSELF IN COLLISIONS",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "NM § 2.4",
+   "kind": "recall",
+   "prompt": "What color are the signs that show directions and distances to cities, airports, or national parks?",
+   "options": [
+    "Green or brown with white lettering",
+    "Black with white lettering",
+    "Blue with white letters or symbols",
+    "Red with yellow lettering"
+   ],
+   "correct_idx": 0,
+   "answer": "Green or brown with white lettering",
+   "quote": "New Mexico Driver Manual\nDestination Signs--These signs are square or rectangular shaped and are green or brown with white\nlettering. They show directions and distance to various locations such as cities, airports, or state lines or\nto special areas such as national parks, historical areas or museums.",
+   "chip": "NM § 2.4 New Mexico Driver Manual",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "NM § 6.5",
+   "kind": "recall",
+   "prompt": "If you feel your tires have lost traction with the road surface, what should you do first?",
+   "options": [
+    "Increase your speed to help the tires regain traction.",
+    "Press the brake pedal hard to stop as quickly as possible.",
+    "Try to turn the wheel sharply to regain control immediately.",
+    "Ease your foot off the gas pedal. Keep the steering wheel straight."
+   ],
+   "correct_idx": 3,
+   "answer": "Ease your foot off the gas pedal. Keep the steering wheel straight.",
+   "quote": "If it feels like your tires have lost traction with the surface of the road you should:\nEase your foot off the gas pedal.\nKeep the steering wheel straight. Only try to turn if it's an emergency.",
+   "chip": "NM § 6.5 New Mexico Driver Manual",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "NM § 6.5",
+   "kind": "recall",
+   "prompt": "When driving in New Mexico during early evening hours, what should a driver be especially watchful for?",
+   "options": [
+    "Pedestrians walking near the road.",
+    "Other drivers who may be speeding.",
+    "Road construction signs that may be poorly lit.",
+    "Wildlife, as many animals are most active at these times."
+   ],
+   "correct_idx": 3,
+   "answer": "Wildlife, as many animals are most active at these times.",
+   "quote": "To Avoid Hurting an Animal\nBe especially watchful for wildlife at dawn, dusk, and in the first few hours after darkness falls.\nMany animals are most active at these times.\nAssume that animals won't get out of your way.",
+   "chip": "NM § 6.5 New Mexico Driver Manual",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "NM § 6.5",
+   "kind": "recall",
+   "prompt": "When driving in New Mexico, what should you do if you see animals that have been hit on the road?",
+   "options": [
+    "Ignore the animals and continue driving at the same speed.",
+    "Slow down because you may be in an animal crossing area.",
+    "Turn on your hazard lights and stop immediately.",
+    "Speed up to avoid getting stuck behind slower traffic."
+   ],
+   "correct_idx": 1,
+   "answer": "Slow down because you may be in an animal crossing area.",
+   "quote": "And if you\nsee animals that have been hit, slow down. You may be in an animal crossing area.",
+   "chip": "NM § 6.5 New Mexico Driver Manual",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "NM § 5.5",
+   "kind": "recall",
+   "prompt": "After being involved in a crash, what should a driver do to ensure the safety of others at the scene?",
+   "options": [
+    "Walk into the road to check for injured people without using warning devices.",
+    "Move the vehicle off the road if possible to avoid blocking traffic.",
+    "Light a cigarette near the wrecked vehicle to keep warm.",
+    "Stand in the traffic lane to direct other drivers to the accident."
+   ],
+   "correct_idx": 1,
+   "answer": "Move the vehicle off the road if possible to avoid blocking traffic.",
+   "quote": "If your vehicle can move, get it off the road so that\nit does not block traffic or cause another crash.\nDo not stand or walk in traffic lanes.",
+   "chip": "NM § 5.5 Financial Responsibility & Insurance",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "NM § 5.5",
+   "kind": "recall",
+   "prompt": "If someone is injured in a car accident and is not already walking and talking, what should you do first?",
+   "options": [
+    "Check if the person is breathing and then check for bleeding.",
+    "Give the person water to help them stay conscious.",
+    "Move the person to a safer location immediately.",
+    "Call the police and wait for help to arrive before doing anything else."
+   ],
+   "correct_idx": 0,
+   "answer": "Check if the person is breathing and then check for bleeding.",
+   "quote": "First help anyone who is not already walking and talking. Check for breathing then check for\nbleeding.\nIf there is bleeding, apply pressure directly on the wound with your hand or with a cloth.",
+   "chip": "NM § 5.5 Financial Responsibility & Insurance",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "NM § 3.5",
+   "kind": "recall",
+   "prompt": "You are driving and see a pedestrian using a white cane with a red tip. What must you do?",
+   "options": [
+    "Take all necessary precautions to avoid injuring the pedestrian.",
+    "Continue driving as usual since the pedestrian is not in the road.",
+    "Honk your horn to alert the pedestrian of your presence.",
+    "Speed up to pass the pedestrian quickly."
+   ],
+   "correct_idx": 0,
+   "answer": "Take all necessary precautions to avoid injuring the pedestrian.",
+   "quote": "The driver of a vehicle\napproaching a totally or partially blind pedestrian who is carrying a cane predominantly white or\nmetallic in color, with or without a red tip, or using a guide dog shall take all necessary\nprecautions to avoid injury to such blind pedestrian, and any driver who fails to take such\nprecautions shall be liable in damages for any injury caused to such pedestrian.",
+   "chip": "NM § 3.5 RIGHT-OF-WAY",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "NM § 3.5",
+   "kind": "recall",
+   "prompt": "When entering a driveway from a sidewalk, what must a driver do?",
+   "options": [
+    "Yield to pedestrians who are legally crossing the road.",
+    "Drive quickly to avoid blocking traffic.",
+    "Signal other drivers to stop before entering.",
+    "Assume pedestrians will move out of the way."
+   ],
+   "correct_idx": 0,
+   "answer": "Yield to pedestrians who are legally crossing the road.",
+   "quote": "Drivers crossing a sidewalk entering or exiting a driveway, alley or parking lot must yield to\npedestrians. It is illegal to drive on a sidewalk except to cross it.",
+   "chip": "NM § 3.5 RIGHT-OF-WAY",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "NM § 3.5",
+   "kind": "recall",
+   "prompt": "You arrive at an intersection at the same time as another vehicle. What should you do?",
+   "options": [
+    "Let the vehicle on the right go first.",
+    "Try to enter the intersection first if you have the right-of-way.",
+    "Wait for the other vehicle to move first.",
+    "Speed up to get through the intersection before the other vehicle."
+   ],
+   "correct_idx": 0,
+   "answer": "Let the vehicle on the right go first.",
+   "quote": "If more than one vehicle arrives at the same time, the vehicle on the right goes first.\nDrivers entering a road from a driveway, alley or roadside must yield to vehicles already on the\nmain road.",
+   "chip": "NM § 3.5 RIGHT-OF-WAY",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "NM § 6.6",
+   "kind": "recall",
+   "prompt": "You are driving on a road with a sharp curve ahead, and you cannot see around the curve. What should you do?",
+   "options": [
+    "Adjust your speed so you can stop if necessary.",
+    "Assume no vehicles are stalled on the road and keep driving normally.",
+    "Continue driving at your current speed since you have driven this road before.",
+    "Increase your speed to clear the curve quickly."
+   ],
+   "correct_idx": 0,
+   "answer": "Adjust your speed so you can stop if necessary.",
+   "quote": "Whenever you come to a hill or curve where you cannot see over or around,\nadjust your speed so you can stop if necessary.\nParked vehicles--Vehicles parked along the side of the road may block your view.",
+   "chip": "NM § 6.6 New Mexico Driver Manual",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "NM § 6.6",
+   "kind": "recall",
+   "prompt": "When driving, how can you increase your ability to react to unexpected situations around you?",
+   "options": [
+    "Stay in the center of the lane to avoid potential hazards on either side.",
+    "Reduce your following distance when traffic is heavy to stay alert.",
+    "Keep more distance between your vehicle and others to create a safety cushion.",
+    "Drive closer to other vehicles to better observe their movements."
+   ],
+   "correct_idx": 2,
+   "answer": "Keep more distance between your vehicle and others to create a safety cushion.",
+   "quote": "The more distance you keep between yourself and everyone\nelse, the more time you have to react. This space is like a safety cushion. The more you have, the safer it\ncan be.",
+   "chip": "NM § 6.6 New Mexico Driver Manual",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "NM § 3.6",
+   "kind": "recall",
+   "prompt": "What is the maximum speed limit in a residential area in New Mexico if no specific speed limit is posted?",
+   "options": [
+    "30 mph",
+    "25 mph",
+    "45 mph",
+    "55 mph"
+   ],
+   "correct_idx": 0,
+   "answer": "30 mph",
+   "quote": "Maximum\n15 mph within a school zone, with a posted speed limit\n30 mph in business or residential areas, unless posted otherwise\n55 mph on public highways, unless posted otherwise\n75 mph on rural interstate highways, unless, posted otherwise",
+   "chip": "NM § 3.6 New Mexico Driver Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "NM § 3.6",
+   "kind": "recall",
+   "prompt": "You are approaching a school bus that has stopped on the side of the road with its red lights flashing. What should you do before proceeding?",
+   "options": [
+    "Proceed immediately after the red lights stop flashing, even if children are still near the road and you believe it is safe to move forward quickly.",
+    "Honk your horn to signal the bus driver to move out of the way and proceed as soon as the lights stop flashing.",
+    "Speed up to clear the intersection quickly once the red lights stop flashing, assuming no children are present on the roadway.",
+    "Wait until the red lights have stopped flashing and make sure no children are on the roadway before moving forward."
+   ],
+   "correct_idx": 3,
+   "answer": "Wait until the red lights have stopped flashing and make sure no children are on the roadway before moving forward.",
+   "quote": "After the school bus red lights have stopped flashing, watch for children\nalong the side of the road and do not proceed until they have completely left the roadway and it is\nsafe to proceed.\nYou must yield the right-of-way to trains crossing the roadway.",
+   "chip": "NM § 3.6 New Mexico Driver Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "NM § 3.6",
+   "kind": "recall",
+   "prompt": "You are driving and see a school bus stopped with its red lights flashing. What must you do?",
+   "options": [
+    "You must stop only if the bus is on your side of the road and not at an intersection, but not if it is flashing its lights.",
+    "You must stop only if the bus is on the opposite side of the road and not flashing its lights, but not if it is at an intersection.",
+    "You must stop whether the bus is on your side of the road, the opposite side, or at an intersection you are approaching.",
+    "You must stop only if the bus is at an intersection and not moving, but not if it is on your side of the road."
+   ],
+   "correct_idx": 2,
+   "answer": "You must stop whether the bus is on your side of the road, the opposite side, or at an intersection you are approaching.",
+   "quote": "You must stop for a school bus that is stopped with its red lights flashing whether it is on your side\nof the road, the opposite side of the road or at an intersection you are approaching. You are not\nrequired to stop if the bus is traveling towards you and the roadway is separated by a median or\nother physical barrier.",
+   "chip": "NM § 3.6 New Mexico Driver Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "NM § 6.7",
+   "kind": "recall",
+   "prompt": "What should a driver do if they need to wear glasses or contact lenses while driving?",
+   "options": [
+    "Always wear them when driving.",
+    "Only wear them during the day.",
+    "Use tinted lenses to reduce glare at night.",
+    "Remove them if visibility is poor."
+   ],
+   "correct_idx": 0,
+   "answer": "Always wear them when driving.",
+   "quote": "If you need to wear glasses or contact lenses for driving, remember to always wear them when you drive.\nAvoid using dark glasses or tinted contact lenses at night, even if you think they help with glare.",
+   "chip": "NM § 6.7 VISION",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "NM § 3.7",
+   "kind": "recall",
+   "prompt": "Under New Mexico law, where is it illegal to park your vehicle?",
+   "options": [
+    "Within 20 feet of a fire station driveway on the opposite side of the street.",
+    "Within 10 feet of a fire hydrant.",
+    "Within 50 feet of a crosswalk at an intersection.",
+    "Within 30 feet of a traffic signal, stop sign, or yield sign."
+   ],
+   "correct_idx": 3,
+   "answer": "Within 30 feet of a traffic signal, stop sign, or yield sign.",
+   "quote": "Do not park:\nin an intersection,\non a crosswalk or sidewalk,\nin a construction area if your vehicle will block traffic,\nwithin 30 ft. of a traffic signal, stop sign or yield sign,\nwithin 25 ft.",
+   "chip": "NM § 3.7 New Mexico Driver Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "NM § 3.7",
+   "kind": "recall",
+   "prompt": "When parking on a hill, how should you position your wheels to prevent your vehicle from rolling downhill into traffic?",
+   "options": [
+    "Turn your wheels sharply away from the curb.",
+    "Turn your wheels sharply towards the side of the road or curb.",
+    "Leave your wheels pointing straight ahead.",
+    "Turn your wheels slightly towards the center of the road."
+   ],
+   "correct_idx": 1,
+   "answer": "Turn your wheels sharply towards the side of the road or curb.",
+   "quote": "When you park on a hill, turn your wheels sharply towards the side of the road or curb. This way,\nif your vehicle starts to roll downhill, it will roll away from traffic.\nNo-Parking Zones--There are many areas where you cannot park.",
+   "chip": "NM § 3.7 New Mexico Driver Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "NM § 3.8",
+   "kind": "recall",
+   "prompt": "What should a driver do to avoid sudden stops that can lead to loss of control?",
+   "options": [
+    "Signal to other drivers only after coming to a complete stop.",
+    "Ignore traffic signals and rely on instinct to stop when necessary.",
+    "Brake quickly when a hazard appears suddenly.",
+    "Anticipate events ahead and adjust speed or change lanes if needed."
+   ],
+   "correct_idx": 3,
+   "answer": "Anticipate events ahead and adjust speed or change lanes if needed.",
+   "quote": "Try to avoid panic stops by seeing events well in advance. By slowing down or changing lanes, you may\nnot have to stop at all and if you do, you can make a more gradual and safer stop.",
+   "chip": "NM § 3.8 New Mexico Driver Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "NM § 3.9",
+   "kind": "recall",
+   "prompt": "When driving in city traffic, how far ahead should a driver look to help avoid sudden stops and make safer decisions?",
+   "options": [
+    "Only to the vehicles directly in front",
+    "Only a few feet ahead",
+    "At least one block ahead",
+    "Just past the next traffic light"
+   ],
+   "correct_idx": 2,
+   "answer": "At least one block ahead",
+   "quote": "In the city, 10 seconds is about one\nblock. When you drive in city traffic, you should try to look at least one block ahead.\nLook to the sides--As other vehicles or pedestrians may cross or enter your path anytime, you should\nlook to the sides to make sure no one is coming.",
+   "chip": "NM § 3.9 Scanning",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "NM § 3.10",
+   "kind": "recall",
+   "prompt": "When changing lanes, what must a driver do before moving into the new lane?",
+   "options": [
+    "Change lanes without checking, as long as the road is clear and there are no visible vehicles in the immediate area.",
+    "Signal for 5 seconds before changing lanes and then move quickly into the new lane, assuming no one is in the lane.",
+    "Check for vehicles in the lane they want to enter, including traffic to the side and behind their vehicle.",
+    "Only look ahead to ensure no vehicles are approaching from the front, and proceed without checking the sides or rear."
+   ],
+   "correct_idx": 2,
+   "answer": "Check for vehicles in the lane they want to enter, including traffic to the side and behind their vehicle.",
+   "quote": "When changing lanes--Whenever you want to change lanes, you must check that there are no vehicles in\nthe lane you want to enter. This means you must check for traffic to the side and behind your vehicle\nbefore you change lanes.",
+   "chip": "NM § 3.10 New Mexico Driver Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "NM § 3.10",
+   "kind": "recall",
+   "prompt": "When turning right at an intersection with a red light, what should a driver do first?",
+   "options": [
+    "Check for pedestrians crossing where the turn will take place before beginning the turn.",
+    "Wait for the light to turn green before looking for pedestrians or oncoming traffic.",
+    "Only check for oncoming traffic from the left, not for pedestrians.",
+    "Assume that all pedestrians have already crossed the street and proceed with the turn."
+   ],
+   "correct_idx": 0,
+   "answer": "Check for pedestrians crossing where the turn will take place before beginning the turn.",
+   "quote": "Do not begin your turn without checking for pedestrians crossing where you\nwill be turning. You may turn right on red unless prohibited.",
+   "chip": "NM § 3.10 New Mexico Driver Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "NM § 3.10",
+   "kind": "recall",
+   "prompt": "When preparing to turn left across oncoming traffic, what should a driver do first?",
+   "options": [
+    "Signal other drivers with hand gestures before turning.",
+    "Look at the dashboard for any warning lights before turning.",
+    "Check the speed limit sign before turning.",
+    "Look for a safe gap in the traffic before turning."
+   ],
+   "correct_idx": 3,
+   "answer": "Look for a safe gap in the traffic before turning.",
+   "quote": "Before you turn left across oncoming traffic, look for a safe gap in the traffic. Look to the street you are\nturning into to make sure that no vehicles or pedestrians are in your path, leaving you stranded in the path\nof oncoming traffic.",
+   "chip": "NM § 3.10 New Mexico Driver Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "NM § 3.10",
+   "kind": "recall",
+   "prompt": "You are stopped at an intersection where your view of a cross street is blocked. What should you do next?",
+   "options": [
+    "Turn on your headlights and wait for the view to clear.",
+    "Honk your horn to signal your presence.",
+    "Stay stopped and wait for the cross street driver to move first.",
+    "Edge forward slowly until you can see the cross street."
+   ],
+   "correct_idx": 3,
+   "answer": "Edge forward slowly until you can see the cross street.",
+   "quote": "If you were stopped and\nyour view of a cross street is blocked, edge forward slowly until you can see. By moving forward slowly,\ncrossing drivers can see the front of your vehicle before you can see them.",
+   "chip": "NM § 3.10 New Mexico Driver Manual",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "NM § 3.11",
+   "kind": "recall",
+   "prompt": "When backing up a vehicle, what should a driver do to improve visibility and safety?",
+   "options": [
+    "Place your right arm on the back of the seat and turn around to look directly through the rear window.",
+    "Rely primarily on the rearview mirror to see directly behind the vehicle, as it provides a clear view of the area directly behind the vehicle.",
+    "Back quickly to reduce the time spent in reverse, which can help maintain control of the vehicle.",
+    "Use the side mirrors to check for objects directly behind the vehicle, as they offer a wide field of view."
+   ],
+   "correct_idx": 0,
+   "answer": "Place your right arm on the back of the seat and turn around to look directly through the rear window.",
+   "quote": "Children or small objects cannot be seen from the\ndriver's seat.\nPlace your right arm on the back of the seat and turn around so that you can look directly through\nthe rear window. Do not depend on your rearview or side mirrors, as you cannot see directly\nbehind your vehicle.",
+   "chip": "NM § 3.11 New Mexico Driver Manual",
+   "section": "rules"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "id": "civics",
+ "name": "Civics Prep",
+ "evalSize": 20,
+ "passPct": 60,
+ "milesGoal": 100,
+ "mock": {
+  "size": 20,
+  "minutes": 0
+ },
+ "sections": [
+  {
+   "id": "principles",
+   "label": "American democracy",
+   "core": true,
+   "exam": 2,
+   "color": "58A6FF"
+  },
+  {
+   "id": "government",
+   "label": "System of government",
+   "core": true,
+   "exam": 6,
+   "color": "4ECDC4"
+  },
+  {
+   "id": "rights",
+   "label": "Rights & duties",
+   "core": true,
+   "exam": 2,
+   "color": "C77DFF"
+  },
+  {
+   "id": "colonial",
+   "label": "Colonial history",
+   "core": true,
+   "exam": 3,
+   "color": "FF8C5A"
+  },
+  {
+   "id": "1800s",
+   "label": "The 1800s",
+   "core": false,
+   "exam": 2,
+   "color": "7FD4F2"
+  },
+  {
+   "id": "recent",
+   "label": "Recent history",
+   "core": true,
+   "exam": 3,
+   "color": "9B8AFB"
+  },
+  {
+   "id": "symbols",
+   "label": "Symbols",
+   "core": false,
+   "exam": 1,
+   "color": "F48FB1"
+  },
+  {
+   "id": "holidays",
+   "label": "Holidays",
+   "core": false,
+   "exam": 1,
+   "color": "FFD166"
+  }
+ ],
+ "books": [
+  {
+   "id": "q128",
+   "label": "Official 128 (2025)",
+   "title": "USCIS 128 Civics Questions (2025 version)",
+   "sub": "official USCIS · 19 pages",
+   "asset": "pack/manuals/2025q.pdf",
+   "prefix": "USCIS §"
+  },
+  {
+   "id": "text",
+   "label": "Source text",
+   "default": true,
+   "prefix": "USCIS §"
+  }
+ ],
+ "strings": {
+  "exam_name": "the USCIS interview",
+  "unit": "pts",
+  "unit_long": "points",
+  "mascot": "🗽",
+  "setup_title": "Aksel",
+  "setup_tagline": "Every answer shows the public source it comes from.",
+  "setup_sub": "Study offline for the naturalization civics test. Right or wrong, every answer shows the exact public text it comes from — and if the public source material doesn't say it, the app tells you straight.",
+  "setup_coverage": "The official 128-question 2025 USCIS civics test. The real test is oral: up to 20 questions, 12 correct to pass. These are multiple-choice practice adaptations, not an exact reproduction of the interview format.",
+  "scope_prompt": "What are you testing for? — tap off what you don't need",
+  "scope_label": "Topics",
+  "doc_desc": "Official civics material",
+  "share_pitch": "Offline USCIS civics prep. Every answer shows the exact official quote it came from. No account, no ads, works fully offline.",
+  "terms": "This app is an independent study aid and does NOT represent a government entity. It is not affiliated with, endorsed by, or sponsored by U.S. Citizenship and Immigration Services (USCIS) or the U.S. Department of Homeland Security (DHS).\n\nFORMAT NOTE: USCIS administers the civics test orally. These multiple-choice items are practice adaptations of the official 2025 questions and answers. Some officeholder and state-specific answers change; those cards point to USCIS test updates rather than being scored.\n\nOfficial Sources:\nUSCIS 2025 Civics Test: https://www.uscis.gov/citizenship-resource-center/naturalization-test-and-study-resources/2025-civics-test",
+  "pass_sub": "that is the real bar — 12 of 20. One step closer.",
+  "goal_line": "$goal cards today — the oath gets closer",
+  "manual_prompt": "The official text itself — the source behind every answer",
+  "manual_hint": "or search the official text",
+  "disclaimer": "This app is an independent study aid and does NOT represent a government entity. It is not affiliated with, endorsed by, or sponsored by U.S. Citizenship and Immigration Services (USCIS) or the U.S. Department of Homeland Security (DHS).",
+  "sources": "USCIS 2025 Civics Test: https://www.uscis.gov/citizenship-resource-center/naturalization-test-and-study-resources/2025-civics-test",
+  "footer_disclaimer": "Independent civics study aid · Does not represent USCIS or any government entity"
+ }
+}

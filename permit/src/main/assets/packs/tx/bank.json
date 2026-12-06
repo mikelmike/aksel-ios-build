@@ -1,0 +1,1631 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "tx_driver_handbook",
+ "sections": {
+  "license": 21,
+  "signs": 16,
+  "rules": 19,
+  "driver": 7,
+  "laws": 10,
+  "conditions": 13,
+  "vehicle": 9
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "TX § 1.3",
+   "kind": "recall",
+   "prompt": "How recently must a Texas Verification of Enrollment and Attendance (VOE) form be dated before applying for a license?",
+   "options": [
+    "If you are turning left onto a one-way street, enter the street in the lane in which you will interfere the least with other traffic",
+    "The VOE may not be dated more than 30 days before the date of application for a license during the school year or more than 60 days during the summer",
+    "The VOE may not be dated more than 60 days before the date of application for a license during the school year or more than 90 days during the summer",
+    "The VOE may not be dated more than 30 days before the date of application for a license during the school year or more than 90 days during the summer"
+   ],
+   "correct_idx": 3,
+   "answer": "The VOE may not be dated more than 30 days before the date of application for a license during the school year or more than 90 days during the summer",
+   "quote": "The VOE may not be dated more than 30 days before the date of application for a\nlicense during the school year or more than 90 days during the summer.",
+   "chip": "TX § 1.3 IDs issued are surrendered",
+   "section": "license"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "TX § 1.4",
+   "kind": "recall",
+   "prompt": "Under Texas graduated licensing, how long must a person hold a restricted motorcycle license before advancing?",
+   "options": [
+    "At least one year",
+    "At least 90 days",
+    "At least six months",
+    "There is no minimum holding time"
+   ],
+   "correct_idx": 3,
+   "answer": "There is no minimum holding time",
+   "quote": "Under the GDL program, there is no minimum time a person\nmust hold a restricted motorcycle license before applying for a Class M license.",
+   "chip": "TX § 1.4 Hardship License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "TX § 1.6",
+   "kind": "recall",
+   "prompt": "What must out-of-state license applicants still meet in Texas?",
+   "options": [
+    "Only the vision requirement",
+    "All other requirements for a first-time applicant",
+    "No additional requirements",
+    "Only the residency requirement"
+   ],
+   "correct_idx": 1,
+   "answer": "All other requirements for a first-time applicant",
+   "quote": "Applicants must meet all other requirements for a first-time (original) applicant.",
+   "chip": "TX § 1.6 Out-of-State License Holders",
+   "section": "license"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "TX § 1.7",
+   "kind": "recall",
+   "prompt": "Who may receive the covered Texas license classes without a commercial license?",
+   "options": [
+    "Only applicants over twenty-one",
+    "Only commercial drivers",
+    "Individuals exempt from obtaining a commercial license",
+    "Only vehicle owners"
+   ],
+   "correct_idx": 2,
+   "answer": "Individuals exempt from obtaining a commercial license",
+   "quote": "Class A, B, C, and M driver licenses are issued to individuals who are exempt from obtaining or not required to obtain a commercial\ndriver license (CDL).",
+   "chip": "TX § 1.7 Classes of Driver Licenses",
+   "section": "license"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "TX § 1.12",
+   "kind": "recall",
+   "prompt": "What must an applicant complete before applying for a Texas Class M license?",
+   "options": [
+    "A commercial driving course",
+    "A written road-test waiver",
+    "A state-approved motorcycle operator training course",
+    "A defensive-driving course only"
+   ],
+   "correct_idx": 2,
+   "answer": "A state-approved motorcycle operator training course",
+   "quote": "Before applying for a Class M license, you must pass a state approved\nmotorcycle operator training course.",
+   "chip": "TX § 1.12 Class M Driver License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "TX § 1.15",
+   "kind": "recall",
+   "prompt": "A veteran applying for a Texas driver license may qualify for a veteran-related benefit. What does the handbook say about the other licensing requirements?",
+   "options": [
+    "The applicant may drive without a license while the benefit is reviewed",
+    "The veteran must still satisfy all other licensing requirements",
+    "No application is required once military service is documented",
+    "Every testing requirement is automatically waived"
+   ],
+   "correct_idx": 1,
+   "answer": "The veteran must still satisfy all other licensing requirements",
+   "quote": "The veteran must meet all other licensing requirements.",
+   "chip": "TX § 1.15 Fees and Driver Licenses for Veterans",
+   "section": "license"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "TX § 1.16",
+   "kind": "recall",
+   "prompt": "What documents must applicants for the covered designation provide?",
+   "options": [
+    "Documents meeting DPS identification-card policy requirements",
+    "Only a birth certificate copy",
+    "Only vehicle insurance records",
+    "Only proof of employment"
+   ],
+   "correct_idx": 0,
+   "answer": "Documents meeting DPS identification-card policy requirements",
+   "quote": "Applicants must provide\ndocuments in accordance with DPS ID card policy requirements.",
+   "chip": "TX § 1.16 Designation on Driver License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "TX § 1.18",
+   "kind": "recall",
+   "prompt": "What legal effect does a donor card have in Texas?",
+   "options": [
+    "It expires after one year",
+    "It is conclusive evidence of the person’s wish to be a donor",
+    "It requires renewal every election",
+    "It is only a nonbinding preference"
+   ],
+   "correct_idx": 1,
+   "answer": "It is conclusive evidence of the person’s wish to be a donor",
+   "quote": "Cards that indicate a person's wish to be a donor shall be conclusive evidence of a decedent's status as a donor\nand serve as consent for organ, tissue, and eye donation.",
+   "chip": "TX § 1.18 Organ Donation",
+   "section": "license"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "TX § 1.20",
+   "kind": "recall",
+   "prompt": "According to the Texas handbook excerpt, how must an applicant submit an application for a driver license?",
+   "options": [
+    "In person",
+    "Only by postal mail",
+    "Only through a mobile app",
+    "By a telephone call alone"
+   ],
+   "correct_idx": 0,
+   "answer": "In person",
+   "quote": "An application for a driver license must be made in person.",
+   "chip": "TX § 1.20 Applying for a Texas Driver License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "TX § 1.24",
+   "kind": "recall",
+   "prompt": "What must a Texas driver's evidence of financial responsibility cover?",
+   "options": [
+    "Evidence of financial responsibility must meet at least the maximum amount required by Texas and cover each motor vehicle the applicant owns that requires maintenance of financial responsibility",
+    "A hardship license (previously known as Minor Restricted Driver License or MRDL) may be issued to a minor who establishes the necessity to drive and may have restrictions based on the qualifying hardship",
+    "Evidence of financial responsibility must meet at least the minimum amount required by Texas and cover each motor vehicle the applicant owns that requires maintenance of financial responsibility",
+    "Evidence of financial responsibility must meet at most the minimum amount required by Texas and cover each motor vehicle the applicant owns that requires maintenance of financial responsibility"
+   ],
+   "correct_idx": 2,
+   "answer": "Evidence of financial responsibility must meet at least the minimum amount required by Texas and cover each motor vehicle the applicant owns that requires maintenance of financial responsibility",
+   "quote": "Evidence of financial responsibility must meet at least the minimum amount required by Texas and cover each motor vehicle the\napplicant owns that requires maintenance of financial responsibility.",
+   "chip": "TX § 1.24 Driver Record",
+   "section": "license"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "TX § 1.25",
+   "kind": "recall",
+   "prompt": "Who must sign the application of a Texas applicant younger than 18?",
+   "options": [
+    "A parent or authorized person under oath as required",
+    "A driving-school instructor only",
+    "Any licensed adult",
+    "The applicant alone"
+   ],
+   "correct_idx": 0,
+   "answer": "A parent or authorized person under oath as required",
+   "quote": "Minors\nIf you are younger than 18 years of age, your application must be\nsigned, under oath, by the parent or guardian with custody.",
+   "chip": "TX § 1.25 For more information on licensing requirements for appli-cants younger than 25 years of age",
+   "section": "license"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "TX § 1.26",
+   "kind": "recall",
+   "prompt": "What score do you need to pass a Texas knowledge exam?",
+   "options": [
+    "Be sure your vehicle can be seen for at least 200 feet from each direction 3",
+    "All licenses issued to persons less than 21 years of age will be marked \"UNDER 21\"",
+    "You must score a grade of 70 percent or better to pass any knowledge exam",
+    "You must score a grade of 80 percent or better to pass any knowledge exam"
+   ],
+   "correct_idx": 2,
+   "answer": "You must score a grade of 70 percent or better to pass any knowledge exam",
+   "quote": "Class A or Class B - Rules exam for operators of Class A and Class B vehicles\nYou must score a grade of 70 percent or better to pass any knowledge exam.",
+   "chip": "TX § 1.26 Class C - Knowledge exam for all original applicants",
+   "section": "license"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "TX § 1.27",
+   "kind": "recall",
+   "prompt": "If an applicant is not eligible to drive in Texas, who must drive the test vehicle to the driver-license office?",
+   "options": [
+    "Any passenger over sixteen",
+    "The applicant only",
+    "A vehicle dealer",
+    "A licensed driver"
+   ],
+   "correct_idx": 3,
+   "answer": "A licensed driver",
+   "quote": "If you are not eligible to drive in Texas, a licensed driver must drive the car to the driver license office and exam area.",
+   "chip": "TX § 1.27 Description of the Driving Exam",
+   "section": "license"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "TX § 1.29",
+   "kind": "recall",
+   "prompt": "During a traffic stop, what will the officer determine?",
+   "options": [
+    "Whether the driver has a passport",
+    "Whether the vehicle was purchased in Texas",
+    "Whether the driver is a vehicle owner",
+    "Whether the driver has a valid driver license as required"
+   ],
+   "correct_idx": 3,
+   "answer": "Whether the driver has a valid driver license as required",
+   "quote": "During a stop, a law enforcement officer will determine if you have a valid driver license as required.",
+   "chip": "TX § 1.29 Penalties for Driving Without a License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "TX § 1.31",
+   "kind": "recall",
+   "prompt": "How soon must a Texas change of address be reported to DPS?",
+   "options": [
+    "Within one year",
+    "Within 60 days",
+    "Within 30 days",
+    "Within 10 days"
+   ],
+   "correct_idx": 2,
+   "answer": "Within 30 days",
+   "quote": "A change of address must be reported to DPS within 30 days.",
+   "chip": "TX § 1.31 Removing or Adding Restrictions",
+   "section": "license"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "TX § 1.38",
+   "kind": "recall",
+   "prompt": "What applies to the listed out-of-state Texas licensees?",
+   "options": [
+    "They are not eligible to renew by mail and must renew as directed",
+    "They may never renew",
+    "They are automatically renewed",
+    "They may renew by telephone"
+   ],
+   "correct_idx": 0,
+   "answer": "They are not eligible to renew by mail and must renew as directed",
+   "quote": "The following individuals who are out-of-state are not eligible to renew by mail and must renew in-person.",
+   "chip": "TX § 1.38 Out-of-State Texas Licensees",
+   "section": "license"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "TX § 1.44",
+   "kind": "recall",
+   "prompt": "When is a reinstatement fee required in Texas?",
+   "options": [
+    "Only after collisions",
+    "Only after speeding convictions",
+    "For all discretionary suspensions and revocations",
+    "Only for expired licenses"
+   ],
+   "correct_idx": 2,
+   "answer": "For all discretionary suspensions and revocations",
+   "quote": "A reinstatement fee is required for all discretionary suspensions and revocations.",
+   "chip": "TX § 1.44 Administrative Suspensions and Revocations",
+   "section": "license"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "TX § 1.47",
+   "kind": "recall",
+   "prompt": "What reinstatement fee applies to all ALR suspensions?",
+   "options": [
+    "$50",
+    "$250",
+    "$100",
+    "$125"
+   ],
+   "correct_idx": 3,
+   "answer": "$125",
+   "quote": "A $125 reinstatement fee is required for all ALR suspensions.",
+   "chip": "TX § 1.47 Failure to pay a fine or juvenile contempt,",
+   "section": "license"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "TX § 1.50",
+   "kind": "recall",
+   "prompt": "What licensing consequence follows failure of a classified sex offender to renew annually as required?",
+   "options": [
+    "A license denial or cancellation under the stated rule",
+    "Automatic reinstatement",
+    "A warning only",
+    "A reduction in renewal fees"
+   ],
+   "correct_idx": 0,
+   "answer": "A license denial or cancellation under the stated rule",
+   "quote": "Failure to renew their license annually as required (classified sex offender)\n\nDenials\nDPS is authorized to deny the issuance of a driver license to a person who is ineligible to receive a license in this state.",
+   "chip": "TX § 1.50 Chemically dependent",
+   "section": "license"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "TX § 1.54",
+   "kind": "recall",
+   "prompt": "What penalty applies in Texas to an alcohol offense committed by a minor at least 17 but under 21 years of age?",
+   "options": [
+    "Offense (At least 17 years of age but less than 21) Class B misdemeanor punishable by a fine of $250 to $2,000; minor may also be required to attend an alcohol awareness course",
+    "If an officer reasonably believes that you have a weapon, the officer can conduct a pat down search of your person and the immediate area around you, including areas of your vehicle",
+    "Offense (At least 15 years of age but less than 21) Class B misdemeanor punishable by a fine of $250 to $2,000; minor may also be required to attend an alcohol awareness course",
+    "Offense (At least 17 years of age but less than 18) Class B misdemeanor punishable by a fine of $250 to $2,000; minor may also be required to attend an alcohol awareness course"
+   ],
+   "correct_idx": 0,
+   "answer": "Offense (At least 17 years of age but less than 21) Class B misdemeanor punishable by a fine of $250 to $2,000; minor may also be required to attend an alcohol awareness course",
+   "quote": "3rd offense\n(At least 17 years of age\nbut less than 21)\nClass B misdemeanor punishable by a fine of $250 to $2,000; minor may also be required to attend an alcohol\nawareness course.",
+   "chip": "TX § 1.54 Offense Penalty",
+   "section": "license"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "TX § 1.56",
+   "kind": "recall",
+   "prompt": "What restriction applies to a Texas occupational (essential need) license?",
+   "options": [
+    "Bicyclists are not restricted to the right lane of traffic",
+    "A $125 reinstatement fee is required for all ALR suspensions",
+    "Should you need to use the horn, tap the horn; do not hold down the horn",
+    "An occupational license may not be issued to drive a commercial motor vehicle"
+   ],
+   "correct_idx": 3,
+   "answer": "An occupational license may not be issued to drive a commercial motor vehicle",
+   "quote": "An occupational license may not be issued to drive a\ncommercial motor vehicle.",
+   "chip": "TX § 1.56 Offense Penalty",
+   "section": "license"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "TX § 2.2",
+   "kind": "recall",
+   "prompt": "What must drivers do when signs and signals control an intersection?",
+   "options": [
+    "Obey them",
+    "Follow other vehicles instead",
+    "Obey signs only at night",
+    "Choose whichever control is easier"
+   ],
+   "correct_idx": 0,
+   "answer": "Obey them",
+   "quote": "When signs and signals control traffic at an intersection, you must obey them.",
+   "chip": "TX § 2.2 Intersections Controlled by Signs and Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "TX § 2.5",
+   "kind": "recall",
+   "prompt": "What must drivers do when an officer directs traffic contrary to signs or signals?",
+   "options": [
+    "Follow the officer only in emergencies",
+    "Stop until the signal changes",
+    "Obey the signal instead",
+    "Obey the officer at all times"
+   ],
+   "correct_idx": 3,
+   "answer": "Obey the officer at all times",
+   "quote": "You must obey a law enforcement officer at all times when they are directing traffic even if he/she is\ntelling you to do something which is ordinarily considered against the law.",
+   "chip": "TX § 2.5 Traffic Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "TX § 2.6",
+   "kind": "recall",
+   "prompt": "At a flashing red light, where must a driver stop when safely possible?",
+   "options": [
+    "After crossing the intersection",
+    "Before entering the nearest crosswalk at the intersection",
+    "Beside the traffic signal",
+    "In the center of the crosswalk"
+   ],
+   "correct_idx": 1,
+   "answer": "Before entering the nearest crosswalk at the intersection",
+   "quote": "You must STOP\nbefore entering the nearest crosswalk at the intersection if you can do so safely.",
+   "chip": "TX § 2.6 A Flashing Red Light",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "TX § 2.7",
+   "kind": "recall",
+   "prompt": "What must a driver do before turning left on a flashing yellow arrow?",
+   "options": [
+    "Yield only to vehicles from the right",
+    "Proceed with complete priority",
+    "Yield the right-of-way to oncoming traffic and pedestrians",
+    "Stop and wait for a green arrow"
+   ],
+   "correct_idx": 2,
+   "answer": "Yield the right-of-way to oncoming traffic and pedestrians",
+   "quote": "A flashing yellow arrow allows a driver to turn left, but the driver must yield the right-of-way to\noncoming traffic.",
+   "chip": "TX § 2.7 A Flashing Yellow Arrow For Left-Turns",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "TX § 2.9",
+   "kind": "recall",
+   "prompt": "When turning left on green, which traffic must be yielded to?",
+   "options": [
+    "Traffic approaching from the opposite direction",
+    "Only traffic approaching from the right",
+    "No traffic when the light is green",
+    "Only vehicles already turning left"
+   ],
+   "correct_idx": 0,
+   "answer": "Traffic approaching from the opposite direction",
+   "quote": "However, you must yield the right-of-way to all traffic that is approaching from the\nopposite direction before turning.",
+   "chip": "TX § 2.9 Left Turn on Green",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "TX § 2.13",
+   "kind": "recall",
+   "prompt": "Why must warning signs be observed?",
+   "options": [
+    "For safety, and disregarding them may be a traffic violation",
+    "Only because they are recommended",
+    "Only outside city limits",
+    "Only when workers are present"
+   ],
+   "correct_idx": 0,
+   "answer": "For safety, and disregarding them may be a traffic violation",
+   "quote": "Not only must warning signs be observed for safety reasons\nbut to disregard them may be a traffic violation.",
+   "chip": "TX § 2.13 Warning Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "TX § 2.19",
+   "kind": "recall",
+   "prompt": "What does the \"T\" intersection sign mean in Texas?",
+   "options": [
+    "Go slow enough to keep complete control of your vehicle",
+    "You are approaching a \"T\" intersection and must turn left or right",
+    "If the minor is under 18, the parent may be required to also attend the course",
+    "After 90 days or three failed exams, a new application and fee will be required"
+   ],
+   "correct_idx": 1,
+   "answer": "You are approaching a \"T\" intersection and must turn left or right",
+   "quote": "You are approaching a \"T\" intersection and must turn left or right.",
+   "chip": "TX § 2.19 Sign Description",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "TX § 2.24",
+   "kind": "recall",
+   "prompt": "How must drivers treat regulatory signs?",
+   "options": [
+    "Obey them only in work zones",
+    "Obey them in the same manner as traffic laws",
+    "Follow them only when police are present",
+    "Treat them as guidance only"
+   ],
+   "correct_idx": 1,
+   "answer": "Obey them in the same manner as traffic laws",
+   "quote": "Drivers must obey all regulatory signs in the same manner as traffic laws.",
+   "chip": "TX § 2.24 Regulatory and Warning Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "TX § 2.30",
+   "kind": "recall",
+   "prompt": "What protection applies while turning left on the covered green-arrow signal?",
+   "options": [
+    "Oncoming traffic must stop for vehicles at the intersection",
+    "Other vehicles may proceed through red",
+    "No yielding is ever required",
+    "Pedestrians always have priority over the arrow"
+   ],
+   "correct_idx": 0,
+   "answer": "Oncoming traffic must stop for vehicles at the intersection",
+   "quote": "While turning left, you are protected\nfrom oncoming traffic that must stop for\nvehicles at an intersection.",
+   "chip": "TX § 2.30 Vehicles facing the signal with the green arrow may proceed safely into the intersection",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "TX § 2.31",
+   "kind": "recall",
+   "prompt": "When may vehicles use the road shoulder?",
+   "options": [
+    "For ordinary passing",
+    "For faster travel in congestion",
+    "For parking at any time",
+    "Only for required stops such as breakdown, tire trouble, or emergency use"
+   ],
+   "correct_idx": 3,
+   "answer": "Only for required stops such as breakdown, tire trouble, or emergency use",
+   "quote": "should only be used by vehicles required\nto stop because of mechanical breakdown, tire trouble, lack of fuel, or other\nemergencies.",
+   "chip": "TX § 2.31 This designates the shoulder of the road should only be used by vehicles required to stop",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "TX § 2.32",
+   "kind": "recall",
+   "prompt": "What does the plaque below this stop sign mean?",
+   "options": [
+    "Only traffic on the minor road must stop",
+    "All approaching traffic at the intersection must stop",
+    "Traffic may proceed without stopping after yielding",
+    "Only left-turning traffic must stop"
+   ],
+   "correct_idx": 1,
+   "answer": "All approaching traffic at the intersection must stop",
+   "quote": "advising that all approaching traffic to this\nintersection must stop before proceeding\nin the order you arrived.",
+   "chip": "TX § 2.32 These signs are added to a stop sign advising that all approaching traffic to this intersection",
+   "section": "signs",
+   "image": "sign_stop_all_way.png"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "TX § 2.49",
+   "kind": "recall",
+   "prompt": "Where stop lines are missing, where must a driver stop when required?",
+   "options": [
+    "Before the crosswalk",
+    "After entering the crosswalk",
+    "Inside the intersection",
+    "Beside the traffic signal"
+   ],
+   "correct_idx": 0,
+   "answer": "Before the crosswalk",
+   "quote": "At intersections where stop lines are missing, you must stop before the crosswalk when required to stop by traffic signs,\ntraffic signals, or pedestrians in the crosswalk.",
+   "chip": "TX § 2.49 Solid and Broken Lines",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "TX § 2.50",
+   "kind": "recall",
+   "prompt": "What does a white stop line require?",
+   "options": [
+    "Stop beyond the crosswalk",
+    "Stop with the front wheels on the line",
+    "Stop behind the stop line",
+    "Stop only if pedestrians are present"
+   ],
+   "correct_idx": 2,
+   "answer": "Stop behind the stop line",
+   "quote": "Where these lines are present, you are required to\nstop behind the stop line.",
+   "chip": "TX § 2.50 White Stop Lines",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "TX § 2.51",
+   "kind": "recall",
+   "prompt": "What do double solid white lines prohibit?",
+   "options": [
+    "Driving beside them",
+    "Crossing them",
+    "Turning near them",
+    "Driving under the speed limit"
+   ],
+   "correct_idx": 1,
+   "answer": "Crossing them",
+   "quote": "Crossing is prohibited where there is a pavement marking of double solid white lines.",
+   "chip": "TX § 2.51 Solid Lines",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "TX § 2.57",
+   "kind": "recall",
+   "prompt": "What must drivers do with instructions from a flag person?",
+   "options": [
+    "Obey them",
+    "Treat them as optional suggestions",
+    "Ignore them when signs disagree",
+    "Obey them only in construction zones"
+   ],
+   "correct_idx": 0,
+   "answer": "Obey them",
+   "quote": "A flag person's instructions must be obeyed.",
+   "chip": "TX § 2.57 Flag Person",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "TX § 2.60",
+   "kind": "recall",
+   "prompt": "Where may the slow-moving-vehicle emblem be used?",
+   "options": [
+    "Only on a slow-moving vehicle",
+    "On any vehicle traveling slowly",
+    "On trailers parked at residences",
+    "On bicycles and pedestrians"
+   ],
+   "correct_idx": 0,
+   "answer": "Only on a slow-moving vehicle",
+   "quote": "The use of this emblem is prohibited on anything other than a slow-moving vehicle.",
+   "chip": "TX § 2.60 Slow-Moving Vehicle Emblem",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "TX § 3.0",
+   "kind": "recall",
+   "prompt": "What general right-of-way principle applies to Texas drivers sharing the road?",
+   "options": [
+    "At times, a driver must yield to others",
+    "Stop at all stop signs and red lights",
+    "The shared lane marking may be used to: 1",
+    "Be prepared to stop if animals appear"
+   ],
+   "correct_idx": 0,
+   "answer": "At times, a driver must yield to others",
+   "quote": "At times, a driver must yield to others.",
+   "chip": "TX § 3.0 Overview",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "TX § 3.3",
+   "kind": "recall",
+   "prompt": "If you are driving on an unpaved road that intersects with a paved road, what must you do?",
+   "options": [
+    "You must yield the right-of-way to police cars, fire trucks, ambulances, and other emergency vehicles sounding a siren, bell, or flashing red light",
+    "After you have passed all applicable exams, you will be issued a temporary license, which you may use for 45 days or until you receive your permanent license in the mail",
+    "Yield the right-of-way to vehicles traveling on the paved road",
+    "Have been enrolled for at least 45 days and are enrolled at the time of application in a program to prepare individuals to pass the high school equivalency exam"
+   ],
+   "correct_idx": 2,
+   "answer": "Yield the right-of-way to vehicles traveling on the paved road",
+   "quote": "If you are driving on an unpaved road that intersects with a paved road, you must yield the right-of-way to\nvehicles traveling on the paved road.",
+   "chip": "TX § 3.3 Unpaved Road Intersecting a Paved Road",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "TX § 3.4",
+   "kind": "recall",
+   "prompt": "At a T-intersection, what must a driver on the street that ends do?",
+   "options": [
+    "Proceed if no stop sign is posted",
+    "Yield only to vehicles turning left",
+    "Enter first because the road is ending",
+    "Yield to traffic on the through street before entering"
+   ],
+   "correct_idx": 3,
+   "answer": "Yield to traffic on the through street before entering",
+   "quote": "T-Intersection\nWhen approaching an intersection of a through street traveling from a street that ends at the intersection,\nyou must stop and yield the right-of-way to vehicles on the through street.",
+   "chip": "TX § 3.4 Private Roads and Driveways",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "TX § 3.7",
+   "kind": "recall",
+   "prompt": "When must you stop at a railroad grade crossing in Texas?",
+   "options": [
+    "If a stop cannot be made safely, then you may proceed cautiously through the intersection before the light changes to red",
+    "You are required to stop at a railroad grade crossing and remain stopped until allowed to proceed or it is safe to proceed",
+    "If an individual fails to provide evidence of financial responsibility when required, he/she may receive a citation",
+    "Spotlight Spotlights must be turned off for a vehicle approaching from the opposite direction"
+   ],
+   "correct_idx": 1,
+   "answer": "You are required to stop at a railroad grade crossing and remain stopped until allowed to proceed or it is safe to proceed",
+   "quote": "An approaching train is visible and in close proximity to the crossing\n\nYou are required to stop at a railroad grade crossing and remain stopped until allowed to proceed or it is safe to proceed.",
+   "chip": "TX § 3.7 Railroad Grade Crossings",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "TX § 3.10",
+   "kind": "recall",
+   "prompt": "What must Texas drivers do when approached by emergency vehicles sounding a siren or flashing red lights?",
+   "options": [
+    "Evidence of financial responsibility for the vehicle being registered must be presented at the time of registration",
+    "You must yield the right-of-way to police cars, fire trucks, ambulances, and other emergency vehicles sounding a siren, bell, or flashing red light",
+    "The ENS sign includes: Emergencies and safety concerns at the grade crossing should be reported by using the information on the ENS sign",
+    "If you are not issued a driver license then the licensed driver must also drive you away from the driver license office"
+   ],
+   "correct_idx": 1,
+   "answer": "You must yield the right-of-way to police cars, fire trucks, ambulances, and other emergency vehicles sounding a siren, bell, or flashing red light",
+   "quote": "You must yield the right-of-way to police cars, fire trucks, ambulances, and other emergency vehicles sounding a siren, bell, or flashing red light.",
+   "chip": "TX § 3.10 Yield Right-of-Way to Emergency Vehicles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "TX § 3.12",
+   "kind": "recall",
+   "prompt": "What must you do when approaching a Texas school bus displaying alternately flashing red lights?",
+   "options": [
+    "Using a four-second following interval is the best practice for a beginning or less experienced driver",
+    "Stop",
+    "If an individual fails to provide evidence of financial responsibility when required, he/she may receive a citation",
+    "A person who fails to obey the law regarding railroad grade crossings is subject to a fine of $50 to $200"
+   ],
+   "correct_idx": 1,
+   "answer": "Stop",
+   "quote": "If you approach a school\nbus from either direction and the bus is displaying alternately flashing red lights, you must stop.",
+   "chip": "TX § 3.12 Yield Right-of-Way to School Buses",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "TX § 3.19",
+   "kind": "recall",
+   "prompt": "When limited sight distance makes passing hazardous in Texas, what is the rule?",
+   "options": [
+    "If a train is approaching, remain stopped until the train passes and the lights stop flashing",
+    "The distance you can see ahead is so limited that passing another vehicle is hazardous and you may not pass",
+    "Driver license or ID card holders who do not have a social security number or photo on file 8",
+    "The license is generally valid for eight years and costs $32 plus a $1 administrative fee"
+   ],
+   "correct_idx": 1,
+   "answer": "The distance you can see ahead is so limited that passing another vehicle is hazardous and you may not pass",
+   "quote": "Do Not Cross Yellow Lines: The distance\nyou can see ahead is so limited that passing another vehicle is hazardous and you\nmay not pass.",
+   "chip": "TX § 3.19 If you wish to turn at an intersection where this sign",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "TX § 3.23",
+   "kind": "recall",
+   "prompt": "When returning to your original lane after passing another vehicle in Texas, what should you avoid?",
+   "options": [
+    "If you must make a call, pull safely off the road and make the call",
+    "Driver license holders who are 79 years of age or older 7",
+    "Saving your life is as simple as choosing an alternate route",
+    "Avoid cutting in too quickly if you must return to your original lane"
+   ],
+   "correct_idx": 3,
+   "answer": "Avoid cutting in too quickly if you must return to your original lane",
+   "quote": "Avoid cutting in too quickly if you must return to your original lane.",
+   "chip": "TX § 3.23 Basic Safety Rules When You Are Passing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "TX § 3.39",
+   "kind": "recall",
+   "prompt": "What parking action is prohibited near disability access?",
+   "options": [
+    "Blocking an access or curb ramp",
+    "Stopping briefly with hazard lights on a quiet street",
+    "Parking in a normal marked space",
+    "Parking outside the striped access aisle"
+   ],
+   "correct_idx": 0,
+   "answer": "Blocking an access or curb ramp",
+   "quote": "You may not block an access or curb ramp.",
+   "chip": "TX § 3.39 Disabled Parking",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "TX § 3.40",
+   "kind": "recall",
+   "prompt": "Before a vehicle can be operated, what must happen with the key or start-control device?",
+   "options": [
+    "It may remain inside a nearby building",
+    "It must be placed in the ignition or physically present as required",
+    "It must be hidden outside the vehicle",
+    "It may be shared after the engine starts"
+   ],
+   "correct_idx": 1,
+   "answer": "It must be placed in the ignition or physically present as required",
+   "quote": "Before the\nvehicle can be operated, the key must be placed in the ignition or must be physically present in the vehicle.",
+   "chip": "TX § 3.40 Unattended Motor Vehicle",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "TX § 3.42",
+   "kind": "recall",
+   "prompt": "How close to the right-hand curb or roadway edge must you park on a two-way street in Texas?",
+   "options": [
+    "On a roadway that allows two-way traffic, the driver must park with the vehicle's right-hand wheels within 18 inches of the right-hand curb or edge of the roadway",
+    "On a roadway that allows two-way traffic, the driver must park with the vehicle's right-hand wheels within 16 inches of the right-hand curb or edge of the roadway",
+    "Part 1: The Knowledge exam As part of the Less Tears More Years Act, all applicants younger than 25 years of age are required to take a driver education course to apply for a driver license",
+    "A person who refuses to give a blood or breath specimen for analysis will have their driver license suspended for 180 days or up to 730 days for subsequent offenses"
+   ],
+   "correct_idx": 0,
+   "answer": "On a roadway that allows two-way traffic, the driver must park with the vehicle's right-hand wheels within 18 inches of the right-hand curb or edge of the roadway",
+   "quote": "two-way traffic, the\ndriver must park with\nthe vehicles right-hand\nwheels within 18 inches\nof the right-hand curb\nor edge of the roadway.",
+   "chip": "TX § 3.42 On a roadway that allows two-way traffic two-way traffic",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "TX § 3.47",
+   "kind": "recall",
+   "prompt": "What must drivers do during heavy traffic, bad weather, low visibility, or other poor conditions?",
+   "options": [
+    "Maintain the posted speed exactly",
+    "Drive faster to reduce exposure time",
+    "Use the maximum legal speed",
+    "Reduce speed as conditions require"
+   ],
+   "correct_idx": 3,
+   "answer": "Reduce speed as conditions require",
+   "quote": "During periods of heavy traffic, bad weather, low visibility, or other poor driving conditions, you must adjust your speed and following distance to help avoid crashes.",
+   "chip": "TX § 3.47 Speed Limits",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "TX § 3.48",
+   "kind": "recall",
+   "prompt": "What must Texas drivers do when passing stopped mail, delivery, or trash-collection vehicles?",
+   "options": [
+    "Drivers must proceed with caution, and, if possible, change lanes after safely passing one of these vehicles on the road",
+    "You are required to stop at a railroad grade crossing and remain stopped until allowed to proceed or it is safe to proceed",
+    "Drivers must proceed with caution, and, if possible, change lanes before safely passing one of these vehicles on the road",
+    "In Texas, a highway is defined as the width between the boundary lines of a publicly maintained way, any part of which is open to the public for vehicular travel"
+   ],
+   "correct_idx": 2,
+   "answer": "Drivers must proceed with caution, and, if possible, change lanes before safely passing one of these vehicles on the road",
+   "quote": "Drivers must proceed with caution, and, if possible, change lanes before safely\npassing one of these vehicles on the road.",
+   "chip": "TX § 3.48 Slow Down or Move Over",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "TX § 3.49",
+   "kind": "recall",
+   "prompt": "What does Texas law say about street racing?",
+   "options": [
+    "It is legal with a certified helmet",
+    "It is illegal and can cause serious injuries or fatalities",
+    "It is legal on rural roads",
+    "It is illegal only when alcohol is involved"
+   ],
+   "correct_idx": 1,
+   "answer": "It is illegal and can cause serious injuries or fatalities",
+   "quote": "Street racing, also known as drag racing, is illegal and can result in serious injuries or fatalities.",
+   "chip": "TX § 3.49 Street Racing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "TX § 3.51",
+   "kind": "recall",
+   "prompt": "Who may display a white cane on a public street or highway?",
+   "options": [
+    "Only persons who are legally blind or otherwise authorized",
+    "Any pedestrian may display one",
+    "Any crossing guard may display one",
+    "No pedestrian may ever display one"
+   ],
+   "correct_idx": 0,
+   "answer": "Only persons who are legally blind or otherwise authorized",
+   "quote": "Others must not display a white cane on\nany public street or highway.",
+   "chip": "TX § 3.51 Laws and Safety Tips for Pedestrians",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "TX § 3.52",
+   "kind": "recall",
+   "prompt": "What precautions must a driver take around pedestrians crossing or attempting to cross?",
+   "options": [
+    "Only slow down when children are present",
+    "Sound the horn and maintain speed",
+    "Yield only inside signalized intersections",
+    "The precautions necessary to avoid injuring or endangering them"
+   ],
+   "correct_idx": 3,
+   "answer": "The precautions necessary to avoid injuring or endangering them",
+   "quote": "A driver shall take the necessary pre-cautions to avoid injuring or endangering a pedestrian\ncrossing or attempting to cross the street.",
+   "chip": "TX § 3.52 Laws and Safety Tips for Motorists",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "TX § 3.53",
+   "kind": "recall",
+   "prompt": "How must Texas bicyclists signal a turn?",
+   "options": [
+    "An autocycle, defined as a motor vehicle, other than a tractor, that is: Designed to not have more than three wheels on the ground when moving",
+    "Space is also provided on the card to allow individuals to voluntarily indicate if a health condition exists that may impede communication with a peace officer",
+    "By using their arms — left arm pointing up or right arm horizontal for a right turn, left arm horizontal for a left turn",
+    "A steady downward green arrow means a driver is permitted to drive in the lane over which the arrow signal is located"
+   ],
+   "correct_idx": 2,
+   "answer": "By using their arms — left arm pointing up or right arm horizontal for a right turn, left arm horizontal for a left turn",
+   "quote": "Bicyclists must signal a turn or stop by:\na.",
+   "chip": "TX § 3.53 Bicycle Traffic Laws",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "TX § 3.54",
+   "kind": "recall",
+   "prompt": "What lighting equipment must a Texas bicycle have for nighttime operation?",
+   "options": [
+    "A front lamp emitting white light visible from at least 200 feet and a red rear reflector visible from 50 to 300 feet",
+    "The license will be renewed and will be valid to expiration date shown or until 90 days after your return to Texas, whichever comes first",
+    "A front lamp emitting white light visible from at least 500 feet and a red rear reflector visible from 75 to 300 feet",
+    "A front lamp emitting white light visible from at least 500 feet and a red rear reflector visible from 50 to 300 feet"
+   ],
+   "correct_idx": 3,
+   "answer": "A front lamp emitting white light visible from at least 500 feet and a red rear reflector visible from 50 to 300 feet",
+   "quote": "Every bicycle used at nighttime must be equipped with:\na.",
+   "chip": "TX § 3.54 Bicycles Must Be Properly Equipped",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "TX § 3.55",
+   "kind": "recall",
+   "prompt": "When may bicyclists be required to wear helmets?",
+   "options": [
+    "Only on interstate highways",
+    "When required by applicable local law",
+    "Never in Texas",
+    "Only when riding at night"
+   ],
+   "correct_idx": 1,
+   "answer": "When required by applicable local law",
+   "quote": "You may be required by law to wear a helmet depending on your local laws.",
+   "chip": "TX § 3.55 Bicycle Safety Guidelines",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "TX § 4.1",
+   "kind": "recall",
+   "prompt": "Who must use safety belts in a Texas passenger vehicle?",
+   "options": [
+    "Only front-seat occupants",
+    "Only passengers under eighteen",
+    "The driver and all passengers regardless of age",
+    "Only the driver"
+   ],
+   "correct_idx": 2,
+   "answer": "The driver and all passengers regardless of age",
+   "quote": "The driver and all passengers, regardless of age, in a passenger vehicle are required to use safety belts if occupying a seat in a vehicle\nequipped with a safety belt.",
+   "chip": "TX § 4.1 Safety Belts",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "TX § 4.10",
+   "kind": "recall",
+   "prompt": "If you are lawfully arrested, what must you do?",
+   "options": [
+    "Running board courtesy lights One running board courtesy light is permitted on each side; must show amber or white light without a glare",
+    "If you are lawfully arrested, you are also required to give your name, residence address, and date of birth",
+    "Make sure you and your passengers are traveling in a vehicle that is safe and in good working order",
+    "Blind, partially blind, or disabled individuals may carry a white cane while walking"
+   ],
+   "correct_idx": 1,
+   "answer": "If you are lawfully arrested, you are also required to give your name, residence address, and date of birth",
+   "quote": "If you are lawfully arrested, you are also required to give your name, residence\naddress, and date of birth.",
+   "chip": "TX § 4.10 Obligations, Responsibilities, Courtesy and Safety",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "TX § 4.17",
+   "kind": "recall",
+   "prompt": "Where must an EPAMD be ridden on a Texas public roadway?",
+   "options": [
+    "A fully loaded tractor-trailer may take more than 400 feet to completely stop, well over the length of a football field",
+    "When operated on a public roadway, an EPAMD shall be ridden as close as practicable to the right-hand edge",
+    "Even then, there are certain conditions that allow a bicyclist to take the full lane",
+    "The penalties for driving a motor vehicle while your license is invalid are listed below"
+   ],
+   "correct_idx": 1,
+   "answer": "When operated on a public roadway, an EPAMD shall be ridden as close as practicable to the right-hand edge",
+   "quote": "When so directed by a traffic control device or law enforcement officer\nWhen operated on a public roadway, an EPAMD shall be ridden as close as practicable to the right-hand edge.",
+   "chip": "TX § 4.17 The ability to be propelled by human power alone",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "TX § 4.19",
+   "kind": "recall",
+   "prompt": "Why must cargo and loose materials be secured?",
+   "options": [
+    "To prevent them from falling or spilling onto the roadway",
+    "To reduce insurance costs",
+    "To improve fuel economy only",
+    "To avoid exceeding vehicle weight only"
+   ],
+   "correct_idx": 0,
+   "answer": "To prevent them from falling or spilling onto the roadway",
+   "quote": "To prevent cargo or loose materials from falling or spilling from a car, truck, trailer, etc. onto the road and causing a crash or damage\nto the roads, drivers must comply with certain state requirements.",
+   "chip": "TX § 4.19 Transporting Cargo and Materials",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "TX § 4.20",
+   "kind": "recall",
+   "prompt": "What approval applies to required trailer safety chains?",
+   "options": [
+    "Any rope or chain may be used",
+    "One chain is always sufficient",
+    "Their type and manner of attachment must be approved by DPS",
+    "They need approval only for commercial trailers"
+   ],
+   "correct_idx": 2,
+   "answer": "Their type and manner of attachment must be approved by DPS",
+   "quote": "The types of safety chains and the manner of attachment must be approved by DPS.",
+   "chip": "TX § 4.20 Safety Chains",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "TX § 4.23",
+   "kind": "recall",
+   "prompt": "How does an ignition-interlock device operate?",
+   "options": [
+    "The vehicle starts only after a password is entered",
+    "The device starts the vehicle automatically",
+    "The driver must exhale into the device to start the vehicle",
+    "The driver must scan a fingerprint"
+   ],
+   "correct_idx": 2,
+   "answer": "The driver must exhale into the device to start the vehicle",
+   "quote": "A driver must exhale into the device to start the vehicle.",
+   "chip": "TX § 4.23 Driving with Disability Program",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "TX § 4.28",
+   "kind": "recall",
+   "prompt": "What does restriction code E on a Texas CDL mean?",
+   "options": [
+    "No manual transmission equipped CMV",
+    "Keep the victim(s) comfortable",
+    "An EPAMD may be operated on: 1",
+    "Physician signed form required"
+   ],
+   "correct_idx": 0,
+   "answer": "No manual transmission equipped CMV",
+   "quote": "F Must hold valid learner license to MM/DD/YY\nG TRC 545.424 applies until MM/DD/YY\nH Vehicle not to exceed 26,000 lbs.",
+   "chip": "TX § 4.28 E No manual transmission equipped CMV",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "TX § 5.2",
+   "kind": "recall",
+   "prompt": "What can result from refusing required medical information or examinations?",
+   "options": [
+    "Only a small administrative fine",
+    "Automatic permanent revocation in every case",
+    "No consequence if driving is unaffected",
+    "License action under the medical-advisory rules"
+   ],
+   "correct_idx": 3,
+   "answer": "License action under the medical-advisory rules",
+   "quote": "Failure to provide medical information or undergo examinations required by the medical advisory board (MAB).",
+   "chip": "TX § 5.2 Causing a serious crash while driving a motor vehicle",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "TX § 5.5",
+   "kind": "recall",
+   "prompt": "What insurance must Texas motor-vehicle owners or operators carry?",
+   "options": [
+    "Full collision coverage in every case",
+    "Coverage only when driving outside Texas",
+    "Insurance only for financed vehicles",
+    "At least the minimum required amount of liability insurance"
+   ],
+   "correct_idx": 3,
+   "answer": "At least the minimum required amount of liability insurance",
+   "quote": "All owners and/or operators of motor vehicles in Texas must\nhave at least the minimum amount of liability insurance.",
+   "chip": "TX § 5.5 The Liability Insurance Law",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "TX § 5.6",
+   "kind": "recall",
+   "prompt": "Can an image on a wireless communication device serve as evidence of financial responsibility?",
+   "options": [
+    "Yes, if it includes the required information",
+    "No, paper proof is always required",
+    "Yes, even without insurance details",
+    "Only if the officer approves it"
+   ],
+   "correct_idx": 0,
+   "answer": "Yes, if it includes the required information",
+   "quote": "An image displayed on a wireless communication device that includes the information required in a standard insurance form.",
+   "chip": "TX § 5.6 Evidence of Financial Responsibility",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "TX § 5.7",
+   "kind": "recall",
+   "prompt": "What may follow conviction for driving without sufficient evidence of financial responsibility?",
+   "options": [
+    "The penalties stated by Texas financial-responsibility law",
+    "No penalty if insurance existed elsewhere",
+    "Only a warning for a first offense",
+    "Automatic vehicle destruction"
+   ],
+   "correct_idx": 0,
+   "answer": "The penalties stated by Texas financial-responsibility law",
+   "quote": "Upon conviction of driving a motor vehicle without sufficient evidence of financial responsibility as required, a driver is subject\nto penalties.",
+   "chip": "TX § 5.7 Failure to Provide Evidence of Financial Responsibility",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "TX § 5.8",
+   "kind": "recall",
+   "prompt": "What must be shown before a court orders release of the covered vehicle?",
+   "options": [
+    "A signed statement from the driver",
+    "Proof of vehicle ownership only",
+    "Evidence of financial responsibility",
+    "A paid parking receipt"
+   ],
+   "correct_idx": 2,
+   "answer": "Evidence of financial responsibility",
+   "quote": "Before the court orders the release of the vehicle, evidence of financial responsibility must be\npresented to the court.",
+   "chip": "TX § 5.8 Conviction Penalty",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "TX § 5.14",
+   "kind": "recall",
+   "prompt": "How high can court fines reach for Texas alcohol-related driving offenses?",
+   "options": [
+    "For speeds 30 mph or less, the minimum time between your car and the one in front of you is 2 seconds with good road conditions",
+    "Some fines range as high as $25,000 not including the cost of a bail bondsman, attorney, or other court-required expenses",
+    "Some fines range as high as $10,000 not including the cost of a bail bondsman, attorney, or other court-required expenses",
+    "Avoid following too closely, and position your vehicle so the truck driver can see your vehicle in the truck's side view mirror"
+   ],
+   "correct_idx": 2,
+   "answer": "Some fines range as high as $10,000 not including the cost of a bail bondsman, attorney, or other court-required expenses",
+   "quote": "Some fines range as high as $10,000 not including the cost of a bail bondsman, attorney, or other court-required expenses.",
+   "chip": "TX § 5.14 The Number One Killer is Alcohol",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "TX § 5.17",
+   "kind": "recall",
+   "prompt": "Under Texas zero-tolerance law, what may a minor not do with alcohol?",
+   "options": [
+    "Possess alcohol only while driving",
+    "Consume alcohol only in public",
+    "Purchase alcohol only after sunset",
+    "Purchase, attempt to purchase, consume, or possess an alcoholic beverage"
+   ],
+   "correct_idx": 3,
+   "answer": "Purchase, attempt to purchase, consume, or possess an alcoholic beverage",
+   "quote": "A minor may not purchase,\nattempt to purchase, consume, or possess an alcoholic beverage.",
+   "chip": "TX § 5.17 Zero Tolerance for Minors",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "TX § 5.18",
+   "kind": "recall",
+   "prompt": "When a Texas minor under 18 commits an alcohol offense, what may the parent be required to do?",
+   "options": [
+    "If the minor is under 18, the parent may be required to also attend the alcohol awareness course",
+    "Failure to issue the hardship license will result in an unusual economic hardship for the family of the minor applicant 2",
+    "If the minor is under 21, the parent may be required to also attend the alcohol awareness course",
+    "The driving skills of persons taking the same drug may be affected differently"
+   ],
+   "correct_idx": 0,
+   "answer": "If the minor is under 18, the parent may be required to also attend the alcohol awareness course",
+   "quote": "If the minor is under 18, the parent may be required to also attend the alcohol awareness course.",
+   "chip": "TX § 5.18 Offense Penalty",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "TX § 5.29",
+   "kind": "recall",
+   "prompt": "What form must be used for the required written crash report?",
+   "options": [
+    "Any blank sheet of paper",
+    "A form written by the insurance company",
+    "A police evidence envelope",
+    "A TxDOT-specified form"
+   ],
+   "correct_idx": 3,
+   "answer": "A TxDOT-specified form",
+   "quote": "The written report must be on a TxDOT specified\nform.",
+   "chip": "TX § 5.29 A driver leaves the scene of the crash",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "TX § 5.38",
+   "kind": "recall",
+   "prompt": "If an injured crash victim must be moved, what should rescuers do?",
+   "options": [
+    "Move the victim alone immediately",
+    "Sit the victim upright at once",
+    "Get help and try not to change the victim’s position",
+    "Move the victim before checking danger"
+   ],
+   "correct_idx": 2,
+   "answer": "Get help and try not to change the victim’s position",
+   "quote": "If a victim must be moved, get help and try not to change the\nposition in which the victim was found.",
+   "chip": "TX § 5.38 Aiding the Injured",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "TX § 6.0",
+   "kind": "recall",
+   "prompt": "During what hours must Texas drivers use their headlights?",
+   "options": [
+    "You must use your headlights beginning 60 minutes after sunset and ending 30 minutes before sunrise, or anytime when individuals or vehicles cannot be seen clearly for at least 1,000 feet",
+    "Most non-commercial driver licenses issued to persons 18 years of age and older are valid for eight years and cost $32 (a $1 administrative fee will be added to in-person , telephone and online transactions)",
+    "You must use your headlights beginning 30 minutes after sunset and ending 30 minutes before sunrise, or anytime when individuals or vehicles cannot be seen clearly for at least 1,000 feet",
+    "You must use your headlights beginning 30 minutes after sunset and ending 60 minutes before sunrise, or anytime when individuals or vehicles cannot be seen clearly for at least 1,000 feet"
+   ],
+   "correct_idx": 2,
+   "answer": "You must use your headlights beginning 30 minutes after sunset and ending 30 minutes before sunrise, or anytime when individuals or vehicles cannot be seen clearly for at least 1,000 feet",
+   "quote": "You must use your headlights beginning 30 minutes after sunset and ending 30 minutes before sunrise, or anytime when individuals\nor vehicles cannot be seen clearly for at least 1,000 feet.",
+   "chip": "TX § 6.0 Overview",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "TX § 6.1",
+   "kind": "recall",
+   "prompt": "What are freeways, toll roads, throughways, turnpikes, and expressways designed for?",
+   "options": [
+    "Low-speed neighborhood travel",
+    "Maximum safety at higher speeds",
+    "Unrestricted vehicle speeds",
+    "Use only by commercial vehicles"
+   ],
+   "correct_idx": 1,
+   "answer": "Maximum safety at higher speeds",
+   "quote": "Freeways, toll-roads, throughways, turnpikes, and expressways are designed for maximum safety, but you must know how to use\nthem properly.",
+   "chip": "TX § 6.1 Highway Driving",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "TX § 6.3",
+   "kind": "recall",
+   "prompt": "When entering a highway, who must the entering driver yield to?",
+   "options": [
+    "Vehicles entering behind them",
+    "Vehicles already on the highway",
+    "Only emergency vehicles",
+    "Only vehicles in the left lane"
+   ],
+   "correct_idx": 1,
+   "answer": "Vehicles already on the highway",
+   "quote": "You must yield the right-of-way to vehicles already on the highway.",
+   "chip": "TX § 6.3 Entering the Highway",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "TX § 6.8",
+   "kind": "recall",
+   "prompt": "If you must use a cell phone, what must you do?",
+   "options": [
+    "If this privilege is abused, it may result in a driver license suspension or revocation",
+    "The driver license will be suspended (or privilege will be denied if not licensed) for 180 days",
+    "Safely pull off the road or use a hands-free headset",
+    "Remain stopped until the gates are raised and the lights stop flashing"
+   ],
+   "correct_idx": 2,
+   "answer": "Safely pull off the road or use a hands-free headset",
+   "quote": "If you must use a cell phone, safely\npull off the road or use a hands-free headset.",
+   "chip": "TX § 6.8 Highway Safety Tips",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0079",
+   "unit_id": "TX § 6.15",
+   "kind": "recall",
+   "prompt": "What is the basic way to keep a safe interval in traffic?",
+   "options": [
+    "Match the nearest vehicle’s position",
+    "Stay close enough to see brake lights",
+    "Follow the largest vehicle available",
+    "Keep your distance from surrounding vehicles"
+   ],
+   "correct_idx": 3,
+   "answer": "Keep your distance from surrounding vehicles",
+   "quote": "To\nkeep safe, you must keep your distance.",
+   "chip": "TX § 6.15 Maintain a safe interval Increase the distance from the vehicle ahead",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0080",
+   "unit_id": "TX § 6.16",
+   "kind": "recall",
+   "prompt": "When driving in reduced-traction weather conditions in Texas, how must you drive?",
+   "options": [
+    "The license will be marked \"PROVISIONAL\" and expire on the license holder's 18th birthday",
+    "You must yield to all pedestrians and other traffic lawfully using the intersection",
+    "You must be extremely cautious until you are able to determine how much traction you can expect from your tires",
+    "As a driver, you should know all the safety and operational features of the vehicle you are driving"
+   ],
+   "correct_idx": 2,
+   "answer": "You must be extremely cautious until you are able to determine how much traction you can expect from your tires",
+   "quote": "You must be extremely cautious until you are able to determine how much traction you can expect from your tires.",
+   "chip": "TX § 6.16 Reduce speed to correspond with conditions There is no such thing as a \"safe\" speed",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0081",
+   "unit_id": "TX § 6.26",
+   "kind": "recall",
+   "prompt": "Why do many motorcycle crashes involving another vehicle occur?",
+   "options": [
+    "Motorcycles always have right-of-way",
+    "Motorcycles cannot be heard at night",
+    "Motorcycles never use headlights",
+    "Drivers may not see the motorcyclist"
+   ],
+   "correct_idx": 3,
+   "answer": "Drivers may not see the motorcyclist",
+   "quote": "For various reasons, drivers may not see the motorcyclist, and approximately one-half of all motorcycle crashes involve another\nvehicle.",
+   "chip": "TX § 6.26 Share the Road with Motorcycles",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0082",
+   "unit_id": "TX § 6.32",
+   "kind": "recall",
+   "prompt": "Why should Texas drivers stay alert even when no cars appear to be nearby?",
+   "options": [
+    "If you do not have warning lights, use your taillights",
+    "Stop Stop SCHOOL BUS You must yield the right-of-way to school buses",
+    "Drivers must give the right-of-way to pedestrians: 1",
+    "Although you may not see any cars, be aware there may be a motorcycle"
+   ],
+   "correct_idx": 3,
+   "answer": "Although you may not see any cars, be aware there may be a motorcycle",
+   "quote": "Although you may not see any cars, be aware there may be a motorcycle.",
+   "chip": "TX § 6.32 Look Out for Motorcyclists",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0083",
+   "unit_id": "TX § 6.36",
+   "kind": "recall",
+   "prompt": "How may light-rail trains move through some areas?",
+   "options": [
+    "Only on elevated tracks",
+    "Only opposite the direction of traffic",
+    "Along the streets like other vehicles",
+    "Only inside fenced rail yards"
+   ],
+   "correct_idx": 2,
+   "answer": "Along the streets like other vehicles",
+   "quote": "As you travel these areas, you may notice these trains\nmove along the streets just like other vehicles.",
+   "chip": "TX § 6.36 Share the Road with Light Rail",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0084",
+   "unit_id": "TX § 6.37",
+   "kind": "recall",
+   "prompt": "What should drivers listen for near light-rail tracks?",
+   "options": [
+    "Only tire noise from the train",
+    "Radio announcements while driving",
+    "Music from nearby stations",
+    "Train horns and signal bells"
+   ],
+   "correct_idx": 3,
+   "answer": "Train horns and signal bells",
+   "quote": "You may not hear a light rail coming.\n- Listen for train horns and signal bells.\n- Always follow instructions from a law enforcement officer.",
+   "chip": "TX § 6.37 Action Description",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0085",
+   "unit_id": "TX § 6.39",
+   "kind": "recall",
+   "prompt": "When must bicyclists ride as far right in the lane as possible?",
+   "options": [
+    "Never under any circumstances",
+    "Only when riding downhill",
+    "At all times without exception",
+    "Only when the lane conditions make that position safe under the stated rule"
+   ],
+   "correct_idx": 3,
+   "answer": "Only when the lane conditions make that position safe under the stated rule",
+   "quote": "Bicyclists are required to ride as far to the right in the lane as possible only when the lane can be shared safely by a car and a\nbicycle, side-by-side.",
+   "chip": "TX § 6.39 Rules for Motorists and Bicyclists",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0086",
+   "unit_id": "TX § 6.42",
+   "kind": "recall",
+   "prompt": "Why is another driver’s blind spot dangerous?",
+   "options": [
+    "The driver may not know you are there and may drift in front of you",
+    "The driver cannot legally change lanes",
+    "The other vehicle always brakes suddenly",
+    "Blind spots exist only at night"
+   ],
+   "correct_idx": 0,
+   "answer": "The driver may not know you are there and may drift in front of you",
+   "quote": "The other driver may not be aware of your presence, and they\nmay drift in front of you.",
+   "chip": "TX § 6.42 Distracted driving",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0087",
+   "unit_id": "TX § 6.43",
+   "kind": "recall",
+   "prompt": "If you must make a call, what must you do?",
+   "options": [
+    "If it is hot, cool the victim(s) and provide shade as much as possible",
+    "Pull safely off the road and make the call",
+    "If you can't get the car off the road, get everyone out of the car and off the road",
+    "If a red X appears above a lane, a driver should not drive in that lane"
+   ],
+   "correct_idx": 1,
+   "answer": "Pull safely off the road and make the call",
+   "quote": "If you must make a call, pull safely off the road and\nmake the call.",
+   "chip": "TX § 6.43 Texting While Driving",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0088",
+   "unit_id": "TX § 8.0",
+   "kind": "recall",
+   "prompt": "When must required Texas driver-license fees be submitted?",
+   "options": [
+    "Only when renewing a license",
+    "Only after passing the road test",
+    "Within one year after licensing",
+    "Before any exams are given for an original license"
+   ],
+   "correct_idx": 3,
+   "answer": "Before any exams are given for an original license",
+   "quote": "Fees\nThe required fee(s) must be submitted before any exams will be given for an original Texas driver license.",
+   "chip": "TX § 8.0 Vehicle Registration",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0089",
+   "unit_id": "TX § 8.2",
+   "kind": "recall",
+   "prompt": "How often must covered Texas-registered vehicles be inspected?",
+   "options": [
+    "Only after a crash",
+    "Each year at an official inspection station",
+    "Only before being sold",
+    "Every two years"
+   ],
+   "correct_idx": 1,
+   "answer": "Each year at an official inspection station",
+   "quote": "All motor vehicles registered in Texas must be inspected each year at an official motor vehicle inspection station.",
+   "chip": "TX § 8.2 Vehicle Inspection",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0090",
+   "unit_id": "TX § 8.3",
+   "kind": "recall",
+   "prompt": "What condition must required vehicle equipment be in?",
+   "options": [
+    "Any condition if rarely used",
+    "Newly installed condition only",
+    "Working order only for highway driving",
+    "Proper working order"
+   ],
+   "correct_idx": 3,
+   "answer": "Proper working order",
+   "quote": "You must have the following equipment in proper working order for your car to be considered safe.",
+   "chip": "TX § 8.3 Required Equipment for Vehicles",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0091",
+   "unit_id": "TX § 8.4",
+   "kind": "recall",
+   "prompt": "What tire condition is required for Texas vehicles?",
+   "options": [
+    "Identical tire brands on all wheels",
+    "Proper and safe condition with the required minimum tread depth",
+    "New tires on every axle",
+    "Snow tires throughout the year"
+   ],
+   "correct_idx": 1,
+   "answer": "Proper and safe condition with the required minimum tread depth",
+   "quote": "Tires All vehicles are required to have tires in proper and safe condition with a minimum depth of 2/32 of an inch.",
+   "chip": "TX § 8.4 Item Description",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0092",
+   "unit_id": "TX § 8.6",
+   "kind": "recall",
+   "prompt": "What vehicle modification is prohibited by the minimum-road-clearance rule?",
+   "options": [
+    "Installing any replacement bumper",
+    "Raising the suspension slightly",
+    "Lowering or weighting the body below the lowest part of the wheel rims",
+    "Carrying cargo inside the cabin"
+   ],
+   "correct_idx": 2,
+   "answer": "Lowering or weighting the body below the lowest part of the wheel rims",
+   "quote": "A vehicle must not be modified or weighted in such a manner where the body is below the lowest part of the rims of the wheels.",
+   "chip": "TX § 8.6 Minimum Road Clearance",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0093",
+   "unit_id": "TX § 8.7",
+   "kind": "recall",
+   "prompt": "What does the manual mean by optional vehicle equipment?",
+   "options": [
+    "Equipment not required to be on the vehicle",
+    "Equipment prohibited on all vehicles",
+    "Equipment required only at night",
+    "Equipment required for commercial vehicles"
+   ],
+   "correct_idx": 0,
+   "answer": "Equipment not required to be on the vehicle",
+   "quote": "The following equipment is considered optional and is not required to be on your vehicle.",
+   "chip": "TX § 8.7 Optional Equipment for Vehicles",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0094",
+   "unit_id": "TX § 8.8",
+   "kind": "recall",
+   "prompt": "When may widespread flashing lights be used as optional equipment?",
+   "options": [
+    "Instead of headlights after sunset",
+    "As decorative lighting at any time",
+    "To warn of unusual traffic hazards as permitted",
+    "Only when parking legally"
+   ],
+   "correct_idx": 2,
+   "answer": "To warn of unusual traffic hazards as permitted",
+   "quote": "Flashing lights Widespread flashing lights may be used on any vehicle to warn of unusual traffic hazards; must show flashing amber or white to the front and flashing amber or red to the rear and must flash simultaneously.",
+   "chip": "TX § 8.8 Optional Item Description",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0095",
+   "unit_id": "TX § 8.9",
+   "kind": "recall",
+   "prompt": "What use is prohibited for farm-registered vehicles?",
+   "options": [
+    "Transporting farm products",
+    "Gainful employment",
+    "Driving on rural roads",
+    "Occasional personal use"
+   ],
+   "correct_idx": 1,
+   "answer": "Gainful employment",
+   "quote": "Farm registered vehicles may not be used for gainful employment.",
+   "chip": "TX § 8.9 Registration of Vehicles",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0096",
+   "unit_id": "TX § 8.12",
+   "kind": "recall",
+   "prompt": "What must be presented when registering a vehicle for a new or nonresident owner?",
+   "options": [
+    "Evidence of financial responsibility for the vehicle",
+    "Only a bill of sale",
+    "A copy of the prior driver license",
+    "Proof of prior state inspection only"
+   ],
+   "correct_idx": 0,
+   "answer": "Evidence of financial responsibility for the vehicle",
+   "quote": "Evidence of financial responsibility for the vehicle being registered must be presented at the time of\nregistration.",
+   "chip": "TX § 8.12 Vehicle Registration for New and Nonresidents of Texas",
+   "section": "vehicle"
+  }
+ ]
+}

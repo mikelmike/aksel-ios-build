@@ -1,0 +1,92 @@
+{
+ "id": "osha",
+ "name": "OSHA Prep",
+ "evalSize": 15,
+ "passPct": 70,
+ "milesGoal": 100,
+ "mock": {
+  "size": 30,
+  "minutes": 0
+ },
+ "sections": [
+  {
+   "id": "walking",
+   "label": "Walking surfaces",
+   "core": true,
+   "exam": 2,
+   "color": "58A6FF"
+  },
+  {
+   "id": "exits",
+   "label": "Exit routes",
+   "core": true,
+   "exam": 2,
+   "color": "4ECDC4"
+  },
+  {
+   "id": "ppe",
+   "label": "PPE",
+   "core": true,
+   "exam": 3,
+   "color": "9B8AFB"
+  },
+  {
+   "id": "controls",
+   "label": "Sanitation & lockout",
+   "core": true,
+   "exam": 3,
+   "color": "FF8C5A"
+  },
+  {
+   "id": "fire",
+   "label": "Fire & first aid",
+   "core": true,
+   "exam": 2,
+   "color": "FFD166"
+  },
+  {
+   "id": "machines",
+   "label": "Machine guarding",
+   "core": true,
+   "exam": 1,
+   "color": "66D9A3"
+  },
+  {
+   "id": "electrical",
+   "label": "Electrical",
+   "core": true,
+   "exam": 2,
+   "color": "F48FB1"
+  }
+ ],
+ "books": [
+  {
+   "id": "text",
+   "label": "Source text",
+   "default": true,
+   "prefix": "OSHA §"
+  }
+ ],
+ "strings": {
+  "exam_name": "the OSHA safety exam",
+  "unit": "pts",
+  "unit_long": "points",
+  "mascot": "🦺",
+  "setup_title": "Aksel",
+  "setup_tagline": "Every answer shows the public source it comes from.",
+  "setup_sub": "Study offline for workplace safety rules. Right or wrong, every answer shows the exact 29 CFR 1910 rule it comes from — and if the regulation doesn't say it, the app tells you straight.",
+  "setup_coverage": "29 CFR Part 1910 — walking-working surfaces, exit routes, PPE, sanitation and lockout/tagout, fire protection, machine guarding, and electrical.",
+  "scope_prompt": "What are you testing for? — tap off what you don't need",
+  "scope_label": "Topics",
+  "doc_desc": "29 CFR Part 1910",
+  "share_pitch": "Offline OSHA prep. Every answer shows the exact regulation quote it came from. No account, no ads, works fully offline.",
+  "terms": "This app is an independent study aid and does NOT represent a government entity. It is not affiliated with, endorsed by, or sponsored by the Occupational Safety and Health Administration (OSHA) or the U.S. Department of Labor (DOL).\n\nOfficial Sources:\n29 CFR Part 1910 General Industry Standards (eCFR): https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910\nOSHA 1910 Regulations Portal: https://www.osha.gov/laws-regs/regulations/standardnumber/1910",
+  "pass_sub": "that's the bar — stay safe out there.",
+  "goal_line": "$goal cards today — safer than yesterday",
+  "manual_prompt": "The regulation itself — the source behind every answer",
+  "manual_hint": "or search the regulation",
+  "disclaimer": "This app is an independent study aid and does NOT represent a government entity. It is not affiliated with, endorsed by, or sponsored by the Occupational Safety and Health Administration (OSHA) or the U.S. Department of Labor (DOL).",
+  "sources": "29 CFR Part 1910 General Industry Standards (eCFR): https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910\nOSHA 1910 Regulations Portal: https://www.osha.gov/laws-regs/regulations/standardnumber/1910",
+  "footer_disclaimer": "Independent OSHA study aid · Does not represent OSHA or any government entity"
+ }
+}

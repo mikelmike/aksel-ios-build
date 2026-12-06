@@ -1,0 +1,1511 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "me_driver_handbook",
+ "sections": {
+  "driver": 1,
+  "laws": 14,
+  "license": 16,
+  "rules": 20,
+  "signs": 10,
+  "vehicle": 15,
+  "conditions": 12
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "ME § 4.0",
+   "kind": "recall",
+   "prompt": "What should a driver do if they feel overly tired before driving?",
+   "options": [
+    "Take a short nap and then drive immediately.",
+    "Avoid driving and rest until they feel alert.",
+    "Drink a strong cup of coffee and continue driving.",
+    "Listen to loud music to stay awake while driving."
+   ],
+   "correct_idx": 1,
+   "answer": "Avoid driving and rest until they feel alert.",
+   "quote": "Do\nnot drive if you are overly tired because you do not want to fall asleep while driving.\n3-2",
+   "chip": "ME § 4.0 Fatigue",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "ME § 5.0",
+   "kind": "recall",
+   "prompt": "How many violation free credit points can a driver earn in a single year under Maine's system?",
+   "options": [
+    "Four points if the driver has no convictions or suspensions during the year",
+    "Two points if the driver has no convictions or suspensions during the year",
+    "One point if the driver has no convictions or suspensions during the year",
+    "Three points if the driver has no convictions or suspensions during the year"
+   ],
+   "correct_idx": 2,
+   "answer": "One point if the driver has no convictions or suspensions during the year",
+   "quote": "Violation Free Credit\nThe violation free credit system awards one point for each calendar year free of convictions or\nsuspensions. One is permitted to accumulate up to four violation free credit points.",
+   "chip": "ME § 5.0 Manual excerpt 1",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "ME § 5.0",
+   "kind": "recall",
+   "prompt": "Under Maine law, what classification of crime is committed if a driver attempts to elude a police officer by driving at a reckless rate of speed, resulting in a high-speed chase?",
+   "options": [
+    "A Class C crime",
+    "A Class B crime",
+    "A Class D crime",
+    "A Class A crime"
+   ],
+   "correct_idx": 0,
+   "answer": "A Class C crime",
+   "quote": "Anyone, after being requested or signaled to stop,\nwho attempts to elude a law enforcement officer by driving a vehicle at a reckless rate of speed,\nresulting in a high-speed chase between the operator's vehicle and any law enforcement vehicle\nusing a blue light and siren, is guilty of a Class C crime. If any person suffers any serious bodily\ninjury because of the operator's attempt to elude a law enforcement officer, that operator\ncommits a Class B crime.",
+   "chip": "ME § 5.0 Manual excerpt 1",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "ME § 1.0",
+   "kind": "recall",
+   "prompt": "Under what condition can a resident of Maine who has a valid learner's permit legally drive in Maine without being accompanied by a licensed driver?",
+   "options": [
+    "If the learner's permit holder has completed a driver education course.",
+    "If the learner's permit holder is accompanied by a licensed driver who is at least 18 years of age.",
+    "If the learner's permit holder is operating a vehicle on private property and not on public roads.",
+    "If the learner's permit holder is driving alone during daylight hours."
+   ],
+   "correct_idx": 2,
+   "answer": "If the learner's permit holder is operating a vehicle on private property and not on public roads.",
+   "quote": "Any resident who has a valid learner's permit may drive if they are accompanied by a\nlicensed driver who is at least 20 years of age and has held a valid license for a minimum\nof 2 years.",
+   "chip": "ME § 1.0 Acquiring a Maine Driver's License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "ME § 1.0",
+   "kind": "recall",
+   "prompt": "Under Maine law, which of the following is a requirement for someone who is operating a vehicle with an accompanying licensed driver?",
+   "options": [
+    "The accompanying driver must be at least 21 years old and have held a valid license for 3 years.",
+    "The accompanying driver must be at least 19 years old and have held a valid license for 2 years.",
+    "The accompanying driver must be at least 18 years old and have held a valid license for 1 year.",
+    "The accompanying driver must be at least 20 years old and have held a valid license for 2 years."
+   ],
+   "correct_idx": 3,
+   "answer": "The accompanying driver must be at least 20 years old and have held a valid license for 2 years.",
+   "quote": "It allows a person to\noperate a vehicle when accompanied by a licensed driver who is at least 20 years of age\nand has held a valid license for 2 years. The accompanying operator must be licensed to\ndrive the class of vehicle(s) being operated.",
+   "chip": "ME § 1.0 Acquiring a Maine Driver's License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "ME § 1.0",
+   "kind": "recall",
+   "prompt": "What must a new resident of Maine do if they hold a valid driver's license from another state?",
+   "options": [
+    "Keep their out-of-state license and apply for a Maine license after one year.",
+    "Apply for a Maine driver's license within 30 days of establishing residency in this state.",
+    "Surrender their out-of-state license and apply for a Maine license within 10 days.",
+    "Use their out-of-state license indefinitely without any action."
+   ],
+   "correct_idx": 1,
+   "answer": "Apply for a Maine driver's license within 30 days of establishing residency in this state.",
+   "quote": "New residents\nwho hold a valid driver's license from another state must surrender that license and apply\nfor a Maine driver's license within 30 days of establishing residency in this state.",
+   "chip": "ME § 1.0 Acquiring a Maine Driver's License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "ME § 3.0",
+   "kind": "recall",
+   "prompt": "You arrive at a four-way stop at the same time as another driver beside you. Who has the right-of-way?",
+   "options": [
+    "The driver who arrived first has the right-of-way.",
+    "The driver who is going straight has the right-of-way.",
+    "The driver who is signaling to turn has the right-of-way.",
+    "The driver on your right has the right-of-way."
+   ],
+   "correct_idx": 3,
+   "answer": "The driver on your right has the right-of-way.",
+   "quote": "The driver on your right at a four-way stop has the right-of-way if both of you arrive at\nthe same time beside each other.\n6-2",
+   "chip": "ME § 3.0 Yielding Right-Of-Way",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "ME § 3.0",
+   "kind": "recall",
+   "prompt": "You are driving on a public road and approach a private drive that leads onto the road. What must you do?",
+   "options": [
+    "Speed up to enter before any vehicles on the public road notice you.",
+    "Yield to any vehicle or pedestrian already on the public road before entering.",
+    "Assume vehicles on the public road will stop for you as you enter.",
+    "Honk your horn to signal your intent to enter the public road."
+   ],
+   "correct_idx": 1,
+   "answer": "Yield to any vehicle or pedestrian already on the public road before entering.",
+   "quote": "Cars entering from a private drive or road must yield to any\nvehicle or pedestrian on a public way. If you are entering a street\nor highway you must do so without interfering with other traffic.",
+   "chip": "ME § 3.0 Yielding Right-Of-Way",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "ME § 2.0",
+   "kind": "recall",
+   "prompt": "When approaching a railroad crossing with a round yellow warning sign that has an 'X' symbol and the word 'RR,' what should a driver do?",
+   "options": [
+    "Stop immediately behind the stop line or before the tracks if a train is coming.",
+    "Speed up to cross the tracks quickly before the train arrives.",
+    "Ignore the sign and proceed only if no train is visible.",
+    "Slow down, look, and listen for a train or railroad vehicle, and be prepared to stop."
+   ],
+   "correct_idx": 3,
+   "answer": "Slow down, look, and listen for a train or railroad vehicle, and be prepared to stop.",
+   "quote": "Some common\nones:\nA round yellow warning sign with an \"X\" symbol and black \"RR.\" The\nsign cautions you to slow down, look and listen for a train or railroad\nvehicle. Be prepared to stop.\nA white, X-shaped sign with \"Railroad Crossing.\" If a train or railroad\nvehicle is coming you must stop behind the stop line or before the tracks.",
+   "chip": "ME § 2.0 Traffic Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "ME § 2.0",
+   "kind": "recall",
+   "prompt": "You are approaching a railroad crossing with a stop line before the tracks. There is no traffic or signal in the area. What should you do?",
+   "options": [
+    "Wait at the stop line before the tracks, not on the tracks.",
+    "Stop on the tracks to get a better view of the crossing.",
+    "Ignore the stop line and continue through the railroad crossing.",
+    "Proceed past the stop line and stop on the tracks if no train is visible."
+   ],
+   "correct_idx": 0,
+   "answer": "Wait at the stop line before the tracks, not on the tracks.",
+   "quote": "If you must stop for traffic or a signal near a railroad crossing, wait at the stop line\nbefore the tracks (not on the tracks).\nWork Zone Signs - Are orange diamond or rectangular shaped signs with black letters or\nsymbols.",
+   "chip": "ME § 2.0 Traffic Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "ME § 2.0",
+   "kind": "recall",
+   "prompt": "You see a yellow diamond-shaped sign with a black symbol showing a curve to the right. What does this sign mean?",
+   "options": [
+    "It shows that there is a school zone ahead.",
+    "It signals that there is a stop sign ahead.",
+    "It warns that there is a right curve ahead.",
+    "It indicates that the road ends ahead."
+   ],
+   "correct_idx": 2,
+   "answer": "It warns that there is a right curve ahead.",
+   "quote": "Warning Signs - These signs warn of danger ahead. They are usually diamond shaped. They are\nusually yellow with black lettering or symbols. Some common signs:\nIntersection Ahead Side Road Ahead T-Intersection Ahead No Passing Zone Curvy Road Ahead",
+   "chip": "ME § 2.0 Traffic Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "ME § 8.0",
+   "kind": "recall",
+   "prompt": "Under Maine's title law, which type of vehicle is exempt from needing a title?",
+   "options": [
+    "A boat used exclusively on private property",
+    "A trailer with an unloaded weight of 4,000 pounds",
+    "A car that is 20 years old",
+    "A motorcycle with an engine size less than 300 cc"
+   ],
+   "correct_idx": 3,
+   "answer": "A motorcycle with an engine size less than 300 cc",
+   "quote": "Vehicles more than 25 years old, motorcycles with an engine size less than 300 cc and trailers\nwith an unloaded weight of 3,000 pounds or less.",
+   "chip": "ME § 8.0 Titling Your Motor Vehicle",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "ME § 8.0",
+   "kind": "recall",
+   "prompt": "When applying for a title in Maine if you purchased the vehicle from a Maine auto dealer, what must you present at the time of your first registration?",
+   "options": [
+    "The original certificate of title from the previous owner",
+    "The blue copy of the title application provided by the dealer",
+    "A completed title application from the Department of Motor Vehicles",
+    "A notarized statement of ownership from the dealer"
+   ],
+   "correct_idx": 1,
+   "answer": "The blue copy of the title application provided by the dealer",
+   "quote": "If the vehicle is purchased from a Maine auto dealer, the dealer will furnish you with the blue\ncopy of the title application which must be presented at the time of your first registration.",
+   "chip": "ME § 8.0 Titling Your Motor Vehicle",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "ME § 5.1",
+   "kind": "recall",
+   "prompt": "What must an uninsured motorist in Maine show before they can operate a vehicle again if they caused injury or property damage of $1000 or more?",
+   "options": [
+    "Proof of financial responsibility or proper insurance",
+    "A letter from their insurance company stating they are now insured",
+    "A certificate of completion from a driver education course",
+    "A court order allowing them to drive again"
+   ],
+   "correct_idx": 0,
+   "answer": "Proof of financial responsibility or proper insurance",
+   "quote": "If an uninsured motorist causes an injury or property damage of $1000 or more, they may not\noperate a vehicle until proof of financial responsibility or proper insurance have been shown. In\naddition, if a court judgment is obtained, driving and registration privileges are suspended until\nsuch judgment is satisfied.",
+   "chip": "ME § 5.1 Insuring Your Motor Vehicle",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "ME § 5.1",
+   "kind": "recall",
+   "prompt": "When must a driver in Maine show evidence of motor vehicle liability insurance?",
+   "options": [
+    "Only if the vehicle is newer than five years old",
+    "Only when registering a vehicle in another state",
+    "Only when the vehicle is owned by someone else",
+    "When requested by a law enforcement officer"
+   ],
+   "correct_idx": 3,
+   "answer": "When requested by a law enforcement officer",
+   "quote": "Insuring Your Motor Vehicle\nMaine law requires every owner and operator of a motor vehicle to maintain motor vehicle\nliability insurance and to present evidence upon request of a law enforcement officer. Any\nvehicle you are operating must be insured even though you are not the owner.",
+   "chip": "ME § 5.1 Insuring Your Motor Vehicle",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "ME § 1.1",
+   "kind": "recall",
+   "prompt": "Which of the following best describes the type of vehicle a Class B license in Maine allows a driver to operate?",
+   "options": [
+    "Any vehicle with a gross vehicle weight rating of 10,000 pounds or less.",
+    "A single vehicle with a gross vehicle weight rating of 26,001 or more pounds and towing a vehicle weighing more than 10,000 pounds.",
+    "Any combination of vehicles with a gross combination weight rating of 26,001 or more pounds.",
+    "A single vehicle with a gross vehicle weight rating of 26,001 or more pounds or such a vehicle towing a vehicle not more than 10,000 pounds."
+   ],
+   "correct_idx": 3,
+   "answer": "A single vehicle with a gross vehicle weight rating of 26,001 or more pounds or such a vehicle towing a vehicle not more than 10,000 pounds.",
+   "quote": "Class B covers any single vehicle\nwith a gross vehicle weight rating of 26,001 or more pounds or any such vehicle towing a\nvehicle not more than 10,000 pounds gross vehicle weight rating or gross weight.",
+   "chip": "ME § 1.1 Types of Driver's Licenses and Driver's Permits",
+   "section": "license"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "ME § 1.1",
+   "kind": "recall",
+   "prompt": "Under what condition is a Class C license considered a commercial driver's license in the state of Maine?",
+   "options": [
+    "If the driver has at least one year of licensed driving experience and meets the age requirement for school bus operation",
+    "If the driver is 21 years of age or older and has completed a commercial driving course",
+    "If the driver has completed a motorcycle endorsement course and is eligible for a school bus license",
+    "If it includes a hazardous material, tanker, and/or passenger (bus) endorsement"
+   ],
+   "correct_idx": 3,
+   "answer": "If it includes a hazardous material, tanker, and/or passenger (bus) endorsement",
+   "quote": "A Class C license is a commercial driver's\nlicense only if it carries a hazardous material, tanker and/or passenger (bus) endorsement.\nHolders of a Class C license may, with any appropriate endorsements, operate all\nvehicles in that class.",
+   "chip": "ME § 1.1 Types of Driver's Licenses and Driver's Permits",
+   "section": "license"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "ME § 3.1",
+   "kind": "recall",
+   "prompt": "You are entering an uncontrolled intersection at the same time as another vehicle. What should you do?",
+   "options": [
+    "Honk your horn to signal your presence.",
+    "Speed up to enter the intersection first.",
+    "Assume the other driver will yield to you.",
+    "Yield to the car on your right."
+   ],
+   "correct_idx": 3,
+   "answer": "Yield to the car on your right.",
+   "quote": "If two cars enter an uncontrolled intersection at about the same time, yield to the car on\nyour right.\nWhen approaching an intersection, yield the right-of-way to vehicles which have already\nentered the intersection.",
+   "chip": "ME § 3.1 Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "ME § 3.1",
+   "kind": "recall",
+   "prompt": "If you are already on an interstate highway and need to avoid a traffic control device, what must you do?",
+   "options": [
+    "You may drive through a parking area if there are no traffic signals nearby.",
+    "You must not drive through a parking area to avoid obeying the requirements of a traffic control device.",
+    "You can use a parking area to bypass traffic control devices if it is after business hours.",
+    "You are allowed to drive through a parking area to avoid traffic control devices if no one is present."
+   ],
+   "correct_idx": 1,
+   "answer": "You must not drive through a parking area to avoid obeying the requirements of a traffic control device.",
+   "quote": "An operator may not drive\na motor vehicle through a parking area to avoid obeying the requirements of a traffic control\ndevice.",
+   "chip": "ME § 3.1 Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "ME § 2.1",
+   "kind": "recall",
+   "prompt": "You see a yellow diamond-shaped sign that says 'Bicycles or bicycle crossing ahead.' What should you do?",
+   "options": [
+    "Ignore the sign since it is not a stop sign.",
+    "Increase your speed to clear the area quickly.",
+    "Reduce your speed and be prepared to stop if needed.",
+    "Change lanes immediately to avoid the crossing."
+   ],
+   "correct_idx": 2,
+   "answer": "Reduce your speed and be prepared to stop if needed.",
+   "quote": "If you see these signs, you should reduce\nyour speed. Then you will have time to react if there is trouble.\nWarning signs are almost always yellow and shaped like a diamond.",
+   "chip": "ME § 2.1 Slow-Moving Traffic",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "ME § 2.1",
+   "kind": "recall",
+   "prompt": "You see a vehicle ahead that is moving much slower than the rest of the traffic. What should you do to stay safe?",
+   "options": [
+    "Stay behind the slow-moving vehicle and wait for it to stop.",
+    "Honk your horn to urge the slow-moving vehicle to move faster.",
+    "Speed up to pass the slow-moving vehicle as quickly as possible.",
+    "Adjust your speed before reaching the slow-moving vehicle."
+   ],
+   "correct_idx": 3,
+   "answer": "Adjust your speed before reaching the slow-moving vehicle.",
+   "quote": "When you see these vehicles ahead, adjust your speed before you reach them. Slowing\nsuddenly is one cause of traffic accidents.",
+   "chip": "ME § 2.1 Slow-Moving Traffic",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "ME § 2.1",
+   "kind": "recall",
+   "prompt": "When driving, how can you best ensure you have enough time to react if another driver makes a mistake?",
+   "options": [
+    "By driving slightly above the speed limit to stay ahead of traffic.",
+    "By keeping a safe space cushion between your car and other vehicles around you.",
+    "By keeping your following distance the same regardless of speed or road conditions.",
+    "By focusing only on the car directly in front of you."
+   ],
+   "correct_idx": 1,
+   "answer": "By keeping a safe space cushion between your car and other vehicles around you.",
+   "quote": "The only way you can be sure\nyou will have enough time to react is by leaving plenty of space between your car and the cars\naround you. That space becomes a \"space cushion\" which protects you from others.",
+   "chip": "ME § 2.1 Slow-Moving Traffic",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "ME § 8.1",
+   "kind": "recall",
+   "prompt": "In Maine, where is a motor vehicle registration issued?",
+   "options": [
+    "At the municipal tax collector's office after paying the excise tax",
+    "At the Department of Motor Vehicles in the state capital",
+    "At the local county courthouse by submitting a completed application",
+    "At any licensed auto dealer who handles registration paperwork"
+   ],
+   "correct_idx": 0,
+   "answer": "At the municipal tax collector's office after paying the excise tax",
+   "quote": "Payment of the excise tax to a municipal tax collector is the first step in registering your motor\nvehicle. An excise tax must be paid on all types of vehicles except semi- trailers.",
+   "chip": "ME § 8.1 Registering Your Vehicle",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "ME § 6.2",
+   "kind": "recall",
+   "prompt": "For how long are restrictions related to immediate family members in effect after a driver passes a road test?",
+   "options": [
+    "These restrictions are in effect for a period of 90 days from when road test was passed.",
+    "These restrictions are in effect for a period of 365 days from when road test was passed.",
+    "These restrictions are in effect for a period of 180 days from when road test was passed.",
+    "These restrictions are in effect for a period of 270 days from when road test was passed."
+   ],
+   "correct_idx": 3,
+   "answer": "These restrictions are in effect for a period of 270 days from when road test was passed.",
+   "quote": "These restrictions are in effect for a period of 270 days from when road test was passed.\nAny violation of the conditions of these restrictions will result in a license suspension and a\n270-day extension of the restrictions which may extend beyond the 18th birthday.",
+   "chip": "ME § 6.2 Augusta",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "ME § 6.2",
+   "kind": "recall",
+   "prompt": "What is the penalty for a person who is convicted of a moving violation while operating a vehicle with a provisional license in Maine?",
+   "options": [
+    "The license will be suspended for 30 days.",
+    "The license will be suspended for 90 days.",
+    "The license will be suspended for 60 days.",
+    "The license will be revoked immediately."
+   ],
+   "correct_idx": 0,
+   "answer": "The license will be suspended for 30 days.",
+   "quote": "If a person is convicted of a moving violation that occurred while operating with a\nprovisional license, the license will be suspended for 30 days. Second and third offenses involve\nmore severe penalties.",
+   "chip": "ME § 6.2 Augusta",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "ME § 5.2",
+   "kind": "recall",
+   "prompt": "What should a driver do if they feel they are not getting enough sleep before driving?",
+   "options": [
+    "Rely on caffeine to stay alert during the drive.",
+    "Assume that feeling alert before driving means it is safe to drive.",
+    "Drive only short distances to minimize the risk of falling asleep.",
+    "Catch up on sleep before driving to reduce the risk of micro-sleeps."
+   ],
+   "correct_idx": 3,
+   "answer": "Catch up on sleep before driving to reduce the risk of micro-sleeps.",
+   "quote": "Catch Up on Your Sleep Before It Catches Up with You.\nIf you feel like you're not getting enough sleep, you're not alone.",
+   "chip": "ME § 5.2 Wake Up to the Facts",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "ME § 1.2",
+   "kind": "recall",
+   "prompt": "If a 17-year-old from another state wants to get a Maine non-commercial driver's license, what must they do before receiving it?",
+   "options": [
+    "Take a written test in the Maine language.",
+    "Pay a $100 fee to the Maine Department of Motor Vehicles.",
+    "Provide proof of completing an approved driver education course.",
+    "Submit a letter of recommendation from a Maine resident."
+   ],
+   "correct_idx": 2,
+   "answer": "Provide proof of completing an approved driver education course.",
+   "quote": "If you are 16 or 17 and hold a valid out-of-state license, you may be required to provide\nevidence of completion of an approved driver education course prior to the issuance of a\nMaine license.",
+   "chip": "ME § 1.2 Non-Commercial Driver's License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "ME § 1.2",
+   "kind": "recall",
+   "prompt": "Under what condition can a minor under 18 years old apply for an operator's license or instruction permit in Maine?",
+   "options": [
+    "If the application is signed by a parent, legal guardian, or a spouse who is at least 18 years old.",
+    "If the minor has completed a driver education course approved by the state.",
+    "If the minor is accompanied by a parent or legal guardian during the application process.",
+    "If the minor provides proof of residency in the state of Maine."
+   ],
+   "correct_idx": 0,
+   "answer": "If the application is signed by a parent, legal guardian, or a spouse who is at least 18 years old.",
+   "quote": "The Secretary of State shall not accept the application of any minor under the age of 18\nyears for an operator's license or instruction permit unless signed by a parent or legal\nguardian having custody of the minor or by the spouse of the minor provided the spouse\nis of the age of 18 years or older.",
+   "chip": "ME § 1.2 Non-Commercial Driver's License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "ME § 3.2",
+   "kind": "recall",
+   "prompt": "You approach an intersection with a traffic signal showing a traffic signal showing a red light with a green arrow pointing to the left. What should you do?",
+   "options": [
+    "You may proceed straight through the intersection without yielding, ignoring the red light and green arrow.",
+    "You may turn left cautiously, yielding to all other vehicle and pedestrian traffic.",
+    "You may turn left only if there are no pedestrians in the crosswalk, but must still yield to vehicles.",
+    "You must stop and wait for the green light to turn on, even if the green arrow is visible."
+   ],
+   "correct_idx": 1,
+   "answer": "You may turn left cautiously, yielding to all other vehicle and pedestrian traffic.",
+   "quote": "A red light with a green arrow means you may go cautiously in the direction of the arrow,\nyielding to all other vehicle and pedestrian traffic.\nA steady yellow arrow clears the turning traffic at an intersection before the light turns red.",
+   "chip": "ME § 3.2 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "ME § 2.2",
+   "kind": "recall",
+   "prompt": "When driving through a work zone with channeling devices such as cones and barrels, what should a driver do to stay safe?",
+   "options": [
+    "Speed up to quickly pass through the work zone.",
+    "Drive as close to the channeling devices as possible to avoid hitting them.",
+    "Change lanes frequently to avoid the channeling devices.",
+    "Keep your vehicle in the middle of the lane and maintain a responsible speed."
+   ],
+   "correct_idx": 3,
+   "answer": "Keep your vehicle in the middle of the lane and maintain a responsible speed.",
+   "quote": "When driving near\nthese devices, keep your vehicle in the middle of the lane and\nmaintain a responsible speed. As you leave the work zone stay in\nyour lane, maintain your speed, and don't change lanes until you\nare completely clear of the work zone.",
+   "chip": "ME § 2.2 Construction Warning Signs These signs are posted",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "ME § 2.2",
+   "kind": "recall",
+   "prompt": "What should a driver do to avoid delays when traveling through areas with work zones?",
+   "options": [
+    "Expect no delays and arrive exactly when scheduled.",
+    "Plan for delays and leave early to finish the trip on time.",
+    "Follow the same route even if it passes through work zones.",
+    "Ignore work zones and continue driving at the same speed."
+   ],
+   "correct_idx": 1,
+   "answer": "Plan for delays and leave early to finish the trip on time.",
+   "quote": "Expect delays, plan for them, and leave early so you can finish your trip on time.\nUse a different route to avoid work zones if possible.",
+   "chip": "ME § 2.2 Construction Warning Signs These signs are posted",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "ME § 2.2",
+   "kind": "recall",
+   "prompt": "After leaving a work zone, what should a driver do to ensure safety?",
+   "options": [
+    "Signal other drivers and make a sudden lane change without checking for other vehicles or traffic conditions.",
+    "Increase your speed to leave the area quickly, despite the potential for reduced visibility and unexpected obstacles.",
+    "Stay in your lane, maintain your speed, and don't change lanes until you are completely clear of the work zone.",
+    "Change lanes immediately to avoid traffic congestion, even if you are still within the work zone area."
+   ],
+   "correct_idx": 2,
+   "answer": "Stay in your lane, maintain your speed, and don't change lanes until you are completely clear of the work zone.",
+   "quote": "As you leave the work zone stay in\nyour lane, maintain your speed, and don't change lanes until you\nare completely clear of the work zone.",
+   "chip": "ME § 2.2 Construction Warning Signs These signs are posted",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "ME § 6.3",
+   "kind": "recall",
+   "prompt": "During a road test in Maine, what will the Examiner primarily assess regarding your ability to control the vehicle?",
+   "options": [
+    "Your ability to maintain control of the vehicle in all driving situations.",
+    "Your ability to drive without observing other road users or pedestrians.",
+    "Your ability to ignore traffic signs and signals during the test.",
+    "Your ability to perform stunts or maneuvers that are not typically required."
+   ],
+   "correct_idx": 0,
+   "answer": "Your ability to maintain control of the vehicle in all driving situations.",
+   "quote": "1-5\nDuring the actual road test an Examiner will always be assessing your ability to maintain\ncontrol of your vehicle. Proper control must be maintained when driving forward or\nbackward, turning left or right, or driving straight ahead.",
+   "chip": "ME § 6.3 Motorcycles",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "ME § 6.3",
+   "kind": "recall",
+   "prompt": "Under what condition can an applicant in Maine avoid taking the written and road tests for a driver's permit?",
+   "options": [
+    "If they have completed a driver education course in another state.",
+    "If they have a valid international driver's permit.",
+    "If they already hold a valid out-of-state driver's license.",
+    "If they have lived in Maine for at least six months."
+   ],
+   "correct_idx": 2,
+   "answer": "If they already hold a valid out-of-state driver's license.",
+   "quote": "Applicants with a valid out-of-state license may have the written and road tests waived.",
+   "chip": "ME § 6.3 Motorcycles",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "ME § 5.3",
+   "kind": "recall",
+   "prompt": "Under Maine law, what must a driver under the age of 18 do when operating a motor vehicle?",
+   "options": [
+    "They may use a mobile telephone as long as it is mounted on the dashboard.",
+    "They must not use a mobile telephone or handheld electronic device while operating the vehicle.",
+    "They are allowed to use a mobile telephone if it is operated with a hands-free device.",
+    "They can use a mobile telephone if it is used for emergency calls only."
+   ],
+   "correct_idx": 1,
+   "answer": "They must not use a mobile telephone or handheld electronic device while operating the vehicle.",
+   "quote": "A person who has not attained the age of 18 years is specifically prohibited from operating a\nmotor vehicle while using a mobile telephone or handheld electronic device. A violation of the\nstatute is considered a traffic infraction.",
+   "chip": "ME § 5.3 Using a Cellular Telephone in Your Vehicle",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "ME § 1.3",
+   "kind": "recall",
+   "prompt": "What must a driver do if they fail to appear in court for a traffic citation in Maine?",
+   "options": [
+    "They may face an administrative license suspension.",
+    "They must pay the fine within 14 days.",
+    "They are automatically exempt from license suspension.",
+    "They can request a hearing within 10 days."
+   ],
+   "correct_idx": 0,
+   "answer": "They may face an administrative license suspension.",
+   "quote": "Failure to appear in court for a traffic citation.\nOperating Under the Influence (O.U.I.).\nAdministrative License Suspension.\n1-8",
+   "chip": "ME § 1.3 Secretary of State's Authority",
+   "section": "license"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "ME § 3.3",
+   "kind": "recall",
+   "prompt": "When approaching a stop sign with no crosswalk or stop line, where must you stop?",
+   "options": [
+    "Before the stop line, even if there is no crosswalk, but only if there is a marked crosswalk nearby.",
+    "Inside the intersection, as long as you are not blocking traffic, and only if there is no stop line or crosswalk.",
+    "At the point nearest the intersection to enable you to see approaching traffic on the intersecting roadway.",
+    "At the edge of the road, just before the stop sign, but only if there is no stop line or crosswalk nearby."
+   ],
+   "correct_idx": 2,
+   "answer": "At the point nearest the intersection to enable you to see approaching traffic on the intersecting roadway.",
+   "quote": "If\nthere is no crosswalk or stop line, stop at the point nearest the intersection to\nenable you to see approaching traffic on the intersecting roadway. The stop\nmust be made before any portion of your vehicle has entered the intersection.",
+   "chip": "ME § 3.3 Regulatory Signs",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "ME § 3.3",
+   "kind": "recall",
+   "prompt": "What should a driver do when approaching a work zone according to the rules?",
+   "options": [
+    "Ignore speed limits since they are not enforced in work zones.",
+    "Increase speed to pass through the zone faster.",
+    "Tailgate the vehicle in front to maintain traffic flow.",
+    "Slow down and be ready to stop quickly."
+   ],
+   "correct_idx": 3,
+   "answer": "Slow down and be ready to stop quickly.",
+   "quote": "6-6\nSlowdown in work zones and be ready to stop quickly. Do not tailgate. Fines for speeding in a\nwork zone are doubled.",
+   "chip": "ME § 3.3 Regulatory Signs",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "ME § 3.3",
+   "kind": "recall",
+   "prompt": "When approaching an intersection where pedestrians are crossing, what must a driver do before proceeding?",
+   "options": [
+    "Honk the horn to signal pedestrians to move, thinking it will help them cross safely.",
+    "Slow and yield to traffic or pedestrians that have the right-of-way before proceeding.",
+    "Speed up to clear the intersection quickly, assuming pedestrians will move out of the way.",
+    "Ignore pedestrians if they are not in the crosswalk, believing they are not legally protected."
+   ],
+   "correct_idx": 1,
+   "answer": "Slow and yield to traffic or pedestrians that have the right-of-way before proceeding.",
+   "quote": "You must slow and yield to traffic or pedestrians that have the\nright-of-way before proceeding.",
+   "chip": "ME § 3.3 Regulatory Signs",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "ME § 8.3",
+   "kind": "recall",
+   "prompt": "When inspecting a vehicle in Maine, what is a requirement for the fuel inlet?",
+   "options": [
+    "The fuel inlet must be cleaned regularly.",
+    "The fuel inlet must be painted for visibility.",
+    "The fuel inlet must be replaced if it is rusted.",
+    "The fuel inlet must not be changed in any way."
+   ],
+   "correct_idx": 3,
+   "answer": "The fuel inlet must not be changed in any way.",
+   "quote": "Fuel Inlet - Must not be changed in any way.\nCatalytic Converter - Must be properly installed and not changed in any way.",
+   "chip": "ME § 8.3 Inspecting Your Motor Vehicle",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "ME § 8.3",
+   "kind": "recall",
+   "prompt": "When inspecting your vehicle for a state inspection, which of the following must be in good working condition to ensure the vehicle passes?",
+   "options": [
+    "The horn must be loud enough to be heard from 100 feet away.",
+    "The foot brake must stop the vehicle within 25 feet when going 20 miles per hour.",
+    "Windshield wipers and blades must be in good working condition.",
+    "The defroster must blow cold air on the windshield."
+   ],
+   "correct_idx": 2,
+   "answer": "Windshield wipers and blades must be in good working condition.",
+   "quote": "Windshield Wipers - Wipers and blades must be in good working condition\nDefroster - Fan must work and defroster must blow heated air on the windshield.",
+   "chip": "ME § 8.3 Inspecting Your Motor Vehicle",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "ME § 8.3",
+   "kind": "recall",
+   "prompt": "Under Maine law, what must a driver ensure about their vehicle before operating it on a public road?",
+   "options": [
+    "The vehicle must be driven by a licensed driver only.",
+    "The vehicle must be driven at a speed no higher than 25 mph.",
+    "The vehicle must have a current Maine inspection sticker.",
+    "The vehicle must be parked in a designated inspection area."
+   ],
+   "correct_idx": 2,
+   "answer": "The vehicle must have a current Maine inspection sticker.",
+   "quote": "Inspecting Your Motor Vehicle\nAll motor vehicles bearing a Maine registration must have a current Maine inspection before\nbeing operated on any public way. These inspections must be done at an official inspection\nstation once a year.",
+   "chip": "ME § 8.3 Inspecting Your Motor Vehicle",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "ME § 6.4",
+   "kind": "recall",
+   "prompt": "When must a driver in Maine show their license to a police officer?",
+   "options": [
+    "Only when the officer requests it in writing",
+    "At any time when asked by a police officer",
+    "Only when driving in a city",
+    "Only when pulled over for a traffic violation"
+   ],
+   "correct_idx": 1,
+   "answer": "At any time when asked by a police officer",
+   "quote": "You must show your license to any police officer who asks to see it. It is illegal to\nlend your license to anyone else.",
+   "chip": "ME § 6.4 Driver License Renewal",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "ME § 6.4",
+   "kind": "recall",
+   "prompt": "What must a Maine driver do if their name or address changes from what is listed on their driver's license?",
+   "options": [
+    "Contact the Department of Transportation to update the records.",
+    "Submit a new application for a driver's license within 60 days of the change.",
+    "Notify the Bureau of Motor Vehicles within 30 days of the change.",
+    "Wait until the license expires before updating the information."
+   ],
+   "correct_idx": 2,
+   "answer": "Notify the Bureau of Motor Vehicles within 30 days of the change.",
+   "quote": "Change of Name or Address: If your name or address changes from that given on your license,\nMaine law requires that you notify the Bureau of Motor Vehicles within 30 days of the change.",
+   "chip": "ME § 6.4 Driver License Renewal",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "ME § 5.4",
+   "kind": "recall",
+   "prompt": "What is a consequence of being convicted of operating a motor vehicle while under the influence in Maine?",
+   "options": [
+    "Be required to complete a defensive driving program",
+    "Be required to attend a traffic school course",
+    "Receive a license suspension for 180 days if you have passengers under 21",
+    "Lose your driver's license for at least one year"
+   ],
+   "correct_idx": 3,
+   "answer": "Lose your driver's license for at least one year",
+   "quote": "If you are convicted of operating a motor vehicle while under the influence, you will:\nlose your driver's license for at least one year\nreceive a stiff fine\npossibly spend some time in jail\nbe required to pay a license reinstatement fee\nbe required to complete an alcohol and other drug education, evaluation and treatment\nprogram\nif you have passengers under the age of 21 with you, your license will be suspended for\nan additional 180 days",
+   "chip": "ME § 5.4 Alcohol is a drug",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "ME § 5.4",
+   "kind": "recall",
+   "prompt": "Under Maine law, what is the correct action for someone who has been drinking and needs to travel?",
+   "options": [
+    "Wait for 30 minutes and then drive if feeling better.",
+    "Drink more alcohol to sober up before driving.",
+    "Drive carefully if only a small amount of alcohol was consumed.",
+    "Call a friend or use a ride-sharing service instead of driving."
+   ],
+   "correct_idx": 3,
+   "answer": "Call a friend or use a ride-sharing service instead of driving.",
+   "quote": "If you have been drinking, DON'T DRIVE. If you will be\ndriving, DON'T DRINK!\nTo discourage drinking and driving, Maine has enacted one of the nation's toughest operating\nunder the influence (OUI) laws.",
+   "chip": "ME § 5.4 Alcohol is a drug",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "ME § 5.4",
+   "kind": "recall",
+   "prompt": "At what blood alcohol concentration (BAC) does the manual state that a driver's vision begins to be impacted by alcohol?",
+   "options": [
+    "At a BAC of .05 for all drivers",
+    "At a BAC of .02 for all drivers",
+    "At a BAC of .08 for all drivers",
+    "At a BAC of .10 for all drivers"
+   ],
+   "correct_idx": 1,
+   "answer": "At a BAC of .02 for all drivers",
+   "quote": "Vision is impacted at .02 BAC for all\ndrivers.\nColor Distinction - Reduces your ability to see different colors.",
+   "chip": "ME § 5.4 Alcohol is a drug",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "ME § 3.4",
+   "kind": "recall",
+   "prompt": "What should a driver do to avoid getting lost in an unfamiliar area while traveling?",
+   "options": [
+    "Follow the route signs as they indicate the correct path to take.",
+    "Rely only on the speed limit signs for direction.",
+    "Ignore the route signs and use only the map on their phone.",
+    "Change lanes frequently to check for alternate routes."
+   ],
+   "correct_idx": 0,
+   "answer": "Follow the route signs as they indicate the correct path to take.",
+   "quote": "During the trip, follow the route signs to prevent from getting lost in an\nunfamiliar area.\nInterstate Route U.S.",
+   "chip": "ME § 3.4 Shared Center Lane",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "ME § 3.4",
+   "kind": "recall",
+   "prompt": "When driving on a multi-lane road, which lane should you use for regular driving to help maintain a safe distance from other vehicles and improve fuel efficiency?",
+   "options": [
+    "A lane that is being used for turning or passing, which is not intended for regular through traffic.",
+    "The leftmost lane, even if it is frequently changing speed and often causes sudden braking by other drivers.",
+    "The rightmost lane, regardless of traffic conditions, even if it leads to frequent stops and starts.",
+    "The lane with the smoothest flow of traffic, where there is the least stopping and starting."
+   ],
+   "correct_idx": 3,
+   "answer": "The lane with the smoothest flow of traffic, where there is the least stopping and starting.",
+   "quote": "Lanes for Through Traffic: During ordinary driving, drive in the lane that has the smoothest\nflow of traffic - the least stopping and starting. Smooth driving allows you to keep more distance\nbetween yourself and other drivers.",
+   "chip": "ME § 3.4 Shared Center Lane",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "ME § 8.4",
+   "kind": "recall",
+   "prompt": "What should a driver do if their vehicle's suspension bounces more than twice after pressing down on the front or rear?",
+   "options": [
+    "Adjust the tire pressure to reduce the bouncing effect.",
+    "Check the shocks for wear and consider replacing them if necessary.",
+    "Replace the entire suspension system immediately without inspection.",
+    "Ignore the bouncing since it is normal for all vehicles."
+   ],
+   "correct_idx": 1,
+   "answer": "Check the shocks for wear and consider replacing them if necessary.",
+   "quote": "If it bounces more than\ntwice, you may need new shocks. When shocks are worn you may have difficulty staying\nin your lane when driving through curves in the road.",
+   "chip": "ME § 8.4 Vehicle Maintenance",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "ME § 8.4",
+   "kind": "recall",
+   "prompt": "What should a driver do if they notice loud noises or rust on the muffler or tailpipe?",
+   "options": [
+    "Have the exhaust system checked by a mechanic.",
+    "Replace the muffler with a louder one to improve performance.",
+    "Ignore the noise if it only happens occasionally.",
+    "Use a special cleaning solution to remove the rust."
+   ],
+   "correct_idx": 0,
+   "answer": "Have the exhaust system checked by a mechanic.",
+   "quote": "Exhaust System - If you hear loud noises or rattles or notice rust on the muffler or\ntailpipe, you should have the exhaust system checked by a mechanic. A leaky muffler\nimproperly discharges poisonous fumes.",
+   "chip": "ME § 8.4 Vehicle Maintenance",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "ME § 8.4",
+   "kind": "recall",
+   "prompt": "When checking your vehicle's headlights before a trip, what should you do if the lenses are dirty?",
+   "options": [
+    "Ignore the lenses if the bulbs are working.",
+    "Wipe the lenses with a dry cloth only.",
+    "Clean the lenses to ensure good night vision.",
+    "Replace the bulbs immediately regardless of lens condition."
+   ],
+   "correct_idx": 2,
+   "answer": "Clean the lenses to ensure good night vision.",
+   "quote": "Vehicle Maintenance\nMake note of the condition of the following items whenever you drive:\nHeadlights - Replace burned out bulbs and clean dirty lenses that can cut your night\nvision by more than half.\nSignal and Brake Lights - Replace bulbs or fuses when necessary.",
+   "chip": "ME § 8.4 Vehicle Maintenance",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "ME § 6.5",
+   "kind": "recall",
+   "prompt": "Under Maine law, what is the maximum distance at which sound system noise from a vehicle may be audible without violating the law?",
+   "options": [
+    "50 feet",
+    "150 feet",
+    "100 feet",
+    "25 feet"
+   ],
+   "correct_idx": 3,
+   "answer": "25 feet",
+   "quote": "Excessive Sound System Noise\nA person may not operate a sound system in a vehicle on a public way at a volume that is audible\nat a distance greater than 25 feet and that exceeds 85 decibels or that is greater than is reasonable\nwith due regard to the location of the vehicle and the effect on persons in proximity to the\nvehicle.",
+   "chip": "ME § 6.5 Manual excerpt 6",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "ME § 5.5",
+   "kind": "recall",
+   "prompt": "How does alcohol affect a driver's ability to see objects on the side of the road?",
+   "options": [
+    "Alcohol improves peripheral vision and makes it easier to spot objects on the side of the road.",
+    "Alcohol increases the ability to see objects on the side of the road by sharpening focus.",
+    "Alcohol has no effect on the ability to see objects on the side of the road.",
+    "Alcohol reduces the ability to identify objects to the side when looking ahead."
+   ],
+   "correct_idx": 3,
+   "answer": "Alcohol reduces the ability to identify objects to the side when looking ahead.",
+   "quote": "o Alcohol also affects your ability to identify objects to the side when looking\nahead. After consuming alcohol, you have a reduced ability to see merging,\npassing or parked vehicles, and/or pedestrians or bicyclists on the side of a road.",
+   "chip": "ME § 5.5 How Drinking Impairs Driving",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "ME § 5.5",
+   "kind": "recall",
+   "prompt": "Which of the following is a direct result of alcohol impairing a driver's ability to concentrate and react while driving?",
+   "options": [
+    "Failing to dim headlights for oncoming traffic",
+    "Driving with both hands on the wheel at all times",
+    "Maintaining a consistent speed in all conditions",
+    "Keeping a safe distance from other vehicles"
+   ],
+   "correct_idx": 0,
+   "answer": "Failing to dim headlights for oncoming traffic",
+   "quote": "Alertness, Concentration, Coordination and Reaction Time - Alcohol also interferes\nwith the brain's ability to react and to concentrate. A driver who has consumed alcohol is\nmore apt to fall asleep at the wheel or drive off the roadway. Moreover, the more a\nperson drinks, the less control they have over coordinating body functions and\nmovements.",
+   "chip": "ME § 5.5 How Drinking Impairs Driving",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "ME § 1.5",
+   "kind": "recall",
+   "prompt": "What is one effect of successfully completing a Maine Driving Dynamics Course?",
+   "options": [
+    "It deducts three points from a driver's point total.",
+    "It requires the driver to take a written test immediately after the course.",
+    "It increases the number of points on a driver's record.",
+    "It only applies to drivers with a history of traffic violations."
+   ],
+   "correct_idx": 0,
+   "answer": "It deducts three points from a driver's point total.",
+   "quote": "Successful completion of a Maine Driving Dynamics Course or other approved driver\nimprovement course will deduct three points from a driver's point total. Anyone may, even with\nno record, receive credit for successful completion of this course, but points will be deducted\nonly once in any twelve-month period.",
+   "chip": "ME § 1.5 Continuing Driver Education",
+   "section": "license"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "ME § 1.5",
+   "kind": "recall",
+   "prompt": "Under what condition can a driver in Maine face an additional 120-day suspension of their license?",
+   "options": [
+    "If they accumulate 12 points on their driving record within a 12-month period, but only if they have no prior suspensions",
+    "If their license has been suspended three times within a three-year period by the Secretary of State or by a court",
+    "If they are caught driving without a valid license during a 120-day suspension period, and this is their first offense within that timeframe",
+    "If they fail to complete a required driver education course within 30 days of being notified by the Department of Motor Vehicles"
+   ],
+   "correct_idx": 1,
+   "answer": "If their license has been suspended three times within a three-year period by the Secretary of State or by a court",
+   "quote": "1-10\n120 Day Suspension\nAny person whose license has been suspended three times within a three-year period by the\nSecretary of State or by a court may be subject to a further suspension for a period up to\n120 days.",
+   "chip": "ME § 1.5 Continuing Driver Education",
+   "section": "license"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "ME § 3.5",
+   "kind": "recall",
+   "prompt": "When making a left turn from a two-way street to another two-way street, which lane should you start from?",
+   "options": [
+    "The lane closest to the curb",
+    "The rightmost lane of traffic",
+    "The lane closest to the center line",
+    "The leftmost lane of traffic"
+   ],
+   "correct_idx": 2,
+   "answer": "The lane closest to the center line",
+   "quote": "Here\nare two rules to help you:\nStart from the lane closest to where you want to go. If you are turning left approach in the\nlane closest to the center line, pull out toward the midpoint of the intersection and wait with\nwheels straight, until it's clear to turn.",
+   "chip": "ME § 3.5 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "ME § 3.5",
+   "kind": "recall",
+   "prompt": "When driving on a road with three or more lanes going in one direction, which lane is typically the smoothest for regular travel?",
+   "options": [
+    "The middle lane, or lanes, is usually the smoothest.",
+    "The right lane is typically the smoothest for regular travel.",
+    "All lanes are equally smooth for regular travel.",
+    "The left lane is typically the smoothest for regular travel."
+   ],
+   "correct_idx": 0,
+   "answer": "The middle lane, or lanes, is usually the smoothest.",
+   "quote": "6-9\nIf there are three or more lanes going in one direction, the middle lane, or lanes, is\nusually the smoothest. The left lane is for drivers who want to pass or turn left.",
+   "chip": "ME § 3.5 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "ME § 8.5",
+   "kind": "recall",
+   "prompt": "When adjusting your left outside mirror, where should you position your head to ensure proper visibility?",
+   "options": [
+    "Place your head on the center console.",
+    "Lean forward so your head is near the dashboard.",
+    "Rest your head against the closed left window.",
+    "Hold your head up straight with eyes focused on the mirror."
+   ],
+   "correct_idx": 2,
+   "answer": "Rest your head against the closed left window.",
+   "quote": "To set the left side mirror, rest your head against the closed left window. Set the\nmirror so you can barely see the rear left edge of your vehicle.",
+   "chip": "ME § 8.5 Adjusting Your Seat",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "ME § 8.5",
+   "kind": "recall",
+   "prompt": "When adjusting your seat for safe driving, what is one important consideration regarding your position relative to the steering wheel?",
+   "options": [
+    "Leave 10 inches between your chest and the steering wheel because of the airbag.",
+    "Position your chest as close to the steering wheel as possible for better control.",
+    "Place your chest directly against the steering wheel to minimize movement.",
+    "Ensure your chest is at least 20 inches away from the steering wheel for comfort."
+   ],
+   "correct_idx": 0,
+   "answer": "Leave 10 inches between your chest and the steering wheel because of the airbag.",
+   "quote": "Leave 10 inches between your chest and the steering wheel\nbecause of the airbag. Do not lean the seat back.",
+   "chip": "ME § 8.5 Adjusting Your Seat",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "ME § 6.6",
+   "kind": "recall",
+   "prompt": "Why should drivers avoid wearing tinted glasses while driving at night?",
+   "options": [
+    "Tinted glasses improve visibility in low-light conditions.",
+    "Tinted glasses can reduce critical nighttime vision.",
+    "Tinted glasses help drivers see better in bright sunlight.",
+    "Tinted glasses are required for safe driving at night."
+   ],
+   "correct_idx": 1,
+   "answer": "Tinted glasses can reduce critical nighttime vision.",
+   "quote": "Do not wear sunglasses or tinted glasses at night as they will reduce your,\ncritical, nighttime vision.\nMost of what you do behind the wheel is based on what you see.",
+   "chip": "ME § 6.6 Vision and Hearing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "ME § 6.6",
+   "kind": "recall",
+   "prompt": "What should a driver do while operating a vehicle to ensure safe hearing and focus?",
+   "options": [
+    "Use ear buds to block out outside noise for better concentration.",
+    "Adjust the radio volume to a level that allows full awareness of the surroundings.",
+    "Wear a headset to listen to music while driving.",
+    "Keep the radio turned down and do not wear headsets or ear buds while driving."
+   ],
+   "correct_idx": 3,
+   "answer": "Keep the radio turned down and do not wear headsets or ear buds while driving.",
+   "quote": "Keep the radio turned down and do not wear headsets or ear buds while driving.",
+   "chip": "ME § 6.6 Vision and Hearing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "ME § 6.6",
+   "kind": "recall",
+   "prompt": "Why is it important for drivers to have their eyes checked regularly by a trained professional?",
+   "options": [
+    "Because only drivers with poor vision need to have their eyes checked regularly, and others can rely on their natural ability to detect vision issues.",
+    "Because some vision problems, like poor distance judgment or bad side vision, may not be noticed without professional testing.",
+    "Because eye exams are only necessary if a driver has trouble seeing at night, and not for other vision-related concerns.",
+    "Because eye exams are required by law every year for all drivers, regardless of vision ability or driving experience."
+   ],
+   "correct_idx": 1,
+   "answer": "Because some vision problems, like poor distance judgment or bad side vision, may not be noticed without professional testing.",
+   "quote": "You may never know about\nbad side vision or bad distance judgment unless your eyes are checked on a regular basis.\nHearing is more important to driving than many people realize.",
+   "chip": "ME § 6.6 Vision and Hearing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "ME § 5.6",
+   "kind": "recall",
+   "prompt": "Which of the following statements is true about the effects of alcohol consumption?",
+   "options": [
+    "Alcohol abuse is more common in men than in women.",
+    "Switching between different types of alcoholic drinks significantly increases the risk of getting drunk.",
+    "Drinking alcohol can sober a person up faster if they switch to a different type of drink.",
+    "The amount of alcohol in a 12 oz. can of beer is similar to that in a 1 oz. shot of 100 proof liquor."
+   ],
+   "correct_idx": 3,
+   "answer": "The amount of alcohol in a 12 oz. can of beer is similar to that in a 1 oz. shot of 100 proof liquor.",
+   "quote": "There is approximately the same amount of\nalcohol in a 12 oz. can of beer as there is in a 1 oz. shot of 100 proof hard liquor or a 4 oz. glass\nof table wine (or a 10 oz. wine cooler).\n\"People get drunk only from switching drinks.\" WRONG!",
+   "chip": "ME § 5.6 GOOD DRIVERS DON'T DRINK",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "ME § 1.6",
+   "kind": "recall",
+   "prompt": "Under what condition will a driver's license be suspended in Maine if the person fails to appear in court or pay a related fine?",
+   "options": [
+    "Illegal transportation of liquor by a minor in a motor vehicle while under the influence of alcohol",
+    "Refusing to submit to a blood alcohol test when lawfully requested by a police officer",
+    "Failure to appear in court on the day specified or failure to pay any related fine",
+    "Driving to endanger for the first time by operating a vehicle in a reckless manner"
+   ],
+   "correct_idx": 2,
+   "answer": "Failure to appear in court on the day specified or failure to pay any related fine",
+   "quote": "Failure to answer to a motor vehicle summons to court. Whenever a person fails to appear\nin court on the day specified, or fails to pay any related fine, the license will be\nsuspended until the appearance is made or the fine is paid.",
+   "chip": "ME § 1.6 Mandatory Suspensions",
+   "section": "license"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "ME § 1.6",
+   "kind": "recall",
+   "prompt": "Under Maine law, what is the minimum length of a driver's license suspension if a minor is found to have illegally transported drugs in a motor vehicle?",
+   "options": [
+    "At least 180 days",
+    "At least 90 days",
+    "At least 30 days",
+    "At least 60 days"
+   ],
+   "correct_idx": 2,
+   "answer": "At least 30 days",
+   "quote": "Illegal transportation of drugs by a minor in a motor vehicle: Suspension for at least 30\ndays.\nIf you are responsible for accident damage and do not have liability insurance, license\nand registration must be suspended until proof of insurance is filed with the Secretary of\nState.",
+   "chip": "ME § 1.6 Mandatory Suspensions",
+   "section": "license"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "ME § 3.6",
+   "kind": "recall",
+   "prompt": "When making a right turn from a two-way street, which lane should a driver turn into?",
+   "options": [
+    "The leftmost lane going in your direction.",
+    "The lane farthest from the curb.",
+    "The lane closest to the center of the road.",
+    "The rightmost lane going in your direction."
+   ],
+   "correct_idx": 3,
+   "answer": "The rightmost lane going in your direction.",
+   "quote": "When making a right turn, turn into the rightmost lane going in your direction.\nWhen making a left turn from a one-way street, you must set up close to the left curb or edge of\nroadway.",
+   "chip": "ME § 3.6 Right Turns",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "ME § 3.6",
+   "kind": "recall",
+   "prompt": "When making a right turn at a traffic signal, which lane must you be in if the road has lane use signs and markings?",
+   "options": [
+    "The center lane, if it is marked for left turns and straight.",
+    "The right lane, if it is marked for left turns only.",
+    "The right lane, if it is marked for right turns or straight.",
+    "The left lane, if it is marked for left turns only."
+   ],
+   "correct_idx": 2,
+   "answer": "The right lane, if it is marked for right turns or straight.",
+   "quote": "Cars in right\nlane must go\nstraight or turn\nright.\nCars in left lane may turn left or go straight.",
+   "chip": "ME § 3.6 Right Turns",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "ME § 8.6",
+   "kind": "recall",
+   "prompt": "When starting a vehicle with a manual transmission, what is the correct first step before shifting into first gear?",
+   "options": [
+    "Shift into first gear and then press the brake pedal with your right foot, using your left foot to hold the clutch in place.",
+    "Press the brake pedal with your right foot. With your left foot, press the clutch pedal to the floor.",
+    "Switch on your turn signal and look over your shoulder to check blind spots, then press the brake and clutch pedals with both feet.",
+    "Release the parking brake and check for traffic in your mirrors before pressing the brake or clutch pedals."
+   ],
+   "correct_idx": 1,
+   "answer": "Press the brake pedal with your right foot. With your left foot, press the clutch pedal to the floor.",
+   "quote": "Press the brake pedal with your right foot. With your left foot, press the clutch pedal to\nthe floor.",
+   "chip": "ME § 8.6 Starting the Engine",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "ME § 6.7",
+   "kind": "recall",
+   "prompt": "If you start to feel drowsy while driving, what should you do immediately to ensure safety?",
+   "options": [
+    "Increase the volume of the radio to stay awake.",
+    "Try to stay alert by listening to loud music.",
+    "Drink a strong cup of coffee and continue driving.",
+    "Pull off the road and take a short nap in a safe place."
+   ],
+   "correct_idx": 3,
+   "answer": "Pull off the road and take a short nap in a safe place.",
+   "quote": "If you experience even one of these symptoms, you're headed for trouble so pull off the road and\nfind a safe place to take that needed short nap.\nThe best way to avoid fatigue is to get plenty of rest.",
+   "chip": "ME § 6.7 Give It a Rest for Safety",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "ME § 5.7",
+   "kind": "recall",
+   "prompt": "What is a factor in determining a person's breath alcohol concentration (BrAC)?",
+   "options": [
+    "The color of the driver's license",
+    "The amount of alcohol consumed",
+    "The time of day the alcohol was consumed",
+    "The type of vehicle being driven"
+   ],
+   "correct_idx": 1,
+   "answer": "The amount of alcohol consumed",
+   "quote": "BrAC is determined by the amount of alcohol consumed, the time required by the body\nto rid itself of alcohol, and the person's weight. The body eliminates alcohol at a constant rate\nthat cannot be changed.",
+   "chip": "ME § 5.7 Immediate Suspension by Secretary of State",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "ME § 1.7",
+   "kind": "recall",
+   "prompt": "Under Maine law, which of the following has the authority to suspend a driver's license for contempt of court related to unpaid fines?",
+   "options": [
+    "A law enforcement officer",
+    "A court clerk",
+    "The Secretary of State",
+    "A judge"
+   ],
+   "correct_idx": 3,
+   "answer": "A judge",
+   "quote": "A judge has discretionary authority to suspend the driver's license of any person found in\ncontempt for failing to pay a fine in any criminal or civil violation proceeding. A judge may\norder a driver license suspension for offenses unrelated to the operation of motor vehicles.",
+   "chip": "ME § 1.7 Manual excerpt 8",
+   "section": "license"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "ME § 1.7",
+   "kind": "recall",
+   "prompt": "Under Maine law, what must a driver ensure about their motor vehicle if it is operated on public roadways?",
+   "options": [
+    "That the vehicle has a special permit for nighttime driving.",
+    "That the vehicle is registered, insured, and well maintained.",
+    "That the vehicle is driven by someone with a commercial driver's license.",
+    "That the vehicle is driven only during daylight hours."
+   ],
+   "correct_idx": 1,
+   "answer": "That the vehicle is registered, insured, and well maintained.",
+   "quote": "Motor\nvehicles operated on Maine's public roadways must be registered, insured, and well maintained.",
+   "chip": "ME § 1.7 Manual excerpt 8",
+   "section": "license"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "ME § 1.7",
+   "kind": "recall",
+   "prompt": "Under what condition can the Secretary of State suspend a driver's license without a hearing in Maine?",
+   "options": [
+    "If the driver has been cited for reckless driving within the past year and has no prior violations on record",
+    "If the driver is under the age of 18 and has not completed driver education but has passed a written exam",
+    "If the driver has a valid medical certificate from a licensed physician and has passed a state-administered driving test",
+    "If the Secretary of State determines the person is incompetent to drive due to physical or mental impairments"
+   ],
+   "correct_idx": 3,
+   "answer": "If the Secretary of State determines the person is incompetent to drive due to physical or mental impairments",
+   "quote": "Other Suspensions at Discretion of the Secretary of State\nThe license of any person whom the Secretary of State determines is incompetent to drive, e.g.,\nadverse physical or mental impairments, may be suspended without a hearing, provided the\nSecretary of State has reviewed all available evidence.",
+   "chip": "ME § 1.7 Manual excerpt 8",
+   "section": "license"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "ME § 3.7",
+   "kind": "recall",
+   "prompt": "You see a person walking in the roadway with a white cane. What should you do?",
+   "options": [
+    "Honk your horn to alert the person of your presence.",
+    "Continue driving as long as the person is not in the crosswalk.",
+    "Stop at least 10 feet away and wait until the person is out of danger.",
+    "Slow down and proceed carefully if the person is not in your path."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop at least 10 feet away and wait until the person is out of danger.",
+   "quote": "If you see anyone in the roadway with a white cane or guide dog, stop at\nleast 10 feet away and wait until the person is out of danger. An operator who fails to yield the\nright-of-way to a visually impaired pedestrian is liable for a traffic infraction with a minimum\n$50 and maximum $1,000 fine.",
+   "chip": "ME § 3.7 Pedestrian Crossing  School",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "ME § 3.7",
+   "kind": "recall",
+   "prompt": "When approaching a school zone in the country, what must a driver do if a school crossing guard is present?",
+   "options": [
+    "Yield only to vehicles that are already in the intersection.",
+    "Stop when the school crossing guard directs you to stop.",
+    "Continue driving slowly without stopping unless children are visible.",
+    "Ignore the crossing guard and proceed with caution."
+   ],
+   "correct_idx": 1,
+   "answer": "Stop when the school crossing guard directs you to stop.",
+   "quote": "You must stop when the school crossing guard\ndirects you and remember to always yield the right-of-way to any schoolchildren crossing the street.\nPedestrian Crossing / School\nZone\n6-12",
+   "chip": "ME § 3.7 Pedestrian Crossing  School",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "ME § 3.7",
+   "kind": "recall",
+   "prompt": "When using a shared left turn lane, what should a driver do before making a left turn?",
+   "options": [
+    "Check your mirrors and for vehicles ahead, signal left, and check your left blind spot.",
+    "Check your mirrors and for vehicles ahead, signal right, and check your right blind spot.",
+    "Check your mirrors and for vehicles ahead, signal right, and check your left blind spot.",
+    "Check your mirrors and for vehicles ahead, signal left, and check your right blind spot."
+   ],
+   "correct_idx": 0,
+   "answer": "Check your mirrors and for vehicles ahead, signal left, and check your left blind spot.",
+   "quote": "When using a shared left turn lane check your mirrors and for\nvehicles ahead, signal left and check your left blind spot. Steer\nsmoothly into the shared left turn lane, when traffic is clear,\nmake your left turn.",
+   "chip": "ME § 3.7 Pedestrian Crossing  School",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "ME § 5.1",
+   "kind": "recall",
+   "prompt": "Which of the following is an acceptable form of evidence of insurance that a driver in Maine must provide to show they have liability coverage?",
+   "options": [
+    "A letter from the Department of Transportation confirming insurance coverage.",
+    "A copy of the vehicle's title and a signed affidavit from the owner.",
+    "A registration certificate that proves the vehicle is registered in the state of Maine.",
+    "A motor vehicle insurance card that shows the vehicle is covered by a liability insurance policy."
+   ],
+   "correct_idx": 3,
+   "answer": "A motor vehicle insurance card that shows the vehicle is covered by a liability insurance policy.",
+   "quote": "Acceptable forms of evidence of insurance include: a motor vehicle insurance card, a letter from\nan insurance company or agent showing that the vehicle is covered by a liability insurance\npolicy, an insurance binder or an insurance policy that has a summary document that describes\nthe vehicle insured, the name of the insured, the amount of insurance (must meet Maine's\nminimum liability requirements), the type of insurance coverage and the period the vehicle is\ncovered (effective and expiration dates) to either the municipal agent or the Bureau of Motor\nVehicles.",
+   "chip": "ME § 5.1 Insuring Your Motor Vehicle",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0079",
+   "unit_id": "ME § 1.1",
+   "kind": "recall",
+   "prompt": "Under Maine law, who is allowed to operate a motorized tricycle?",
+   "options": [
+    "A person with a valid motorcycle endorsement on their license",
+    "A person who holds a valid license exclusively for operating a boat",
+    "A person who has never obtained any type of driver's license or permit",
+    "A person with a learner's permit specifically for operating a car only"
+   ],
+   "correct_idx": 0,
+   "answer": "A person with a valid motorcycle endorsement on their license",
+   "quote": "A motorized bicycle or tricycle may only be\noperated by a person who possesses a valid license of any class, an appropriate learner's permit\nor a license endorsed for a motorcycle or moped.",
+   "chip": "ME § 1.1 Types of Driver's Licenses and Driver's Permits",
+   "section": "license"
+  },
+  {
+   "id": "pm.0080",
+   "unit_id": "ME § 3.1",
+   "kind": "recall",
+   "prompt": "When turning left on an interstate highway, under what condition may a motor vehicle operator legally proceed with the turn?",
+   "options": [
+    "If there are no pedestrians in the crosswalk, regardless of the presence of bicycles or roller skis, and the traffic light is green.",
+    "Only if they can do so safely and without interfering with bicycle or roller ski operators approaching from the opposite direction.",
+    "When the traffic light is green and no other vehicles are in the intersection, but there are cyclists approaching from the opposite direction.",
+    "If the driver has already signaled their intent to turn and no one is visible in the rearview mirror, even if cyclists are approaching from the opposite direction."
+   ],
+   "correct_idx": 1,
+   "answer": "Only if they can do so safely and without interfering with bicycle or roller ski operators approaching from the opposite direction.",
+   "quote": "Motor vehicle operators turning left must yield to bicycle and roller ski operators\napproaching from the opposite direction, and may not turn left under those circumstances\nunless they can do so safely and without interfering with bicycle/roller ski operation.",
+   "chip": "ME § 3.1 Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0081",
+   "unit_id": "ME § 3.2",
+   "kind": "recall",
+   "prompt": "You approach an intersection with a flashing yellow traffic light. What should you do?",
+   "options": [
+    "Slow down and proceed with caution, being prepared to stop for any traffic.",
+    "Stop completely and wait for the light to turn green.",
+    "Accelerate through the intersection quickly.",
+    "Make a right turn without stopping, if no pedestrians are present."
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down and proceed with caution, being prepared to stop for any traffic.",
+   "quote": "Flashing YELLOW Traffic Light - Slow down and proceed with caution. Be prepared to stop\nfor any traffic. Flashing yellow lights can also be found at construction areas and on some\nvehicles as well as at some intersections.",
+   "chip": "ME § 3.2 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0082",
+   "unit_id": "ME § 2.2",
+   "kind": "recall",
+   "prompt": "When driving through a work zone, what should a driver do if a flagger is present and signaling?",
+   "options": [
+    "Always obey the signals of the flagger and be patient.",
+    "Stop only if the flagger raises a red flag.",
+    "Ignore the flagger's signals if you are in a hurry.",
+    "Speed through the work zone to avoid delays."
+   ],
+   "correct_idx": 0,
+   "answer": "Always obey the signals of the flagger and be patient.",
+   "quote": "Be patient and always obey the signals of\na flagger. They normally wear orange vests, shirts or jackets and\nuse red flags or paddles to direct traffic safely through the work\nzone and to allow workers or construction vehicles the\nopportunity to cross the road.",
+   "chip": "ME § 2.2 Construction Warning Signs These signs are posted",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0083",
+   "unit_id": "ME § 8.2",
+   "kind": "recall",
+   "prompt": "How soon after moving to Maine must a new resident register their vehicle?",
+   "options": [
+    "Within 45 days after declaring or establishing residence in Maine",
+    "Within 15 days after declaring or establishing residence in Maine",
+    "Within 60 days after declaring or establishing residence in Maine",
+    "Within 30 days after declaring or establishing residence in Maine"
+   ],
+   "correct_idx": 3,
+   "answer": "Within 30 days after declaring or establishing residence in Maine",
+   "quote": "Maine law requires that a Maine motor vehicle registration must be applied for within 30 days\nonce residence in the state of Maine is declared or established.",
+   "chip": "ME § 8.2 Service at 207-287-2336",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0084",
+   "unit_id": "ME § 6.5",
+   "kind": "recall",
+   "prompt": "What should a driver do on a regular basis to ensure they are ready to drive safely?",
+   "options": [
+    "Review the driver's manual every time they get behind the wheel",
+    "Take a driving course at least once a year",
+    "Inspect their vehicle's engine and brakes before each trip",
+    "Check their own health and make good choices when driving"
+   ],
+   "correct_idx": 3,
+   "answer": "Check their own health and make good choices when driving",
+   "quote": "Ready to Drive\nDriving is one of the most dangerous things that you will ever do. It is very important for you to\nbe in good health and make good choices when you drive. Here are some ways to be a safer\ndriver:",
+   "chip": "ME § 6.5 Manual excerpt 6",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0085",
+   "unit_id": "ME § 3.6",
+   "kind": "recall",
+   "prompt": "When making a right turn at an intersection in Maine, what should a driver be especially aware of?",
+   "options": [
+    "The number of vehicles in the adjacent lanes can influence the timing and safety of the turn.",
+    "The speed limit signs posted near the intersection are important for determining safe driving speeds in the area.",
+    "The presence of crosswalks, which may be marked with yellow or white lines and may have warning signs.",
+    "The color of the traffic signal lights at the intersection is crucial for understanding when it is legal to proceed."
+   ],
+   "correct_idx": 2,
+   "answer": "The presence of crosswalks, which may be marked with yellow or white lines and may have warning signs.",
+   "quote": "Crosswalks are special areas set aside for people to\ncross the street. They are often marked with yellow or\nwhite lines. There may be warning signs.",
+   "chip": "ME § 3.6 Right Turns",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0086",
+   "unit_id": "ME § 8.6",
+   "kind": "recall",
+   "prompt": "When starting the engine of a vehicle in Maine, what should a driver do immediately after turning the ignition to the on position?",
+   "options": [
+    "Check the lights and gauges to ensure they are functioning properly.",
+    "Shift the vehicle into 'D' (drive) before turning the ignition to the on position.",
+    "Lock the doors before checking the fuel level or air bag indicators.",
+    "Turn on the high beam headlights before checking the gauges."
+   ],
+   "correct_idx": 0,
+   "answer": "Check the lights and gauges to ensure they are functioning properly.",
+   "quote": "To start the engine, apply the brake,\nturn the ignition to the on position to check the lights and gauges\n(fuel level, ABS, air bags, etc.). Turn the ignition switch to start\n(engage the engine), turn on the low beam headlights, and lock the\ndoors.",
+   "chip": "ME § 8.6 Starting the Engine",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0087",
+   "unit_id": "ME § 8.7",
+   "kind": "recall",
+   "prompt": "When downshifting to gain power or slow down on a downhill slope, what is the first step a driver should take?",
+   "options": [
+    "Shift to the next lower gear immediately.",
+    "Press the brake pedal fully.",
+    "Release the accelerator pedal.",
+    "Hold the clutch pedal partially depressed."
+   ],
+   "correct_idx": 2,
+   "answer": "Release the accelerator pedal.",
+   "quote": "Downshifting\nThere are several reasons to downshift: to gain power, accelerate, steer effectively, slowing the\ncar on a down slope (except when the road is slippery), and to slow down or stop. To shift to a\nlower gear, follow these steps:",
+   "chip": "ME § 8.7 Braking & ABS",
+   "section": "vehicle"
+  }
+ ]
+}

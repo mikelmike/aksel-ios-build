@@ -1,0 +1,1042 @@
+[
+ {
+  "term": "absolute value",
+  "definition": "The distance a number is from zero on a number line, always non-negative, used to solve equations involving distance or magnitude.",
+  "section": "math"
+ },
+ {
+  "term": "angle bisector",
+  "definition": "A ray that divides an angle into two equal parts, commonly used in geometric proofs and constructions.",
+  "section": "math"
+ },
+ {
+  "term": "area",
+  "definition": "The amount of space inside a two-dimensional shape, measured in square units and calculated using specific formulas.",
+  "section": "math"
+ },
+ {
+  "term": "average",
+  "definition": "The sum of a set of numbers divided by how many numbers are in the set; used to describe central tendency in data sets.",
+  "section": "math"
+ },
+ {
+  "term": "base",
+  "definition": "The number that is multiplied by itself in an exponential expression; the foundation of a power.",
+  "section": "math"
+ },
+ {
+  "term": "central tendency",
+  "definition": "A measure that describes the center of a data set, including mean, median, and mode, used to summarize data distributions.",
+  "section": "math"
+ },
+ {
+  "term": "compound interest",
+  "definition": "Interest calculated on the initial principal and also on the accumulated interest of previous periods, leading to exponential growth.",
+  "section": "math"
+ },
+ {
+  "term": "coordinate plane",
+  "definition": "A two-dimensional grid formed by the intersection of a horizontal x-axis and a vertical y-axis, used to plot points and graph equations.",
+  "section": "math"
+ },
+ {
+  "term": "direct variation",
+  "definition": "A relationship between two variables where one increases or decreases at a constant rate relative to the other, expressed as y = kx.",
+  "section": "math"
+ },
+ {
+  "term": "distributive property",
+  "definition": "A rule that allows multiplication over addition or subtraction; a × (b + c) = a×b + a×c.",
+  "section": "math"
+ },
+ {
+  "term": "domain",
+  "definition": "The set of all possible input values for a function, determining the valid values that can be used in an expression.",
+  "section": "math"
+ },
+ {
+  "term": "equation",
+  "definition": "A mathematical sentence stating that two expressions are equal, containing an equal sign and often involving solving for an unknown.",
+  "section": "math"
+ },
+ {
+  "term": "exponent",
+  "definition": "A number that indicates how many times a base number is multiplied by itself in a power expression.",
+  "section": "math"
+ },
+ {
+  "term": "expression",
+  "definition": "A combination of numbers, variables, and operations without an equal sign, representing a value that can be simplified or evaluated.",
+  "section": "math"
+ },
+ {
+  "term": "function",
+  "definition": "A relationship between two variables where each input has exactly one output, often written as y = f(x).",
+  "section": "math"
+ },
+ {
+  "term": "hypotenuse",
+  "definition": "The longest side of a right triangle, opposite the right angle; always the side across from the 90-degree angle.",
+  "section": "math"
+ },
+ {
+  "term": "inequality",
+  "definition": "A mathematical sentence that compares two expressions using symbols like <, >, ≤, or ≥ to show one value is greater than, less than, or equal to another.",
+  "section": "math"
+ },
+ {
+  "term": "interquartile range",
+  "definition": "The difference between the third quartile and the first quartile, used to measure the spread of the middle half of a data set.",
+  "section": "math"
+ },
+ {
+  "term": "linear equation",
+  "definition": "An equation where the highest power of the variable is one, representing a straight line when graphed.",
+  "section": "math"
+ },
+ {
+  "term": "mean",
+  "definition": "The average of a set of numbers, found by adding all values and dividing by the total count.",
+  "section": "math"
+ },
+ {
+  "term": "mean absolute deviation",
+  "definition": "The average distance between each data point and the mean, measuring the spread of data around the center.",
+  "section": "math"
+ },
+ {
+  "term": "outcome",
+  "definition": "A possible result of a probability experiment; one of the items in a sample space.",
+  "section": "math"
+ },
+ {
+  "term": "percent",
+  "definition": "A ratio expressed out of 100, used to compare parts to a whole in a standardized way.",
+  "section": "math"
+ },
+ {
+  "term": "perimeter",
+  "definition": "The total distance around the outer edge of a two-dimensional shape, calculated by adding the lengths of all its sides.",
+  "section": "math"
+ },
+ {
+  "term": "probability distribution",
+  "definition": "A list or graph showing the likelihood of each possible outcome in a random experiment.",
+  "section": "math"
+ },
+ {
+  "term": "proportion",
+  "definition": "An equation stating that two ratios are equal, used to solve for unknown values in related quantities.",
+  "section": "math"
+ },
+ {
+  "term": "range",
+  "definition": "The set of all possible output values of a function, showing the results produced from the domain.",
+  "section": "math"
+ },
+ {
+  "term": "rate",
+  "definition": "A ratio that compares two quantities with different units; such as miles per hour or cost per item.",
+  "section": "math"
+ },
+ {
+  "term": "rate of change",
+  "definition": "The ratio of change in one quantity to the change in another, used to describe how fast something is increasing or decreasing.",
+  "section": "math"
+ },
+ {
+  "term": "ratio",
+  "definition": "A comparison of two quantities showing the relative size of one to the other, often expressed as a fraction or with a colon.",
+  "section": "math"
+ },
+ {
+  "term": "sample space",
+  "definition": "The set of all possible outcomes in a probability experiment, essential for calculating probabilities.",
+  "section": "math"
+ },
+ {
+  "term": "scale drawing",
+  "definition": "A representation of an object where dimensions are reduced or enlarged by a consistent ratio.",
+  "section": "math"
+ },
+ {
+  "term": "scale factor",
+  "definition": "The ratio of corresponding lengths in two similar geometric figures, used to enlarge or reduce shapes proportionally.",
+  "section": "math"
+ },
+ {
+  "term": "similar figures",
+  "definition": "Geometric shapes with the same shape but different sizes, corresponding angles are equal and sides are proportional.",
+  "section": "math"
+ },
+ {
+  "term": "slope",
+  "definition": "A measure of the steepness of a line, calculated as the ratio of vertical change to horizontal change between two points.",
+  "section": "math"
+ },
+ {
+  "term": "solution",
+  "definition": "A value or set of values that makes an equation or inequality true when substituted in.",
+  "section": "math"
+ },
+ {
+  "term": "surface area",
+  "definition": "The total area of all the outer faces of a three-dimensional shape, measured in square units.",
+  "section": "math"
+ },
+ {
+  "term": "unit rate",
+  "definition": "A rate with a denominator of one; used to compare costs or speeds per single unit.",
+  "section": "math"
+ },
+ {
+  "term": "variable",
+  "definition": "A symbol, usually a letter, that represents a number that can change in value within a mathematical expression or equation.",
+  "section": "math"
+ },
+ {
+  "term": "volume",
+  "definition": "The amount of three-dimensional space an object occupies; measured in cubic units.",
+  "section": "math"
+ },
+ {
+  "term": "allusion",
+  "definition": "A brief reference to another work, event, or figure the reader is expected to recognize.",
+  "section": "rla"
+ },
+ {
+  "term": "anecdote",
+  "definition": "A short personal story used to make a point concrete and memorable.",
+  "section": "rla"
+ },
+ {
+  "term": "author's purpose",
+  "definition": "The reason an author writes a text—such as to inform, persuade, entertain, or describe—determined by analyzing tone and content.",
+  "section": "rla"
+ },
+ {
+  "term": "bias",
+  "definition": "A preference or slant in an author's writing that influences the reader's perception of facts or events.",
+  "section": "rla"
+ },
+ {
+  "term": "cause and effect",
+  "definition": "Structure linking reasons to results — 'because X, therefore Y.'",
+  "section": "rla"
+ },
+ {
+  "term": "chronological order",
+  "definition": "Structure following time sequence — first to last — common in narratives and histories.",
+  "section": "rla"
+ },
+ {
+  "term": "claim",
+  "definition": "The main assertion an author makes — the point the whole passage works to prove or explain.",
+  "section": "rla"
+ },
+ {
+  "term": "compare and contrast",
+  "definition": "Structure examining similarities and differences between two or more subjects.",
+  "section": "rla"
+ },
+ {
+  "term": "connotation",
+  "definition": "The emotional association a word carries beyond its dictionary meaning — 'cheap' vs 'inexpensive.'",
+  "section": "rla"
+ },
+ {
+  "term": "counterclaim",
+  "definition": "An opposing viewpoint the author acknowledges and then answers — a sign of balanced argument.",
+  "section": "rla"
+ },
+ {
+  "term": "denotation",
+  "definition": "The literal dictionary definition of a word, stripped of emotional coloring.",
+  "section": "rla"
+ },
+ {
+  "term": "diction",
+  "definition": "Word choice — the specific vocabulary an author selects, which signals education, era, or attitude.",
+  "section": "rla"
+ },
+ {
+  "term": "ethos",
+  "definition": "An appeal to credibility — the author's authority, fairness, or trustworthiness.",
+  "section": "rla"
+ },
+ {
+  "term": "evidence",
+  "definition": "Specific details, examples, or quotes from a text that support and prove the author's main idea or claim.",
+  "section": "rla"
+ },
+ {
+  "term": "figurative language",
+  "definition": "Words used non-literally for effect — metaphor, simile, personification — never meant to be read as plain fact.",
+  "section": "rla"
+ },
+ {
+  "term": "flashback",
+  "definition": "A shift to earlier events to reveal background, motivation, or consequence.",
+  "section": "rla"
+ },
+ {
+  "term": "foreshadowing",
+  "definition": "Clues planted early that hint at later events — tension built before the reveal.",
+  "section": "rla"
+ },
+ {
+  "term": "inference",
+  "definition": "A conclusion drawn from clues in the text, not directly stated, requiring readers to interpret implied meaning.",
+  "section": "rla"
+ },
+ {
+  "term": "irony",
+  "definition": "A gap between what is said/expected and what is true/real — verbal, situational, or dramatic.",
+  "section": "rla"
+ },
+ {
+  "term": "juxtaposition",
+  "definition": "Placing two contrasting elements side by side to highlight their difference or irony.",
+  "section": "rla"
+ },
+ {
+  "term": "logos",
+  "definition": "An appeal to logic — evidence, statistics, and reasoning meant to convince the mind.",
+  "section": "rla"
+ },
+ {
+  "term": "main idea",
+  "definition": "The central message or primary point a passage is trying to communicate; identified by summarizing what the entire text is about.",
+  "section": "rla"
+ },
+ {
+  "term": "metaphor",
+  "definition": "A direct comparison saying one thing IS another: 'time is money.'",
+  "section": "rla"
+ },
+ {
+  "term": "objective",
+  "definition": "Factual reporting free of the writer's personal feelings or judgments.",
+  "section": "rla"
+ },
+ {
+  "term": "pathos",
+  "definition": "An appeal to emotion — stories, vivid imagery, and values meant to make readers feel.",
+  "section": "rla"
+ },
+ {
+  "term": "point of view",
+  "definition": "The perspective from which a narrative is told, such as first person or third person, affecting how events are presented.",
+  "section": "rla"
+ },
+ {
+  "term": "problem and solution",
+  "definition": "Structure presenting a difficulty then its remedy — common in advice and proposal texts.",
+  "section": "rla"
+ },
+ {
+  "term": "satire",
+  "definition": "Writing that mocks human folly through exaggeration or ridicule to provoke change.",
+  "section": "rla"
+ },
+ {
+  "term": "simile",
+  "definition": "A comparison using 'like' or 'as': 'brave as a lion.'",
+  "section": "rla"
+ },
+ {
+  "term": "structure",
+  "definition": "The organization or arrangement of ideas in a text, such as chronological order or cause and effect, that affects how information is presented.",
+  "section": "rla"
+ },
+ {
+  "term": "subjective",
+  "definition": "Writing filtered through personal opinion, feeling, or interpretation.",
+  "section": "rla"
+ },
+ {
+  "term": "symbolism",
+  "definition": "A concrete image that stands for an abstract idea — a dove for peace, a chain for oppression.",
+  "section": "rla"
+ },
+ {
+  "term": "syntax",
+  "definition": "Sentence structure — how words are arranged; short punchy sentences feel urgent, long ones feel formal.",
+  "section": "rla"
+ },
+ {
+  "term": "textual support",
+  "definition": "Information in a passage that directly backs up a reader's interpretation or answer to a question.",
+  "section": "rla"
+ },
+ {
+  "term": "theme",
+  "definition": "The underlying lesson or insight about life a text conveys, deeper than its plot or topic.",
+  "section": "rla"
+ },
+ {
+  "term": "tone",
+  "definition": "The author's attitude or emotional stance toward the subject, conveyed through word choice and sentence style.",
+  "section": "rla"
+ },
+ {
+  "term": "unreliable narrator",
+  "definition": "A storyteller whose account can't be fully trusted — their biases or blind spots distort events.",
+  "section": "rla"
+ },
+ {
+  "term": "vocabulary in context",
+  "definition": "Understanding the meaning of a word based on how it is used within a sentence or passage, not just from a dictionary.",
+  "section": "rla"
+ },
+ {
+  "term": "active transport",
+  "definition": "Cell membrane transport requiring energy (ATP) to move substances against their gradient.",
+  "section": "science"
+ },
+ {
+  "term": "adaptation",
+  "definition": "An inherited trait that improves survival/reproduction in a specific environment — shaped by selection.",
+  "section": "science"
+ },
+ {
+  "term": "aerobic respiration",
+  "definition": "Oxygen-using cellular respiration producing ~36 ATP per glucose — the efficient energy pathway.",
+  "section": "science"
+ },
+ {
+  "term": "anaerobic respiration",
+  "definition": "Energy production without oxygen (fermentation) — fast but yields only ~2 ATP per glucose.",
+  "section": "science"
+ },
+ {
+  "term": "ATP",
+  "definition": "Adenosine triphosphate — the cell's energy currency; cells break its bonds to power work.",
+  "section": "science"
+ },
+ {
+  "term": "biome",
+  "definition": "A large regional ecosystem defined by climate — tundra, desert, grassland, forest, aquatic.",
+  "section": "science"
+ },
+ {
+  "term": "carrying capacity",
+  "definition": "The maximum population an environment's resources can sustain long-term — K in logistic growth.",
+  "section": "science"
+ },
+ {
+  "term": "catalyst",
+  "definition": "A substance speeding a reaction without being consumed — enzymes are biological catalysts.",
+  "section": "science"
+ },
+ {
+  "term": "chemical change",
+  "definition": "Rearranged atoms making new substances — rusting, burning, digestion; often irreversible.",
+  "section": "science"
+ },
+ {
+  "term": "climate",
+  "definition": "Long-term average weather patterns of a region — distinct from daily weather.",
+  "section": "science"
+ },
+ {
+  "term": "commensalism",
+  "definition": "Symbiosis where one benefits and the other is unaffected — barnacles on whales.",
+  "section": "science"
+ },
+ {
+  "term": "compound",
+  "definition": "Two or more elements chemically bonded in fixed ratios — H₂O, NaCl, CO₂.",
+  "section": "science"
+ },
+ {
+  "term": "conservation of energy",
+  "definition": "Energy can't be created or destroyed — only transformed (heat, sound, motion).",
+  "section": "science"
+ },
+ {
+  "term": "control group",
+  "definition": "A group in an experiment that does not receive the treatment being tested, used for comparison to assess the effect of the variable.",
+  "section": "science"
+ },
+ {
+  "term": "data",
+  "definition": "Factual information collected during an experiment, used to support or refute a hypothesis.",
+  "section": "science"
+ },
+ {
+  "term": "data interpretation",
+  "definition": "The process of analyzing and drawing conclusions from collected scientific data to support or refute a hypothesis.",
+  "section": "science"
+ },
+ {
+  "term": "decomposer",
+  "definition": "Organisms (fungi, bacteria) breaking down dead matter — recycling nutrients to the soil.",
+  "section": "science"
+ },
+ {
+  "term": "density",
+  "definition": "The mass per unit volume of a substance, indicating how tightly matter is packed; determines whether objects float or sink.",
+  "section": "science"
+ },
+ {
+  "term": "dependent variable",
+  "definition": "The factor being measured or observed in an experiment, which changes in response to the independent variable.",
+  "section": "science"
+ },
+ {
+  "term": "diffusion",
+  "definition": "Net movement of particles from high to low concentration until evenly spread — no energy required.",
+  "section": "science"
+ },
+ {
+  "term": "dominant allele",
+  "definition": "An allele that masks a recessive one — one copy is enough to show the trait.",
+  "section": "science"
+ },
+ {
+  "term": "earthquake intensity",
+  "definition": "Shaking felt at a location (Modified Mercalli) — varies place to place.",
+  "section": "science"
+ },
+ {
+  "term": "earthquake magnitude",
+  "definition": "Energy released at the source (Richter/log scale) — one number, set at the epicenter.",
+  "section": "science"
+ },
+ {
+  "term": "ecological succession",
+  "definition": "Community change over time: primary (bare rock) vs secondary (after disturbance) → climax.",
+  "section": "science"
+ },
+ {
+  "term": "ecosystem",
+  "definition": "A community of living organisms interacting with their physical environment in a specific area.",
+  "section": "science"
+ },
+ {
+  "term": "element",
+  "definition": "A pure substance of one atom type — listed on the periodic table (O, Fe, Au).",
+  "section": "science"
+ },
+ {
+  "term": "energy transfer",
+  "definition": "The movement of energy from one place or object to another, often through heat, light, or work in physical or biological systems.",
+  "section": "science"
+ },
+ {
+  "term": "enzyme",
+  "definition": "A protein catalyst that speeds up a specific reaction without being consumed — temperature and pH affect it.",
+  "section": "science"
+ },
+ {
+  "term": "erosion",
+  "definition": "Transport of weathered material by water, wind, or ice — different from weathering.",
+  "section": "science"
+ },
+ {
+  "term": "food chain",
+  "definition": "A linear sequence of who eats whom: producer → consumer → decomposer; energy flows one way.",
+  "section": "science"
+ },
+ {
+  "term": "genotype",
+  "definition": "The genetic makeup of an organism — the alleles it carries, whether expressed or not.",
+  "section": "science"
+ },
+ {
+  "term": "global warming",
+  "definition": "The measured rise in Earth's average temperature driven by greenhouse gas accumulation.",
+  "section": "science"
+ },
+ {
+  "term": "greenhouse effect",
+  "definition": "Atmospheric gases trapping outgoing heat — natural and essential, amplified by CO₂.",
+  "section": "science"
+ },
+ {
+  "term": "homeostasis",
+  "definition": "The body's maintenance of stable internal conditions — temperature, pH, blood sugar — through feedback loops.",
+  "section": "science"
+ },
+ {
+  "term": "hypothesis",
+  "definition": "A testable prediction made based on observations and prior knowledge, used to guide experiments in the scientific method.",
+  "section": "science"
+ },
+ {
+  "term": "igneous rock",
+  "definition": "Rock formed from cooled magma or lava — granite (slow) vs basalt (fast).",
+  "section": "science"
+ },
+ {
+  "term": "independent variable",
+  "definition": "The factor that is deliberately changed in an experiment to observe its effect on the dependent variable.",
+  "section": "science"
+ },
+ {
+  "term": "kinetic energy",
+  "definition": "Energy of motion — ½mv²; grows with the square of velocity.",
+  "section": "science"
+ },
+ {
+  "term": "meiosis",
+  "definition": "Cell division producing four genetically different cells — gamete formation for reproduction.",
+  "section": "science"
+ },
+ {
+  "term": "metamorphic rock",
+  "definition": "Rock transformed by heat and pressure — limestone → marble, shale → slate.",
+  "section": "science"
+ },
+ {
+  "term": "mitosis",
+  "definition": "Cell division producing two identical daughter cells — growth and repair.",
+  "section": "science"
+ },
+ {
+  "term": "molecule",
+  "definition": "Two or more atoms bonded — H₂O, O₂, CO₂; the smallest unit of a compound.",
+  "section": "science"
+ },
+ {
+  "term": "mutualism",
+  "definition": "Symbiosis where both species benefit — bees and flowers, gut bacteria and digestion.",
+  "section": "science"
+ },
+ {
+  "term": "natural selection",
+  "definition": "Differential survival and reproduction of variants — the mechanism of evolution.",
+  "section": "science"
+ },
+ {
+  "term": "Newton's first law",
+  "definition": "Inertia — an object stays at rest or in uniform motion unless a net force acts.",
+  "section": "science"
+ },
+ {
+  "term": "Newton's second law",
+  "definition": "F = ma — force equals mass times acceleration; the core of dynamics.",
+  "section": "science"
+ },
+ {
+  "term": "Newton's third law",
+  "definition": "Every action has an equal and opposite reaction — forces come in pairs.",
+  "section": "science"
+ },
+ {
+  "term": "observation",
+  "definition": "A careful, objective recording of events or data that can be seen, measured, or detected using the senses.",
+  "section": "science"
+ },
+ {
+  "term": "osmosis",
+  "definition": "Diffusion of water across a membrane from low to high solute concentration — how cells regulate water.",
+  "section": "science"
+ },
+ {
+  "term": "parasitism",
+  "definition": "Symbiosis where one benefits at the host's expense — ticks, tapeworms.",
+  "section": "science"
+ },
+ {
+  "term": "pH scale",
+  "definition": "0–14 measure of acidity: <7 acidic, 7 neutral, >7 basic; each step is a 10× change.",
+  "section": "science"
+ },
+ {
+  "term": "phenotype",
+  "definition": "The observable physical traits of an organism — what the genotype produces in the environment.",
+  "section": "science"
+ },
+ {
+  "term": "photosynthesis",
+  "definition": "The process by which plants use sunlight, carbon dioxide, and water to produce glucose and oxygen.",
+  "section": "science"
+ },
+ {
+  "term": "physical change",
+  "definition": "Altered form or state without new substances — melting, dissolving, tearing.",
+  "section": "science"
+ },
+ {
+  "term": "plate boundary",
+  "definition": "Where tectonic plates meet — divergent (spread), convergent (crash), transform (slide).",
+  "section": "science"
+ },
+ {
+  "term": "potential energy",
+  "definition": "Stored energy by position or configuration — mgh for height, springs, chemical bonds.",
+  "section": "science"
+ },
+ {
+  "term": "Punnett square",
+  "definition": "A grid predicting offspring genotype ratios from parent alleles — e.g., monohybrid cross.",
+  "section": "science"
+ },
+ {
+  "term": "recessive allele",
+  "definition": "An allele expressed only when no dominant allele is present — needs two copies.",
+  "section": "science"
+ },
+ {
+  "term": "scientific notation",
+  "definition": "a × 10ⁿ with 1 ≤ a < 10 — compact form for very large/small numbers.",
+  "section": "science"
+ },
+ {
+  "term": "scientific observation",
+  "definition": "A detailed, objective description of a natural phenomenon using senses or instruments, forming the basis for scientific inquiry.",
+  "section": "science"
+ },
+ {
+  "term": "sedimentary rock",
+  "definition": "Rock formed by compacted/cemented sediments — often layered, may hold fossils.",
+  "section": "science"
+ },
+ {
+  "term": "speciation",
+  "definition": "The formation of new species when populations stop interbreeding — geographic or reproductive isolation.",
+  "section": "science"
+ },
+ {
+  "term": "symbiosis",
+  "definition": "Close long-term species interactions: mutualism, commensalism, parasitism.",
+  "section": "science"
+ },
+ {
+  "term": "tectonic plate",
+  "definition": "A large, rigid slab of Earth's crust that moves slowly over the mantle, responsible for earthquakes and volcanic activity.",
+  "section": "science"
+ },
+ {
+  "term": "trophic level",
+  "definition": "An organism's position in the food chain — producers are level 1, top predators the highest.",
+  "section": "science"
+ },
+ {
+  "term": "weathering",
+  "definition": "Breaking rock down in place — physical (freeze-thaw) or chemical (acid rain).",
+  "section": "science"
+ },
+ {
+  "term": "amendment process",
+  "definition": "Two-thirds of both houses + three-fourths of states — deliberately difficult to change the Constitution.",
+  "section": "social"
+ },
+ {
+  "term": "Brown v. Board of Education",
+  "definition": "1954 case ending legal school segregation — 'separate but equal' is inherently unequal.",
+  "section": "social"
+ },
+ {
+  "term": "budget deficit",
+  "definition": "Annual gap when spending exceeds revenue — adds to the national debt.",
+  "section": "social"
+ },
+ {
+  "term": "bureaucracy",
+  "definition": "The administrative agencies implementing laws — rule-making, licensing, enforcement.",
+  "section": "social"
+ },
+ {
+  "term": "checks and balances",
+  "definition": "Each branch's power to limit the others — veto, override, judicial review, impeachment.",
+  "section": "social"
+ },
+ {
+  "term": "civil rights",
+  "definition": "Fundamental rights and protections guaranteed to all individuals by law, ensuring equal treatment and access to opportunities regardless of race, gender, or other characteristics.",
+  "section": "social"
+ },
+ {
+  "term": "Cold War",
+  "definition": "US-Soviet ideological and military rivalry (1945-91) — proxy wars, nuclear arms race, space race.",
+  "section": "social"
+ },
+ {
+  "term": "comparative advantage",
+  "definition": "Producing a good at lower opportunity cost than others — the basis of trade gains.",
+  "section": "social"
+ },
+ {
+  "term": "constitution",
+  "definition": "A foundational legal document that outlines the structure of government and the rights of citizens.",
+  "section": "social"
+ },
+ {
+  "term": "constitutional government",
+  "definition": "A form of government based on a constitution that limits the powers of the government and protects individual rights and freedoms.",
+  "section": "social"
+ },
+ {
+  "term": "consumer rights",
+  "definition": "The legal protections and freedoms that ensure individuals have the right to safe, fair, and transparent access to goods and services.",
+  "section": "social"
+ },
+ {
+  "term": "containment",
+  "definition": "US strategy of blocking Soviet/communist expansion — Truman Doctrine, NATO, Marshall Plan.",
+  "section": "social"
+ },
+ {
+  "term": "deflation",
+  "definition": "A sustained fall in prices — often signals weak demand and can stall economies.",
+  "section": "social"
+ },
+ {
+  "term": "demand",
+  "definition": "Quantity consumers want at each price — falls when price rises, all else equal.",
+  "section": "social"
+ },
+ {
+  "term": "democracy",
+  "definition": "A system of government where power is held by the people, either directly or through elected representatives, and decisions are made through voting and public participation.",
+  "section": "social"
+ },
+ {
+  "term": "democratic process",
+  "definition": "The system by which citizens participate in government through voting, elections, and public debate to make policy decisions.",
+  "section": "social"
+ },
+ {
+  "term": "dependency ratio",
+  "definition": "Dependents (children + elderly) per working-age adult — shapes entitlement-program debates.",
+  "section": "social"
+ },
+ {
+  "term": "economic system",
+  "definition": "The structure through which a society organizes the production, distribution, and consumption of goods and services.",
+  "section": "social"
+ },
+ {
+  "term": "elasticity",
+  "definition": "How responsive quantity is to price changes — elastic (>1), inelastic (<1), unit (=1).",
+  "section": "social"
+ },
+ {
+  "term": "electoral college",
+  "definition": "Indirect presidential election: states get electors = House + Senate seats; winner needs 270.",
+  "section": "social"
+ },
+ {
+  "term": "entitlement program",
+  "definition": "Benefits earned by meeting criteria — Social Security, Medicare, unemployment insurance.",
+  "section": "social"
+ },
+ {
+  "term": "equilibrium price",
+  "definition": "Where supply meets demand — the market-clearing price with no surplus or shortage.",
+  "section": "social"
+ },
+ {
+  "term": "externality",
+  "definition": "A cost or benefit affecting third parties outside a transaction — pollution is a negative one.",
+  "section": "social"
+ },
+ {
+  "term": "Federal Reserve",
+  "definition": "The US central bank — sets interest rates, manages the money supply, supervises banks.",
+  "section": "social"
+ },
+ {
+  "term": "federal vs state power",
+  "definition": "Enumerated federal powers vs reserved state powers (10th Amendment) vs concurrent powers.",
+  "section": "social"
+ },
+ {
+  "term": "federalism",
+  "definition": "A system of government in which power is divided between a central government and regional governments, with each having specific responsibilities.",
+  "section": "social"
+ },
+ {
+  "term": "fiscal policy",
+  "definition": "Government's use of spending and taxation to steer the economy.",
+  "section": "social"
+ },
+ {
+  "term": "GDP",
+  "definition": "Gross domestic product — total value of final goods/services produced in a country per year.",
+  "section": "social"
+ },
+ {
+  "term": "geographic region",
+  "definition": "A distinct area of land defined by shared physical, cultural, or economic characteristics, such as climate, language, or economic activity.",
+  "section": "social"
+ },
+ {
+  "term": "gerrymandering",
+  "definition": "Drawing district boundaries to favor one party — a persistent voting-rights controversy.",
+  "section": "social"
+ },
+ {
+  "term": "Great Depression",
+  "definition": "The 1929-1939 economic collapse — 25% unemployment, bank failures, Dust Bowl.",
+  "section": "social"
+ },
+ {
+  "term": "incumbent",
+  "definition": "The officeholder seeking re-election — usually with name recognition and fundraising advantages.",
+  "section": "social"
+ },
+ {
+  "term": "inflation",
+  "definition": "A sustained rise in the general price level — erodes purchasing power; tracked by CPI.",
+  "section": "social"
+ },
+ {
+  "term": "interest group",
+  "definition": "An organization advocating for shared policy goals — businesses, unions, advocacy nonprofits.",
+  "section": "social"
+ },
+ {
+  "term": "interest rate",
+  "definition": "The price of borrowing money — Fed policy tool that cools or stimulates spending.",
+  "section": "social"
+ },
+ {
+  "term": "Jim Crow",
+  "definition": "State and local laws enforcing racial segregation in the South (1877-1965) — 'separate but equal.'",
+  "section": "social"
+ },
+ {
+  "term": "judicial review",
+  "definition": "Courts' power to strike down laws violating the Constitution — established in Marbury v. Madison.",
+  "section": "social"
+ },
+ {
+  "term": "lobbying",
+  "definition": "Organized efforts to influence legislators — legal but regulated; a core interest-group activity.",
+  "section": "social"
+ },
+ {
+  "term": "manifest destiny",
+  "definition": "The 19th-century belief that US expansion across the continent was inevitable and justified.",
+  "section": "social"
+ },
+ {
+  "term": "Marbury v. Madison",
+  "definition": "1803 case establishing judicial review — courts can void unconstitutional laws.",
+  "section": "social"
+ },
+ {
+  "term": "market economy",
+  "definition": "An economic system in which supply and demand determine the prices of goods and services, and individuals and businesses make most economic decisions.",
+  "section": "social"
+ },
+ {
+  "term": "monetary policy",
+  "definition": "The Federal Reserve's use of interest rates and money supply to steer the economy.",
+  "section": "social"
+ },
+ {
+  "term": "monopoly",
+  "definition": "A single seller dominating a market — can set prices freely; usually regulated or broken up.",
+  "section": "social"
+ },
+ {
+  "term": "national debt",
+  "definition": "The accumulated total of past deficits — what the government owes.",
+  "section": "social"
+ },
+ {
+  "term": "natural resources",
+  "definition": "Materials found in nature that are used by humans for economic or social purposes, such as water, minerals, and forests.",
+  "section": "social"
+ },
+ {
+  "term": "New Deal",
+  "definition": "FDR's 1930s response to the Depression — Social Security, bank regulation, public works jobs.",
+  "section": "social"
+ },
+ {
+  "term": "opportunity cost",
+  "definition": "The value of the best alternative forgone when choosing — the core trade-off concept.",
+  "section": "social"
+ },
+ {
+  "term": "political party",
+  "definition": "An organized group that seeks to gain power by running candidates in elections and promoting specific policies and values.",
+  "section": "social"
+ },
+ {
+  "term": "progressive tax",
+  "definition": "Rate rises with income — the federal income tax structure.",
+  "section": "social"
+ },
+ {
+  "term": "public good",
+  "definition": "Non-excludable, non-rival goods — national defense, streetlights; markets underprovide them.",
+  "section": "social"
+ },
+ {
+  "term": "pull factor",
+  "definition": "A reason people move to a place — jobs, safety, better climate or services.",
+  "section": "social"
+ },
+ {
+  "term": "push factor",
+  "definition": "A reason people leave a place — war, poverty, lack of opportunity.",
+  "section": "social"
+ },
+ {
+  "term": "quota",
+  "definition": "A legal limit on the quantity of a good that may be imported or exported.",
+  "section": "social"
+ },
+ {
+  "term": "recession",
+  "definition": "A significant, widespread decline in economic activity — typically two quarters of falling GDP.",
+  "section": "social"
+ },
+ {
+  "term": "Reconstruction",
+  "definition": "Post-Civil War era (1865-77) rebuilding the South and integrating freed slaves — ended with Compromise of 1877.",
+  "section": "social"
+ },
+ {
+  "term": "regressive tax",
+  "definition": "Hits lower incomes proportionally harder — sales and excise taxes.",
+  "section": "social"
+ },
+ {
+  "term": "republic",
+  "definition": "A form of government where leaders are elected by the people and hold office for a set term, and the government is run by elected officials, not a monarchy.",
+  "section": "social"
+ },
+ {
+  "term": "separation of powers",
+  "definition": "Dividing government into legislative, executive, judicial branches so no one controls all.",
+  "section": "social"
+ },
+ {
+  "term": "suffrage",
+  "definition": "The right to vote — expanded by the 15th (1870), 19th (1920), and 26th (1971) Amendments.",
+  "section": "social"
+ },
+ {
+  "term": "Sun Belt",
+  "definition": "The warming southern/western US region attracting population and jobs since the 1970s.",
+  "section": "social"
+ },
+ {
+  "term": "supply",
+  "definition": "Quantity producers offer at each price — rises when price rises, all else equal.",
+  "section": "social"
+ },
+ {
+  "term": "tariff",
+  "definition": "A tax on imports — raises domestic prices, protects domestic producers, can spark retaliation.",
+  "section": "social"
+ },
+ {
+  "term": "unemployment rate",
+  "definition": "Jobless people actively seeking work ÷ labor force — excludes discouraged workers.",
+  "section": "social"
+ },
+ {
+  "term": "urbanization",
+  "definition": "The shift of population from rural to urban areas — driven by industrialization and jobs.",
+  "section": "social"
+ }
+]

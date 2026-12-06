@@ -1,0 +1,1325 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "tn_driver_handbook",
+ "sections": {
+  "conditions": 10,
+  "driver": 1,
+  "freeway": 11,
+  "license": 13,
+  "rules": 12,
+  "vehicle": 9,
+  "laws": 11,
+  "signs": 10
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "TN § 6.0",
+   "kind": "recall",
+   "prompt": "What is the maximum time period an interim license is valid for in Tennessee?",
+   "options": [
+    "Up to 30 days",
+    "Up to 15 days",
+    "Up to 20 days",
+    "Up to 10 days"
+   ],
+   "correct_idx": 2,
+   "answer": "Up to 20 days",
+   "quote": "This interim license is valid for up to 20 days, and the",
+   "chip": "TN § 6.0 IMPORTANT INFORMATION ABOUT THIS PUBLICATION",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "TN § 4.0",
+   "kind": "recall",
+   "prompt": "What is the main goal of defensive driving as described in the manual?",
+   "options": [
+    "To anticipate errors by others and prepare to compensate for their mistakes",
+    "To drive in an assertive and dominant manner to ensure you are always in control of the situation",
+    "To focus solely on your own driving and disregard the actions of other drivers on the road",
+    "To always drive at the speed limit regardless of road conditions, weather, or traffic"
+   ],
+   "correct_idx": 0,
+   "answer": "To anticipate errors by others and prepare to compensate for their mistakes",
+   "quote": "This\nmeans anticipating errors by others and preparing to\ncompensate for their mistakes. In addition, you must always\nbehave in a correct and sensible fashion so that you do not\nconfuse other drivers.",
+   "chip": "TN § 4.0 OTHER PRECAUTIONS",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "TN § 7.0",
+   "kind": "recall",
+   "prompt": "When driving on an urban section of an interstate highway in Tennessee, under what condition should you reduce your speed?",
+   "options": [
+    "When traffic is moving at the posted 70 m.p.h. speed limit",
+    "When the roadway is slippery due to rain or ice",
+    "When driving during daylight hours with clear visibility",
+    "When there are no other vehicles on the road"
+   ],
+   "correct_idx": 1,
+   "answer": "When the roadway is slippery due to rain or ice",
+   "quote": "You must adjust your speed to the conditions.\nExample: Reduce speed for (1) curves, (2)\nwhen the roadway is slippery (during rain,\nsnow, icy conditions), or (3) when it is foggy\nand difficult to see clearly.",
+   "chip": "TN § 7.0 Manual excerpt 1",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "TN § 7.0",
+   "kind": "recall",
+   "prompt": "You are driving in downtown traffic and the car ahead of you stops suddenly. If you cannot stop in time to avoid hitting that car from behind, what is the most likely reason for this situation?",
+   "options": [
+    "You were following too closely for the conditions.",
+    "You were driving exactly at the posted speed limit.",
+    "You were driving slightly below the posted speed limit.",
+    "You were driving significantly above the posted speed limit."
+   ],
+   "correct_idx": 0,
+   "answer": "You were following too closely for the conditions.",
+   "quote": "If you cannot stop in\ntime to avoid hitting that car from behind, you are either\nbreaking the BSR - even if you were driving within the posted\nspeed limit - or you are following too closely.\nSpeed is a major contributing factor that causes fatal accidents\nin Tennessee.",
+   "chip": "TN § 7.0 Manual excerpt 1",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "TN § 1.0",
+   "kind": "recall",
+   "prompt": "What happens to a permanent driver license or ID after it is issued in Tennessee?",
+   "options": [
+    "It is handed to the customer in person at the DMV office.",
+    "It is delivered via email as a digital copy.",
+    "It is mailed to the customer's address.",
+    "It is stored in the customer's account online for pickup."
+   ],
+   "correct_idx": 2,
+   "answer": "It is mailed to the customer's address.",
+   "quote": "permanent license or ID will be mailed to the customer's\naddress. All interim licenses are printed on special security\npaper and include a photo and signature for identification\npurposes.",
+   "chip": "TN § 1.0 The Tennessee Department of Safety and Homeland Security",
+   "section": "license"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "TN § 3.0",
+   "kind": "recall",
+   "prompt": "When approaching an intersection, what should a driver do to ensure their path is clear before proceeding?",
+   "options": [
+    "Look both left and right for approaching vehicles.",
+    "Rely solely on traffic signals to determine when to proceed.",
+    "Signal your turn immediately upon reaching the intersection.",
+    "Assume other drivers will yield to you."
+   ],
+   "correct_idx": 0,
+   "answer": "Look both left and right for approaching vehicles.",
+   "quote": "Do you look both left and\nright for approaching vehicles? Do you make sure your path\nis clear before proceeding? Do you simply rely on the traffic\nsignals?",
+   "chip": "TN § 3.0 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "TN § 8.0",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in Tennessee, which of the following individuals is required to sign a Minor/Teenage Affidavit and Cancellation form for an applicant under 18?",
+   "options": [
+    "A neighbor who is a licensed driver and has known the applicant for five years",
+    "A parent living at the same address as the applicant",
+    "A teacher who supervises the applicant's driving education class",
+    "A sibling who is 21 years old and employed full-time"
+   ],
+   "correct_idx": 1,
+   "answer": "A parent living at the same address as the applicant",
+   "quote": "It must\nbe signed by a parent, foster parent, or step-parent living at the\nsame address as the applicant, legal guardian, or a grandparent\nauthorized by the parent, step-parent or guardian.",
+   "chip": "TN § 8.0 Financial Responsibility & Insurance",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "TN § 8.0",
+   "kind": "recall",
+   "prompt": "What must be done if a grandparent is assuming financial responsibility for a minor applying for a driver license?",
+   "options": [
+    "The grandparent must sign the form in person at the driver license service center and provide proof of relationship to the minor.",
+    "The grandparent must bring a notarized statement authorizing this, signed by the parent, step-parent, custodian, or guardian.",
+    "The grandparent must complete the form ahead of time and submit it to the school administrator for approval before applying.",
+    "The grandparent must obtain written permission from the minor's teacher and submit it along with the application."
+   ],
+   "correct_idx": 1,
+   "answer": "The grandparent must bring a notarized statement authorizing this, signed by the parent, step-parent, custodian, or guardian.",
+   "quote": "If a grandparent is assuming financial responsibility for the\nyouth, the grandparent must bring a notarized statement\nauthorizing this, signed by the parent, a step-parent, custodian or\nguardian, as appropriate.",
+   "chip": "TN § 8.0 Financial Responsibility & Insurance",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "TN § 6.1",
+   "kind": "recall",
+   "prompt": "Under Tennessee law, which of the following actions is illegal for a driver while operating a motor vehicle?",
+   "options": [
+    "Using voice commands to send a text message",
+    "Adjusting the radio with a knob on the dashboard",
+    "Using a cellphone to watch a video while driving",
+    "Listening to a podcast through a Bluetooth device"
+   ],
+   "correct_idx": 2,
+   "answer": "Using a cellphone to watch a video while driving",
+   "quote": "412, it is illegal for a driver to:\n(a) hold a cellphone or mobile device with any part of their body,\n(b) write, send, or read any text-based communication,\n(c) reach for a cellphone or mobile device in a manner that requires the driver to no longer be in a seated driving position or\nproperly restrained by a seat belt,\n(d) watch a video or movie on a cellphone or mobile device, and\n(e) record or broadcast video on a cellphone or mobile device.",
+   "chip": "TN § 6.1 Safety",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "TN § 7.1",
+   "kind": "recall",
+   "prompt": "When entering an interstate, what should a driver do to safely merge with traffic already on the interstate?",
+   "options": [
+    "Stop completely in the merging lane before entering the interstate.",
+    "Use the merging or acceleration lane to speed up and merge with fast-moving traffic.",
+    "Slow down and wait for a gap in traffic before merging.",
+    "Merge directly from the entrance ramp without using the acceleration lane."
+   ],
+   "correct_idx": 1,
+   "answer": "Use the merging or acceleration lane to speed up and merge with fast-moving traffic.",
+   "quote": "You must use the merging or acceleration lane to\nspeed up and merge with fast-moving traffic already on the\ninterstate.",
+   "chip": "TN § 7.1 Section B-5 INTERSTATE DRIVING",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "TN § 7.1",
+   "kind": "recall",
+   "prompt": "When driving on an interstate highway in Tennessee, what is one important rule to remember about entering and exiting the roadway?",
+   "options": [
+    "You may cross traffic lanes to exit at any point along the highway if there is no traffic in the lane.",
+    "You are allowed to use stop signs at interchanges to control your entry, even if they are not clearly marked.",
+    "You can use any entrance or exit as long as traffic is light and there are no signs prohibiting it.",
+    "You must enter or leave the roadway only at interchanges, without crossing the path of other traffic."
+   ],
+   "correct_idx": 3,
+   "answer": "You must enter or leave the roadway only at interchanges, without crossing the path of other traffic.",
+   "quote": "Limited access or controlled access means that\ndrivers enter or leave the roadway only at entrances and exits,\ncalled interchanges, without ever crossing the path of other\ntraffic. Interstates and divided highways have largely removed\nthe chance of head-on collisions.",
+   "chip": "TN § 7.1 Section B-5 INTERSTATE DRIVING",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "TN § 5.1",
+   "kind": "recall",
+   "prompt": "What is the legal consequence for a driver in Tennessee who texts while driving?",
+   "options": [
+    "A fine not to exceed Fifty Dollars and court costs not to exceed Ten Dollars.",
+    "A fine not to exceed One Hundred Dollars and court costs not to exceed Twenty Dollars.",
+    "A fine not to exceed Fifty Dollars and court costs not to exceed Twenty Dollars.",
+    "A fine not to exceed Twenty Dollars and court costs not to exceed Five Dollars."
+   ],
+   "correct_idx": 0,
+   "answer": "A fine not to exceed Fifty Dollars and court costs not to exceed Ten Dollars.",
+   "quote": "Violations can result in a fine not to\nexceed Fifty Dollars and court costs not to exceed Ten Dollars.",
+   "chip": "TN § 5.1 Texting while Driving is Prohibited",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "TN § 5.1",
+   "kind": "recall",
+   "prompt": "What should a driver do when approaching a work zone with active construction and flaggers present?",
+   "options": [
+    "Change lanes frequently to avoid delays caused by construction and ignore flagger instructions.",
+    "Follow the signals given by flaggers and avoid changing lanes unless instructed to do so.",
+    "Use earphones to block out noise and focus on driving while passing through the work zone.",
+    "Ignore flaggers and continue driving as usual through the work zone without following their signals."
+   ],
+   "correct_idx": 1,
+   "answer": "Follow the signals given by flaggers and avoid changing lanes unless instructed to do so.",
+   "quote": "Watch for flaggers! Follow their signals, and don't change\nlanes within the work zone unless instructed to do so.\nExpect the unexpected!",
+   "chip": "TN § 5.1 Texting while Driving is Prohibited",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "TN § 1.1",
+   "kind": "recall",
+   "prompt": "What must a Tennessee resident do if they want to board a commercial airline flight within the United States beginning May 7, 2025?",
+   "options": [
+    "Have a REAL ID compliant license or a valid non-expired U.S. Passport",
+    "Provide a state-issued identification card that is not REAL ID compliant",
+    "Submit a birth certificate and social security number at the airport",
+    "Show a Tennessee driver license issued before May 7, 2025"
+   ],
+   "correct_idx": 0,
+   "answer": "Have a REAL ID compliant license or a valid non-expired U.S. Passport",
+   "quote": "Beginning May 7, 2025, all persons must have a REAL ID license or a valid non-expired US Passport, or other\nforms of TSA acceptable identification to board a commercial airline flight within the United States, entry on to certain\nFederal properties such as military bases and federal buildings, as well as nuclear facilities.",
+   "chip": "TN § 1.1 REAL ID",
+   "section": "license"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "TN § 1.1",
+   "kind": "recall",
+   "prompt": "Which of the following does NOT require a REAL ID compliant credential?",
+   "options": [
+    "Driving a motor vehicle",
+    "Boarding a domestic commercial aircraft",
+    "Accessing a military base",
+    "Applying for Social Security benefits"
+   ],
+   "correct_idx": 0,
+   "answer": "Driving a motor vehicle",
+   "quote": "REAL ID\nYou DO NOT need a REAL ID compliant credential to:\n\nDrive a Motor Vehicle\nVote",
+   "chip": "TN § 1.1 REAL ID",
+   "section": "license"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "TN § 3.1",
+   "kind": "recall",
+   "prompt": "When adjusting the passenger's side-view mirror, where should your head be positioned?",
+   "options": [
+    "Just above the center console",
+    "Resting on the headrest",
+    "Level with the driver's side mirror",
+    "Looking directly out the window"
+   ],
+   "correct_idx": 0,
+   "answer": "Just above the center console",
+   "quote": "RIGHT Side Mirror: Seated in an upright position, to\nadjust the passenger's side-view mirror, position your head\nso that it is just above the center console. Set the mirror so\nyou can just barely see the side of your car in the left side\nof the mirror which is the part of the mirror that is closest\nto the window.",
+   "chip": "TN § 3.1 Manual excerpt 2",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "TN § 3.1",
+   "kind": "recall",
+   "prompt": "When starting a vehicle, what is the first step you should take before moving the gearshift?",
+   "options": [
+    "Adjust the rearview mirror and check for traffic behind you before beginning the starting process.",
+    "Turn the ignition key to the ON position and check the dashboard lights before attempting to start the engine.",
+    "Place your foot on the brake pedal and ensure the gearshift is in the PARK position for automatic transmissions.",
+    "Shift the gear into DRIVE and slowly release the brake pedal as the vehicle begins to move forward."
+   ],
+   "correct_idx": 2,
+   "answer": "Place your foot on the brake pedal and ensure the gearshift is in the PARK position for automatic transmissions.",
+   "quote": "Place foot on brake pedal and ensure gearshift selector is\nin the PARK position for automatic transmissions or in\nNEUTRAL for manual/standard transmissions.",
+   "chip": "TN § 3.1 Manual excerpt 2",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "TN § 2.1",
+   "kind": "recall",
+   "prompt": "What color is used for signage in school zones and other pedestrian traffic areas to improve visibility in low light and poor weather conditions?",
+   "options": [
+    "Bright red",
+    "White with black letters",
+    "Fluorescent pink",
+    "Fluorescent yellow-green"
+   ],
+   "correct_idx": 3,
+   "answer": "Fluorescent yellow-green",
+   "quote": "FLUORESCENT YELLOW-GREEN\nis now in use for signage in school zones\nand other pedestrian traffic areas such\nas crosswalks. These signs are much\neasier to see in low light and foggy/rainy\nweather.",
+   "chip": "TN § 2.1 DO-NOT-ENTER messages, WRONG WAY signs and on",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "TN § 8.1",
+   "kind": "recall",
+   "prompt": "What should a teen driver avoid doing while driving to reduce the risk of a serious crash?",
+   "options": [
+    "Say hello to friends in other vehicles while driving.",
+    "Use headphones to listen to music at a high volume.",
+    "Drive with multiple friends in the car if they are all focused.",
+    "Avoid changing the radio or adjusting music settings while driving."
+   ],
+   "correct_idx": 3,
+   "answer": "Avoid changing the radio or adjusting music settings while driving.",
+   "quote": "Loud music, changing discs as well as tuning the radio are also\npotentially deadly distractions when behind the wheel. And\nwhen a teen driver has friends in the car, the risk is even higher -\nthe more passengers, the greater the chance of a serious\ncrash.Here are common teen driver distractions that can be\ndeadly:\nFriends in other vehicles: Don't let saying \"hi\" or other fun\nand games take your attention off the road.",
+   "chip": "TN § 8.1 Novice Teen Drivers at Higher Risk",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "TN § 7.2",
+   "kind": "recall",
+   "prompt": "You are entering an interstate and notice heavy traffic. What should you do to safely merge into the traffic flow?",
+   "options": [
+    "Signal your intention to merge as soon as you reach the end of the ramp.",
+    "Slow down on the ramp so you still have room to speed up before merging.",
+    "Drive to the end of the ramp and stop to wait for a gap in traffic.",
+    "Increase your speed on the ramp to quickly merge into the traffic."
+   ],
+   "correct_idx": 1,
+   "answer": "Slow down on the ramp so you still have room to speed up before merging.",
+   "quote": "If you have to wait for\nspace to enter an interstate, slow down on the ramp so that you\nwill still have some room to speed up before you have to\nmerge. Heavy traffic conditions sometimes create a slowdown\nat an entrance ramp.",
+   "chip": "TN § 7.2 Manual excerpt 3",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "TN § 7.2",
+   "kind": "recall",
+   "prompt": "When entering an interstate via an on-ramp, what should a driver do to ensure safe merging?",
+   "options": [
+    "Keep your vehicle in the middle of your traffic lane and avoid making sudden lane changes.",
+    "Immediately merge into the rightmost lane of the interstate as soon as possible.",
+    "Drive to the end of the ramp and stop before merging into traffic.",
+    "Move to the leftmost lane of the interstate to let faster traffic pass."
+   ],
+   "correct_idx": 0,
+   "answer": "Keep your vehicle in the middle of your traffic lane and avoid making sudden lane changes.",
+   "quote": "Keep your vehicle in the middle of your traffic lane. You may\nchange lanes when necessary, but do not weave in and out of\ntraffic.",
+   "chip": "TN § 7.2 Manual excerpt 3",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "TN § 5.2",
+   "kind": "recall",
+   "prompt": "What is the legal consequence for a driver who fails to properly restrain a child under the age of 16 in Tennessee?",
+   "options": [
+    "The driver may be required to attend a class on safely transporting children.",
+    "The driver may be arrested and jailed for up to one year.",
+    "The driver may be charged with a Class C misdemeanor.",
+    "The driver may be fined $50.00 for violating the law."
+   ],
+   "correct_idx": 3,
+   "answer": "The driver may be fined $50.00 for violating the law.",
+   "quote": "If children under age 16 are not properly restrained, the\ndriver may be charged and fined $50.00 for violation of the\nlaw.",
+   "chip": "TN § 5.2 Windshield & Visibility",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "TN § 5.2",
+   "kind": "recall",
+   "prompt": "When using a medically prescribed modified child restraint device, what must the driver carry in the vehicle at all times?",
+   "options": [
+    "A copy of a doctor's prescription",
+    "The child's medical records",
+    "A certificate of vehicle inspection",
+    "Proof of insurance for the child restraint device"
+   ],
+   "correct_idx": 0,
+   "answer": "A copy of a doctor's prescription",
+   "quote": "A copy of\na doctor's prescription should be carried in the vehicle\nutilizing the modified child restraint device (CRD) at all\ntimes.",
+   "chip": "TN § 5.2 Windshield & Visibility",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "TN § 5.2",
+   "kind": "recall",
+   "prompt": "When wearing a safety belt, how should it be positioned to best protect a pregnant woman?",
+   "options": [
+    "The lap belt should be worn below the abdomen and the shoulder belt below the belly.",
+    "The lap belt should be worn across the abdomen and the shoulder belt below the belly.",
+    "The lap belt should be worn below the abdomen and the shoulder belt above the belly.",
+    "The lap belt should be worn above the abdomen and the shoulder belt across the belly."
+   ],
+   "correct_idx": 2,
+   "answer": "The lap belt should be worn below the abdomen and the shoulder belt above the belly.",
+   "quote": "Pregnant women should wear the lap belt below the\nabdomen and the shoulder belt above the belly.",
+   "chip": "TN § 5.2 Windshield & Visibility",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "TN § 1.2",
+   "kind": "recall",
+   "prompt": "What is the cost to obtain a REAL ID compliant credential in Tennessee if you are not renewing your current license?",
+   "options": [
+    "The cost is the same as a duplicate license.",
+    "The cost is waived for individuals under 18.",
+    "The cost is higher than a standard license.",
+    "The cost is the same as a new 8-year credential."
+   ],
+   "correct_idx": 0,
+   "answer": "The cost is the same as a duplicate license.",
+   "quote": "If you are not renewing your license and wish to obtain a REAL ID credential\nwill be the cost of a duplicate license.\nPersons under 18 years of age are eligible to obtain a REAL ID compliant license or ID credential.",
+   "chip": "TN § 1.2 Manual excerpt 3",
+   "section": "license"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "TN § 3.2",
+   "kind": "recall",
+   "prompt": "When operating a vehicle, where should a driver place their left hand on the steering wheel to help avoid injury from air bag deployment during an accident?",
+   "options": [
+    "At the 6 o'clock position",
+    "At the 9 o'clock position",
+    "At the 3 o'clock position",
+    "At the 12 o'clock position"
+   ],
+   "correct_idx": 1,
+   "answer": "At the 9 o'clock position",
+   "quote": "Looking at the steering wheel as a clock face, drivers\nshould place the left hand at the 9 o'clock position and the\nright hand at 3 o'clock position on the steering wheel. This\nposition helps avoid injury from air bag deployment during\nan accident.",
+   "chip": "TN § 3.2 Vehicle Control",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "TN § 3.2",
+   "kind": "recall",
+   "prompt": "When making a turn, what should a driver do to ensure smooth control and safety during and after the turn?",
+   "options": [
+    "Cross your arms while steering to maintain better control, despite the risk of clothing or jewelry interfering with safe turning.",
+    "Hold the steering wheel with one hand only for better flexibility, even though this reduces control and increases the risk of losing grip.",
+    "Reverse the hand and arm movements made during the turn when coming out of the turn.",
+    "Keep both hands in the same position throughout the entire turn, even when exiting the turn."
+   ],
+   "correct_idx": 2,
+   "answer": "Reverse the hand and arm movements made during the turn when coming out of the turn.",
+   "quote": "Reverse the hand and arm movements made\nduring the turn when coming out of a turn. This \"countersteering\" makes for smooth turns and will also help in skids\nand when driving on snow and ice.",
+   "chip": "TN § 3.2 Vehicle Control",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "TN § 8.2",
+   "kind": "recall",
+   "prompt": "During a Tennessee driver's road test, what must a vehicle have in order to meet the requirements for the test?",
+   "options": [
+    "A regular foot brake and a hand brake.",
+    "A regular foot brake and a cruise control brake.",
+    "A regular foot brake and a parking brake.",
+    "A regular foot brake and a speed brake."
+   ],
+   "correct_idx": 2,
+   "answer": "A regular foot brake and a parking brake.",
+   "quote": "By law all automobiles\nmust have two separate methods of applying brakes. They must\nhave a regular foot brake and a parking brake.\nHeadlights.",
+   "chip": "TN § 8.2 Windshield & Visibility",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "TN § 8.2",
+   "kind": "recall",
+   "prompt": "When demonstrating how to defog the windshield during a driver's permit exam, what must the applicant be able to show?",
+   "options": [
+    "How to use the windshield defroster and fan control to clear fog from the windshield",
+    "How to clean the windshield with a wiper blade to remove moisture and improve visibility",
+    "How to adjust the rearview mirrors for maximum visibility and ensure proper rearward sight lines",
+    "How to operate the vehicle's horn properly to alert other drivers of your presence on the road"
+   ],
+   "correct_idx": 0,
+   "answer": "How to use the windshield defroster and fan control to clear fog from the windshield",
+   "quote": "Applicants need to be\nable to demonstrate how to `defog' the windshield.\nRearview Mirrors.",
+   "chip": "TN § 8.2 Windshield & Visibility",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "TN § 6.3",
+   "kind": "recall",
+   "prompt": "Under Tennessee law, which type of vehicle is subject to special restrictions based on its GVWR and intended use?",
+   "options": [
+    "A vehicle with a GVWR of 26,000 lbs or less used for commercial purposes and designed to seat 16 or more passengers including the driver",
+    "A vehicle with a GVWR of 26,000 lbs or less used for personal use and designed to seat 12 or more passengers including the driver",
+    "A vehicle with a GVWR of 30,000 lbs or less used for commercial purposes and designed to seat 16 or more passengers including the driver",
+    "A vehicle with a GVWR of 26,000 lbs or less used for commercial purposes and designed to seat 10 or more passengers including the driver"
+   ],
+   "correct_idx": 0,
+   "answer": "A vehicle with a GVWR of 26,000 lbs or less used for commercial purposes and designed to seat 16 or more passengers including the driver",
+   "quote": "MAY APPLY\nC\nVehicles weighing 26,000\nlbs. GVWR or less, used\nfor commercial purposes:\n- Placarded for hazardous\nmaterials\n- Designed to seat\n16 or more passengers\nincluding Driver\nOR\n-Used as a school bus",
+   "chip": "TN § 6.3 Section A Chapter 4 The Examinations",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "TN § 7.3",
+   "kind": "recall",
+   "prompt": "When driving on an interstate, what should a driver do if they miss an exit?",
+   "options": [
+    "Pull over onto the shoulder to wait for the next exit.",
+    "Go to the next exit and do not attempt to back up.",
+    "Signal and attempt to reverse back to the missed exit.",
+    "Make a U-turn in the nearest lane to return to the missed exit."
+   ],
+   "correct_idx": 1,
+   "answer": "Go to the next exit and do not attempt to back up.",
+   "quote": "Back up if you miss an exit. You must go to the next exit.\n2.Always remember these tips for safe interstate driving:\nDrive in a dependable and predictable manner.",
+   "chip": "TN § 7.3 Lane Markings",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "TN § 1.3",
+   "kind": "recall",
+   "prompt": "Under what condition is a Class C license required instead of a Class D license for a vehicle under 26,000 pounds?",
+   "options": [
+    "If the vehicle is used for personal errands only",
+    "If the vehicle is used for a family road trip",
+    "If the vehicle is used for transporting two passengers",
+    "If the vehicle is used to transport hazardous materials"
+   ],
+   "correct_idx": 3,
+   "answer": "If the vehicle is used to transport hazardous materials",
+   "quote": "Vehicles that are\nunder 26,000 pounds cannot be operated with a Class D\nlicense if the vehicle is (a) transporting hazardous\nmaterials, (b) transporting sixteen (16 or more passengers\n(including the driver), or (c) used as a school bus.",
+   "chip": "TN § 1.3 Section A-1 YOUR LICENSE",
+   "section": "license"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "TN § 1.3",
+   "kind": "recall",
+   "prompt": "Under what condition must a person who moves to Tennessee and has a valid driver license from another state apply for a Tennessee driver license?",
+   "options": [
+    "If they are visiting Tennessee for a vacation",
+    "If they live in Tennessee longer than 30 days",
+    "If they are attending a short-term educational program",
+    "If they are staying in Tennessee for less than 30 days"
+   ],
+   "correct_idx": 1,
+   "answer": "If they live in Tennessee longer than 30 days",
+   "quote": "A person who moves to Tennessee and has a valid driver\nlicense from another state or country must apply for a\nTennessee driver license (or TDL) if they:\nlive in Tennessee longer than 30 days OR\nare working in Tennessee OR\nwould otherwise qualify as a registered Tennessee voter.",
+   "chip": "TN § 1.3 Section A-1 YOUR LICENSE",
+   "section": "license"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "TN § 1.3",
+   "kind": "recall",
+   "prompt": "Which of the following individuals would require a Class D license with a For-Hire endorsement as part of their job?",
+   "options": [
+    "A person who drives a family car for personal use only",
+    "A student who drives a school bus under supervision",
+    "A taxi driver who transports passengers for compensation",
+    "A delivery driver who transports goods for a company but does not charge passengers"
+   ],
+   "correct_idx": 2,
+   "answer": "A taxi driver who transports passengers for compensation",
+   "quote": "Examples of\npersons whose job requires them to have the For-Hire\nendorsement include:\nPersons",
+   "chip": "TN § 1.3 Section A-1 YOUR LICENSE",
+   "section": "license"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "TN § 1.3",
+   "kind": "recall",
+   "prompt": "Which type of license is required for someone who will be operating a regular passenger vehicle, pick-up truck, or van?",
+   "options": [
+    "A Class B license",
+    "A Class C license",
+    "A Class D license",
+    "A Class E license"
+   ],
+   "correct_idx": 2,
+   "answer": "A Class D license",
+   "quote": "Driver license applicants who will be operators of regular\npassenger vehicles, pick-up trucks, or vans need a Class D\nlicense. This handbook provides the information you need to\nget a Class D license.",
+   "chip": "TN § 1.3 Section A-1 YOUR LICENSE",
+   "section": "license"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "TN § 3.3",
+   "kind": "recall",
+   "prompt": "When making a left turn using the Push-Pull method, where should your left hand move first?",
+   "options": [
+    "To approximately the 1 o'clock position",
+    "To approximately the 5 o'clock position",
+    "To approximately the 3 o'clock position",
+    "To approximately the 7 o'clock position"
+   ],
+   "correct_idx": 3,
+   "answer": "To approximately the 7 o'clock position",
+   "quote": "Left Turn: Start with your hands at the proper\nplacement of 9 and 3 o'clock positions. Pull down\nwith your left hand to approximately 7 o'clock, and\nthen push up with your right hand until it reaches\napproximately 1 o'clock.",
+   "chip": "TN § 3.3 Manual excerpt 4",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "TN § 3.3",
+   "kind": "recall",
+   "prompt": "When making a right turn using the Push-Pull method, where should the driver's right hand initially grasp the steering wheel?",
+   "options": [
+    "The outside of the rim at the 1 o'clock position with the palm down",
+    "The outside of the rim at the 3 o'clock position with the palm down",
+    "The inside of the rim at the 2 o'clock position with the palm up",
+    "The inside of the rim at the 12 o'clock position with the palm up"
+   ],
+   "correct_idx": 0,
+   "answer": "The outside of the rim at the 1 o'clock position with the palm down",
+   "quote": "For a right turn, start with hands at the proper 9 and\n3 o'clock positions. Lean forward and grasp the outside\nof the rim at the 1 o'clock position with the right hand\npalm down. Lean back and pull with the right hand\nto the 5 o'clock position.",
+   "chip": "TN § 3.3 Manual excerpt 4",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "TN § 2.3",
+   "kind": "recall",
+   "prompt": "What does a rectangular sign with the message 'NO TRUCKS NO BICYCLES' indicate to drivers?",
+   "options": [
+    "It allows trucks and bicycles to use the road or lane where the sign is posted.",
+    "It prohibits trucks and bicycles from using the road or lane where the sign is posted.",
+    "It requires trucks and bicycles to stop at the sign before proceeding.",
+    "It warns drivers that trucks and bicycles may be present ahead."
+   ],
+   "correct_idx": 1,
+   "answer": "It prohibits trucks and bicycles from using the road or lane where the sign is posted.",
+   "quote": "Some\nindicate that certain vehicles (trucks) must use specific lanes.\nWhile others indicate that traffic in the respective lanes must\neither move straight through or turn left. These signs are\nRegulatory Signs",
+   "chip": "TN § 2.3 USUALLY MISJUDGE ITS SPEED",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "TN § 2.3",
+   "kind": "recall",
+   "prompt": "You see a crossbuck with flashing lights but no gate. What should you do?",
+   "options": [
+    "Stop only if you see a train approaching.",
+    "Continue slowly across the tracks if no train is visible.",
+    "Speed up to cross before the lights stop flashing.",
+    "Stop immediately and wait until the train has passed."
+   ],
+   "correct_idx": 3,
+   "answer": "Stop immediately and wait until the train has passed.",
+   "quote": "Always\nstop when the lights are flashing. Remain\nstopped until the train has passed. If there is\nmore than one track, be sure all tracks are clear\nbefore crossing.",
+   "chip": "TN § 2.3 USUALLY MISJUDGE ITS SPEED",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "TN § 8.3",
+   "kind": "recall",
+   "prompt": "During a driver's permit exam, which of the following is allowed in the vehicle?",
+   "options": [
+    "A family member can ride in the back seat during the exam.",
+    "A passenger can be in the vehicle if they are not taking the exam.",
+    "A pet dog is allowed in the vehicle during the test.",
+    "Only the examinee and the examiner are allowed in the vehicle."
+   ],
+   "correct_idx": 3,
+   "answer": "Only the examinee and the examiner are allowed in the vehicle.",
+   "quote": "No animal may be in\nthe vehicle.\nDuring the test, the examiner will be observing the following:",
+   "chip": "TN § 8.3 Passenger Car",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "TN § 6.4",
+   "kind": "recall",
+   "prompt": "Which individual would generally NOT need a for-hire endorsement if they drive as part of their job?",
+   "options": [
+    "An ambulance driver who transports patients to a hospital",
+    "A taxi driver who transports passengers for pay",
+    "A plumber who drives to job sites as part of their work",
+    "A delivery driver who transports goods for a company"
+   ],
+   "correct_idx": 2,
+   "answer": "A plumber who drives to job sites as part of their work",
+   "quote": "Persons hired for some purpose other than driving but drive in\nthe course of doing their job, generally do not need this\nendorsement. Examples of persons that normally do not need a\nfor-hire endorsement are plumbers, meter readers, and\nengineers.",
+   "chip": "TN § 6.4 Property",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "TN § 7.4",
+   "kind": "recall",
+   "prompt": "Under what condition should a driver stop, get out of their car, and walk around to allow their muscles to relax?",
+   "options": [
+    "Only when you feel tired or sore should you stop and stretch. Even if you are feeling well, you should not take this action.",
+    "You should do this only if you notice a muscle cramp while driving. However, it is not recommended to do so if you are feeling well.",
+    "Even if you are feeling well, you should stop, get out of your car and walk around, allowing your muscles to relax.",
+    "This is recommended only after driving for more than two hours continuously. It is not necessary if you are feeling well or have not been driving for long periods."
+   ],
+   "correct_idx": 2,
+   "answer": "Even if you are feeling well, you should stop, get out of your car and walk around, allowing your muscles to relax.",
+   "quote": "Even if you are feeling well, you\nshould stop, get out of your car and walk around, allowing\nyour muscles to relax.",
+   "chip": "TN § 7.4 Following Distance",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "TN § 5.4",
+   "kind": "recall",
+   "prompt": "According to the information provided, which statement best describes the impact of properly using child restraint devices in crashes?",
+   "options": [
+    "Proper use of child restraint devices could prevent 3 out of 10 deaths to children under the age of four.",
+    "Proper use of child restraint devices could prevent 7 out of 10 deaths to children under the age of four.",
+    "Proper use of child restraint devices could prevent 9 out of 10 deaths to children under the age of four.",
+    "Proper use of child restraint devices could prevent 5 out of 10 deaths to children under the age of four."
+   ],
+   "correct_idx": 2,
+   "answer": "Proper use of child restraint devices could prevent 9 out of 10 deaths to children under the age of four.",
+   "quote": "The proper use of child restraint devices could prevent 9\nout of 10 deaths and 8 out of 10 serious injuries to child\npassengers under the age of four. If child safety restraint\nseats were used properly 100 percent of the time, the\npercentage of children who survive crashes would go up\nby 23 percent.",
+   "chip": "TN § 5.4 Manual excerpt 5",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "TN § 5.4",
+   "kind": "recall",
+   "prompt": "In a side-impact crash, what is the most accurate description of how a person not wearing a safety belt would move inside the vehicle?",
+   "options": [
+    "They would be thrown out of the vehicle immediately.",
+    "They would slide toward the point of the crash.",
+    "They would be thrown away from the point of the crash.",
+    "They would remain in place without moving."
+   ],
+   "correct_idx": 1,
+   "answer": "They would slide toward the point of the crash.",
+   "quote": "\"If I get hit from the side, I am better off being thrown across\nthe car, away form the crash point.\" When a vehicle is struck\nfrom the side, it will move sideways. Everything in the vehicle\nthat is not fastened down, including the passengers, will slide\ntoward the point of the crash, not away from it.",
+   "chip": "TN § 5.4 Manual excerpt 5",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "TN § 1.4",
+   "kind": "recall",
+   "prompt": "Under Tennessee law, what is a requirement for a driver with a Class PD license who wants to operate an automobile?",
+   "options": [
+    "The driver must be accompanied by a licensed driver who is at least 18 years old and sitting in the seat beside the driver.",
+    "The driver must be accompanied by a licensed driver who is at least 21 years old and sitting in the seat beside the driver.",
+    "The driver must be accompanied by a licensed driver who is at least 18 years old and sitting in the front seat.",
+    "The driver must be accompanied by a licensed driver who is at least 21 years old and sitting in the back seat."
+   ],
+   "correct_idx": 1,
+   "answer": "The driver must be accompanied by a licensed driver who is at least 21 years old and sitting in the seat beside the driver.",
+   "quote": "A driver with a Class PD license may operate an\nautomobile only when accompanied by a licensed driver who is at\nleast 21 years old and is sitting in the seat beside the driver.",
+   "chip": "TN § 1.4 Class PD",
+   "section": "license"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "TN § 1.4",
+   "kind": "recall",
+   "prompt": "Under what condition must a Class PD driver retake the knowledge test when applying for an Intermediate Class D license?",
+   "options": [
+    "If the driver is under 15 years of age and has not completed driver education",
+    "If the learner permit expired more than 12 months before the driving skills test",
+    "If the driver has never passed a driving skills test before and is applying for the first time",
+    "If the driver has a valid hardship license but does not meet the specific needs outlined in the application"
+   ],
+   "correct_idx": 1,
+   "answer": "If the learner permit expired more than 12 months before the driving skills test",
+   "quote": "When Class PD drivers apply for an Intermediate Class D\nlicense, they do not need to repeat the knowledge test unless\nthe license permit expired more than 12 months prior to the\ndriving skills test.",
+   "chip": "TN § 1.4 Class PD",
+   "section": "license"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "TN § 3.4",
+   "kind": "recall",
+   "prompt": "When backing a vehicle with an automatic transmission, what is the correct action to take when turning the steering wheel to the right?",
+   "options": [
+    "Turn the wheel to the right to back to the right",
+    "Turn the wheel to the left to back to the right",
+    "Turn the wheel to the left to back to the left",
+    "Turn the wheel to the right to back to the left"
+   ],
+   "correct_idx": 0,
+   "answer": "Turn the wheel to the right to back to the right",
+   "quote": "Turn the wheel to the right to back to the right; turn to the\nleft to back to the left.",
+   "chip": "TN § 3.4 Backing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "TN § 3.4",
+   "kind": "recall",
+   "prompt": "When stopping at a stop sign or traffic signal light before making a left turn, where should you stop?",
+   "options": [
+    "At the edge of the roadway, just before the crosswalk begins, but only if there is no stop line or crosswalk present.",
+    "Before the crosswalk, a marked stop line, or at the point of the nearest intersecting roadway where you can view approaching traffic.",
+    "At the center of the intersection to ensure visibility for all directions, but only after checking for oncoming traffic from all sides.",
+    "Behind the stop line if there is one, but not before the crosswalk, and only if there is no marked crosswalk in the area."
+   ],
+   "correct_idx": 1,
+   "answer": "Before the crosswalk, a marked stop line, or at the point of the nearest intersecting roadway where you can view approaching traffic.",
+   "quote": "If stopping at stop sign or traffic signal light, stop before\nthe crosswalk, a marked stop line, and if there is no stop\nline, at the point of the nearest intersecting roadway,\nwhere you can view the approaching traffic on the\nintersecting roadway, before entering the intersection.",
+   "chip": "TN § 3.4 Backing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "TN § 2.4",
+   "kind": "recall",
+   "prompt": "What should a driver do when encountering a sign that shows a change in speed limit due to children being near a school?",
+   "options": [
+    "Increase speed to pass through the area quickly.",
+    "Slow down to the posted speed limit and be prepared to stop.",
+    "Continue at the current speed since the sign only applies during school hours.",
+    "Ignore the sign unless a flashing yellow light is visible."
+   ],
+   "correct_idx": 1,
+   "answer": "Slow down to the posted speed limit and be prepared to stop.",
+   "quote": "This type of sign\nis controlled by a time clock and flashes yellow lights while\nilluminating the speed limit. Failure to obey the posted school\nzone limit could result in serious injury or loss of life.",
+   "chip": "TN § 2.4 NO LEFT TURN NO U TURN",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "TN § 2.4",
+   "kind": "recall",
+   "prompt": "You see a sign with a red circle and a diagonal line through it, showing a car. What does this sign mean?",
+   "options": [
+    "Parking is not allowed in this area.",
+    "Left turns are not allowed here.",
+    "No U-turns are permitted in this zone.",
+    "Speed limits are reduced ahead."
+   ],
+   "correct_idx": 0,
+   "answer": "Parking is not allowed in this area.",
+   "quote": "Signs having a white background and a red circle and a line\ndiagonally through them mean \"NO\" according to what is\nshown behind the red symbol. For example:",
+   "chip": "TN § 2.4 NO LEFT TURN NO U TURN",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "TN § 2.0",
+   "kind": "recall",
+   "prompt": "When a traffic sign has a specific shape and color, what should a driver do?",
+   "options": [
+    "Assume the sign is outdated and not reliable for current traffic conditions.",
+    "Ignore the sign if it conflicts with directions from a traffic signal.",
+    "Recognize the sign immediately and understand its purpose based on its appearance.",
+    "Only pay attention to the sign if it is illuminated or has flashing lights."
+   ],
+   "correct_idx": 2,
+   "answer": "Recognize the sign immediately and understand its purpose based on its appearance.",
+   "quote": "Every traffic sign has a definite shape and colors that announce\nits purpose and specific meanings. You should be able to\nrecognize them immediately. Even if a stop sign is damaged\nor blocked by dirt, limbs or snow, you should know by the\noctagonal shape and red color that you must stop.",
+   "chip": "TN § 2.0 Color Codes on Highway Traffic Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "TN § 7.1",
+   "kind": "recall",
+   "prompt": "When merging onto an interstate from an on-ramp, what should a driver do to ensure a smooth and safe entry into traffic?",
+   "options": [
+    "Stay to the right in the acceleration lane and increase speed to match interstate traffic before merging when it is safe.",
+    "Stop briefly on the on-ramp to let traffic slow down before merging, even if it means delaying your entry into the interstate.",
+    "Signal with a right turn indicator to show intent to merge into traffic, but stop briefly on the on-ramp to wait for a gap in traffic.",
+    "Merge immediately after entering the on-ramp without increasing speed and assume other drivers will slow down for you."
+   ],
+   "correct_idx": 0,
+   "answer": "Stay to the right in the acceleration lane and increase speed to match interstate traffic before merging when it is safe.",
+   "quote": "Upon entering the\ninterstate on-ramp, stay to the right and increase your speed in\nthe acceleration lane/entrance ramp. Use the ramp to reach\ninterstate speed so you can merge smoothly into the travel lane\nwhen the way is clear.",
+   "chip": "TN § 7.1 Section B-5 INTERSTATE DRIVING",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "TN § 3.2",
+   "kind": "recall",
+   "prompt": "What should a driver do when beginning to drive a vehicle with a steering wheel interlock system?",
+   "options": [
+    "Rest an arm on the door or window to reduce fatigue while driving.",
+    "Place one hand on the steering wheel and keep the other on the gear shift.",
+    "Hold the steering wheel with a tight grip to maintain full control at all times.",
+    "Use a relaxed grip on the steering wheel and always drive with both hands on the wheel."
+   ],
+   "correct_idx": 3,
+   "answer": "Use a relaxed grip on the steering wheel and always drive with both hands on the wheel.",
+   "quote": "To begin driving the vehicle, use a relaxed grip on the steering\nwheel and always drive with BOTH hands on the wheel. A firm\n(but not tight) grip allows you to \"feel\" the road (vibrations,\netc.) better.",
+   "chip": "TN § 3.2 Vehicle Control",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "TN § 2.2",
+   "kind": "recall",
+   "prompt": "You see a red eight-sided sign with white lettering on the roadway. What must you do when approaching this sign?",
+   "options": [
+    "Proceed cautiously only after you have passed the stop sign.",
+    "Continue through the intersection without stopping if no other vehicles are present.",
+    "Come to a complete stop before the crosswalk and wait until it is safe to proceed.",
+    "Slow down and be prepared to stop if another vehicle is approaching."
+   ],
+   "correct_idx": 2,
+   "answer": "Come to a complete stop before the crosswalk and wait until it is safe to proceed.",
+   "quote": "It will always be red with white\nlettering. It tells you that you are\napproaching an\nimportant street or\nhighway and that you must bring your car\nto a complete stop, not going beyond the\ncrosswalk. IF you cannot see, then proceed\ncautiously to a point where you can see,\nand then go only if you can do so safely.",
+   "chip": "TN § 2.2 Manual excerpt 3",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "TN § 2.2",
+   "kind": "recall",
+   "prompt": "When temporary traffic control zones are in place, what is one method used to enhance the visibility of these zones?",
+   "options": [
+    "Placing road workers in the middle of the traffic flow",
+    "Installing permanent traffic signals at the zone entrance",
+    "Using message signs, warning lights, flags, barricades, and cones",
+    "Painting lane markings with reflective silver paint"
+   ],
+   "correct_idx": 2,
+   "answer": "Using message signs, warning lights, flags, barricades, and cones",
+   "quote": "Availability of message signs, warning\nlights, flags, barricades, and cones may be used to enhance the\nvisibility of traffic control zones.\nIMPORTANT: Whenever white is specified as a sign color, it\nincludes silver-colored reflecting coating or elements that reflect\nwhite light.",
+   "chip": "TN § 2.2 Manual excerpt 3",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "TN § 6.3",
+   "kind": "recall",
+   "prompt": "Under Tennessee driver licensing rules, which type of vehicle requires a Class D license when operated by a person employed for the principal purpose of driving and used as a public or common carrier of persons or property?",
+   "options": [
+    "A motorcycle or motor-driven cycle used for personal transportation and not operated for hire or commercial purposes",
+    "A vehicle used as a public or common carrier of persons or property by a person employed for the principal purpose of driving",
+    "A passenger vehicle not used for commercial purposes and not in Classes A, B, C, or M, and is used exclusively for personal transportation purposes",
+    "A vehicle designed to seat 16 or more passengers including the driver and is used for private transportation services rather than public or common carrier operations"
+   ],
+   "correct_idx": 1,
+   "answer": "A vehicle used as a public or common carrier of persons or property by a person employed for the principal purpose of driving",
+   "quote": "F For Hire\n\n\nWhen a Class D vehicle is\noperated by a person\nemployed for the principal\npurpose of driving, and used\nas a public or common carrier\nof persons or property",
+   "chip": "TN § 6.3 Section A Chapter 4 The Examinations",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "TN § 7.3",
+   "kind": "recall",
+   "prompt": "When entering an interstate via a diamond or cloverleaf interchange, what should a driver be especially cautious about?",
+   "options": [
+    "Assuming other drivers will always stop for you and not taking responsibility for your own safe entry into traffic.",
+    "Changing lanes without using a turn signal and failing to check for vehicles that may be merging or exiting.",
+    "Yielding to vehicles already on the interstate that are moving right to enter an exit ramp.",
+    "Speeding up to quickly merge into traffic and assuming you can force your way in without yielding."
+   ],
+   "correct_idx": 2,
+   "answer": "Yielding to vehicles already on the interstate that are moving right to enter an exit ramp.",
+   "quote": "However, you\nmust be aware that vehicles already on the interstate may be\nmoving right to enter the exit ramp. This will require both you\nand the other driver to yield and share the interchange in an\nequal \"give and take\" manner.",
+   "chip": "TN § 7.3 Lane Markings",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "TN § 7.4",
+   "kind": "recall",
+   "prompt": "When driving on an interstate highway, what should a driver do to reduce the risk of a collision caused by unexpected events?",
+   "options": [
+    "Maintain a safe following distance between your car and the vehicle ahead.",
+    "Ignore lane markings and drive wherever traffic seems to be moving.",
+    "Drive slightly to the left to increase visibility of oncoming traffic.",
+    "Increase speed to quickly pass any unexpected obstacles on the road."
+   ],
+   "correct_idx": 0,
+   "answer": "Maintain a safe following distance between your car and the vehicle ahead.",
+   "quote": "Maintain Safe Distance: Following too closely is the\ncause of many multiple-car collisions. Higher interstate\nspeeds increase danger and require greater distances\nbetween cars.\nNight Driving: Darkness increases driving dangers.",
+   "chip": "TN § 7.4 Following Distance",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "TN § 1.4",
+   "kind": "recall",
+   "prompt": "What additional requirement must an applicant meet if they want to drive a Class M vehicle after being approved for a Class H hardship license?",
+   "options": [
+    "They must take the Class M knowledge and driving test in addition to the Class D knowledge test.",
+    "They must pass a vision screening and a road test for the Class M vehicle only.",
+    "They must complete a 125 cc vehicle training course before applying for the license.",
+    "They must have a valid Class D driver's license for at least six months before applying."
+   ],
+   "correct_idx": 0,
+   "answer": "They must take the Class M knowledge and driving test in addition to the Class D knowledge test.",
+   "quote": "However, to drive a\nClass M vehicle, the applicant will also be required to take the\n\nClass M knowledge and driving test in addition to the Class D\nknowledge test. Upon being licensed, operation of the Class M\nvehicle is limited to 125 cc.",
+   "chip": "TN § 1.4 Class PD",
+   "section": "license"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "TN § 6.5",
+   "kind": "recall",
+   "prompt": "Under what condition would a driver need a Commercial Driver License (CDL) in Tennessee?",
+   "options": [
+    "If the vehicle is used for transporting hazardous materials only",
+    "If the vehicle weighs 26,001 pounds or more",
+    "If the vehicle is used for transporting fewer than 16 passengers",
+    "If the vehicle is used for personal travel only"
+   ],
+   "correct_idx": 1,
+   "answer": "If the vehicle weighs 26,001 pounds or more",
+   "quote": "Class A, B, or C - Commercial Driver Licenses -\nOperators of larger and more complex vehicles weighing 26,001 or\nmore pounds will need to apply for a Commercial Driver License\n(CDL). These licenses include Class A, B, and C depending upon\nthe Gross Vehicle Weight Rating (GVWR), Gross Combination\nWeight Rating (GCWR), and what is being transported.",
+   "chip": "TN § 6.5 Motorcycles",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "TN § 6.5",
+   "kind": "recall",
+   "prompt": "What type of license is required for a motorcycle with an engine size of 150 cubic centimeters in Tennessee?",
+   "options": [
+    "A Class D license",
+    "A Commercial Driver License",
+    "A Class M license",
+    "A Class M limited license"
+   ],
+   "correct_idx": 2,
+   "answer": "A Class M license",
+   "quote": "over 125 cubic centimeters, a Class M license is needed; if the\nvehicle is under 125 cubic centimeters, a Class M limited\nlicense is needed.",
+   "chip": "TN § 6.5 Motorcycles",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "TN § 6.5",
+   "kind": "recall",
+   "prompt": "What type of license is required for a commercial driver who also wants to operate a motorcycle in Tennessee?",
+   "options": [
+    "A Class M license",
+    "A Class A license",
+    "A Class C license",
+    "A Class D license"
+   ],
+   "correct_idx": 0,
+   "answer": "A Class M license",
+   "quote": "A Class M\nlicense would be needed, if a commercial driver also wanted to\noperate a motorcycle. (Example: Class AM for class A vehicles\nand Class M for motorcycle vehicles)",
+   "chip": "TN § 6.5 Motorcycles",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "TN § 5.5",
+   "kind": "recall",
+   "prompt": "Under Tennessee law, when is it legal for a child between the ages of 6 and 12 to ride in the bed of a pickup truck?",
+   "options": [
+    "When the child is riding with a parent in a city street.",
+    "When the child is participating in agricultural activities.",
+    "When the child is traveling on a state highway with no speed limit.",
+    "When the child is being transported to school in the truck bed."
+   ],
+   "correct_idx": 1,
+   "answer": "When the child is participating in agricultural activities.",
+   "quote": "The other exception is when the child being\ntransported in the bed of the vehicle is involved in agricultural\nactivities.\nDO NOT LEAVE CHILDREN",
+   "chip": "TN § 5.5 Manual excerpt 6",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "TN § 5.5",
+   "kind": "recall",
+   "prompt": "When should a child under the age of 12 be seated in a vehicle according to safety guidelines?",
+   "options": [
+    "In the front seat, with the air bag deactivated and no restraint used",
+    "In the front seat, properly restrained in a child restraint device or safety belt",
+    "In the rear seat, properly restrained in a child restraint device or safety belt",
+    "In the rear seat, with the air bag activated and no restraint used"
+   ],
+   "correct_idx": 2,
+   "answer": "In the rear seat, properly restrained in a child restraint device or safety belt",
+   "quote": "Children are safer when they are properly restrained in\na child restraint device or safety belt in the rear seat of a\nvehicle, regardless of whether the vehicle is equipped with\na passenger side air bag.",
+   "chip": "TN § 5.5 Manual excerpt 6",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "TN § 1.5",
+   "kind": "recall",
+   "prompt": "Under what condition would a hardship license holder in Tennessee be required to obtain a Class PD license?",
+   "options": [
+    "If they are accompanied by a responsible adult during nighttime driving",
+    "If they are under 15 years of age at the time of approval",
+    "If they complete 180 days of driving experience with a Class H license",
+    "If the hardship license expires less than 6 months before their 16th birthday"
+   ],
+   "correct_idx": 3,
+   "answer": "If the hardship license expires less than 6 months before their 16th birthday",
+   "quote": "NOTE: If you are approved for a hardship license and it is less\nthan 6 months until your 16th birthday, you will be required\nto renew a Class PD upon expiration of your hardship license.\nYou will need to hold the learner permit until you have attained\na total of 180 days driving experience between the two license\ntypes and meet the Graduated Driver License Requirements as\noutlined in Section A-3 of this manual.",
+   "chip": "TN § 1.5 Motorcycles",
+   "section": "license"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "TN § 1.5",
+   "kind": "recall",
+   "prompt": "What must an applicant without a Social Security Number provide to obtain an Expiring Identification License in Tennessee?",
+   "options": [
+    "A completed application form and a driver's license from another state",
+    "A certified copy of a birth certificate or a valid United States Passport",
+    "A Social Security Number obtained from the IRS",
+    "A letter from a local government official confirming no SSN was ever issued"
+   ],
+   "correct_idx": 1,
+   "answer": "A certified copy of a birth certificate or a valid United States Passport",
+   "quote": "Any applicant who does not have a social security number\nshall complete an affidavit, under penalty of perjury,\naffirming that the applicant has never been issued a SSN,\nand must provide a certified copy of one of the following:\n(a)\n\nCertified Birth Certificate issued by Tennessee or\nanother state, possession, territory or commonwealth of\nthe USA - or Valid United States Passport\n(b)",
+   "chip": "TN § 1.5 Motorcycles",
+   "section": "license"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "TN § 3.5",
+   "kind": "recall",
+   "prompt": "You are approaching a traffic signal with a yellow light. What should you do?",
+   "options": [
+    "Prepare to stop for the red light.",
+    "Turn right immediately without stopping.",
+    "Continue through the intersection without slowing down.",
+    "Speed up to clear the intersection before the light turns red."
+   ],
+   "correct_idx": 0,
+   "answer": "Prepare to stop for the red light.",
+   "quote": "A\nyellow light means caution--prepare to stop for the red\nlight. The red light always means stop.",
+   "chip": "TN § 3.5 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "TN § 3.5",
+   "kind": "recall",
+   "prompt": "What is the main function of traffic signals at intersections and crosswalks, as described in the manual?",
+   "options": [
+    "To allow drivers to choose when to proceed based on personal judgment and convenience",
+    "To replace stop signs in all urban areas by providing a more automated system for traffic control",
+    "To control the movement of vehicles and pedestrians and assign right of way",
+    "To control the number of vehicles on busy roads by limiting traffic flow at certain times"
+   ],
+   "correct_idx": 2,
+   "answer": "To control the movement of vehicles and pedestrians and assign right of way",
+   "quote": "Traffic Signals are used to control vehicle drivers and\npedestrians at some intersections and crosswalks. Signals\npromote better movement of traffic on busy roads by\nassigning right of way.",
+   "chip": "TN § 3.5 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "TN § 2.5",
+   "kind": "recall",
+   "prompt": "You see a sign that warns of rocks that may be in the road. What should you be primarily watching for?",
+   "options": [
+    "Watch for sudden changes in road conditions.",
+    "Watch for rocks falling from overhead.",
+    "Watch for signs of approaching vehicles.",
+    "Watch the roadway, not the hill."
+   ],
+   "correct_idx": 3,
+   "answer": "Watch the roadway, not the hill.",
+   "quote": "This sign warns of rocks that may\nbe in the road, not of rocks which may\nstrike you from overhead. Watch the\nroadway, not the hill.",
+   "chip": "TN § 2.5 Manual excerpt 6",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "TN § 2.5",
+   "kind": "recall",
+   "prompt": "You see a sign near a school that says 'SLOW DOWN, DRIVE WITH CAUTION, WATCH FOR CHILDREN.' What should you do when approaching this sign?",
+   "options": [
+    "Speed up to clear the area quickly and avoid delays.",
+    "Slow down and be prepared to stop if children are present.",
+    "Continue driving at the posted speed limit without changing your speed.",
+    "Ignore the sign since it only applies to school buses."
+   ],
+   "correct_idx": 1,
+   "answer": "Slow down and be prepared to stop if children are present.",
+   "quote": "It warns\nyou to slow down, drive with caution\nand watch for children. This sign is\nplaced as you approach a school.",
+   "chip": "TN § 2.5 Manual excerpt 6",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "TN § 8.5",
+   "kind": "recall",
+   "prompt": "When adjusting the steering wheel for proper positioning, where should the top of the steering wheel be located?",
+   "options": [
+    "At the same level as the driver's chest",
+    "No higher than the top of the shoulders",
+    "Even with the driver's chin",
+    "Level with the driver's forehead"
+   ],
+   "correct_idx": 1,
+   "answer": "No higher than the top of the shoulders",
+   "quote": "The top of the steering wheel should be no higher than the\ntop of the shoulders.\nProperly adjust seat head restraints to a level even with the back\nof the head.",
+   "chip": "TN § 8.5 Windshield Wipers and Washer Controls",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "TN § 8.5",
+   "kind": "recall",
+   "prompt": "When adjusting your seat for proper driving posture, what should you avoid doing?",
+   "options": [
+    "Adjusting the seat to a comfortable upright position",
+    "Driving with the seat in a reclined or semi-reclined position",
+    "Ensuring the pedals are easily reached",
+    "Keeping your foot on the floor while moving between pedals"
+   ],
+   "correct_idx": 1,
+   "answer": "Driving with the seat in a reclined or semi-reclined position",
+   "quote": "DO NOT DRIVE WITH THE SEAT IN A RECLINED\nOR SEMI-RECLINED POSITION. This is dangerous\nand reduces both your vision and your ability to react to\nemergency situations.",
+   "chip": "TN § 8.5 Windshield Wipers and Washer Controls",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "TN § 8.5",
+   "kind": "recall",
+   "prompt": "How should the driver adjust the left side mirror for optimal visibility?",
+   "options": [
+    "Set the mirror to show the rear window and the driver's side window equally, making sure the side of the car is not visible in the right side of the mirror.",
+    "Adjust the mirror so that the entire side of the car is visible in the center of the mirror, ensuring the driver's head is positioned away from the window for better visibility.",
+    "Turn the mirror so that only the edge of the left rear window post is visible, and position the mirror to focus on the rear window rather than the side of the car.",
+    "Place your head against the left side window and adjust the mirror so you can just barely see the side of your car in the right side of the mirror."
+   ],
+   "correct_idx": 3,
+   "answer": "Place your head against the left side window and adjust the mirror so you can just barely see the side of your car in the right side of the mirror.",
+   "quote": "LEFT Side Mirror: To adjust the driver's side-view mirror,\nseated in an upright position place your head against the\nleft side window and adjust the left side mirror. Set the\nmirror so you can just barely see the side of your car in the\nright side of the mirror which is the part that is closest to\nthe window.",
+   "chip": "TN § 8.5 Windshield Wipers and Washer Controls",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "TN § 6.6",
+   "kind": "recall",
+   "prompt": "Under Tennessee law, which of the following individuals may be denied a driver's permit by the Commissioner?",
+   "options": [
+    "A person who has never held a driver's license before and has no prior driving experience",
+    "An individual under the age of 18 who has dropped out of school before graduating",
+    "A person who has passed a vision screening test but has not completed a driver education course",
+    "An individual who has completed a driver education course but has not passed a driving skills test"
+   ],
+   "correct_idx": 1,
+   "answer": "An individual under the age of 18 who has dropped out of school before graduating",
+   "quote": "Anyone under the age of 18, who has dropped out of\nschool before graduating, or who does not make\n\"satisfactory progress\" in school.",
+   "chip": "TN § 6.6 Immigration Services acceptable to the Department of",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "TN § 6.6",
+   "kind": "recall",
+   "prompt": "Under what condition may a non-U.S. citizen working in a managerial or technical position in Tennessee operate a vehicle with a driver license from another state or country?",
+   "options": [
+    "For a period of 12 months, after which they must apply for a Tennessee license.",
+    "For a period of 6 months, after which they must return to their home country.",
+    "For a period of 3 months, after which they must apply for a Tennessee license.",
+    "For a period of 6 months, after which they must apply for a Tennessee license."
+   ],
+   "correct_idx": 3,
+   "answer": "For a period of 6 months, after which they must apply for a Tennessee license.",
+   "quote": "citizens and who, in connection with their\nemployment in managerial or technical positions in\n\nTennessee, may operate vehicles with a valid driver license\nissued by another state, country, or international body for\na period of 6 months. These individuals must apply for a\nTennessee license at the end of 6 months.",
+   "chip": "TN § 6.6 Immigration Services acceptable to the Department of",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "TN § 5.6",
+   "kind": "recall",
+   "prompt": "What is the penalty for a second or subsequent violation of leaving a child or pet unattended in a motor vehicle in Tennessee?",
+   "options": [
+    "A Class C misdemeanor with a fine of $250.",
+    "A Class A misdemeanor with a fine of $1,500.",
+    "A fine of five hundred dollars ($500).",
+    "A fine of one thousand dollars ($1,000)."
+   ],
+   "correct_idx": 2,
+   "answer": "A fine of five hundred dollars ($500).",
+   "quote": "A second or subsequent violation of this section is\na Class B misdemeanor punishable only by a fine\nof five hundred dollars ($500).\nAIR BAG SAFETY",
+   "chip": "TN § 5.6 UNATTENDED IN A MOTOR VEHICLE",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "TN § 5.6",
+   "kind": "recall",
+   "prompt": "Under Tennessee law, which situation would be considered a violation if a parent leaves a child under 7 years old unattended in a motor vehicle?",
+   "options": [
+    "Leaving the child in a vehicle with the engine off in a private garage.",
+    "Leaving the child in a vehicle with the engine running on public property.",
+    "Leaving the child in a vehicle with the keys in the glove compartment on private property.",
+    "Leaving the child in a vehicle with the keys in the ignition on a public street."
+   ],
+   "correct_idx": 1,
+   "answer": "Leaving the child in a vehicle with the engine running on public property.",
+   "quote": "It is an offense for a person responsible for a child younger than\n7 years of age to knowingly leave that child in a motor vehicle\nlocated on public property or while on the premises of any\nshopping center, trailer park, or any apartment house complex,\nor any other premises that is generally frequented by the public\nat large without being supervised in the motor vehicle by a\nperson who is at least 13 years of age, if:\n(1)\nThe conditions present a risk to the child's health or\nsafety;\n(2) The engine of the motor vehicle is running; or\n(3)",
+   "chip": "TN § 5.6 UNATTENDED IN A MOTOR VEHICLE",
+   "section": "laws"
+  }
+ ]
+}

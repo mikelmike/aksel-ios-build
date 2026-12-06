@@ -1,0 +1,1681 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "wi_driver_handbook",
+ "sections": {
+  "laws": 11,
+  "license": 9,
+  "signs": 16,
+  "vehicle": 4,
+  "rules": 38,
+  "conditions": 20
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "WI § 5.0",
+   "kind": "recall",
+   "prompt": "If you are involved in a crash where someone is injured, what should you do first?",
+   "options": [
+    "Move the vehicles to the side of the road to avoid blocking traffic.",
+    "Turn on your emergency flashers and leave the scene to get help.",
+    "Call 911 immediately and stay at the scene until emergency help arrives.",
+    "Check for injuries and then call 911 if needed."
+   ],
+   "correct_idx": 2,
+   "answer": "Call 911 immediately and stay at the scene until emergency help arrives.",
+   "quote": "Crashes\nCall 911 if you or someone else is hurt. Stay at the crash if you are involved or emergency help\nhas not arrived. Turn on your emergency flashers or flares to warn other drivers.",
+   "chip": "WI § 5.0 Section 8 Handling Emergencies",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "WI § 5.0",
+   "kind": "recall",
+   "prompt": "If you see a vehicle on the side of the road, what should you do to warn the vehicles behind you?",
+   "options": [
+    "Honk your horn once and slow down gradually.",
+    "Tap your brake pedal three or four times.",
+    "Turn on your hazard lights and pull over immediately.",
+    "Flash your headlights once and continue driving normally."
+   ],
+   "correct_idx": 1,
+   "answer": "Tap your brake pedal three or four times.",
+   "quote": "If you see a vehicle on the side of the road, warn other vehicles behind you by tapping your\nbrake pedal three or four times. You have three options to try and avoid a crash.",
+   "chip": "WI § 5.0 Section 8 Handling Emergencies",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "WI § 5.0",
+   "kind": "recall",
+   "prompt": "You are involved in a minor accident where no one is injured, and your vehicle can still move. What should you do first?",
+   "options": [
+    "Stay in your vehicle and wait for the police to arrive",
+    "Leave the scene to avoid delays for other drivers",
+    "Move your vehicle off the road when it is safe to do so",
+    "Call 911 immediately and wait for help to arrive"
+   ],
+   "correct_idx": 2,
+   "answer": "Move your vehicle off the road when it is safe to do so",
+   "quote": "When it is safe to do so, move your vehicle off the road",
+   "chip": "WI § 5.0 Section 8 Handling Emergencies",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "WI § 1.0",
+   "kind": "recall",
+   "prompt": "When a 16-year-old Wisconsin driver is operating a vehicle during hours of darkness, who must be seated beside them?",
+   "options": [
+    "A licensed person who is at least 18 years old with two years of driving experience and is not a qualified instructor",
+    "A parent or guardian who is at least 19 years old and has completed a driver education course",
+    "A qualified instructor or a licensed person 25 years of age with at least two years of licensed driving experience",
+    "A licensed person who is at least 21 years old and has no prior driving experience"
+   ],
+   "correct_idx": 2,
+   "answer": "A qualified instructor or a licensed person 25 years of age with at least two years of licensed driving experience",
+   "quote": "If you operate a vehicle during hours of darkness, you must be accompanied by a qualified instructor\nor a licensed person 25 years of age with at least two years of licensed driving experience occupying\nthe seat beside you.",
+   "chip": "WI § 1.0 Section 2 Progression of Licenses",
+   "section": "license"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "WI § 1.0",
+   "kind": "recall",
+   "prompt": "What must a person under 18 years old do before applying for an instruction permit in Wisconsin?",
+   "options": [
+    "Have a parent or guardian sign the Wisconsin Driver License (DL) Application MV3001.",
+    "Complete a driver education program, including the behind-the-wheel portion.",
+    "Drive alone with a valid regular license for at least one year.",
+    "Pass the knowledge test and highway signs test, but skip the vision screening."
+   ],
+   "correct_idx": 1,
+   "answer": "Complete a driver education program, including the behind-the-wheel portion.",
+   "quote": "If under 18 years old:\nIn addition to passing the knowledge test, highway signs test, vision screening and being at least 15\nyears old, you must be enrolled in a driver education program, including the behind-the-wheel portion.\nYour behind-the-wheel school will provide you with a signed Wisconsin Driver License (DL) Application\nMV3001.",
+   "chip": "WI § 1.0 Section 2 Progression of Licenses",
+   "section": "license"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "WI § 2.0",
+   "kind": "recall",
+   "prompt": "According to the information provided, what is one way individuals can help prevent human trafficking online?",
+   "options": [
+    "Share information about online safety with friends and family.",
+    "Ignore suspicious online activity to avoid unnecessary attention.",
+    "Avoid discussing human trafficking with anyone online.",
+    "Report all online interactions to law enforcement immediately."
+   ],
+   "correct_idx": 0,
+   "answer": "Share information about online safety with friends and family.",
+   "quote": "Share with your friends &\nfamily. The more people\nthat know about this issue,\nthe better we will be able to\nfight it. Share what you\nlearn with others!",
+   "chip": "WI § 2.0 Human Trafficking in Wisconsin",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "WI § 8.0",
+   "kind": "recall",
+   "prompt": "You are driving and hit a deer. What should you do next according to the rules?",
+   "options": [
+    "Ignore the deer and drive away without reporting the incident.",
+    "Call the police so they can issue a tag for the deer.",
+    "Move the deer out of the road immediately and continue driving.",
+    "Take the deer with you and leave the scene of the accident."
+   ],
+   "correct_idx": 1,
+   "answer": "Call the police so they can issue a tag for the deer.",
+   "quote": "Call the police so they can issue a tag for the deer. You will need to call them if you do not want\nthe deer to let them know where it is.",
+   "chip": "WI § 8.0 Watch for Deer",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "WI § 8.0",
+   "kind": "recall",
+   "prompt": "What should a driver do if they see the reflection of a deer's eyes in their headlights while driving at night?",
+   "options": [
+    "Honk the horn and continue driving at the same speed.",
+    "Speed up to avoid the deer.",
+    "Slow down and be ready to stop.",
+    "Turn on the hazard lights and pull over immediately."
+   ],
+   "correct_idx": 2,
+   "answer": "Slow down and be ready to stop.",
+   "quote": "If you see their eyes, slow down. Use your horn and be ready\nto stop.\nWatch for more than one deer.",
+   "chip": "WI § 8.0 Watch for Deer",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "WI § 5.1",
+   "kind": "recall",
+   "prompt": "What is the legal alcohol concentration allowed for drivers under the age of 21 in Wisconsin?",
+   "options": [
+    "The legal alcohol concentration allowed for drivers under the age of 21 is 0.05%.",
+    "The legal alcohol concentration allowed for drivers under the age of 21 is 0.08%.",
+    "The legal alcohol concentration allowed for drivers under the age of 21 is 0.00%.",
+    "The legal alcohol concentration allowed for drivers under the age of 21 is 0.02%."
+   ],
+   "correct_idx": 2,
+   "answer": "The legal alcohol concentration allowed for drivers under the age of 21 is 0.00%.",
+   "quote": "The legal alcohol concentration allowed for drivers under the age\nof 21 is 0.00%. This means that you cannot have any alcohol in your system while driving a vehicle.\nAny amount of a controlled substance is the same as operating impaired.",
+   "chip": "WI § 5.1 Section 9 Dangerous Driving Behaviors",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "WI § 5.1",
+   "kind": "recall",
+   "prompt": "When should a driver in Wisconsin use their phone while driving?",
+   "options": [
+    "Only if the driver has a regular license and is using a hands-free device.",
+    "Only if the driver is using a hands-free device and the vehicle is in motion.",
+    "Only when the vehicle is parked on the side of the road and it is safe to do so.",
+    "Whenever it is convenient, even while the vehicle is moving."
+   ],
+   "correct_idx": 2,
+   "answer": "Only when the vehicle is parked on the side of the road and it is safe to do so.",
+   "quote": "If you need to use your phone, pull over to the side of\nthe road when it is safe.\nInstruction permit and probationary license holders can only use a cell phone to report an\nemergency.",
+   "chip": "WI § 5.1 Section 9 Dangerous Driving Behaviors",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "WI § 1.1",
+   "kind": "recall",
+   "prompt": "Under Wisconsin law, when can a driver under the graduated license program drive alone between 12 a.m. and 5 a.m.?",
+   "options": [
+    "Only when traveling between home, school, and/or work.",
+    "When traveling to a friend's house for a party.",
+    "When driving to work with a parent who has a valid license.",
+    "When accompanied by a licensed driver who is at least 18 years old."
+   ],
+   "correct_idx": 0,
+   "answer": "Only when traveling between home, school, and/or work.",
+   "quote": "Section 2: Progression of Licenses\nFrom 12 a.m. to 5 a.m., you can drive:\nAlone only IF driving between home, school and/or work.\nOne person who holds a valid regular license with at least two years of licensed driving experience\nand who is:\nA qualified instructor or spouse 19 or older, or\nA person 21 or older",
+   "chip": "WI § 1.1 Section 2 Progression of Licenses",
+   "section": "license"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "WI § 1.1",
+   "kind": "recall",
+   "prompt": "When will you receive a reminder about your Wisconsin driver license renewal?",
+   "options": [
+    "45 to 60 days before your birthday in the year your license expires",
+    "60 to 75 days before your birthday in the year your license expires",
+    "30 to 45 days before your birthday in the year your license expires",
+    "10 to 15 days before your birthday in the year your license expires"
+   ],
+   "correct_idx": 0,
+   "answer": "45 to 60 days before your birthday in the year your license expires",
+   "quote": "You will receive a renewal\nreminder notice 45 to 60 days before your birthday in the year your driver license expires.\n7 CONTENTS\nCOVER",
+   "chip": "WI § 1.1 Section 2 Progression of Licenses",
+   "section": "license"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "WI § 3.1",
+   "kind": "recall",
+   "prompt": "Before driving, what should a driver do to ensure safety and compliance with the law?",
+   "options": [
+    "Verify that all passengers are wearing sunglasses and that the car's airbags are in good working condition.",
+    "Make sure they have a valid driver license, proof of insurance, and vehicle registration.",
+    "Check the weather forecast to determine if driving is safe, but also ensure the car's lights are functioning properly.",
+    "Ensure the car's radio is working properly and that all passengers are wearing seatbelts."
+   ],
+   "correct_idx": 1,
+   "answer": "Make sure they have a valid driver license, proof of insurance, and vehicle registration.",
+   "quote": "There are a few things you should check before\ndriving your car:\nMake sure you have your valid driver license, proof of insurance and vehicle registration\nCheck over your car to make sure it is in good working condition\nFasten your seatbelt and make sure all passengers are wearing their seatbelts\nAdjust your seat and mirrors; make sure you can see out all your vehicle windows\nA.",
+   "chip": "WI § 3.1 Section 3 The Basics",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "WI § 3.1",
+   "kind": "recall",
+   "prompt": "You are approaching an uncontrolled intersection and see a vehicle already in the intersection. You must yield to:",
+   "options": [
+    "the vehicle that is waiting at the stop sign",
+    "the vehicle that arrived at the stop last",
+    "the vehicle that is parked on the side of the road",
+    "the vehicle already in the intersection"
+   ],
+   "correct_idx": 3,
+   "answer": "the vehicle already in the intersection",
+   "quote": "You should yield right-of-way to:\nPedestrians, bicyclists and other drivers who are still in the intersection\nThe bicyclist or driver who arrives first to the four-way stop\nIf one or more driver arrives to the stop at the same time, the driver on the right goes first\nVehicles coming from the right when there are no signals or traffic lights\n(uncontrolled intersections)\nTraffic that is already in a roundabout (traffic circle)",
+   "chip": "WI § 3.1 Section 3 The Basics",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "WI § 2.1",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Lane Ends' indicating a left lane is ending. What should you do?",
+   "options": [
+    "Signal other drivers that the lane is ending.",
+    "Move to the other lane when it is safe to do so.",
+    "Continue in the current lane without changing lanes.",
+    "Speed up to leave the ending lane quickly."
+   ],
+   "correct_idx": 1,
+   "answer": "Move to the other lane when it is safe to do so.",
+   "quote": "Move to the other lane\nwhen it is safe to do so.\n22 CONTENTS\nCOVER",
+   "chip": "WI § 2.1 Section 4 Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "WI § 2.1",
+   "kind": "recall",
+   "prompt": "When you see a sign showing pedestrians in the main sign and an arrow below, what must you do?",
+   "options": [
+    "Yield to crossing pedestrians.",
+    "Ignore the sign if no children are present.",
+    "Honk your horn to warn pedestrians.",
+    "Speed up to clear the area quickly."
+   ],
+   "correct_idx": 0,
+   "answer": "Yield to crossing pedestrians.",
+   "quote": "Yield to crossing pedestrians.\nSchool Crossing, School Zone (May be fluorescent green or yellow) -This\nsign shows pedestrians in the main sign and an arrow below.",
+   "chip": "WI § 2.1 Section 4 Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "WI § 2.1",
+   "kind": "recall",
+   "prompt": "You see a yellow sign with a black symbol showing a deer. What should you do?",
+   "options": [
+    "Speed up to clear the area quickly.",
+    "Ignore the sign since it is not a traffic light.",
+    "Stop immediately and wait for the sign to change.",
+    "Be alert and watch for deer crossing the road."
+   ],
+   "correct_idx": 3,
+   "answer": "Be alert and watch for deer crossing the road.",
+   "quote": "Deer Crossing-In these areas deer are very likely to cross the road.\nBe alert.\nSharp Turn-This sign can show a left or right arrow.",
+   "chip": "WI § 2.1 Section 4 Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "WI § 2.1",
+   "kind": "recall",
+   "prompt": "You see a sign with a diamond containing a counterclockwise symbol and a rectangle below that says, 'Roundabout Ahead.' What should you do?",
+   "options": [
+    "Turn around and find an alternate route instead of approaching the roundabout.",
+    "Be prepared to yield and enter the roundabout when it is safe to do so.",
+    "Stop immediately and wait for the roundabout to clear before proceeding.",
+    "Continue driving at the same speed without changing lanes and ignore the sign's warning."
+   ],
+   "correct_idx": 1,
+   "answer": "Be prepared to yield and enter the roundabout when it is safe to do so.",
+   "quote": "Roundabout Ahead-The diamond contains a counterclockwise symbol. The\nrectangle below says, \"Roundabout Ahead.\"\nPedestrian Crossing-The sign shows a pedestrian in the main diamond and\nan arrow in the rectangular sign below.",
+   "chip": "WI § 2.1 Section 4 Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "WI § 6.1",
+   "kind": "recall",
+   "prompt": "What is a requirement for regular car and motorcycle applicants during the vision screening in Wisconsin?",
+   "options": [
+    "A visual acuity of at least 20/40 in one eye (corrected or uncorrected)",
+    "A visual acuity of at least 20/30 in one eye (corrected or uncorrected)",
+    "A visual acuity of at least 20/50 in one eye (corrected or uncorrected)",
+    "A visual acuity of at least 20/20 in both eyes (corrected or uncorrected)"
+   ],
+   "correct_idx": 0,
+   "answer": "A visual acuity of at least 20/40 in one eye (corrected or uncorrected)",
+   "quote": "Wisconsin requires regular car and motorcycle applicants to have a:\nVisual acuity of at least 20/40 in one eye (corrected or uncorrected)\n70-degree field of vision from the center of each eye.",
+   "chip": "WI § 6.1 Section 1 Driving Test Requirements",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "WI § 5.2",
+   "kind": "recall",
+   "prompt": "What is a requirement for starting the process to get a free ID card for voting in Wisconsin?",
+   "options": [
+    "Providing a Wisconsin driver's license as proof of identity",
+    "Being at least 17 years of age and a U.S. citizen",
+    "Having a valid passport as proof of U.S. citizenship",
+    "Being able to provide two forms of proof of residency"
+   ],
+   "correct_idx": 1,
+   "answer": "Being at least 17 years of age and a U.S. citizen",
+   "quote": "You must be at least 17 years of age and a U.S.\ncitizen to start this process. Call (844) 588-1069 if you have any questions.",
+   "chip": "WI § 5.2 Section 12 Other Important Information",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "WI § 5.2",
+   "kind": "recall",
+   "prompt": "If a driver in Wisconsin has a medical condition that could affect their ability to drive, what is the correct action they should take?",
+   "options": [
+    "Notify the local police department about the medical condition.",
+    "Email the Wisconsin DMV with a brief description of the condition.",
+    "Contact the Wisconsin Department of Transportation (WisDOT) directly to inform them of the condition.",
+    "Report the condition to the DMV by completing the Wisconsin Driver License Application MV3001."
+   ],
+   "correct_idx": 3,
+   "answer": "Report the condition to the DMV by completing the Wisconsin Driver License Application MV3001.",
+   "quote": "You can complete this on the Wisconsin Driver License (DL) Application\nMV3001. Visit WisconsinDMV.gov/medical for more information on what medical conditions to report.",
+   "chip": "WI § 5.2 Section 12 Other Important Information",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "WI § 5.2",
+   "kind": "recall",
+   "prompt": "According to Wisconsin law, when must all occupants of a vehicle wear seat belts?",
+   "options": [
+    "Only when the driver is under the age of 18",
+    "Only if the vehicle is traveling on highways",
+    "Only if the vehicle does not have air bags",
+    "At any age, regardless of the presence of air bags"
+   ],
+   "correct_idx": 3,
+   "answer": "At any age, regardless of the presence of air bags",
+   "quote": "Seat Belts (Safety Belts)\nWisconsin law requires that you and your passengers wear seat belts (safety belts) at any age. They\nhelp keep you in a position to control the vehicle. The seat belt will help avoid injury in a crash and\nhelp you from being thrown from the vehicle.",
+   "chip": "WI § 5.2 Section 12 Other Important Information",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "WI § 1.2",
+   "kind": "recall",
+   "prompt": "If you move to Wisconsin and have a commercial driver license (CDL) from another state, how long do you have to apply for a Wisconsin CDL?",
+   "options": [
+    "You must apply within 90 days after moving to Wisconsin.",
+    "You must apply within 60 days after moving to Wisconsin.",
+    "You must apply within 30 days after moving to Wisconsin.",
+    "You must apply within 120 days after moving to Wisconsin."
+   ],
+   "correct_idx": 2,
+   "answer": "You must apply within 30 days after moving to Wisconsin.",
+   "quote": "You should apply for the CDL within 30 days after moving to Wisconsin. Visit our website for more\ninformation on transferring your CDL.",
+   "chip": "WI § 1.2 Section 2 Progression of Licenses",
+   "section": "license"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "WI § 3.2",
+   "kind": "recall",
+   "prompt": "When driving in a residential area with no posted speed limit sign, what is the correct speed limit you should follow?",
+   "options": [
+    "Drive at the speed limit of 35 miles per hour.",
+    "Drive at the speed limit of 15 miles per hour.",
+    "Drive at the speed limit of 25 miles per hour.",
+    "Drive at the speed limit of 45 miles per hour."
+   ],
+   "correct_idx": 2,
+   "answer": "Drive at the speed limit of 25 miles per hour.",
+   "quote": "Unless otherwise posted, the speed limit in residential areas is 25 miles per\nhour. The normal speed limit in a school zone when children are present is 15 miles per hour.",
+   "chip": "WI § 3.2 Section 3 The Basics",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "WI § 3.2",
+   "kind": "recall",
+   "prompt": "When driving on a multi-lane road and going slower than most traffic, where should you drive?",
+   "options": [
+    "In the leftmost lane",
+    "In the middle lane",
+    "In the far-right lane",
+    "On the shoulder"
+   ],
+   "correct_idx": 2,
+   "answer": "In the far-right lane",
+   "quote": "Drive in the far-right lane of a multi-lane road if you are driving\nslower than most traffic.\nRacing and driving recklessly are not allowed and are illegal.",
+   "chip": "WI § 3.2 Section 3 The Basics",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "WI § 2.2",
+   "kind": "recall",
+   "prompt": "When driving near a construction zone in Wisconsin, what should a driver do if they see a sign that says 'Road Workers Ahead'?",
+   "options": [
+    "Speed up to pass the area quickly.",
+    "Use the cellphone to call a friend for directions.",
+    "Ignore the sign and continue driving at the same speed.",
+    "Slow down or move over to give workers more space."
+   ],
+   "correct_idx": 3,
+   "answer": "Slow down or move over to give workers more space.",
+   "quote": "These signs warn you about people working on or\nnear the road.\nYou will often see orange signs, cones and flags around these work areas. This is your signal to slow\ndown. Traffic fines double in these areas.",
+   "chip": "WI § 2.2 OR STATE DISABLED CARD",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "WI § 2.2",
+   "kind": "recall",
+   "prompt": "You see a sign that is green with white lettering and shows the direction and distance to a city. What type of sign is this?",
+   "options": [
+    "A destination sign",
+    "A stop sign",
+    "A yield sign",
+    "A warning sign"
+   ],
+   "correct_idx": 0,
+   "answer": "A destination sign",
+   "quote": "Destination\nDestination signs are square or rectangular. They are green or brown with white lettering. They\nshow directions and distance to different places. They can show you directions to cities, states\nand airports.",
+   "chip": "WI § 2.2 OR STATE DISABLED CARD",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "WI § 2.2",
+   "kind": "recall",
+   "prompt": "Under Wisconsin law, which of the following is a valid reason to park in a reserved disabled parking space?",
+   "options": [
+    "Having a valid disabled parking identification permit",
+    "Displaying a regular license plate with a special decal",
+    "Having a temporary medical condition that limits mobility",
+    "Being a family member of a disabled person"
+   ],
+   "correct_idx": 0,
+   "answer": "Having a valid disabled parking identification permit",
+   "quote": "OR STATE DISABLED CARD\nReserved Parking Only-You are only able to park here if you hold\na valid disabled parking identification permit or valid disabled license\nplate. Click on the title for more information on how to obtain this\npermit or license plate.",
+   "chip": "WI § 2.2 OR STATE DISABLED CARD",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "WI § 6.2",
+   "kind": "recall",
+   "prompt": "When applying for a Wisconsin driver's license for a car or light truck, which of the following is required as proof of identity?",
+   "options": [
+    "A Social Security card with your signature or a state-issued ID card with your photograph.",
+    "A utility bill showing your Wisconsin address is not considered proof of identity.",
+    "A photocopy of your U.S. birth certificate is not acceptable as proof of identity.",
+    "A notarized letter from a friend confirming your identity is not an acceptable form of proof of identity."
+   ],
+   "correct_idx": 0,
+   "answer": "A Social Security card with your signature or a state-issued ID card with your photograph.",
+   "quote": "Proof of identity. Examples: Social Security card with your signature or a state issued ID card\nwith your photograph.",
+   "chip": "WI § 6.2 Section 2 Progression of Licenses",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "WI § 5.3",
+   "kind": "recall",
+   "prompt": "When adjusting a seat belt for proper fit, how should the shoulder belt be positioned?",
+   "options": [
+    "Tightened completely so it touches your neck for maximum security, which can be uncomfortable and unsafe.",
+    "Under your arm to keep it from touching your body, which is not recommended for safety.",
+    "Across your chest, allowing enough space to fit a fist between the belt and your chest.",
+    "Loose enough to hang over your arm for comfort, even though this reduces effectiveness."
+   ],
+   "correct_idx": 2,
+   "answer": "Across your chest, allowing enough space to fit a fist between the belt and your chest.",
+   "quote": "Adjust your belt so that you can put your fist between the belt\nand your chest. Never put the shoulder belt under your arm or leave it so loose that it hangs over\nyour arm.",
+   "chip": "WI § 5.3 Section 12 Other Important Information",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "WI § 5.3",
+   "kind": "recall",
+   "prompt": "If you are driving a friend's car in Wisconsin, who is responsible for ensuring the car has insurance?",
+   "options": [
+    "It is the insurance company's responsibility to confirm coverage.",
+    "It is your responsibility to make sure the car has insurance.",
+    "It is the Wisconsin DMV's responsibility to verify insurance.",
+    "It is the car owner's responsibility to ensure the car has insurance."
+   ],
+   "correct_idx": 1,
+   "answer": "It is your responsibility to make sure the car has insurance.",
+   "quote": "If you are driving someone else's car, it is your job to make sure it has insurance.\nF.",
+   "chip": "WI § 5.3 Section 12 Other Important Information",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "WI § 1.3",
+   "kind": "recall",
+   "prompt": "Under Wisconsin law, what happens if a driver accumulates 12 or more demerit points within a 12-month period?",
+   "options": [
+    "The driver will be required to attend a defensive driving course.",
+    "The driver will receive a warning and no further action will be taken.",
+    "The driver will have their license points reset to zero.",
+    "The driver's driving privilege will be suspended or revoked."
+   ],
+   "correct_idx": 3,
+   "answer": "The driver's driving privilege will be suspended or revoked.",
+   "quote": "You will not be able to drive if you get 12 or more demerit points within any 12-month period. Your\ndriving privilege will be suspended or revoked.\nB.",
+   "chip": "WI § 1.3 Section 11 Your Driving Privilege",
+   "section": "license"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "WI § 1.3",
+   "kind": "recall",
+   "prompt": "Under what condition can a person apply for an occupational license in Wisconsin after a two-year waiting period?",
+   "options": [
+    "After completing the required waiting period and passing a driving test",
+    "After completing the required waiting period and obtaining a new driver's education certificate",
+    "After completing the required waiting period and showing proof of financial responsibility",
+    "After completing the required waiting period and receiving a letter of recommendation from a counselor"
+   ],
+   "correct_idx": 2,
+   "answer": "After completing the required waiting period and showing proof of financial responsibility",
+   "quote": "You will\nneed to show proof of financial responsibility.\nAn occupational license allows you to drive up to 12 hours a day and up to 60 hours a week to and\nfrom work, school, and places that you need to visit to maintain your household, such as grocery\nstore, medical appointments, and to the agency where you are completing your Intoxicated Driver\nProgram (IDP) assessment and Driver Safety Plan (DSP).",
+   "chip": "WI § 1.3 Section 11 Your Driving Privilege",
+   "section": "license"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "WI § 1.3",
+   "kind": "recall",
+   "prompt": "What must a driver do to reinstate their driving privilege in Wisconsin after it has been suspended?",
+   "options": [
+    "Attend a court hearing and provide a letter of recommendation.",
+    "Pass a vision test and pay a late fee.",
+    "Submit a medical certificate and complete a driver education course.",
+    "Present proof of identity and pay a reinstatement fee."
+   ],
+   "correct_idx": 3,
+   "answer": "Present proof of identity and pay a reinstatement fee.",
+   "quote": "Present proof of identity and pay a reinstatement fee.\n53 CONTENTS\nCOVER",
+   "chip": "WI § 1.3 Section 11 Your Driving Privilege",
+   "section": "license"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "WI § 3.3",
+   "kind": "recall",
+   "prompt": "When approaching an intersection with the right-of-way, what should a driver do before proceeding?",
+   "options": [
+    "Check only the left side for oncoming traffic before moving forward.",
+    "Scan the intersection briefly and proceed without further checks.",
+    "Search left, right, and left again before entering the intersection.",
+    "Look only to the right for any pedestrians before entering the intersection."
+   ],
+   "correct_idx": 2,
+   "answer": "Search left, right, and left again before entering the intersection.",
+   "quote": "Be alert by searching left, right and left\nagain before going through the intersection even if you have the right-of-way.\n11 CONTENTS\nCOVER",
+   "chip": "WI § 3.3 Section 3 The Basics",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "WI § 3.3",
+   "kind": "recall",
+   "prompt": "When approaching an intersection with no traffic signals or signs, what should a driver do to ensure safety?",
+   "options": [
+    "Assume other drivers will yield to you if you enter first, even if they are not visible.",
+    "Speed up to clear the intersection quickly, assuming other drivers will stop in time.",
+    "Rely on other drivers to signal their intentions, even if they are not using turn signals or hand signals.",
+    "Check to make sure there are no other vehicles or pedestrians in the intersection before entering."
+   ],
+   "correct_idx": 3,
+   "answer": "Check to make sure there are no other vehicles or pedestrians in the intersection before entering.",
+   "quote": "Check to make sure there are no other vehicles or pedestrians in the intersection. Look across the\nintersection to see if there is a clear path to where you would like to go.",
+   "chip": "WI § 3.3 Section 3 The Basics",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "WI § 2.3",
+   "kind": "recall",
+   "prompt": "What shape and color is a sign that indicates a U.S. Route?",
+   "options": [
+    "It is normally grey or white with black lettering and looks like a police badge.",
+    "It is rectangular with rounded edges and is white with black lettering.",
+    "It is white with black lettering and has a spout at the bottom like a milk jug.",
+    "It is a red triangle with white text pointing to the right."
+   ],
+   "correct_idx": 0,
+   "answer": "It is normally grey or white with black lettering and looks like a police badge.",
+   "quote": "151 U.S. Route-The U.S. roadway looks like a police badge. It is normally grey or\nwhite with black lettering. These roads are a network or roads and highways\nwithin the United States.",
+   "chip": "WI § 2.3 Bennett",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "WI § 2.3",
+   "kind": "recall",
+   "prompt": "You are approaching a roundabout and see a sign that says 'Bennett Rd' and 'East St' with an arrow pointing right. What road will you be on if you exit the roundabout at that exit?",
+   "options": [
+    "East Street",
+    "Bennett Road",
+    "Perrot Street",
+    "Madison Yards Way"
+   ],
+   "correct_idx": 0,
+   "answer": "East Street",
+   "quote": "This example shows that if you exit right, you will be on \"East\nStreet.\"\nMADISON YARDS WAY Street Name Sign-These signs tell you the name of the road.",
+   "chip": "WI § 2.3 Bennett",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "WI § 2.3",
+   "kind": "recall",
+   "prompt": "What type of sign shows you how to get to nearby services such as a hospital or camping area?",
+   "options": [
+    "A yellow triangular sign with a black border",
+    "A green square sign with white arrows",
+    "A red circular sign with black letters",
+    "A blue rectangular sign with white letters or symbols"
+   ],
+   "correct_idx": 3,
+   "answer": "A blue rectangular sign with white letters or symbols",
+   "quote": "Service\nService signs are square or rectangular. They are blue with white letters or symbols. They show you\nhow to get to different services nearby. Some services might include camping or a hospital.",
+   "chip": "WI § 2.3 Bennett",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "WI § 6.3",
+   "kind": "recall",
+   "prompt": "Under what condition would a Wisconsin resident be eligible to apply for a driver's permit without a living parent?",
+   "options": [
+    "They are a full-time student and do not live with their parent(s)",
+    "They are under 18 and have a legal guardian who is not their parent",
+    "They are emancipated and have a court order allowing them to drive",
+    "They are employed full-time and have no contact with their parents"
+   ],
+   "correct_idx": 0,
+   "answer": "They are a full-time student and do not live with their parent(s)",
+   "quote": "Do not have a living parent\nDo not live with your parent(s) and are a full-time student or earning a living\nAre a ward of the state, county or court and have been placed in a foster home or in the care of\na religious welfare service\nAre married and your spouse is under 18 years of age",
+   "chip": "WI § 6.3 HUMAN TRAFFICKING",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "WI § 3.4",
+   "kind": "recall",
+   "prompt": "You are driving on a hill and need to stop. What should you do before stopping?",
+   "options": [
+    "Turn your wheels to the right to prevent rolling backward.",
+    "Signal other drivers that you are stopping immediately.",
+    "Check for other vehicles and pedestrians before you cross traffic.",
+    "Place your vehicle in neutral to make it easier to restart."
+   ],
+   "correct_idx": 2,
+   "answer": "Check for other vehicles and pedestrians before you cross traffic.",
+   "quote": "Check for other vehicles and pedestrians before you cross traffic.\n13 CONTENTS\nCOVER",
+   "chip": "WI § 3.4 Manual excerpt 5",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "WI § 3.4",
+   "kind": "recall",
+   "prompt": "You are stopped on a hill or incline. What should you do with your steering wheel to help keep your vehicle straight and prevent being pushed into oncoming traffic if hit from behind?",
+   "options": [
+    "Keep your steering wheel straight and your vehicle wheels aligned with the direction of travel.",
+    "Turn your steering wheel slightly to the right to stabilize the vehicle.",
+    "Turn your steering wheel slightly to the left to prevent rolling backward.",
+    "Hold the steering wheel in a neutral position with both hands at the 9 and 3 o'clock positions."
+   ],
+   "correct_idx": 0,
+   "answer": "Keep your steering wheel straight and your vehicle wheels aligned with the direction of travel.",
+   "quote": "It is important to keep your steering wheel, vehicle wheels and vehicle straight.\nTurn left when it is safe to do so.",
+   "chip": "WI § 3.4 Manual excerpt 5",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "WI § 3.4",
+   "kind": "recall",
+   "prompt": "When making a left turn on a hill or incline, what should a driver do to ensure safety and proper positioning?",
+   "options": [
+    "Keep close to the center line and check for pedestrians crossing on the left.",
+    "Move far to the right side of the lane before beginning the turn.",
+    "Signal only after completing the turn to avoid confusing other drivers.",
+    "Cross the center line to make the turn more quickly and safely."
+   ],
+   "correct_idx": 0,
+   "answer": "Keep close to the center line and check for pedestrians crossing on the left.",
+   "quote": "Left turn:\nCheck your mirrors and look ahead to make sure your path is clear. Keep close to the center line.\nCheck for pedestrians crossing on the left.",
+   "chip": "WI § 3.4 Manual excerpt 5",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "WI § 2.4",
+   "kind": "recall",
+   "prompt": "You see a railroad crossing sign with the lettering 'Railroad Crossing' and the number of tracks listed. There are blinking lights flashing. What should you do?",
+   "options": [
+    "Honk your horn to alert the train operator.",
+    "Drive through immediately since the blinking lights are only for trains.",
+    "Wait until the lights stop flashing and the track is clear before continuing.",
+    "Speed up to cross before the train arrives."
+   ],
+   "correct_idx": 2,
+   "answer": "Wait until the lights stop flashing and the track is clear before continuing.",
+   "quote": "Wait until the lights stop flashing and the track is clear to continue.\nRAIL\nROAD\nCRO\nSSING",
+   "chip": "WI § 2.4 INTERSTATE",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "WI § 2.4",
+   "kind": "recall",
+   "prompt": "What color scheme is used on an Interstate Highway sign in Wisconsin?",
+   "options": [
+    "Red on top and blue on the bottom with white lettering",
+    "Blue on top and red on the bottom with white lettering",
+    "Green on top and white on the bottom with black lettering",
+    "Yellow on top and black on the bottom with red lettering"
+   ],
+   "correct_idx": 0,
+   "answer": "Red on top and blue on the bottom with white lettering",
+   "quote": "INTERSTATE\nInterstate Highway-This sign looks like a shield with red on top and blue on the\nbottom. It has white lettering.\n29 CONTENTS\nCOVER",
+   "chip": "WI § 2.4 INTERSTATE",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "WI § 2.4",
+   "kind": "recall",
+   "prompt": "When approaching a railroad crossing with a round yellow sign that has an 'X' symbol, what should a driver do?",
+   "options": [
+    "Shift gears while crossing the tracks to maintain control of the vehicle.",
+    "Stop on the tracks if there is no room on the other side.",
+    "Make sure to look both ways for an approaching train before crossing.",
+    "Assume the tracks are out of service and proceed without checking for trains."
+   ],
+   "correct_idx": 2,
+   "answer": "Make sure to look both ways for an approaching train before crossing.",
+   "quote": "Before you cross railroad tracks make sure to look\nboth ways, even if the railroad signs are not flashing.\nSome signs may have a \"Tracks out-of-service\" sign across them.",
+   "chip": "WI § 2.4 INTERSTATE",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "WI § 6.4",
+   "kind": "recall",
+   "prompt": "What is the minimum number of total driving hours required for a driver under 18 before receiving a probationary license in Wisconsin?",
+   "options": [
+    "60 hours of practice driving, including at least 40 during daylight and 20 during darkness",
+    "30 hours of practice driving, including at least 20 during daylight and 10 during darkness",
+    "50 hours of practice driving, including at least 40 during daylight and 10 during darkness",
+    "50 hours of practice driving, including at least 30 during daylight and 20 during darkness"
+   ],
+   "correct_idx": 2,
+   "answer": "50 hours of practice driving, including at least 40 during daylight and 10 during darkness",
+   "quote": "Supervised driving program:\nWith a valid instruction permit you must practice driving for at least 40 hours during daylight and\n10 hours during darkness (50 total hours). You must drive with a qualified adult (see section B -\nrestrictions on the instruction permit).",
+   "chip": "WI § 6.4 Section 2 Progression of Licenses",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "WI § 6.4",
+   "kind": "recall",
+   "prompt": "Under Wisconsin law, which of the following individuals is eligible to be the sole passenger in a vehicle being driven by a new driver during their initial driving permit period?",
+   "options": [
+    "A qualified instructor or spouse who is 18 or older and has a valid, regular license with at least two years of licensed driving experience",
+    "A qualified instructor or spouse who is 20 or older and has a valid, regular license with at least two years of licensed driving experience",
+    "A qualified instructor or spouse who is 19 or older and has a valid, regular license with at least two years of licensed driving experience",
+    "A qualified instructor or spouse who is 19 or older and has a valid, regular license with at least one year of licensed driving experience"
+   ],
+   "correct_idx": 2,
+   "answer": "A qualified instructor or spouse who is 19 or older and has a valid, regular license with at least two years of licensed driving experience",
+   "quote": "One person who holds a valid, regular license with at least two years of licensed driving\nexperience and who is:\nA qualified instructor or spouse 19 or older, or\nA person 21 or older",
+   "chip": "WI § 6.4 Section 2 Progression of Licenses",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "WI § 3.5",
+   "kind": "recall",
+   "prompt": "When turning left from a multi-lane roadway, which lane should you end up in after completing the turn?",
+   "options": [
+    "The left-most lane of the street you are turning onto.",
+    "Any lane, as long as it is clear.",
+    "The middle lane of the street you are turning onto.",
+    "The right-most lane of the street you are turning onto."
+   ],
+   "correct_idx": 0,
+   "answer": "The left-most lane of the street you are turning onto.",
+   "quote": "If you start turning from the left-most lane you should end up\nin the left-most lane. If you are in the middle lane you need to end up in the middle lane of the street\nyou are turning onto.",
+   "chip": "WI § 3.5 Section 3 The Basics",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "WI § 6.5",
+   "kind": "recall",
+   "prompt": "When driving, what should a driver do to maintain better control of their vehicle and avoid unexpected hazards ahead?",
+   "options": [
+    "Keep the vehicle in neutral to reduce engine strain.",
+    "Slow down if they cannot see 10 to 15 seconds ahead of their vehicle.",
+    "Ignore the road ahead and focus only on the vehicle's dashboard.",
+    "Increase speed to quickly pass any obstacles in the road."
+   ],
+   "correct_idx": 1,
+   "answer": "Slow down if they cannot see 10 to 15 seconds ahead of their vehicle.",
+   "quote": "If\nyou cannot see 10 to 15 seconds ahead, you must slow down so you have better control of your\nvehicle in the traffic environment. Be aware of what is around you while you are driving.",
+   "chip": "WI § 6.5 Section 3 The Basics",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "WI § 6.5",
+   "kind": "recall",
+   "prompt": "When approaching a railroad crossing, what should a driver do before proceeding across the tracks?",
+   "options": [
+    "Look ahead to see if there is room for your car on the opposite side of the crossing.",
+    "Check for other vehicles that have been pulled over near the crossing.",
+    "Assume the train is not coming and proceed quickly if the way is clear.",
+    "Stop before the crossing, look both ways, and listen for the train."
+   ],
+   "correct_idx": 3,
+   "answer": "Stop before the crossing, look both ways, and listen for the train.",
+   "quote": "Stop before the\ncrossing, look both ways and listen for the train. Look ahead to see if there is room for your car on the\nopposite side of the crossing.",
+   "chip": "WI § 6.5 Section 3 The Basics",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "WI § 6.5",
+   "kind": "recall",
+   "prompt": "When should you give additional seconds of space in front of you?",
+   "options": [
+    "If you are driving during daylight hours with no traffic",
+    "If you are driving on a highway with three or more lanes",
+    "If the roads are slippery, icy, or covered in snow",
+    "If you are following a vehicle that is moving at the speed limit"
+   ],
+   "correct_idx": 2,
+   "answer": "If the roads are slippery, icy, or covered in snow",
+   "quote": "Section 3: The Basics\nYou might need to give additional seconds of space in front of you if:\n\nThe roads are slippery, icy or covered in snow",
+   "chip": "WI § 6.5 Section 3 The Basics",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "WI § 3.6",
+   "kind": "recall",
+   "prompt": "When performing a Y-turn in a residential area, what should a driver do immediately after signaling right and pulling as far right as possible?",
+   "options": [
+    "Check your blind spot and turn left to the opposite curb.",
+    "Stop and check for traffic to the right and in your mirrors.",
+    "Check traffic to the left and right and pull forward into your lane.",
+    "Look behind you over your right shoulder and reverse your car."
+   ],
+   "correct_idx": 1,
+   "answer": "Stop and check for traffic to the right and in your mirrors.",
+   "quote": "Signal right. Check for traffic to the right and in your mirrors. Pull as far right as possible. Stop.",
+   "chip": "WI § 3.6 Section 3 The Basics",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "WI § 3.6",
+   "kind": "recall",
+   "prompt": "When changing lanes to the right, what should a driver do to ensure safety?",
+   "options": [
+    "Only look in the rearview mirror before changing lanes.",
+    "Check over the left shoulder before moving into the new lane.",
+    "Signal after moving into the new lane.",
+    "Check over the right shoulder before moving into the new lane."
+   ],
+   "correct_idx": 3,
+   "answer": "Check over the right shoulder before moving into the new lane.",
+   "quote": "If moving to the right lane,\ncheck over your right shoulder. These two areas that you check over your shoulder are called \"blind\nspots.\" You cannot see these areas by only looking in your mirrors.",
+   "chip": "WI § 3.6 Section 3 The Basics",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "WI § 6.6",
+   "kind": "recall",
+   "prompt": "You are driving on a cold, wet day and notice a bridge ahead. What should you do to stay safe?",
+   "options": [
+    "Slow down and stay alert, avoiding sudden sharp turns or rapid braking.",
+    "Make a sharp turn to check for ice on the sides of the bridge.",
+    "Tap the brakes rapidly to test if the road is icy.",
+    "Speed up to clear the bridge quickly before ice forms."
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down and stay alert, avoiding sudden sharp turns or rapid braking.",
+   "quote": "It is important to remember that in severe weather bridges and\noverpasses freeze before the rest of the roadway. The best option is to slow down and stay alert. To\nkeep control of your vehicle, make sure to avoid rapid braking or sudden sharp turns.",
+   "chip": "WI § 6.6 Section 7 Driving Conditions",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "WI § 6.6",
+   "kind": "recall",
+   "prompt": "What should a driver do if they encounter fog or heavy rain while driving?",
+   "options": [
+    "Increase speed to clear the area quickly.",
+    "Ignore the weather and continue driving at the same speed.",
+    "Reduce speed and use headlights to improve visibility.",
+    "Turn on fog lights and drive without using headlights."
+   ],
+   "correct_idx": 2,
+   "answer": "Reduce speed and use headlights to improve visibility.",
+   "quote": "Drive at a lower speed and be\nready to stop. Reduce your speed and use your headlights so you can see better.\nB.",
+   "chip": "WI § 6.6 Section 7 Driving Conditions",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "WI § 6.7",
+   "kind": "recall",
+   "prompt": "You are driving on a rural road and see a tractor moving slowly ahead. What should you do?",
+   "options": [
+    "Speed up to pass the tractor quickly.",
+    "Assume the tractor will move out of the way on its own.",
+    "Honk your horn to alert the tractor driver.",
+    "Be patient and yield the right-of-way to the tractor if needed."
+   ],
+   "correct_idx": 3,
+   "answer": "Be patient and yield the right-of-way to the tractor if needed.",
+   "quote": "Be patient when you are around farm equipment on the road. You should yield the right-of-way to\nlivestock on or along the highway.\nDo not honk your horn because this might scare the animal.",
+   "chip": "WI § 6.7 Winter",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "WI § 3.8",
+   "kind": "recall",
+   "prompt": "You are parked uphill without a curb. How should you position your wheels before putting your car in park?",
+   "options": [
+    "Turn your wheels all the way to the right before putting your car in park.",
+    "Turn your wheels slightly to the right before putting your car in park.",
+    "Keep your wheels straight before putting your car in park.",
+    "Turn your wheels all the way to the left before putting your car in park."
+   ],
+   "correct_idx": 0,
+   "answer": "Turn your wheels all the way to the right before putting your car in park.",
+   "quote": "If you are parked uphill without a curb, you will turn your wheels all the way to the right\nbefore you put your car in park. If you are parked downhill, you will move your wheels all the way to\nthe right.",
+   "chip": "WI § 3.8 Section 3 The Basics",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "WI § 3.8",
+   "kind": "recall",
+   "prompt": "When parallel parking, what should a driver do once their front door passes the back bumper of the vehicle they are parking behind?",
+   "options": [
+    "Straighten your wheel and continue to drive slowly straight back.",
+    "Signal to other drivers using your horn and headlights.",
+    "Stop and wait for the vehicle in front to move forward.",
+    "Turn your wheel sharply to the right and back up quickly."
+   ],
+   "correct_idx": 0,
+   "answer": "Straighten your wheel and continue to drive slowly straight back.",
+   "quote": "Once your front door passes the back bumper of the vehicle you are parking behind, straighten your\nwheel. Continue to drive slowly straight back.",
+   "chip": "WI § 3.8 Section 3 The Basics",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "WI § 3.8",
+   "kind": "recall",
+   "prompt": "When should a driver use a firm press on the horn instead of a light tap?",
+   "options": [
+    "To show appreciation to another driver for letting them merge",
+    "To warn another driver if a collision is about to happen",
+    "To signal a pedestrian to cross the street safely",
+    "To alert nearby vehicles of a traffic jam ahead"
+   ],
+   "correct_idx": 1,
+   "answer": "To warn another driver if a collision is about to happen",
+   "quote": "You can\npush hard on your horn to warn someone if you are going to hit them or they are going to hit you.\n20 CONTENTS\nCOVER",
+   "chip": "WI § 3.8 Section 3 The Basics",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "WI § 3.8",
+   "kind": "recall",
+   "prompt": "When parking on the right side of the road, which direction should you turn your wheel?",
+   "options": [
+    "Turn your wheel slightly forward.",
+    "Keep the wheel straight and centered.",
+    "Turn your wheel to the left.",
+    "Turn your wheel to the right."
+   ],
+   "correct_idx": 3,
+   "answer": "Turn your wheel to the right.",
+   "quote": "If you are parking on the right side of the road turn\nyour wheel to the right.\n19 CONTENTS\nCOVER",
+   "chip": "WI § 3.8 Section 3 The Basics",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "WI § 6.8",
+   "kind": "recall",
+   "prompt": "Under what condition must you report a crash to the police in Wisconsin?",
+   "options": [
+    "If there is minor property damage and no one is hurt",
+    "If the other driver agrees not to report the crash",
+    "If there is an injury or someone is killed",
+    "If the crash happened on a private road with no witnesses"
+   ],
+   "correct_idx": 2,
+   "answer": "If there is an injury or someone is killed",
+   "quote": "If there are any witnesses, get their information too\nYou need to report a crash to police if:\n\nThere is an injury or someone is killed\nProperty damage of $1,000 or more\nGovernment property damage of $200 or more (ex: signs, guard rails)",
+   "chip": "WI § 6.8 Parking",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "WI § 6.8",
+   "kind": "recall",
+   "prompt": "You are driving and experience a sudden tire blowout. What should you do immediately to maintain control of the vehicle?",
+   "options": [
+    "Pump the brake pedal and pull the parking brake to slow down quickly and stop in the middle of the road.",
+    "Steer sharply to the right and apply the brakes firmly to regain control of the vehicle immediately.",
+    "Hold the steering wheel to keep your vehicle going straight and lift your foot off the gas pedal.",
+    "Turn on your hazard lights and accelerate to the nearest exit to quickly leave the road."
+   ],
+   "correct_idx": 2,
+   "answer": "Hold the steering wheel to keep your vehicle going straight and lift your foot off the gas pedal.",
+   "quote": "Hold the steering wheel to keep your vehicle going straight\nLift your foot off the gas pedal and slow down little by little",
+   "chip": "WI § 6.8 Parking",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "WI § 6.9",
+   "kind": "recall",
+   "prompt": "You are driving on a long trip and begin to feel very drowsy. You notice yourself yawning frequently and drifting out of your lane. What should you do?",
+   "options": [
+    "Pull over to a safe location and take a short rest before continuing to drive.",
+    "Try to stay alert by turning up the radio and opening the windows.",
+    "Ignore the signs of drowsiness and push through to reach your destination.",
+    "Drink a strong cup of coffee and continue driving as quickly as possible."
+   ],
+   "correct_idx": 0,
+   "answer": "Pull over to a safe location and take a short rest before continuing to drive.",
+   "quote": "Pull over and rest if you are:\n\nYawning or blinking a lot\nDrifting from your lane",
+   "chip": "WI § 6.9 Section 9 Dangerous Driving Behaviors",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "WI § 3.10",
+   "kind": "recall",
+   "prompt": "What must you do when you see this sign?",
+   "options": [
+    "Slow down to 25 mph or less and proceed with caution.",
+    "Yield the right-of-way to other vehicles.",
+    "Do not pass any vehicle in this area.",
+    "Come to a complete stop and wait for your path to be clear."
+   ],
+   "correct_idx": 1,
+   "answer": "Yield the right-of-way to other vehicles.",
+   "quote": "Yield-A downward pointing red and white triangle with red letters.\nThis sign means that you must yield right-of-way to other vehicles.\nNO",
+   "chip": "WI § 3.10 Section 4 Signs",
+   "section": "rules",
+   "image": "sign_yield.png"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "WI § 3.10",
+   "kind": "recall",
+   "prompt": "You see a sign with a dot indicating the center of a roundabout and a line showing two lanes. Which lane can you use to make a U-turn?",
+   "options": [
+    "Both lanes",
+    "Neither lane",
+    "The left lane",
+    "The right lane"
+   ],
+   "correct_idx": 2,
+   "answer": "The left lane",
+   "quote": "ONLY\nLeft Lane | Right Lane Sign-The dot with the left turn only indicates the\ncenter of the roundabout. The line on the sign indicates the different lanes. In\nthis example you can only use the left lane to turn left or make a U-turn.",
+   "chip": "WI § 3.10 Section 4 Signs",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "WI § 3.10",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Reduced Speed Ahead.' What should you do?",
+   "options": [
+    "Slow down because there may be a curb or slippery road ahead.",
+    "Continue driving at the current speed since the road is clear.",
+    "Make a U-turn immediately to avoid the reduced speed zone.",
+    "Increase your speed to pass the area quickly."
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down because there may be a curb or slippery road ahead.",
+   "quote": "Reduced Speed Ahead-This means that you should slow down. There\nmight be a curb or slippery road ahead.\nSCHOOL",
+   "chip": "WI § 3.10 Section 4 Signs",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "WI § 6.10",
+   "kind": "recall",
+   "prompt": "When you see emergency lights and hear sirens, what should you do?",
+   "options": [
+    "Pull over to the side of the road and stop until the emergency vehicle has passed.",
+    "Speed up to get out of the way of the emergency vehicle.",
+    "Continue driving normally and ignore the emergency vehicle.",
+    "Stop in the middle of the intersection to let the emergency vehicle pass."
+   ],
+   "correct_idx": 0,
+   "answer": "Pull over to the side of the road and stop until the emergency vehicle has passed.",
+   "quote": "Pull over to the side of the road\nand stop until the emergency vehicle has passed. Do not stop in the middle of the intersection.",
+   "chip": "WI § 6.10 Section 10 Sharing the Road",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "WI § 6.10",
+   "kind": "recall",
+   "prompt": "You are driving on a two-lane road and see a police car stopped on the side of the road with its lights and sirens on. What should you do?",
+   "options": [
+    "Speed up to get past the police car quickly and avoid causing any delays.",
+    "Stop immediately behind the police car and wait for them to signal you to proceed.",
+    "Move over or slow down to give the police officer and emergency vehicles room.",
+    "Ignore the police car and continue driving at the same speed without changing your course."
+   ],
+   "correct_idx": 2,
+   "answer": "Move over or slow down to give the police officer and emergency vehicles room.",
+   "quote": "If you see a police car is stopped on the side of the road with their lights and sirens on, move over or\nslow down, it's the law. This will give the police officer and other emergency vehicles room.",
+   "chip": "WI § 6.10 Section 10 Sharing the Road",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "WI § 6.10",
+   "kind": "recall",
+   "prompt": "When following a motorcycle, what should a driver do to ensure safety?",
+   "options": [
+    "Pass the motorcycle as soon as possible without waiting, even if it is unsafe.",
+    "Give the motorcyclist extra room and check blind spots before moving.",
+    "Reduce your speed and stay directly behind the motorcycle without allowing space for maneuvering.",
+    "Signal the motorcyclist before changing lanes, assuming they will respond immediately."
+   ],
+   "correct_idx": 1,
+   "answer": "Give the motorcyclist extra room and check blind spots before moving.",
+   "quote": "Make sure to give motorcyclists extra room especially when you are\nfollowing one. Be extra aware and be sure to check your blind spots before moving. Wait until it is\nsafe to pass.",
+   "chip": "WI § 6.10 Section 10 Sharing the Road",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "WI § 3.11",
+   "kind": "recall",
+   "prompt": "You are driving in Wisconsin and approach an intersection with a steady red light. Under what condition is it allowed to turn right?",
+   "options": [
+    "You may turn right on red if it is safe to do so and there is no sign prohibiting it.",
+    "You may turn right on red only if there is a sign allowing it, and you have the right of way.",
+    "You may turn right on red only if you are on a one-way street and there is no traffic in the opposite lane.",
+    "You may turn right on red only if the light is flashing red and there are no pedestrians crossing."
+   ],
+   "correct_idx": 0,
+   "answer": "You may turn right on red if it is safe to do so and there is no sign prohibiting it.",
+   "quote": "You can turn right on red if it is safe to do so and there\nis no sign prohibiting it. You may turn left on red if you are turning from a one-way\non to a one-way street.",
+   "chip": "WI § 3.11 TRACKS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "WI § 3.11",
+   "kind": "recall",
+   "prompt": "You are approaching a railroad crossing with more than one track. What should you do before proceeding across the tracks?",
+   "options": [
+    "Cross immediately if the train gate is not fully lowered.",
+    "Check to make sure there are no trains on any of the tracks before crossing.",
+    "Proceed as long as you can see the train approaching from one direction.",
+    "Assume the tracks are clear if there is no sign showing the number of tracks."
+   ],
+   "correct_idx": 1,
+   "answer": "Check to make sure there are no trains on any of the tracks before crossing.",
+   "quote": "Not all crossings with more than\none train track will have these signs. It is important to check for more than one\ntrack before crossing.\nBefore crossing double railroad tracking you should wait until the train is\nfar away so you can see the tracks are clear.",
+   "chip": "WI § 3.11 TRACKS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "WI § 3.12",
+   "kind": "recall",
+   "prompt": "You are waiting at a red light and it turns green. What must you do before proceeding through the intersection?",
+   "options": [
+    "Allow cross traffic to clear before you go ahead.",
+    "Wait for the light to turn yellow before moving forward.",
+    "Immediately proceed through the intersection without waiting.",
+    "Signal to other drivers that you are about to move."
+   ],
+   "correct_idx": 0,
+   "answer": "Allow cross traffic to clear before you go ahead.",
+   "quote": "If you are stopped and then the light turns green, you must allow cross traffic to\nclear before you can go ahead.\nIf you are turning left, a steady green light means you may turn, but only when it\nis safe to do so.",
+   "chip": "WI § 3.12 Yellow Lights",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "WI § 3.12",
+   "kind": "recall",
+   "prompt": "You are driving in Wisconsin and approach a solid white line between lanes. Under what condition are you allowed to cross this line?",
+   "options": [
+    "If another vehicle is signaling to change lanes and you have the right of way.",
+    "If there is a hazard or you are turning within the next block.",
+    "If the traffic light turns green and there is no oncoming traffic.",
+    "If you are passing a slower vehicle and there is no solid line ahead."
+   ],
+   "correct_idx": 1,
+   "answer": "If there is a hazard or you are turning within the next block.",
+   "quote": "Solid White Line\n-A solid white line between lanes means you cannot cross.\nYou can only cross if there is a hazard or you are turning within the next block.",
+   "chip": "WI § 3.12 Yellow Lights",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "WI § 3.12",
+   "kind": "recall",
+   "prompt": "You are approaching an intersection with a steady yellow light. What should you do?",
+   "options": [
+    "Continue through the intersection without slowing down, ignoring the signal change.",
+    "Slow down and stop before entering the intersection if it is safe to do so.",
+    "Stop immediately, even if you are already in the intersection and it would cause a collision.",
+    "Speed up to clear the intersection before the light turns red, even if it is unsafe."
+   ],
+   "correct_idx": 1,
+   "answer": "Slow down and stop before entering the intersection if it is safe to do so.",
+   "quote": "Yellow Lights\nSteady Yellow-The light is about to change to red. You must slow down and\nstop before entering the intersection. If you are in the intersection when the\nyellow light comes on, do not stop.",
+   "chip": "WI § 3.12 Yellow Lights",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "WI § 6.12",
+   "kind": "recall",
+   "prompt": "If a driver in Wisconsin needs to reinstate a revoked or suspended license, which website should they visit?",
+   "options": [
+    "https://wisconsindot.gov/Pages/dmv/license-drvs/mdcl-cncrns/med-concerns.aspx",
+    "https://wisconsindot.gov/Pages/dmv/license-drvs/susp-or-rvkd/reinstate.aspx",
+    "https://wisconsindot.gov/Pages/dmv/license-drvs/susp-or-rvkd/proof-of-insurance.aspx",
+    "https://wisconsindot.gov/Documents/formdocs/mv3004.pdf"
+   ],
+   "correct_idx": 1,
+   "answer": "https://wisconsindot.gov/Pages/dmv/license-drvs/susp-or-rvkd/reinstate.aspx",
+   "quote": "Reinstating a Revoked or Suspended License\nhttps://wisconsindot.gov/Pages/dmv/license-drvs/susp-or-rvkd/reinstate.aspx\nPage 54: Section 12: A.",
+   "chip": "WI § 6.12 Section 13 Website Page Links",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "WI § 6.12",
+   "kind": "recall",
+   "prompt": "If a driver in Wisconsin needs to apply for a REAL ID, which official website should they visit?",
+   "options": [
+    "https://wisconsindot.gov/Pages/dmv/license-drvs/susp-or-rvkd/point-system.aspx",
+    "https://wisconsindot.gov/Pages/dmv/vehicles/title-plates/new-res-default.aspx",
+    "https://wisconsindot.gov/Pages/dmv/license-drvs/how-to-apply/realid.aspx",
+    "https://wisconsindot.gov/Pages/safety/education/winter-drv/default.aspx"
+   ],
+   "correct_idx": 2,
+   "answer": "https://wisconsindot.gov/Pages/dmv/license-drvs/how-to-apply/realid.aspx",
+   "quote": "Out of State Transfers-Second link\nhttps://wisconsindot.gov/Pages/dmv/vehicles/title-plates/new-res-default.aspx or wisconsindmv.gov/NewToWi\nPage 8: Section 2: F. REAL ID\nhttps://wisconsindot.gov/Pages/dmv/license-drvs/how-to-apply/realid.aspx\nPage 25: Section 4: B.",
+   "chip": "WI § 6.12 Section 13 Website Page Links",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "WI § 3.13",
+   "kind": "recall",
+   "prompt": "You are driving on a two-lane road with two solid yellow lines separating traffic. You see a vehicle ahead that is traveling significantly slower than the speed limit. Under what condition may you legally pass this vehicle?",
+   "options": [
+    "You may pass at any time as long as there is no oncoming traffic, even if the vehicle is traveling at or above half the speed limit.",
+    "You may pass only if the vehicle is stopped and signaling to turn, even if it is traveling at or above half the speed limit or is farm equipment.",
+    "You may pass if it is safe to do so and the vehicle is traveling less than half the speed limit, unless it is farm equipment.",
+    "You may pass only if there is a dashed yellow line on your side of the road, regardless of the vehicle's speed or whether it is farm equipment."
+   ],
+   "correct_idx": 2,
+   "answer": "You may pass if it is safe to do so and the vehicle is traveling less than half the speed limit, unless it is farm equipment.",
+   "quote": "You can pass a vehicle going less than half the speed limit if it is safe, except\nif it is farm equipment.",
+   "chip": "WI § 3.13 Solid Yellow Lines",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "WI § 3.14",
+   "kind": "recall",
+   "prompt": "You see a lane marked with a solid yellow line and the words 'Flex Lane / Shoulder.' What must you do if the signage indicates this lane is open for use?",
+   "options": [
+    "Use the lane at any time, even if you are a large truck.",
+    "Use the lane only when there is an incident and red and yellow X's are displayed.",
+    "Ignore the signage and use the lane whenever you want.",
+    "Use the lane only when the signage says it is open and only if you are not a large truck."
+   ],
+   "correct_idx": 3,
+   "answer": "Use the lane only when the signage says it is open and only if you are not a large truck.",
+   "quote": "Flex Lane\nSome highways allow you to use the paved shoulder as a travel lane. Signage will tell you when you\ncan use this lane as a \"flex lane.\" A solid yellow line separates this special lane. Traffic volumes and\nspecial events dictate when this lane is open.",
+   "chip": "WI § 3.14 Reserved Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0079",
+   "unit_id": "WI § 3.14",
+   "kind": "recall",
+   "prompt": "You see a green arrow sign on a reserved lane. What does this indicate about the lane's use?",
+   "options": [
+    "The lane is closed and must not be used.",
+    "The lane is reserved for emergency vehicles only.",
+    "The lane is closing and you must merge immediately.",
+    "The lane is open and can be used."
+   ],
+   "correct_idx": 3,
+   "answer": "The lane is open and can be used.",
+   "quote": "Barrier Wall\nGreen Arrow-The lane is open and can be used.\nYellow X-The lane is closing.",
+   "chip": "WI § 3.14 Reserved Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0080",
+   "unit_id": "WI § 3.15",
+   "kind": "recall",
+   "prompt": "When entering a roundabout, which action must a driver take before entering?",
+   "options": [
+    "Ignore traffic in the left lane since it is for left turns only.",
+    "Signal only after entering the roundabout and completing the turn.",
+    "Accelerate to enter the roundabout quickly and avoid delays.",
+    "Yield to all traffic in both lanes before entering the roundabout."
+   ],
+   "correct_idx": 3,
+   "answer": "Yield to all traffic in both lanes before entering the roundabout.",
+   "quote": "Lane choice is critical at roundabouts\nChoose your lane and yield to all traf c in both lanes before entering roundabout!\nONE\nWAY\nLeft turns/U-turns:\nuse left lane\nRight turns:\nuse right lane\nGoing straight:\nfollow the pavement\nmarkings, arrows or signs\nBicyclists can continue",
+   "chip": "WI § 3.15 Section 6 Driving Situations",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0081",
+   "unit_id": "WI § 3.15",
+   "kind": "recall",
+   "prompt": "You are approaching a one-lane roundabout with no traffic inside. What should you do before entering?",
+   "options": [
+    "Speed up to enter the roundabout quickly and take the first available exit.",
+    "Switch lanes to the left before entering the roundabout to position yourself for the next exit.",
+    "Stop completely before entering the roundabout and wait for traffic to clear before proceeding.",
+    "Keep your speed low and stay in your lane until you reach your exit."
+   ],
+   "correct_idx": 3,
+   "answer": "Keep your speed low and stay in your lane until you reach your exit.",
+   "quote": "Keep your speed low and stay in your lane\nAs you reach your exit, turn on your right turn signal and exit\nIf there is no traffic in the roundabout, you do not need to wait to enter.",
+   "chip": "WI § 3.15 Section 6 Driving Situations",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0082",
+   "unit_id": "WI § 3.15",
+   "kind": "recall",
+   "prompt": "When entering a roundabout in Wisconsin, what should a driver do first?",
+   "options": [
+    "Ignore traffic signs and proceed when the way is clear",
+    "Signal other drivers to make way before entering",
+    "Slow down and check for traffic already in the roundabout",
+    "Accelerate to enter quickly and avoid delays"
+   ],
+   "correct_idx": 2,
+   "answer": "Slow down and check for traffic already in the roundabout",
+   "quote": "As you reach the roundabout follow the steps below:\nSlow down\n\n\nYield to pedestrians and bicycles\nYield to traffic on your left that is already in the roundabout\nYield to semitrucks",
+   "chip": "WI § 3.15 Section 6 Driving Situations",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0083",
+   "unit_id": "WI § 3.16",
+   "kind": "recall",
+   "prompt": "When being pulled over by law enforcement, what should a driver do first?",
+   "options": [
+    "Pull off to the right-hand side of the road when you see emergency lights flashing",
+    "Stop in the middle of the road and wait for the officer to approach",
+    "Slow down and signal to the police officer to indicate you understand the stop",
+    "Immediately turn on your hazard lights and continue driving to the nearest exit"
+   ],
+   "correct_idx": 0,
+   "answer": "Pull off to the right-hand side of the road when you see emergency lights flashing",
+   "quote": "If stopped by law enforcement you should:\nPull off to the right-hand side of the road when you see emergency lights flashing\n42 CONTENTS\nCOVER",
+   "chip": "WI § 3.16 Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0084",
+   "unit_id": "WI § 3.16",
+   "kind": "recall",
+   "prompt": "When approaching a metered ramp on a Wisconsin freeway with a traffic signal, what should a driver do to ensure the signal activates properly?",
+   "options": [
+    "Merge into the freeway immediately if the ramp signal is not visible.",
+    "Pull completely up to the white stop line so your tires will trigger the sensors in the pavement.",
+    "Stop just before the white stop line to avoid blocking traffic behind you.",
+    "Wait for the signal to turn green before moving forward, even if the sensors are not triggered."
+   ],
+   "correct_idx": 1,
+   "answer": "Pull completely up to the white stop line so your tires will trigger the sensors in the pavement.",
+   "quote": "You should pull completely up to the white stop line so your tires will trigger the sensors in the\npavement. Each lane has its own traffic signal.",
+   "chip": "WI § 3.16 Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0085",
+   "unit_id": "WI § 3.16",
+   "kind": "recall",
+   "prompt": "If your vehicle breaks down on a highway, what should you do immediately after pulling over?",
+   "options": [
+    "Stay in your vehicle and keep your seatbelt on",
+    "Leave the vehicle and stand near the road to signal for assistance",
+    "Exit the vehicle and walk to the nearest service area",
+    "Turn on your hazard lights and wait for help inside the vehicle"
+   ],
+   "correct_idx": 0,
+   "answer": "Stay in your vehicle and keep your seatbelt on",
+   "quote": "Stay in your vehicle and keep your seatbelt on",
+   "chip": "WI § 3.16 Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0086",
+   "unit_id": "WI § 3.16",
+   "kind": "recall",
+   "prompt": "When may a driver legally exit the roadway and use the crosswalk?",
+   "options": [
+    "When the road is closed for construction and no signs are posted",
+    "When the traffic light is red and no pedestrians are present",
+    "Only when there is no traffic in the crosswalk",
+    "When making a legal turn or yielding to pedestrians in the crosswalk"
+   ],
+   "correct_idx": 3,
+   "answer": "When making a legal turn or yielding to pedestrians in the crosswalk",
+   "quote": "May exit the roadway\nand use the crosswalk\nBicycles",
+   "chip": "WI § 3.16 Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0087",
+   "unit_id": "WI § 3.17",
+   "kind": "recall",
+   "prompt": "When passing a bicyclist, how much space should a driver leave between their vehicle and the bicyclist?",
+   "options": [
+    "One foot of room is sufficient",
+    "Two feet of room is enough",
+    "No space is needed if the bicyclist is moving slowly",
+    "At least three feet of room"
+   ],
+   "correct_idx": 3,
+   "answer": "At least three feet of room",
+   "quote": "Give bicyclists at least three feet of room when you pass. Bicyclists should have reflectors or lights on\ntheir bikes.",
+   "chip": "WI § 3.17 Section 10 Sharing the Road",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0088",
+   "unit_id": "WI § 3.18",
+   "kind": "recall",
+   "prompt": "What should you do first if you are involved in a serious motor vehicle crash?",
+   "options": [
+    "Stop immediately to ensure safety and prevent further accidents.",
+    "Continue driving to find a safe place to stop.",
+    "Check for damage to your vehicle before doing anything else.",
+    "Call 911 right away without stopping to check for injuries."
+   ],
+   "correct_idx": 0,
+   "answer": "Stop immediately to ensure safety and prevent further accidents.",
+   "quote": "None of the above\nQuestion 2:\nIf you are involved in a serious motor vehicle crash, what should you do?\nA. Stop\nB.",
+   "chip": "WI § 3.18 Section 14 Practice Quiz",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0089",
+   "unit_id": "WI § 3.19",
+   "kind": "recall",
+   "prompt": "What should you do when merging onto an interstate highway?",
+   "options": [
+    "Select a safe gap and merge into the lane of traffic",
+    "Merge over two lanes at once and speed up",
+    "Drive as fast as possible to get into the traffic flow",
+    "Always stop before entering the highway"
+   ],
+   "correct_idx": 0,
+   "answer": "Select a safe gap and merge into the lane of traffic",
+   "quote": "You should:\nA. Select a safe gap and merge into the lane of traffic\nB.",
+   "chip": "WI § 3.19 Section 14 Practice Quiz",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0090",
+   "unit_id": "WI § 8.0",
+   "kind": "recall",
+   "prompt": "When approaching a funeral procession, what should a driver do?",
+   "options": [
+    "Speed up to pass the procession quickly in order to avoid causing a delay.",
+    "Do not cut into the line or interfere with the funeral line.",
+    "Change lanes to move around the procession in a safe and respectful manner.",
+    "Honk your horn to alert the procession and show your presence to them."
+   ],
+   "correct_idx": 1,
+   "answer": "Do not cut into the line or interfere with the funeral line.",
+   "quote": "Do not cut into the line or\ninterfere with the funeral line.\n43 CONTENTS\nCOVER",
+   "chip": "WI § 8.0 Watch for Deer",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0091",
+   "unit_id": "WI § 8.0",
+   "kind": "recall",
+   "prompt": "What should a driver do immediately after hitting a deer on the road in Wisconsin?",
+   "options": [
+    "Take the deer with you and do not report the incident",
+    "Check to make sure your vehicle is still safe to drive",
+    "Move the deer to the side of the road to avoid blocking traffic",
+    "Call the police to report the accident immediately"
+   ],
+   "correct_idx": 1,
+   "answer": "Check to make sure your vehicle is still safe to drive",
+   "quote": "Check to make sure your vehicle is still safe to drive\nRecord the time, place and incident for insurance and crash reporting\nIf you hit a deer, you can keep it.",
+   "chip": "WI § 8.0 Watch for Deer",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0092",
+   "unit_id": "WI § 1.0",
+   "kind": "recall",
+   "prompt": "When driving with an instruction permit in Wisconsin, who must be present in the car as a licensed driver?",
+   "options": [
+    "A qualified instructor who is at least 19 years old or a parent, guardian, or spouse who is at least 19 years old.",
+    "A friend who is at least 16 years old and has a valid license, but is not a qualified instructor or a family member of the applicant.",
+    "A licensed driver who is at least 18 years old but does not have two years of driving experience and is not a parent, guardian, or spouse.",
+    "A sibling who is at least 18 years old and has a valid license, but does not have two years of driving experience."
+   ],
+   "correct_idx": 0,
+   "answer": "A qualified instructor who is at least 19 years old or a parent, guardian, or spouse who is at least 19 years old.",
+   "quote": "This license cannot be a probationary or occupational license. This person must ride in the passenger\nseat beside the applicant and be one of the following:\nA qualified instructor age 19 or older, or\nA parent, guardian or spouse age 19 or older.",
+   "chip": "WI § 1.0 Section 2 Progression of Licenses",
+   "section": "license"
+  },
+  {
+   "id": "pm.0093",
+   "unit_id": "WI § 5.0",
+   "kind": "recall",
+   "prompt": "If another vehicle is about to hit you from the side or from behind, what should you do to avoid a crash?",
+   "options": [
+    "Call 911 right away and wait for help to arrive.",
+    "Steer into the oncoming lane of traffic to avoid the collision.",
+    "Speed up to create distance and then slow down once the danger has passed.",
+    "Immediately stop the vehicle and turn on your emergency flashers."
+   ],
+   "correct_idx": 2,
+   "answer": "Speed up to create distance and then slow down once the danger has passed.",
+   "quote": "Speed Up:\nSometimes it is best to speed up to avoid a crash. This may happen when another vehicle is about to\nhit you from the side or from behind you. Be sure to slow down once the danger has passed.\n46 CONTENTS\nCOVER",
+   "chip": "WI § 5.0 Section 8 Handling Emergencies",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0094",
+   "unit_id": "WI § 2.0",
+   "kind": "recall",
+   "prompt": "If you see someone who may be a victim of human trafficking while driving in Wisconsin, what should you do first?",
+   "options": [
+    "Call a friend to discuss the situation before taking action.",
+    "Ignore the situation to avoid getting involved.",
+    "Take photos of the individual and post them online.",
+    "Report the situation to the appropriate authorities immediately."
+   ],
+   "correct_idx": 3,
+   "answer": "Report the situation to the appropriate authorities immediately.",
+   "quote": "It might be scary or sad to think about, but the\ngood news is that you can do something about it!",
+   "chip": "WI § 2.0 Human Trafficking in Wisconsin",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0095",
+   "unit_id": "WI § 2.0",
+   "kind": "recall",
+   "prompt": "Under Wisconsin law, which of the following situations would be considered human trafficking?",
+   "options": [
+    "A person who is paid to work at a farm for a season with fair wages and benefits.",
+    "A person who voluntarily agrees to work at a restaurant for a month without pay.",
+    "A person who is asked to help a friend move furniture for a few hours.",
+    "A person under the age of 18 who exchanges sex acts for money or other things of value."
+   ],
+   "correct_idx": 3,
+   "answer": "A person under the age of 18 who exchanges sex acts for money or other things of value.",
+   "quote": "Anyone\nunder age 18 that exchanges sex acts for money or other things of value is\nconsidered a victim of human trafficking.\nTAKE ACTION:\nGet help.",
+   "chip": "WI § 2.0 Human Trafficking in Wisconsin",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0096",
+   "unit_id": "WI § 6.0",
+   "kind": "recall",
+   "prompt": "According to the Wisconsin Department of Transportation, what is one key responsibility of a driver to help make roads safer?",
+   "options": [
+    "Only wear a seatbelt if there are passengers in the vehicle.",
+    "Ignore speed limits when there are no visible signs or enforcement.",
+    "Drive sober and avoid distractions while operating the vehicle.",
+    "Use your phone to navigate while driving to ensure you stay on track."
+   ],
+   "correct_idx": 2,
+   "answer": "Drive sober and avoid distractions while operating the vehicle.",
+   "quote": "Drive sober.\nWear your seatbelt.\nObey the speed limits.\nShare the road with pedestrians and bicyclists.\nEliminate distractions and focus on safely operating the vehicle.\nTogether, we can make our roads safer, but it is up to you to make good decisions every time you get\nbehind the wheel.",
+   "chip": "WI § 6.0 WISCONSIN",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0097",
+   "unit_id": "WI § 3.0",
+   "kind": "recall",
+   "prompt": "What must a driver do before taking the skills test according to the DMV examiner?",
+   "options": [
+    "The DMV examiner will require the driver to complete a written test first.",
+    "The DMV examiner will inspect the driver's license for validity.",
+    "The DMV examiner will check over the car to ensure it is safe to drive.",
+    "The DMV examiner will ask the driver to recite the rules of the road."
+   ],
+   "correct_idx": 2,
+   "answer": "The DMV examiner will check over the car to ensure it is safe to drive.",
+   "quote": "Please visit our website to schedule this test:\nwisconsindmv.gov/roadtest\nBefore your test the DMV examiner will check over your car. They will make sure the car is safe to drive.\nThey will check the horn, lights/signals, license plates, doors, mirrors and more.",
+   "chip": "WI § 3.0 Section 1 Driving Test Requirements",
+   "section": "rules"
+  }
+ ]
+}

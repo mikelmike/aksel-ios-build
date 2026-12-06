@@ -1,0 +1,1461 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "nc_driver_handbook",
+ "sections": {
+  "license": 33,
+  "signs": 8,
+  "rules": 8,
+  "driver": 23,
+  "laws": 4,
+  "conditions": 2,
+  "freeway": 1,
+  "vehicle": 6
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "NC § 1.0",
+   "kind": "recall",
+   "prompt": "Which set of tests is listed in the North Carolina handbook excerpt for the motorcycle licensing procedure discussed there?",
+   "options": [
+    "Only a road-sign test",
+    "Only a parallel-parking skills test",
+    "Vision, traffic-sign, and motorcycle knowledge tests",
+    "Only a vehicle-emissions test"
+   ],
+   "correct_idx": 2,
+   "answer": "Vision, traffic-sign, and motorcycle knowledge tests",
+   "quote": "Required testing includes vision, traffic signs, and the motorcycle knowledge test.",
+   "chip": "NC § 1.0 For an original driver license of any type, you may be tested",
+   "section": "license"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "NC § 1.1",
+   "kind": "recall",
+   "prompt": "If you need corrective lenses to bring your vision up to the required standards, what must you do?",
+   "options": [
+    "A combination of motor vehicles that includes as part of the combination a towing unit that has a GVWR of at least 26,001 pounds and a towed unit that has a GVWR of less than 10,001 pounds",
+    "Wear the lenses at all times while driving, and your license will indicate a corrective-lens restriction",
+    "You are not permitted to operate a vehicle while manually entering multiple letters or text as a means of communicating or read any electronic mail or text message",
+    "NOTE: Before graduating to level three, you must have no convictions of motor vehicle moving violations, seat belt or cell phone infractions within the preceding six months"
+   ],
+   "correct_idx": 1,
+   "answer": "Wear the lenses at all times while driving, and your license will indicate a corrective-lens restriction",
+   "quote": "If you need corrective lenses to bring your vision up to the required\nstandards, you must wear the lenses at all times while driving and your license will\nindicate a restriction that you must wear corrective lenses.",
+   "chip": "NC § 1.1 Test Requirements for an Original Driver License Vision Whether",
+   "section": "license"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "NC § 1.3",
+   "kind": "recall",
+   "prompt": "When must a North Carolina applicant take the driving test?",
+   "options": [
+    "Only after a traffic conviction",
+    "Only when applying at age eighteen",
+    "Only after renewing twice",
+    "The first time the person applies for a license"
+   ],
+   "correct_idx": 3,
+   "answer": "The first time the person applies for a license",
+   "quote": "The first time you apply\nfor a license, you must take the driving test.",
+   "chip": "NC § 1.3 Driving Skills",
+   "section": "license"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "NC § 1.4",
+   "kind": "recall",
+   "prompt": "What mental or physical condition can prevent licensing in North Carolina?",
+   "options": [
+    "A condition that might keep the person from driving safely",
+    "Any corrected vision problem",
+    "Any condition requiring prescription medicine",
+    "Any condition that is being treated"
+   ],
+   "correct_idx": 0,
+   "answer": "A condition that might keep the person from driving safely",
+   "quote": "Individuals may not be licensed if they suffer from a mental or physical\ncondition that might keep them from driving safely.",
+   "chip": "NC § 1.4 Health Requirements",
+   "section": "license"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "NC § 1.5",
+   "kind": "recall",
+   "prompt": "Who must generally take North Carolina’s on-the-road driving test?",
+   "options": [
+    "Only applicants who failed the written test",
+    "Only drivers over age seventy",
+    "Applicants for an original driver license",
+    "Only out-of-state drivers"
+   ],
+   "correct_idx": 2,
+   "answer": "Applicants for an original driver license",
+   "quote": "Applicants for an original driver license must take the on-theroad driving test; however, there are some cases when the\non-the-road test may not be required.",
+   "chip": "NC § 1.5 Skills observed and graded during the on-the-road driving",
+   "section": "license"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "NC § 1.6",
+   "kind": "recall",
+   "prompt": "What type of vehicle must be used for the North Carolina driving skills test?",
+   "options": [
+    "Allow ample room between your vehicle, parked vehicles and oncoming traffic",
+    "If you do not have anti-lock brakes, you should pump the brakes gently to slow the vehicle",
+    "Warning signs alert drivers of unusual features or conditions that they are about to encounter",
+    "The driving skills test must be performed in a vehicle representative of the class license desired"
+   ],
+   "correct_idx": 3,
+   "answer": "The driving skills test must be performed in a vehicle representative of the class license desired",
+   "quote": "The driving skills test\nmust be performed in a vehicle representative of the class license desired.",
+   "chip": "NC § 1.6 North Carolina has a regular driver license and a commercial driver license",
+   "section": "license"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "NC § 1.7",
+   "kind": "recall",
+   "prompt": "What vehicle may be operated with a regular North Carolina Class C license?",
+   "options": [
+    "Only motorcycles and mopeds",
+    "A noncommercial single vehicle with a GVWR under 26,001 pounds",
+    "Any vehicle regardless of weight",
+    "Any commercial combination vehicle"
+   ],
+   "correct_idx": 1,
+   "answer": "A noncommercial single vehicle with a GVWR under 26,001 pounds",
+   "quote": "Class C: Required to operate any noncommercial single vehicle with a\nGVWR of less than 26,001 pounds; and a vehicle towing a vehicle which has\na combined GVWR of less than 26,001 pounds operated by a driver 18 years\nold or older.",
+   "chip": "NC § 1.7 Regular Licenses",
+   "section": "license"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "NC § 1.8",
+   "kind": "recall",
+   "prompt": "When is a special CDL endorsement required in North Carolina?",
+   "options": [
+    "A special CDL endorsement is required to haul hazardous materials, transport passengers, drive school buses and school activity buses, pull double trailers or drive tank vehicles",
+    "When a motor vehicle owner wishes to transfer their interest in the vehicle to someone else, reassignment of ownership should be made by using section \"A\" on side two of the certificate of title",
+    "Applicants for an original driver license must take the on-theroad driving test; however, there are some cases when the on-the-road test may not be required",
+    "Veterans who are interested in applying for the designation should take their DD-214 discharge form to their local driver license office to show they have been honorably discharged"
+   ],
+   "correct_idx": 0,
+   "answer": "A special CDL endorsement is required to haul hazardous materials, transport passengers, drive school buses and school activity buses, pull double trailers or drive tank vehicles",
+   "quote": "A special CDL endorsement is required to haul hazardous materials, transport\npassengers, drive school buses and school activity buses, pull double trailers or\ndrive tank vehicles.",
+   "chip": "NC § 1.8 Look for other traffic and if clear",
+   "section": "license"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "NC § 1.9",
+   "kind": "recall",
+   "prompt": "What must happen to the required supervised-driving log?",
+   "options": [
+    "It must be signed by the applicant only",
+    "It may be kept privately for five years",
+    "It is required only after the license is issued",
+    "The supervising driver must sign it and it must be submitted at application"
+   ],
+   "correct_idx": 3,
+   "answer": "The supervising driver must sign it and it must be submitted at application",
+   "quote": "The log\nmust be signed by the supervising driver and submitted to the Division at the\ntime of application for the Limited Provisional License.",
+   "chip": "NC § 1.9 Limited Learner Permit",
+   "section": "license"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "NC § 1.10",
+   "kind": "recall",
+   "prompt": "What passenger restriction applies when a Level Two driver is unsupervised?",
+   "options": [
+    "No passengers are ever allowed",
+    "Only one passenger over twenty-one is allowed",
+    "Covered under-21 household members may not be in the vehicle when prohibited",
+    "Any number of family members may ride without restriction"
+   ],
+   "correct_idx": 2,
+   "answer": "Covered under-21 household members may not be in the vehicle when prohibited",
+   "quote": "Additionally, when driving unsupervised, \"under 21\"\nhousehold members may not be in the vehicle when \"under 21\" non-household\nmembers are in the vehicle.",
+   "chip": "NC § 1.10 Level Two Limited Provisional License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "NC § 1.11",
+   "kind": "recall",
+   "prompt": "If you are under the age of 18, what must you do?",
+   "options": [
+    "On a highway with multiple lanes of traffic, check the lane you are changing to, as well as the lane beyond, to be certain that another vehicle is not planning to move into the same space",
+    "If you are under the age of 18, you are not permitted to use a cell phone or other additional technology associated with a cell phone while operating a motor vehicle on a public street or highway or public vehicular area",
+    "Anti-lock brakes, or ABS, can help improve vehicle stability (avoiding spinouts), steerability (directing the vehicle where the driver wants it to go) and stopping capability (distance needed to stop the vehicle)",
+    "If you are under the age of 16, you are not permitted to use a cell phone or other additional technology associated with a cell phone while operating a motor vehicle on a public street or highway or public vehicular area"
+   ],
+   "correct_idx": 1,
+   "answer": "If you are under the age of 18, you are not permitted to use a cell phone or other additional technology associated with a cell phone while operating a motor vehicle on a public street or highway or public vehicular area",
+   "quote": "If you are under the age of 18, you are not permitted to use a cell phone or other\nadditional technology associated with a cell phone while operating a motor vehicle\non a public street or highway or public vehicular area.",
+   "chip": "NC § 1.11 Level Three Full Provisional License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "NC § 1.12",
+   "kind": "recall",
+   "prompt": "What texting-related action is prohibited while operating a vehicle?",
+   "options": [
+    "Speaking an emergency call hands-free",
+    "Manually entering multiple letters or text as a means of communication",
+    "Reading the vehicle’s dashboard display",
+    "Using a hands-free navigation command"
+   ],
+   "correct_idx": 1,
+   "answer": "Manually entering multiple letters or text as a means of communication",
+   "quote": "You are not permitted to operate a vehicle while manually entering multiple\nletters or text as a means of communicating or read any electronic mail or\ntext message.",
+   "chip": "NC § 1.12 The Provisional Licensee",
+   "section": "license"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "NC § 1.13",
+   "kind": "recall",
+   "prompt": "What must an applicant prove with accepted documents?",
+   "options": [
+    "Vehicle ownership",
+    "Employment status",
+    "Identity and date of birth",
+    "Driving-school enrollment"
+   ],
+   "correct_idx": 2,
+   "answer": "Identity and date of birth",
+   "quote": "16 Chapter 1 -- Your License\nTable (1) - PROOF OF IDENTITY AND DATE OF BIRTH\nREQUIREMENTS: You must provide proof of your identity\nand date of birth from the list of documents below.",
+   "chip": "NC § 1.13 Required Documents",
+   "section": "license"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "NC § 1.18",
+   "kind": "recall",
+   "prompt": "If you are not eligible for a SSN, what must you do?",
+   "options": [
+    "Provide document(s) indicating your legal presence in the United States",
+    "Since small children cannot make safety choices for themselves, adults must make sure children are protected every time they ride in cars",
+    "Examples: A driver may only be permitted to operate a motor vehicle while wearing corrective lenses",
+    "When driving beside large trucks or any large vehicle, the wind currents created by the larger vehicle may affect your steering"
+   ],
+   "correct_idx": 0,
+   "answer": "Provide document(s) indicating your legal presence in the United States",
+   "quote": "If you are not eligible for a SSN, you must provide document(s)\nindicating your legal presence in the United States.",
+   "chip": "NC § 1.18 US territories or Canada",
+   "section": "license"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "NC § 1.19",
+   "kind": "recall",
+   "prompt": "What condition must an SSA-1099 form meet when submitted as documentation in North Carolina?",
+   "options": [
+    "Below are some tips and suggestions for dealing with emergency situations",
+    "On a two-lane road, passing with care is permitted if the skipped-yellow line is in your lane",
+    "SSA-1099 form Form must not be redacted and contain full social security number",
+    "Social security numbers are no longer printed on Medicaid/ Medicare cards"
+   ],
+   "correct_idx": 2,
+   "answer": "SSA-1099 form Form must not be redacted and contain full social security number",
+   "quote": "SSA-1099 form Form must not be redacted and contain\nfull social security number.",
+   "chip": "NC § 1.19 Document Details",
+   "section": "license"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "NC § 1.21",
+   "kind": "recall",
+   "prompt": "How many proofs of North Carolina residency are required for REAL ID under the Modernization Act?",
+   "options": [
+    "Two",
+    "Three",
+    "None",
+    "One"
+   ],
+   "correct_idx": 3,
+   "answer": "One",
+   "quote": "Due to the\nModernization Act, only one proof of N.C. residency is required for RID.",
+   "chip": "NC § 1.21 Card received will be noted",
+   "section": "license"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "NC § 1.23",
+   "kind": "recall",
+   "prompt": "How many residency documents must a minor under 18 show?",
+   "options": [
+    "Three out-of-state documents",
+    "No residency documents",
+    "One document from any state",
+    "Two documents reflecting permanent North Carolina residency"
+   ],
+   "correct_idx": 3,
+   "answer": "Two documents reflecting permanent North Carolina residency",
+   "quote": "Table (4) - PROOF OF RESIDENCY REQUIREMENTS - FOR MINOR\nUNDER AGE OF 18: Minor customers must show two documents reflecting\ntheir permanent North Carolina address.",
+   "chip": "NC § 1.23 This includes an agency or instrumentality of this state",
+   "section": "license"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "NC § 1.28",
+   "kind": "recall",
+   "prompt": "What detail must appear on your proof of insurance in North Carolina?",
+   "options": [
+    "Homeless Must present letter from the shelter in which you reside 2",
+    "DWI laws are subject to change pending legislation",
+    "Both drivers can move straight ahead or turn right",
+    "The proof of insurance must reflect your name"
+   ],
+   "correct_idx": 3,
+   "answer": "The proof of insurance must reflect your name",
+   "quote": "The proof of insurance\nmust reflect your name.",
+   "chip": "NC § 1.28 Document Details",
+   "section": "license"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "NC § 1.31",
+   "kind": "recall",
+   "prompt": "What marking appears on a North Carolina credential that is not REAL ID?",
+   "options": [
+    "VALID IN NORTH CAROLINA ONLY",
+    "NOT FOR FEDERAL IDENTIFICATION",
+    "FEDERAL COMPLIANCE PENDING",
+    "TEMPORARY USE ONLY"
+   ],
+   "correct_idx": 1,
+   "answer": "NOT FOR FEDERAL IDENTIFICATION",
+   "quote": "All non-REAL IDs will display \"NOT\nFOR FEDERAL IDENTIFICATION\" as required by federal law.",
+   "chip": "NC § 1.31 North Carolina's REAL ID",
+   "section": "license"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "NC § 1.32",
+   "kind": "recall",
+   "prompt": "What must a driver moving to North Carolina do to maintain a commercial license from another jurisdiction?",
+   "options": [
+    "Follow the required transfer process for a North Carolina commercial license",
+    "Retake no documentation steps",
+    "Use it only for thirty days",
+    "Keep the old license indefinitely"
+   ],
+   "correct_idx": 0,
+   "answer": "Follow the required transfer process for a North Carolina commercial license",
+   "quote": "If you hold a commercial driver license from\nanother jurisdiction and wish to maintain a commercial license, you must\napply for and receive a North Carolina commercial license within 30 days after\nbecoming a resident.",
+   "chip": "NC § 1.32 Moving to North Carolina",
+   "section": "license"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "NC § 1.33",
+   "kind": "recall",
+   "prompt": "Where do customers complete required testing and photographs for the covered credential?",
+   "options": [
+    "At any vehicle inspection station",
+    "At a voter-registration office",
+    "At a county tax office",
+    "At a local driver-license office"
+   ],
+   "correct_idx": 3,
+   "answer": "At a local driver-license office",
+   "quote": "Customers who take required tests and have their photos made at the\nlocal driver license office will receive a temporary driving certificate valid for 60\ndays.",
+   "chip": "NC § 1.33 Identification Card",
+   "section": "license"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "NC § 1.34",
+   "kind": "recall",
+   "prompt": "If you do not have your current or expired license at renewal, what must you do?",
+   "options": [
+    "A passenger weighing less than 40 pounds or less than 40 inches in height must be seated in a bicycle restraining seat",
+    "At these intersections, both through traffic and turning traffic are controlled by circular signals if no arrow signal is displayed",
+    "To remove the restriction, the driver must pay a $16.75 duplicate fee and present proof of financial responsibility",
+    "If you do not have your current or expired license at renewal, you will be required to show the examiner two documents of identification as outlined"
+   ],
+   "correct_idx": 3,
+   "answer": "If you do not have your current or expired license at renewal, you will be required to show the examiner two documents of identification as outlined",
+   "quote": "If you do not have your current or expired\nlicense at renewal, you will be required to show the examiner two documents of\nidentification as outlined.",
+   "chip": "NC § 1.34 Renewal and Duplicate Licenses",
+   "section": "license"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "NC § 1.36",
+   "kind": "recall",
+   "prompt": "What must you do if your address changes from the address on your driver license?",
+   "options": [
+    "Notify the division of the change within 60 days and obtain a duplicate license",
+    "Hybrid beacons may be used to control traffic at mid-block crosswalks and entrances to emergency response facilities",
+    "The officer signals drivers to start or to keep moving by motioning with the hand and giving a series of short blasts on the whistle",
+    "If your address changes from the address on your driver license, you must notify the division of the change within 45 days and obtain a duplicate license"
+   ],
+   "correct_idx": 0,
+   "answer": "Notify the division of the change within 60 days and obtain a duplicate license",
+   "quote": "If your address changes from the address on your driver license, you must\nnotify the division of the change within 60 days and obtain a duplicate license.",
+   "chip": "NC § 1.36 Address Changes",
+   "section": "license"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "NC § 1.37",
+   "kind": "recall",
+   "prompt": "What proof can support a North Carolina name change?",
+   "options": [
+    "A social-media profile printout",
+    "A handwritten statement from the applicant",
+    "A certified governmental marriage certificate or other accepted court or Register of Deeds proof",
+    "A utility bill in the new name"
+   ],
+   "correct_idx": 2,
+   "answer": "A certified governmental marriage certificate or other accepted court or Register of Deeds proof",
+   "quote": "Name changes can be\ncompleted with:\n A certified marriage certificate issued by a governmental agency;\n Documented proof from the courts or the Register of Deeds establishing\nthat the name change was officially accomplished; or\n Execution of a notarized DL-101 (obtain this document from a DMV office)\nAll documentation must be provided by the appropriate government\nagency of the United States, Puerto Rico, U.S.",
+   "chip": "NC § 1.37 Name Changes",
+   "section": "license"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "NC § 1.38",
+   "kind": "recall",
+   "prompt": "What documents are needed for a North Carolina ID card?",
+   "options": [
+    "Only a birth certificate",
+    "The same proof of identity and residency required for a driver license",
+    "Only proof of vehicle registration",
+    "No documents if the applicant is a resident"
+   ],
+   "correct_idx": 1,
+   "answer": "The same proof of identity and residency required for a driver license",
+   "quote": "You\nwill need the same documents as required for a driver license: proof of identity\nand residency, as well as the Social Security requirements.",
+   "chip": "NC § 1.38 Identification Cards",
+   "section": "license"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "NC § 1.41",
+   "kind": "recall",
+   "prompt": "What happens if a driver refuses a required impaired-driving test?",
+   "options": [
+    "Only a court fine is imposed",
+    "The driver may choose another test later",
+    "Nothing happens until conviction",
+    "The driver license is immediately revoked for the stated period"
+   ],
+   "correct_idx": 3,
+   "answer": "The driver license is immediately revoked for the stated period",
+   "quote": "Refusal to perform any required test\nwill result in the immediate revocation of your driver license for at least 30 days\nand an additional, minimum 12-month revocation by the DMV.",
+   "chip": "NC § 1.41 Driving While Impaired",
+   "section": "license"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "NC § 1.47",
+   "kind": "recall",
+   "prompt": "What must you do if the court makes a finding that a longer period of revocation is appropriate?",
+   "options": [
+    "A dangerous error made by drivers on an interstate is to attempt to leave the highway after missing an exit",
+    "When a ramp meter is displaying a circular red display, vehicles facing the red light must stop",
+    "If the court makes a finding that a longer period of revocation is appropriate, the division must revoke for two years",
+    "If the court makes a finding that a longer period of revocation is appropriate, the division must revoke for one years"
+   ],
+   "correct_idx": 2,
+   "answer": "If the court makes a finding that a longer period of revocation is appropriate, the division must revoke for two years",
+   "quote": "NOTE: If the court makes a finding that a longer period of revocation is\nappropriate, the division must revoke for two years.",
+   "chip": "NC § 1.47 Manslaughter while under the influence of an impairing substance Permanent Assault",
+   "section": "license"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "NC § 1.48",
+   "kind": "recall",
+   "prompt": "What must you do if a suspension occurs?",
+   "options": [
+    "In cases like the above, the DMV may suspend your driving privilege as soon as it receives the conviction report from the court",
+    "Anytime you plan to slow down, stop, turn, change lanes or pull away from the curb, you should signal your intention",
+    "Sadly, these numbers represent only the tip of the iceberg since drowsy driving is seriously under-reported, according to the NSF",
+    "If a suspension occurs, the Division must notify you by correspondence of the effective date of the suspension"
+   ],
+   "correct_idx": 3,
+   "answer": "If a suspension occurs, the Division must notify you by correspondence of the effective date of the suspension",
+   "quote": "If\na suspension occurs, the Division must notify you by correspondence of the\neffective date of the suspension.",
+   "chip": "NC § 1.48 Out-of-State Conviction",
+   "section": "license"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "NC § 1.50",
+   "kind": "recall",
+   "prompt": "When is North Carolina's $167.25 driver license restoration fee required?",
+   "options": [
+    "In order for the transfer to be valid, the reassignment must be made in the presence of a Notary Public and the actual delivery of the vehicle to the new owner must be made",
+    "A $167.25 restoration fee is required when the revocation results from a DWI conviction (not required if the license was taken for medical or health reasons following a medical evaluation)",
+    "The law only exempts the emission portion of the annual inspection for vehicles in the counties where emissions inspections are required on 1996 and newer vehicles",
+    "The law exempts emission testing for vehicles that are registered in or sold in North Carolina if they are within the three most recent model years and have less than 70,000 miles on the odometer"
+   ],
+   "correct_idx": 1,
+   "answer": "A $167.25 restoration fee is required when the revocation results from a DWI conviction (not required if the license was taken for medical or health reasons following a medical evaluation)",
+   "quote": "(This fee is not\nrequired if the license was taken for medical or health reasons following a\nmedical evaluation.) A $167.25 restoration fee is required when the revocation\nresults from a DWI conviction.",
+   "chip": "NC § 1.50 Driver License Restoration",
+   "section": "license"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "NC § 1.52",
+   "kind": "recall",
+   "prompt": "What basic health requirement must an applicant meet to obtain a North Carolina driver license?",
+   "options": [
+    "As drivers, we must watch out for pedestrians on the roadway",
+    "The faster you are driving, the farther ahead you should signal",
+    "When you approach the yield sign, you must slow down and yield the right of way",
+    "To obtain a driver license, you must be in good health"
+   ],
+   "correct_idx": 3,
+   "answer": "To obtain a driver license, you must be in good health",
+   "quote": "To obtain a driver\nlicense, you must be in good health.",
+   "chip": "NC § 1.52 Driver Condition",
+   "section": "license"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "NC § 1.55",
+   "kind": "recall",
+   "prompt": "When is a certified driver-license record check usually required?",
+   "options": [
+    "Only when applying for a motorcycle permit",
+    "For court appearances",
+    "For every annual registration renewal",
+    "When buying fuel commercially"
+   ],
+   "correct_idx": 1,
+   "answer": "For court appearances",
+   "quote": "A certified driver license record check\nusually is required for court appearances.",
+   "chip": "NC § 1.55 Huntersville License Plate Agency",
+   "section": "license"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "NC § 1.56",
+   "kind": "recall",
+   "prompt": "When is a current vehicle inspection required in the covered transfer?",
+   "options": [
+    "Only after the new owner registers the vehicle",
+    "Within the 12 months before sale if a plate is transferred",
+    "Only if the vehicle is over ten years old",
+    "Within the 5 years before sale"
+   ],
+   "correct_idx": 1,
+   "answer": "Within the 12 months before sale if a plate is transferred",
+   "quote": "A current inspection is\nrequired within the last 12 months prior to the sale if a registration plate will\nbe requested.",
+   "chip": "NC § 1.56 Transfer of a Motor Vehicle",
+   "section": "license"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "NC § 1.58",
+   "kind": "recall",
+   "prompt": "What must be paid in full to renew a North Carolina vehicle registration?",
+   "options": [
+    "Only the property tax",
+    "Only a county inspection fee",
+    "Both tag renewal and tax payment",
+    "Only the license-plate fee"
+   ],
+   "correct_idx": 2,
+   "answer": "Both tag renewal and tax payment",
+   "quote": "Both tag renewals and tax payments must be paid in\nfull to renew a vehicle's annual registration.",
+   "chip": "NC § 1.58 Tag & Tax Together",
+   "section": "license"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "NC § 2.0",
+   "kind": "recall",
+   "prompt": "What must an applicant do to pass the North Carolina signs test?",
+   "options": [
+    "Draw each sign from memory",
+    "Identify signs by color and shape and explain what each means",
+    "Identify only octagonal signs",
+    "Name the statute number for every sign"
+   ],
+   "correct_idx": 1,
+   "answer": "Identify signs by color and shape and explain what each means",
+   "quote": "To pass the\nsigns test, you must identify the traffic signs by color and shape and explain\nwhat each means.",
+   "chip": "NC § 2.0 Traffic Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "NC § 2.3",
+   "kind": "recall",
+   "prompt": "What must every North Carolina highway-railroad crossing have?",
+   "options": [
+    "A full-time crossing guard",
+    "An automatic stop sign in both directions",
+    "An Emergency Notification System sign or information",
+    "A separate pedestrian bridge"
+   ],
+   "correct_idx": 2,
+   "answer": "An Emergency Notification System sign or information",
+   "quote": "All highway-railroad crossings in North Carolina are required to\nhave an Emergency Notification System (ENS) sign posted in\neach traffic direction.",
+   "chip": "NC § 2.3 Knowing how to use the Blue Sign to directly contact the railroad company is the quickest method to stop",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "NC § 2.6",
+   "kind": "recall",
+   "prompt": "Who must turning vehicles yield to?",
+   "options": [
+    "Only vehicles already beside them",
+    "Only traffic approaching from the right",
+    "Only emergency vehicles",
+    "Oncoming traffic and pedestrians"
+   ],
+   "correct_idx": 3,
+   "answer": "Oncoming traffic and pedestrians",
+   "quote": "Turning vehicles must yield the right of way to\noncoming traffic and pedestrians.",
+   "chip": "NC § 2.6 Traffic Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "NC § 2.9",
+   "kind": "recall",
+   "prompt": "What must vehicles do when facing a circular red ramp-meter display?",
+   "options": [
+    "Use the shoulder to bypass the meter",
+    "Proceed without delay",
+    "Enter the ramp after slowing",
+    "Stop"
+   ],
+   "correct_idx": 3,
+   "answer": "Stop",
+   "quote": "When a ramp meter is displaying a circular red display, vehicles facing the red\nlight must stop.",
+   "chip": "NC § 2.9 Flashing Yellow Arrow Traffic Signal Heads",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "NC § 2.12",
+   "kind": "recall",
+   "prompt": "What should you do when a stop sign, traffic light, flashing light or other traffic-control device requires?",
+   "options": [
+    "If there is no stop line or marked crosswalk, the driver must stop before entering the intersection where he/she has a view of the intersecting street",
+    "Passing a stopped school bus 5 Aggressive driving 5 Reckless driving 4 Hit and run, property damage only 4 Following too closely 4 Driving on wrong side of road 4 Illegal passing 4",
+    "If there is no stop line or marked crosswalk, the driver must stop after entering the intersection where he/she has a view of the intersecting street",
+    "In every situation leave a reasonable amount of space between you and the other vehicle; Keep to the right of your lane"
+   ],
+   "correct_idx": 0,
+   "answer": "If there is no stop line or marked crosswalk, the driver must stop before entering the intersection where he/she has a view of the intersecting street",
+   "quote": "If there\nis no stop line or marked crosswalk, the driver must stop before entering the\nintersection where he/she has a view of the intersecting street.",
+   "chip": "NC § 2.12 When a stop sign, traffic light, flashing light or other traffic-control device requires",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "NC § 2.15",
+   "kind": "recall",
+   "prompt": "When stopped at a North Carolina railroad crossing, how long must you wait before proceeding?",
+   "options": [
+    "Trash may attract wildlife and bring them closer to road edges, increasing the risk of a wildlife-vehicle collision",
+    "You must remain stopped until the gate lifts or the signal or flagger indicates that it is safe to proceed",
+    "Bicycles Bicycle riding is an important means of transportation, particularly for traveling to and from work and school",
+    "The shoulder portion of a lap/ shoulder belt must fall across the shoulder and chest, not across the face or throat"
+   ],
+   "correct_idx": 1,
+   "answer": "You must remain stopped until the gate lifts or the signal or flagger indicates that it is safe to proceed",
+   "quote": "You must remain\nstopped until the gate lifts or the signal or flagger indicates\nthat it is safe to proceed.",
+   "chip": "NC § 2.15 At the railroad crossing itself is the railroad crossing crossbuck",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "NC § 2.17",
+   "kind": "recall",
+   "prompt": "What may a two-way left-turn lane not be used for?",
+   "options": [
+    "Turning left from the roadway",
+    "Passing another vehicle or merging into traffic",
+    "Preparing for a lawful left turn",
+    "Entering briefly before turning left"
+   ],
+   "correct_idx": 1,
+   "answer": "Passing another vehicle or merging into traffic",
+   "quote": "The two-way left-turn lane must not be used for passing another\nvehicle or for the purpose of merging into traffic.",
+   "chip": "NC § 2.17 Pavement Markings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "NC § 2.19",
+   "kind": "recall",
+   "prompt": "Because bicycles are vehicles, what rules must bicyclists follow?",
+   "options": [
+    "Pedestrian rules at all times",
+    "No traffic rules on local roads",
+    "Only rules posted at bicycle lanes",
+    "The same traffic laws as other drivers"
+   ],
+   "correct_idx": 3,
+   "answer": "The same traffic laws as other drivers",
+   "quote": "Because bicycles are vehicles, bicyclists must obey\nthe same traffic laws as other drivers, this includes DWI laws.",
+   "chip": "NC § 2.19 Sharing the Road",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "NC § 3.2",
+   "kind": "recall",
+   "prompt": "When is passing on the right allowed in North Carolina?",
+   "options": [
+    "On any road with a paved shoulder",
+    "Only in areas where it is specifically permitted",
+    "Whenever the vehicle ahead slows",
+    "Whenever the left lane is blocked"
+   ],
+   "correct_idx": 1,
+   "answer": "Only in areas where it is specifically permitted",
+   "quote": "Passing on the right is against the law except in areas where it is specifically\npermitted.",
+   "chip": "NC § 3.2 Passing on the right",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "NC § 3.3",
+   "kind": "recall",
+   "prompt": "When you approach an intersection with a stop sign, what should you do?",
+   "options": [
+    "Tires with worn tread and those that are under inflated have less grip on the road surface, increasing your chance of hydroplaning",
+    "When you approach an intersection with a stop sign, you must come to a complete stop and yield to the traffic on the through-street",
+    "Each year hundreds of North Carolina children are seriously injured or killed in automobile crashes",
+    "NOTE: If the court makes a finding that a longer period of revocation is appropriate, the division must revoke for two years"
+   ],
+   "correct_idx": 1,
+   "answer": "When you approach an intersection with a stop sign, you must come to a complete stop and yield to the traffic on the through-street",
+   "quote": "When you approach an intersection with a stop sign, you must come to a\ncomplete stop and yield to the traffic on the through-street.",
+   "chip": "NC § 3.3 Right-of-Way at Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "NC § 3.4",
+   "kind": "recall",
+   "prompt": "When you approach the yield sign, what should you do?",
+   "options": [
+    "In these cases, ease your vehicle forward until you can see clearly",
+    "When you approach the yield sign, you must slow down and yield the right of way",
+    "A vision statement form signed by a licensed physician must be provided",
+    "Saving a pedestrian's life is always worth the driver's lost right of way"
+   ],
+   "correct_idx": 1,
+   "answer": "When you approach the yield sign, you must slow down and yield the right of way",
+   "quote": "When you approach\nthe yield sign, you must slow down and yield the right\nof way.",
+   "chip": "NC § 3.4 The yield sign is triangular shaped with the point the bottom the bottom",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "NC § 3.7",
+   "kind": "recall",
+   "prompt": "How must a driver pass a bicyclist lawfully?",
+   "options": [
+    "By remaining in the same lane at all times",
+    "By sounding the horn instead of changing lanes",
+    "By passing within six inches if traffic is clear",
+    "By following the vehicle-passing laws"
+   ],
+   "correct_idx": 3,
+   "answer": "By following the vehicle-passing laws",
+   "quote": "To pass a cyclist lawfully, a driver must follow\nvehicle passing laws.",
+   "chip": "NC § 3.7 Pass with Care",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "NC § 3.9",
+   "kind": "recall",
+   "prompt": "What helmet and seating rule applies to North Carolina bicycle riders and passengers under age 16?",
+   "options": [
+    "All bicycle riders and passengers under age 16 must wear an approved protective bicycle helmet and must be seated on a saddle seat",
+    "All vehicles, regardless of direction of travel, must yield right of way to an approaching emergency vehicle",
+    "Air bags are supplemental protection devices; The lap belt should be worn under the abdomen and low across the hips",
+    "All bicycle riders and passengers under age 14 must wear an approved protective bicycle helmet and must be seated on a saddle seat"
+   ],
+   "correct_idx": 0,
+   "answer": "All bicycle riders and passengers under age 16 must wear an approved protective bicycle helmet and must be seated on a saddle seat",
+   "quote": "All bicycle riders and passengers under age 16 must wear an approved protective\nbicycle helmet and must be seated on a saddle seat.",
+   "chip": "NC § 3.9 Be Visible",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "NC § 3.10",
+   "kind": "recall",
+   "prompt": "What ongoing responsibility do North Carolina drivers have toward pedestrians on the roadway?",
+   "options": [
+    "The flashing light signal is sufficient at night",
+    "You and all passengers should remain seated in the vehicle",
+    "As drivers, we must watch out for pedestrians on the roadway",
+    "You may be less alert and less responsive than normal"
+   ],
+   "correct_idx": 2,
+   "answer": "As drivers, we must watch out for pedestrians on the roadway",
+   "quote": "As drivers, we must watch out for pedestrians on the roadway.",
+   "chip": "NC § 3.10 You as a Pedestrian",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "NC § 3.13",
+   "kind": "recall",
+   "prompt": "How should a driver pass a motorcycle?",
+   "options": [
+    "Pass within the same lane if there is space",
+    "Use the shoulder whenever possible",
+    "Share the motorcycle’s lane while passing",
+    "Change lanes and pass as when passing a larger motor vehicle"
+   ],
+   "correct_idx": 3,
+   "answer": "Change lanes and pass as when passing a larger motor vehicle",
+   "quote": "To pass a motorcycle,\nyou must change lanes and pass in the same manner as you would for a larger\nmotor vehicle;\n A moped should travel using the right side of the lane.",
+   "chip": "NC § 3.13 Motorcycles and Mopeds",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "NC § 3.14",
+   "kind": "recall",
+   "prompt": "What does North Carolina law say about littering?",
+   "options": [
+    "It is punished only in work zones",
+    "It is legal if the material is biodegradable",
+    "It is illegal only on interstate highways",
+    "It is illegal and harmful to people, wildlife, and the environment"
+   ],
+   "correct_idx": 3,
+   "answer": "It is illegal and harmful to people, wildlife, and the environment",
+   "quote": "In North Carolina, littering is illegal and harmful to humans, wildlife, and\nthe environment.",
+   "chip": "NC § 3.14 Keeping the Road Litter-Free",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "NC § 4.1",
+   "kind": "recall",
+   "prompt": "What should a driver do if a phone rings while driving?",
+   "options": [
+    "Hold the phone below the window while talking",
+    "Read messages only at red lights",
+    "Let it ring or have a passenger handle it rather than feeling forced to answer",
+    "Answer immediately before the call is missed"
+   ],
+   "correct_idx": 2,
+   "answer": "Let it ring or have a passenger handle it rather than feeling forced to answer",
+   "quote": "Ask a passenger in the car to place the call for you and, if possible, speak in\nyour place;\n Do not feel like you must answer the phone when it rings.",
+   "chip": "NC § 4.1 Cell Phones",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "NC § 4.3",
+   "kind": "recall",
+   "prompt": "Who must wear seat belts under North Carolina’s seat-belt law?",
+   "options": [
+    "Only drivers and front passengers",
+    "Only passengers in vehicles without air bags",
+    "Only occupants under eighteen",
+    "All occupants, even in vehicles equipped with air bags"
+   ],
+   "correct_idx": 3,
+   "answer": "All occupants, even in vehicles equipped with air bags",
+   "quote": "Under the seat belt\nlaw, all occupants MUST wear seat belts even if the vehicle is equipped with air\nbags.",
+   "chip": "NC § 4.3 Seat Belts",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "NC § 4.4",
+   "kind": "recall",
+   "prompt": "Why must adults make safety choices for small children?",
+   "options": [
+    "Children cannot be injured at low speeds",
+    "Small children cannot make those choices for themselves",
+    "Children always understand traffic danger",
+    "Children never ride in the front seat"
+   ],
+   "correct_idx": 1,
+   "answer": "Small children cannot make those choices for themselves",
+   "quote": "Since small children cannot make safety choices for\nthemselves, adults must make sure children are protected every time they\nride in cars.",
+   "chip": "NC § 4.4 Child Safety",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "NC § 4.5",
+   "kind": "recall",
+   "prompt": "Which children must be secured in a weight-appropriate child restraint?",
+   "options": [
+    "Children under age 12 regardless of weight",
+    "Only children riding in the front seat",
+    "Children under age 8 weighing less than 80 pounds",
+    "Only children under age 2"
+   ],
+   "correct_idx": 2,
+   "answer": "Children under age 8 weighing less than 80 pounds",
+   "quote": "A child under\nage 8 and weighing less than 80 pounds must be properly secured in a weight\nappropriate child passenger restraint system.",
+   "chip": "NC § 4.5 Child Seats",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "NC § 4.6",
+   "kind": "recall",
+   "prompt": "Where should the shoulder part of a lap/shoulder belt rest?",
+   "options": [
+    "Under the arm closest to the door",
+    "Behind the child’s back",
+    "Across the face for a tight fit",
+    "Across the shoulder and chest, not the face or neck"
+   ],
+   "correct_idx": 3,
+   "answer": "Across the shoulder and chest, not the face or neck",
+   "quote": "The shoulder portion of a lap/\nshoulder belt must fall across the shoulder and chest, not across the face or\nthroat.",
+   "chip": "NC § 4.6 Booster Seats and Seat Belts for Children",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "NC § 4.10",
+   "kind": "recall",
+   "prompt": "What must pedestrians do at intersections controlled by ordinary traffic signals?",
+   "options": [
+    "Cross whenever traffic appears light",
+    "Obey the signals",
+    "Ignore signals when inside a crosswalk",
+    "Enter only after vehicles stop"
+   ],
+   "correct_idx": 1,
+   "answer": "Obey the signals",
+   "quote": "When you are driving, always yield right of way to pedestrians:\n At intersections without traffic signals, pedestrians have the right of way if they\nare in marked crosswalks or in unmarked crosswalks formed by imaginary\nlines extending from the sidewalks across the streets;\n At intersections controlled by ordinary traffic signals, pedestrians must obey\nthe same signals as drivers traveling in the same direction.",
+   "chip": "NC § 4.10 The Driver and Pedestrian",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "NC § 4.13",
+   "kind": "recall",
+   "prompt": "Who must yield to an approaching emergency vehicle using required warning equipment?",
+   "options": [
+    "Only vehicles already in intersections",
+    "All vehicles regardless of direction of travel",
+    "Only vehicles traveling behind it",
+    "Only vehicles on undivided roads"
+   ],
+   "correct_idx": 1,
+   "answer": "All vehicles regardless of direction of travel",
+   "quote": "All vehicles, regardless of direction of travel, must yield right of way\nto an approaching emergency vehicle.",
+   "chip": "NC § 4.13 Emergency and Law Enforcement Vehicles",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "NC § 4.14",
+   "kind": "recall",
+   "prompt": "On a one-lane roadway, what should a driver do when passing a stopped emergency vehicle with warning lights active?",
+   "options": [
+    "Maintain the posted speed",
+    "Slow down and proceed with caution because moving over is not possible",
+    "Stop permanently until the vehicle leaves",
+    "Drive onto the opposite shoulder at full speed"
+   ],
+   "correct_idx": 1,
+   "answer": "Slow down and proceed with caution because moving over is not possible",
+   "quote": "On a highway with only one lane of traffic in the same direction you are\ntraveling, you must slow your speed and drive at a reduced, safe speed until\ncompletely past the emergency vehicle.",
+   "chip": "NC § 4.14 Four-lane roadway without a median separation",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "NC § 4.16",
+   "kind": "recall",
+   "prompt": "What must a driver provide after being stopped by law enforcement?",
+   "options": [
+    "Identification, driver license, and vehicle registration",
+    "Only a vehicle insurance card",
+    "Only the license plate number",
+    "A notarized copy of the title"
+   ],
+   "correct_idx": 0,
+   "answer": "Identification, driver license, and vehicle registration",
+   "quote": "Under State law, you are required to identify yourself and provide\nyour drivers license and registration for the vehicle.",
+   "chip": "NC § 4.16 The Driver",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "NC § 4.18",
+   "kind": "recall",
+   "prompt": "What lighting must vehicles in a North Carolina funeral procession use?",
+   "options": [
+    "High beams at all times",
+    "Only funeral flags",
+    "Only parking lights",
+    "Headlights and hazard warning signals if equipped"
+   ],
+   "correct_idx": 3,
+   "answer": "Headlights and hazard warning signals if equipped",
+   "quote": "Every vehicle in a funeral procession must have its headlights on, and the\nhazard warning signals must also be on, if so equipped.",
+   "chip": "NC § 4.18 Funeral Processions",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "NC § 4.20",
+   "kind": "recall",
+   "prompt": "What does a vehicle’s speed determine?",
+   "options": [
+    "The distance required to stop",
+    "The legal right-of-way",
+    "Only the amount of fuel used",
+    "The vehicle’s braking system type"
+   ],
+   "correct_idx": 0,
+   "answer": "The distance required to stop",
+   "quote": "The speed at which you drive determines the distance required to stop your\nvehicle.",
+   "chip": "NC § 4.20 Adjusting Your Speed to Driving Conditions",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "NC § 4.21",
+   "kind": "recall",
+   "prompt": "If you must brake in the curve, what must you do?",
+   "options": [
+    "The following requirements must be met: Must have a permanent North Carolina verifiable residence address",
+    "Anytime you plan to slow down, stop, turn, change lanes or pull away from the curb, you should signal your intention",
+    "When you approach an intersection with a stop sign, you must come to a complete stop and yield to the traffic on the through-street",
+    "Apply the brakes gradually until you are sure it is safe to keep continuous pressure on the brake pedal"
+   ],
+   "correct_idx": 3,
+   "answer": "Apply the brakes gradually until you are sure it is safe to keep continuous pressure on the brake pedal",
+   "quote": "If you must brake in the curve, apply the brakes gradually until you are sure\nit is safe to keep continuous pressure on the brake pedal;",
+   "chip": "NC § 4.21 Rounding a Curve",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "NC § 4.24",
+   "kind": "recall",
+   "prompt": "When has a driver failed to pass safely?",
+   "options": [
+    "When the driver returns after clearing the vehicle",
+    "When the driver signals before passing",
+    "When the passed vehicle must slow down to let the driver back in",
+    "When passing takes more than five seconds"
+   ],
+   "correct_idx": 2,
+   "answer": "When the passed vehicle must slow down to let the driver back in",
+   "quote": "You have not passed safely if the vehicle you\nhave passed must slow down to allow you back into your correct lane.",
+   "chip": "NC § 4.24 The Two-Second Rule",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "NC § 4.25",
+   "kind": "recall",
+   "prompt": "When you are being passed, what should you do?",
+   "options": [
+    "The officer will ask for your drivers license and the vehicle registration",
+    "When you are being passed, you are required to help the other driver to pass",
+    "If driving after a rainstorm has just ended, continue to be cautious",
+    "Prepare to turn fast so that you can try to control the vehicle"
+   ],
+   "correct_idx": 1,
+   "answer": "When you are being passed, you are required to help the other driver to pass",
+   "quote": "When you are being passed, you are required to help the other driver to pass.",
+   "chip": "NC § 4.25 When your vehicle is being passed",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "NC § 4.27",
+   "kind": "recall",
+   "prompt": "When one driver is going straight and an oncoming driver wants to turn left in North Carolina, who must wait?",
+   "options": [
+    "If one driver is going straight while the other wants to turn right, the driver who wants to turn must wait",
+    "If one driver is going straight while the other wants to turn left, the driver who wants to turn must wait",
+    "Allow a safe distance between you and the vehicle in front of you (the \"twosecond rule\")",
+    "Upon satisfactory completion of the clinic, three points are deducted from your driving record"
+   ],
+   "correct_idx": 1,
+   "answer": "If one driver is going straight while the other wants to turn left, the driver who wants to turn must wait",
+   "quote": "If one driver is going straight while the other wants to turn left, the driver\nwho wants to turn must wait.",
+   "chip": "NC § 4.27 The law requires that you slow down when you come intersection even if you have the right of way",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "NC § 4.34",
+   "kind": "recall",
+   "prompt": "Where may a vehicle cross railroad tracks?",
+   "options": [
+    "Anywhere if no train is visible",
+    "Only at designated railroad crossings",
+    "Only where the tracks are paved over",
+    "Anywhere the tracks are level with the road"
+   ],
+   "correct_idx": 1,
+   "answer": "Only at designated railroad crossings",
+   "quote": "Railroads are private property and it is illegal and dangerous to drive on or\ncross the tracks except at designated railroad crossings;",
+   "chip": "NC § 4.34 Tips & Reminders",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "NC § 4.41",
+   "kind": "recall",
+   "prompt": "How often should tire air pressure be checked?",
+   "options": [
+    "At least once each month",
+    "Once each year",
+    "Only after a warning light appears",
+    "Only before long trips"
+   ],
+   "correct_idx": 0,
+   "answer": "At least once each month",
+   "quote": "The air pressure of tires must be checked at least once each month.",
+   "chip": "NC § 4.41 Auto Theft Prevention",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "NC § 4.42",
+   "kind": "recall",
+   "prompt": "What muffler requirement applies to motor vehicles?",
+   "options": [
+    "No muffler if the vehicle is electric",
+    "An aftermarket performance muffler",
+    "A muffler in good working order",
+    "A muffler only for highway driving"
+   ],
+   "correct_idx": 2,
+   "answer": "A muffler in good working order",
+   "quote": "Every motor vehicle must have a muffler that is in good working order.",
+   "chip": "NC § 4.42 Muffler and Exhaust System",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "NC § 4.44",
+   "kind": "recall",
+   "prompt": "How loud must a vehicle horn be?",
+   "options": [
+    "As loud as an emergency siren",
+    "Audible only inside the vehicle",
+    "Loud enough for one mile under all conditions",
+    "Loud enough to be heard for at least 200 feet without unreasonable harshness"
+   ],
+   "correct_idx": 3,
+   "answer": "Loud enough to be heard for at least 200 feet without unreasonable harshness",
+   "quote": "The horn must be loud enough to be heard for at least 200 feet, and it\nmust not make any unreasonably loud or harsh sound.",
+   "chip": "NC § 4.44 Drive Green",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "NC § 4.45",
+   "kind": "recall",
+   "prompt": "What should a driver check before signaling a movement?",
+   "options": [
+    "That no other vehicle is signaling",
+    "That the movement can be made safely",
+    "That the radio volume is low",
+    "That the vehicle ahead has accelerated"
+   ],
+   "correct_idx": 1,
+   "answer": "That the movement can be made safely",
+   "quote": "Before\nyou signal, you must first see that your movement can be made safely.",
+   "chip": "NC § 4.45 Defensive Driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "NC § 4.50",
+   "kind": "recall",
+   "prompt": "When you are required to take action, what should you do?",
+   "options": [
+    "When you are required to take action, black-on-orange signs will convey the message far in advance, so you will have enough time to take the action",
+    "Tires with worn tread and those that are under inflated have less grip on the road surface, increasing your chance of hydroplaning",
+    "Research shows that the risk of being involved in a crash increases when the alcohol level is 0.05 percent, and at 0.08 percent, the risk of causing a fatal crash is even greater",
+    "On certain multi-lane highways, a special center lane is reserved exclusively for two-way left-turn movements in both directions"
+   ],
+   "correct_idx": 0,
+   "answer": "When you are required to take action, black-on-orange signs will convey the message far in advance, so you will have enough time to take the action",
+   "quote": "When you are required to take action, black-on-orange signs will convey the\nmessage far in advance, so you will have enough time to take the action.",
+   "chip": "NC § 4.50 It is very important to STAY ALERT in work zones and to be prepared at all times to react safely",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "NC § 4.51",
+   "kind": "recall",
+   "prompt": "Besides wet-weather slowing, what vehicle emergency should a driver be prepared for?",
+   "options": [
+    "A broken radio antenna",
+    "Hydroplaning",
+    "A malfunctioning speedometer",
+    "Engine overheating only"
+   ],
+   "correct_idx": 1,
+   "answer": "Hydroplaning",
+   "quote": "You must also be prepared if\nyour vehicle hydroplanes.",
+   "chip": "NC § 4.51 Sun Glare",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "NC § 4.56",
+   "kind": "recall",
+   "prompt": "If a crash seems likely, what evasive action does the manual recommend?",
+   "options": [
+    "Turn away from oncoming traffic, even if it means leaving the road",
+    "Accelerate directly through the hazard",
+    "Turn toward the larger vehicle",
+    "Stop in the current lane without exception"
+   ],
+   "correct_idx": 0,
+   "answer": "Turn away from oncoming traffic, even if it means leaving the road",
+   "quote": "Crashes\nIf a crash seems likely:\n Sound the horn;\n Keep to the right;\n Turn away from oncoming traffic, even if you must leave the road; and/or\n Drive off the road, into an open field if possible.",
+   "chip": "NC § 4.56 Unusual Emergencies",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "NC § 5.0",
+   "kind": "recall",
+   "prompt": "What is required to obtain a covered no-fee North Carolina identification card?",
+   "options": [
+    "One of the listed qualifying documents in addition to the application requirements",
+    "A paid insurance policy",
+    "A vehicle registration receipt",
+    "A certified driving record in every case"
+   ],
+   "correct_idx": 0,
+   "answer": "One of the listed qualifying documents in addition to the application requirements",
+   "quote": "Table (8) - NO FEE IDs: To obtain an identification card at no charge,\nyou must also include one of the following items with your documents\nfrom tables 1-5.",
+   "chip": "NC § 5.0 Proof of Insurance — Accepted Documents",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "NC § 5.1",
+   "kind": "recall",
+   "prompt": "When liability insurance does not apply in the covered case, what must be signed at the driver-license office?",
+   "options": [
+    "A traffic-court waiver",
+    "A certification of exemption form DL-123A",
+    "A duplicate registration form",
+    "A vehicle power of attorney"
+   ],
+   "correct_idx": 1,
+   "answer": "A certification of exemption form DL-123A",
+   "quote": "In such cases it is required that\na certification of exemption (DL-123A) be signed at the driver license office.",
+   "chip": "NC § 5.1 Liability Insurance Requirement",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "NC § 5.4",
+   "kind": "recall",
+   "prompt": "When may a blood-alcohol-concentration restriction be imposed?",
+   "options": [
+    "Only for drivers over age sixty-five",
+    "Whenever any driver renews online",
+    "When a license is restored following the covered suspension",
+    "Only after a parking violation"
+   ],
+   "correct_idx": 2,
+   "answer": "When a license is restored following the covered suspension",
+   "quote": "A blood alcohol concentration restriction will be required when a license is\nrestored following a suspension for DWI or when a Limited Driving Privilege is\nissued following a DWI conviction.",
+   "chip": "NC § 5.4 Blood Alcohol Concentration Restrictions",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "NC § 5.8",
+   "kind": "recall",
+   "prompt": "Besides proof of ownership, what does North Carolina require before a motor vehicle can be licensed?",
+   "options": [
+    "Proof of manufacturer warranty coverage",
+    "Proof of vehicle inspection for twenty years",
+    "Proof of a completed driving course",
+    "Proof that financial-responsibility requirements are met"
+   ],
+   "correct_idx": 3,
+   "answer": "Proof that financial-responsibility requirements are met",
+   "quote": "In addition to proof of ownership, North Carolina law requires that before a\nmotor vehicle can be licensed, the owner must certify that the vehicle is covered\nby liability insurance.",
+   "chip": "NC § 5.8 Insurance and Financial Responsibility",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "NC § 6.2",
+   "kind": "recall",
+   "prompt": "When must North Carolina motorists use headlights in relation to windshield wipers?",
+   "options": [
+    "Only when wipers are on the highest speed",
+    "Whenever operating windshield wipers as required by conditions",
+    "Only when raining at night",
+    "Only after sunset regardless of weather"
+   ],
+   "correct_idx": 1,
+   "answer": "Whenever operating windshield wipers as required by conditions",
+   "quote": "Windshield Wipers/Headlights\nAll North Carolina motorists are required to use headlights whenever they are\nusing windshield wipers due to inclement weather.",
+   "chip": "NC § 6.2 Driving in Flood Conditions",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "NC § 6.3",
+   "kind": "recall",
+   "prompt": "If you must drive during a snowstorm, what must you do?",
+   "options": [
+    "Farm equipment may be wider than what is visible from behind and may require ample space in both lanes",
+    "LEFT TURN DRIVER'S MANUAL HAND SIGNALS SIGNAL VARIATIONS CYCLISTS USE LEFT TURN RIGHT TURN RIGHT TURN STOP STOP",
+    "On the road, a cyclist traveling ahead of you could lose control when materials such as sand, gravel, wet leaves or water are on the pavement",
+    "Reduce speed, use the windshield wipers and turn on the low-beam headlights"
+   ],
+   "correct_idx": 3,
+   "answer": "Reduce speed, use the windshield wipers and turn on the low-beam headlights",
+   "quote": "If you must drive\nduring a snowstorm, reduce speed, use windshield wipers and turn on the lowbeam headlights.",
+   "chip": "NC § 6.3 Snow and Ice",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "NC § 7.0",
+   "kind": "recall",
+   "prompt": "What interstate-driving preparation does the manual recommend?",
+   "options": [
+    "Rely entirely on following other vehicles",
+    "Plan the trip and decide entry and exit points in advance",
+    "Enter at the nearest ramp without planning",
+    "Choose exits only after passing them"
+   ],
+   "correct_idx": 1,
+   "answer": "Plan the trip and decide entry and exit points in advance",
+   "quote": "When driving on an interstate, follow these rules:\n Plan your trip in advance;\n Be sure to check the vehicle's water, oil, tires and gas before leaving on your trip;\n Decide in advance where you must enter and exit the highway;\n When entering the interstate, use the acceleration lane until your vehicle's speed\nmatches that of the other traffic and then merge safely;\n Keep to the right, use the left lane(s) for passing;\n Do not tailgate.",
+   "chip": "NC § 7.0 Interstate Highways",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0079",
+   "unit_id": "NC § 8.2",
+   "kind": "recall",
+   "prompt": "What must DMV require from a covered person who is not registered in another state?",
+   "options": [
+    "A court conviction record",
+    "A new Social Security number",
+    "A certificate of vehicle ownership",
+    "A signed affidavit as part of the registration process"
+   ],
+   "correct_idx": 3,
+   "answer": "A signed affidavit as part of the registration process",
+   "quote": "If the person is not registered in another state, DMV must require the person\nto sign an affidavit and may issue the card applied for.",
+   "chip": "NC § 8.2 Requirements for Sex Offender Registration Program",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0080",
+   "unit_id": "NC § 8.3",
+   "kind": "recall",
+   "prompt": "What must drivers do when sharing the road with farm equipment?",
+   "options": [
+    "Obey the rules of the road",
+    "Follow within one vehicle length",
+    "Pass immediately without regard to traffic",
+    "Use hazard lights behind all equipment"
+   ],
+   "correct_idx": 0,
+   "answer": "Obey the rules of the road",
+   "quote": "When sharing the road with farm equipment, you must obey the rules of the\nroad.",
+   "chip": "NC § 8.3 Safe Driving Around Farm Equipment",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0081",
+   "unit_id": "NC § 8.4",
+   "kind": "recall",
+   "prompt": "What must you do if the pedal gradually lowers under the pressure of your foot?",
+   "options": [
+    "If the pedal gradually lowers under the pressure of your foot, the hydraulic system must be checked",
+    "Based on your legal presence status, you may be required to present multiple documents",
+    "Allow a safe distance between you and the vehicle in front of you (the \"twosecond rule\")",
+    "The officer will usually explain why they stopped you and may ask you questions"
+   ],
+   "correct_idx": 0,
+   "answer": "If the pedal gradually lowers under the pressure of your foot, the hydraulic system must be checked",
+   "quote": "If the pedal gradually lowers under the pressure of your foot, the hydraulic\nsystem must be checked.",
+   "chip": "NC § 8.4 Vehicle Equipment",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0082",
+   "unit_id": "NC § 8.5",
+   "kind": "recall",
+   "prompt": "What fees must be paid to register a vehicle?",
+   "options": [
+    "Only the inspection fee",
+    "Only a county property tax",
+    "Only a driver-license renewal fee",
+    "The appropriate title and registration fees"
+   ],
+   "correct_idx": 3,
+   "answer": "The appropriate title and registration fees",
+   "quote": "To register a vehicle:\n The owner must complete the required application forms; and\n Pay the appropriate title and registration fees.",
+   "chip": "NC § 8.5 Vehicle Registration",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0083",
+   "unit_id": "NC § 8.6",
+   "kind": "recall",
+   "prompt": "What must a vehicle owner do when registration expires?",
+   "options": [
+    "Renew it by submitting the required renewal and payment",
+    "Wait for automatic renewal",
+    "Transfer ownership to avoid renewal",
+    "Register it only after receiving a citation"
+   ],
+   "correct_idx": 0,
+   "answer": "Renew it by submitting the required renewal and payment",
+   "quote": "Upon expiration of vehicle registration, the vehicle's owner must renew the\nregistration by submitting a renewal application and paying the appropriate\nregistration fee.",
+   "chip": "NC § 8.6 Vehicle Registration Renewal",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0084",
+   "unit_id": "NC § 8.8",
+   "kind": "recall",
+   "prompt": "What inspection must a North Carolina vehicle pass as applicable?",
+   "options": [
+    "An inspection only when sold",
+    "The required safety-only or safety-and-emissions inspection",
+    "Only a cosmetic inspection",
+    "Only a tire inspection"
+   ],
+   "correct_idx": 1,
+   "answer": "The required safety-only or safety-and-emissions inspection",
+   "quote": "In North Carolina a vehicle must pass the required safety-only inspection\nor safety and emissions inspection before it can be registered and the license\ntag renewed.",
+   "chip": "NC § 8.8 Vehicle Emissions & Safety Inspection",
+   "section": "vehicle"
+  }
+ ]
+}

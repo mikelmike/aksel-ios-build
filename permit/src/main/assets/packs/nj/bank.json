@@ -1,0 +1,1717 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "nj_driver_handbook",
+ "sections": {
+  "license": 16,
+  "signs": 7,
+  "rules": 17,
+  "driver": 15,
+  "conditions": 11,
+  "freeway": 10,
+  "vehicle": 13,
+  "laws": 11
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "NJ § 1.1",
+   "kind": "recall",
+   "prompt": "How long does a motorist have to report a legal name change, such as from marriage or divorce, to the MVC?",
+   "options": [
+    "Within two weeks",
+    "Within 30 days",
+    "Within one week",
+    "Within 60 days"
+   ],
+   "correct_idx": 0,
+   "answer": "Within two weeks",
+   "quote": "• A motorist who legally changes their name (marriage, divorce, order of court) must report the change to the MVC within two weeks. (N.J.S.A.",
+   "chip": "NJ § 1.1 Laws Governing Driver Licenses & License Types",
+   "section": "license"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "NJ § 1.2",
+   "kind": "recall",
+   "prompt": "What must all ID documents be for the 6-point ID & REAL ID process in New Jersey?",
+   "options": [
+    "unlaminated, original, or certified copies, in English and have the required state or municipal seal",
+    "unlaminated, original, or certified copies, in English and do not need a state or municipal seal",
+    "unlaminated, original, or certified copies, in any language and have the required state or municipal seal",
+    "laminated, original, or certified copies, in English and have the required state or municipal seal"
+   ],
+   "correct_idx": 0,
+   "answer": "unlaminated, original, or certified copies, in English and have the required state or municipal seal",
+   "quote": "All ID documents must be unlaminated, original, or certified copies, in English and have the required state or municipal seal. Certified copies of NJ records are available from the municipality that originally issued them and from the State Bureau of Vital Statistics at www.nj.gov/health/vital or (609) 292-4087.",
+   "chip": "NJ § 1.2 Identity Verification, 6-Point ID & REAL ID",
+   "section": "license"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "NJ § 1.4",
+   "kind": "recall",
+   "prompt": "What is the New Jersey rule for sight in one eye only?",
+   "options": [
+    "For sight in one eye only, that eye must meet the 20/70 rule and the applicant must have documentation signed by a licensed physician",
+    "For sight in one eye only, that eye must meet the 20/50 rule and the applicant must have documentation signed by a licensed physician",
+    "TRAFFIC CIRCLE There are no set rules for driving into, around and out of a traffic circle in New Jersey",
+    "For sight in one eye only, that eye must meet the 20/30 rule and the applicant must have documentation signed by a licensed physician"
+   ],
+   "correct_idx": 1,
+   "answer": "For sight in one eye only, that eye must meet the 20/50 rule and the applicant must have documentation signed by a licensed physician",
+   "quote": "For sight in one eye only, that eye must meet the 20/50 rule and the applicant must have documentation signed by a licensed physician.",
+   "chip": "NJ § 1.4 Driver Testing, Vision & Knowledge Test",
+   "section": "license"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "NJ § 1.6",
+   "kind": "recall",
+   "prompt": "What must happen to a motorist charged with an alcohol-related traffic offense in New Jersey?",
+   "options": [
+    "They must be detained at an Intoxicated Driver Resource Center (IDRC).",
+    "They can choose to avoid detention by paying a fine.",
+    "They are only required to attend an education program if they are a first-time offender.",
+    "They are only detained if they refuse to take a breathalyzer test."
+   ],
+   "correct_idx": 0,
+   "answer": "They must be detained at an Intoxicated Driver Resource Center (IDRC).",
+   "quote": "Intoxicated Driver Resource Center (IDRC) State law requires that any motorist charged with an alcohol-related traffic offense must be detained at an IDRC. Each of New Jersey’s 21 counties has an IDRC where first- and third-time offenders are detained.",
+   "chip": "NJ § 1.6 Motor Vehicle Violations & Driver Programs",
+   "section": "license"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "NJ § 1.7",
+   "kind": "recall",
+   "prompt": "How long must a convicted or administratively suspended motorist pay a prescribed dollar amount for surcharges?",
+   "options": [
+    "For one year",
+    "For two years",
+    "For three years",
+    "For five years"
+   ],
+   "correct_idx": 2,
+   "answer": "For three years",
+   "quote": "Convicted or administratively suspended motorists must pay a prescribed dollar amount each year for three years.",
+   "chip": "NJ § 1.7 Surcharges, Point System & Moving Violation Points",
+   "section": "license"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "NJ § 2.2",
+   "kind": "recall",
+   "prompt": "When may a motorist legally pass on a road with yellow solid and dashed lines?",
+   "options": [
+    "When the solid line is on the motorist's side",
+    "Before the yellow dashed lines become solid",
+    "When the motorist is driving slowly",
+    "After the yellow dashed lines become solid"
+   ],
+   "correct_idx": 1,
+   "answer": "Before the yellow dashed lines become solid",
+   "quote": "A pass must be completed before the yellow dashed lines become solid.",
+   "chip": "NJ § 2.2 Traffic Signs, Shapes, Colors & Work Zones",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "NJ § 3.1",
+   "kind": "recall",
+   "prompt": "When starting the engine, what should a motorist do to ensure their path is clear?",
+   "options": [
+    "Rely only on the rearview mirrors to check for obstacles.",
+    "Check the outside mirror for the tip of the driver-side front door handle.",
+    "Ignore pedestrians and cyclists since they are not in the mirror.",
+    "Make sure their path is clear by turning and looking back."
+   ],
+   "correct_idx": 3,
+   "answer": "Make sure their path is clear by turning and looking back.",
+   "quote": "After starting the engine, a motorist should make sure their path is clear by turning and looking back. A motorist should not depend on rearview mirrors.",
+   "chip": "NJ § 3.1 Starting, Steering, Stopping Distances & Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "NJ § 3.3",
+   "kind": "recall",
+   "prompt": "What must a motorist do when approaching a single solid white line at an intersection?",
+   "options": [
+    "Drive over the line and proceed with caution",
+    "Signal other drivers and continue through the intersection",
+    "Accelerate to clear the intersection quickly",
+    "Stop behind the line for a traffic signal or sign"
+   ],
+   "correct_idx": 3,
+   "answer": "Stop behind the line for a traffic signal or sign",
+   "quote": "A single solid white line across a road at an intersection means that a motorist must stop behind the line for a traffic signal or sign.",
+   "chip": "NJ § 3.3 Passing, Keeping Right, Yielding & Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "NJ § 3.4",
+   "kind": "recall",
+   "prompt": "What should a motorist do when a yellow light follows a green light and they are far enough from the intersection to stop safely?",
+   "options": [
+    "Continue through the intersection without stopping",
+    "Stop before entering the intersection",
+    "Turn on hazard lights and wait for the light to change",
+    "Speed up to clear the intersection quickly"
+   ],
+   "correct_idx": 1,
+   "answer": "Stop before entering the intersection",
+   "quote": "When a yellow light follows a green light, a motorist must stop before entering the intersection, unless yellow appears when the vehicle is too close to stop safely. If the light changes while a driver is already in the intersection, he/ she should go through with caution.",
+   "chip": "NJ § 3.4 Turning Regulations & Parking Prohibitions",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "NJ § 3.5",
+   "kind": "recall",
+   "prompt": "When driving at night or in low-visibility conditions, what should a driver do to ensure safety?",
+   "options": [
+    "Assume pedestrians will see you",
+    "Ignore visibility conditions",
+    "Increase speed to see better",
+    "Reduce speed and increase alertness"
+   ],
+   "correct_idx": 3,
+   "answer": "Reduce speed and increase alertness",
+   "quote": "Drivers must reduce speed and increase alertness when traveling after dark or in low-visibility conditions. Pedestrians should face traffic when walking along roadways without sidewalks and use reflective or light-colored clothing at night.",
+   "chip": "NJ § 3.5 Sharing the Road: Pedestrians, Bicycles & Motorcycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "NJ § 3.6",
+   "kind": "recall",
+   "prompt": "What is the maximum speed a moped driver may legally travel on public roadways in New Jersey?",
+   "options": [
+    "25 mph",
+    "30 mph",
+    "40 mph",
+    "50 mph"
+   ],
+   "correct_idx": 0,
+   "answer": "25 mph",
+   "quote": "Moped drivers may not exceed 25 mph, must follow all traffic signs and signals, and drive on the right side of the road with the flow of traffic.",
+   "chip": "NJ § 3.6 Sharing the Road: Large Trucks, Buses & Animals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "NJ § 4.2",
+   "kind": "recall",
+   "prompt": "What rule applies to the use of a cellular telephone by a graduated driver license (GDL) holder while driving?",
+   "options": [
+    "A GDL holder may not use a handheld or handsfree cellular telephone when behind the wheel.",
+    "A GDL holder may use a handsfree device at any time while driving.",
+    "A GDL holder may use a cellular telephone only when the vehicle is stopped.",
+    "A GDL holder may use a handheld device if the phone is mounted on the dashboard."
+   ],
+   "correct_idx": 0,
+   "answer": "A GDL holder may not use a handheld or handsfree cellular telephone when behind the wheel.",
+   "quote": "A graduated driver license (GDL) holder may not use a handheld or handsfree cellular telephone, or any other handheld electronic device, when behind the wheel. Doing so is a violation of GDL restrictions.",
+   "chip": "NJ § 4.2 Following Distances & Cellular Telephones",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "NJ § 6.2",
+   "kind": "recall",
+   "prompt": "When being passed by another vehicle, what should a motorist do to make the pass easier?",
+   "options": [
+    "Speed up to make the pass quicker",
+    "Ignore the passing vehicle and continue at the same speed",
+    "Stay in the proper lane and slow down",
+    "Change lanes abruptly to signal the passing vehicle"
+   ],
+   "correct_idx": 2,
+   "answer": "Stay in the proper lane and slow down",
+   "quote": "Stay in the proper lane and slow down to make the pass easier for the other motorist. Return to normal speed after the passing vehicle is well ahead.",
+   "chip": "NJ § 6.2 Road Conditions, Reduced Visibility & Night Driving",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "NJ § 7.3",
+   "kind": "recall",
+   "prompt": "When making a lane change, what should a driver do first?",
+   "options": [
+    "Glance at the dashboard",
+    "Check the speedometer",
+    "Look in the rearview mirror",
+    "Signal immediately before moving"
+   ],
+   "correct_idx": 2,
+   "answer": "Look in the rearview mirror",
+   "quote": "When a lane change must be made, look in the rearview mirror. Glance behind to check blind spots.",
+   "chip": "NJ § 7.3 Highway Lane Changes, Passing & Driving Situations",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "NJ § 8.1",
+   "kind": "recall",
+   "prompt": "How long is a special learner permit valid for in New Jersey?",
+   "options": [
+    "Six months",
+    "One year",
+    "Three years",
+    "Two years"
+   ],
+   "correct_idx": 3,
+   "answer": "Two years",
+   "quote": "The instructor must purchase the permit, which is valid for two years.",
+   "chip": "NJ § 8.1 Graduated Driver License (GDL) Program & Restrictions",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "NJ § 8.2",
+   "kind": "recall",
+   "prompt": "When should an infant seat never be used facing forward?",
+   "options": [
+    "When the child is under 1 year old",
+    "If the child weighs over 20 pounds",
+    "If the car seat is more than 5 years old",
+    "Once the child has reached the appropriate weight"
+   ],
+   "correct_idx": 3,
+   "answer": "Once the child has reached the appropriate weight",
+   "quote": "While some seats are designed to be used facing forward, once a child has reached the appropriate weight, an infant seat must never be faced forward. To do so would be extremely dangerous.",
+   "chip": "NJ § 8.2 Seat Belt Law, Car Seats, Child Passenger Safety & Air Bags",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "NJ § 2.1",
+   "kind": "recall",
+   "prompt": "You approach an intersection where the traffic signal is not working and no one is directing traffic. What should you do?",
+   "options": [
+    "Stop and treat it as a four-way stop sign",
+    "Continue through the intersection without stopping",
+    "Follow the green arrow if it is showing",
+    "Ignore the situation and proceed as usual"
+   ],
+   "correct_idx": 0,
+   "answer": "Stop and treat it as a four-way stop sign",
+   "quote": "Stop if a signal does not have any of its bulbs working and no one is directing traffic. It is considered a four-way stop sign. Look left and right.",
+   "chip": "NJ § 2.1 Traffic Signals & Police Directions",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "NJ § 6.1",
+   "kind": "recall",
+   "prompt": "When must a driver use headlights?",
+   "options": [
+    "When parked in a business zone for more than 30 minutes",
+    "When driving in heavy traffic during the day",
+    "When the vehicle's windshield wipers are in use",
+    "When visibility is 500 feet or less"
+   ],
+   "correct_idx": 3,
+   "answer": "When visibility is 500 feet or less",
+   "quote": "Headlights must be used between one-half hour after sunset and one-half hour before sunrise. Headlights must also be used when visibility is 500 feet or less, when using windshield wipers (during rain, snow, and ice) or when encountering fog, mist, smoke, or other factors that reduce visibility.",
+   "chip": "NJ § 6.1 Using Headlights",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "NJ § 7.1",
+   "kind": "recall",
+   "prompt": "When entering a highway through an acceleration lane, what must a motorist do before merging into the main traffic flow?",
+   "options": [
+    "Signal other drivers to slow down before entering the main road.",
+    "Speed up immediately to match the flow of traffic without checking for other vehicles.",
+    "Yield to traffic already traveling on the main road before moving into the proper lane.",
+    "Assume that all vehicles on the main road will stop to let them merge safely."
+   ],
+   "correct_idx": 2,
+   "answer": "Yield to traffic already traveling on the main road before moving into the proper lane.",
+   "quote": "A motorist must yield to traffic already traveling on the main road before moving into the proper lane.",
+   "chip": "NJ § 7.1 Entering & Leaving Highways, Parkways & Turnpikes",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "NJ § 7.1",
+   "kind": "recall",
+   "prompt": "When entering a highway, parkway, or turnpike, what should a driver do when leaving the acceleration lane?",
+   "options": [
+    "Come to a complete stop before merging",
+    "Ignore advisory speed limits if traffic is moving quickly",
+    "Speed up to the flow of traffic",
+    "Yield to traffic only if there is no other vehicle nearby"
+   ],
+   "correct_idx": 2,
+   "answer": "Speed up to the flow of traffic",
+   "quote": "• Speed up to the flow of traffic when leaving the acceleration lane.",
+   "chip": "NJ § 7.1 Entering & Leaving Highways, Parkways & Turnpikes",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "NJ § 5.1",
+   "kind": "recall",
+   "prompt": "Under New Jersey law, when would a motorist be subject to double fines for speeding?",
+   "options": [
+    "If they exceed the 55 mph speed limit by 15 mph or more",
+    "If they exceed the 65 mph speed limit by 10 mph or more",
+    "If they exceed the 35 mph speed limit by 5 mph or more",
+    "If they exceed the 25 mph speed limit by 20 mph or more"
+   ],
+   "correct_idx": 1,
+   "answer": "If they exceed the 65 mph speed limit by 10 mph or more",
+   "quote": "Motorists pay double fines for exceeding the 65 mph limit by 10 miles per hour or more. Double fines also apply to most other moving violations committed in a 65 mph zone.",
+   "chip": "NJ § 5.1 Speed Control & Safe Corridors",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "NJ § 4.1",
+   "kind": "recall",
+   "prompt": "Which of the following is a common cause of inattention that can lead to a crash, especially for teen drivers?",
+   "options": [
+    "Listening to music or adjusting the radio while driving",
+    "Keeping both hands on the steering wheel at all times",
+    "Eating a sandwich while driving on the highway",
+    "Wearing a seatbelt properly before starting the car"
+   ],
+   "correct_idx": 0,
+   "answer": "Listening to music or adjusting the radio while driving",
+   "quote": "• Selecting music, playlists, or streaming content",
+   "chip": "NJ § 4.1 Defensive Driving, Aggressive Driving, Distractions & Fatigue",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "NJ § 8.1",
+   "kind": "recall",
+   "prompt": "What is a requirement for a New Jersey driver who is 16 years old and applying for a Special Learner Permit?",
+   "options": [
+    "Must have completed one year of unsupervised driving",
+    "Must have a parent or guardian sign consent",
+    "Must pass the MVC’s road test",
+    "Must be at least 18 years old"
+   ],
+   "correct_idx": 1,
+   "answer": "Must have a parent or guardian sign consent",
+   "quote": "• Must have signed parent or guardian consent",
+   "chip": "NJ § 8.1 Graduated Driver License (GDL) Program & Restrictions",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "NJ § 8.1",
+   "kind": "recall",
+   "prompt": "What is a requirement for someone under 18 years of age who is practicing supervised driving as part of the GDL program in New Jersey?",
+   "options": [
+    "Having a blue GDL decal attached to the vehicle while driving.",
+    "Obtaining parent or guardian consent before starting supervised driving.",
+    "Passing the MVC’s road test before completing any supervised driving.",
+    "Practicing unsupervised driving for at least one year before obtaining a license."
+   ],
+   "correct_idx": 1,
+   "answer": "Obtaining parent or guardian consent before starting supervised driving.",
+   "quote": "• Must obtain parent or guardian consent if you are under 18 years of age STEP 2 Practice Supervised Driving",
+   "chip": "NJ § 8.1 Graduated Driver License (GDL) Program & Restrictions",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "NJ § 3.1",
+   "kind": "recall",
+   "prompt": "When adjusting the outside mirror to reduce blind spots, a motorist should be able to see which part of the vehicle in the lower right of the mirror?",
+   "options": [
+    "The rear license plate of the vehicle",
+    "The tip of the driver-side front door handle",
+    "The passenger-side front door handle",
+    "The back of the driver's head"
+   ],
+   "correct_idx": 1,
+   "answer": "The tip of the driver-side front door handle",
+   "quote": "The outside mirror should be adjusted so that the motorist can see the tip of the driver-side front door handle in the lower right of the mirror. This will allow the motorist to see part of the lanes of traffic to the left and rear the vehicle.",
+   "chip": "NJ § 3.1 Starting, Steering, Stopping Distances & Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "NJ § 2.2",
+   "kind": "recall",
+   "prompt": "What must a driver do when encountering a railroad crossing sign shaped like an X with black wording on a white background?",
+   "options": [
+    "Yield to trains and proceed only when it is safe to do so.",
+    "Stop completely and wait for the train to pass before moving forward.",
+    "Accelerate through the crossing as quickly as possible.",
+    "Ignore the sign since it only applies to trucks."
+   ],
+   "correct_idx": 0,
+   "answer": "Yield to trains and proceed only when it is safe to do so.",
+   "quote": "• CROSS BUCK X-shaped railroad crossing sign with black wording on a white background means the same as a Yield sign. Motorists must always yield the right-of-way to trains. Trains cannot swerve to avoid motorists.",
+   "chip": "NJ § 2.2 Traffic Signs, Shapes, Colors & Work Zones",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "NJ § 6.2",
+   "kind": "recall",
+   "prompt": "At night, a motorist should always be sure the vehicle can stop within the distance that they see ahead. Based on this rule, which of the following is the most accurate statement about driving at night?",
+   "options": [
+    "A motorist should increase speed at night to compensate for reduced visibility.",
+    "A motorist should drive at the same speed as during the day, as visibility is not significantly affected.",
+    "A motorist should drive at a speed where they can stop within the range of their headlights.",
+    "A motorist should rely on the vehicle's high beams to see far ahead and drive at normal speeds."
+   ],
+   "correct_idx": 2,
+   "answer": "A motorist should drive at a speed where they can stop within the range of their headlights.",
+   "quote": "A motorist should always be sure the vehicle can stop within the distance that they see ahead. A motorist should always consider the following factors when driving at night:",
+   "chip": "NJ § 6.2 Road Conditions, Reduced Visibility & Night Driving",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "NJ § 6.2",
+   "kind": "recall",
+   "prompt": "When a motorist is being passed by another vehicle, what should they do to help the passing vehicle complete the maneuver safely?",
+   "options": [
+    "Move to the right lane and signal the passing vehicle.",
+    "Stay in the proper lane and slow down slightly.",
+    "Speed up to make room for the passing vehicle.",
+    "Change lanes abruptly to allow the passing vehicle to move ahead."
+   ],
+   "correct_idx": 1,
+   "answer": "Stay in the proper lane and slow down slightly.",
+   "quote": "Stay in the proper lane and slow down to make the pass easier for the other motorist. Return to normal speed after the passing vehicle is well ahead.",
+   "chip": "NJ § 6.2 Road Conditions, Reduced Visibility & Night Driving",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "NJ § 7.2",
+   "kind": "recall",
+   "prompt": "When entering an expressway through a weave lane, what should a driver do to avoid conflicts with other vehicles?",
+   "options": [
+    "Accelerate quickly to merge into traffic.",
+    "Signal early and change lanes immediately.",
+    "Yield to vehicles exiting the expressway.",
+    "Ignore other vehicles and proceed with caution."
+   ],
+   "correct_idx": 2,
+   "answer": "Yield to vehicles exiting the expressway.",
+   "quote": "The motorist entering from the entrance ramp must yield the right-of-way to the motorist leaving the expressway.",
+   "chip": "NJ § 7.2 Special Highway Conditions, Curves & Interchanges",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "NJ § 8.2",
+   "kind": "recall",
+   "prompt": "Under New Jersey law, who is responsible for ensuring that all passengers under the age of 18 are wearing a seatbelt?",
+   "options": [
+    "Front-seat passengers 18 years of age and over are responsible for ensuring all passengers under the age of 18 are wearing seatbelts.",
+    "The driver is responsible for ensuring all passengers under the age of 18 are wearing a seatbelt.",
+    "Only the passengers under the age of 18 are responsible for wearing their own seatbelts.",
+    "The responsibility for ensuring passengers under 18 wear seatbelts falls on the vehicle's owner, not the driver."
+   ],
+   "correct_idx": 1,
+   "answer": "The driver is responsible for ensuring all passengers under the age of 18 are wearing a seatbelt.",
+   "quote": "The driver is responsible for all passengers under age 18. Front-seat passengers 18 years of age and over are responsible for themselves.",
+   "chip": "NJ § 8.2 Seat Belt Law, Car Seats, Child Passenger Safety & Air Bags",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "NJ § 5.1",
+   "kind": "recall",
+   "prompt": "When driving on a highway with a 65 mph speed limit, under what condition would a driver be subject to double fines for speeding?",
+   "options": [
+    "If the driver exceeds the speed limit by 15 mph or more",
+    "If the driver exceeds the speed limit by 5 mph or more",
+    "If the driver exceeds the speed limit by 10 mph or more",
+    "If the driver exceeds the speed limit by 20 mph or more"
+   ],
+   "correct_idx": 2,
+   "answer": "If the driver exceeds the speed limit by 10 mph or more",
+   "quote": "Motorists pay double fines for exceeding the 65 mph limit by 10 miles per hour or more. Double fines also apply to most other moving violations committed in a 65 mph zone.",
+   "chip": "NJ § 5.1 Speed Control & Safe Corridors",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "NJ § 5.1",
+   "kind": "recall",
+   "prompt": "Under what condition is it especially dangerous to drive at higher speeds?",
+   "options": [
+    "When visibility is limited",
+    "When driving on a highway with no pedestrians",
+    "When the weather is clear and dry",
+    "When traffic is moving slowly"
+   ],
+   "correct_idx": 0,
+   "answer": "When visibility is limited",
+   "quote": "• When visibility is limited. Speed is especially dangerous in areas where pedestrians may be present. Even small increases in speed significantly raise the risk of severe injury or death in a crash.",
+   "chip": "NJ § 5.1 Speed Control & Safe Corridors",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "NJ § 2.1",
+   "kind": "recall",
+   "prompt": "You approach a traffic signal with a flashing red light. What should you do?",
+   "options": [
+    "Slow down and proceed with care, as if it were a flashing amber light.",
+    "Ignore the light and treat it as a regular green light.",
+    "Continue through the intersection without stopping.",
+    "Stop and yield to traffic and pedestrians. Go only when safe."
+   ],
+   "correct_idx": 3,
+   "answer": "Stop and yield to traffic and pedestrians. Go only when safe.",
+   "quote": "FLASHING RED LIGHT\n\nStop. Yield to traffic and pedestrians. Go only when safe. Flashing red lights at railroad crossings indicate an approaching train.",
+   "chip": "NJ § 2.1 Traffic Signals & Police Directions",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "NJ § 4.1",
+   "kind": "recall",
+   "prompt": "When driving in a city during rush hour, what should a motorist do to help ensure safe and courteous driving?",
+   "options": [
+    "Signal intentions only if another motorist is directly behind them.",
+    "Use the horn frequently to express frustration with traffic.",
+    "Make sudden lane changes to move ahead of slow traffic.",
+    "Stay patient and avoid making quick turns or lane changes."
+   ],
+   "correct_idx": 3,
+   "answer": "Stay patient and avoid making quick turns or lane changes.",
+   "quote": "A motorist should always be patient in town or city traffic and try not to make quick turns or lane changes. Do not let rush hour traffic become irritating.",
+   "chip": "NJ § 4.1 Defensive Driving, Aggressive Driving, Distractions & Fatigue",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "NJ § 4.1",
+   "kind": "recall",
+   "prompt": "What should a driver do if they are angry or excited while driving?",
+   "options": [
+    "Take time to cool off before continuing to drive.",
+    "Drive faster to release tension and frustration.",
+    "Ignore the emotions and continue driving as usual.",
+    "Make sudden lane changes to express frustration."
+   ],
+   "correct_idx": 0,
+   "answer": "Take time to cool off before continuing to drive.",
+   "quote": "If a motorist is angry or excited, they should take time to cool off. Aggressive driving is a progression of unlawful driving actions including, but not limited to, unexpectedly altering the speed of a vehicle, making improper or erratic traffic lane changes, disregarding traffic control devices, failing to yield the right of way and following another vehicle too closely.",
+   "chip": "NJ § 4.1 Defensive Driving, Aggressive Driving, Distractions & Fatigue",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "NJ § 6.1",
+   "kind": "recall",
+   "prompt": "Under what condition must a driver in New Jersey use headlights?",
+   "options": [
+    "When visibility is 500 feet or less",
+    "When driving on a highway with no other vehicles",
+    "When the vehicle is parked on the side of the road",
+    "When the temperature is below freezing"
+   ],
+   "correct_idx": 0,
+   "answer": "When visibility is 500 feet or less",
+   "quote": "Headlights must be used between one-half hour after sunset and one-half hour before sunrise. Headlights must also be used when visibility is 500 feet or less, when using windshield wipers (during rain, snow, and ice) or when encountering fog, mist, smoke, or other factors that reduce visibility.",
+   "chip": "NJ § 6.1 Using Headlights",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "NJ § 6.1",
+   "kind": "recall",
+   "prompt": "When another vehicle is approaching with high beams, what should a motorist do?",
+   "options": [
+    "Flash high beams at the approaching motorist.",
+    "Look to the right of the road until the vehicle passes.",
+    "Turn on dim beams and continue driving straight ahead.",
+    "Speed up to reduce the time exposed to the high beams."
+   ],
+   "correct_idx": 1,
+   "answer": "Look to the right of the road until the vehicle passes.",
+   "quote": "If a vehicle is approaching with high beams, a motorist should look to the right of the road until the vehicle passes. Never flash high beams at an approaching motorist.",
+   "chip": "NJ § 6.1 Using Headlights",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "NJ § 1.1",
+   "kind": "recall",
+   "prompt": "What is a requirement for applicants under 18 years of age applying for a New Jersey driver license?",
+   "options": [
+    "They must provide documentation verifying their presence in the United States is authorized under federal law.",
+    "They must provide proof of a New Jersey residential address and six points of identification.",
+    "They must complete the Graduated Driver License (GDL) Program before applying.",
+    "They must present a completed consent form signed by a parent or guardian."
+   ],
+   "correct_idx": 3,
+   "answer": "They must present a completed consent form signed by a parent or guardian.",
+   "quote": "• All applicants applying for a New Jersey driver license who are under 18 years of age must present a completed consent form signed by a parent or guardian. (N.J.S.A.",
+   "chip": "NJ § 1.1 Laws Governing Driver Licenses & License Types",
+   "section": "license"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "NJ § 1.1",
+   "kind": "recall",
+   "prompt": "What is the minimum age required to obtain a standard driver permit in New Jersey for a Class D motor vehicle?",
+   "options": [
+    "17 years old",
+    "16 years old",
+    "18 years old",
+    "21 years old"
+   ],
+   "correct_idx": 1,
+   "answer": "16 years old",
+   "quote": "Expiration: 4 Years Minimum Age: 17 (Permit: 16) Permit Fee: $10 + $4 Red reflectorized decals License Fee: $63 Test(s) Required:",
+   "chip": "NJ § 1.1 Laws Governing Driver Licenses & License Types",
+   "section": "license"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "NJ § 1.1",
+   "kind": "recall",
+   "prompt": "What is the minimum age requirement for a person to obtain a Boat License in New Jersey?",
+   "options": [
+    "18 years of age and older",
+    "15 years of age and older",
+    "16 years of age and older",
+    "21 years of age and older"
+   ],
+   "correct_idx": 2,
+   "answer": "16 years of age and older",
+   "quote": "Boat License (Standard/REAL ID endorsements only) For individuals 16 years of age and older, who operate a motorboat on fresh, non-tidal waters, such as lakes, creeks, or rivers, that are not affected by tidal conditions.",
+   "chip": "NJ § 1.1 Laws Governing Driver Licenses & License Types",
+   "section": "license"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "NJ § 3.1",
+   "kind": "recall",
+   "prompt": "According to New Jersey law, how long can a vehicle legally idle without violating the law in most situations?",
+   "options": [
+    "Ten minutes or less",
+    "Five minutes or less",
+    "Three minutes or less",
+    "As long as needed for convenience"
+   ],
+   "correct_idx": 2,
+   "answer": "Three minutes or less",
+   "quote": "New Jersey law requires all motorists to restrict vehicle idling to three minutes or less. (N.J.A.C.",
+   "chip": "NJ § 3.1 Starting, Steering, Stopping Distances & Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "NJ § 3.1",
+   "kind": "recall",
+   "prompt": "When should a motorist activate their turn signal before making a turn?",
+   "options": [
+    "At least 100 feet before turning",
+    "Only after starting the turn",
+    "At least 50 feet before turning",
+    "As soon as they begin to turn"
+   ],
+   "correct_idx": 0,
+   "answer": "At least 100 feet before turning",
+   "quote": "A motorist should put on the turn signal at least 100 feet before turning and be sure to cancel the signal after making a turn.",
+   "chip": "NJ § 3.1 Starting, Steering, Stopping Distances & Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "NJ § 8.1",
+   "kind": "recall",
+   "prompt": "What is a requirement for obtaining a Special Learner Permit in New Jersey?",
+   "options": [
+    "Must be at least 16 years old and have a parent or guardian's signed consent",
+    "Must be at least 18 years old and have passed the MVC's knowledge test",
+    "Must be at least 16 years old and have a valid driver's license",
+    "Must be at least 17 years old and have completed a driver training course"
+   ],
+   "correct_idx": 0,
+   "answer": "Must be at least 16 years old and have a parent or guardian's signed consent",
+   "quote": "• Must be at least 16 years old",
+   "chip": "NJ § 8.1 Graduated Driver License (GDL) Program & Restrictions",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "NJ § 8.1",
+   "kind": "recall",
+   "prompt": "What must a driver do before being allowed to use an examination permit for practice driving?",
+   "options": [
+    "Have the permit validated at an MVC Driver Testing Center",
+    "Complete 50 hours of supervised driving with an adult",
+    "Be at least 18 years old and pay the required fee",
+    "Attach red GDL decals to the vehicle before driving"
+   ],
+   "correct_idx": 0,
+   "answer": "Have the permit validated at an MVC Driver Testing Center",
+   "quote": "Note: Permit may not be used for practice driving until validated at an MVC Driver Testing Center.",
+   "chip": "NJ § 8.1 Graduated Driver License (GDL) Program & Restrictions",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "NJ § 5.2",
+   "kind": "recall",
+   "prompt": "When approaching a railroad crossing with flashing red lights and a lowered gate, what must a motorist do?",
+   "options": [
+    "Stop at least 15 feet from the railroad crossing until the signals stop.",
+    "Speed up to cross before the gate fully lowers.",
+    "Stop only if a train is clearly visible on the tracks.",
+    "Continue driving slowly across the tracks if no train is visible."
+   ],
+   "correct_idx": 0,
+   "answer": "Stop at least 15 feet from the railroad crossing until the signals stop.",
+   "quote": "A motorist must stop at least 15 feet from a railroad crossing when there are flashing red lights, ringing bells, descending or lowered gates, or flag signals. Flashing red lights, ringing bells, descending gates or gates that have already been lowered indicate that a train is coming, and a motorist must stop.",
+   "chip": "NJ § 5.2 Stopping for School Buses, Emergency Vehicles & Move Over",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "NJ § 5.2",
+   "kind": "recall",
+   "prompt": "When approaching a school bus that has stopped with its red lights on, what must a motorist do?",
+   "options": [
+    "Stop at least 25 feet away from the bus and wait until the lights are turned off before proceeding.",
+    "Slow to 10 mph and pass the bus if there is a safety island or raised median between lanes.",
+    "Pass the bus at any speed if it is stopped in front of a school.",
+    "Continue driving normally if the bus is on a privately maintained road."
+   ],
+   "correct_idx": 0,
+   "answer": "Stop at least 25 feet away from the bus and wait until the lights are turned off before proceeding.",
+   "quote": "When a school bus stops, all motorists traveling behind or approaching the bus must stop their vehicles at least 25 feet away. A motorist should only proceed after the bus signals have been turned off and even then, they must watch for children or persons who have developmental disabilities.",
+   "chip": "NJ § 5.2 Stopping for School Buses, Emergency Vehicles & Move Over",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "NJ § 5.2",
+   "kind": "recall",
+   "prompt": "When a law enforcement officer approaches your vehicle during a traffic stop in New Jersey, what should you do to ensure a safe and efficient interaction?",
+   "options": [
+    "Keep your hands visible at all times, preferably by placing them on the steering wheel.",
+    "Argue with the officer about the reason for the stop.",
+    "Immediately reach for your glove compartment to retrieve your license without being asked.",
+    "Turn off your interior light to avoid distracting the officer."
+   ],
+   "correct_idx": 0,
+   "answer": "Keep your hands visible at all times, preferably by placing them on the steering wheel.",
+   "quote": "• Keep your hands visible at all times, preferably by placing them on the steering wheel.",
+   "chip": "NJ § 5.2 Stopping for School Buses, Emergency Vehicles & Move Over",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "NJ § 2.2",
+   "kind": "recall",
+   "prompt": "What does a white square with a red circle that has a white band across the center and the words 'DO NOT ENTER' indicate in New Jersey?",
+   "options": [
+    "It shows the correct direction a motorist must take in a lane.",
+    "It marks the travel route to services and terminals for all vehicles.",
+    "It marks routes and ramps where trucks are prohibited from traveling.",
+    "It indicates the start of a designated route for trucks."
+   ],
+   "correct_idx": 2,
+   "answer": "It marks routes and ramps where trucks are prohibited from traveling.",
+   "quote": "• Red Marks the routes and ramps where trucks are prohibited; also marks the end of designated routes.",
+   "chip": "NJ § 2.2 Traffic Signs, Shapes, Colors & Work Zones",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "NJ § 2.2",
+   "kind": "recall",
+   "prompt": "What color and shape is a sign that warns drivers of construction and maintenance work in New Jersey?",
+   "options": [
+    "Orange and diamond-shaped",
+    "Red and octagon-shaped",
+    "White and rectangular",
+    "Yellow and pentagon-shaped"
+   ],
+   "correct_idx": 0,
+   "answer": "Orange and diamond-shaped",
+   "quote": "rectangle Regulation (such as speed signs)1 Blue Rectangle, square Motorists services and information Brown Rectangle Public recreation and scenic guidance Green Rectangle Direction guidance Orange Diamond Construction and maintenance warning Red Octagon STOP signs only Red Triangle YIELD signs Yellow Pennant No-passing warning signs Yellow Pentagon School signs White X (NONE) Railroad crossing signs Yellow Round (NONE) Railroad crossing advance warning signs Yellow Diamond Roadway hazard and railroad crossing warning signs 1 When the maximum safe speed around a curve or turn is lower than the posted speed limit, an advisory speed sign is used with the proper warning sign.",
+   "chip": "NJ § 2.2 Traffic Signs, Shapes, Colors & Work Zones",
+   "section": "signs",
+   "image": "sign_construction.png"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "NJ § 4.2",
+   "kind": "recall",
+   "prompt": "Which of the following is a rule that applies to a graduated driver license (GDL) holder while operating a vehicle?",
+   "options": [
+    "A GDL holder may use a cellular telephone if it is used for emergency calls only.",
+    "A GDL holder may use a hands-free device as long as it is not handheld.",
+    "A GDL holder may use a cellular telephone only when the vehicle is parked.",
+    "A GDL holder may not use a handheld or hands-free cellular telephone while driving."
+   ],
+   "correct_idx": 3,
+   "answer": "A GDL holder may not use a handheld or hands-free cellular telephone while driving.",
+   "quote": "A graduated driver license (GDL) holder may not use a handheld or handsfree cellular telephone, or any other handheld electronic device, when behind the wheel. Doing so is a violation of GDL restrictions.",
+   "chip": "NJ § 4.2 Following Distances & Cellular Telephones",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "NJ § 4.2",
+   "kind": "recall",
+   "prompt": "When driving in normal conditions, how long should it take for a driver to reach a fixed object after the vehicle in front has passed it to maintain a safe following distance?",
+   "options": [
+    "Four seconds or more",
+    "At least three seconds",
+    "One and a half seconds",
+    "Exactly two seconds"
+   ],
+   "correct_idx": 1,
+   "answer": "At least three seconds",
+   "quote": "• If it takes at least three seconds before your vehicle passes the object, a motorist should have enough distance for a sudden stop.",
+   "chip": "NJ § 4.2 Following Distances & Cellular Telephones",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "NJ § 6.2",
+   "kind": "recall",
+   "prompt": "When driving on snow-covered roads, what is a recommended action to ensure safe following distance?",
+   "options": [
+    "Keep the following distance the same as on dry roads.",
+    "Increase following distance only if traffic is heavy.",
+    "Maintain a following distance of six seconds or more.",
+    "Reduce following distance to three seconds."
+   ],
+   "correct_idx": 2,
+   "answer": "Maintain a following distance of six seconds or more.",
+   "quote": "A good rule on snow-covered roads is to maintain a following distance of six seconds or more. Frost or ice: Always scrape and wipe a vehicle’s windows before starting.",
+   "chip": "NJ § 6.2 Road Conditions, Reduced Visibility & Night Driving",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "NJ § 3.2",
+   "kind": "recall",
+   "prompt": "When preparing to make a turn, what should a motorist do first to ensure it is safe to proceed?",
+   "options": [
+    "Signal first and then check for vehicles or pedestrians in the mirrors.",
+    "Move into the proper lane immediately and signal after starting the turn.",
+    "Check for less visible vehicles only after signaling and slowing down.",
+    "Use the mirrors to look behind and to both sides for other vehicles or people."
+   ],
+   "correct_idx": 3,
+   "answer": "Use the mirrors to look behind and to both sides for other vehicles or people.",
+   "quote": "Before turning, a motorist should always:\n\n• • Use the mirrors to look behind and to both sides for other vehicles (or people) to see if it is safe to turn.",
+   "chip": "NJ § 3.2 Driving in Reverse, Turning & Parking Technique",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "NJ § 3.2",
+   "kind": "recall",
+   "prompt": "When parking a vehicle facing downhill on a street with a curb, which action should a motorist take to ensure the vehicle remains secure?",
+   "options": [
+    "Turn the wheels toward the curb and leave the hand brake off.",
+    "Turn the wheels away from the curb and set the hand brake.",
+    "Turn the wheels straight and set the hand brake.",
+    "Turn the wheels toward the curb and set the hand brake."
+   ],
+   "correct_idx": 3,
+   "answer": "Turn the wheels toward the curb and set the hand brake.",
+   "quote": "• When parking a vehicle facing downhill: The hand brake should be set, and the vehicle’s wheels should be turned toward the curb. The vehicle should be in park or, with a manual transmission, in reverse.",
+   "chip": "NJ § 3.2 Driving in Reverse, Turning & Parking Technique",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "NJ § 3.2",
+   "kind": "recall",
+   "prompt": "When parking parallel to the curb, how far should the vehicle's tires be from the curb once it is centered in the parking space?",
+   "options": [
+    "No more than three inches from the curb.",
+    "No more than nine inches from the curb.",
+    "No more than six inches from the curb.",
+    "No more than twelve inches from the curb."
+   ],
+   "correct_idx": 2,
+   "answer": "No more than six inches from the curb.",
+   "quote": "The vehicle’s tires should be no more than six inches from the curb.",
+   "chip": "NJ § 3.2 Driving in Reverse, Turning & Parking Technique",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "NJ § 8.2",
+   "kind": "recall",
+   "prompt": "Under New Jersey law, which of the following is a requirement for drivers with GDL permits or probationary licenses regarding seat belt use?",
+   "options": [
+    "Passengers under 18 are the only ones required to use seat belts.",
+    "All passengers in the vehicle must use seat belts.",
+    "Seat belts are required only if the vehicle was manufactured after 1966.",
+    "Only the driver is required to use a seat belt."
+   ],
+   "correct_idx": 1,
+   "answer": "All passengers in the vehicle must use seat belts.",
+   "quote": "Motorists with GDL permits or probationary licenses must use seat belts. Additionally, they must require all passengers seated anywhere in the vehicle to use seat belts. (N.J.S.A.",
+   "chip": "NJ § 8.2 Seat Belt Law, Car Seats, Child Passenger Safety & Air Bags",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "NJ § 8.2",
+   "kind": "recall",
+   "prompt": "Under New Jersey law, where must a child under the age of eight be seated if the vehicle has rear seats available?",
+   "options": [
+    "In the front seat if the airbag is not disabled and the child is over six years old.",
+    "In the front seat, even if the vehicle has a rear seat available.",
+    "In a rear seat, secured in a federally approved child passenger restraint system or booster seat.",
+    "In the back seat only if the vehicle has a rear-facing child passenger restraint system."
+   ],
+   "correct_idx": 2,
+   "answer": "In a rear seat, secured in a federally approved child passenger restraint system or booster seat.",
+   "quote": "All children under age eight must be seated in a rear seat. If there are no rear seats in the motor vehicle in which the children under age eight are riding, the children must be secured in a federally approved child passenger restraint system or booster seat in a front seat of the motor vehicle.",
+   "chip": "NJ § 8.2 Seat Belt Law, Car Seats, Child Passenger Safety & Air Bags",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "NJ § 8.2",
+   "kind": "recall",
+   "prompt": "When should a child restraint system be used in a vehicle?",
+   "options": [
+    "When the child is traveling more than 10 miles from home.",
+    "If the child weighs less than 40 pounds.",
+    "Every time a child rides in the vehicle.",
+    "Only when the child is under the age of 8."
+   ],
+   "correct_idx": 2,
+   "answer": "Every time a child rides in the vehicle.",
+   "quote": "Using the car seat every time a child rides in the vehicle – and using it correctly each time – is especially important for the safety of the child. Always read the instructions that come with the seat and follow them very carefully.",
+   "chip": "NJ § 8.2 Seat Belt Law, Car Seats, Child Passenger Safety & Air Bags",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "NJ § 5.3",
+   "kind": "recall",
+   "prompt": "If a motorist is involved in a crash that results in property damage exceeding $500, what must they do if no police report is filed?",
+   "options": [
+    "Wait for the police to file a report automatically.",
+    "Send a written report to the MVC within 10 days.",
+    "Notify the police within 24 hours.",
+    "File a report with the insurance company within 5 days."
+   ],
+   "correct_idx": 1,
+   "answer": "Send a written report to the MVC within 10 days.",
+   "quote": "• Send a written report to the MVC within 10 days if no police report is filed. A written report is not required if a report is filed by the police.",
+   "chip": "NJ § 5.3 Littering & What to Do in Case of a Crash",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "NJ § 5.3",
+   "kind": "recall",
+   "prompt": "If a driver experiences a gas pedal problem while driving, what should they do first?",
+   "options": [
+    "Turn on the hazard lights and continue driving at the same speed.",
+    "Try to press the gas pedal harder to free it.",
+    "Keep their eyes on the road and quickly shift to neutral.",
+    "Immediately apply the brakes and pull over to the side of the road."
+   ],
+   "correct_idx": 2,
+   "answer": "Keep their eyes on the road and quickly shift to neutral.",
+   "quote": "If a gas pedal sticks, the motorist should keep their eyes on the road while quickly shifting to neutral. Steer the vehicle to a safe area off the roadway, turn the engine off and call for help.",
+   "chip": "NJ § 5.3 Littering & What to Do in Case of a Crash",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "NJ § 5.3",
+   "kind": "recall",
+   "prompt": "If a crash seems unavoidable, what should a motorist do to minimize injury and damage?",
+   "options": [
+    "Turn away from oncoming traffic, even if it means leaving the road.",
+    "Try to hit something hard, like a guardrail, to stop the vehicle quickly.",
+    "Steer directly toward the center of the oncoming object to increase impact force.",
+    "Brace for impact by locking the wheels and holding the steering wheel tightly."
+   ],
+   "correct_idx": 0,
+   "answer": "Turn away from oncoming traffic, even if it means leaving the road.",
+   "quote": "If a crash looks possible, the motorist should turn away from oncoming traffic, even if it means leaving the road. Driving off the road, rather than skidding, gives the motorist more control over the vehicle.",
+   "chip": "NJ § 5.3 Littering & What to Do in Case of a Crash",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "NJ § 4.3",
+   "kind": "recall",
+   "prompt": "Which of the following is an important factor in safe driving that can be affected by not having regular eye exams?",
+   "options": [
+    "Good side vision (peripheral vision) is essential for safe driving.",
+    "Driving with both hands on the wheel at all times improves distance judgment.",
+    "Wearing earphones while driving can help block out distracting noises.",
+    "Listening to the radio at a high volume can reduce a driver's awareness of surroundings."
+   ],
+   "correct_idx": 0,
+   "answer": "Good side vision (peripheral vision) is essential for safe driving.",
+   "quote": "Good side vision (peripheral vision) is also essential for safe driving. Side vision helps a motorist see out of the corners of their eyes while looking straight ahead.",
+   "chip": "NJ § 4.3 Drinking, Alcohol Effects, Drugs & Healthy Driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "NJ § 6.3",
+   "kind": "recall",
+   "prompt": "If your vehicle begins to skid on a wet road, what should you do to avoid spinning the vehicle?",
+   "options": [
+    "Turn the steering wheel in the direction the rear of the vehicle is skidding, without over steering.",
+    "Turn the steering wheel quickly away from the direction the rear of the vehicle is skidding.",
+    "Apply the brakes firmly to regain control of the vehicle.",
+    "Keep the steering wheel straight and continue driving as usual."
+   ],
+   "correct_idx": 0,
+   "answer": "Turn the steering wheel in the direction the rear of the vehicle is skidding, without over steering.",
+   "quote": "To avoid a spin, the motorist should turn in the direction the rear of the vehicle is skidding, without over steering. When skidding, a motorist should look in the direction that they want to go.",
+   "chip": "NJ § 6.3 Reacting to Driving Problems & Vehicle Failure",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0079",
+   "unit_id": "NJ § 6.3",
+   "kind": "recall",
+   "prompt": "If a vehicle stalls on railroad tracks, what should the driver and passengers do first?",
+   "options": [
+    "Get out of the vehicle and move far away from the tracks immediately.",
+    "Stay inside the vehicle and call 911 from the phone.",
+    "Try to restart the vehicle and wait for help to arrive.",
+    "Attempt to move the vehicle off the tracks as quickly as possible."
+   ],
+   "correct_idx": 0,
+   "answer": "Get out of the vehicle and move far away from the tracks immediately.",
+   "quote": "If a vehicle stalls on railroad tracks, the motorist and any passengers should get out and move far away from the vehicle and tracks, even if a train is not approaching. Once clear of the vehicle and tracks, a motorist should call the number on the Emergency Notification sign posted at the railroad crossing or 911.",
+   "chip": "NJ § 6.3 Reacting to Driving Problems & Vehicle Failure",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0080",
+   "unit_id": "NJ § 6.3",
+   "kind": "recall",
+   "prompt": "If a vehicle's conventional disc and drum brakes suddenly fail, what should a motorist do first?",
+   "options": [
+    "Use the parking brake immediately and hold the brake release.",
+    "Bring the vehicle to a safe area off the roadway and call for help.",
+    "Gradually slow down by removing the foot from the gas pedal.",
+    "Shift to a lower gear and pump the brake pedal fast and hard several times."
+   ],
+   "correct_idx": 3,
+   "answer": "Shift to a lower gear and pump the brake pedal fast and hard several times.",
+   "quote": "If a vehicle’s conventional disc and drum brakes suddenly fail, a motorist should shift to a lower gear and pump the brake pedal fast and hard several times. This may build up enough brake pressure to stop the vehicle.",
+   "chip": "NJ § 6.3 Reacting to Driving Problems & Vehicle Failure",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0081",
+   "unit_id": "NJ § 7.3",
+   "kind": "recall",
+   "prompt": "When changing lanes on a highway, what should a driver do before making the move?",
+   "options": [
+    "Check traffic ahead and behind, and signal the lane change.",
+    "Make the lane change without signaling if no one is in the blind spot.",
+    "Increase speed to complete the lane change quickly.",
+    "Ignore traffic behind and rely only on the rearview mirror."
+   ],
+   "correct_idx": 0,
+   "answer": "Check traffic ahead and behind, and signal the lane change.",
+   "quote": "• Check traffic ahead and behind",
+   "chip": "NJ § 7.3 Highway Lane Changes, Passing & Driving Situations",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0082",
+   "unit_id": "NJ § 7.3",
+   "kind": "recall",
+   "prompt": "When driving in a city, how far ahead should a motorist be able to see to ensure safe driving?",
+   "options": [
+    "At least 10 seconds ahead",
+    "At least 8 seconds ahead",
+    "At least 12 seconds ahead",
+    "At least 6 seconds ahead"
+   ],
+   "correct_idx": 2,
+   "answer": "At least 12 seconds ahead",
+   "quote": "A motorist should look at least 12 seconds ahead. This means that they should be able to see an object far enough ahead so that it takes at least 12 seconds to get to it.",
+   "chip": "NJ § 7.3 Highway Lane Changes, Passing & Driving Situations",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0083",
+   "unit_id": "NJ § 7.3",
+   "kind": "recall",
+   "prompt": "When encountering a construction zone in New Jersey, what should a motorist do?",
+   "options": [
+    "Speed up to quickly pass through the work zone.",
+    "Ignore any detour signs and continue on the original route.",
+    "Drive as you normally would, since the work zone is not your responsibility.",
+    "Be especially cautious and follow all temporary traffic control devices."
+   ],
+   "correct_idx": 3,
+   "answer": "Be especially cautious and follow all temporary traffic control devices.",
+   "quote": "If traffic is permitted through or adjacent to the work area, it will be guided with temporary traffic control devices. At the end of the work area, there will be an End Road Work sign or the last temporary traffic control device, so motorists can resume normal driving.",
+   "chip": "NJ § 7.3 Highway Lane Changes, Passing & Driving Situations",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0084",
+   "unit_id": "NJ § 7.3",
+   "kind": "recall",
+   "prompt": "When approaching an intersection with no traffic signals or signs, what should a driver do to avoid a crash?",
+   "options": [
+    "Ignore the intersection and continue driving at the same speed.",
+    "Assume the road is safe because it is wide and busy.",
+    "Speed up to clear the intersection quickly.",
+    "Stay alert, look around, and be ready to react to the unexpected."
+   ],
+   "correct_idx": 3,
+   "answer": "Stay alert, look around, and be ready to react to the unexpected.",
+   "quote": "Avoiding crashes is up to the motorist. Look. Listen. Think.",
+   "chip": "NJ § 7.3 Highway Lane Changes, Passing & Driving Situations",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0085",
+   "unit_id": "NJ § 1.3",
+   "kind": "recall",
+   "prompt": "Which New Jersey commercial driver's license is required to operate a school bus that weighs less than 26,001 pounds and is designed to carry 16 or more passengers, including the driver?",
+   "options": [
+    "Class B",
+    "Class C",
+    "Class D",
+    "Class A"
+   ],
+   "correct_idx": 1,
+   "answer": "Class C",
+   "quote": "• Any bus, including school buses, designated to carry 16 passengers or more, including the driver, and with a GVWR of less than 26,001 pounds and all school vehicles designed for 15 passengers or fewer, including the driver",
+   "chip": "NJ § 1.3 Permits, Non-Driver ID & Special Designations",
+   "section": "license"
+  },
+  {
+   "id": "pm.0086",
+   "unit_id": "NJ § 1.3",
+   "kind": "recall",
+   "prompt": "What must an out-of-state driver under 18 years of age do if they move to New Jersey and wish to apply for a New Jersey driver license?",
+   "options": [
+    "They must follow the steps outlined for special and examination permit holders.",
+    "They must take both a knowledge and road test immediately upon arrival.",
+    "They must surrender their out-of-state license before applying for a permit.",
+    "They must wait until they turn 18 before applying for any permit."
+   ],
+   "correct_idx": 0,
+   "answer": "They must follow the steps outlined for special and examination permit holders.",
+   "quote": "If they wish to apply for a New Jersey license, they should follow the steps outlined for special and examination permit holders. Permits may be purchased at any MVC Licensing Center.",
+   "chip": "NJ § 1.3 Permits, Non-Driver ID & Special Designations",
+   "section": "license"
+  },
+  {
+   "id": "pm.0087",
+   "unit_id": "NJ § 3.3",
+   "kind": "recall",
+   "prompt": "When approaching a crosswalk where a pedestrian is still crossing after the signal changes to 'Don’t Walk', what must a driver do?",
+   "options": [
+    "Continue driving slowly through the crosswalk if no cars are coming.",
+    "Honk the horn to signal the pedestrian to move quickly.",
+    "Pass the vehicle ahead that has stopped for a pedestrian.",
+    "Stop for all pedestrians in the crosswalk, even if they are still crossing."
+   ],
+   "correct_idx": 3,
+   "answer": "Stop for all pedestrians in the crosswalk, even if they are still crossing.",
+   "quote": "• Stop for all pedestrians in a crosswalk, even if they are still in the crosswalk when the signal changes to “Don’t Walk”.",
+   "chip": "NJ § 3.3 Passing, Keeping Right, Yielding & Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0088",
+   "unit_id": "NJ § 8.3",
+   "kind": "recall",
+   "prompt": "Under what condition can dangerous levels of carbon monoxide accumulate in or around a vehicle?",
+   "options": [
+    "Operating a vehicle with an exhaust leak or poorly tuned engine",
+    "Driving with the windows fully open on a hot summer day",
+    "Using the vehicle's heater while driving on a cold winter day",
+    "Keeping the vehicle's air conditioning on while parked in a garage"
+   ],
+   "correct_idx": 0,
+   "answer": "Operating a vehicle with an exhaust leak or poorly tuned engine",
+   "quote": "• Operating a vehicle with an exhaust leak or poorly tuned engine.",
+   "chip": "NJ § 8.3 Vehicle Condition & Carbon Monoxide Safety",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0089",
+   "unit_id": "NJ § 8.3",
+   "kind": "recall",
+   "prompt": "When should backup lights be turned on according to New Jersey law?",
+   "options": [
+    "When the vehicle is parked on a hill.",
+    "When the vehicle is moving forward and the brakes are applied.",
+    "When the vehicle is stopped at a red light.",
+    "Only when the vehicle is in reverse."
+   ],
+   "correct_idx": 3,
+   "answer": "Only when the vehicle is in reverse.",
+   "quote": "When driving in reverse, backup lights should be on. These must be checked to make sure they are in working order.",
+   "chip": "NJ § 8.3 Vehicle Condition & Carbon Monoxide Safety",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0090",
+   "unit_id": "NJ § 8.3",
+   "kind": "recall",
+   "prompt": "If a motorist hears a thumping noise while driving, what should they check first?",
+   "options": [
+    "They should check the tires for any damage or low tread.",
+    "They should check the radio for any loose connections.",
+    "They should check the windshield for cracks or obstructions.",
+    "They should check the fuel level in the gas tank."
+   ],
+   "correct_idx": 0,
+   "answer": "They should check the tires for any damage or low tread.",
+   "quote": "If a motorist feels or hears any unusual thumping while driving, they should check the tires. Bumps, cuts or bad tread can cause blowouts.",
+   "chip": "NJ § 8.3 Vehicle Condition & Carbon Monoxide Safety",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0091",
+   "unit_id": "NJ § 4.4",
+   "kind": "recall",
+   "prompt": "What is a financial consequence for a first-time DUI offense in New Jersey when the blood alcohol concentration is 0.10% or higher?",
+   "options": [
+    "A $1,500 annual surcharge for three years",
+    "A $500 fine for the first offense only",
+    "A $1,000 annual surcharge for three years",
+    "A $200 annual surcharge for five years"
+   ],
+   "correct_idx": 2,
+   "answer": "A $1,000 annual surcharge for three years",
+   "quote": "• $1,000 annual surcharge for three years (N.J.S.A. 17:29A-35(b)(2)(b))",
+   "chip": "NJ § 4.4 Driving Under the Influence, Breath Test & IDRC",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0092",
+   "unit_id": "NJ § 4.4",
+   "kind": "recall",
+   "prompt": "What is required for a driver in New Jersey after their license is restored following a third alcohol or drug-related DUI offense within 10 years of the second offense?",
+   "options": [
+    "The driver must attend a 10-day community service program after restoration.",
+    "An ignition interlock device must be installed for 2 to 4 years after the license is restored.",
+    "The driver must pay a $500 fine and a $250 annual surcharge for 3 years after restoration.",
+    "An ignition interlock device is required only during the suspension period."
+   ],
+   "correct_idx": 1,
+   "answer": "An ignition interlock device must be installed for 2 to 4 years after the license is restored.",
+   "quote": "IDRC; 30 days CS Interlock required during suspension and 2-4 years after restoration For offenses prior to 12/1/19: Alcohol or drug-related DUI third offense that occurs within 10 yrs.",
+   "chip": "NJ § 4.4 Driving Under the Influence, Breath Test & IDRC",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0093",
+   "unit_id": "NJ § 1.4",
+   "kind": "recall",
+   "prompt": "When must an out-of-country applicant take the knowledge test for a driver permit in New Jersey?",
+   "options": [
+    "Before receiving a driver permit",
+    "During the vision screening only",
+    "When renewing an existing permit",
+    "After passing the road test"
+   ],
+   "correct_idx": 0,
+   "answer": "Before receiving a driver permit",
+   "quote": "All out-of-country applicants must pass the knowledge test and a vision screening and may be required to pass a road test. Test results are valid for two years.",
+   "chip": "NJ § 1.4 Driver Testing, Vision & Knowledge Test",
+   "section": "license"
+  },
+  {
+   "id": "pm.0094",
+   "unit_id": "NJ § 7.1",
+   "kind": "recall",
+   "prompt": "When approaching an uncontrolled intersection, what must a motorist do if there is a vehicle coming from the right?",
+   "options": [
+    "Assume the vehicle on the right will stop for you.",
+    "Accelerate to pass the vehicle on the right quickly.",
+    "Be ready to stop and yield to the vehicle on the right.",
+    "Signal the vehicle on the right to move out of the way."
+   ],
+   "correct_idx": 2,
+   "answer": "Be ready to stop and yield to the vehicle on the right.",
+   "quote": "As a rule, the vehicle on the left should yield to the vehicle on the right. When a traffic signal is not illuminated because of a power failure or other malfunction; the traffic signal is observed as a 4-way stop signal.",
+   "chip": "NJ § 7.1 Entering & Leaving Highways, Parkways & Turnpikes",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0095",
+   "unit_id": "NJ § 7.1",
+   "kind": "recall",
+   "prompt": "What should a driver do if they miss an exit on a highway?",
+   "options": [
+    "Try to make a U-turn on the highway to return to the missed exit.",
+    "Immediately back up on the exit ramp to correct the mistake.",
+    "Continue to the next exit and do not attempt to back up.",
+    "Stop on the deceleration lane and wait for assistance."
+   ],
+   "correct_idx": 2,
+   "answer": "Continue to the next exit and do not attempt to back up.",
+   "quote": "• If you miss an exit, go on to the next one.",
+   "chip": "NJ § 7.1 Entering & Leaving Highways, Parkways & Turnpikes",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0096",
+   "unit_id": "NJ § 4.1",
+   "kind": "recall",
+   "prompt": "What should a driver do if they need to report an aggressive motorist while driving in New Jersey?",
+   "options": [
+    "Call the police using a handheld phone while still driving.",
+    "Pull over to the side of the road before making a call.",
+    "Honk the horn repeatedly to alert the aggressive driver.",
+    "Use a hands-free device to report the motorist immediately."
+   ],
+   "correct_idx": 1,
+   "answer": "Pull over to the side of the road before making a call.",
+   "quote": "Note: While there are emergency exceptions to the handheld cell phone law, it is always safest to pull over to the side of the road before making a call.",
+   "chip": "NJ § 4.1 Defensive Driving, Aggressive Driving, Distractions & Fatigue",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0097",
+   "unit_id": "NJ § 4.1",
+   "kind": "recall",
+   "prompt": "When making a right turn on a red light in New Jersey, what must a driver do first?",
+   "options": [
+    "Signal other drivers and turn without stopping.",
+    "Check for traffic control devices but continue turning.",
+    "Proceed immediately if no vehicles are visible.",
+    "Come to a full stop and yield to traffic and pedestrians."
+   ],
+   "correct_idx": 3,
+   "answer": "Come to a full stop and yield to traffic and pedestrians.",
+   "quote": "A right turn on red is permissible provided there is no sign stating otherwise, however, one must first come to a full stop and yield to traffic and pedestrians.",
+   "chip": "NJ § 4.1 Defensive Driving, Aggressive Driving, Distractions & Fatigue",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0098",
+   "unit_id": "NJ § 4.1",
+   "kind": "recall",
+   "prompt": "What is a key reason for maintaining a safe following distance while driving?",
+   "options": [
+    "To allow enough time to react if the vehicle ahead stops suddenly",
+    "To show confidence in your driving abilities to other drivers",
+    "To increase the speed of your vehicle for better traffic flow",
+    "To reduce the need for regular brake inspections"
+   ],
+   "correct_idx": 0,
+   "answer": "To allow enough time to react if the vehicle ahead stops suddenly",
+   "quote": "• Following another vehicle too closely increases the chances of a crash if, for any reason, that vehicle comes to a sudden or otherwise unanticipated stop, or if driving conditions are less than ideal, be it due to external factors such as rain, snow or fog, or internal determinants like inadequate brakes.",
+   "chip": "NJ § 4.1 Defensive Driving, Aggressive Driving, Distractions & Fatigue",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0099",
+   "unit_id": "NJ § 4.1",
+   "kind": "recall",
+   "prompt": "Which of the following is considered a cognitive distraction that takes a driver's attention away from the road?",
+   "options": [
+    "Texting or scrolling through social media while driving",
+    "Using a hands-free device to make a phone call",
+    "Adjusting the radio station while driving on a familiar route",
+    "Listening to a podcast at a low volume during a long commute"
+   ],
+   "correct_idx": 0,
+   "answer": "Texting or scrolling through social media while driving",
+   "quote": "• Cognitive: Any task that takes the driver’s mind or attention off the road.",
+   "chip": "NJ § 4.1 Defensive Driving, Aggressive Driving, Distractions & Fatigue",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0100",
+   "unit_id": "NJ § 6.1",
+   "kind": "recall",
+   "prompt": "Under what condition must headlights be used?",
+   "options": [
+    "When the vehicle is parked on a public street",
+    "When the temperature is below freezing",
+    "When visibility is 500 feet or less",
+    "When the vehicle is being driven on a closed road"
+   ],
+   "correct_idx": 2,
+   "answer": "When visibility is 500 feet or less",
+   "quote": "Headlights must be used between one-half hour after sunset and one-half hour before sunrise. Headlights must also be used when visibility is 500 feet or less, when using windshield wipers (during rain, snow, and ice) or when encountering fog, mist, smoke, or other factors that reduce visibility.",
+   "chip": "NJ § 6.1 Using Headlights",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0101",
+   "unit_id": "NJ § 5.1",
+   "kind": "recall",
+   "prompt": "What is the penalty for speeding 10 mph or more over the 65 mph limit in New Jersey?",
+   "options": [
+    "The driver is required to attend a defensive driving course.",
+    "The driver receives a warning and no fine.",
+    "The driver is fined three times the standard amount.",
+    "The driver pays double the fine for the violation."
+   ],
+   "correct_idx": 3,
+   "answer": "The driver pays double the fine for the violation.",
+   "quote": "Motorists pay double fines for exceeding the 65 mph limit by 10 miles per hour or more. Double fines also apply to most other moving violations committed in a 65 mph zone.",
+   "chip": "NJ § 5.1 Speed Control & Safe Corridors",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0102",
+   "unit_id": "NJ § 5.1",
+   "kind": "recall",
+   "prompt": "Under New Jersey law, what should a driver do if their vehicle is unable to keep up with the normal flow of traffic due to mechanical problems?",
+   "options": [
+    "Back up to a safer position in traffic.",
+    "Drive slightly above the posted speed limit to keep up with traffic.",
+    "Continue driving at a slow speed in the right lane.",
+    "Safely pull off the road and activate hazard lights."
+   ],
+   "correct_idx": 3,
+   "answer": "Safely pull off the road and activate hazard lights.",
+   "quote": "If vehicle problems prevent a motorist from keeping up with the normal flow of traffic, the driver should safely pull off the road and activate hazard lights. When road surfaces and traffic are normal, New Jersey law prohibits blocking traffic through slow driving.",
+   "chip": "NJ § 5.1 Speed Control & Safe Corridors",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0103",
+   "unit_id": "NJ § 1.1",
+   "kind": "recall",
+   "prompt": "When must a motorist in New Jersey report a change of address to the MVC?",
+   "options": [
+    "Within one week after moving",
+    "Only if moving to another state",
+    "Within two weeks after moving",
+    "When applying for a new driver license"
+   ],
+   "correct_idx": 0,
+   "answer": "Within one week after moving",
+   "quote": "• A motorist who changes addresses must report this change to the MVC within one week after moving. This includes individuals who are moving out of New Jersey.",
+   "chip": "NJ § 1.1 Laws Governing Driver Licenses & License Types",
+   "section": "license"
+  },
+  {
+   "id": "pm.0104",
+   "unit_id": "NJ § 1.1",
+   "kind": "recall",
+   "prompt": "What is a requirement for someone applying for a boat license in New Jersey?",
+   "options": [
+    "Passing a written driving test",
+    "Possessing a Boating Safety Certificate",
+    "Having a valid driver's license",
+    "Being at least 18 years old"
+   ],
+   "correct_idx": 1,
+   "answer": "Possessing a Boating Safety Certificate",
+   "quote": "All persons who wish to operate a power vessel must possess a Boating Safety Certificate and present it when applying for a boat license.",
+   "chip": "NJ § 1.1 Laws Governing Driver Licenses & License Types",
+   "section": "license"
+  },
+  {
+   "id": "pm.0105",
+   "unit_id": "NJ § 1.1",
+   "kind": "recall",
+   "prompt": "When adding an endorsement to an existing driver's license in New Jersey, how is the fee for the endorsement calculated?",
+   "options": [
+    "The fee is prorated to cover the period remaining until the license expires.",
+    "The full endorsement fee is charged regardless of the license's remaining validity.",
+    "The endorsement fee is based on the age of the driver at the time of application.",
+    "The endorsement fee is waived if the license is renewed within six months."
+   ],
+   "correct_idx": 0,
+   "answer": "The fee is prorated to cover the period remaining until the license expires.",
+   "quote": "When an endorsement is added to an existing license, the charge in the endorsement is prorated to cover the period remaining until expiration.",
+   "chip": "NJ § 1.1 Laws Governing Driver Licenses & License Types",
+   "section": "license"
+  },
+  {
+   "id": "pm.0106",
+   "unit_id": "NJ § 1.1",
+   "kind": "recall",
+   "prompt": "When applying for a driver license in New Jersey, how long is the temporary license or ID valid?",
+   "options": [
+    "30 days",
+    "60 days",
+    "90 days",
+    "15 days"
+   ],
+   "correct_idx": 0,
+   "answer": "30 days",
+   "quote": "A temporary license or ID valid for 30 days will be issued at the time of transaction. All driver licenses and non-driver identification cards are no longer issued onsite and are mailed directly to the customer, with delivery expected within 30 days.",
+   "chip": "NJ § 1.1 Laws Governing Driver Licenses & License Types",
+   "section": "license"
+  },
+  {
+   "id": "pm.0107",
+   "unit_id": "NJ § 3.1",
+   "kind": "recall",
+   "prompt": "Which factor has the greatest impact on increasing the total stopping distance of a vehicle?",
+   "options": [
+    "Type of tires",
+    "Weather conditions",
+    "Brake conditions",
+    "Speed"
+   ],
+   "correct_idx": 3,
+   "answer": "Speed",
+   "quote": "• Speed One point is sure: The faster a vehicle is going, the longer it will take it to stop. When a motorist must stop quickly, speed can be the difference between life and death.",
+   "chip": "NJ § 3.1 Starting, Steering, Stopping Distances & Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0108",
+   "unit_id": "NJ § 3.1",
+   "kind": "recall",
+   "prompt": "When should a motorist use a hand signal to indicate they are slowing down or stopping?",
+   "options": [
+    "With the hand and arm bent at the elbow, palm facing the side.",
+    "With the hand and arm sideways, palm facing outward.",
+    "With the hand and arm downward, palm facing to the rear.",
+    "With the hand and arm upward, palm facing forward."
+   ],
+   "correct_idx": 2,
+   "answer": "With the hand and arm downward, palm facing to the rear.",
+   "quote": "• Stop or slowing down: hand and arm downward, palm facing to the rear.",
+   "chip": "NJ § 3.1 Starting, Steering, Stopping Distances & Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0109",
+   "unit_id": "NJ § 3.1",
+   "kind": "recall",
+   "prompt": "When adjusting the outside mirror of a vehicle, where should the driver see the tip of the driver-side front door handle?",
+   "options": [
+    "In the upper left of the mirror",
+    "In the lower left of the mirror",
+    "In the center of the mirror",
+    "In the lower right of the mirror"
+   ],
+   "correct_idx": 3,
+   "answer": "In the lower right of the mirror",
+   "quote": "The outside mirror should be adjusted so that the motorist can see the tip of the driver-side front door handle in the lower right of the mirror. This will allow the motorist to see part of the lanes of traffic to the left and rear the vehicle.",
+   "chip": "NJ § 3.1 Starting, Steering, Stopping Distances & Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0110",
+   "unit_id": "NJ § 3.1",
+   "kind": "recall",
+   "prompt": "When driving in reverse, how does turning the steering wheel to the right affect the direction of the vehicle?",
+   "options": [
+    "It will cause the vehicle to move straight backward.",
+    "It will direct the vehicle to the right.",
+    "It will direct the vehicle to the left.",
+    "It will cause the vehicle to stop immediately."
+   ],
+   "correct_idx": 1,
+   "answer": "It will direct the vehicle to the right.",
+   "quote": "In reverse, turning the wheel to the right will direct the vehicle to the right. Steering to the left will direct the vehicle to the left.",
+   "chip": "NJ § 3.1 Starting, Steering, Stopping Distances & Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0111",
+   "unit_id": "NJ § 2.1",
+   "kind": "recall",
+   "prompt": "When a pedestrian is crossing the roadway at a traffic signal, what must turning motorists do according to New Jersey law?",
+   "options": [
+    "Ignore the pedestrian if the traffic light is green.",
+    "Yield to pedestrians crossing on the signal and in the crosswalk.",
+    "Honk the horn to signal the pedestrian to move quickly.",
+    "Speed up to clear the intersection before the signal changes."
+   ],
+   "correct_idx": 1,
+   "answer": "Yield to pedestrians crossing on the signal and in the crosswalk.",
+   "quote": "New Jersey law requires turning motorists to yield to pedestrians crossing on this signal and to pedestrians in the crosswalk. Pedestrian push buttons are located at certain traffic signals.",
+   "chip": "NJ § 2.1 Traffic Signals & Police Directions",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0112",
+   "unit_id": "NJ § 4.1",
+   "kind": "recall",
+   "prompt": "What should a driver do to avoid the trance-like state known as highway hypnosis while driving long distances?",
+   "options": [
+    "Avoid focusing on any single object for more than a few seconds and take regular rest breaks.",
+    "Drink a caffeinated beverage every hour to maintain alertness.",
+    "Keep both hands on the steering wheel at all times and avoid looking away from the road.",
+    "Increase the volume of the radio to stay alert and focused."
+   ],
+   "correct_idx": 0,
+   "answer": "Avoid focusing on any single object for more than a few seconds and take regular rest breaks.",
+   "quote": "2C:11-5) When a motorist has been behind the wheel for a long time, they may experience “highway hypnosis.” The trance-like state may be avoided by not looking at any one thing for more than a few seconds. It is also",
+   "chip": "NJ § 4.1 Defensive Driving, Aggressive Driving, Distractions & Fatigue",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0113",
+   "unit_id": "NJ § 4.1",
+   "kind": "recall",
+   "prompt": "When a motorist needs to pull off the road, what should they do to alert other drivers?",
+   "options": [
+    "Turn on the vehicle’s emergency flashers (hazard lights).",
+    "Park as close to the edge as possible without using lights.",
+    "Honk the horn repeatedly to warn others.",
+    "Signal with hand gestures to other drivers."
+   ],
+   "correct_idx": 0,
+   "answer": "Turn on the vehicle’s emergency flashers (hazard lights).",
+   "quote": "If a motorist must pull off the road, they should always turn on the vehicle’s emergency flashers (hazard lights).",
+   "chip": "NJ § 4.1 Defensive Driving, Aggressive Driving, Distractions & Fatigue",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0114",
+   "unit_id": "NJ § 1.1",
+   "kind": "recall",
+   "prompt": "What is the minimum age requirement for a New Jersey driver to obtain a commercial driver's license (CDL) for intrastate driving only?",
+   "options": [
+    "20 years old",
+    "21 years old",
+    "16 years old",
+    "18 years old"
+   ],
+   "correct_idx": 3,
+   "answer": "18 years old",
+   "quote": "4 CDL applicants must be at least 18 years old. Applicants under 21 may travel only in New Jersey (intrastate, not interstate) and may not receive HAZMAT or passenger endorsements.",
+   "chip": "NJ § 1.1 Laws Governing Driver Licenses & License Types",
+   "section": "license"
+  },
+  {
+   "id": "pm.0115",
+   "unit_id": "NJ § 3.1",
+   "kind": "recall",
+   "prompt": "Under what condition is it unsafe to operate a vehicle due to the risk of carbon monoxide poisoning?",
+   "options": [
+    "Driving with a cracked windshield that does not impair vision but is located near the dashboard",
+    "Using a mobile phone while driving on highways in an area with poor signal reception",
+    "Operating a vehicle with a tailpipe blocked by debris such as snow or leaves",
+    "Driving with both headlights on during the day while parked in a closed garage"
+   ],
+   "correct_idx": 2,
+   "answer": "Operating a vehicle with a tailpipe blocked by debris such as snow or leaves",
+   "quote": "• Operating a vehicle with a tailpipe that is blocked by debris, including snow, leaves or water. Some of the most common symptoms of CO poisoning are listed below.",
+   "chip": "NJ § 3.1 Starting, Steering, Stopping Distances & Signals",
+   "section": "rules"
+  }
+ ]
+}

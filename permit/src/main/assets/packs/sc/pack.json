@@ -1,0 +1,89 @@
+{
+ "id": "permit",
+ "name": "Permit Prep",
+ "evalSize": 10,
+ "passPct": 80,
+ "milesGoal": 800,
+ "mock": {
+  "size": 30,
+  "minutes": 0
+ },
+ "sections": [
+  {
+   "id": "laws",
+   "label": "Traffic laws",
+   "core": true,
+   "exam": 7,
+   "color": "58A6FF"
+  },
+  {
+   "id": "signs",
+   "label": "Signs & signals",
+   "core": true,
+   "exam": 5,
+   "color": "4ECDC4"
+  },
+  {
+   "id": "rules",
+   "label": "Rules of the road",
+   "core": true,
+   "exam": 19,
+   "color": "C77DFF"
+  },
+  {
+   "id": "driver",
+   "label": "The driver",
+   "core": true,
+   "exam": 1,
+   "color": "FF8C5A"
+  },
+  {
+   "id": "conditions",
+   "label": "Conditions",
+   "core": false,
+   "exam": 15,
+   "color": "7FD4F2"
+  },
+  {
+   "id": "vehicle",
+   "label": "Vehicle & teen GDL",
+   "core": true,
+   "exam": 7,
+   "color": "66D9A3"
+  },
+  {
+   "id": "license",
+   "label": "License & points",
+   "core": false,
+   "exam": 15,
+   "color": "F48FB1"
+  }
+ ],
+ "books": [
+  {
+   "id": "text",
+   "label": "Handbook text",
+   "default": true,
+   "prefix": "SC §"
+  }
+ ],
+ "strings": {
+  "exam_name": "the South Carolina DMV test",
+  "unit": "mi",
+  "unit_long": "miles",
+  "mascot": "🚗",
+  "setup_title": "Aksel",
+  "setup_tagline": "Every answer shows the official rule it comes from.",
+  "setup_sub": "Study offline for the South Carolina permit test. Right or wrong, every answer shows the exact handbook rule it comes from — and if the handbook doesn't say it, the app tells you straight.",
+  "setup_coverage": "The South Carolina permit test — signs, traffic laws, safe driving, teen GDL rules, and license penalties.",
+  "scope_prompt": "What are you testing for? — tap off what you don't need",
+  "scope_label": "Topics",
+  "doc_desc": "South Carolina driver handbook text",
+  "share_pitch": "Offline South Carolina permit-test prep. Every answer shows the exact handbook quote it came from. No account, no ads, works fully offline.",
+  "terms": "Aksel is a study aid, not legal advice. Answers quote the bundled South Carolina driver handbook — laws change, so verify against the current official handbook before test day. Scores are self-reported; passing here doesn't guarantee passing the real exam. No warranty.",
+  "pass_sub": "that's the real bar. One step closer to the license.",
+  "goal_line": "$goal cards today — the road keeps rolling",
+  "manual_prompt": "The handbook text itself — the source behind every answer",
+  "manual_hint": "or search the handbook text"
+ }
+}

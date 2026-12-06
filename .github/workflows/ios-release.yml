@@ -1,0 +1,232 @@
+name: Build & Deploy 19 iOS Apps
+
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "Target to build (or 'all' for all 19 apps)"
+        required: true
+        default: "all"
+      upload_testflight:
+        description: "Upload signed IPA to App Store Connect / TestFlight"
+        type: boolean
+        default: false
+
+jobs:
+  build-ios:
+    runs-on: macos-15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - mod: app
+            scheme: AkselCDL
+            bundle_id: dev.aksel.cdl
+          - mod: permit
+            scheme: AkselPermit
+            bundle_id: dev.aksel.permit
+          - mod: civics
+            scheme: AkselCivics
+            bundle_id: dev.aksel.civics
+          - mod: hamradio
+            scheme: AkselHamRadio
+            bundle_id: dev.aksel.hamradio
+          - mod: food
+            scheme: AkselFood
+            bundle_id: dev.aksel.food
+          - mod: epa608
+            scheme: AkselEPA608
+            bundle_id: dev.aksel.epa608
+          - mod: osha
+            scheme: AkselOSHA
+            bundle_id: dev.aksel.osha
+          - mod: drone
+            scheme: AkselDrone
+            bundle_id: dev.aksel.drone
+          - mod: boating
+            scheme: AkselBoating
+            bundle_id: dev.aksel.boating
+          - mod: ged
+            scheme: AkselGED
+            bundle_id: dev.aksel.ged
+          - mod: sat
+            scheme: AkselSAT
+            bundle_id: dev.aksel.sat
+          - mod: act
+            scheme: AkselACT
+            bundle_id: dev.aksel.act
+          - mod: realestate
+            scheme: AkselRealEstate
+            bundle_id: dev.aksel.realestate
+          - mod: nursing
+            scheme: AkselNursing
+            bundle_id: dev.aksel.nursing
+          - mod: asvab
+            scheme: AkselAsvab
+            bundle_id: dev.aksel.asvab
+          - mod: ptce
+            scheme: AkselPtce
+            bundle_id: dev.aksel.ptce
+          - mod: pilot
+            scheme: AkselPilot
+            bundle_id: dev.aksel.pilot
+          - mod: emt
+            scheme: AkselEmt
+            bundle_id: dev.aksel.emt
+          - mod: sie
+            scheme: AkselSie
+            bundle_id: dev.aksel.sie
+
+    steps:
+      - name: Checkout repository
+        if: ${{ inputs.target == 'all' || inputs.target == matrix.mod || inputs.target == matrix.scheme }}
+        uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        if: ${{ inputs.target == 'all' || inputs.target == matrix.mod || inputs.target == matrix.scheme }}
+        run: brew install xcodegen
+
+      - name: Prepare AppIcon Asset Catalog for ${{ matrix.scheme }}
+        if: ${{ inputs.target == 'all' || inputs.target == matrix.mod || inputs.target == matrix.scheme }}
+        run: |
+          ICON_DIR="ios/AkselCore/Assets.xcassets/AppIcon.appiconset"
+          mkdir -p "$ICON_DIR"
+          cp "store/apple/icons/${{ matrix.mod }}_1024.png" "$ICON_DIR/icon_1024.png"
+          cat > "$ICON_DIR/Contents.json" << 'EOF'
+          {
+            "images" : [
+              {
+                "filename" : "icon_1024.png",
+                "idiom" : "universal",
+                "platform" : "ios",
+                "size" : "1024x1024"
+              }
+            ],
+            "info" : {
+              "author" : "xcode",
+              "version" : 1
+            }
+          }
+          EOF
+
+      - name: Generate Xcode Project
+        if: ${{ inputs.target == 'all' || inputs.target == matrix.mod || inputs.target == matrix.scheme }}
+        working-directory: ios
+        run: xcodegen generate
+
+      - name: Build ${{ matrix.scheme }} (Simulator Smoke Verification)
+        if: ${{ (inputs.target == 'all' || inputs.target == matrix.mod || inputs.target == matrix.scheme) && !inputs.upload_testflight }}
+        working-directory: ios
+        run: |
+          xcodebuild \
+            -project AkselShelf.xcodeproj \
+            -scheme "${{ matrix.scheme }}" \
+            -sdk iphonesimulator \
+            -configuration Release \
+            -derivedDataPath build/derived \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+
+      - name: Run AkselCDL exam-navigation UI test
+        if: ${{ matrix.mod == 'app' && (inputs.target == 'all' || inputs.target == matrix.mod || inputs.target == matrix.scheme) && !inputs.upload_testflight }}
+        working-directory: ios
+        run: |
+          xcodebuild test \
+            -project AkselShelf.xcodeproj \
+            -scheme AkselCDL \
+            -destination 'platform=iOS Simulator,name=iPhone 16,OS=18.6' \
+            -configuration Debug \
+            -derivedDataPath build/test-derived \
+            -resultBundlePath build/AkselCDLUITest.xcresult \
+            CODE_SIGNING_ALLOWED=NO
+
+      - name: Upload AkselCDL UI-test result
+        if: ${{ failure() && matrix.mod == 'app' && !inputs.upload_testflight }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: AkselCDL-uitest-result
+          path: ios/build/AkselCDLUITest.xcresult
+          if-no-files-found: ignore
+
+      - name: Launch ${{ matrix.scheme }} in iOS Simulator
+        if: ${{ (inputs.target == 'all' || inputs.target == matrix.mod || inputs.target == matrix.scheme) && !inputs.upload_testflight }}
+        working-directory: ios
+        run: |
+          set -euo pipefail
+          APP_PATH="build/derived/Build/Products/Release-iphonesimulator/${{ matrix.scheme }}.app"
+          test -d "$APP_PATH"
+          DEVICE_UDID=$(xcrun simctl list devices available | awk -F '[()]' '/iPhone/{print $2; exit}')
+          if [ -z "$DEVICE_UDID" ]; then
+            RUNTIME=$(xcrun simctl list runtimes available | grep iOS | tail -1 | awk '{print $NF}')
+            DEVICE_UDID=$(xcrun simctl create "aksel-smoke" "iPhone 16" "$RUNTIME")
+          fi
+          xcrun simctl boot "$DEVICE_UDID" >/dev/null 2>&1 || true
+          sleep 12
+          xcrun simctl install "$DEVICE_UDID" "$APP_PATH"
+          xcrun simctl terminate "$DEVICE_UDID" "${{ matrix.bundle_id }}" >/dev/null 2>&1 || true
+          xcrun simctl launch "$DEVICE_UDID" "${{ matrix.bundle_id }}"
+          sleep 8
+          xcrun simctl spawn "$DEVICE_UDID" launchctl list > build/${{ matrix.scheme }}-launchctl.txt
+          if ! grep -q "${{ matrix.bundle_id }}" "build/${{ matrix.scheme }}-launchctl.txt"; then
+            echo "${{ matrix.scheme }} did not remain running in the simulator"
+            exit 1
+          fi
+          xcrun simctl io "$DEVICE_UDID" screenshot "build/${{ matrix.scheme }}-smoke.png"
+          xcrun simctl terminate "$DEVICE_UDID" "${{ matrix.bundle_id }}" >/dev/null 2>&1 || true
+
+      - name: Upload ${{ matrix.scheme }} simulator screenshot
+        if: ${{ (inputs.target == 'all' || inputs.target == matrix.mod || inputs.target == matrix.scheme) && !inputs.upload_testflight }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.scheme }}-simulator-smoke
+          path: ios/build/${{ matrix.scheme }}-smoke.png
+          if-no-files-found: error
+
+      - name: Archive & Upload ${{ matrix.scheme }} to App Store Connect
+        if: ${{ (inputs.target == 'all' || inputs.target == matrix.mod || inputs.target == matrix.scheme) && inputs.upload_testflight }}
+        working-directory: ios
+        env:
+          APP_STORE_CONNECT_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          APP_STORE_CONNECT_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: |
+          mkdir -p ~/.appstoreconnect/private_keys
+          echo "$APP_STORE_CONNECT_PRIVATE_KEY" > ~/.appstoreconnect/private_keys/AuthKey_${APP_STORE_CONNECT_KEY_ID}.p8
+          xcodebuild \
+            -project AkselShelf.xcodeproj \
+            -scheme "${{ matrix.scheme }}" \
+            -sdk iphoneos \
+            -configuration Release \
+            -derivedDataPath build/derived \
+            -archivePath "build/${{ matrix.scheme }}.xcarchive" \
+            DEVELOPMENT_TEAM="$APPLE_TEAM_ID" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath ~/.appstoreconnect/private_keys/AuthKey_${APP_STORE_CONNECT_KEY_ID}.p8 \
+            -authenticationKeyID "$APP_STORE_CONNECT_KEY_ID" \
+            -authenticationKeyIssuerID "$APP_STORE_CONNECT_ISSUER_ID" \
+            archive
+          cat > ExportOptions.plist << EOF
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0">
+          <dict>
+              <key>method</key>
+              <string>app-store-connect</string>
+              <key>destination</key>
+              <string>upload</string>
+              <key>signingStyle</key>
+              <string>automatic</string>
+              <key>teamID</key>
+              <string>${APPLE_TEAM_ID}</string>
+          </dict>
+          </plist>
+          EOF
+          xcodebuild -exportArchive \
+            -archivePath "build/${{ matrix.scheme }}.xcarchive" \
+            -exportOptionsPlist ExportOptions.plist \
+            -exportPath "build/export" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath ~/.appstoreconnect/private_keys/AuthKey_${APP_STORE_CONNECT_KEY_ID}.p8 \
+            -authenticationKeyID "$APP_STORE_CONNECT_KEY_ID" \
+            -authenticationKeyIssuerID "$APP_STORE_CONNECT_ISSUER_ID"

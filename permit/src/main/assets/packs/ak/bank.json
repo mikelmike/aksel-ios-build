@@ -1,0 +1,950 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "ak_driver_handbook",
+ "sections": {
+  "conditions": 9,
+  "freeway": 1,
+  "laws": 13,
+  "rules": 13,
+  "signs": 7,
+  "license": 8,
+  "vehicle": 4
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "AK § 6.0",
+   "kind": "recall",
+   "prompt": "What must a person under 18 years of age do before obtaining their first driver license?",
+   "options": [
+    "Can obtain their license immediately after passing the written exam without any waiting period",
+    "Must have a valid permit for 6 months prior to obtaining their provisional license",
+    "Must complete a driver education course within 3 months of applying but this is not a requirement for obtaining the license",
+    "Is allowed to drive unsupervised after turning 16 without any restrictions or requirements"
+   ],
+   "correct_idx": 1,
+   "answer": "Must have a valid permit for 6 months prior to obtaining their provisional license",
+   "quote": "If you are under 18 years of age and obtaining your first driver license you: must have a\nvalid permit for 6 months prior to obtaining your provisional license; your parent, legal\nguardian, or employer must certify that you have had at least 40 hours of driving experience,\nincluding at least 10 hours of driving in progressively challenging circumstances, such as\ndriving in inclement weather and nighttime driving; and\nYou must NOT have been convicted of a violation of a traffic law within the six months\nbefore you apply for your provisional driver license.",
+   "chip": "AK § 6.0 PROVISIONAL LICENSES",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "AK § 7.0",
+   "kind": "recall",
+   "prompt": "When an emergency vehicle is responding to an emergency, how far must a driver stay behind it?",
+   "options": [
+    "At least 200 feet away",
+    "At least 500 feet away",
+    "At least 300 feet away",
+    "At least 400 feet away"
+   ],
+   "correct_idx": 1,
+   "answer": "At least 500 feet away",
+   "quote": "Following emergency vehicle\nA vehicle may not follow an emergency vehicle traveling in response to an emergency\ncloser than 500 feet. Do not park a vehicle within 500 feet where fire apparatus has\nstopped and displays flashing red and/or blue lights.",
+   "chip": "AK § 7.0 Traffic Signals",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "AK § 5.0",
+   "kind": "recall",
+   "prompt": "What happens if a driver in Alaska fails to provide proof of insurance within 15 days?",
+   "options": [
+    "The driver's license will be suspended for 90 days for a first occurrence.",
+    "The driver's license will be suspended for 1 year for a first occurrence.",
+    "The driver's license will be suspended for 180 days for a first occurrence.",
+    "The driver's license will be suspended for 30 days for a first occurrence."
+   ],
+   "correct_idx": 0,
+   "answer": "The driver's license will be suspended for 90 days for a first occurrence.",
+   "quote": "http://www.dot.state.ak.us/12209V4/jsp/12209main.jsp\nIf you were uninsured or fail to provide the proof within 15 days, your driver's license will\nbe suspended for 90 days for a first occurrence and 1 year for a second occurrence.",
+   "chip": "AK § 5.0 Financial Responsibility & Insurance",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "AK § 3.0",
+   "kind": "recall",
+   "prompt": "If a driver increases their speed from 20 mph to 40 mph, how does the impact and braking distance of the vehicle change?",
+   "options": [
+    "The impact and braking distance are 2 times greater.",
+    "The impact and braking distance are 4 times greater.",
+    "The impact and braking distance are 16 times greater.",
+    "The impact and braking distance are 8 times greater."
+   ],
+   "correct_idx": 1,
+   "answer": "The impact and braking distance are 4 times greater.",
+   "quote": "The impact\nis 4 times greater at 40 mph than at 20 mph. The braking distance is also 4 times longer.\nTriple the speed from 20 to 60 mph and the impact and braking distance are 9 times greater.",
+   "chip": "AK § 3.0 HOW TO KEEP FROM BEING STRUCK",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "AK § 2.0",
+   "kind": "recall",
+   "prompt": "Under what condition is it illegal to pass another vehicle on the highway?",
+   "options": [
+    "When the road has a center lane marked for turning left.",
+    "When you are on a two-lane road with no oncoming traffic.",
+    "When the solid yellow line is in your traffic lane.",
+    "When you are on a highway with a speed limit of 65 mph or higher."
+   ],
+   "correct_idx": 2,
+   "answer": "When the solid yellow line is in your traffic lane.",
+   "quote": "If the solid yellow line is in your lane.",
+   "chip": "AK § 2.0 DO NOT PASS",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "AK § 2.0",
+   "kind": "recall",
+   "prompt": "When approaching a stop sign, what must a driver do before entering the intersection?",
+   "options": [
+    "Make a complete stop before entering the intersection or at the stop line.",
+    "Check for traffic and pedestrians, then proceed without stopping.",
+    "Stop only if there are pedestrians in the crosswalk.",
+    "Slow down but do not come to a full stop unless traffic is heavy."
+   ],
+   "correct_idx": 0,
+   "answer": "Make a complete stop before entering the intersection or at the stop line.",
+   "quote": "Make a complete stop before entering intersection or at stop\nline. Stop behind crosswalk. Look both right and left for\ntraffic and pedestrians.",
+   "chip": "AK § 2.0 DO NOT PASS",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "AK § 6.0",
+   "kind": "recall",
+   "prompt": "What should parents consider when helping a young driver gain experience with a provisional license?",
+   "options": [
+    "Focusing only on the legal aspects of driving and ignoring personal behavior, such as how they handle stress or peer pressure.",
+    "Discussing the use of cell phones and stereo while driving, as well as eating and drinking while driving.",
+    "Allowing the young driver to drive anytime without restrictions, even if they have a history of unsafe behavior.",
+    "Encouraging the use of cell phones for navigation during long drives without discussing other distractions."
+   ],
+   "correct_idx": 1,
+   "answer": "Discussing the use of cell phones and stereo while driving, as well as eating and drinking while driving.",
+   "quote": "Cell phone and stereo use while driving\nshould be discussed as well as eating and drinking while driving. Any activity, even\nconversation, can take the focus off the driving, causing distractions, which can lead to\nviolations and crashes.",
+   "chip": "AK § 6.0 PROVISIONAL LICENSES",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "AK § 5.1",
+   "kind": "recall",
+   "prompt": "After a crash in which someone is injured, what must a driver do if the crash occurred within a municipality?",
+   "options": [
+    "Place flares on the road and wait for help without contacting authorities.",
+    "Immediately contact the local police department by dialing 911.",
+    "Only exchange information if the other driver is also injured.",
+    "Move the injured person to a safer location immediately."
+   ],
+   "correct_idx": 1,
+   "answer": "Immediately contact the local police department by dialing 911.",
+   "quote": "If there is an injury, or total property damage is $2000 or more, and the crash occurred\nwithin a municipality, immediately contact the local police department by dialing 911. If\nthe crash occurred outside of a municipality, immediately contact the Alaska State\nTroopers.",
+   "chip": "AK § 5.1 WHAT TO DO IN CASE OF EVERY CRASH",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "AK § 1.1",
+   "kind": "recall",
+   "prompt": "Which type of license allows a person to operate a motorcycle with an engine displacement of 50cc or more?",
+   "options": [
+    "Class M2",
+    "Class D",
+    "Class M1",
+    "Class M3"
+   ],
+   "correct_idx": 2,
+   "answer": "Class M1",
+   "quote": "Class M1 are licenses used to operate motorcycles and motor scooters with\nengine displacements of 50cc or more. Individuals who are 14 or 15 years of age may\nobtain a M2 license for motor scooters with an engine displacement of less than 50 cc.",
+   "chip": "AK § 1.1 WHO MUST HAVE AN ALASKA DRIVER'S LICENSE",
+   "section": "license"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "AK § 1.1",
+   "kind": "recall",
+   "prompt": "Under what condition is a non-resident exempt from needing an Alaska driver's license while in the state?",
+   "options": [
+    "A non-resident who is at least 16 years of age but does not have a valid driver's license from another state or country.",
+    "A non-resident who is at least 16 years of age and has a valid driver's license from another state or country.",
+    "A non-resident who is at least 16 years of age and has a valid Alaska driver's license.",
+    "A non-resident who is under 16 and has a valid driver's license from another state or country."
+   ],
+   "correct_idx": 1,
+   "answer": "A non-resident who is at least 16 years of age and has a valid driver's license from another state or country.",
+   "quote": "A non-resident who is at least 16 years of age and has in their possession a valid\ndriver's license issued by another state or country. However, an Alaska driver's license\nmust be obtained by the end of a 90-day period after entry into the state.",
+   "chip": "AK § 1.1 WHO MUST HAVE AN ALASKA DRIVER'S LICENSE",
+   "section": "license"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "AK § 1.1",
+   "kind": "recall",
+   "prompt": "Under what condition must a commercial driver obtain an Alaska driver's license?",
+   "options": [
+    "A commercial driver who only visits Alaska for tourism.",
+    "A commercial driver who works exclusively in Alaska but lives in another state.",
+    "A commercial driver who is domiciled in another state.",
+    "A commercial driver who is employed by an Alaska-based company."
+   ],
+   "correct_idx": 2,
+   "answer": "A commercial driver who is domiciled in another state.",
+   "quote": "A commercial driver who is domiciled in another state.",
+   "chip": "AK § 1.1 WHO MUST HAVE AN ALASKA DRIVER'S LICENSE",
+   "section": "license"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "AK § 3.1",
+   "kind": "recall",
+   "prompt": "When driving in a residential district in Alaska, what is the minimum distance that your headlights must be able to reveal a person or vehicle when traveling at 25 mph?",
+   "options": [
+    "150 feet",
+    "200 feet",
+    "300 feet",
+    "100 feet"
+   ],
+   "correct_idx": 1,
+   "answer": "200 feet",
+   "quote": "Lamps reveal person or vehicle at 100 feet 20 mph or less\nLamps reveal person or vehicle at 200 feet 21 to 29 mph\nLamps reveal person or vehicle at 300 feet 30 mph or more\nSlow speed -- A driver may not drive at such slow speed as to hold back or block the\nnormal and reasonable flow of traffic.",
+   "chip": "AK § 3.1 Manual excerpt 2",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "AK § 3.1",
+   "kind": "recall",
+   "prompt": "What is the default maximum speed limit in a residential district in Alaska when no specific speed limit is posted?",
+   "options": [
+    "25 mph",
+    "55 mph",
+    "35 mph",
+    "45 mph"
+   ],
+   "correct_idx": 0,
+   "answer": "25 mph",
+   "quote": "Residential district,\n25 mph.*\nThe following speed limits are established by law as the maximum to be driven under\nfavorable conditions on highways which are not otherwise posted.",
+   "chip": "AK § 3.1 Manual excerpt 2",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "AK § 3.1",
+   "kind": "recall",
+   "prompt": "Under what condition must a driver adjust their speed to ensure they can stop within the assured clear distance ahead?",
+   "options": [
+    "When the driver is traveling on a highway with no other vehicles present.",
+    "When traffic is moving at a steady and fast pace.",
+    "When road signs indicate a speed limit higher than the posted limit.",
+    "When weather conditions affect sight, distance, and traction."
+   ],
+   "correct_idx": 3,
+   "answer": "When weather conditions affect sight, distance, and traction.",
+   "quote": "(Rain,\nsnow, fog, dust, or smoke.)\nA person may not drive a vehicle upon a highway at a speed greater than will permit them\nto stop within the assured clear distance ahead.\nMotor driven cycle speed is limited by intensity of headlamp.",
+   "chip": "AK § 3.1 Manual excerpt 2",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "AK § 2.1",
+   "kind": "recall",
+   "prompt": "When approaching a red and white yield sign, what should a driver do first?",
+   "options": [
+    "Speed up to pass through the intersection quickly.",
+    "Immediately come to a complete stop regardless of traffic.",
+    "Ignore the sign and continue at the same speed.",
+    "Slow down as required when approaching this sign."
+   ],
+   "correct_idx": 3,
+   "answer": "Slow down as required when approaching this sign.",
+   "quote": "Slow down as required when approaching this sign.",
+   "chip": "AK § 2.1 YIELD SIGN red and white",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "AK § 2.1",
+   "kind": "recall",
+   "prompt": "You see a sign with a red circle and a diagonal slash. What does this sign mean?",
+   "options": [
+    "It warns of construction ahead and temporary road conditions.",
+    "It tells drivers to stop for pedestrians at a school zone.",
+    "It indicates that a certain movement is prohibited.",
+    "It shows the maximum speed limit for the road."
+   ],
+   "correct_idx": 2,
+   "answer": "It indicates that a certain movement is prohibited.",
+   "quote": "A red circle with a diagonal slash indicates prohibited\nmovement.",
+   "chip": "AK § 2.1 YIELD SIGN red and white",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "AK § 2.1",
+   "kind": "recall",
+   "prompt": "When approaching a sign that says 'Reduce speed to 20 as marked for school crosswalks,' what should a driver do?",
+   "options": [
+    "Increase speed to pass quickly through the area.",
+    "Stop immediately and wait for pedestrians to cross.",
+    "Reduce speed to 20 mph when near school crosswalks.",
+    "Continue at the current speed unless another sign indicates otherwise."
+   ],
+   "correct_idx": 2,
+   "answer": "Reduce speed to 20 mph when near school crosswalks.",
+   "quote": "Road\nnarrows ahead\nReduce speed to 20 as\nmarked for school\ncrosswalks",
+   "chip": "AK § 2.1 YIELD SIGN red and white",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "AK § 8.1",
+   "kind": "recall",
+   "prompt": "When should a driver switch their headlights to low beam when approaching an oncoming vehicle?",
+   "options": [
+    "At least 300 feet or more away from the oncoming vehicle.",
+    "At least 200 feet or more away from the oncoming vehicle.",
+    "At least 100 feet or more away from the oncoming vehicle.",
+    "At least 500 feet or more away from the oncoming vehicle."
+   ],
+   "correct_idx": 3,
+   "answer": "At least 500 feet or more away from the oncoming vehicle.",
+   "quote": "Change headlights to low beam (dim) 500 feet or more from oncoming vehicle.",
+   "chip": "AK § 8.1 SAFETY TIPS",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "AK § 5.0",
+   "kind": "recall",
+   "prompt": "If you are involved in a crash that results in property damage exceeding $501, what must you do within 15 days?",
+   "options": [
+    "Pay for all damages out of pocket before reporting the crash.",
+    "Provide proof of insurance to the Division of Motor Vehicles.",
+    "Notify the police and your insurance company only.",
+    "Wait for the officer to notify you about the insurance requirement."
+   ],
+   "correct_idx": 1,
+   "answer": "Provide proof of insurance to the Division of Motor Vehicles.",
+   "quote": "If you are involved in a crash, which results in bodily injury or death to a person, or property\ndamage in excess of $501, you must provide - within 15 days - proof of insurance to the\nDivision of Motor Vehicles. Proof of insurance is required from all the drivers involved in the\ncrash regardless of who caused the crash.",
+   "chip": "AK § 5.0 Financial Responsibility & Insurance",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "AK § 3.0",
+   "kind": "recall",
+   "prompt": "When preparing to stop, what should a driver do to help prevent being struck from behind?",
+   "options": [
+    "Use the horn to warn the driver behind.",
+    "Turn on headlights as a signal to slow down.",
+    "Make sudden stops to test the reaction of the driver behind.",
+    "Flash brake lights when preparing to stop."
+   ],
+   "correct_idx": 3,
+   "answer": "Flash brake lights when preparing to stop.",
+   "quote": "Flash brake lights when\npreparing to stop.",
+   "chip": "AK § 3.0 HOW TO KEEP FROM BEING STRUCK",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "AK § 3.0",
+   "kind": "recall",
+   "prompt": "You are driving in a school zone during school hours. What is the maximum speed you should drive?",
+   "options": [
+    "10 mph",
+    "25 mph",
+    "15 mph",
+    "20 mph"
+   ],
+   "correct_idx": 3,
+   "answer": "20 mph",
+   "quote": "School zone,\n20 mph.*",
+   "chip": "AK § 3.0 HOW TO KEEP FROM BEING STRUCK",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "AK § 5.1",
+   "kind": "recall",
+   "prompt": "If you strike an unattended vehicle or private property and cannot find the owner, what must you do?",
+   "options": [
+    "Leave a written note with your name, address, and telephone number.",
+    "Drive away as long as no one is injured and there is no visible damage.",
+    "Report the crash to the DMV within 10 days even if the crash was not investigated by a police officer.",
+    "Call the police immediately and wait for them to arrive even if no one is injured."
+   ],
+   "correct_idx": 0,
+   "answer": "Leave a written note with your name, address, and telephone number.",
+   "quote": "Upon striking an unattended vehicle or private property such as a fence, stop and\nattempt to locate the owner. If unable to do so leave a written note containing your\nname, address, and telephone number.",
+   "chip": "AK § 5.1 WHAT TO DO IN CASE OF EVERY CRASH",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "AK § 5.1",
+   "kind": "recall",
+   "prompt": "Under Alaska law, what must a driver do if they are involved in a crash with property damage of $501.00 or more?",
+   "options": [
+    "Notify the insurance company within 15 days and provide a copy of the police report, but only if the crash involved injuries.",
+    "Submit a Certificate of Insurance to the police department within 15 days of the crash, but only if the damage exceeds $1,000.",
+    "File a written report with the DMV within 15 days, but no insurance documentation is required unless the damage exceeds $1,000.",
+    "Submit a Certificate of Insurance to DMV within 15 days, even if proof of insurance was already provided during the investigation."
+   ],
+   "correct_idx": 3,
+   "answer": "Submit a Certificate of Insurance to DMV within 15 days, even if proof of insurance was already provided during the investigation.",
+   "quote": "A Certificate of Insurance is required on all crashes with property damage of $501.00 or\nmore and must be submitted to DMV within 15 days, even if you submitted proof of\ninsurance during the law enforcement investigation.\nA WORD ABOUT \"POINTS\"\nAlaska has a law aimed squarely at crash prevention through identification, control, and\nrehabilitation of recognized problem drivers.",
+   "chip": "AK § 5.1 WHAT TO DO IN CASE OF EVERY CRASH",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "AK § 5.1",
+   "kind": "recall",
+   "prompt": "What must a provisional license holder do if they accumulate 6 or more points within 12 months?",
+   "options": [
+    "Take a defensive driver course once every 6 months.",
+    "Pay a fine equal to 50% of their annual income.",
+    "Submit a written apology to the Department of Motor Vehicles.",
+    "Complete a driver improvement course approved by the Division."
+   ],
+   "correct_idx": 3,
+   "answer": "Complete a driver improvement course approved by the Division.",
+   "quote": "A provisional license holder who accumulates 6 or more points in a 12-month period or\n9 or more points in a 24-month period must complete a driver improvement\ncourse approved by the Division.",
+   "chip": "AK § 5.1 WHAT TO DO IN CASE OF EVERY CRASH",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "AK § 6.1",
+   "kind": "recall",
+   "prompt": "Under what condition may a driver operate a motor vehicle between 1:00am and 5:00am without violating provisional restrictions?",
+   "options": [
+    "To attend a late-night social event with friends.",
+    "To drive for a ride-sharing service during late-night hours.",
+    "To visit a friend who lives outside the city limits.",
+    "To or from your place of employment along the most direct route."
+   ],
+   "correct_idx": 3,
+   "answer": "To or from your place of employment along the most direct route.",
+   "quote": "MAY operate a motor vehicle between the hours of 1:00am and 5:00am to or from your\nplace of employment or within the scope of your employment and driving is along the\nmost direct route.\nAfter six months of conviction free driving and no convictions for illegal use of alcohol or\ndrugs, you may have the provisional restriction removed.",
+   "chip": "AK § 6.1 Provisional License Rules",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "AK § 6.1",
+   "kind": "recall",
+   "prompt": "Under Alaska's provisional license rules, which of the following is allowed for a driver under 18?",
+   "options": [
+    "A driver may carry any passenger as long as they are at least 21 years old.",
+    "A driver may carry any passenger between the ages of 16 and 20 without a parent in the vehicle.",
+    "A driver may operate a vehicle between 1:00 am and 5:00 am without any adult in the vehicle.",
+    "A driver may carry a sibling passenger without a parent in the vehicle."
+   ],
+   "correct_idx": 3,
+   "answer": "A driver may carry a sibling passenger without a parent in the vehicle.",
+   "quote": "During the provisional license stage which is a minimum of six months and can remain in\neffect up to the age of 18, you:\nMAY NOT carry passengers unless one of the passengers is a parent, legal guardian,\nor a person at least 21 years of age\nMAY carry, without a parent in the vehicle, passengers if they are siblings.\nMAY NOT operate a motor vehicle between the hours of 1:00 am and 5:00 am unless\naccompanied by a parent, legal guardian, or a person at least 21 years of age who is\nlicensed to drive the class of vehicle being used.",
+   "chip": "AK § 6.1 Provisional License Rules",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "AK § 5.2",
+   "kind": "recall",
+   "prompt": "Under Alaska's driver's license point assignment rules, which violation would result in points being entered on a driver's record?",
+   "options": [
+    "Driving during a school zone closure without adhering to official traffic control devices",
+    "Failing to yield to a pedestrian at a crosswalk in a non-school zone area",
+    "Operating a motor vehicle while privilege to do so is suspended or revoked",
+    "Exceeding the speed limit by 10 mph in a residential area without violating any specific permit restrictions"
+   ],
+   "correct_idx": 2,
+   "answer": "Operating a motor vehicle while privilege to do so is suspended or revoked",
+   "quote": "Type of Violation Point Value\nOperating a motor vehicle while privilege to do so is suspended or revoked or\nFailure to obey official traffic control devices in school zone,\nViolation of oversize or overweight permits pertaining to restriction on\nSPEEDING:\nViolation of oversize or overweight permits pertaining to restriction of speed",
+   "chip": "AK § 5.2 POINTS",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "AK § 1.2",
+   "kind": "recall",
+   "prompt": "When applying for an original driver's license or permit in Alaska, which of the following must be provided as proof of residence address?",
+   "options": [
+    "A copy of your birth certificate.",
+    "A letter from a local government official.",
+    "A bank statement, utility bill, or pay stub.",
+    "A notarized statement from a friend."
+   ],
+   "correct_idx": 2,
+   "answer": "A bank statement, utility bill, or pay stub.",
+   "quote": "Proof of residence address, such as a bank statement, utility bill, or pay stub.\nDocumentary proof of your date of birth, U.S.",
+   "chip": "AK § 1.2 IDENTIFICATION",
+   "section": "license"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "AK § 3.2",
+   "kind": "recall",
+   "prompt": "When turning from a two-way street onto a one-way street, what must a driver do before making the turn?",
+   "options": [
+    "Use the right lane to make the turn without signaling.",
+    "Signal intention to turn at least 100 feet in advance.",
+    "Turn before reaching the crosswalk to avoid blocking traffic.",
+    "Check for oncoming traffic only after beginning the turn."
+   ],
+   "correct_idx": 1,
+   "answer": "Signal intention to turn at least 100 feet in advance.",
+   "quote": "Signal intention to turn at least 100 feet in\nadvance.",
+   "chip": "AK § 3.2 SIGNALING",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "AK § 3.2",
+   "kind": "recall",
+   "prompt": "When should a driver cancel their directional signal light after using it?",
+   "options": [
+    "Only when another vehicle is approaching from the opposite direction.",
+    "After completing the turn or maneuver you intended to make.",
+    "As soon as the signal light begins to blink.",
+    "Before beginning the turn or maneuver you intended to make."
+   ],
+   "correct_idx": 1,
+   "answer": "After completing the turn or maneuver you intended to make.",
+   "quote": "Alaska law requires you to cancel your directional signal light after you use it. Your\nunintended signal still means you are turning to the other drivers.",
+   "chip": "AK § 3.2 SIGNALING",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "AK § 2.2",
+   "kind": "recall",
+   "prompt": "What should a pedestrian do when the signal shows a flashing orange upraised hand with a countdown timer?",
+   "options": [
+    "They are allowed to enter the roadway but must not proceed past the center line.",
+    "They must immediately stop and wait for the signal to change.",
+    "They may leave the curb if they can finish crossing before the timer reaches zero.",
+    "They should begin crossing but must stop halfway across the street."
+   ],
+   "correct_idx": 2,
+   "answer": "They may leave the curb if they can finish crossing before the timer reaches zero.",
+   "quote": "The FLASHING UPRAISED HAND WITH COUNTDOWN TIMER\nindicates that pedestrians are permitted to leave the curb if they\ncan complete the crossing before the timer reaches zero.",
+   "chip": "AK § 2.2 FIREPERSON, OR AUTHORIZED FLAG PERSON REGARDLESS",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "AK § 2.2",
+   "kind": "recall",
+   "prompt": "What should a pedestrian do when the signal shows a STEADY ORANGE DON'T WALK?",
+   "options": [
+    "Pedestrians may cross the roadway in any direction as long as they are not obstructing traffic.",
+    "Pedestrians shall not leave the sidewalk or enter the roadway in the direction of the signal.",
+    "Pedestrians may begin crossing the roadway if there is no traffic, but should not proceed if vehicles are approaching.",
+    "Pedestrians may enter the roadway but must walk quickly and remain within marked crosswalks."
+   ],
+   "correct_idx": 1,
+   "answer": "Pedestrians shall not leave the sidewalk or enter the roadway in the direction of the signal.",
+   "quote": "STEADY ORANGE UPRAISED HAND\nPedestrians shall not leave the sidewalk or enter the roadway in\nthe direction of the signal. Pedestrians already crossing when the\nsignal comes on shall proceed across the roadway.",
+   "chip": "AK § 2.2 FIREPERSON, OR AUTHORIZED FLAG PERSON REGARDLESS",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "AK § 8.2",
+   "kind": "recall",
+   "prompt": "What should a driver do to help prevent oil film from reducing visibility on a wet windshield?",
+   "options": [
+    "Rub a small amount of detergent on the windshield when it begins to rain.",
+    "Drive closer to the vehicle ahead to avoid splashing water.",
+    "Ignore the oil film and rely on the wipers alone.",
+    "Use an oily cloth to clean the windshield at a service station."
+   ],
+   "correct_idx": 0,
+   "answer": "Rub a small amount of detergent on the windshield when it begins to rain.",
+   "quote": "Rub a small amount on\nwindshield when it begins to rain to cut the oil film.\nRequest service station attendant to refrain from using an oily cloth on windshield.",
+   "chip": "AK § 8.2 SAFETY TIPS",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "AK § 6.2",
+   "kind": "recall",
+   "prompt": "What must a person do before taking a driving test in Alaska if they have a valid license from another state?",
+   "options": [
+    "Pay a nonrefundable driving test fee prior to taking the test.",
+    "Provide proof of residency in Alaska for at least six months.",
+    "Bring a friend to sit in the back seat during the test.",
+    "Submit a completed application for a new Alaska driver's license."
+   ],
+   "correct_idx": 0,
+   "answer": "Pay a nonrefundable driving test fee prior to taking the test.",
+   "quote": "You may be required to make an appointment,\nand you must pay a nonrefundable driving test fee prior to taking the driving test.\nThe fee for a driving test through the Division of Motor Vehicles is $15.00.",
+   "chip": "AK § 6.2 Knowledge Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "AK § 6.2",
+   "kind": "recall",
+   "prompt": "Under what condition would a driver automatically fail during a permit exam according to the rules provided?",
+   "options": [
+    "Contributing to a crash",
+    "Arriving late to the exam",
+    "Failing to complete a written test",
+    "Not wearing a seatbelt during the exam"
+   ],
+   "correct_idx": 0,
+   "answer": "Contributing to a crash",
+   "quote": "You will automatically fail for any of the following:\n1. Violation of a traffic law\n2. Dangerous driving action\n3. Lack of cooperation or refusal to perform\n4. Contributing to a crash\n5. Inability to perform required driving task",
+   "chip": "AK § 6.2 Knowledge Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "AK § 5.3",
+   "kind": "recall",
+   "prompt": "Under Alaska's implied consent law, what happens if a driver refuses to take a preliminary breath test after a traffic stop where an officer has probable cause to believe alcohol impairment?",
+   "options": [
+    "The driver is automatically arrested for DUI.",
+    "The driver is allowed to drive for work purposes during the revocation period.",
+    "The refusal is considered an infraction.",
+    "The officer must obtain a warrant before administering the test."
+   ],
+   "correct_idx": 2,
+   "answer": "The refusal is considered an infraction.",
+   "quote": "Refusal to submit to preliminary breath testing is an infraction.",
+   "chip": "AK § 5.3 IMPLIED CONSENT",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "AK § 5.3",
+   "kind": "recall",
+   "prompt": "Under Alaska's implied consent law, what can happen if a driver refuses to submit to a chemical test after a lawful DUI arrest?",
+   "options": [
+    "The driver can be charged with both DUI and Refusal, which are treated separately by the court.",
+    "The driver will be required to attend a mandatory alcohol education program as the sole consequence of the refusal.",
+    "The driver will automatically receive a suspended license for one year without any additional charges.",
+    "The driver will only be charged with DUI and not Refusal, and no other legal consequences will follow."
+   ],
+   "correct_idx": 0,
+   "answer": "The driver can be charged with both DUI and Refusal, which are treated separately by the court.",
+   "quote": "Refusal to submit to chemical testing\nwill result in two criminal charges - DUI and Refusal - which the court can treat separately.\nDuring a revocation period, there is no limited \"work purpose\" driving privileges for a person\nwho refuses to submit to chemical testing.",
+   "chip": "AK § 5.3 IMPLIED CONSENT",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "AK § 1.3",
+   "kind": "recall",
+   "prompt": "When renewing an Alaska driver's permit, which document can be used as proof of date of birth if it includes appropriate immigration documents?",
+   "options": [
+    "A driver's license from another U.S. state issued more than five years ago",
+    "A certified copy of a birth certificate issued by a foreign government",
+    "A notarized statement from a family member confirming the date of birth",
+    "A valid foreign passport with appropriate immigration documents"
+   ],
+   "correct_idx": 3,
+   "answer": "A valid foreign passport with appropriate immigration documents",
+   "quote": "Valid foreign passport with appropriate immigration documents\nd.",
+   "chip": "AK § 1.3 Manual excerpt 4",
+   "section": "license"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "AK § 1.3",
+   "kind": "recall",
+   "prompt": "Which of the following is an acceptable form of proof of date of birth for a driver's permit application in Alaska?",
+   "options": [
+    "A military ID card for a dependent of an active duty service member, which is not acceptable as a primary document for proof of date of birth.",
+    "A copy of a U.S. passport that has expired, which is not valid for use as proof of date of birth.",
+    "A hospital-issued birth certificate with a raised seal, even though it was not issued by an authorized government agency.",
+    "A certified United States birth certificate issued by an authorized government agency with a raised seal."
+   ],
+   "correct_idx": 3,
+   "answer": "A certified United States birth certificate issued by an authorized government agency with a raised seal.",
+   "quote": "The proof of date of birth may consist of one of the following:\n1. Certified United States birth certificate. The certificate must have a raised seal and be\nissued by an authorized government agency such as the Bureau of Vital Statistics or\nState Board of Health.",
+   "chip": "AK § 1.3 Manual excerpt 4",
+   "section": "license"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "AK § 3.3",
+   "kind": "recall",
+   "prompt": "When making a left turn from a one-way street to another one-way street, which action should a driver take to ensure proper lane positioning?",
+   "options": [
+    "Turn into the rightmost lane of the one-way street.",
+    "Turn into the second lane on the left side of the one-way street.",
+    "Turn into the outer lane of the one-way street.",
+    "Turn sharply into the first lane on the left side of the one-way street."
+   ],
+   "correct_idx": 3,
+   "answer": "Turn sharply into the first lane on the left side of the one-way street.",
+   "quote": "Turn sharply into the first lane on the left\nside of the one-way street.",
+   "chip": "AK § 3.3 LEFT TURN",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "AK § 3.3",
+   "kind": "recall",
+   "prompt": "When making a right turn from a two-way street to another two-way street, what should a driver do to ensure safety?",
+   "options": [
+    "Ignore vehicles ahead that may be stopping for pedestrians.",
+    "Move into the left lane just before making the turn.",
+    "Signal your intention to turn at least 100 feet before the turn.",
+    "Check the left side of the windshield for pedestrians and traffic."
+   ],
+   "correct_idx": 2,
+   "answer": "Signal your intention to turn at least 100 feet before the turn.",
+   "quote": "Signal intention to turn for at least 100 feet.",
+   "chip": "AK § 3.3 LEFT TURN",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "AK § 3.3",
+   "kind": "recall",
+   "prompt": "When performing a three-point turn on a narrow street, what should a driver do immediately after turning left and crossing the street?",
+   "options": [
+    "Drive forward without checking for traffic.",
+    "Check again for traffic before backing up.",
+    "Turn your wheels to the left as far as they will go.",
+    "Signal your intention to turn right before pulling over."
+   ],
+   "correct_idx": 1,
+   "answer": "Check again for traffic before backing up.",
+   "quote": "Check again for traffic. Turn your wheels to the right as far as they will go. Back up to\nthe opposite side of the street.",
+   "chip": "AK § 3.3 LEFT TURN",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "AK § 8.3",
+   "kind": "recall",
+   "prompt": "According to the requirements for vehicle equipment in Alaska, which of the following is a mandatory requirement for all vehicles?",
+   "options": [
+    "All vehicles must have a license plate light that illuminates the front license plate.",
+    "All vehicles must have a windshield, but windows are optional.",
+    "All vehicles must be equipped with directional signals, and they must be in working order.",
+    "All vehicles must have at least four headlights, two on each side of the front."
+   ],
+   "correct_idx": 2,
+   "answer": "All vehicles must be equipped with directional signals, and they must be in working order.",
+   "quote": "All vehicles must be equipped with directional signals, and they must\nbe in working order.\nFoot brake.",
+   "chip": "AK § 8.3 REQUIRED EQUIPMENT",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "AK § 8.3",
+   "kind": "recall",
+   "prompt": "Under Alaska law, when is it permissible to use a vehicle's horn?",
+   "options": [
+    "Only when necessary to assure safe operation of the vehicle.",
+    "To signal your intention to change lanes.",
+    "At any time to alert other drivers of your presence.",
+    "Whenever you feel frustrated by other drivers' actions."
+   ],
+   "correct_idx": 0,
+   "answer": "Only when necessary to assure safe operation of the vehicle.",
+   "quote": "UNNECESSARY USE OF HORN\nAudible signal devices may not be used unless necessary to assure safe operation.",
+   "chip": "AK § 8.3 REQUIRED EQUIPMENT",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "AK § 6.3",
+   "kind": "recall",
+   "prompt": "What must a driver do if they need to reschedule their road test in Alaska?",
+   "options": [
+    "Reschedule your test up to 24 hours before the test.",
+    "Reschedule your test up to 72 hours before the test.",
+    "Reschedule your test up to 12 hours before the test.",
+    "Reschedule your test up to 48 hours before the test."
+   ],
+   "correct_idx": 0,
+   "answer": "Reschedule your test up to 24 hours before the test.",
+   "quote": "Reschedule your test up to 24 hours before the test.\nCancel your test (sorry - no refunds for cancelled tests.)\nDMV will not refund the driver's test fee if you cancel your appointment\nwithin 72 hours of the test, fail to appear, fail the test due to an unsafe\nvehicle, carry improper registration, or lack proof of insurance.",
+   "chip": "AK § 6.3 Knowledge Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "AK § 6.3",
+   "kind": "recall",
+   "prompt": "Which entity typically provides vehicles for use during the written driver's permit test and offers more flexible testing hours?",
+   "options": [
+    "Third Party testers",
+    "Local government agencies",
+    "Private testing centers",
+    "The DMV"
+   ],
+   "correct_idx": 0,
+   "answer": "Third Party testers",
+   "quote": "Third Party testers\ntypically offer vehicles for your use during the test and provide more flexible testing\nhours compared to the DMV.",
+   "chip": "AK § 6.3 Knowledge Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "AK § 5.4",
+   "kind": "recall",
+   "prompt": "What must a court order for a minor convicted of operating a motor vehicle after consuming alcohol or refusing to submit to chemical testing?",
+   "options": [
+    "A mandatory jail sentence of at least 30 days",
+    "Community service and/or a fine up to $1,000",
+    "A suspension of the minor's driver's license for one year",
+    "A fine of exactly $500 with no other penalties"
+   ],
+   "correct_idx": 1,
+   "answer": "Community service and/or a fine up to $1,000",
+   "quote": "Upon conviction, the court must order community service\nand/or a fine up to $1,000.\nADMINISTRATIVE REVOCATIONS FOR:\nBREATH ALCOHOL CONCENTRATION RESULTS OF .08 OR MORE",
+   "chip": "AK § 5.4 COURT PENALTIES",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "AK § 5.4",
+   "kind": "recall",
+   "prompt": "If your driver's license is revoked in Alaska, what must you do to challenge the decision before it takes effect?",
+   "options": [
+    "Request an administrative hearing to contest the revocation.",
+    "Contact the Alaska DMV to appeal the decision by phone.",
+    "Submit a written appeal to the Alaska Supreme Court.",
+    "File a lawsuit in a state court immediately."
+   ],
+   "correct_idx": 0,
+   "answer": "Request an administrative hearing to contest the revocation.",
+   "quote": "YOU HAVE THE RIGHT TO AN ADMINISTRATIVE HEARING TO CONTEST THE",
+   "chip": "AK § 5.4 COURT PENALTIES",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "AK § 1.4",
+   "kind": "recall",
+   "prompt": "What is required if a parent is not present when applying for a minor's driver permit in Alaska?",
+   "options": [
+    "A signed statement from the minor's teacher is required to confirm the minor's maturity and readiness for a permit.",
+    "A court order allowing the minor to apply independently is required to bypass parental involvement.",
+    "A properly completed and notarized Parent/Guardian Consent for a Minor (Form433) is required.",
+    "A witness from the minor's school must be present during the application to verify the minor's identity."
+   ],
+   "correct_idx": 2,
+   "answer": "A properly completed and notarized Parent/Guardian Consent for a Minor (Form433) is required.",
+   "quote": "If the parent is not present, a properly\ncompleted and notarized Parent/Guardian Consent for a Minor (Form433) is required. The\nparent or guardian may withdraw consent; however, only the person who signed the\nparental consent form can withdraw consent.",
+   "chip": "AK § 1.4 PARENTAL CONSENT",
+   "section": "license"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "AK § 3.4",
+   "kind": "recall",
+   "prompt": "When entering a roundabout in Alaska, what should a driver do if another vehicle arrives at the same time?",
+   "options": [
+    "Take the right-of-way regardless of position.",
+    "Speed up to enter before the other vehicle.",
+    "Honk to signal the other vehicle to stop.",
+    "Yield to the vehicle if it is on your right."
+   ],
+   "correct_idx": 3,
+   "answer": "Yield to the vehicle if it is on your right.",
+   "quote": "Yield to any traffic already in the circle. If another vehicle arrives at the same time,\nyield to the vehicle if it is on your right.",
+   "chip": "AK § 3.4 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "AK § 3.4",
+   "kind": "recall",
+   "prompt": "When approaching an uncontrolled intersection in Alaska, what must a driver do according to the rules?",
+   "options": [
+    "Speed up slightly to pass through the intersection quickly.",
+    "Ignore the crosswalks since they are unmarked.",
+    "Assume the right-of-way automatically if approaching from the right.",
+    "Slow down and have the vehicle under control at the cross street or crossroad."
+   ],
+   "correct_idx": 3,
+   "answer": "Slow down and have the vehicle under control at the cross street or crossroad.",
+   "quote": "Drivers shall reduce their speed to a\nreasonable and proper rate when approaching and traversing an intersection.",
+   "chip": "AK § 3.4 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "AK § 6.4",
+   "kind": "recall",
+   "prompt": "If a driver receives a notice of revocation or disqualification, how must they request an administrative hearing?",
+   "options": [
+    "By calling the DMV within seven days of receiving the notice and requesting a hearing over the phone, which is the preferred method for most drivers.",
+    "By sending an email to the DMV within ten days of the 'Date Issued' on the notice, as long as the email includes all necessary documentation.",
+    "By submitting a written request within seven days of the 'Date Issued' on the notice, unless they qualify for a late hearing due to physical incapacity.",
+    "By appearing in person at the DMV within seven days of the notice being issued, even if they are unable to provide written proof of their request."
+   ],
+   "correct_idx": 2,
+   "answer": "By submitting a written request within seven days of the 'Date Issued' on the notice, unless they qualify for a late hearing due to physical incapacity.",
+   "quote": "https://dmv.alaska.gov/driver-services-adjudication/administrative-hearing-information/\nYou must apply within seven (7) days of the \"Date Issued\" on the front side of this\nnotice, unless you qualify for a late hearing due to physical incapacity under AS\n01.10.080, AS 28.15.166(b), AS 44.12.010 and/or 2 AAC 93.010(b).",
+   "chip": "AK § 6.4 REVOCATION OR DISQUALIFICATION",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "AK § 5.5",
+   "kind": "recall",
+   "prompt": "What is the first ability impaired by drinking alcohol when it comes to driving?",
+   "options": [
+    "Alertness",
+    "Coordination",
+    "Reaction time",
+    "Judgment"
+   ],
+   "correct_idx": 3,
+   "answer": "Judgment",
+   "quote": "A person's judgment is the first ability impaired by drinking alcohol.",
+   "chip": "AK § 5.5 FACTS YOU SHOULD KNOW ABOUT ALCOHOL",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "AK § 5.5",
+   "kind": "recall",
+   "prompt": "What is the only way to become sober after drinking alcohol?",
+   "options": [
+    "Waiting for time to allow the liver to process the alcohol.",
+    "Drinking black coffee to speed up the sobering process.",
+    "Eating a large meal to counteract the effects of alcohol.",
+    "Taking a cold shower to flush alcohol from the body."
+   ],
+   "correct_idx": 0,
+   "answer": "Waiting for time to allow the liver to process the alcohol.",
+   "quote": "Alcohol is burned\nup by the liver and eliminated from the body through the kidneys and lungs. Only\ntime will help.",
+   "chip": "AK § 5.5 FACTS YOU SHOULD KNOW ABOUT ALCOHOL",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "AK § 1.5",
+   "kind": "recall",
+   "prompt": "What is a requirement for someone under 18 who is learning to drive a passenger vehicle in Alaska with an instruction permit?",
+   "options": [
+    "They must be accompanied by a licensed driver who is at least 21 years old and within visual sight but not necessarily seated beside them.",
+    "They must be accompanied by a licensed driver who is at least 18 years old and seated beside them.",
+    "They must be accompanied by a licensed driver who is at least 21 years old and in the front seat of a different vehicle.",
+    "They must be accompanied by a licensed driver who is at least 21 years old and seated beside them."
+   ],
+   "correct_idx": 3,
+   "answer": "They must be accompanied by a licensed driver who is at least 21 years old and seated beside them.",
+   "quote": "The licensed driver\nmust be at least 21 years of age and have at least one year of driving experience for the\nsame type or class of vehicle you are driving.\nFor passenger vehicles, the licensed driver must occupy the seat beside you.",
+   "chip": "AK § 1.5 NON-COMMERCIAL INSTRUCTION PERMIT",
+   "section": "license"
+  }
+ ]
+}

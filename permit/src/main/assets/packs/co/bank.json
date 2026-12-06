@@ -1,0 +1,1307 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "co_driver_handbook",
+ "sections": {
+  "license": 3,
+  "driver": 4,
+  "laws": 19,
+  "conditions": 19,
+  "rules": 11,
+  "signs": 17,
+  "vehicle": 3
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "CO § 1.0",
+   "kind": "recall",
+   "prompt": "If you move to Colorado and start working there, how long do you have to get a Colorado driver license?",
+   "options": [
+    "You must get a Colorado driver license within 180 days of becoming a resident.",
+    "You must get a Colorado driver license within 90 days of becoming a resident.",
+    "You must get a Colorado driver license within 30 days of becoming a resident.",
+    "You must get a Colorado driver license within 60 days of becoming a resident."
+   ],
+   "correct_idx": 2,
+   "answer": "You must get a Colorado driver license within 30 days of becoming a resident.",
+   "quote": "If you are a resident of Colorado (for\nexample if you own or operate a business in Colorado\nor have resided within the state continuously for 90\ndays or have gainful employment within this state),\nyou must get a Colorado driver license within 30\ndays of becoming a resident unless you are serving\non active duty in the U.S. military, the dependent of\nan active duty military service member or residing\nin Colorado for the principal purpose of furthering\nyour education.",
+   "chip": "CO § 1.0 COLORADO",
+   "section": "license"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "CO § 1.0",
+   "kind": "recall",
+   "prompt": "When can you take the written driver's permit test at a DMV office in Colorado?",
+   "options": [
+    "You can take the test anytime except within 30 minutes of the office's scheduled closing time.",
+    "You can take the test anytime, even within 30 minutes of the office's scheduled closing time.",
+    "You can take the test only if the office is open for at least two hours.",
+    "You can take the test only during the first hour of the office's operating hours."
+   ],
+   "correct_idx": 0,
+   "answer": "You can take the test anytime except within 30 minutes of the office's scheduled closing time.",
+   "quote": "Note: Written tests are not given within 30 minutes of an\noffice's scheduled closing time. Please plan your visit with\nthis in mind.",
+   "chip": "CO § 1.0 COLORADO",
+   "section": "license"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "CO § 4.0",
+   "kind": "recall",
+   "prompt": "You are driving when another driver cuts you off aggressively. What should you do to protect yourself?",
+   "options": [
+    "Speed up to get ahead of the aggressive driver.",
+    "Try to match the aggressive driver's actions to show you are not afraid.",
+    "Make a sudden lane change to intimidate the other driver.",
+    "Avoid eye contact and do not engage with the driver."
+   ],
+   "correct_idx": 3,
+   "answer": "Avoid eye contact and do not engage with the driver.",
+   "quote": "Protecting yourself from aggressive drivers: To protect\nyourself from an aggressive driver, don't engage with that\ndriver. Avoid eye contact and don't attempt to match an\naggressive act. If the other driver is angry, back off, give\nway to the other driver and let the aggressive driver go.",
+   "chip": "CO § 4.0 Traffic Signals",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "CO § 4.0",
+   "kind": "recall",
+   "prompt": "What should a driver do to help avoid distractions while driving?",
+   "options": [
+    "Keep your hands on the wheel and your eyes on the road.",
+    "Eat a meal while driving to stay focused.",
+    "Use your phone to navigate while driving.",
+    "Adjust the radio settings while looking away from the road."
+   ],
+   "correct_idx": 0,
+   "answer": "Keep your hands on the wheel and your eyes on the road.",
+   "quote": "Make driving your priority. A momentary distraction can lead\nto a crash. Keep your hands on the wheel and your eyes on\nthe road.\nAggressive driving: Aggressive driving is any behind-thewheel behavior that places others and/or property in danger\nthrough willful action without regard to safety.",
+   "chip": "CO § 4.0 Traffic Signals",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "CO § 5.0",
+   "kind": "recall",
+   "prompt": "Under Colorado law, which of the following situations would require a driver to have proof of insurance while operating a vehicle?",
+   "options": [
+    "A law enforcement officer requests valid evidence of insurance.",
+    "A driver is stopped for speeding and does not have a valid driver's license.",
+    "A driver is traveling on a private road with no traffic.",
+    "A driver is involved in a minor fender bender with no injuries."
+   ],
+   "correct_idx": 0,
+   "answer": "A law enforcement officer requests valid evidence of insurance.",
+   "quote": "Fail to provide valid evidence of insurance when\nrequested by a law enforcement officer. Drivers are\nrequired to have proof of insurance while operating\na vehicle.",
+   "chip": "CO § 5.0 HOW YOU CAN LOSE YOUR LICENSE",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "CO § 5.0",
+   "kind": "recall",
+   "prompt": "Under Colorado law, which of the following actions can result in the suspension, revocation, or cancellation of your driver's license?",
+   "options": [
+    "Not wearing a seatbelt while driving a motor vehicle in compliance with state safety regulations.",
+    "Being convicted of driving while under the influence of alcohol or drugs.",
+    "Failing to renew your driver's license in a timely manner as required by law.",
+    "Operating a vehicle without maintaining a valid insurance policy as mandated by Colorado law."
+   ],
+   "correct_idx": 1,
+   "answer": "Being convicted of driving while under the influence of alcohol or drugs.",
+   "quote": "Are convicted of driving while under the influence\nof alcohol or drugs.\nRefuse to be tested for alcohol or drug content.",
+   "chip": "CO § 5.0 HOW YOU CAN LOSE YOUR LICENSE",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "CO § 6.0",
+   "kind": "recall",
+   "prompt": "What should a driver do if they have questions about the driving test before it begins?",
+   "options": [
+    "Wait until the test is over to ask questions.",
+    "Ignore any questions until after the test starts.",
+    "Refuse to speak during the entire test.",
+    "Ask the examiner questions before the test begins."
+   ],
+   "correct_idx": 3,
+   "answer": "Ask the examiner questions before the test begins.",
+   "quote": "You may ask the examiner questions\nbefore the test begins. After that, any unnecessary talking\nwill only interfere with the test.",
+   "chip": "CO § 6.0 Windshield & Visibility",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "CO § 3.0",
+   "kind": "recall",
+   "prompt": "When making a right turn, from which part of the lane should a driver begin the turn?",
+   "options": [
+    "The center of the lane",
+    "Any portion of the lane",
+    "The left-most portion of the lane",
+    "The right-most portion of the lane"
+   ],
+   "correct_idx": 3,
+   "answer": "The right-most portion of the lane",
+   "quote": "Choose the correct portion of the lane for making\nyour turn (when turning right, always turn from the rightmost portion of your lane or when turning left, always turn",
+   "chip": "CO § 3.0 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "CO § 3.0",
+   "kind": "recall",
+   "prompt": "During a driving test, which skill is assessed by the ability to judge gaps in traffic and identify potential hazards?",
+   "options": [
+    "Driving behavior",
+    "Motor skill",
+    "Perceptual skill",
+    "Attentional skill"
+   ],
+   "correct_idx": 2,
+   "answer": "Perceptual skill",
+   "quote": "The skills measured will be an assessment of\nall three of the following categories:\nPerceptual: The ability to perceive characteristics of the\nmany highway traffic environments in a way that permits safe\nvehicle operation, e.g. judging gaps or identifying hazards.\nMotor: The ability to manipulate controls in order to maneuver\nthe vehicle, e.g.",
+   "chip": "CO § 3.0 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "CO § 2.0",
+   "kind": "recall",
+   "prompt": "When backing up a vehicle, where should the driver place their left hand on the steering wheel?",
+   "options": [
+    "At the 9 o'clock position",
+    "At the 6 o'clock position",
+    "At the 3 o'clock position",
+    "At the 12 o'clock position"
+   ],
+   "correct_idx": 3,
+   "answer": "At the 12 o'clock position",
+   "quote": "Grasp the steering wheel at the 12 o'clock position\nwith your left hand. Place your right arm on the back\nof the passenger seat and look directly over your\nshoulder through the rear window.",
+   "chip": "CO § 2.0 BASIC DRIVING",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "CO § 2.0",
+   "kind": "recall",
+   "prompt": "When backing up, what should a driver do to ensure safety and proper control of the vehicle?",
+   "options": [
+    "Rely only on the rear view camera and avoid using mirrors.",
+    "Accelerate quickly and steer sharply to move the rear of the vehicle.",
+    "Look only at the side mirrors and ignore the area directly behind the vehicle.",
+    "Use mirrors and check over the shoulder, and use a rear view camera if available."
+   ],
+   "correct_idx": 3,
+   "answer": "Use mirrors and check over the shoulder, and use a rear view camera if available.",
+   "quote": "Use your mirrors for backing up but keep in mind\nthese mirrors do not show the area immediately\nbehind your vehicle. If you have a rear view camera,\nuse it in addition to checking over your shoulder and\nusing your mirrors.",
+   "chip": "CO § 2.0 BASIC DRIVING",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "CO § 2.0",
+   "kind": "recall",
+   "prompt": "When starting your vehicle, what should you do before pressing the accelerator?",
+   "options": [
+    "Place your right foot on the accelerator before starting the vehicle.",
+    "Place your right foot on the brake before starting the vehicle.",
+    "Place your left foot on the brake before starting the vehicle.",
+    "Place your left foot on the accelerator before starting the vehicle."
+   ],
+   "correct_idx": 1,
+   "answer": "Place your right foot on the brake before starting the vehicle.",
+   "quote": "No matter your make\nand model, your right foot should be on the brake before\nstarting the vehicle. Check indicator lights and gauges to\nbe sure your vehicle does not need maintenance.",
+   "chip": "CO § 2.0 BASIC DRIVING",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "CO § 8.0",
+   "kind": "recall",
+   "prompt": "What should a driver do to ensure safety during sudden stops or crashes related to loose objects inside the vehicle?",
+   "options": [
+    "Place loose items on the dashboard for easy access while driving.",
+    "Make sure there are no objects on the floor that could roll under the brake pedal or accelerator.",
+    "Tie loose objects to the seatbelt to keep them secure during sudden stops.",
+    "Store loose objects in the glove compartment to prevent them from moving during a crash."
+   ],
+   "correct_idx": 1,
+   "answer": "Make sure there are no objects on the floor that could roll under the brake pedal or accelerator.",
+   "quote": "Ensure\nthere are no objects on the floor that could roll\nunder the brake pedal or accelerator and interfere\nwith your safe driving.\nHead rests: They should be adjusted so the head\nrestraint touches the back of your head.",
+   "chip": "CO § 8.0 Windshield & Visibility",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "CO § 8.0",
+   "kind": "recall",
+   "prompt": "What should a driver do if their vehicle bounces excessively after hitting a bump?",
+   "options": [
+    "Have a mechanic check the suspension system.",
+    "Refill the window washer fluid tank.",
+    "Clean the windshield and ensure it is free of snow or ice.",
+    "Check the tire pressure and inflate tires to the recommended level."
+   ],
+   "correct_idx": 0,
+   "answer": "Have a mechanic check the suspension system.",
+   "quote": "Suspension system: If the vehicle bounces\nexcessively, keeps bouncing after a bump or after you\nstop, you may need new shocks or other suspension\nparts. Have a mechanic check it out.\nExhaust system: Fumes from a leaky exhaust system\ncan cause death in a very short time.",
+   "chip": "CO § 8.0 Windshield & Visibility",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "CO § 8.0",
+   "kind": "recall",
+   "prompt": "When adjusting your driver's side mirror, where should you position your head to ensure proper visibility?",
+   "options": [
+    "Facing the dashboard",
+    "Just above the center console",
+    "Centered under the inside rearview mirror",
+    "Against the left side window"
+   ],
+   "correct_idx": 3,
+   "answer": "Against the left side window",
+   "quote": "To adjust the\ndriver's side mirror place your head against the left\nside window and set the mirror so you can barely see\nthe side of the car in the left side of the mirror. To\nadjust the passenger's side mirror position your head\nso that it is centered under the inside rearview mirror\nor just above the center console.",
+   "chip": "CO § 8.0 Windshield & Visibility",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "CO § 1.0",
+   "kind": "recall",
+   "prompt": "When must a driver in Colorado notify the DMV of a name or address change?",
+   "options": [
+    "Immediately upon moving to a new address",
+    "Within 60 days of the change",
+    "Within 30 days of the change",
+    "Within 10 days of the change"
+   ],
+   "correct_idx": 2,
+   "answer": "Within 30 days of the change",
+   "quote": "Name & Address Changes\nYou have 30 days to notify the DMV of a name or address\nchange.\nInstruction permits: After passing a written test, you are\neligible for an instruction permit.",
+   "chip": "CO § 1.0 COLORADO",
+   "section": "license"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "CO § 6.0",
+   "kind": "recall",
+   "prompt": "What must a driver do before taking a drive test in Colorado?",
+   "options": [
+    "Allow a pet to ride in the vehicle during the test.",
+    "Bring a family member to the test for support.",
+    "Remove weapons from the vehicle before taking the drive test.",
+    "Leave the vehicle's radio on during the test."
+   ],
+   "correct_idx": 2,
+   "answer": "Remove weapons from the vehicle before taking the drive test.",
+   "quote": "Remove weapons from your vehicle before\ntaking the drive test. Turn off any electronic devices in your\nvehicle, including the radio and your cell phone.",
+   "chip": "CO § 6.0 Windshield & Visibility",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "CO § 4.1",
+   "kind": "recall",
+   "prompt": "What should a driver do if they encounter an aggressive driver on the road?",
+   "options": [
+    "Speed up and try to get ahead of the aggressive driver.",
+    "Report the aggressive driver by calling *CSP (*277).",
+    "Try to reason with the aggressive driver to calm them down.",
+    "Ignore the aggressive driver and avoid eye contact."
+   ],
+   "correct_idx": 1,
+   "answer": "Report the aggressive driver by calling *CSP (*277).",
+   "quote": "Reporting aggressive or impaired drivers: Dial *CSP\n(*277) to report aggressive drivers. The Colorado State Patrol\nhas set aside this special cellphone number for motorists\nand bicyclists to use in reporting aggressive drivers.",
+   "chip": "CO § 4.1 Traffic Signals",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "CO § 5.1",
+   "kind": "recall",
+   "prompt": "A driver is transporting a 2-year-old child who weighs 35 pounds. What is the correct way to secure the child according to Colorado law?",
+   "options": [
+    "The child must be properly secured in a rear-facing child restraint system in the rear seat of the vehicle only, and cannot use a forward-facing system even if it is appropriate.",
+    "The child must be properly secured in a forward-facing child restraint system in the front seat of the vehicle, regardless of the availability of a rear seat.",
+    "The child must be properly secured in a rear-facing child restraint system in the front seat of the vehicle, even if a rear seat is available and suitable.",
+    "The child must be properly secured in a rear-facing or forward-facing child restraint system in the rear seat of the vehicle if one is available."
+   ],
+   "correct_idx": 3,
+   "answer": "The child must be properly secured in a rear-facing or forward-facing child restraint system in the rear seat of the vehicle if one is available.",
+   "quote": "Children 2 years of age, but less than 4 years of\nage and weighing at least 20 pounds: must be\nproperly secured in a rear-facing or forward-facing child\nrestraint system in the rear seat of a vehicle if one is\navailable.\nChildren 4 years of age or older, but less than 9\nyears of age and weighing at least 40 pounds:\nmust be properly secured in a child restraint system or\nbooster seat in the rear seat of a vehicle, if a rear seat\nis available.",
+   "chip": "CO § 5.1 Manual excerpt 2",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "CO § 5.1",
+   "kind": "recall",
+   "prompt": "According to the Colorado child passenger protection law, what is a direct effect of driving while impaired by alcohol or drugs?",
+   "options": [
+    "Impaired drivers are more likely to maintain steady speeds and avoid sudden movements.",
+    "Impaired drivers are more likely to take risks such as speeding or turning abruptly.",
+    "Impaired drivers are more likely to make decisions that improve road safety.",
+    "Impaired drivers are less likely to experience fatigue during long trips."
+   ],
+   "correct_idx": 1,
+   "answer": "Impaired drivers are more likely to take risks such as speeding or turning abruptly.",
+   "quote": "When you drive while impaired, safe driving is not\npossible and you are more likely to take risks such as\nspeeding or turning abruptly. Alcohol is a depressant\ndrug that reduces brain function, which impairs thinking,\nreasoning, and muscle coordination.",
+   "chip": "CO § 5.1 Manual excerpt 2",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "CO § 3.1",
+   "kind": "recall",
+   "prompt": "When making a turn in an urban area, when should the turn signal be activated?",
+   "options": [
+    "200 feet before turning or changing lanes",
+    "After beginning the turn",
+    "50 feet before turning or changing lanes",
+    "100 feet before turning or changing lanes"
+   ],
+   "correct_idx": 3,
+   "answer": "100 feet before turning or changing lanes",
+   "quote": "Turn Signals: Turn signal is turned on continuously 100 feet\nbefore turning or changing lanes in urban areas and 200 feet\nbefore turning or changing lanes on 4-lane highways.",
+   "chip": "CO § 3.1 Colorado Driver Handbook",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "CO § 2.1",
+   "kind": "recall",
+   "prompt": "When approaching a stop sign with no stop line or crosswalk, where must a driver come to a complete stop?",
+   "options": [
+    "At the first marked traffic sign ahead, even if it is not near the intersection, and proceed without ensuring it is safe to do so, as long as the sign is visible.",
+    "Before entering the crosswalk on the near side of the intersection, or at the point nearest the intersecting roadway where the driver has a view of approaching traffic.",
+    "At the edge of the road, without checking for approaching traffic, and continue moving forward immediately, even if pedestrians are present.",
+    "At the center line of the road, regardless of visibility, and continue driving without checking for oncoming traffic, assuming no vehicles are present."
+   ],
+   "correct_idx": 1,
+   "answer": "Before entering the crosswalk on the near side of the intersection, or at the point nearest the intersecting roadway where the driver has a view of approaching traffic.",
+   "quote": "You must stop at a\nclearly marked stop line, but if none, before\nentering the crosswalk on the near side of\nthe intersection, or if none, then at the point\nnearest the intersecting roadway where the\ndriver has a view of approaching traffic.",
+   "chip": "CO § 2.1 Traffic Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "CO § 2.1",
+   "kind": "recall",
+   "prompt": "What should a driver do when approaching a traffic signal that has turned solid yellow?",
+   "options": [
+    "Honk the horn and proceed with caution.",
+    "Continue through the intersection at the same speed.",
+    "Stop if it is safe to do so and avoid entering the intersection.",
+    "Accelerate to clear the intersection before the light turns red."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop if it is safe to do so and avoid entering the intersection.",
+   "quote": "The signal will then switch to solid yellow, telling\nthe driver the light is about to turn red and to not enter the\nintersection if they can stop safely. Finally the signal will\nturn red, which means the driver must stop.",
+   "chip": "CO § 2.1 Traffic Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "CO § 6.1",
+   "kind": "recall",
+   "prompt": "Under Colorado law, what must a minor under the age of 16 and 6 months do before applying for a driver license?",
+   "options": [
+    "Have a parent or guardian sign the driving log in front of a DMV official.",
+    "Complete 6 hours of behind-the-wheel training with an approved driver education instructor.",
+    "Submit a driving log showing 50 hours of driving experience, 10 of which must be at night.",
+    "Complete 12 hours of driving with a parent/guardian as a substitute for driver education training."
+   ],
+   "correct_idx": 1,
+   "answer": "Complete 6 hours of behind-the-wheel training with an approved driver education instructor.",
+   "quote": "If\nyounger than 16 and 6 months, you must also complete\n6 hours of behind-the-wheel training with an approved\ndriver education instructor. If there is not an approved\ndriving school offering at least 20 hours of behind-the-wheel training per week within 30 miles of your residence,\n12 additional hours of driving with your parent/guardian/\nalternate permit supervisor may be substituted for the 6\nhours of behind the wheel training with a driver education\ninstructor.",
+   "chip": "CO § 6.1 Manual excerpt 2",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "CO § 6.1",
+   "kind": "recall",
+   "prompt": "Who must sign the affidavit when applying for a driver's permit in Colorado?",
+   "options": [
+    "An employee of the driver license office or a notary public",
+    "A family member who is not a licensed driver",
+    "A teacher or school official",
+    "A friend who is not affiliated with the licensing office"
+   ],
+   "correct_idx": 0,
+   "answer": "An employee of the driver license office or a notary public",
+   "quote": "The affidavit must be signed in front of the driver license\noffice employee or a notary public. Whoever signs the\naffidavit agrees to take legal responsibility for your actions as\na driver.",
+   "chip": "CO § 6.1 Manual excerpt 2",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "CO § 6.1",
+   "kind": "recall",
+   "prompt": "Under what condition can a driver legally operate a vehicle without a signed affidavit in front of them?",
+   "options": [
+    "Driving to and from work with a signed statement from the employer",
+    "Driving a commercial vehicle for the first time without any form of verification",
+    "Driving for a non-emergency personal errand without any documentation",
+    "Driving to a friend's house without any signed statements or exceptions"
+   ],
+   "correct_idx": 0,
+   "answer": "Driving to and from work with a signed statement from the employer",
+   "quote": "Exceptions include driving to\nand from school or work (with a signed statement\nfrom school or work), medical emergencies and\nemancipated minors.",
+   "chip": "CO § 6.1 Manual excerpt 2",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "CO § 5.2",
+   "kind": "recall",
+   "prompt": "Under Colorado law, which of the following would result in the revocation of a driver's license?",
+   "options": [
+    "Consuming alcohol within two hours before driving",
+    "Having a BAC of .02 or higher if under the age of 21",
+    "Refusing a toxicological test as required by Colorado Statute",
+    "Driving with a blood alcohol concentration (BAC) of .08 or higher"
+   ],
+   "correct_idx": 2,
+   "answer": "Refusing a toxicological test as required by Colorado Statute",
+   "quote": "Licenses may\nbe revoked if the driver refuses a toxicological test, set\nforth in Colorado Statute, or based on a BAC over .08\nor over .02 if the driver is under 21, or over .04 for a\nCDL driver.",
+   "chip": "CO § 5.2 Manual excerpt 3",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "CO § 3.2",
+   "kind": "recall",
+   "prompt": "When may a driver turn right on a red light in Colorado?",
+   "options": [
+    "After stopping and yielding to pedestrians and other traffic, if not prohibited by a traffic sign.",
+    "If the driver is on a one-way street and there is no sign prohibiting the turn, but the light is green and not red.",
+    "Only if there is a green arrow showing in the direction of the turn, and the light is not red.",
+    "When the light is yellow and the driver is already in the intersection, and there is no sign prohibiting the turn."
+   ],
+   "correct_idx": 0,
+   "answer": "After stopping and yielding to pedestrians and other traffic, if not prohibited by a traffic sign.",
+   "quote": "After stopping and yielding to pedestrians and other\ntraffic, and if not prohibited by a traffic sign, you\nmay turn right while the light is red. Also, you may\nturn left on a red light if you are turning from a one-way street onto another one-way street, unless\nprohibited by a sign.",
+   "chip": "CO § 3.2 TRAFFIC SIGNALS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "CO § 3.2",
+   "kind": "recall",
+   "prompt": "What should a driver do when approaching an intersection with a flashing yellow arrow?",
+   "options": [
+    "Accelerate through the intersection quickly to avoid delaying traffic.",
+    "Ignore the flashing yellow arrow and continue straight.",
+    "Proceed with caution and yield to oncoming traffic and pedestrians.",
+    "Stop immediately and wait for the light to turn green."
+   ],
+   "correct_idx": 2,
+   "answer": "Proceed with caution and yield to oncoming traffic and pedestrians.",
+   "quote": "Flashing yellow arrow: A flashing yellow\narrow means the driver turning left should\nproceed with caution and must yield to\noncoming traffic and pedestrians. Never\nrush through a flashing yellow arrow, take the time\nto check for a clear path through the intersection.",
+   "chip": "CO § 3.2 TRAFFIC SIGNALS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "CO § 3.2",
+   "kind": "recall",
+   "prompt": "What should a driver do if a traffic signal is not operating or is malfunctioning at an intersection?",
+   "options": [
+    "Stop and wait for a traffic officer to arrive.",
+    "Turn on hazard lights and proceed slowly.",
+    "Continue through the intersection as usual.",
+    "Treat the intersection as a four way stop."
+   ],
+   "correct_idx": 3,
+   "answer": "Treat the intersection as a four way stop.",
+   "quote": "If the traffic signal is not operating\nor is malfunctioning, treat the intersection as a four way stop.\nSteady red light: Stop until a green light appears.",
+   "chip": "CO § 3.2 TRAFFIC SIGNALS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "CO § 2.2",
+   "kind": "recall",
+   "prompt": "You see a sign with an arrow pointing to the right. What does this sign indicate?",
+   "options": [
+    "You are entering a one-way street with no turns allowed.",
+    "You may only travel in the direction indicated by the arrow.",
+    "You must stop and yield to oncoming traffic.",
+    "You are approaching a merging traffic area with caution required."
+   ],
+   "correct_idx": 1,
+   "answer": "You may only travel in the direction indicated by the arrow.",
+   "quote": "One Way signs: These signs indicate you may only travel in\nthe direction indicated by the sign's arrow.\nLane control signs: These signs give direction and\ninformation about where you can turn and often use an\narrow symbol.",
+   "chip": "CO § 2.2 Colorado Driver Handbook",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "CO § 2.2",
+   "kind": "recall",
+   "prompt": "When approaching a railroad crossing, what should a driver do to ensure safe passage?",
+   "options": [
+    "Try to beat the train to the other side of the tracks if it is far away, assuming the train will stop in time.",
+    "Shift gears while crossing the tracks to maintain control of the vehicle, even if it may cause the vehicle to stall.",
+    "Start crossing the tracks even if there is not enough space to clear them on the other side, as long as the train is not approaching.",
+    "Make sure there is enough room for the vehicle to clear the tracks on the other side before starting to cross."
+   ],
+   "correct_idx": 3,
+   "answer": "Make sure there is enough room for the vehicle to clear the tracks on the other side before starting to cross.",
+   "quote": "Never start to cross the\ntracks until there is enough room for your vehicle to clear\nthe tracks on the other side. Do not shift gears when\ncrossing the railroad tracks in case your vehicle stalls.",
+   "chip": "CO § 2.2 Colorado Driver Handbook",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "CO § 6.2",
+   "kind": "recall",
+   "prompt": "Under Colorado law, what must a driver do if they have a corrective lens restriction on their license?",
+   "options": [
+    "Wear glasses or contact lenses while driving.",
+    "Avoid wearing any vision correction while driving.",
+    "Only wear glasses if contact lenses are unavailable.",
+    "Wear earphones to improve focus while driving."
+   ],
+   "correct_idx": 0,
+   "answer": "Wear glasses or contact lenses while driving.",
+   "quote": "If you\nhave a corrective lens restriction on your license, you need\nto wear glasses or contact lenses while driving.\nHearing: While your hearing levels can be helpful to\nalert you to your surroundings, it must be noted the\nability to hear (or not) does not guarantee you will hear\nenvironmental sounds.",
+   "chip": "CO § 6.2 Tires",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "CO § 6.2",
+   "kind": "recall",
+   "prompt": "What is emphasized in the manual as essential for safe driving?",
+   "options": [
+    "Driving with both hands off the wheel when possible.",
+    "Driving only during daylight hours.",
+    "Maintaining good vision through regular eye checkups.",
+    "Listening to loud music to stay alert."
+   ],
+   "correct_idx": 2,
+   "answer": "Maintaining good vision through regular eye checkups.",
+   "quote": "Vision: Good vision is a must for safe driving. You drive\nbased on what you see. If you cannot see clearly without\ncorrective lenses, you may have trouble identifying traffic\nand road conditions, spotting potential hazards, recognizing\nsmaller road users like pedestrians or bicyclists and\nreacting in a timely manner.",
+   "chip": "CO § 6.2 Tires",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "CO § 6.2",
+   "kind": "recall",
+   "prompt": "Under Colorado law, which of the following is considered an earphone?",
+   "options": [
+    "A single-ear device connected to a wireless phone",
+    "A speaker built into a motorcycle helmet used for communication",
+    "A pair of headphones that cover both ears and are used to listen to music",
+    "A hearing aid worn in one ear to assist with hearing"
+   ],
+   "correct_idx": 2,
+   "answer": "A pair of headphones that cover both ears and are used to listen to music",
+   "quote": "The definition of earphones include any device or headset\nwhich covers all or a portion of both ears. Earphones do\nnot include hearing aids, cochlear implants, assistive\nlistening devices, speakers or other listening devices that\nare built into protective headgear or a device that only\ncovers all or a portion of one ear and that is connected to\na wireless device.",
+   "chip": "CO § 6.2 Tires",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "CO § 5.3",
+   "kind": "recall",
+   "prompt": "What should a driver do if a medication label does not clearly warn about possible side effects that could affect driving?",
+   "options": [
+    "Ignore the label and use the medication as directed.",
+    "Assume the medication is safe to use while driving.",
+    "Only use the medication if it is prescribed by a doctor.",
+    "Check with a doctor or pharmacist about any possible side effects."
+   ],
+   "correct_idx": 3,
+   "answer": "Check with a doctor or pharmacist about any possible side effects.",
+   "quote": "If the label is missing or unclear, check with your\ndoctor or pharmacist about any possible side effects.",
+   "chip": "CO § 5.3 Colorado Driver Handbook",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "CO § 5.3",
+   "kind": "recall",
+   "prompt": "What happens to a driver under 21 in Colorado if they are convicted of DUI or DWAI and fail to complete a court-ordered evaluation or program?",
+   "options": [
+    "They are fined but their license remains valid.",
+    "They receive a warning and no license action is taken.",
+    "They must attend a driver education course but their license is not revoked.",
+    "Their driver license is revoked for the first conviction."
+   ],
+   "correct_idx": 3,
+   "answer": "Their driver license is revoked for the first conviction.",
+   "quote": "Colorado Driver Handbook\nTable 1: Possible Penalties for Impaired Driving for 21 and\nOlder (for more information on additional fees, education\nand treatment please visit https://noduicolorado.org/\ncourt/)\nDriving under the influence while younger than 21: Any\ndriver younger than 21, convicted of DUI or DWAI, is subject\nto revocation of their driver license for the first conviction if\nthey fail to complete a court-ordered evaluation or program.",
+   "chip": "CO § 5.3 Colorado Driver Handbook",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "CO § 5.3",
+   "kind": "recall",
+   "prompt": "Under Colorado law, what is the consequence for a person under 21 who is convicted of buying or possessing alcohol, even if they were not driving at the time?",
+   "options": [
+    "Their driving privilege is automatically revoked.",
+    "They are required to attend a drinking education program.",
+    "They may be eligible for a restricted license after a waiting period.",
+    "They receive a warning and a fine only."
+   ],
+   "correct_idx": 0,
+   "answer": "Their driving privilege is automatically revoked.",
+   "quote": "Anyone younger than 21 is convicted of buying or possessing\nalcohol is subject to revocation of their driving privilege even\nif driving is not a factor.\nDrugs and driving: Driving while impaired by drugs,\nincluding illicit drugs, marijuana, prescription medications\nand over the counter medications, is illegal and subject to\nthe same penalties as driving while impaired by alcohol.",
+   "chip": "CO § 5.3 Colorado Driver Handbook",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "CO § 2.3",
+   "kind": "recall",
+   "prompt": "What could happen if you park in a designated disabled parking spot without a valid placard or plate?",
+   "options": [
+    "You could be charged with a misdemeanor and fined between $350 and $5,000.",
+    "You could be required to attend a driving course and pay a $200 fee.",
+    "You could be fined $100 and receive a warning.",
+    "You could be issued a ticket and required to clean the parking area."
+   ],
+   "correct_idx": 0,
+   "answer": "You could be charged with a misdemeanor and fined between $350 and $5,000.",
+   "quote": "If you park illegally in a designated disabled\nparking spot without a placard or plate, you\ncould be charged with a misdemeanor, and\nif convicted, subject to a $350-$5,000 fine,\npossible jail time, loss of driving privileges and/\nor your car being impounded.",
+   "chip": "CO § 2.3 Bicycles",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "CO § 2.3",
+   "kind": "recall",
+   "prompt": "When passing a bicyclist on a roadway, how much clearance must a motorist allow according to the sign?",
+   "options": [
+    "A motorist must allow for a minimum of 2 feet of clearance when passing a bicyclist.",
+    "A motorist must allow for a minimum of 4 feet of clearance when passing a bicyclist.",
+    "A motorist must allow for a minimum of 5 feet of clearance when passing a bicyclist.",
+    "A motorist must allow for a minimum of 3 feet of clearance when passing a bicyclist."
+   ],
+   "correct_idx": 3,
+   "answer": "A motorist must allow for a minimum of 3 feet of clearance when passing a bicyclist.",
+   "quote": "Motorists,\nwhen passing or overtaking bicyclists, must\nallow for clearance of 3 feet to avoid\nsideswiping on all roadways even if a sign is\nnot posted.\nBicycle may use full lane signs: These signs have a white\nbackground with black letters and symbols.",
+   "chip": "CO § 2.3 Bicycles",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "CO § 2.3",
+   "kind": "recall",
+   "prompt": "When is it legal for a bicyclist to ride in the center of a lane according to the Colorado Driver Handbook?",
+   "options": [
+    "When their safety is compromised by hazards or poor visibility",
+    "When there is heavy traffic behind them",
+    "When they are riding with a group of other bicyclists",
+    "When the road has no shoulder available"
+   ],
+   "correct_idx": 0,
+   "answer": "When their safety is compromised by hazards or poor visibility",
+   "quote": "They remind drivers that bicyclists have a right\nto ride in the center of the lane if they feel their\nsafety is compromised by hazards or poor\nvisibility if they were to ride in the right side of\nthe lane.",
+   "chip": "CO § 2.3 Bicycles",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "CO § 6.3",
+   "kind": "recall",
+   "prompt": "When should a driver replace their windshield wipers according to the Colorado Driver Handbook?",
+   "options": [
+    "Only when the windshield is completely cracked and cannot be repaired.",
+    "If the blades are not working well and are not effectively clearing the windshield.",
+    "If the wipers make a loud noise but still clear the windshield effectively.",
+    "If the windshield wipers are more than five years old, regardless of condition."
+   ],
+   "correct_idx": 1,
+   "answer": "If the blades are not working well and are not effectively clearing the windshield.",
+   "quote": "Make sure they are in good operating condition. If\nthe blades have not been working well, replace them.",
+   "chip": "CO § 6.3 Colorado Driver Handbook",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "CO § 6.3",
+   "kind": "recall",
+   "prompt": "If you notice that your vehicle's brake lights are not working properly, what should you do immediately?",
+   "options": [
+    "Have a mechanic check them immediately.",
+    "Ignore them until you notice a problem while driving.",
+    "Wait until your next scheduled maintenance appointment.",
+    "Replace them yourself without professional help."
+   ],
+   "correct_idx": 0,
+   "answer": "Have a mechanic check them immediately.",
+   "quote": "A few simple checks will\nprevent trouble on the road and ensure your vehicle complies\nwith Colorado motor vehicle laws:\nBraking system: If the brakes do not seem to be working\nproperly, have a mechanic check them immediately.\nLights: Make sure turn signals, brake lights, tail lights\nand headlights are operating properly.",
+   "chip": "CO § 6.3 Colorado Driver Handbook",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "CO § 6.3",
+   "kind": "recall",
+   "prompt": "When preparing to drive, what should a driver do to ensure they are ready for the trip?",
+   "options": [
+    "Listen to loud music to stay alert and focused during the drive.",
+    "Review the map and plan the route in detail before starting the engine.",
+    "Check the fuel level and ensure the engine is running smoothly.",
+    "Adjust the seat, mirrors, and radio, and secure loose objects in the car."
+   ],
+   "correct_idx": 3,
+   "answer": "Adjust the seat, mirrors, and radio, and secure loose objects in the car.",
+   "quote": "Before beginning a trip, adjust your seat,\nmirrors, radio, temperature and secure any loose objects\nin the car. Be sure everyone in the vehicle, particularly\nchildren, are wearing age-appropriate restraint devices.",
+   "chip": "CO § 6.3 Colorado Driver Handbook",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "CO § 5.4",
+   "kind": "recall",
+   "prompt": "Why is it unsafe to operate a vehicle while impaired by marijuana according to the Colorado Driver Handbook?",
+   "options": [
+    "Because it increases the risk of death or injury to the operator and the public.",
+    "Because impairment lasts only a few minutes after use, making it easy to drive safely shortly afterward.",
+    "Because it is legal to drive after consuming any amount, regardless of impairment level.",
+    "Because it only affects coordination and not reaction time, which is a common misconception."
+   ],
+   "correct_idx": 0,
+   "answer": "Because it increases the risk of death or injury to the operator and the public.",
+   "quote": "It is unsafe to operate a vehicle while\nimpaired by marijuana due to the increased risk of death or\ninjury to the operator and the public.",
+   "chip": "CO § 5.4 Manual excerpt 5",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "CO § 5.4",
+   "kind": "recall",
+   "prompt": "What effect can illegal drugs like LSD, methamphetamine, and heroin have on a driver's ability to operate a vehicle safely?",
+   "options": [
+    "They can increase focus and reduce the likelihood of making mistakes, especially during short-term use.",
+    "They can cause a false sense of alertness and self-confidence, making a driver less aware of their limitations.",
+    "They can improve reaction time and decision-making under pressure, but only in certain situations.",
+    "They can enhance a driver's ability to multitask while operating a vehicle, even in complex conditions."
+   ],
+   "correct_idx": 1,
+   "answer": "They can cause a false sense of alertness and self-confidence, making a driver less aware of their limitations.",
+   "quote": "These drugs\ncan give a false sense of alertness and self confidence or\nmake you drowsy and unable to react to simple situations.",
+   "chip": "CO § 5.4 Manual excerpt 5",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "CO § 5.4",
+   "kind": "recall",
+   "prompt": "Under Colorado law, what is a permissible inference that a driver was DUI based on blood THC levels?",
+   "options": [
+    "A blood THC level of 1 nanogram per milliliter (ng/ml) of blood",
+    "A blood THC level of 5 nanograms per milliliter (ng/ml) of blood",
+    "A blood THC level of 10 nanograms per milliliter (ng/ml) of blood",
+    "A blood THC level of 2 nanograms per milliliter (ng/ml) of blood"
+   ],
+   "correct_idx": 1,
+   "answer": "A blood THC level of 5 nanograms per milliliter (ng/ml) of blood",
+   "quote": "There is a permissible inference that a driver was DUI if\nthe driver's blood contained 5 nanograms of THC per\nmilliliter (ng/ml) of blood. There is no THC permissible\ninference level for DWAI.",
+   "chip": "CO § 5.4 Manual excerpt 5",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "CO § 3.4",
+   "kind": "recall",
+   "prompt": "When driving on a road without marked lanes, where should you position your vehicle?",
+   "options": [
+    "As close to the shoulder as possible.",
+    "In the middle of the road to allow for passing.",
+    "Just to the right of the center of the road.",
+    "To the left of the center of the road."
+   ],
+   "correct_idx": 2,
+   "answer": "Just to the right of the center of the road.",
+   "quote": "On roads without marked lanes, drive just to the right of the\ncenter of the road.\nRestricted lanes: One or more lanes may be restricted\nfor special use.",
+   "chip": "CO § 3.4 PASS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "CO § 2.4",
+   "kind": "recall",
+   "prompt": "When driving through a work zone, what should a driver focus on to help prevent rear-end collisions?",
+   "options": [
+    "Watch the vehicle in front of you closely to anticipate sudden stops or changes in speed.",
+    "Increase your speed to quickly pass through the work zone and reduce time spent there.",
+    "Check your mirrors frequently and adjust your speed based on traffic behind you.",
+    "Ignore the vehicle in front of you and focus only on the road ahead."
+   ],
+   "correct_idx": 0,
+   "answer": "Watch the vehicle in front of you closely to anticipate sudden stops or changes in speed.",
+   "quote": "Watch the vehicle in front of you -- most work\nzone crashes are rear-end collisions due to an\ninattentive driver.\nYour safety, your passengers' safety, and the safety of these\nworkers depends on you.",
+   "chip": "CO § 2.4 Work Zones",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "CO § 6.4",
+   "kind": "recall",
+   "prompt": "When driving at night on an open highway away from urban areas, when should you switch from high beam lights to low beam lights?",
+   "options": [
+    "When you are on unfamiliar roads",
+    "When you are driving through fog",
+    "Before coming within 500 feet of an oncoming vehicle",
+    "When you are within 200 feet of the vehicle ahead of you"
+   ],
+   "correct_idx": 2,
+   "answer": "Before coming within 500 feet of an oncoming vehicle",
+   "quote": "If you are driving with your high beam lights on or your\nlow beam lights with fog lights on, you must dim them\nbefore coming within 500 feet of any oncoming vehicle\nso the oncoming driver is not blinded by the glare.",
+   "chip": "CO § 6.4 Following Distance",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "CO § 6.4",
+   "kind": "recall",
+   "prompt": "You are driving on a rural road during a heavy rainstorm and notice a flooded roadway ahead. What should you do?",
+   "options": [
+    "Find another route to get to your destination.",
+    "Drive through the water quickly to avoid getting stuck.",
+    "Turn on your high beam lights and continue through the flood.",
+    "Increase your speed to clear the water faster."
+   ],
+   "correct_idx": 0,
+   "answer": "Find another route to get to your destination.",
+   "quote": "Do not drive through large bodies of standing water on\nthe road. If you see a flooded roadway, find another\nroute to get to your destination.\nIn wet weather, your tires can begin to ride on the water that\nis on top of the road pavement.",
+   "chip": "CO § 6.4 Following Distance",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "CO § 6.4",
+   "kind": "recall",
+   "prompt": "When driving in poorly lit areas after sunset, what should a driver do to increase safety?",
+   "options": [
+    "Slow down and stay alert for vehicles, pedestrians, bicyclists, or animals that may be present.",
+    "Use high beam lights even if other vehicles are nearby, believing it will improve visibility for you.",
+    "Increase speed to cover more ground quickly and reduce the time spent in poorly lit areas.",
+    "Assume no one else is on the road and drive normally, relying on your own judgment and experience."
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down and stay alert for vehicles, pedestrians, bicyclists, or animals that may be present.",
+   "quote": "Slow down and stay alert in poorly lit areas where\nvehicles, pedestrians, bicyclists or animals might be\ntraveling.",
+   "chip": "CO § 6.4 Following Distance",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "CO § 5.5",
+   "kind": "recall",
+   "prompt": "What happens if a driver refuses to take a test or does not comply with being tested for alcohol or drug use?",
+   "options": [
+    "The driver's license will be suspended for six months, and an ignition interlock device must be installed for one year, but no additional penalties will apply.",
+    "The driver will receive a warning and be required to attend a driver safety course, with no impact on their license status.",
+    "The driver's license will be revoked for one year, and an ignition interlock device must be installed on any vehicle driven for two years.",
+    "The driver will be fined $500 and have their license suspended for three months, with no requirement for an ignition interlock device."
+   ],
+   "correct_idx": 2,
+   "answer": "The driver's license will be revoked for one year, and an ignition interlock device must be installed on any vehicle driven for two years.",
+   "quote": "If you refuse to take the test or do not comply with being\ntested, your driver license will be revoked for one year and\nyou will be required to install an ignition interlock device on\nany motor vehicle you drive for two years.\nAn ignition interlock is is a device that is installed on motor\nvehicles to prohibits you from operating a vehicle while under\nthe influence of alcohol.",
+   "chip": "CO § 5.5 Manual excerpt 6",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "CO § 5.5",
+   "kind": "recall",
+   "prompt": "What is the only sure way to avoid the consequences of an alcohol or drug related driving offense in Colorado?",
+   "options": [
+    "To negotiate with the arresting officer for a reduced charge.",
+    "To take a drug test before being arrested.",
+    "Not to use alcohol or drugs at all when driving.",
+    "To plead guilty and accept a lesser penalty."
+   ],
+   "correct_idx": 2,
+   "answer": "Not to use alcohol or drugs at all when driving.",
+   "quote": "The only sure way to\navoid the consequences is not to use alcohol or drugs at all\nwhen driving.\nBEFORE YOU DRIVE",
+   "chip": "CO § 5.5 Manual excerpt 6",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "CO § 3.5",
+   "kind": "recall",
+   "prompt": "When entering a roundabout in Colorado, what must a driver do if no large vehicles are present?",
+   "options": [
+    "Signal only if another vehicle is already in the roundabout.",
+    "Yield to approaching traffic on the left.",
+    "Take the right-of-way over all vehicles on the left.",
+    "Accelerate to enter the roundabout immediately."
+   ],
+   "correct_idx": 1,
+   "answer": "Yield to approaching traffic on the left.",
+   "quote": "As you approach a roundabout, if no large trucks are\npresent, you must yield to approaching traffic on the left.",
+   "chip": "CO § 3.5 High Occupancy Vehicle (HOV) lanes These",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "CO § 3.5",
+   "kind": "recall",
+   "prompt": "When approaching an intersection, under what condition must a bike lane be treated as extending through the intersection?",
+   "options": [
+    "A bike lane extends through an intersection only if there is a sign indicating it and the lane is marked with a white diamond.",
+    "A bike lane does not extend through an intersection unless there is a traffic signal present and a transit vehicle is in the lane.",
+    "A bike lane extends through an intersection regardless of whether paint connects the bike lane on either side.",
+    "A bike lane only extends through an intersection if there is paint connecting it on both sides and a sign is present."
+   ],
+   "correct_idx": 2,
+   "answer": "A bike lane extends through an intersection regardless of whether paint connects the bike lane on either side.",
+   "quote": "A bike lane extends through an intersection regardless of\nwhether paint connects the bike lane on either side.\nTransit lanes: Transit lanes are where a portion of the\nstreet, designated by signs and markings, is reserved for\nthe preferential or exclusive use of transit vehicles (for\nexample bus or light rail), sometimes allowing limited use\nby other vehicles.",
+   "chip": "CO § 3.5 High Occupancy Vehicle (HOV) lanes These",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "CO § 3.5",
+   "kind": "recall",
+   "prompt": "When driving on a street with a shared center turn lane, which action is allowed?",
+   "options": [
+    "You may drive in the shared center turn lane.",
+    "You may turn left from the leftmost lane.",
+    "You may use the shared center turn lane to pass another vehicle.",
+    "You may not turn left from any other lane."
+   ],
+   "correct_idx": 3,
+   "answer": "You may not turn left from any other lane.",
+   "quote": "When a street has a shared center turn lane, you\nmay not turn left from any other lane and you may not\ndrive in this lane.\nUnmarked lane: When there are no signs or pavement\nmarkings to control the use of lanes, drive just to the right\nof the center of the road.",
+   "chip": "CO § 3.5 High Occupancy Vehicle (HOV) lanes These",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "CO § 2.5",
+   "kind": "recall",
+   "prompt": "You are driving and see a commercial bus carrying hazardous materials approaching a railroad crossing. What should you be prepared to do?",
+   "options": [
+    "Ignore the flashing lights and proceed across the tracks if the gates are down.",
+    "Continue driving without slowing down if the bus is near a railroad crossing.",
+    "Stop if the bus is approaching a railroad crossing and the flashing lights are on.",
+    "Speed up to pass the bus before it reaches the railroad crossing."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop if the bus is approaching a railroad crossing and the flashing lights are on.",
+   "quote": "Commercial buses and trucks carrying hazardous\nmaterials must stop at most railroad crossings. Be\nprepared to stop if you are following one of these vehicles\napproaching a crossing.\nFlashing light signals: Always stop when the lights flash.",
+   "chip": "CO § 2.5 Railroad Crossings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "CO § 2.5",
+   "kind": "recall",
+   "prompt": "When driving near light rail tracks, what should a driver do before turning across the tracks?",
+   "options": [
+    "Wait for the light rail to pass before looking for pedestrians.",
+    "Assume the tracks are clear if the light rail is not visible.",
+    "Signal other drivers before checking for light rail vehicles.",
+    "Check in all directions before turning across the tracks."
+   ],
+   "correct_idx": 3,
+   "answer": "Check in all directions before turning across the tracks.",
+   "quote": "Never turn across a set of light rail tracks without\nchecking in all directions.\nWatch for people getting on and off a stopped LRV.",
+   "chip": "CO § 2.5 Railroad Crossings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "CO § 2.5",
+   "kind": "recall",
+   "prompt": "When driving near light rail areas in Colorado, what should a motorist be especially alert for?",
+   "options": [
+    "Drivers are required to honk before entering light rail crossings",
+    "Nearby buildings and foliage can make it difficult to see LRVs",
+    "All light rail vehicles stop automatically at intersections",
+    "Speed limits are always reduced to 25 mph"
+   ],
+   "correct_idx": 1,
+   "answer": "Nearby buildings and foliage can make it difficult to see LRVs",
+   "quote": "Be especially alert in light rail areas as nearby\nbuildings and foliage can make it difficult for motorists\nto see LRVs.\nColorado Driver Handbook",
+   "chip": "CO § 2.5 Railroad Crossings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "CO § 5.6",
+   "kind": "recall",
+   "prompt": "You are driving on a rural road at dusk and see a sign indicating an animal crossing. What should you do first?",
+   "options": [
+    "Turn on your high beams to improve visibility.",
+    "Honk your horn to scare animals away.",
+    "Slow down and look for animals.",
+    "Speed up to clear the area quickly."
+   ],
+   "correct_idx": 2,
+   "answer": "Slow down and look for animals.",
+   "quote": "Upon entering a designated\nanimal crossing, the first precaution should be to slow down\nand look for animals.",
+   "chip": "CO § 5.6 Manual excerpt 7",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "CO § 5.6",
+   "kind": "recall",
+   "prompt": "If a large animal suddenly appears in your path while driving, what should you do first?",
+   "options": [
+    "Slow down and proceed with extreme caution.",
+    "Swerve sharply to avoid hitting the animal.",
+    "Speed up to minimize the time of contact.",
+    "Immediately apply the brakes and stop the vehicle."
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down and proceed with extreme caution.",
+   "quote": "If there are animals near the roadway, slow down and\nproceed with extreme caution. There may be occasions\nwhen an animal suddenly runs in front of your vehicle\nwhich can present a hazard, particularly large game\nanimals that may cause the motorist to take drastic\nevasive action to prevent a collision that may result in\nlosing control of the vehicle.",
+   "chip": "CO § 5.6 Manual excerpt 7",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "CO § 3.6",
+   "kind": "recall",
+   "prompt": "When entering a roundabout, what must a driver do before merging into the roundabout lane?",
+   "options": [
+    "Drive straight through without yielding to pedestrians or bicyclists, assuming they will move out of the way.",
+    "Yield to any pedestrians or bicyclists in any crosswalk and to any traffic already inside the roundabout.",
+    "Stop completely and wait for traffic to clear before proceeding, even if there are no pedestrians or vehicles in the roundabout.",
+    "Signal only after merging into the roundabout lane, even though signaling before is recommended for safety."
+   ],
+   "correct_idx": 1,
+   "answer": "Yield to any pedestrians or bicyclists in any crosswalk and to any traffic already inside the roundabout.",
+   "quote": "As you enter\nor leave a roundabout, you must yield to pedestrians or\nbicyclists in any crosswalk and to any traffic already inside\nthe roundabout. Drive to the right and watch for directional\nsigns and signals.",
+   "chip": "CO § 3.6 Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "CO § 2.6",
+   "kind": "recall",
+   "prompt": "What should a driver do if they see a traffic gate at a light rail crossing that is closed?",
+   "options": [
+    "Stop and do not cross the tracks.",
+    "Wait for the gate to open on its own.",
+    "Check for oncoming trains before proceeding.",
+    "Drive slowly through if no train is visible."
+   ],
+   "correct_idx": 0,
+   "answer": "Stop and do not cross the tracks.",
+   "quote": "All these signals mean the same thing:\nStop and do not cross the tracks.",
+   "chip": "CO § 2.6 Bicycles",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "CO § 2.6",
+   "kind": "recall",
+   "prompt": "When driving near bicyclists, what should a driver do to ensure safety?",
+   "options": [
+    "Only check for bicyclists when passing, not before approaching them.",
+    "Assume bicyclists will always follow the same rules as motor vehicles without needing extra caution.",
+    "Ignore bicyclists unless they are in a dedicated bike lane.",
+    "Be alert and actively look for bicyclists, as they are more vulnerable and smaller than motor vehicles."
+   ],
+   "correct_idx": 3,
+   "answer": "Be alert and actively look for bicyclists, as they are more vulnerable and smaller than motor vehicles.",
+   "quote": "Drivers must be alert, actively look for bicyclists and be\ncautious when approaching or passing bicyclists because\nbicycles are smaller and bicyclists are more vulnerable than\npeople inside of motor vehicles.",
+   "chip": "CO § 2.6 Bicycles",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "CO § 6.6",
+   "kind": "recall",
+   "prompt": "When driving down a steep hill in Colorado, what should a driver do to help control their speed?",
+   "options": [
+    "Shift to a lower gear to help control speed.",
+    "Increase speed to maintain momentum.",
+    "Use the oncoming travel lane to pass other vehicles.",
+    "Ignore the steep hill and continue driving as usual."
+   ],
+   "correct_idx": 0,
+   "answer": "Shift to a lower gear to help control speed.",
+   "quote": "Shift to lower gears to control speeds when driving\ndown steep hills or mountains.\nIt is illegal to use the oncoming travel lane to pass others if\nyou are approaching the crest of a hill, a curve or in any other\nsituation where visibility of oncoming traffic is obstructed.",
+   "chip": "CO § 6.6 Windshield & Visibility",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "CO § 6.6",
+   "kind": "recall",
+   "prompt": "When driving in snowy conditions, what should a driver do to maintain safety and ensure proper visibility?",
+   "options": [
+    "Ignore any ice or frost on the windshield if the trip is less than five miles, assuming the defrosters will handle it.",
+    "Only clear the windshield if there is a heavy accumulation of snow, believing that light frost or ice does not affect visibility.",
+    "Rely on the defrosters alone to clear the windows without using a scraper, even for short trips or heavy accumulations.",
+    "Use a good window scraper to remove all ice, snow and frost even if you are just traveling a short distance."
+   ],
+   "correct_idx": 3,
+   "answer": "Use a good window scraper to remove all ice, snow and frost even if you are just traveling a short distance.",
+   "quote": "Use a\ngood window scraper to remove all ice, snow and frost\neven if you are just traveling a short distance. Fogging\nor condensation on the inside of the windshield can\nquickly be removed by opening a window.",
+   "chip": "CO § 6.6 Windshield & Visibility",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "CO § 5.7",
+   "kind": "recall",
+   "prompt": "If you are a passenger in a vehicle involved in a crash where the driver is physically incapable of reporting the crash, what must you do?",
+   "options": [
+    "Report the crash and, if directed by law enforcement, remain at the scene until they arrive.",
+    "Call law enforcement but leave the scene as soon as possible to avoid being held responsible for the crash.",
+    "Only check for injuries and do not contact anyone else, assuming that law enforcement will handle the situation.",
+    "Leave the scene immediately to seek help elsewhere and avoid any involvement in the situation."
+   ],
+   "correct_idx": 0,
+   "answer": "Report the crash and, if directed by law enforcement, remain at the scene until they arrive.",
+   "quote": "The duties of occupants of vehicles involved in crashes\nresulting in personal injury: If you are a passenger in a\nvehicle involved in a crash where the driver is physically\nincapable of reporting the crash you are required to report\nthe crash and, if directed by law enforcement, to remain at\nthe scene of the collision until the law enforcement arrives.",
+   "chip": "CO § 5.7 Parking",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "CO § 5.7",
+   "kind": "recall",
+   "prompt": "If your headlights fail while driving in Colorado, what should you do immediately?",
+   "options": [
+    "Turn on the radio to alert other drivers of your presence on the road.",
+    "Pull off the road as soon as possible and try the headlight switch a few times.",
+    "Use the hazard lights only after coming to a complete stop on the shoulder.",
+    "Continue driving with the high beams on until you reach the nearest exit."
+   ],
+   "correct_idx": 1,
+   "answer": "Pull off the road as soon as possible and try the headlight switch a few times.",
+   "quote": "Headlight failure: Pull off the road as soon as possible. Try\nthe headlight switch a few times. If that does not work, put\non the emergency flashers, turn signals or fog lights, if you\nhave them.",
+   "chip": "CO § 5.7 Parking",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "CO § 5.7",
+   "kind": "recall",
+   "prompt": "If you experience brake failure while driving, what should you do first?",
+   "options": [
+    "Take your foot off the accelerator and pump the brake pedal several times.",
+    "Shift to a lower gear and continue driving at the same speed.",
+    "Ignore the brake failure and continue driving until you reach your destination.",
+    "Immediately apply the parking brake as hard as possible to stop the vehicle."
+   ],
+   "correct_idx": 0,
+   "answer": "Take your foot off the accelerator and pump the brake pedal several times.",
+   "quote": "Brake failure: Take your foot off the accelerator. Pump the\nbrake pedal several times. This will often build up enough\nbrake pressure to allow you to stop.",
+   "chip": "CO § 5.7 Parking",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "CO § 6.7",
+   "kind": "recall",
+   "prompt": "You are pulled over by a law enforcement officer who is not in uniform. What should you do first?",
+   "options": [
+    "Immediately reach for your driver's license and hand it to the officer.",
+    "Exit the vehicle without waiting for instructions from the officer.",
+    "Ask the officer to show their law enforcement credentials.",
+    "Tell the officer you have a weapon in the vehicle and reach for it to show them."
+   ],
+   "correct_idx": 2,
+   "answer": "Ask the officer to show their law enforcement credentials.",
+   "quote": "Show their law enforcement credentials if they are not\nin uniform. If they do not show their credentials, you\nmay ask to see them.\nExplain why you were stopped/ask questions about\nyour trip.",
+   "chip": "CO § 6.7 Manual excerpt 8",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "CO § 4.0",
+   "kind": "recall",
+   "prompt": "Under Colorado law, which of the following actions could result in a charge of reckless driving if a law enforcement officer determines it endangers others?",
+   "options": [
+    "Passing on the shoulder when it is not safe to do so",
+    "Stopping briefly to let a pedestrian cross the street",
+    "Failing to signal before turning into a driveway",
+    "Driving slightly above the speed limit in a residential area"
+   ],
+   "correct_idx": 0,
+   "answer": "Passing on the shoulder when it is not safe to do so",
+   "quote": "Acts such as tailgating another driver, passing on the shoulder\nor running a red light could be seen by a law enforcement\nofficer as aggressive if the officer believes the action is willful\nand places others in danger.",
+   "chip": "CO § 4.0 Traffic Signals",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "CO § 6.0",
+   "kind": "recall",
+   "prompt": "When taking a drive test at a state-approved, certified commercial driving school in Colorado, what is one requirement that may apply regarding the vehicle used for the test?",
+   "options": [
+    "You must always use a vehicle provided by the driving school for the test, regardless of whether you have a suitable vehicle available.",
+    "The school may provide a vehicle for you to drive, or you may need to bring your own vehicle with current insurance and registration.",
+    "The driving school will insure your vehicle for the duration of the test if you bring it, even if it does not have current insurance.",
+    "You are required to bring a vehicle that is at least five years old for the test, even if it has current insurance and registration."
+   ],
+   "correct_idx": 1,
+   "answer": "The school may provide a vehicle for you to drive, or you may need to bring your own vehicle with current insurance and registration.",
+   "quote": "When you take the drive test at a state-approved, certified\ncommercial driving school, the school may provide a\nvehicle for you to drive or it may require you to provide\na vehicle that has current insurance and registration.",
+   "chip": "CO § 6.0 Windshield & Visibility",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "CO § 5.1",
+   "kind": "recall",
+   "prompt": "According to Colorado law, what must a child who is 6 years old and weighs 45 pounds be secured in if a rear seat is available?",
+   "options": [
+    "A regular seat without any restraint in the rear seat of the vehicle",
+    "A child restraint system or booster seat in the front passenger seat of the vehicle",
+    "A child restraint system or booster seat in the rear seat of the vehicle",
+    "A seat belt in the front passenger seat of the vehicle"
+   ],
+   "correct_idx": 2,
+   "answer": "A child restraint system or booster seat in the rear seat of the vehicle",
+   "quote": "Children 4 years of age or older, but less than 9\nyears of age and weighing at least 40 pounds:\nmust be properly secured in a child restraint system or\nbooster seat in the rear seat of a vehicle, if a rear seat\nis available.",
+   "chip": "CO § 5.1 Manual excerpt 2",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "CO § 2.5",
+   "kind": "recall",
+   "prompt": "What is the primary purpose of the ENS signs located on railroad crossing posts below the crossbuck?",
+   "options": [
+    "To warn drivers of an approaching train at the crossing by displaying visual signals and alerts, which helps prevent collisions with trains.",
+    "To provide the DOT (X-ING) crossing number so the railroad dispatcher can quickly locate the crossing and notify trains to stop if needed.",
+    "To display the name of the railroad company that owns the crossing and provide contact information for maintenance issues, allowing for prompt repairs when needed.",
+    "To indicate the speed limit for vehicles near the railroad crossing by displaying posted speed restrictions, ensuring safe travel near the tracks."
+   ],
+   "correct_idx": 1,
+   "answer": "To provide the DOT (X-ING) crossing number so the railroad dispatcher can quickly locate the crossing and notify trains to stop if needed.",
+   "quote": "By providing the DOT (X-ING) crossing number\nlocated on the sign, the railroad dispatcher knows exactly\nwhere the crossing is and can quickly notify trains moving\nin that direction to stop before the crossing or location of\nthe problem when possible.",
+   "chip": "CO § 2.5 Railroad Crossings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "CO § 6.5",
+   "kind": "recall",
+   "prompt": "What should a driver do when approaching a snowplow with flashing yellow lights that is working in tandem with other snowplows?",
+   "options": [
+    "Avoid passing the snowplow while it is working with its yellow lights flashing.",
+    "Signal other drivers to pass the snowplow safely.",
+    "Pass the snowplow quickly if there is no oncoming traffic.",
+    "Reduce speed but continue passing the snowplow if it is moving slowly."
+   ],
+   "correct_idx": 0,
+   "answer": "Avoid passing the snowplow while it is working with its yellow lights flashing.",
+   "quote": "It is\nillegal to pass a city, county or state-operated snow plow\nwhile it's working with its yellow lights flashing and is\ndriving in tandem with one or more other snow plows.",
+   "chip": "CO § 6.5 Braking & ABS",
+   "section": "conditions"
+  }
+ ]
+}

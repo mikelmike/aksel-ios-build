@@ -1,0 +1,1375 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "de_driver_handbook",
+ "sections": {
+  "license": 10,
+  "freeway": 2,
+  "laws": 15,
+  "rules": 18,
+  "signs": 14,
+  "vehicle": 9,
+  "conditions": 12
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "DE § 1.4",
+   "kind": "recall",
+   "prompt": "When applying for a driver license in Delaware, what is required to obtain a compliant driver license?",
+   "options": [
+    "You must submit a notarized statement confirming your residency in Delaware.",
+    "You must complete a driving test before submitting any documentation.",
+    "You must provide a copy of your birth certificate and a passport.",
+    "You must provide documentation that meets the new federal identification standards."
+   ],
+   "correct_idx": 3,
+   "answer": "You must provide documentation that meets the new federal identification standards.",
+   "quote": "What Documentation Do I Need To Get My Compliant Driver License?",
+   "chip": "DE § 1.4 SECTION TWO",
+   "section": "license"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "DE § 7.0",
+   "kind": "recall",
+   "prompt": "What is one important step a driver should take before beginning a trip to help ensure safety and reduce traffic?",
+   "options": [
+    "Call ahead to confirm the availability of goods or services.",
+    "Plan the trip route using a map and compass only.",
+    "Check the vehicle to make sure it is in good working condition.",
+    "Listen to the radio for traffic updates while driving."
+   ],
+   "correct_idx": 2,
+   "answer": "Check the vehicle to make sure it is in good working condition.",
+   "quote": "How safely you can drive starts with the\nvehicle you are driving. It is the duty of\ndrivers to make certain that the vehicles\nthey drive are safe to operate.",
+   "chip": "DE § 7.0 Trip Planning",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "DE § 5.18",
+   "kind": "recall",
+   "prompt": "When registering a vehicle in Delaware, which of the following must be completed before proceeding with the title application?",
+   "options": [
+    "Submitting a notarized statement of ownership",
+    "Paying the full registration fee upfront",
+    "Obtaining liability insurance coverage",
+    "Passing a vehicle inspection at a licensed facility"
+   ],
+   "correct_idx": 2,
+   "answer": "Obtaining liability insurance coverage",
+   "quote": "You can find more detailed information\non titling/registering a vehicle under the Division's website at: dmv.de.gov, then\nclick on \"Vehicle Services.\"\nStep 1 - Liability Insurance, Financial Responsibility And Penalty\nThe first step in obtaining a Delaware vehicle title/registration is to establish\nyour (the owner(s)) financial responsibility.",
+   "chip": "DE § 5.18 Using Safety Belts And Child Restrains",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "DE § 5.1",
+   "kind": "recall",
+   "prompt": "Under Delaware law, what is a requirement for a driver who is arrested for a first offense DUI?",
+   "options": [
+    "The driver must install an ignition interlock device (IID) in their vehicle if they choose the first offense election (FOE) program.",
+    "The driver must attend a mandatory 12-step alcoholics anonymous program as part of a court-mandated rehabilitation plan.",
+    "The driver must complete a 40-hour drug education course before regaining their license, even if they have not been charged with drug-related offenses.",
+    "The driver must pay a fine of at least $1,000 regardless of the chosen program, including any alternative sentencing options available under Delaware law."
+   ],
+   "correct_idx": 0,
+   "answer": "The driver must install an ignition interlock device (IID) in their vehicle if they choose the first offense election (FOE) program.",
+   "quote": "Ignition Interlock Device (IID) Program for First Offense Election (FOE). .",
+   "chip": "DE § 5.1 Delaware Division of Motor Vehicles",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "DE § 5.16",
+   "kind": "recall",
+   "prompt": "What is a requirement for a driver in Delaware who has been convicted of a fourth DUI offense?",
+   "options": [
+    "The driver must complete a substance abuse evaluation and treatment.",
+    "The driver must attend a defensive driving course within 30 days.",
+    "The driver must serve a minimum of 12 months in jail.",
+    "The driver must participate in the Ignition Interlock Device Program (IID)."
+   ],
+   "correct_idx": 3,
+   "answer": "The driver must participate in the Ignition Interlock Device Program (IID).",
+   "quote": "Ignition Interlock Device Program (IID)\nAn IID license authorizes the holder to operate a vehicle that has an IID installed.",
+   "chip": "DE § 5.16 Sanctions by Court",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "DE § 3.0",
+   "kind": "recall",
+   "prompt": "When performing a turnabout, which action is required to complete the maneuver?",
+   "options": [
+    "Turn sharply to the right almost to the curb, back to the left almost to the other curb, and then turn to the left side of the roadway in the opposite direction.",
+    "Turn sharply to the left almost to the curb, back to the right almost to the other curb, and then turn to the right side of the roadway in the opposite direction.",
+    "Turn sharply to the left almost to the curb, back to the left almost to the other curb, and then turn to the right side of the roadway in the same direction.",
+    "Turn sharply to the right almost to the curb, back to the right almost to the other curb, and then turn to the left side of the roadway in the same direction."
+   ],
+   "correct_idx": 1,
+   "answer": "Turn sharply to the left almost to the curb, back to the right almost to the other curb, and then turn to the right side of the roadway in the opposite direction.",
+   "quote": "It is accomplished by turning sharply to the left almost to curb, backing to right\nalmost to the other curb, and finally turning to the right side of the roadway in the\ndirection opposite to that at start (sometimes called \"turnabout\").",
+   "chip": "DE § 3.0 SECTION ONE",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "DE § 3.0",
+   "kind": "recall",
+   "prompt": "According to the definition provided, which of the following is considered a 'vehicle' under Delaware law?",
+   "options": [
+    "A motorcycle being operated on a public highway",
+    "A wheelchair being pushed on a public highway",
+    "A bicycle being ridden on a public highway",
+    "A skateboard being used on a public highway"
+   ],
+   "correct_idx": 0,
+   "answer": "A motorcycle being operated on a public highway",
+   "quote": "\"Vehicle\" means every device in, upon, or by which any person or property is or\nmay be transported or drawn upon a public highway, except devices moved by\nhuman power or used exclusively upon stationary rails or tracks; and except electric\ntrackless trolley coaches, electric personal assistive mobility devices, and OHVs.",
+   "chip": "DE § 3.0 SECTION ONE",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "DE § 2.0",
+   "kind": "recall",
+   "prompt": "Under Delaware law, what is the minimum acceptable vision requirement for a driver's license?",
+   "options": [
+    "20/40 vision, with or without corrective lenses",
+    "20/30 vision, with or without corrective lenses",
+    "20/50 vision, with or without corrective lenses",
+    "20/60 vision, with or without corrective lenses"
+   ],
+   "correct_idx": 0,
+   "answer": "20/40 vision, with or without corrective lenses",
+   "quote": "Minimum acceptable vision for a Delaware driver license is 20/40, with or without\nglasses or contact lenses. Permission for daylight only driving may be granted if",
+   "chip": "DE § 2.0 THE DRIVER EXAMINATION",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "DE § 2.0",
+   "kind": "recall",
+   "prompt": "If a driver's Class D driving privileges have been suspended for more than one year, what must they do before reapplying for their license?",
+   "options": [
+    "Take the vision exam only, then reapply for Class D driving privileges.",
+    "Take the knowledge exam only, then reapply for Class D driving privileges.",
+    "Take the vision, knowledge, and road exams, then reapply for Class D driving privileges.",
+    "Take the vision and Class D knowledge exam, then reapply for Class D driving privileges."
+   ],
+   "correct_idx": 3,
+   "answer": "Take the vision and Class D knowledge exam, then reapply for Class D driving privileges.",
+   "quote": "If your Class D driving privileges have been cancelled, denied, disqualified, expired,\nrevoked, and/or suspended over one year, you are required to take the vision and\nClass D knowledge exam. After successful completion, you must reapply for Class\nD driving privileges. However, if it has been over 5 years, you must reapply for\nyour Class D license and take the vision, knowledge, and road exams.",
+   "chip": "DE § 2.0 THE DRIVER EXAMINATION",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "DE § 5.1",
+   "kind": "recall",
+   "prompt": "If you need special accommodations to take a driver's exam in Delaware, what should you do first?",
+   "options": [
+    "Ask a staff member for help when you arrive.",
+    "Bring a doctor's note to the exam location.",
+    "Call to make an appointment before visiting a DMV site.",
+    "Request an audio test with headphones at the DMV site."
+   ],
+   "correct_idx": 2,
+   "answer": "Call to make an appointment before visiting a DMV site.",
+   "quote": "If you have a disability and need a special accommodation in order to take an\nexam, please call and make an appointment prior to coming to a DMV site: for\nDelaware City call 302-326-5000; for Wilmington call 302-434-3200; for Dover\ncall 302-744-2500; and for Georgetown call 302-853-1000.",
+   "chip": "DE § 5.1 Delaware Division of Motor Vehicles",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "DE § 1.0",
+   "kind": "recall",
+   "prompt": "Which of the following is a definition of a Commercial Motor Vehicle (CMV) according to Delaware licensing rules?",
+   "options": [
+    "A vehicle that is required to be placarded for carrying non-hazardous material.",
+    "A vehicle that is used exclusively for personal transportation purposes.",
+    "A motor vehicle weighing, rated, or registered over 26,000 pounds.",
+    "A vehicle designed to carry 15 or more occupants (including the driver)."
+   ],
+   "correct_idx": 2,
+   "answer": "A motor vehicle weighing, rated, or registered over 26,000 pounds.",
+   "quote": "\"Commercial Motor Vehicle (CMV)\" means, for purposes of Delaware licensing, a motor\nvehicle weighing, rated, or registered over 26,000 pounds; a vehicle designed to carry 16\nor more occupants (including the driver); or a vehicle required to be placarded for carrying\nHazardous Material.",
+   "chip": "DE § 1.0 Definitions",
+   "section": "license"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "DE § 2.1",
+   "kind": "recall",
+   "prompt": "What is a requirement for reflectors on passenger vehicles manufactured after 1977 in Delaware?",
+   "options": [
+    "They must include at least two amber reflectors on the rear of the vehicle.",
+    "They must include at least two amber reflectors on the rear sides of the vehicle.",
+    "They must include at least two red reflectors on the rear sides of the vehicle.",
+    "They must include at least two red reflectors on the front sides of the vehicle."
+   ],
+   "correct_idx": 2,
+   "answer": "They must include at least two red reflectors on the rear sides of the vehicle.",
+   "quote": "Vehicles manufactured after 1977\nrequire a minimum of six reflectors, two amber on the front sides,\ntwo red on the rear sides and two red to the rear of the vehicle.\nReflectors must be visible to 500 feet and have four square inches\nof reflective area.",
+   "chip": "DE § 2.1 License Plate Light",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "DE § 8.0",
+   "kind": "recall",
+   "prompt": "Under what condition will proof of a legal name change NOT be required when a minor provides a foreign birth certificate for proof of parents?",
+   "options": [
+    "When the name on the birth certificate matches the name on all other documents provided.",
+    "When the birth certificate is in a language other than English and no translation is provided.",
+    "When the adoptive parents are listed on the birth certificate.",
+    "When the birth certificate is a photocopy and not an original document."
+   ],
+   "correct_idx": 0,
+   "answer": "When the name on the birth certificate matches the name on all other documents provided.",
+   "quote": "Example 2: If the minor provides their foreign birth certificate for proof of parents\nin conjunction with proof of citizenship or legal presence, and the name(s) does\nmatch on all documents, proof of the legal name change WILL NOT be required.",
+   "chip": "DE § 8.0 Foreign Adoption Requirements for Minors",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "DE § 8.0",
+   "kind": "recall",
+   "prompt": "Under Delaware law, who is eligible to apply for a Driving Privilege Card?",
+   "options": [
+    "U.S. citizens who are unable to provide valid identification documents",
+    "Residents of other U.S. states who are visiting Delaware for the first time",
+    "Individuals who have been granted asylum in the United States",
+    "Foreign Delaware residents who cannot provide legal presence in the United States"
+   ],
+   "correct_idx": 3,
+   "answer": "Foreign Delaware residents who cannot provide legal presence in the United States",
+   "quote": "**U.S. Citizens and persons with\nvalid legal presence documents are not eligible for a DPC. **\nThe fee for the DPC is $20.00 and it is valid for a period of 4 years.",
+   "chip": "DE § 8.0 Foreign Adoption Requirements for Minors",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "DE § 8.0",
+   "kind": "recall",
+   "prompt": "When a minor adopted abroad provides a foreign birth certificate that does not match their current name on other documents, what is required to prove their identity?",
+   "options": [
+    "A statement from the adoptive parent confirming the name change.",
+    "A copy of the minor's original birth certificate from the United States.",
+    "A notarized affidavit from the minor's previous school.",
+    "Proof of the legal name change through adoption paperwork or a court document."
+   ],
+   "correct_idx": 3,
+   "answer": "Proof of the legal name change through adoption paperwork or a court document.",
+   "quote": "Acceptable proof would be the original adoption paperwork displaying the name\nchange or a legal name change document through court.\nExample 2: If the minor provides their foreign birth certificate for proof of parents\nin conjunction with proof of citizenship or legal presence, and the name(s) does\nmatch on all documents, proof of the legal name change WILL NOT be required.",
+   "chip": "DE § 8.0 Foreign Adoption Requirements for Minors",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "DE § 3.0",
+   "kind": "recall",
+   "prompt": "According to the definition provided, which of the following is considered a motorcycle?",
+   "options": [
+    "A vehicle with an electric motor rated at 500 watts",
+    "A vehicle with an internal combustion motor having a maximum piston displacement of 60 cc",
+    "A vehicle with an electric motor rated at 2,500 watts",
+    "A vehicle with an internal combustion motor having a maximum piston displacement of less than 55 cc"
+   ],
+   "correct_idx": 3,
+   "answer": "A vehicle with an internal combustion motor having a maximum piston displacement of less than 55 cc",
+   "quote": "\"Triped\" shall mean a pedal or nonpedal cycle having 3 wheels, either of which is\n10 inches or more in maximum diameter, and having an internal combustion motor\ncharacterized in that the maximum piston displacement is less than 55 cc, or an\nelectric motor rated between 751 watts and 2,000 watts.\n\"Two-Way Cycle Track\" means physically separated cycle tracks that allow\nbicycle movement in both directions on one side of the road.",
+   "chip": "DE § 3.0 SECTION ONE",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "DE § 6.0",
+   "kind": "recall",
+   "prompt": "What must a Delaware driver education certificate meet to be considered valid?",
+   "options": [
+    "It must be signed by the student's parent.",
+    "It must be issued by a private driving school only.",
+    "It must meet all Department of Education criteria.",
+    "It must include a photo of the student."
+   ],
+   "correct_idx": 2,
+   "answer": "It must meet all Department of Education criteria.",
+   "quote": "The certificate must meet all Department of Education criteria\nto be valid. Commonly referred to as the \"Blue Certificate or \"White Certificate\".",
+   "chip": "DE § 6.0 Railroad Crossings",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "DE § 5.2",
+   "kind": "recall",
+   "prompt": "What must a driver do if they present an uncollectible check to the DMV for a driver's license or registration payment?",
+   "options": [
+    "Request a refund of the check and resubmit payment within 30 days.",
+    "Submit a written explanation to the DMV for the uncollectible check.",
+    "Provide proof of deployment to avoid the penalty fee.",
+    "Pay the original amount plus a $25.00 penalty fee within 10 days."
+   ],
+   "correct_idx": 3,
+   "answer": "Pay the original amount plus a $25.00 penalty fee within 10 days.",
+   "quote": "If you present an uncollectible check, a penalty fee of $25.00\nis charged. If the original amount plus the penalty fee is not paid\nwithin 10 days, your driver's license and/or registration will be\nsuspended.",
+   "chip": "DE § 5.2 Manual excerpt 3",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "DE § 3.2",
+   "kind": "recall",
+   "prompt": "What happens to drivers who run red lights in Delaware according to the Red Light Reinforcement Program?",
+   "options": [
+    "They are fined directly through their vehicle registration account without any formal citation being mailed.",
+    "They are immediately pulled over by a police officer and given a warning, but no citation is issued.",
+    "They receive a phone call from the Delaware Department of Transportation, which informs them of a potential violation.",
+    "Their vehicle tag numbers are recorded, and citations are automatically sent via the U.S. Postal Service."
+   ],
+   "correct_idx": 3,
+   "answer": "Their vehicle tag numbers are recorded, and citations are automatically sent via the U.S. Postal Service.",
+   "quote": "Drivers who run red\nlights are photographed, their vehicle tag numbers are recorded, and citations\nare automatically sent via the U.S. Postal Service. If you have received a red light\ncitation but have lost it, or have questions about payment mailing address, legal\noptions, or viewing the video footage of the violation, please call 844-213-7033 or\ngo to http://www.deldot.gov/information/red_light/",
+   "chip": "DE § 3.2 Red Light Reinforcement Program",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "DE § 3.2",
+   "kind": "recall",
+   "prompt": "When facing a steady red light, under what condition is a left turn permitted?",
+   "options": [
+    "After a full stop, from a one-way street to a two-way street, unless prohibited by a sign or a steady red arrow.",
+    "After a full stop, from a two-way street to another two-way street, unless prohibited by a sign or a steady red arrow.",
+    "After a full stop, from any street to any street, unless prohibited by a sign or a steady red arrow.",
+    "After a full stop, from a one-way street to another one-way street, unless prohibited by a sign or a steady red arrow."
+   ],
+   "correct_idx": 3,
+   "answer": "After a full stop, from a one-way street to another one-way street, unless prohibited by a sign or a steady red arrow.",
+   "quote": "Left\nturns on red are permissible after full stop from a one-way street to\nanother one-way street unless prohibited by a posted sign or a steady\nred arrow is displayed. Make turns with caution, when safe to do so.",
+   "chip": "DE § 3.2 Red Light Reinforcement Program",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "DE § 3.2",
+   "kind": "recall",
+   "prompt": "You approach an intersection where the traffic light is flashing red. What must you do before proceeding?",
+   "options": [
+    "Come to a complete stop and proceed only when it is safe to do so.",
+    "Slow down and proceed with caution, yielding to pedestrians if necessary.",
+    "Proceed immediately as long as there are no vehicles in the intersection.",
+    "Turn right without stopping if there is no oncoming traffic."
+   ],
+   "correct_idx": 0,
+   "answer": "Come to a complete stop and proceed only when it is safe to do so.",
+   "quote": "Flashing Red Light\nFlashing red light means the same as a stop sign. You must come to\na complete stop. Proceed only when safe.",
+   "chip": "DE § 3.2 Red Light Reinforcement Program",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "DE § 2.2",
+   "kind": "recall",
+   "prompt": "When the pedestrian signal shows a flashing DON'T WALK, what should a pedestrian do if they have already started crossing the street?",
+   "options": [
+    "Finish crossing as rapidly as possible.",
+    "Look for vehicles and proceed only if the way is clear.",
+    "Stop immediately and step back to the curb.",
+    "Wait for the signal to change to WALK before continuing."
+   ],
+   "correct_idx": 0,
+   "answer": "Finish crossing as rapidly as possible.",
+   "quote": "The flashing DON'T WALK signal means that if the pedestrian has started to\ncross the street, they should finish crossing as rapidly as possible. If they have not\nstarted to cross, they should not start.",
+   "chip": "DE § 2.2 Pedestrian Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "DE § 2.2",
+   "kind": "recall",
+   "prompt": "What happens after a HAWK signal is activated by a pedestrian pressing the crosswalk button?",
+   "options": [
+    "The signal stops traffic long enough for pedestrians to safely cross the roadway.",
+    "The signal resets itself immediately without stopping traffic.",
+    "The signal flashes continuously without stopping traffic.",
+    "The signal immediately turns green for vehicles and allows them to proceed."
+   ],
+   "correct_idx": 0,
+   "answer": "The signal stops traffic long enough for pedestrians to safely cross the roadway.",
+   "quote": "Once it is\nactivated, the signal will go through a series of stages\nthat will stop traffic long enough for pedestrians to safely\ncross the roadway. Traffic will then be allowed to proceed\nand the signal will reset itself until activated again.",
+   "chip": "DE § 2.2 Pedestrian Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "DE § 2.2",
+   "kind": "recall",
+   "prompt": "When using an Accessible Pedestrian Signal (APS), what does it help visually impaired pedestrians determine?",
+   "options": [
+    "When the WALK interval begins and ends",
+    "The speed limit in the area",
+    "How to find the nearest bus stop",
+    "The direction of the nearest hospital"
+   ],
+   "correct_idx": 0,
+   "answer": "When the WALK interval begins and ends",
+   "quote": "APS\nlets pedestrians who are blind or visually impaired know when the WALK interval\nbegins and terminates. Pedestrians who know when the crossing interval begins\nwill be able to legally start a crossing before turning cars enter the intersection\nand can complete a crossing with less delay.",
+   "chip": "DE § 2.2 Pedestrian Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "DE § 8.1",
+   "kind": "recall",
+   "prompt": "According to Delaware law, how long does a new resident have to title and register their vehicle after moving to Delaware?",
+   "options": [
+    "120 days",
+    "30 days",
+    "90 days",
+    "60 days"
+   ],
+   "correct_idx": 3,
+   "answer": "60 days",
+   "quote": "New residents must title/register\ntheir vehicles within 60 days after moving to Delaware. Customers may obtain\nmore detailed information on titling, registration, inspection, and other services at\nthe Division of Motor Vehicles' website at dmv.de.gov.",
+   "chip": "DE § 8.1 REGISTRATION, AND INSURANCE",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "DE § 6.1",
+   "kind": "recall",
+   "prompt": "If your personal information does not match the information from other agencies, what must you do when applying for a driver's license in Delaware?",
+   "options": [
+    "Wait for the DMV to contact you with further instructions, even though the manual does not mention this step.",
+    "Submit all discrepancies in writing to the DMV before visiting the office, but this is not required by the manual.",
+    "Apply in person at a Division of Motor Vehicles office in Delaware City, Dover, Georgetown, or Wilmington.",
+    "Contact the agency that provided the conflicting information directly to resolve the issue before applying."
+   ],
+   "correct_idx": 2,
+   "answer": "Apply in person at a Division of Motor Vehicles office in Delaware City, Dover, Georgetown, or Wilmington.",
+   "quote": "You must apply in person at the Division of Motor Vehicles (Division) in Delaware\nCity, Dover, Georgetown or Wilmington. Addresses of these offices are listed on\nthe outside back cover of this manual.",
+   "chip": "DE § 6.1 SECTION TWO",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "DE § 5.3",
+   "kind": "recall",
+   "prompt": "What must an applicant do with documents that are in a foreign language when applying for a driver's permit in Delaware?",
+   "options": [
+    "Submit only the original foreign language document without translation, as long as it is not expired or altered.",
+    "Have them translated into English by a professional translator and bring both the translated and original documents.",
+    "Have a family member translate the document and submit it with the original, as long as the family member is not a professional translator.",
+    "Photocopy the foreign language document and submit the copy instead, even if it is not certified or original."
+   ],
+   "correct_idx": 1,
+   "answer": "Have them translated into English by a professional translator and bring both the translated and original documents.",
+   "quote": "Documents in foreign languages must\nbe translated into English by a professional translator and accompany the original\nforeign language document.\nAll applicants must sign a DPC application and answer the appropriate questions\non that form.",
+   "chip": "DE § 5.3 SECTION TWO",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "DE § 5.3",
+   "kind": "recall",
+   "prompt": "What must an applicant do before receiving a Delaware Driving Privilege Card?",
+   "options": [
+    "Bring a receipt from the Delaware State Bureau of Identification to the DMV.",
+    "Complete a driving safety course approved by the Delaware Department of Transportation.",
+    "Submit a notarized application form to the Delaware Division of Revenue.",
+    "Provide proof of residency from a local county official."
+   ],
+   "correct_idx": 0,
+   "answer": "Bring a receipt from the Delaware State Bureau of Identification to the DMV.",
+   "quote": "SBI will provide a receipt please bring that in with you to DMV.\nApplicants must also collect a Certification of Filing Compliance document from\nthe Delaware Division of Revenue confirming they have filed Delaware taxes for\nthe previous two years.",
+   "chip": "DE § 5.3 SECTION TWO",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "DE § 5.3",
+   "kind": "recall",
+   "prompt": "What must an applicant who is licensed in another state do before obtaining a driver's permit in Delaware?",
+   "options": [
+    "Surrender their license from the other state.",
+    "Submit a letter of recommendation from a previous employer.",
+    "Complete a driving course from their previous state.",
+    "Provide a birth certificate from their home state."
+   ],
+   "correct_idx": 0,
+   "answer": "Surrender their license from the other state.",
+   "quote": "Those applicants who are licensed in another state must surrender\ntheir license from the other state. If eligible for a Social Security Number, proof\nmust be provided.",
+   "chip": "DE § 5.3 SECTION TWO",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "DE § 3.3",
+   "kind": "recall",
+   "prompt": "You are approaching an intersection where the green arrow for left turns is still showing, but the green light for through and right turns has ended. What should you do?",
+   "options": [
+    "Make a right turn after stopping, if safe and not otherwise prohibited.",
+    "Continue your left turn if it is safe to do so.",
+    "Stop immediately and wait for the next signal cycle.",
+    "Proceed straight through the intersection without stopping."
+   ],
+   "correct_idx": 1,
+   "answer": "Continue your left turn if it is safe to do so.",
+   "quote": "Left turns may proceed, if safe, but all others must stop. Rightturning traffic may turn after stopping, if safe and not otherwise\nprohibited.",
+   "chip": "DE § 3.3 Dark Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "DE § 3.3",
+   "kind": "recall",
+   "prompt": "You approach an intersection where the traffic signal is dark and no lights are visible. What should you do?",
+   "options": [
+    "Continue at the same speed and assume other vehicles will yield to you because the signal is not working.",
+    "Reduce speed and prepare to yield to other vehicles in or approaching the intersection.",
+    "Stop completely and wait for the signal to turn on before moving, even if other vehicles are already in the intersection.",
+    "Accelerate to clear the intersection quickly in order to avoid being stuck in traffic."
+   ],
+   "correct_idx": 1,
+   "answer": "Reduce speed and prepare to yield to other vehicles in or approaching the intersection.",
+   "quote": "Dark Traffic Signals\nIn the event that traffic signals are in place and no lighted indication\nis visible to an approaching driver, the approaching driver shall\nreduce speed and prepare to yield to other vehicles that are in or\napproaching the intersection.\nSECTION FOUR",
+   "chip": "DE § 3.3 Dark Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "DE § 3.3",
+   "kind": "recall",
+   "prompt": "You approach an intersection with a flashing yellow arrow. What must you do before proceeding in the indicated direction?",
+   "options": [
+    "Proceed immediately without yielding to anyone in the intersection.",
+    "Signal other drivers to stop before entering the intersection.",
+    "Stop completely and wait for the signal to turn green.",
+    "Yield to opposing traffic and pedestrians before moving forward."
+   ],
+   "correct_idx": 3,
+   "answer": "Yield to opposing traffic and pedestrians before moving forward.",
+   "quote": "Flashing Yellow Arrow\nThe movement in the indicated direction is permitted after yielding\nto opposing traffic and pedestrians.",
+   "chip": "DE § 3.3 Dark Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "DE § 2.3",
+   "kind": "recall",
+   "prompt": "When approaching a stop sign, where must you come to a complete stop?",
+   "options": [
+    "At the center of the intersection, regardless of other markings",
+    "At the nearest traffic light, even if there is no stop line or crosswalk",
+    "At the edge of the road, just before the stop sign",
+    "Before entering the intersection, if there is no stop line or crosswalk"
+   ],
+   "correct_idx": 3,
+   "answer": "Before entering the intersection, if there is no stop line or crosswalk",
+   "quote": "When you come to a\nstop sign, you must\nmake a complete stop at the stop line;\nor, if none, at the crosswalk; or if none,\nbefore entering the intersection.",
+   "chip": "DE § 2.3 Rapid-Flashing Beacon",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "DE § 2.3",
+   "kind": "recall",
+   "prompt": "When approaching a crosswalk with a flashing beacon that flashes more rapidly in a 'stutter' pattern, what should a motorist do?",
+   "options": [
+    "Ignore the beacon unless it is accompanied by a traffic signal.",
+    "Slow down, look for pedestrians and bicyclists, and yield as necessary.",
+    "Speed up to clear the crosswalk quickly before the beacon stops flashing.",
+    "Continue at the same speed and only stop if the beacon is flashing continuously."
+   ],
+   "correct_idx": 1,
+   "answer": "Slow down, look for pedestrians and bicyclists, and yield as necessary.",
+   "quote": "As a motorist,\nwhen you see these beacons flashing, slow down, look for\npedestrians and bicyclists, and yield as necessary.",
+   "chip": "DE § 2.3 Rapid-Flashing Beacon",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "DE § 2.3",
+   "kind": "recall",
+   "prompt": "When encountering a traffic signal shaped like a bicycle, what must a bicyclist do?",
+   "options": [
+    "Ignore the signal and follow regular traffic signals instead.",
+    "Obey the signal only if they are in a designated bicycle lane or path.",
+    "Treat the signal as a warning, not a command.",
+    "Stop immediately regardless of their location."
+   ],
+   "correct_idx": 1,
+   "answer": "Obey the signal only if they are in a designated bicycle lane or path.",
+   "quote": "These\nsignals have the same meaning as circular signal indicators, but are only\napplicable to bicyclists in designated bicycle lanes or paths. Bicyclists\ntraveling in general travel lanes are to obey the regular circular and arrow traffic\nsignals described in previous sections.",
+   "chip": "DE § 2.3 Rapid-Flashing Beacon",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "DE § 8.2",
+   "kind": "recall",
+   "prompt": "According to the requirements for passenger vehicles in Delaware, what is the visibility distance that side marker lamps must be visible from?",
+   "options": [
+    "500 feet",
+    "100 feet",
+    "200 feet",
+    "300 feet"
+   ],
+   "correct_idx": 0,
+   "answer": "500 feet",
+   "quote": "Lamps must be visible to 500 feet and\nhave four square inches of luminous lens area consisting of two\namber lamps to the front sides and two red lamps to the rear sides.\nFor trailers and motorcycles refer to FMVSS 108 or contact a DMV\ninspection facility.",
+   "chip": "DE § 8.2 SECTION THREE",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "DE § 6.2",
+   "kind": "recall",
+   "prompt": "Which document is required to verify the legal status of a permanent resident immigrant when applying for a driver's permit in Delaware?",
+   "options": [
+    "A Certificate of Naturalization issued by DHS",
+    "An unexpired U.S. passport with the applicant's photograph",
+    "A valid, unexpired Permanent Resident Card (Form I-551) issued by USCIS",
+    "A certified copy of a birth certificate filed with a State Office of Vital Statistics"
+   ],
+   "correct_idx": 2,
+   "answer": "A valid, unexpired Permanent Resident Card (Form I-551) issued by USCIS",
+   "quote": "Valid, unexpired Permanent Resident Card (Form I-551) issued by",
+   "chip": "DE § 6.2 Citizenship",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "DE § 5.4",
+   "kind": "recall",
+   "prompt": "When applying for a GDL Level One Learner's Permit in Delaware, who is legally responsible for determining if the applicant is capable of handling the responsibility of operating a motor vehicle?",
+   "options": [
+    "The applicant is solely responsible for determining their own capability to operate a motor vehicle, and no other party has any legal role in the decision-making process.",
+    "The Delaware Department of Motor Vehicles is the only entity that makes the final determination about the applicant's capability to operate a motor vehicle, regardless of the sponsor's input.",
+    "The sponsor is held jointly liable and has the final authority to determine if the applicant is capable of handling the responsibility of operating a motor vehicle.",
+    "A licensed Delaware driver who lives at the same address as the applicant is the sole individual who makes the final determination about the applicant's capability to operate a motor vehicle."
+   ],
+   "correct_idx": 2,
+   "answer": "The sponsor is held jointly liable and has the final authority to determine if the applicant is capable of handling the responsibility of operating a motor vehicle.",
+   "quote": "The\nsponsor has the final authority to determine if the GDL applicant is\ncapable of handling the responsibility of operating a motor vehicle\nand the authority to designate who may supervise the GDL driver.",
+   "chip": "DE § 5.4 GDL Level One Learner's Permit",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "DE § 5.4",
+   "kind": "recall",
+   "prompt": "Under what condition can a father living in Delaware act as a sponsor for a GDL applicant who resides with him only?",
+   "options": [
+    "If the father is living within this State and the GDL applicant resides with neither parent.",
+    "If the father is living within this State and the GDL applicant resides with the father only.",
+    "If the father is living in another state and the GDL applicant resides with the father only.",
+    "If the father is living within this State and the GDL applicant resides with both parents."
+   ],
+   "correct_idx": 1,
+   "answer": "If the father is living within this State and the GDL applicant resides with the father only.",
+   "quote": "Father of the GDL applicant, if the father is living within this\nState and the GDL applicant resides with the father only.\nMother of the GDL applicant, if the mother is living within this\nState and the GDL applicant resides with the mother only.",
+   "chip": "DE § 5.4 GDL Level One Learner's Permit",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "DE § 1.3",
+   "kind": "recall",
+   "prompt": "When applying for a new driver license in Delaware, what must a person do to secure their new license or identification card?",
+   "options": [
+    "Submit a completed application form by mail only.",
+    "Collect and bring required documents to the DMV office.",
+    "Provide a notarized statement confirming residency in Delaware.",
+    "Attend a mandatory driving test at the DMV headquarters."
+   ],
+   "correct_idx": 1,
+   "answer": "Collect and bring required documents to the DMV office.",
+   "quote": "Please take a moment to read\nabout the application process and find out what documents you will need to\nCOLLECT and BRING with you so you can SECURE your new driver license or\nidentification card.",
+   "chip": "DE § 1.3 DRIVER LICENSE INFORMATION",
+   "section": "license"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "DE § 3.4",
+   "kind": "recall",
+   "prompt": "You are approaching an intersection with a yield sign. What must you do before entering the intersection?",
+   "options": [
+    "Slow down and look left and right, yielding to pedestrians and vehicles performing lawful maneuvers or crossing.",
+    "Speed up to ensure you can enter the intersection quickly and avoid causing delays for other traffic.",
+    "Stop completely and wait for all traffic to clear before moving forward, even if there are no vehicles or pedestrians present.",
+    "Assume you have the right-of-way and proceed without checking for other vehicles, as the yield sign only applies to vehicles coming from the opposite direction."
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down and look left and right, yielding to pedestrians and vehicles performing lawful maneuvers or crossing.",
+   "quote": "Slow down as you approach a yield\nsign. Look to left and right. Yield to\npedestrians and vehicles performing\nlawful maneuvers or crossing.",
+   "chip": "DE § 3.4 Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "DE § 2.4",
+   "kind": "recall",
+   "prompt": "You see a sign with black letters on a white circular background. What type of route does this sign indicate?",
+   "options": [
+    "An interstate route",
+    "A U.S. numbered route",
+    "A recreation area",
+    "A state route"
+   ],
+   "correct_idx": 3,
+   "answer": "A state route",
+   "quote": "State routes are marked with a sign having black\nletters on a white circular background.\nThe interstate system has route markers in the shape of a shield.",
+   "chip": "DE § 2.4 Slow down and",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "DE § 2.4",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Stop sign ahead.' What should you do as you approach the intersection?",
+   "options": [
+    "Slow down and prepare to stop before turning.",
+    "Continue at the same speed and only stop if traffic is heavy.",
+    "Look for a yield sign and proceed if no one is present.",
+    "Speed up to clear the intersection quickly."
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down and prepare to stop before turning.",
+   "quote": "Slow down and\nprepare to stop before\nturning.",
+   "chip": "DE § 2.4 Slow down and",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "DE § 8.3",
+   "kind": "recall",
+   "prompt": "Under Delaware law, when must headlights (not parking lights) be turned on?",
+   "options": [
+    "When driving during daylight hours with no rain.",
+    "When driving with the windshield wipers turned off.",
+    "When driving after sunset or before sunrise.",
+    "When driving with the engine off and parked."
+   ],
+   "correct_idx": 2,
+   "answer": "When driving after sunset or before sunrise.",
+   "quote": "Using Headlights\nDelaware law requires your headlights (not parking lights) to be:\nOn when driving after sunset or before sunrise.\nOn any other time you cannot see beyond 1000 feet.",
+   "chip": "DE § 8.3 Towed Vehicle",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "DE § 8.3",
+   "kind": "recall",
+   "prompt": "When towing a vehicle in Delaware, what is the maximum allowed length for the draw bar or connection between the towing and towed vehicles?",
+   "options": [
+    "The draw bar or connection must be no more than 15 feet long.",
+    "The draw bar or connection must be no more than 20 feet long.",
+    "The draw bar or connection must be no more than 10 feet long.",
+    "The draw bar or connection must be no more than 12 feet long."
+   ],
+   "correct_idx": 0,
+   "answer": "The draw bar or connection must be no more than 15 feet long.",
+   "quote": "The\ndraw bar or other connection between any two vehicles, one of\nwhich is towing the other, must be no more than 15 feet long. If a\nchain, rope or cable is used, a red flag at least 12 inches square must\nbe attached to it.",
+   "chip": "DE § 8.3 Towed Vehicle",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "DE § 6.3",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in Delaware, what document must a foreign student with an F-1 visa present along with their unexpired foreign passport and I-94 card?",
+   "options": [
+    "A visa approval letter from the U.S. Department of Homeland Security",
+    "A DS-2019 form issued to J-1 visa holders for exchange visitor programs",
+    "An IAP-66 form used by J-1 visa holders for research or teaching positions",
+    "An I-20 Certificate of Eligibility for Non-immigrant Student Status form"
+   ],
+   "correct_idx": 3,
+   "answer": "An I-20 Certificate of Eligibility for Non-immigrant Student Status form",
+   "quote": "Foreign students having non-immigrant F-1/F-2 or M-1 visa\nclassification should have an I-20 Certificate of Eligibility for Non-immigrant Student Status form along with their unexpired foreign\npassport and I-94 card. J-1/J-2 visa holders must present a valid DS-\n2019 or IAP-66.",
+   "chip": "DE § 6.3 DHS or INS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "DE § 6.3",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in Delaware, which document must be presented if an applicant has a valid, unexpired foreign passport with a visa stamped 'processed for I-551' and is in the U.S. on a non-immigrant or temporary basis?",
+   "options": [
+    "A valid, unexpired foreign passport with a visa stamped 'processed for I-551' and an electronically verified expiration date based on the authorized stay in the U.S.",
+    "A non-immigrant visa and a Form I-94 with an expiration date that is not electronically verified through SAVE, and no valid passport presented.",
+    "A valid, unexpired Permanent Resident Card (Form I-551) with conditions and an Alien Registration Number, but without electronic verification of the authorized stay in the U.S.",
+    "A valid, unexpired foreign passport with a visa stamped 'processed for I-551' and an expiration date that is not electronically verified through SAVE, with no Form I-94 or other immigration documentation provided."
+   ],
+   "correct_idx": 0,
+   "answer": "A valid, unexpired foreign passport with a visa stamped 'processed for I-551' and an electronically verified expiration date based on the authorized stay in the U.S.",
+   "quote": "DHS or INS\nValid, unexpired foreign passport with visa stamped \"processed for I-551\"\nNon-immigrant/Temporary - Expiration date limited by authorized stay in U.S.\nwhich is verified electronically through SAVE.",
+   "chip": "DE § 6.3 DHS or INS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "DE § 5.5",
+   "kind": "recall",
+   "prompt": "When a person applies for a Delaware driver license and is not already registered to vote, what happens next according to Delaware law?",
+   "options": [
+    "They are automatically registered to vote as Unaffiliated by the Department of Elections.",
+    "They are sent a voter registration form by mail to complete and return.",
+    "They are only eligible to vote in general elections, not primary elections.",
+    "They are required to visit the Department of Elections in person to register to vote."
+   ],
+   "correct_idx": 0,
+   "answer": "They are automatically registered to vote as Unaffiliated by the Department of Elections.",
+   "quote": "2050A), every person who completes an\napplication for the issuance or renewal of their Delaware driver license, learners\npermit, or identification card or completes an application to change their name or\naddress on these documents, and is not already registered to vote, is of sufficient age,\nand whose citizenship status has been confirmed by the Division of Motor Vehicles, is\nautomatically registered to vote by the Department of Elections as Unaffiliated.\nShortly after registering, you will receive a polling card from the Department of Elections.",
+   "chip": "DE § 5.5 Voter Registration",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "DE § 1.4",
+   "kind": "recall",
+   "prompt": "What is a distinguishing feature of a compliant Delaware driver's license or ID card?",
+   "options": [
+    "It has a red star in the upper left-hand corner.",
+    "It has the phrase 'Delaware Driver License' in the lower margin.",
+    "It has the phrase 'Not for Federal ID' in the upper margin.",
+    "It has a gold star in the upper right-hand corner."
+   ],
+   "correct_idx": 3,
+   "answer": "It has a gold star in the upper right-hand corner.",
+   "quote": "A compliant DL/ID is\ndistinguishable by the gold star in the upper right-hand corner of the DL/ID and a\nnon-compliant card is distinguishable by the phrase \"Not for Federal ID\" printed in\nthe upper margin of the DL/ID.",
+   "chip": "DE § 1.4 SECTION TWO",
+   "section": "license"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "DE § 1.4",
+   "kind": "recall",
+   "prompt": "Under what condition would a Delaware resident need to provide their source documents again after obtaining a compliant driver license?",
+   "options": [
+    "If they are applying for a duplicate DL/ID",
+    "If they are applying for a commercial driver license",
+    "If they are under the age of 18",
+    "If they decide to change their name on the DL/ID"
+   ],
+   "correct_idx": 3,
+   "answer": "If they decide to change their name on the DL/ID",
+   "quote": "The only time the DMV\nwill need to see your source documents again is if you decide to change any of\nthe information on your DL/ID, such as a name change, or if your immigration\ndocuments expire.",
+   "chip": "DE § 1.4 SECTION TWO",
+   "section": "license"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "DE § 3.5",
+   "kind": "recall",
+   "prompt": "You see a sign warning of a yield sign ahead. What should you do?",
+   "options": [
+    "Slow down and be prepared to stop at the yield sign or adjust speed to traffic.",
+    "Look for a detour around the yield sign to avoid stopping or slowing down.",
+    "Ignore the sign and continue at the same speed, assuming the yield sign is not in effect.",
+    "Speed up to pass the yield sign quickly and avoid any potential delays."
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down and be prepared to stop at the yield sign or adjust speed to traffic.",
+   "quote": "Warning of yield sign\nahead. Slow down and\nbe prepared to stop\nat yield sign or adjust\nspeed to traffic.\nBicycle warning.",
+   "chip": "DE § 3.5 Warning Signs",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "DE § 3.5",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Watch, children ahead.' What should you do next?",
+   "options": [
+    "Ignore the sign unless you actually see children on the road.",
+    "Continue at the same speed since the sign only warns of children ahead.",
+    "Reduce speed and be prepared to stop if necessary.",
+    "Accelerate to pass the area quickly and avoid stopping."
+   ],
+   "correct_idx": 2,
+   "answer": "Reduce speed and be prepared to stop if necessary.",
+   "quote": "Playground area,\nnumerous children\nrequiring caution.\nWatch, children ahead.",
+   "chip": "DE § 3.5 Warning Signs",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "DE § 3.5",
+   "kind": "recall",
+   "prompt": "You see a round sign with black lettering on a yellow background. What should you do?",
+   "options": [
+    "Increase speed to clear the intersection quickly.",
+    "Slow down and watch for a highway-rail intersection ahead.",
+    "Check for a sharp turn to the right and adjust your speed accordingly.",
+    "Look for a school crossing and prepare to stop for children."
+   ],
+   "correct_idx": 1,
+   "answer": "Slow down and watch for a highway-rail intersection ahead.",
+   "quote": "Round sign black on yellow is used as an advance warning that you\nare approaching a highway-rail intersection. When you come to this\nsign, slow down and watch for the highway-rail intersection.",
+   "chip": "DE § 3.5 Warning Signs",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "DE § 2.5",
+   "kind": "recall",
+   "prompt": "When driving through a work zone, what should a driver prioritize to ensure safety?",
+   "options": [
+    "Speed up to quickly pass through the work zone.",
+    "Use great care when approaching and passing these sites.",
+    "Ignore traffic signs and devices in the work zone.",
+    "Assume workers and pedestrians will move out of the way."
+   ],
+   "correct_idx": 1,
+   "answer": "Use great care when approaching and passing these sites.",
+   "quote": "It is important for the driver's own safety and the safety of pedestrians\nand workers that drivers use great care when approaching and passing these sites.\nSpecial work zone traffic signs and other devices are set up in advance of where\nthe work actually is taking place and continue beyond the work area.",
+   "chip": "DE § 2.5 WORK ZONES",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "DE § 8.4",
+   "kind": "recall",
+   "prompt": "What must an owner do before canceling insurance on a vehicle in Delaware?",
+   "options": [
+    "Submit a written explanation to the State Department of Insurance.",
+    "Wait until the registration expires before canceling insurance.",
+    "Pay a $100.00 fine to the Division of Motor Vehicles.",
+    "Surrender their valid license plate to the Division of Motor Vehicles."
+   ],
+   "correct_idx": 3,
+   "answer": "Surrender their valid license plate to the Division of Motor Vehicles.",
+   "quote": "OWNERS CANCELLING INSURANCE FOR ANY REASON MUST FIRST SURRENDER\nTHEIR VALID LICENSE PLATE TO THE DIVISION. FAILURE TO SURRENDER A VALID\nLICENSE PLATE PRIOR TO INSURANCE CANCELLATION WILL RESULT IN FINES.",
+   "chip": "DE § 8.4 Manual excerpt 5",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "DE § 8.4",
+   "kind": "recall",
+   "prompt": "What must a Delaware resident do before having their vehicle inspected for title/registration?",
+   "options": [
+    "Schedule the inspection online through the DMV website.",
+    "Bring a copy of the vehicle's maintenance records.",
+    "Present the certificate of title or registration card.",
+    "Pay a fee for the inspection at the DMV."
+   ],
+   "correct_idx": 2,
+   "answer": "Present the certificate of title or registration card.",
+   "quote": "Certificate of title or registration card must\nbe presented.",
+   "chip": "DE § 8.4 Manual excerpt 5",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "DE § 6.4",
+   "kind": "recall",
+   "prompt": "When applying for a federally compliant identification document in Delaware, which of the following is an acceptable form of proof of residency?",
+   "options": [
+    "A bank statement that is more than 60 days old but shows the applicant's name",
+    "A letter from a local government office with a post office box listed as the address",
+    "A credit card statement that does not include the applicant's full physical address",
+    "A utility bill with the applicant's full physical address and a postmark from the last 60 days"
+   ],
+   "correct_idx": 3,
+   "answer": "A utility bill with the applicant's full physical address and a postmark from the last 60 days",
+   "quote": "Ineligibility letter from SSA (only issued if not eligible based on legal\npresence status)**\n** Not acceptable documentation to be eligible for a federally compliant identification\ndocument; however, applicants may be eligible for a non-compliant identification document\nPlease provide TWO of the following for proof of Delaware residency:\n(Photocopied, Expired, or Altered documents will not be accepted)\nNote: Each of the two proofs of residency must be from separate sources and must\ndisplay a person's physical address, not a \"service to\" address (i.e.; Post Office box) and\nbe postmarked within the last 60 days. Non-business letters/cards will NOT be accepted.",
+   "chip": "DE § 6.4 Social Security Card",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "DE § 6.4",
+   "kind": "recall",
+   "prompt": "Which document can be used to legally resume using a previous name if it contains both the new name and the previous name?",
+   "options": [
+    "A finalized divorce decree that permits a return to the previous name",
+    "A birth certificate with a name change annotation",
+    "A court order for a name change that has not been finalized",
+    "A social security card with the previous name listed"
+   ],
+   "correct_idx": 0,
+   "answer": "A finalized divorce decree that permits a return to the previous name",
+   "quote": "(A divorce decree\nmay be used as authority to resume using a previous name, only if it\ncontains the new name and the previous name and permits a return\nto the previous name.)",
+   "chip": "DE § 6.4 Social Security Card",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "DE § 5.6",
+   "kind": "recall",
+   "prompt": "Under Delaware law, what happens to a person's decision to be an organ and tissue donor once it is legally designated?",
+   "options": [
+    "The decision becomes invalid if the individual is not an organ donor at the time of death.",
+    "The decision can be changed at any time by the individual.",
+    "The decision may not be revoked after the person's death.",
+    "The decision is only valid if the individual is under 18 years old."
+   ],
+   "correct_idx": 2,
+   "answer": "The decision may not be revoked after the person's death.",
+   "quote": "Once you have designated\nyourself as an Organ and Tissue Donor, this designation once you die, may not be\nrevoked according to Delaware law. More nationwide information is available at\nwww.organdonor.gov or for more localized information go to www.donors1.org.",
+   "chip": "DE § 5.6 Next of Kin Registry",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "DE § 5.6",
+   "kind": "recall",
+   "prompt": "Under Delaware law, what protection is provided to individuals who administer naloxone during an opioid overdose?",
+   "options": [
+    "They are liable for any injuries caused during the administration.",
+    "They must have a medical license to administer naloxone.",
+    "They are required to report the incident to law enforcement.",
+    "They are protected from civil damages for administering naloxone."
+   ],
+   "correct_idx": 3,
+   "answer": "They are protected from civil damages for administering naloxone.",
+   "quote": "Good Samaritan laws also protect individuals from civil damages for administering\nnaloxone, a life-saving medication that can reverse an opioid overdose, or\nemergency care to an individual, who is experiencing an overdose.",
+   "chip": "DE § 5.6 Next of Kin Registry",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "DE § 1.5",
+   "kind": "recall",
+   "prompt": "Under what condition would a person under the age of 18 not be eligible to receive a driver license in Delaware?",
+   "options": [
+    "They have passed the written and driving exams but are not a bona fide resident of Delaware.",
+    "They have lived in Delaware for at least six months but have not obtained a signature of consent from a parent or guardian.",
+    "They have a valid driver license from another state and have lived in Delaware for less than six months.",
+    "They have not completed a Delaware Department of Education approved course in driver education."
+   ],
+   "correct_idx": 3,
+   "answer": "They have not completed a Delaware Department of Education approved course in driver education.",
+   "quote": "You are under the age of 18 and have not completed a Delaware\nDepartment of Education approved course in driver education.",
+   "chip": "DE § 1.5 DRIVER LICENSE REQUIREMENTS",
+   "section": "license"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "DE § 1.5",
+   "kind": "recall",
+   "prompt": "Under what condition is a person exempt from holding a Delaware driver license while operating a vehicle on a highway?",
+   "options": [
+    "A member of the U.S. Armed Forces who is not currently on active duty.",
+    "An individual operating a farm tractor temporarily on a highway.",
+    "A dependent of a service member who does not have a valid driver license from their state of domicile.",
+    "A non-resident with a valid out-of-state license who is under 16 years old."
+   ],
+   "correct_idx": 1,
+   "answer": "An individual operating a farm tractor temporarily on a highway.",
+   "quote": "Individuals while driving or operating a road roller, road machinery,\nor farm tractor or implement of husbandry temporarily on a highway.",
+   "chip": "DE § 1.5 DRIVER LICENSE REQUIREMENTS",
+   "section": "license"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "DE § 1.5",
+   "kind": "recall",
+   "prompt": "What must a new Delaware resident do within 60 days of becoming a bona fide resident if they operate a motor vehicle on public roadways?",
+   "options": [
+    "Obtain a Delaware driver license.",
+    "Apply for a U.S. passport.",
+    "Register their vehicle with the state.",
+    "Submit a federal ID application."
+   ],
+   "correct_idx": 0,
+   "answer": "Obtain a Delaware driver license.",
+   "quote": "You are required to obtain a\nDelaware driver license within 60 days after becoming a bona fide Delaware resident.",
+   "chip": "DE § 1.5 DRIVER LICENSE REQUIREMENTS",
+   "section": "license"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "DE § 1.5",
+   "kind": "recall",
+   "prompt": "Under what condition must a driver provide a written certification from a licensed practitioner to the division?",
+   "options": [
+    "If the driver has a central nervous system disease that may cause loss of consciousness",
+    "If the driver has a history of minor traffic violations that occurred more than five years ago",
+    "If the driver has a valid insurance policy that covers all types of motor vehicles",
+    "If the driver has completed a driver education course that was taken more than ten years ago"
+   ],
+   "correct_idx": 0,
+   "answer": "If the driver has a central nervous system disease that may cause loss of consciousness",
+   "quote": "If you are\nsubject to loss of consciousness from diseases of the central nervous\nsystem, you must furnish the division with a written certification by\nyour licensed practitioner that such person's physical disability is\nunder sufficient control to permit you to drive a motor vehicle safely.",
+   "chip": "DE § 1.5 DRIVER LICENSE REQUIREMENTS",
+   "section": "license"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "DE § 3.6",
+   "kind": "recall",
+   "prompt": "When driving through a work zone, what is the best approach to ensure safety and avoid sudden stops or delays?",
+   "options": [
+    "Follow the vehicle in front of you very closely to reduce waiting time.",
+    "Increase your speed to pass through the work zone quickly.",
+    "Maintain a reasonable speed and keep a safe distance from the vehicle ahead.",
+    "Ignore temporary traffic signals and proceed as you normally would."
+   ],
+   "correct_idx": 2,
+   "answer": "Maintain a reasonable speed and keep a safe distance from the vehicle ahead.",
+   "quote": "Gradual, controlled movements are best\nunder these circumstances.\nMaintain a reasonable speed and spacing between vehicles. You may\nhave nowhere to go if you are travelling too fast or following too\nclosely and the vehicle in front of you suddenly slows or stops.",
+   "chip": "DE § 3.6 When Approaching Or Driving Through A Work Zone",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "DE § 3.6",
+   "kind": "recall",
+   "prompt": "What should a driver do when approaching a work zone with a reduced speed limit sign?",
+   "options": [
+    "Stop completely and wait for workers to clear the area.",
+    "Increase speed to pass through the work zone quickly.",
+    "Follow the posted speed limit and reduce speed accordingly.",
+    "Ignore the sign and maintain the usual speed limit."
+   ],
+   "correct_idx": 2,
+   "answer": "Follow the posted speed limit and reduce speed accordingly.",
+   "quote": "Speed\nlimits may be reduced in work areas. The fine for violating the speed limit in a work\nzone is much higher than usual speeding fines.",
+   "chip": "DE § 3.6 When Approaching Or Driving Through A Work Zone",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "DE § 2.6",
+   "kind": "recall",
+   "prompt": "When approaching a stationary emergency vehicle on the side of the road, what must a driver do according to the law?",
+   "options": [
+    "Ignore the police officer's instructions if they seem unsafe or unclear.",
+    "Use the emergency notification system (ENS) number to contact the railroad if the vehicle is near a grade crossing.",
+    "Obey the instructions of a police officer even if they conflict with traffic signs or signals.",
+    "Attempt to bypass the emergency vehicle by driving onto private property if necessary."
+   ],
+   "correct_idx": 2,
+   "answer": "Obey the instructions of a police officer even if they conflict with traffic signs or signals.",
+   "quote": "General Laws\nYou must know these general laws:\nYou must obey the instructions of a police officer even though\nthey may be contrary to laws, signs, signals, and markings; such\ninstructions are occasionally necessary to keep traffic moving safely.",
+   "chip": "DE § 2.6 Approaching Stationary Emergency Vehicles",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "DE § 2.6",
+   "kind": "recall",
+   "prompt": "You are driving on a two-lane roadway and see a stopped emergency vehicle with its lights on. What should you do?",
+   "options": [
+    "Change lanes to the left if possible and continue at the posted speed, assuming there is no oncoming traffic.",
+    "Speed up to pass the stopped vehicle(s) quickly in order to avoid causing any delays for other traffic.",
+    "Slow down below the posted speed limit until you have completely passed the stopped vehicle(s).",
+    "Stop completely and wait until the emergency vehicle moves, even if it is blocking the entire roadway and causing traffic congestion."
+   ],
+   "correct_idx": 2,
+   "answer": "Slow down below the posted speed limit until you have completely passed the stopped vehicle(s).",
+   "quote": "Slow down below the posted speed\n\nLimit until you have completely\nPassed the stopped vehicle(s).\nSECTION FOUR",
+   "chip": "DE § 2.6 Approaching Stationary Emergency Vehicles",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "DE § 7.0",
+   "kind": "recall",
+   "prompt": "Which action is recommended in the manual to help reduce driving costs and prolong the life of your car?",
+   "options": [
+    "Plan and combine trips to minimize the number of places you need to go.",
+    "Drive during heavy traffic to increase vehicle wear and tear.",
+    "Make separate trips for each task to ensure efficiency.",
+    "Take public transportation only when it is not available."
+   ],
+   "correct_idx": 0,
+   "answer": "Plan and combine trips to minimize the number of places you need to go.",
+   "quote": "Plan and then combine your trips. Make a list of the things you need\nand the places you need to go. Go to as many places as possible on\nany one trip. Try to reduce the number of places you need to go.",
+   "chip": "DE § 7.0 Trip Planning",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "DE § 6.8",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in Delaware, which of the following is required to be disclosed as part of the application process?",
+   "options": [
+    "A medical history summary",
+    "A social security number",
+    "A detailed employment history",
+    "A list of previous traffic violations"
+   ],
+   "correct_idx": 1,
+   "answer": "A social security number",
+   "quote": "Mandatory Disclosure Of Social Security Numbers\nDisclosure of the applicant's social security number is mandatory if eligible.",
+   "chip": "DE § 6.8 Kent County Office",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "DE § 6.11",
+   "kind": "recall",
+   "prompt": "Which type of license requires an endorsement as described in the manual?",
+   "options": [
+    "Graduated Driver License Permit",
+    "Motorcycle Endorsement",
+    "Temporary License",
+    "CDL Class C License"
+   ],
+   "correct_idx": 1,
+   "answer": "Motorcycle Endorsement",
+   "quote": "Motorcycle Endorsement\nAny person who operates a motorcycle, motorbike, or other two or three-wheeled\nmotor-driven vehicle on the highways shall have a driver license with a motorcycle\nendorsement. Persons over the age of 18 must pass a knowledge and road skills\nexam to obtain a motorcycle endorsement.",
+   "chip": "DE § 6.11 Temporary License",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "DE § 3.0",
+   "kind": "recall",
+   "prompt": "According to the definition provided, which of the following best describes a 'Plug-in Hybrid Electric Vehicle (PHEV)'?",
+   "options": [
+    "A vehicle that uses only alternative fuels such as ethanol or natural gas, and does not incorporate any internal combustion engine or electric motor components.",
+    "A vehicle that runs exclusively on electricity and cannot use conventional fuel, making it entirely dependent on external charging stations for operation.",
+    "A vehicle that is powered solely by a gasoline engine and has no electric components, relying entirely on traditional fuel for all its power needs.",
+    "A vehicle powered by both an internal combustion motor using conventional fuel and an electric motor with a battery that is recharged using an external power source."
+   ],
+   "correct_idx": 3,
+   "answer": "A vehicle powered by both an internal combustion motor using conventional fuel and an electric motor with a battery that is recharged using an external power source.",
+   "quote": "\"Plug-in Hybrid Electric Vehicle (PHEV)\" means a vehicle powered by both an\ninternal combustion motor which uses conventional fuel and an electric motor\nwith battery that is recharged using external power source.\n\"Railroad Crossing\" means \"Highway-Rail Intersection\" as defined above.",
+   "chip": "DE § 3.0 SECTION ONE",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "DE § 5.4",
+   "kind": "recall",
+   "prompt": "What must a 17-year-old applicant provide to be eligible for a Level One Learner's Permit in Delaware?",
+   "options": [
+    "A certificate from a driver education course taken in another state that has been approved by the Delaware Division of Motor Vehicles.",
+    "A Delaware Driver Education Certificate (Blue/White Certificate) proving completion of a certified Delaware Driver Education Course.",
+    "A certificate from a driver education course taken in another state without any additional approval.",
+    "A certificate from a driver education course taken in another state that has been approved by the Delaware Department of Education."
+   ],
+   "correct_idx": 1,
+   "answer": "A Delaware Driver Education Certificate (Blue/White Certificate) proving completion of a certified Delaware Driver Education Course.",
+   "quote": "Must present a Delaware Driver Education Certificate (Blue/White\nCertificate) as proof that you passed a certified Delaware Driver\nEducation Course. If you passed a course in another state, your outof-state certificate must be approved by the Department of Education;\nthis approval must be presented to the Division of Motor Vehicles.",
+   "chip": "DE § 5.4 GDL Level One Learner's Permit",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "DE § 5.4",
+   "kind": "recall",
+   "prompt": "Under what condition can a step-parent act as a sponsor for a GDL applicant in Delaware?",
+   "options": [
+    "If the step-parent is married to the applicant's parent for at least one year.",
+    "If the GDL applicant has no legal guardian in the state.",
+    "If the step-parent lives in the same city as the GDL applicant.",
+    "If the GDL applicant is adopted or appointed their guardian."
+   ],
+   "correct_idx": 3,
+   "answer": "If the GDL applicant is adopted or appointed their guardian.",
+   "quote": "Step-parents cannot act as a\nsponsor unless the GDL applicant is adopted or appointed\ntheir guardian.)",
+   "chip": "DE § 5.4 GDL Level One Learner's Permit",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "DE § 3.4",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'No stopping, standing or parking where posted.' What must you do in this situation?",
+   "options": [
+    "You can park as long as you are not blocking the flow of traffic.",
+    "You may stop briefly to pick up a passenger if no one is watching.",
+    "You must not stop, stand, or park in the area where the sign is posted.",
+    "You can park for a short time if there is no other vehicle nearby."
+   ],
+   "correct_idx": 2,
+   "answer": "You must not stop, stand, or park in the area where the sign is posted.",
+   "quote": "No stopping, standing or\nparking where posted.",
+   "chip": "DE § 3.4 Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "DE § 6.3",
+   "kind": "recall",
+   "prompt": "When applying for a driver's license in Delaware, which of the following must be done by all applicants?",
+   "options": [
+    "All drivers must complete a 10-hour driving course before applying for a license and pass a written test.",
+    "All drivers must sign a driver license application, surrender agreement and answer the appropriate questions on those forms.",
+    "All drivers must submit a notarized statement from a family member confirming their eligibility for a driver's license.",
+    "All drivers must provide a birth certificate and additional documents to verify their identity and residency status in the state."
+   ],
+   "correct_idx": 1,
+   "answer": "All drivers must sign a driver license application, surrender agreement and answer the appropriate questions on those forms.",
+   "quote": "All drivers must sign a driver license application, surrender agreement and answer\nthe appropriate questions on those forms. Applicants who are licensed or have\nan identifi cation (ID) card in another state must surrender their license and/or ID\ncard from the other state(s).",
+   "chip": "DE § 6.3 DHS or INS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "DE § 6.3",
+   "kind": "recall",
+   "prompt": "What must every driver license applicant in Delaware undergo before being issued a license?",
+   "options": [
+    "A written exam only",
+    "A written and road skills exam",
+    "A medical examination and a vision test",
+    "A background check and a driving history review"
+   ],
+   "correct_idx": 1,
+   "answer": "A written and road skills exam",
+   "quote": "Every driver license applicant is subject to a written and road skills exam .",
+   "chip": "DE § 6.3 DHS or INS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "DE § 1.4",
+   "kind": "recall",
+   "prompt": "When applying for a driver license in Delaware, what must an applicant provide to verify their primary residence address?",
+   "options": [
+    "A utility bill from a neighbor's address that is not in the applicant's name.",
+    "Compliant DL/ID acceptable documentation that proves their primary residence address.",
+    "A rental agreement with a different name on it that does not match the applicant's identity.",
+    "A letter from a friend stating their residence address but not signed by a government official."
+   ],
+   "correct_idx": 1,
+   "answer": "Compliant DL/ID acceptable documentation that proves their primary residence address.",
+   "quote": "Source documentation must be provided for proof of identity, lawful\nstatus in the U.S., date of birth, social security number, and primary\nresidence address (compliant DL/ID acceptable documentation list).\nSource documentation provided by an applicant must be verified.",
+   "chip": "DE § 1.4 SECTION TWO",
+   "section": "license"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "DE § 6.4",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in Delaware, which of the following is an acceptable form of proof of residency?",
+   "options": [
+    "A postmarked letter from a private company that was received over 60 days prior to application",
+    "A U.S. Postal Service change of address confirmation form postmarked within the last 60 days",
+    "A P.O. box address listed on a postmarked letter from the USPS that is more than 60 days old",
+    "A FedEx delivery confirmation with the applicant's physical address received more than 60 days ago"
+   ],
+   "correct_idx": 1,
+   "answer": "A U.S. Postal Service change of address confirmation form postmarked within the last 60 days",
+   "quote": "Postal Service change of address confirmation form/ postmarked\nmail with forwarding address label\nOther non-personal mail postmarked within the last 60 days\n*\nMail must have been delivered by the USPS and be postmarked or received\nwithin the last 60 days. (UPS/FedEx/DHL not accepted). Each of the two\nproofs of residency must be from separate sources and must display the\nperson's physical address, not a P.O.",
+   "chip": "DE § 6.4 Social Security Card",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0079",
+   "unit_id": "DE § 3.6",
+   "kind": "recall",
+   "prompt": "When driving through a work zone, what should a driver do if they see signs indicating lane closures ahead?",
+   "options": [
+    "Prepare to move from the closed lane.",
+    "Ignore the signs and continue in the current lane.",
+    "Increase speed to clear the work zone quickly.",
+    "Signal other drivers to change lanes immediately."
+   ],
+   "correct_idx": 0,
+   "answer": "Prepare to move from the closed lane.",
+   "quote": "Obey the directions of the police and flaggers:\nWhen you see signs indicating lane closures ahead, prepare to move\nfrom the closed lane.\nWatch for slower speeds limits.",
+   "chip": "DE § 3.6 When Approaching Or Driving Through A Work Zone",
+   "section": "rules"
+  }
+ ]
+}

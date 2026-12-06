@@ -1,0 +1,1751 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "il_driver_handbook",
+ "sections": {
+  "license": 16,
+  "signs": 18,
+  "rules": 15,
+  "driver": 3,
+  "laws": 29,
+  "conditions": 2,
+  "freeway": 1,
+  "vehicle": 18
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "IL § 1.0",
+   "kind": "recall",
+   "prompt": "A new Illinois resident holding a license from another state must obtain an Illinois license by which deadline, according to the excerpt?",
+   "options": [
+    "Within 90 days even if the existing license expires earlier",
+    "Within two years regardless of existing license expiration",
+    "Within 90 days or before the out-of-state license expires, whichever comes first",
+    "Only after receiving a traffic citation"
+   ],
+   "correct_idx": 2,
+   "answer": "Within 90 days or before the out-of-state license expires, whichever comes first",
+   "quote": "You must obtain an Illinois license within 90 days or before\nyour driver's license expires, whichever comes first.",
+   "chip": "IL § 1.0 Overview",
+   "section": "license"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "IL § 1.1",
+   "kind": "recall",
+   "prompt": "If you are renewing a REAL ID-compliant driver's license or ID card and are not a u.s. citizen, what must you do?",
+   "options": [
+    "If a combustion engine is used, it may not exceed 50cc displacement and may not require the operator to shift gears",
+    "Present current documentation of lawful status",
+    "The license may only be issued to a person suspended for three moving violations in a 12-month period and cannot be issued for more than three months",
+    "You are required to file proof of financial responsibility if any of the following apply: You receive an unsatisfied court judgment related to a crash"
+   ],
+   "correct_idx": 1,
+   "answer": "Present current documentation of lawful status",
+   "quote": "If you are renewing a REAL ID-compliant driver's license or ID card and are not a U.S.\ncitizen, you must present current documentation of lawful status.",
+   "chip": "IL § 1.1 Standard Renewal",
+   "section": "license"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "IL § 1.3",
+   "kind": "recall",
+   "prompt": "What must a person provide when requesting a driving record?",
+   "options": [
+    "A notarized traffic-court order",
+    "Proper identification",
+    "Proof of automobile insurance",
+    "The vehicle owner’s signature"
+   ],
+   "correct_idx": 1,
+   "answer": "Proper identification",
+   "quote": "The person requesting the driving\nrecord must provide proper identification.",
+   "chip": "IL § 1.3 Medical Report",
+   "section": "license"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "IL § 1.4",
+   "kind": "recall",
+   "prompt": "What non-driving questions may the Secretary of State be required to ask during licensing?",
+   "options": [
+    "Certain questions required by law",
+    "Questions chosen by each applicant",
+    "No questions unrelated to driving",
+    "Only questions about traffic convictions"
+   ],
+   "correct_idx": 0,
+   "answer": "Certain questions required by law",
+   "quote": "The Secretary of State's office is required to ask certain non-driving-related questions\nduring the driver's license/ID card application process.",
+   "chip": "IL § 1.4 Non-Driving Programs Related to the Driver's License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "IL § 1.7",
+   "kind": "recall",
+   "prompt": "What two tests are required to issue or renew any Illinois instruction permit?",
+   "options": [
+    "Pedestrians must always obey railroad and bridge gates and other barriers",
+    "High beam lights should not be used at night when approaching an oncoming bicyclist",
+    "A left turn may not be made from any other lane when a turn lane is provided",
+    "A vision screening and a written test are required for the issuance or renewal of all permits"
+   ],
+   "correct_idx": 3,
+   "answer": "A vision screening and a written test are required for the issuance or renewal of all permits",
+   "quote": "A vision screening and a written test are\nrequired for the issuance or renewal of all permits.",
+   "chip": "IL § 1.7 Overview",
+   "section": "license"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "IL § 1.9",
+   "kind": "recall",
+   "prompt": "What vision requirement applies to Illinois driver-license applicants?",
+   "options": [
+    "A medical examination by a surgeon",
+    "A written vision test every year",
+    "A vision screening or qualifying Vision Specialist Report",
+    "No screening if the applicant wears glasses"
+   ],
+   "correct_idx": 2,
+   "answer": "A vision screening or qualifying Vision Specialist Report",
+   "quote": "All driver's license applicants must have a vision screening or submit a Vision Specialist\nReport completed by a licensed optometrist, ophthalmologist, or physician dated within\nsix months of a facility visit.",
+   "chip": "IL § 1.9 Vision Screening",
+   "section": "license"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "IL § 1.10",
+   "kind": "recall",
+   "prompt": "How often must most Illinois drivers take a written exam?",
+   "options": [
+    "Every four years without exception",
+    "Every eight years unless an exception applies",
+    "Every two years",
+    "Only after a license suspension"
+   ],
+   "correct_idx": 1,
+   "answer": "Every eight years unless an exception applies",
+   "quote": "Every driver must take a written exam every eight years, except for a driver having no\ntraffic convictions.",
+   "chip": "IL § 1.10 Written Exam",
+   "section": "license"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "IL § 1.11",
+   "kind": "recall",
+   "prompt": "What must be provided when taking the Illinois driving exam?",
+   "options": [
+    "Proof of insurance",
+    "Proof of vehicle ownership",
+    "A mechanic’s inspection report",
+    "A certified driving-school transcript"
+   ],
+   "correct_idx": 0,
+   "answer": "Proof of insurance",
+   "quote": "Proof of insurance must be provided at the time of the exam.",
+   "chip": "IL § 1.11 Driving Exam",
+   "section": "license"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "IL § 1.13",
+   "kind": "recall",
+   "prompt": "Which exams must an applicant pass when applying for the covered instruction permit?",
+   "options": [
+    "Only the vision exam",
+    "The road and written exams",
+    "Only the road exam",
+    "The vision and written exams"
+   ],
+   "correct_idx": 3,
+   "answer": "The vision and written exams",
+   "quote": "When applying for an instruction permit, you\nmust pass the vision and written exams for the license classification you are seeking.",
+   "chip": "IL § 1.13 Obtaining an Instruction Permit",
+   "section": "license"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "IL § 1.14",
+   "kind": "recall",
+   "prompt": "Which driver-education students must pass a Secretary of State driving exam?",
+   "options": [
+    "Only students over age eighteen",
+    "Students whose birthdays fall on spot-check dates",
+    "Only students who fail the written exam",
+    "Every student regardless of birthday"
+   ],
+   "correct_idx": 1,
+   "answer": "Students whose birthdays fall on spot-check dates",
+   "quote": "Students whose birthdays fall on certain spot check dates must pass\na driving exam administered at a DMV even though they may have taken and passed a\nroad test conducted by their driver education instructor.",
+   "chip": "IL § 1.14 Applying for an Illinois Driver's License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "IL § 1.15",
+   "kind": "recall",
+   "prompt": "What medical-reporting failure may lead to license action?",
+   "options": [
+    "Reporting a condition that has no driving effect",
+    "Using corrective lenses required by the license",
+    "Failure to self-admit a condition that may interfere with safe driving",
+    "Listing an emergency contact person"
+   ],
+   "correct_idx": 2,
+   "answer": "Failure to self-admit a condition that may interfere with safe driving",
+   "quote": "Medical Condition -- Being medically or visually unfit to safely operate a motor\nvehicle; failure to submit a medical or vision report when required; and failure to selfadmit to a medical condition that may interfere with the safe operation of a motor\nvehicle.",
+   "chip": "IL § 1.15 Suspension, Denial and Cancellation",
+   "section": "license"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "IL § 1.16",
+   "kind": "recall",
+   "prompt": "What work requirement applies to the covered special driving permit?",
+   "options": [
+    "The individual must be retired from driving",
+    "The individual must drive only for recreation",
+    "The individual must own a commercial vehicle",
+    "The individual must drive for a living"
+   ],
+   "correct_idx": 3,
+   "answer": "The individual must drive for a living",
+   "quote": "To qualify, the individual must drive for a living.",
+   "chip": "IL § 1.16 Special Driving Permits",
+   "section": "license"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "IL § 1.17",
+   "kind": "recall",
+   "prompt": "When approaching this sign, where must you stop?",
+   "options": [
+    "Keep your vehicle doors locked and windows up",
+    "Driver is driving in unfavorable weather conditions",
+    "You must make a complete stop at the stop line",
+    "A driver may never leave the roadway to avoid a traffic signal"
+   ],
+   "correct_idx": 2,
+   "answer": "You must make a complete stop at the stop line",
+   "quote": "You must make a complete\nstop at the stop line.",
+   "chip": "IL § 1.17 True False",
+   "section": "license",
+   "image": "sign_stop.png"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "IL § 1.18",
+   "kind": "recall",
+   "prompt": "Where must truck-tractors and apportioned straight trucks display their required single plate?",
+   "options": [
+    "Inside the cab window",
+    "On the rear of the vehicle",
+    "On both sides of the trailer",
+    "On the front of the vehicle"
+   ],
+   "correct_idx": 3,
+   "answer": "On the front of the vehicle",
+   "quote": "Truck-tractors and apportioned straight trucks must have one license plate on the front of\nthe vehicle.",
+   "chip": "IL § 1.18 License Plate Requirements",
+   "section": "license"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "IL § 1.22",
+   "kind": "recall",
+   "prompt": "Who may obtain the covered second set of license plates?",
+   "options": [
+    "Only a vehicle dealer",
+    "An immediate family member living in the same household",
+    "Any licensed driver in Illinois",
+    "Any person with a power of attorney"
+   ],
+   "correct_idx": 1,
+   "answer": "An immediate family member living in the same household",
+   "quote": "An immediate family member residing in the same\nhousehold may obtain two sets of plates if the qualifying person with disabilities does\nnot own a vehicle and must rely on someone else for transportation.",
+   "chip": "IL § 1.22 License Plates",
+   "section": "license"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "IL § 1.24",
+   "kind": "recall",
+   "prompt": "What vehicle weight generally defines a Class B single motor vehicle?",
+   "options": [
+    "A GVWR of 10,001 pounds or more",
+    "Any vehicle under 26,000 pounds",
+    "A GVWR of 26,001 pounds or more",
+    "Any vehicle designed for eight passengers"
+   ],
+   "correct_idx": 2,
+   "answer": "A GVWR of 26,001 pounds or more",
+   "quote": "(A CDL is\ngenerally required.)\n Class B -- Any single motor vehicle with a GVWR of 26,001 pounds or more or any\nsuch vehicle towing another not in excess of 10,000 pounds.",
+   "chip": "IL § 1.24 Driver's License Classifications",
+   "section": "license"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "IL § 2.0",
+   "kind": "recall",
+   "prompt": "What does a red sign indicate?",
+   "options": [
+    "A recreational area",
+    "A regulatory sign that must be obeyed",
+    "A construction warning",
+    "A guide to nearby services"
+   ],
+   "correct_idx": 1,
+   "answer": "A regulatory sign that must be obeyed",
+   "quote": "RED signs are regulatory signs and must be obeyed.",
+   "chip": "IL § 2.0 Colors of Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "IL § 2.2",
+   "kind": "recall",
+   "prompt": "What is the purpose of a regulatory sign?",
+   "options": [
+    "To advertise traffic services",
+    "To warn only about temporary conditions",
+    "To provide optional route guidance",
+    "To instruct road users what to do, and it must be obeyed"
+   ],
+   "correct_idx": 3,
+   "answer": "To instruct road users what to do, and it must be obeyed",
+   "quote": "Regulatory signs instruct you on what to do and must be obeyed.",
+   "chip": "IL § 2.2 Regulatory Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "IL § 2.3",
+   "kind": "recall",
+   "prompt": "What does an Illinois all-way STOP sign mean for approaching traffic?",
+   "options": [
+    "Traffic from all directions must stop",
+    "Permit is valid for up to two years",
+    "Always allow extra space for large vehicles",
+    "Failure to stop for a school bus"
+   ],
+   "correct_idx": 0,
+   "answer": "Traffic from all directions must stop",
+   "quote": "Traffic from all directions must stop.",
+   "chip": "IL § 2.3 This sign means there are STOP signs at each approach intersection",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "IL § 2.6",
+   "kind": "recall",
+   "prompt": "At an opening reserved for authorized vehicles, what applies to other vehicles?",
+   "options": [
+    "They may use it during light traffic",
+    "They may use it to make U-turns",
+    "They may not use the opening",
+    "They may cross after signaling"
+   ],
+   "correct_idx": 2,
+   "answer": "They may not use the opening",
+   "quote": "Other types\nof vehicles may not use this opening.",
+   "chip": "IL § 2.6 No U-Turn",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "IL § 2.10",
+   "kind": "recall",
+   "prompt": "What does a keep-right sign require?",
+   "options": [
+    "Stop before the sign",
+    "Drive on either side of the obstruction",
+    "Stay in the left lane",
+    "Drive to the side indicated by the arrow"
+   ],
+   "correct_idx": 3,
+   "answer": "Drive to the side indicated by the arrow",
+   "quote": "You\nmust drive to the side indicated by the arrow.",
+   "chip": "IL § 2.10 Keep Right",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "IL § 2.15",
+   "kind": "recall",
+   "prompt": "Why must drivers watch both sides of the street for pedestrians?",
+   "options": [
+    "Pedestrians never use marked crosswalks",
+    "Crosswalks are only found at intersections",
+    "Pedestrians always cross against traffic",
+    "Crosswalks are not always located at intersections"
+   ],
+   "correct_idx": 3,
+   "answer": "Crosswalks are not always located at intersections",
+   "quote": "Crosswalks are not\nalways located at intersections, so you must watch both sides of\nthe street for pedestrians.",
+   "chip": "IL § 2.15 Pedestrian Crosswalk",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "IL § 2.17",
+   "kind": "recall",
+   "prompt": "What is prohibited while driving through a posted Illinois school speed zone?",
+   "options": [
+    "The use of wireless/cellphones is prohibited while driving in a posted school speed zone",
+    "If they are under age 18, they must appear in court with a parent/legal guardian",
+    "Roadway conditions may vary depending on the sun, shade, or roadway surface",
+    "Driving privileges may be revoked for giving the Secretary of State false information"
+   ],
+   "correct_idx": 0,
+   "answer": "The use of wireless/cellphones is prohibited while driving in a posted school speed zone",
+   "quote": "The use of wireless/cellphones is prohibited while\ndriving in a posted school speed zone.",
+   "chip": "IL § 2.17 These two signs are used in areas where a reduced-speed school zone has been established",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "IL § 2.31",
+   "kind": "recall",
+   "prompt": "What must a driver do when a warning light or arrow board signals a stop?",
+   "options": [
+    "Stop only in construction zones",
+    "Change lanes without stopping",
+    "Slow down but never stop",
+    "Stop as signaled"
+   ],
+   "correct_idx": 3,
+   "answer": "Stop as signaled",
+   "quote": "You must stop if signaled to do so.",
+   "chip": "IL § 2.31 Warning Lights and Arrow Boards",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "IL § 2.35",
+   "kind": "recall",
+   "prompt": "Why are hazardous-material placards useful?",
+   "options": [
+    "They allow trucks to use emergency lanes",
+    "They show the vehicle’s insurance status",
+    "They exempt drivers from parking rules",
+    "They help emergency responders identify the material"
+   ],
+   "correct_idx": 3,
+   "answer": "They help emergency responders identify the material",
+   "quote": "Placards are required by the Department of Transportation and are useful to\nemergency responders and other motorists in case of an accident.",
+   "chip": "IL § 2.35 Hazardous Materials Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "IL § 2.40",
+   "kind": "recall",
+   "prompt": "When may a driver disregard traffic signals or pavement markings?",
+   "options": [
+    "Whenever the road appears clear",
+    "When driving below the speed limit",
+    "Only after sunset",
+    "When a police or traffic-control officer directs otherwise"
+   ],
+   "correct_idx": 3,
+   "answer": "When a police or traffic-control officer directs otherwise",
+   "quote": "Traffic signals and pavement markings must be obeyed unless a police or traffic control\nofficer directs otherwise.",
+   "chip": "IL § 2.40 Traffic Signals and Pavement Markings Traffic signals and pavement markings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "IL § 2.41",
+   "kind": "recall",
+   "prompt": "How should a driver treat an intersection where traffic signals are not working?",
+   "options": [
+    "As an all-way stop",
+    "As a yield in every direction",
+    "As an uncontrolled intersection",
+    "As though the light is green"
+   ],
+   "correct_idx": 0,
+   "answer": "As an all-way stop",
+   "quote": "When traffic control signals are not working, you must always treat the intersection as an\nall-way stop by coming to a complete stop, unless directed otherwise by law enforcement.",
+   "chip": "IL § 2.41 Traffic Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "IL § 2.43",
+   "kind": "recall",
+   "prompt": "What must a driver do at a flashing red light?",
+   "options": [
+    "Proceed without stopping if the way is clear",
+    "Stop only when another vehicle approaches",
+    "Stop and yield to traffic in the intersection or crosswalk",
+    "Slow down and continue carefully"
+   ],
+   "correct_idx": 2,
+   "answer": "Stop and yield to traffic in the intersection or crosswalk",
+   "quote": "Flashing Red -- You must stop, yield the right of way to traffic within\nthe intersection or crosswalk, and proceed when safe.",
+   "chip": "IL § 2.43 Flashing Lights",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "IL § 2.44",
+   "kind": "recall",
+   "prompt": "How do pedestrians yield the right-of-way appropriately?",
+   "options": [
+    "By entering the road before vehicles arrive",
+    "By obeying traffic signals and walk lights",
+    "By ignoring signals when traffic is light",
+    "By crossing only outside crosswalks"
+   ],
+   "correct_idx": 1,
+   "answer": "By obeying traffic signals and walk lights",
+   "quote": "Pedestrians must yield the right of way to drivers by obeying traffic signals,\nobserving walk lights, and using crosswalks.",
+   "chip": "IL § 2.44 Pedestrian Traffic Signals, Walk Lights, and Crossings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "IL § 2.45",
+   "kind": "recall",
+   "prompt": "What does a green lane-use arrow mean?",
+   "options": [
+    "The lane is closed to all traffic",
+    "The lane may be used without observing signals",
+    "The lane may be used, but other signs and signals still apply",
+    "The lane is reserved for emergency vehicles"
+   ],
+   "correct_idx": 2,
+   "answer": "The lane may be used, but other signs and signals still apply",
+   "quote": "Green Arrow -- This indicates lanes may be used, but all other signs and\nsignals must be obeyed.",
+   "chip": "IL § 2.45 Lane Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "IL § 2.47",
+   "kind": "recall",
+   "prompt": "What does a double solid white line prohibit?",
+   "options": [
+    "Crossing the line",
+    "Changing speed",
+    "Passing on either side",
+    "Same-direction travel"
+   ],
+   "correct_idx": 0,
+   "answer": "Crossing the line",
+   "quote": "Crossing\na double solid white line is prohibited.",
+   "chip": "IL § 2.47 White Lane Lines",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "IL § 2.51",
+   "kind": "recall",
+   "prompt": "When may a vehicle use a two-way left-turn lane?",
+   "options": [
+    "For ordinary through travel",
+    "For passing slower traffic",
+    "For parking briefly",
+    "When preparing for or making a permitted left turn"
+   ],
+   "correct_idx": 3,
+   "answer": "When preparing for or making a permitted left turn",
+   "quote": "A vehicle may not be driven\nin the lane except when preparing for or making a left turn from or into the roadway or\nwhen preparing for or making a U-turn when permitted by law.",
+   "chip": "IL § 2.51 Two-Way Left Turn Lanes",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "IL § 2.52",
+   "kind": "recall",
+   "prompt": "Where must a vehicle stop at a white stop line?",
+   "options": [
+    "One full car length after the line",
+    "After the front wheels cross the line",
+    "Before any part of the vehicle crosses the line",
+    "Anywhere within the crosswalk"
+   ],
+   "correct_idx": 2,
+   "answer": "Before any part of the vehicle crosses the line",
+   "quote": "You must stop your vehicle before any part of it crosses the line.",
+   "chip": "IL § 2.52 White Stop Line",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "IL § 2.55",
+   "kind": "recall",
+   "prompt": "If a red light and green arrow are both showing, may the driver turn in the arrow’s direction?",
+   "options": [
+    "Only if no pedestrians are present",
+    "Yes, without stopping",
+    "No, the driver may not make that turn",
+    "Yes, after stopping and yielding"
+   ],
+   "correct_idx": 2,
+   "answer": "No, the driver may not make that turn",
+   "quote": "If a traffic light shows both a red light and a green arrow, a driver may not turn in the\ndirection of the arrow until the red light has changed.",
+   "chip": "IL § 2.55 Railroad Crossings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "IL § 3.0",
+   "kind": "recall",
+   "prompt": "How should a driver respond when necessary to avoid a crash?",
+   "options": [
+    "Only sound the horn",
+    "Increase or decrease speed as appropriate",
+    "Hold speed exactly constant",
+    "Always accelerate through the hazard"
+   ],
+   "correct_idx": 1,
+   "answer": "Increase or decrease speed as appropriate",
+   "quote": "You must increase or decrease\nspeed to avoid a crash.",
+   "chip": "IL § 3.0 Right of Way",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "IL § 3.2",
+   "kind": "recall",
+   "prompt": "What rule applies to driving on posted one-way streets in Illinois?",
+   "options": [
+    "Traffic must travel in the direction of posted one-way streets or roadways",
+    "The shoulder strap should be as snug as possible but still allow the driver to reach important controls",
+    "Regulatory signs instruct you on what to do and must be obeyed",
+    "Alcohol affects your driving even if you are below the level of illegal intoxication"
+   ],
+   "correct_idx": 0,
+   "answer": "Traffic must travel in the direction of posted one-way streets or roadways",
+   "quote": "Traffic must travel in the direction of posted one-way streets or roadways.",
+   "chip": "IL § 3.2 Lane Usage",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "IL § 3.4",
+   "kind": "recall",
+   "prompt": "In which direction must vehicles be parked on a roadway?",
+   "options": [
+    "In the direction in which traffic is moving",
+    "In either direction when the street is quiet",
+    "Facing traffic for better visibility",
+    "At a right angle to the curb in every case"
+   ],
+   "correct_idx": 0,
+   "answer": "In the direction in which traffic is moving",
+   "quote": "Vehicles must be parked in the direction\nin which traffic is moving.",
+   "chip": "IL § 3.4 Parallel Parking",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "IL § 3.5",
+   "kind": "recall",
+   "prompt": "When may disability plates or a placard be used for parking?",
+   "options": [
+    "Whenever any passenger knows the holder",
+    "When the authorized holder is present and enters or exits the vehicle",
+    "Whenever the vehicle owner is disabled",
+    "Even when the holder is not using the vehicle"
+   ],
+   "correct_idx": 1,
+   "answer": "When the authorized holder is present and enters or exits the vehicle",
+   "quote": "The authorized holder of the parking placard\nor license plates must be present and must enter or exit the vehicle when the parking\nprivileges are being used.",
+   "chip": "IL § 3.5 Parking for Persons with Disabilities",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "IL § 3.7",
+   "kind": "recall",
+   "prompt": "What must be done with headlights on a parked vehicle?",
+   "options": [
+    "They must be switched to hazard flashers",
+    "They must be dimmed",
+    "They must remain on high beam",
+    "They must be covered completely"
+   ],
+   "correct_idx": 1,
+   "answer": "They must be dimmed",
+   "quote": "Headlights on parked vehicles must be dimmed.",
+   "chip": "IL § 3.7 Prohibited Stopping, Standing, or Parking",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "IL § 3.8",
+   "kind": "recall",
+   "prompt": "When are pedestrians prohibited from walking on an Illinois roadway?",
+   "options": [
+    "In rural areas, the sign may be up to 750 feet before the railroad crossing",
+    "If you are convicted of DUI, the offense will permanently remain on your driving record",
+    "While most warning signs are yellow, some communities may use fluorescent yellow-green pedestrian, bicycle, and school signs",
+    "Pedestrians must not walk on a roadway unless there is no sidewalk or shoulder next to it"
+   ],
+   "correct_idx": 3,
+   "answer": "Pedestrians must not walk on a roadway unless there is no sidewalk or shoulder next to it",
+   "quote": "Pedestrians must not walk on a roadway unless there is no sidewalk or shoulder next to it.",
+   "chip": "IL § 3.8 Overview",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "IL § 3.10",
+   "kind": "recall",
+   "prompt": "What must pedestrians do at railroad and bridge gates or barriers?",
+   "options": [
+    "Obey them only at intersections",
+    "Cross if no train or vehicle is visible",
+    "Always obey them",
+    "Go around them when walking"
+   ],
+   "correct_idx": 2,
+   "answer": "Always obey them",
+   "quote": "Pedestrians must always obey railroad and bridge gates and other barriers.",
+   "chip": "IL § 3.10 Other Safety Concerns",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "IL § 3.15",
+   "kind": "recall",
+   "prompt": "Under Illinois rules, what applies to crowding or threatening a bicyclist?",
+   "options": [
+    "Slow down, look, and stop if necessary",
+    "Crowding or threatening a bicyclist is prohibited",
+    "Always allow extra space for large vehicles",
+    "If this occurs, you are following too closely"
+   ],
+   "correct_idx": 1,
+   "answer": "Crowding or threatening a bicyclist is prohibited",
+   "quote": "Crowding or threatening a bicyclist is prohibited.",
+   "chip": "IL § 3.15 Using your right hand to open the car door will force your upper body to turn",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "IL § 3.17",
+   "kind": "recall",
+   "prompt": "What minimum age applies to operating a low-speed electric scooter?",
+   "options": [
+    "Fourteen years old",
+    "Eighteen years old",
+    "Sixteen years old",
+    "Twenty-one years old"
+   ],
+   "correct_idx": 1,
+   "answer": "Eighteen years old",
+   "quote": "You must be 18 years of age or older to operate a low-speed electric\nscooter.",
+   "chip": "IL § 3.17 Scooters and Mopeds",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "IL § 3.20",
+   "kind": "recall",
+   "prompt": "How must low-speed vehicles be titled and registered?",
+   "options": [
+    "Only as off-road equipment",
+    "With no title or registration requirement",
+    "In the same manner as any other vehicle",
+    "Only if operated on public roads"
+   ],
+   "correct_idx": 2,
+   "answer": "In the same manner as any other vehicle",
+   "quote": "Low-speed vehicles must be titled and registered in the same manner as\nany other vehicle.",
+   "chip": "IL § 3.20 Low-Speed Vehicles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "IL § 3.21",
+   "kind": "recall",
+   "prompt": "Where must the orange slow-moving-vehicle emblem be mounted?",
+   "options": [
+    "On the rear of certain slow-moving vehicles",
+    "On both sides of the vehicle",
+    "On the front bumper only",
+    "Inside the rear window only"
+   ],
+   "correct_idx": 0,
+   "answer": "On the rear of certain slow-moving vehicles",
+   "quote": "An orange slow-moving vehicle emblem must\nbe on the rear of certain slow-moving vehicles.",
+   "chip": "IL § 3.21 Slow-Moving Vehicles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "IL § 3.24",
+   "kind": "recall",
+   "prompt": "When lights are required on certain slow vehicles, where must the flashing amber signal be mounted?",
+   "options": [
+    "As high as possible on the rear",
+    "Inside the driver-side door",
+    "On the vehicle roof facing forward",
+    "Low on the front bumper"
+   ],
+   "correct_idx": 0,
+   "answer": "As high as possible on the rear",
+   "quote": "When lights are required, a flashing amber signal must be mounted as high as possible on\nthe rear of the vehicle.",
+   "chip": "IL § 3.24 Rear Light",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "IL § 3.25",
+   "kind": "recall",
+   "prompt": "Which lane must slower-moving traffic use on an Illinois multi-lane roadway?",
+   "options": [
+    "License plate covers are not allowed",
+    "Illinois' DUI laws are constantly changing",
+    "Slower traffic must drive in the right lane",
+    "Different routes have different markings"
+   ],
+   "correct_idx": 2,
+   "answer": "Slower traffic must drive in the right lane",
+   "quote": "Slower traffic must drive in the right lane.",
+   "chip": "IL § 3.25 Lane Usage",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "IL § 3.26",
+   "kind": "recall",
+   "prompt": "How must horseback riders travel on a roadway?",
+   "options": [
+    "In the center of the lane for visibility",
+    "In the same direction as traffic and as far right as practicable",
+    "Against traffic whenever no sidewalk exists",
+    "Facing traffic on the left edge"
+   ],
+   "correct_idx": 1,
+   "answer": "In the same direction as traffic and as far right as practicable",
+   "quote": "Horseback riders must ride in the same direction as\nother traffic and as far to the right as possible.",
+   "chip": "IL § 3.26 Horseback Riders",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "IL § 3.30",
+   "kind": "recall",
+   "prompt": "When is driving slower than a posted minimum speed illegal?",
+   "options": [
+    "Under all circumstances without exception",
+    "Only when another driver complains",
+    "Unless slower speed is necessary for safety",
+    "Only on roads with three or more lanes"
+   ],
+   "correct_idx": 2,
+   "answer": "Unless slower speed is necessary for safety",
+   "quote": "Driving\nslower than the minimum speed limit is illegal unless necessary for\nsafety.",
+   "chip": "IL § 3.30 Speed Limit",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "IL § 4.0",
+   "kind": "recall",
+   "prompt": "What must a safe driver be prepared to do?",
+   "options": [
+    "Assume others will always yield",
+    "Drive at the same speed in all conditions",
+    "Obey traffic laws and react to other drivers and driving conditions",
+    "Focus only on the lane directly ahead"
+   ],
+   "correct_idx": 2,
+   "answer": "Obey traffic laws and react to other drivers and driving conditions",
+   "quote": "A driver must obey all traffic laws and be\nprepared to react to other drivers and driving conditions.",
+   "chip": "IL § 4.0 Safe Driving Tips",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "IL § 4.7",
+   "kind": "recall",
+   "prompt": "How are rural intersections sometimes marked?",
+   "options": [
+    "All are controlled by signals",
+    "All have stop signs in both directions",
+    "Some have warning signs while others may not",
+    "None are ever marked"
+   ],
+   "correct_idx": 2,
+   "answer": "Some have warning signs while others may not",
+   "quote": "Some rural\nintersections may be marked with warning signs (stop, yield, etc.), while others may not.",
+   "chip": "IL § 4.7 Rural Intersections",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "IL § 4.10",
+   "kind": "recall",
+   "prompt": "If fire is an immediate danger in a vehicle emergency, what must occupants do?",
+   "options": [
+    "Jump clear of the vehicle",
+    "Remain inside with windows closed",
+    "Wait for the vehicle to cool",
+    "Move to the rear seat"
+   ],
+   "correct_idx": 0,
+   "answer": "Jump clear of the vehicle",
+   "quote": "If fire is an immediate danger, you must jump clear of the vehicle.",
+   "chip": "IL § 4.10 Carbon Monoxide Poisoning",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "IL § 5.0",
+   "kind": "recall",
+   "prompt": "What documents must a vehicle operator have to operate legally?",
+   "options": [
+    "A valid driver license, registration, and insurance",
+    "Proof of inspection and a birth certificate",
+    "A license and vehicle title only",
+    "Only a driver license"
+   ],
+   "correct_idx": 0,
+   "answer": "A valid driver license, registration, and insurance",
+   "quote": "Vehicle operators must have a valid driver's\nlicense, registration, and insurance to operate a vehicle.",
+   "chip": "IL § 5.0 Proper Action When Stopped by Law Enforcement",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "IL § 5.1",
+   "kind": "recall",
+   "prompt": "If you must make a phone call, even with hands-free technology, what must you do?",
+   "options": [
+    "If you must make a phone call, even with hands-free technology, it is recommended that you pull off to the side of the road after making the call",
+    "During times of congestion, it is advised that you use both lanes to advance to the lane reduction point and merge at that location, alternating turns",
+    "If using an Illinois driver's license or ID record, the Social Security number must have been previously verified with the SSA",
+    "Pull off to the side of the road before making the call"
+   ],
+   "correct_idx": 3,
+   "answer": "Pull off to the side of the road before making the call",
+   "quote": "If you must make a phone call, even with\nhands-free technology, it is recommended that you pull off to the side of the road before\nmaking the call.",
+   "chip": "IL § 5.1 Distracted Driving",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "IL § 5.2",
+   "kind": "recall",
+   "prompt": "How must passengers under age 8 be secured?",
+   "options": [
+    "Only with a lap belt",
+    "By an adult passenger’s arms",
+    "In the front seat with an adult belt",
+    "In an appropriate child-restraint system"
+   ],
+   "correct_idx": 3,
+   "answer": "In an appropriate child-restraint system",
+   "quote": "Passengers under age 8\nmust be secured in an appropriate child restraint system as covered by the Child Passenger\nProtection Act.",
+   "chip": "IL § 5.2 Safety Belt Law",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "IL § 5.4",
+   "kind": "recall",
+   "prompt": "If a child under 8 must ride in front with an active air bag, what should be done?",
+   "options": [
+    "Disable the seat belt and rely only on the vehicle’s air bag",
+    "Use the proper child restraint and position as directed for safety",
+    "Let the child sit without restraint if the trip is short",
+    "Hold the child in an adult’s lap with the lap belt fastened"
+   ],
+   "correct_idx": 1,
+   "answer": "Use the proper child restraint and position as directed for safety",
+   "quote": "If children under age 8 must ride in the front passenger seat with an active\nair bag, they should be in a properly installed, appropriate child safety seat with the seat\nas far back as possible.",
+   "chip": "IL § 5.4 Air Bag Safety",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "IL § 5.6",
+   "kind": "recall",
+   "prompt": "What dangers must drivers remain aware of even when observing speed limits?",
+   "options": [
+    "Only other motor vehicles",
+    "Only weather conditions",
+    "Only hazards marked by signs",
+    "Pedestrians, bicyclists, traffic, and road conditions"
+   ],
+   "correct_idx": 3,
+   "answer": "Pedestrians, bicyclists, traffic, and road conditions",
+   "quote": "You\nmust be aware that there may always be dangers present due to pedestrians, bicyclists,\ntraffic, weather, mechanical problems, or road conditions.",
+   "chip": "IL § 5.6 Speed Limits",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "IL § 5.7",
+   "kind": "recall",
+   "prompt": "When may a driver drive over a fire hose?",
+   "options": [
+    "Only at walking speed",
+    "Whenever no flames are visible",
+    "Only when permitted by the fire official in command",
+    "Never under any circumstances"
+   ],
+   "correct_idx": 2,
+   "answer": "Only when permitted by the fire official in command",
+   "quote": "A driver is prohibited from driving over fire hoses unless permitted by a fire official in\ncommand of the scene.",
+   "chip": "IL § 5.7 Construction Zones",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "IL § 5.9",
+   "kind": "recall",
+   "prompt": "What must motorists do when encountering a funeral procession?",
+   "options": [
+    "Pass the procession on the right",
+    "Yield only to the lead vehicle",
+    "Join the procession without authorization",
+    "Yield the right-of-way to all vehicles in the procession"
+   ],
+   "correct_idx": 3,
+   "answer": "Yield the right-of-way to all vehicles in the procession",
+   "quote": "Motorists encountering a funeral procession must yield the right of way to all vehicles in\nthe procession.",
+   "chip": "IL § 5.9 Funeral Processions",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "IL § 5.10",
+   "kind": "recall",
+   "prompt": "What must Illinois drivers do when passing another vehicle?",
+   "options": [
+    "A driver may be driving in the center of the roadway, stopped, or barely moving",
+    "Drivers must use caution when passing another vehicle",
+    "Watch for motorcycles before turning and yield the right of way",
+    "A driver has 30 minutes to report a crash after it occurs"
+   ],
+   "correct_idx": 1,
+   "answer": "Drivers must use caution when passing another vehicle",
+   "quote": "Passing\nDrivers must use caution when passing another vehicle.",
+   "chip": "IL § 5.10 Figure A Figure B",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "IL § 5.13",
+   "kind": "recall",
+   "prompt": "When is turning around on curves and hills prohibited in Illinois?",
+   "options": [
+    "You must not turn around on curves and hills unless you can see for at most 500 feet in all directions",
+    "You must not turn around on curves and hills unless you can see for at least 800 feet in all directions",
+    "To drive legally in Illinois, you must have a valid Illinois driver's license",
+    "You must not turn around on curves and hills unless you can see for at least 500 feet in all directions"
+   ],
+   "correct_idx": 3,
+   "answer": "You must not turn around on curves and hills unless you can see for at least 500 feet in all directions",
+   "quote": "U-Turns\nYou must not turn around on curves and hills unless you can see for at least 500 feet in all\ndirections.",
+   "chip": "IL § 5.13 Changing Lanes",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "IL § 5.15",
+   "kind": "recall",
+   "prompt": "Who must vehicles entering or exiting a roundabout yield to?",
+   "options": [
+    "Only vehicles already in the nearest lane",
+    "Only large trucks",
+    "All traffic, including pedestrians and bicyclists",
+    "No one if entering from the right"
+   ],
+   "correct_idx": 2,
+   "answer": "All traffic, including pedestrians and bicyclists",
+   "quote": "Vehicles entering or exiting a roundabout must yield to all traffic, including pedestrians\nand bicycles.",
+   "chip": "IL § 5.15 Rotary and Roundabout",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "IL § 5.16",
+   "kind": "recall",
+   "prompt": "When must a driver stop before meeting or passing a school bus?",
+   "options": [
+    "Only when children are visible outside",
+    "Only on two-lane roads",
+    "Only when the bus is moving slowly",
+    "When the bus is stopped and displaying the required signals"
+   ],
+   "correct_idx": 3,
+   "answer": "When the bus is stopped and displaying the required signals",
+   "quote": "Any other time, you must stop before meeting or overtaking (passing) a school bus that is\nstopped and loading or unloading passengers.",
+   "chip": "IL § 5.16 School Buses",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "IL § 5.17",
+   "kind": "recall",
+   "prompt": "What must a driver do for an approaching train or railroad equipment?",
+   "options": [
+    "Cross quickly before it arrives",
+    "Proceed if the crossing gate is not down",
+    "Yield the right-of-way",
+    "Stop only if the train sounds its horn"
+   ],
+   "correct_idx": 2,
+   "answer": "Yield the right-of-way",
+   "quote": "You must yield the right of way to any approaching train or railroad equipment.",
+   "chip": "IL § 5.17 Railroad Crossing",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "IL § 5.20",
+   "kind": "recall",
+   "prompt": "What must Illinois drivers on a two-lane roadway do for a stopped school bus with flashing red lights?",
+   "options": [
+    "When on a two-lane roadway, drivers must stop their vehicles when approaching a stopped school bus with its red warning lights flashing and its stop signal arm extended",
+    "If you have a traffic crash or other moving violation on your driving record, you may be required to take the written and/or driving exams",
+    "Two solid lines mark the center of the roadway and may be crossed to make a left turn to or from an alley, private road, driveway, or street",
+    "A scooter or moped driver must obey all signs, signals and traffic laws and is subject to most laws regarding the use of bicycles"
+   ],
+   "correct_idx": 0,
+   "answer": "When on a two-lane roadway, drivers must stop their vehicles when approaching a stopped school bus with its red warning lights flashing and its stop signal arm extended",
+   "quote": "When on a two-lane roadway, drivers must stop their vehicles when approaching\na stopped school bus with its red warning lights flashing and its stop signal arm\nextended.",
+   "chip": "IL § 5.20 True False",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "IL § 5.26",
+   "kind": "recall",
+   "prompt": "What must Illinois drivers do for pedestrians in an unmarked crosswalk?",
+   "options": [
+    "A sign naming the intersecting road also may be posted",
+    "Drivers must use caution when passing another vehicle",
+    "Have your vehicle seized and possibly forfeited",
+    "Drivers must yield to pedestrians in an unmarked crosswalk"
+   ],
+   "correct_idx": 3,
+   "answer": "Drivers must yield to pedestrians in an unmarked crosswalk",
+   "quote": "Drivers must yield to pedestrians in an unmarked crosswalk.",
+   "chip": "IL § 5.26 True False",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "IL § 5.35",
+   "kind": "recall",
+   "prompt": "What license must a person have to legally operate the vehicle?",
+   "options": [
+    "Only a state identification card",
+    "A valid Illinois driver license or otherwise valid driving authority",
+    "A driver-education completion card",
+    "A vehicle registration certificate"
+   ],
+   "correct_idx": 1,
+   "answer": "A valid Illinois driver license or otherwise valid driving authority",
+   "quote": "The\noperator of the vehicle must have a valid Illinois driver's license to legally operate the\nvehicle.",
+   "chip": "IL § 5.35 In Case of a Crash",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "IL § 5.36",
+   "kind": "recall",
+   "prompt": "What is Illinois's law on driving while impaired by medical or recreational cannabis?",
+   "options": [
+    "You may proceed only after the gate is all the way up, the lights are no longer flashing or the flagger has signaled traffic to proceed",
+    "When lights are required, a flashing amber signal must be mounted as high as possible on the rear of the vehicle",
+    "If the front right wheel of a vehicle runs off the pavement, a driver should ease off the accelerator, brake gently, and gently steer back onto the pavement",
+    "You may not operate a motor vehicle while impaired by the use of cannabis, whether used medically or recreationally"
+   ],
+   "correct_idx": 3,
+   "answer": "You may not operate a motor vehicle while impaired by the use of cannabis, whether used medically or recreationally",
+   "quote": "You may not operate a motor vehicle while impaired by the use of cannabis, whether used\nmedically or recreationally.",
+   "chip": "IL § 5.36 Overview",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "IL § 5.39",
+   "kind": "recall",
+   "prompt": "When must an officer request a drug or alcohol test under Illinois implied-consent law?",
+   "options": [
+    "After an injury or fatal crash when there is probable cause to believe impairment",
+    "After every routine traffic stop regardless of whether a crash or injury occurred",
+    "Only when the driver voluntarily requests a drug or alcohol test",
+    "Only after a DUI conviction has already been entered by the court"
+   ],
+   "correct_idx": 0,
+   "answer": "After an injury or fatal crash when there is probable cause to believe impairment",
+   "quote": "If involved in a personal injury crash or a crash resulting in the\ndeath of another person and law enforcement officers have probable cause to believe you\nwere impaired, they must request a drug or alcohol test.",
+   "chip": "IL § 5.39 Implied Consent Law",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "IL § 5.41",
+   "kind": "recall",
+   "prompt": "What does Illinois law prohibit regarding motorboats?",
+   "options": [
+    "Carrying any amount of alcohol anywhere aboard a motorboat",
+    "Operating a motorboat under the influence of alcohol or drugs",
+    "Operating a motorboat after sunset without using navigation lights",
+    "Operating a motorboat without holding an Illinois driver license"
+   ],
+   "correct_idx": 1,
+   "answer": "Operating a motorboat under the influence of alcohol or drugs",
+   "quote": "Operating a Motorboat While Under the Influence of Alcohol or Drugs\nIt is illegal to operate a motorboat under the influence of alcohol, drugs, or intoxicating\ncompounds.",
+   "chip": "IL § 5.41 Aggravated DUI",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "IL § 5.43",
+   "kind": "recall",
+   "prompt": "What happens to a driver under 21 after a first DUI conviction in Illinois?",
+   "options": [
+    "The driver must wait until age twenty-five to reapply",
+    "Only a warning is entered for a first conviction",
+    "Driving privileges are revoked for at least two years",
+    "Driving privileges are suspended for exactly thirty days"
+   ],
+   "correct_idx": 2,
+   "answer": "Driving privileges are revoked for at least two years",
+   "quote": "Drivers Under Age 21\nIf you are under age 21 and convicted of DUI, you face the revocation of your driving\nprivileges for a minimum of two years for a first conviction.\nIf you are under age 21 and found to have any trace of alcohol in your system while\noperating a motor vehicle, you will have your driving privileges suspended for a minimum\nof three months.",
+   "chip": "IL § 5.43 Contributing to a DUI",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "IL § 5.45",
+   "kind": "recall",
+   "prompt": "What must an Illinois driver whose license was revoked for DUI complete to regain driving privileges?",
+   "options": [
+    "Drivers whose licenses have been revoked as a result of DUI must meet several requirements, including an evaluation for alcohol and drug problems and paying a reinstatement fee, to regain their license",
+    "For lower-capacity roads, follow these steps if your vehicle breaks down or you have an emergency: If possible, pull over to the right shoulder or a safe location as far as possible to avoid passing traffic",
+    "When passing another vehicle, a driver should wait until the entire car the driver just passed is visible in the rearview mirror before turning back into the right-hand lane",
+    "When approaching a railroad crossing, you must stop within 15-50 feet if there is a posted stop sign, if the electric signal is flashing, or if the crossing gate is lowered"
+   ],
+   "correct_idx": 0,
+   "answer": "Drivers whose licenses have been revoked as a result of DUI must meet several requirements, including an evaluation for alcohol and drug problems and paying a reinstatement fee, to regain their license",
+   "quote": "Drivers whose licenses have been revoked as a result of DUI must meet several\nrequirements, including an evaluation for alcohol and drug problems and paying a\nreinstatement fee, to regain their license.",
+   "chip": "IL § 5.45 True False",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "IL § 5.47",
+   "kind": "recall",
+   "prompt": "If you are under age 18 and are required to appear in court, what must you do?",
+   "options": [
+    "If arrested with a blood-alcohol concentration of .08% or more, an individual's driving privileges will be suspended for at least six months",
+    "An applicant applying for a Temporary Visitor Driver's License (TVDL) is not required to present documents from Group C",
+    "Have a parent or legal guardian present at the court appearance",
+    "If you are under age 21 and are required to appear in court, you must have a parent/legal guardian present at the court appearance"
+   ],
+   "correct_idx": 2,
+   "answer": "Have a parent or legal guardian present at the court appearance",
+   "quote": "If you are under age 18 and are required to appear in court, you must have a\nparent/legal guardian present at the court appearance.",
+   "chip": "IL § 5.47 Appearing in Court",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "IL § 5.48",
+   "kind": "recall",
+   "prompt": "Where must an Illinois crash report be made if no police officer is at the crash scene?",
+   "options": [
+    "Driver's licenses are classified by the gross vehicle weight rating (GVWR) of the operator's vehicle",
+    "Illinois residents with a permanent disability may obtain Persons with Disabilities License Plates for vehicles titled in their name",
+    "If an officer is not at the scene of the crash, a report must be made at the nearest police station as soon as possible",
+    "If an officer is not at the scene of the crash, a report must be made at the farthest police station as soon as possible"
+   ],
+   "correct_idx": 2,
+   "answer": "If an officer is not at the scene of the crash, a report must be made at the nearest police station as soon as possible",
+   "quote": "If an officer is not at the scene of the crash, a report must be\nmade at the nearest police station as soon as possible.",
+   "chip": "IL § 5.48 Crash Reports",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "IL § 5.49",
+   "kind": "recall",
+   "prompt": "What license action is required when a driver is convicted of leaving a crash involving death or personal injury?",
+   "options": [
+    "The license is suspended for ten days",
+    "The Secretary of State must revoke the driver license",
+    "Only a fine may be imposed",
+    "The driver receives a warning letter"
+   ],
+   "correct_idx": 1,
+   "answer": "The Secretary of State must revoke the driver license",
+   "quote": "In cases where a death or personal injury\nhas occurred, the Secretary of State's office is required to revoke the individual's driver's\nlicense.",
+   "chip": "IL § 5.49 Leaving the Scene of a Crash",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "IL § 5.51",
+   "kind": "recall",
+   "prompt": "What must an uninsured at-fault driver post after a covered crash under the Safety Responsibility Law?",
+   "options": [
+    "Security to cover damages suffered by the injured party",
+    "A written promise to drive more carefully",
+    "A new driver-license application",
+    "Proof of vehicle ownership only"
+   ],
+   "correct_idx": 0,
+   "answer": "Security to cover damages suffered by the injured party",
+   "quote": "This law requires you to post security (a guarantee of payment) to cover damages\nsuffered by the injured party. The Illinois Department of Transportation determines the\namount of the security.",
+   "chip": "IL § 5.51 Safety Responsibility Law",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "IL § 5.48",
+   "kind": "recall",
+   "prompt": "Which crashes require an Illinois driver to file a crash report regardless of fault?",
+   "options": [
+    "Regardless of fault, a crash report must be filed by the driver of a vehicle if the crash involves death, bodily injury, or property damage of more than $1,500 (or more than $800 if a vehicle is uninsured)",
+    "If your vehicle becomes disabled and is stuck or stalls on railroad tracks, everyone in the vehicle should get out immediately, call 911, and move away from the tracks at a 45-degree angle in the direction of the train",
+    "Regardless of fault, a crash report must be filed by the driver of a vehicle if the crash involves death, bodily injury, or property damage of less than $1,500 (or more than $500 if a vehicle is uninsured)",
+    "Regardless of fault, a crash report must be filed by the driver of a vehicle if the crash involves death, bodily injury, or property damage of more than $1,500 (or more than $500 if a vehicle is uninsured)"
+   ],
+   "correct_idx": 3,
+   "answer": "Regardless of fault, a crash report must be filed by the driver of a vehicle if the crash involves death, bodily injury, or property damage of more than $1,500 (or more than $500 if a vehicle is uninsured)",
+   "quote": "Regardless of fault, a crash report must be filed by the driver of a vehicle if the crash\ninvolves death, bodily injury, or property damage of more than $1,500.",
+   "chip": "IL § 5.48 Crash Reports",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "IL § 5.54",
+   "kind": "recall",
+   "prompt": "What must Illinois drivers file before regaining driving privileges lost for unpaid crash damages?",
+   "options": [
+    "Holders of a Class D license also may operate rental vehicles up to 26,000 pounds when transporting their own personal property or that of an immediate family member for nonbusiness purposes within the state of Illinois",
+    "If your driver's license was suspended for failure to appear prior to January 1, 2020, your license will remain suspended until you resolve the ticket with the court and a reinstatement fee is paid",
+    "Only vehicles displaying special plates or parking placards for persons with disabilities may park in spaces reserved for them by an official PARKING FOR PERSONS WITH DISABILITIES sign",
+    "Before drivers can regain driving privileges after losing them for failure to pay for damages caused by a crash, they must file proof of financial responsibility with the Secretary of State's office"
+   ],
+   "correct_idx": 3,
+   "answer": "Before drivers can regain driving privileges after losing them for failure to pay for damages caused by a crash, they must file proof of financial responsibility with the Secretary of State's office",
+   "quote": "Before drivers can regain driving privileges after losing them for failure to pay for\ndamages caused by a crash, they must file proof of financial responsibility with the\nSecretary of State's office.",
+   "chip": "IL § 5.54 True False",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "IL § 5.56",
+   "kind": "recall",
+   "prompt": "When must Illinois drivers file proof of financial responsibility?",
+   "options": [
+    "If you are at fault in a crash that results in death, injury or property damage and do not have liability insurance, you must also meet the requirements of the Safety Responsibility Law",
+    "After any of these: an unsatisfied court judgment related to a crash, a license suspended due to an uninsured crash, or conviction of three or more insurance violations",
+    "Regardless of what action is taken, police officers are legally required to document all traffic stops, which includes obtaining the driver's name and address for data collection purposes",
+    "Before any of these: an unsatisfied court judgment related to a crash, a license suspended due to an uninsured crash, or conviction of three or more insurance violations"
+   ],
+   "correct_idx": 1,
+   "answer": "After any of these: an unsatisfied court judgment related to a crash, a license suspended due to an uninsured crash, or conviction of three or more insurance violations",
+   "quote": "Drivers are required to file proof of financial responsibility if:\na.",
+   "chip": "IL § 5.56 True False",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0079",
+   "unit_id": "IL § 5.57",
+   "kind": "recall",
+   "prompt": "Why may vehicle doors be impossible to open after entering water?",
+   "options": [
+    "The doors automatically lock underwater",
+    "Differences in water pressure",
+    "The glass becomes impossible to break",
+    "The vehicle battery disables the handles"
+   ],
+   "correct_idx": 1,
+   "answer": "Differences in water pressure",
+   "quote": "Because of differences in water pressure, you or your passengers may\nnot be able to open the car doors.",
+   "chip": "IL § 5.57 Water Crashes",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0080",
+   "unit_id": "IL § 5.58",
+   "kind": "recall",
+   "prompt": "What proof of insurance must be available to law enforcement?",
+   "options": [
+    "Evidence of liability coverage carried by the motorist or in the vehicle",
+    "A receipt for the last insurance bill without proof of coverage details",
+    "A copy of the vehicle title and current registration receipt",
+    "A letter from the insurance agent describing general coverage"
+   ],
+   "correct_idx": 0,
+   "answer": "Evidence of liability coverage carried by the motorist or in the vehicle",
+   "quote": "Evidence of liability coverage must be carried by the motorist or in the vehicle and shown to\nlaw enforcement officers upon request.",
+   "chip": "IL § 5.58 Mandatory Insurance",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0081",
+   "unit_id": "IL § 6.0",
+   "kind": "recall",
+   "prompt": "Which weather conditions require special driving care?",
+   "options": [
+    "Only heavy snow",
+    "Fog, rain, high winds, and winter conditions",
+    "Only rain during rush hour",
+    "Only fog at night"
+   ],
+   "correct_idx": 1,
+   "answer": "Fog, rain, high winds, and winter conditions",
+   "quote": "Special care must be taken in fog, rain, high winds\nand winter driving conditions.",
+   "chip": "IL § 6.0 Weather Conditions",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0082",
+   "unit_id": "IL § 6.2",
+   "kind": "recall",
+   "prompt": "If you must stop along the road at night in Illinois, what safety device is recommended?",
+   "options": [
+    "Municipalities may prohibit U-turns on some roadways",
+    "Driver is driving in unfavorable weather conditions",
+    "You must make a complete stop at the stop line",
+    "Use a red warning light"
+   ],
+   "correct_idx": 3,
+   "answer": "Use a red warning light",
+   "quote": "If you must stop, use of a red warning light is recommended.",
+   "chip": "IL § 6.2 Night Driving",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0083",
+   "unit_id": "IL § 7.0",
+   "kind": "recall",
+   "prompt": "What does Illinois law prohibit on an expressway?",
+   "options": [
+    "Driving below the maximum speed",
+    "Entering at the posted speed",
+    "Using the right lane",
+    "Backing up"
+   ],
+   "correct_idx": 3,
+   "answer": "Backing up",
+   "quote": "Backing up on an expressway is against\nthe law.",
+   "chip": "IL § 7.0 Expressway Driving",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0084",
+   "unit_id": "IL § 8.0",
+   "kind": "recall",
+   "prompt": "Who must complete an Illinois Adult Driver Education course?",
+   "options": [
+    "Complete a six-hour Adult Driver Education Course",
+    "If you are age 18, 19, or 30 and have not previously been licensed or completed an approved driver education program, you must complete a six-hour Adult Driver Education Course",
+    "If you are age 21, 19, or 20 and have not previously been licensed or completed an approved driver education program, you must complete a six-hour Adult Driver Education Course",
+    "In cases where a death or personal injury has occurred, the Secretary of State's office is required to revoke the individual's driver's license"
+   ],
+   "correct_idx": 0,
+   "answer": "Complete a six-hour Adult Driver Education Course",
+   "quote": "First-Time Drivers -- Age 18-20\nIf you are age 18, 19, or 20 and have not previously been licensed or completed an approved\ndriver education program, you must complete a six-hour Adult Driver Education Course.",
+   "chip": "IL § 8.0 Cooperative Driver Testing Program",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0085",
+   "unit_id": "IL § 8.1",
+   "kind": "recall",
+   "prompt": "How do young drivers advance through the graduated licensing program?",
+   "options": [
+    "By earning movement from one phase to the next through driving behavior",
+    "Automatically advancing on each birthday without regard to driving behavior",
+    "Paying an additional license fee before entering the next licensing phase",
+    "Completing only the written examination without meeting driving requirements"
+   ],
+   "correct_idx": 0,
+   "answer": "By earning movement from one phase to the next through driving behavior",
+   "quote": "Young drivers must earn the\nright to move from one phase to the next based on their driving behavior.",
+   "chip": "IL § 8.1 Graduated Driver Licensing Program",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0086",
+   "unit_id": "IL § 8.2",
+   "kind": "recall",
+   "prompt": "After a parent cancels a teen’s license consent, what must the teen do to regain driving privileges?",
+   "options": [
+    "Only retake the vision exam",
+    "Drive with a parent for six months first",
+    "Wait thirty days and receive automatic reinstatement",
+    "Reapply, take applicable exams, and pay required fees after consent is restored"
+   ],
+   "correct_idx": 3,
+   "answer": "Reapply, take applicable exams, and pay required fees after consent is restored",
+   "quote": "The teen driver must reapply for a\ndriver's license, take all applicable exams and pay the appropriate fees.",
+   "chip": "IL § 8.2 Parental Responsibility",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0087",
+   "unit_id": "IL § 8.3",
+   "kind": "recall",
+   "prompt": "Who must appear in court with a driver under age 18 for the covered violation?",
+   "options": [
+    "A parent or legal guardian",
+    "Any adult relative",
+    "A licensed insurance agent",
+    "A driving instructor"
+   ],
+   "correct_idx": 0,
+   "answer": "A parent or legal guardian",
+   "quote": "If they are under age 18, they must\nappear in court with a parent/legal guardian.",
+   "chip": "IL § 8.3 Related Laws",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0088",
+   "unit_id": "IL § 8.4",
+   "kind": "recall",
+   "prompt": "What must an Illinois minor do to obtain court supervision for a traffic violation?",
+   "options": [
+    "To obtain court supervision for a traffic violation, a minor must appear in court with a parent/legal guardian and attend a traffic safety school",
+    "Driving off the pavement or main traveled part of the road is not allowed when passing another vehicle on the right or the left",
+    "Allow at least three to four seconds following distance when behind a motorcycle so the motorcyclist has enough time to maneuver in an emergency",
+    "Operate or permit to be operated any sound system (radio, tape player or disc player) at a volume that can be heard 75 feet or more from a vehicle being driven on a highway"
+   ],
+   "correct_idx": 0,
+   "answer": "To obtain court supervision for a traffic violation, a minor must appear in court with a parent/legal guardian and attend a traffic safety school",
+   "quote": "To obtain court supervision for a traffic violation, a minor must appear in court with a\nparent/legal guardian and attend a traffic safety school.",
+   "chip": "IL § 8.4 True False",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0089",
+   "unit_id": "IL § 8.5",
+   "kind": "recall",
+   "prompt": "How many hours of supervised behind-the-wheel driving are required for Illinois drivers under age 16?",
+   "options": [
+    "Illinois drivers under age 16 are required to have at least 50 hours of behind-thewheel supervised driving before obtaining their driver's license",
+    "Only vehicles displaying special plates or parking placards for persons with disabilities may park in spaces reserved for them by an official PARKING FOR PERSONS WITH DISABILITIES sign",
+    "Illinois drivers under age 16 are required to have at least 75 hours of behind-thewheel supervised driving before obtaining their driver's license",
+    "Illinois drivers under age 14 are required to have at least 50 hours of behind-thewheel supervised driving before obtaining their driver's license"
+   ],
+   "correct_idx": 0,
+   "answer": "Illinois drivers under age 16 are required to have at least 50 hours of behind-thewheel supervised driving before obtaining their driver's license",
+   "quote": "Illinois drivers under age 16 are required to have at least 50 hours of behind-thewheel supervised driving before obtaining their driver's license.",
+   "chip": "IL § 8.5 True False",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0090",
+   "unit_id": "IL § 8.6",
+   "kind": "recall",
+   "prompt": "How long must an Illinois driver under age 18 hold an instruction permit before obtaining a driver's license?",
+   "options": [
+    "Drivers under age 18 must hold their instruction permit for six consecutive months before obtaining their driver's license",
+    "If the STOP sign is a temporary sign erected by highway authorities, it should be treated as if it were a permanent STOP sign",
+    "Drivers under age 18 must hold their instruction permit for nine consecutive months before obtaining their driver's license",
+    "Drivers under age 16 must hold their instruction permit for nine consecutive months before obtaining their driver's license"
+   ],
+   "correct_idx": 2,
+   "answer": "Drivers under age 18 must hold their instruction permit for nine consecutive months before obtaining their driver's license",
+   "quote": "Drivers under age 18 must hold their instruction permit for nine consecutive months\nbefore obtaining their driver's license.",
+   "chip": "IL § 8.6 True False",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0091",
+   "unit_id": "IL § 8.8",
+   "kind": "recall",
+   "prompt": "What condition must a safe driver’s vehicle be in?",
+   "options": [
+    "Serviced only when a warning light appears",
+    "Properly equipped and in good working condition",
+    "Equipped with every available electronic feature",
+    "Newly painted and recently washed"
+   ],
+   "correct_idx": 1,
+   "answer": "Properly equipped and in good working condition",
+   "quote": "To be a safe driver, your vehicle must be properly equipped and in good working condition.",
+   "chip": "IL § 8.8 Equipment For Safe Driving",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0092",
+   "unit_id": "IL § 8.9",
+   "kind": "recall",
+   "prompt": "What headlight equipment and use is required?",
+   "options": [
+    "Headlights only when speed exceeds 55 mph",
+    "Four headlights used at all times",
+    "Two headlights used from sunset to sunrise and when required",
+    "One headlight used only in rain"
+   ],
+   "correct_idx": 2,
+   "answer": "Two headlights used from sunset to sunrise and when required",
+   "quote": "Headlights -- Vehicles must have two headlights, which must be on from sunset\nto sunrise and be used when rain, snow, fog, or other conditions require windshield\nwipers.",
+   "chip": "IL § 8.9 Required Equipment",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0093",
+   "unit_id": "IL § 8.10",
+   "kind": "recall",
+   "prompt": "What restriction applies to running-board lights?",
+   "options": [
+    "Blue lights visible from every direction",
+    "One white light only on the roof",
+    "Any number of flashing red lights",
+    "Limited to one non-glare white or amber light on each side"
+   ],
+   "correct_idx": 3,
+   "answer": "Limited to one non-glare white or amber light on each side",
+   "quote": "Running board lights -- Limited to one on each side and must be non-glare white or\namber lights.",
+   "chip": "IL § 8.10 Restricted Equipment",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0094",
+   "unit_id": "IL § 8.12",
+   "kind": "recall",
+   "prompt": "What legal duty applies when a dealer sells a new or used vehicle?",
+   "options": [
+    "The dealer may set aside all consumer laws",
+    "The dealer need only provide a price sticker",
+    "The dealer must follow certain laws",
+    "The dealer must inspect the buyer’s home"
+   ],
+   "correct_idx": 2,
+   "answer": "The dealer must follow certain laws",
+   "quote": "A dealer must follow certain laws when selling a new or used vehicle.",
+   "chip": "IL § 8.12 Purchasing from a Dealer",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0095",
+   "unit_id": "IL § 8.13",
+   "kind": "recall",
+   "prompt": "What must accompany the correct tax payment after buying from a private owner?",
+   "options": [
+    "The seller’s driver license",
+    "A RUT-25 dealer form",
+    "A RUT-50 tax form",
+    "A police inspection report"
+   ],
+   "correct_idx": 2,
+   "answer": "A RUT-50 tax form",
+   "quote": "A RUT-50 tax form must be submitted along with the\ncorrect tax payment to Illinois Department of Revenue.",
+   "chip": "IL § 8.13 Purchasing from a Private Owner",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0096",
+   "unit_id": "IL § 8.14",
+   "kind": "recall",
+   "prompt": "What additional document is required for both new and used vehicles purchased out of state?",
+   "options": [
+    "A bill of sale",
+    "A smog certificate",
+    "A state inspection certificate",
+    "A notarized loan agreement"
+   ],
+   "correct_idx": 0,
+   "answer": "A bill of sale",
+   "quote": "For both new and used vehicles, you must also\nhave a Bill of Sale.",
+   "chip": "IL § 8.14 Purchasing Out of State",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0097",
+   "unit_id": "IL § 8.15",
+   "kind": "recall",
+   "prompt": "What document is required to register a vehicle in Illinois?",
+   "options": [
+    "A manufacturer warranty booklet",
+    "A bill of sale alone",
+    "An out-of-state registration card only",
+    "An Illinois Certificate of Title"
+   ],
+   "correct_idx": 3,
+   "answer": "An Illinois Certificate of Title",
+   "quote": "To register a vehicle\nin Illinois, you must have an Illinois Certificate of Title.",
+   "chip": "IL § 8.15 Vehicle Registration and Title",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0098",
+   "unit_id": "IL § 8.17",
+   "kind": "recall",
+   "prompt": "When must veterans show the required proof for registration renewal?",
+   "options": [
+    "At the time of registration renewal",
+    "Once every ten years",
+    "Only when first licensed",
+    "Only when plates are replaced"
+   ],
+   "correct_idx": 0,
+   "answer": "At the time of registration renewal",
+   "quote": "Proof must be shown at the time of registration renewal.",
+   "chip": "IL § 8.17 Registration Renewal for Veterans",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0099",
+   "unit_id": "IL § 8.18",
+   "kind": "recall",
+   "prompt": "If you move from the area in which testing is required, what must you do?",
+   "options": [
+    "All acceptable documents presented for verification or proof must be valid (current and unexpired)",
+    "Courses may be taught in a classroom setting or online, depending on the certification of a provider",
+    "Notify the Secretary of State",
+    "The driver should turn on the emergency flashers and make sure there is enough space for other vehicles to pass"
+   ],
+   "correct_idx": 2,
+   "answer": "Notify the Secretary of State",
+   "quote": "If you move from the area in which testing is required,\nyou must notify the Secretary of State.",
+   "chip": "IL § 8.18 Emissions Testing",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0100",
+   "unit_id": "IL § 8.23",
+   "kind": "recall",
+   "prompt": "What information must a Group B document contain?",
+   "options": [
+    "Only the applicant’s first name",
+    "The applicant’s full name and complete date of birth",
+    "The applicant’s photograph and signature",
+    "Only the year of birth"
+   ],
+   "correct_idx": 1,
+   "answer": "The applicant’s full name and complete date of birth",
+   "quote": "To be verifiable, it\nmust be possible to contact the regulatory authority to confirm\nthe documents authenticity.",
+   "chip": "IL § 8.23 Group B--Date of Birth",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0101",
+   "unit_id": "IL § 8.27",
+   "kind": "recall",
+   "prompt": "What makes a Group B document verifiable?",
+   "options": [
+    "It was issued within the last thirty days",
+    "It contains a witness signature",
+    "It is printed on colored paper",
+    "The regulatory authority can be contacted to confirm its authenticity"
+   ],
+   "correct_idx": 3,
+   "answer": "The regulatory authority can be contacted to confirm its authenticity",
+   "quote": "To be verifiable, it must be\npossible to contact the regulatory authority to confirm the document's\nauthenticity.",
+   "chip": "IL § 8.27 U n a c c e p t a b l e D o c u m e n t s",
+   "section": "vehicle"
+  }
+ ]
+}

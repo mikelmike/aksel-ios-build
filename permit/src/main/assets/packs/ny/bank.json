@@ -1,0 +1,2123 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "ny_driver_handbook",
+ "sections": {
+  "license": 34,
+  "signs": 11,
+  "rules": 19,
+  "driver": 6,
+  "laws": 36,
+  "conditions": 4,
+  "vehicle": 14
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "NY § 1.3",
+   "kind": "recall",
+   "prompt": "Who must accompany you to a New York DMV road test?",
+   "options": [
+    "For the road test, a driver who is at most 21 years old, with a license valid for the vehicle you will drive during the test, must accompany you",
+    "Keep your defroster and rear window defogger in good condition and make sure there is enough windshield fluid in the reservoir",
+    "For the road test, a driver who is at least 18 years old, with a license valid for the vehicle you will drive during the test, must accompany you",
+    "For the road test, a driver who is at least 21 years old, with a license valid for the vehicle you will drive during the test, must accompany you"
+   ],
+   "correct_idx": 3,
+   "answer": "For the road test, a driver who is at least 21 years old, with a license valid for the vehicle you will drive during the test, must accompany you",
+   "quote": "For the road test, a driver who is at least 21\nyears old, with a license valid for the vehicle you\nwill drive during the test, must accompany you.",
+   "chip": "NY § 1.3 To get a REAL ID, you will need to go to a DMV",
+   "section": "license"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "NY § 1.4",
+   "kind": "recall",
+   "prompt": "Besides passing the knowledge test, what must most New York drivers complete before receiving a license?",
+   "options": [
+    "Most drivers must also complete an approved 5-hour Pre-Licensing Course and pass a road test",
+    "Most drivers must also complete an approved 3-hour Pre-Licensing Course and pass a road test",
+    "An air pocket can form there as the weight of the engine pulls the vehicle down front first",
+    "For information about how points are assessed, see \"The Point System\" in this chapter"
+   ],
+   "correct_idx": 0,
+   "answer": "Most drivers must also complete an approved 5-hour Pre-Licensing Course and pass a road test",
+   "quote": "Most drivers must also complete an\napproved 5-hour Pre-Licensing Course and pass\na road test.",
+   "chip": "NY § 1.4 You can also download them from the DMV website",
+   "section": "license"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "NY § 1.7",
+   "kind": "recall",
+   "prompt": "What documents must a New York applicant present for identity verification?",
+   "options": [
+    "A photograph signed by two witnesses",
+    "Documents that prove name and age",
+    "Only a vehicle registration card",
+    "Only proof of a New York address"
+   ],
+   "correct_idx": 1,
+   "answer": "Documents that prove name and age",
+   "quote": "You must present documents that prove your name and age.",
+   "chip": "NY § 1.7 Identity Verification",
+   "section": "license"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "NY § 1.8",
+   "kind": "recall",
+   "prompt": "How many total points of identity proof must you present to apply for a New York license or permit?",
+   "options": [
+    "No one has immunity to the effects of alcohol",
+    "You must present proofs that total six points or more",
+    "You must present proofs that total three points or more",
+    "Must be current or expired no longer than 2 years"
+   ],
+   "correct_idx": 1,
+   "answer": "You must present proofs that total six points or more",
+   "quote": "You must present proofs that total\nsix points or more.",
+   "chip": "NY § 1.8 Documents that prove your name are assigned a point value a point value",
+   "section": "license"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "NY § 1.9",
+   "kind": "recall",
+   "prompt": "What information is required of a New York license applicant?",
+   "options": [
+    "A voter-registration number",
+    "Only a passport number",
+    "Proof of vehicle insurance",
+    "Proof of date of birth and a Social Security number"
+   ],
+   "correct_idx": 3,
+   "answer": "Proof of date of birth and a Social Security number",
+   "quote": "Proof of\ndate of birth and an Social Security number\nare required for the applicant.",
+   "chip": "NY § 1.9 Examples of common proofs and their point val-ues are listed below",
+   "section": "license"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "NY § 1.10",
+   "kind": "recall",
+   "prompt": "For the New York handbook’s listed proof category “Foreign Driver License with Photo,” which document-expiration condition is stated?",
+   "options": [
+    "It must be unexpired and issued by a US state",
+    "It may be expired for up to 10 years",
+    "It must have been issued during the past 30 days",
+    "It must be current or expired no longer than two years"
+   ],
+   "correct_idx": 3,
+   "answer": "It must be current or expired no longer than two years",
+   "quote": "Must be\ncurrent or expired no longer than 2 years.",
+   "chip": "NY § 1.10 Foreign passport - in English",
+   "section": "license"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "NY § 1.13",
+   "kind": "recall",
+   "prompt": "Which document appears in the New York handbook’s list of acceptable supporting documents in the cited excerpt?",
+   "options": [
+    "Only a photograph of a license plate",
+    "A utility bill bearing the applicant’s name and address",
+    "Only a vehicle manufacturer’s warranty",
+    "Only a parking receipt without identifying information"
+   ],
+   "correct_idx": 1,
+   "answer": "A utility bill bearing the applicant’s name and address",
+   "quote": "High School Diploma or General\nEquivalency Diploma (GED)\n \nFederal or New York State W-2 Form (must\ninclude Social Security Number)",
+   "chip": "NY § 1.13 Foreign Marriage or Divorce Record issued by a government entity OR Court-Issued Name",
+   "section": "license"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "NY § 1.14",
+   "kind": "recall",
+   "prompt": "What fact must an applicant prove for the license application?",
+   "options": [
+    "Driving history in every state",
+    "Date of birth",
+    "Vehicle ownership",
+    "Place of employment"
+   ],
+   "correct_idx": 1,
+   "answer": "Date of birth",
+   "quote": "You must prove your date of birth.",
+   "chip": "NY § 1.14 Proof of Age",
+   "section": "license"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "NY § 1.15",
+   "kind": "recall",
+   "prompt": "What vision standard is required to pass the New York vision test?",
+   "options": [
+    "Normal color vision only",
+    "20/20 vision in both eyes without lenses",
+    "At least 20/40 vision in one eye with or without corrective lenses",
+    "20/100 vision in at least one eye"
+   ],
+   "correct_idx": 2,
+   "answer": "At least 20/40 vision in one eye with or without corrective lenses",
+   "quote": "To pass the vision test, you must have 20/40\nvision in at least one eye with or without corrective lenses.",
+   "chip": "NY § 1.15 Vision and Knowledge Tests",
+   "section": "license"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "NY § 1.16",
+   "kind": "recall",
+   "prompt": "How many questions must be answered correctly to pass the covered New York written test?",
+   "options": [
+    "All 20 questions",
+    "At least 10 of 20 questions",
+    "At least 18 of 20 questions",
+    "At least 14 of 20 questions"
+   ],
+   "correct_idx": 3,
+   "answer": "At least 14 of 20 questions",
+   "quote": "To\npass the written test, you must correctly answer at\nleast 14 of the 20 questions asked, but you must\ncorrectly answer two of the four questions about\nroad signs.",
+   "chip": "NY § 1.16 The written test for a Class D, M, DJ, MJ or E license examines knowledge of the rules of the road",
+   "section": "license"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "NY § 1.20",
+   "kind": "recall",
+   "prompt": "What do students receive after passing the online permit test?",
+   "options": [
+    "A road-test waiver",
+    "A driver license immediately",
+    "A receipt, instructions, and all required forms",
+    "Only a printed certificate with no instructions"
+   ],
+   "correct_idx": 2,
+   "answer": "A receipt, instructions, and all required forms",
+   "quote": "Students who pass the test online will receive\n\nDriver's Manual | 11\na receipt, instructions and all required forms to\napply for a learner permit.",
+   "chip": "NY § 1.20 It is not necessary for schools that participate to have a driver education program",
+   "section": "license"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "NY § 1.21",
+   "kind": "recall",
+   "prompt": "When you practice, what should you do?",
+   "options": [
+    "When you practice, you must be supervised by a licensed driver who is at least 25 years old, has a license valid for the type of vehicle you are driving, and is seated in the front seat with you when you are driving",
+    "When you practice, you must be supervised by a licensed driver who is at least 21 years old, has a license valid for the type of vehicle you are driving, and is seated in the front seat with you when you are driving",
+    "To register a vehicle, you must prove you own the vehicle or that the owner authorizes you to register it, that the vehicle is insured, that state and county sales taxes have been paid, and that the vehicle is inspected",
+    "When you practice, you must be supervised by a licensed driver who is at most 21 years old, has a license valid for the type of vehicle you are driving, and is seated in the front seat with you when you are driving"
+   ],
+   "correct_idx": 1,
+   "answer": "When you practice, you must be supervised by a licensed driver who is at least 21 years old, has a license valid for the type of vehicle you are driving, and is seated in the front seat with you when you are driving",
+   "quote": "When you\npractice, you must be supervised by a licensed\ndriver who is at least 21 years old, has a license\nvalid for the type of vehicle you are driving, and\nis seated in the front seat with you when you\nare driving.",
+   "chip": "NY § 1.21 When you pass the vision and written tests and pay your fees pay your fees",
+   "section": "license"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "NY § 1.28",
+   "kind": "recall",
+   "prompt": "In Long Island and New York City, who may serve as the required supervising driver?",
+   "options": [
+    "Only a police officer",
+    "Any licensed driver over eighteen",
+    "A parent, guardian, or driving instructor",
+    "Any adult passenger"
+   ],
+   "correct_idx": 2,
+   "answer": "A parent, guardian, or driving instructor",
+   "quote": "In Long Island and New York City,\nthis person must be a parent, guardian or\ndriving instructor.",
+   "chip": "NY § 1.28 Unless you are accompanied by a super-vising driver who is at least age 21 and has a license",
+   "section": "license"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "NY § 1.34",
+   "kind": "recall",
+   "prompt": "What must be completed before scheduling a New York road-test appointment?",
+   "options": [
+    "A certified mechanic inspection",
+    "An approved safe-driving course",
+    "At least 100 hours of practice",
+    "A written request to the DMV"
+   ],
+   "correct_idx": 1,
+   "answer": "An approved safe-driving course",
+   "quote": "Before you can make a road test appointment,\nyou must first complete an approved safe driver\ncourse.",
+   "chip": "NY § 1.34 Safe Driving Course Requirement",
+   "section": "license"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "NY § 1.36",
+   "kind": "recall",
+   "prompt": "What course certificate must you give the New York DMV examiner before your road test?",
+   "options": [
+    "You must give the license examiner your 5-hour pre-licensing course completion certificate (MV-278) or have a Student Certificate of Completion (MV-285) on file",
+    "Safety responsibility is the requirement to pay for or post security for damage or personal injury you may cause in a traffic crash",
+    "You must give the license examiner your 3-hour pre-licensing course completion certificate (MV-278) or have a Student Certificate of Completion (MV-285) on file",
+    "If drivers approaching from opposite directions reach an intersection at about the same time, a driver who turns left must yield to traffic that moves straight or turns right"
+   ],
+   "correct_idx": 0,
+   "answer": "You must give the license examiner your 5-hour pre-licensing course completion certificate (MV-278) or have a Student Certificate of Completion (MV-285) on file",
+   "quote": "You must give the license\nexaminer your 5-hour pre-licensing course\ncompletion certificate (MV-278) or have a Student\nCertificate of Completion (MV-285) on file.",
+   "chip": "NY § 1.36 A DMV motor vehicle license examiner will conduct the road",
+   "section": "license"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "NY § 1.37",
+   "kind": "recall",
+   "prompt": "What condition must the passenger-side seat belt meet in the vehicle you bring for a New York road test?",
+   "options": [
+    "If your vehicle has power steering, check the fluid level periodically",
+    "Bicyclists and their passengers ages 1 - 13, must wear an approved helmet",
+    "Be alert for traffic heading toward you from the left and from the lane you are about to go across",
+    "The passenger side seat belt must be available and clean for use by the examiner"
+   ],
+   "correct_idx": 3,
+   "answer": "The passenger side seat belt must be available and clean for use by the examiner",
+   "quote": "The passenger side seat belt must be\navailable and clean for use by the examiner.",
+   "chip": "NY § 1.37 You must bring a vehicle to drive during the road test road test",
+   "section": "license"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "NY § 1.38",
+   "kind": "recall",
+   "prompt": "What should you do when you take your road test?",
+   "options": [
+    "The balance of the vehicle will allow it to continue going straight, but a sudden change in speed could send it out of control",
+    "You must also give your 8-hour Pre-Licensing Course Completion Certificate (MV-278) or have a Student Certificate of Completion (MV-285) on file",
+    "You must also give your 5-hour Pre-Licensing Course Completion Certificate (MV-278) or have a Student Certificate of Completion (MV-285) on file",
+    "Make sure to include your insurance card with your renewal application if your insurance company has changed and you have not responded to a DMV Insurance Inquiry Letter"
+   ],
+   "correct_idx": 2,
+   "answer": "You must also give your 5-hour Pre-Licensing Course Completion Certificate (MV-278) or have a Student Certificate of Completion (MV-285) on file",
+   "quote": "You must also give your 5-hour Pre-Licensing\nCourse Completion Certificate (MV-278) or have a\nStudent Certificate of Completion (MV-285) on file.",
+   "chip": "NY § 1.38 When you take your road test, you must give the license examiner your photo learner permit",
+   "section": "license"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "NY § 1.39",
+   "kind": "recall",
+   "prompt": "What document must you have with you when scheduling a New York road test appointment?",
+   "options": [
+    "If you brake hard with regular brakes, it will make the situation worse",
+    "When scheduling your appointment, you must have your Learner Permit with you",
+    "If you do not receive the notice, you can apply for renewal at a motor vehicle office",
+    "Even correctly adjusted mirrors will leave \"blind spots\" behind both sides of your vehicle"
+   ],
+   "correct_idx": 1,
+   "answer": "When scheduling your appointment, you must have your Learner Permit with you",
+   "quote": "When scheduling your appointment,\nyou must have your Learner Permit with you.",
+   "chip": "NY § 1.39 Course Requirement, and you feel you are ready for your road test",
+   "section": "license"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "NY § 1.45",
+   "kind": "recall",
+   "prompt": "In upstate New York counties, what must an employer's letter contain for a junior driver commuting to work?",
+   "options": [
+    "The letter must be marked with a date and signed by your employer, and must show the business name, address and telephone number where you work",
+    "A motorcycle's smaller size makes it seem much farther away, and makes it difficult to judge how far away they are or how fast they are going",
+    "Adequate deflection of the vehicle entering a roundabout is the most important factor influencing their safe operation",
+    "After the first inspection of your vehicle, it must be inspected at an official state-licensed inspection station before the expiration date on the current inspection certificate"
+   ],
+   "correct_idx": 0,
+   "answer": "The letter must be marked with a date and signed by your employer, and must show the business name, address and telephone number where you work",
+   "quote": "The letter must be marked with\na date and signed by your employer, and must\nshow the business name, address and telephone\nnumber where you work.",
+   "chip": "NY § 1.45 You can drive by yourself between home your employment your employment",
+   "section": "license"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "NY § 1.46",
+   "kind": "recall",
+   "prompt": "Why must an employer's address and telephone number be listed on a New York junior driver's work letter?",
+   "options": [
+    "GREEN ARROW: You can go in the direction of the arrow, but you must yield the right-of-way to other traffic at the intersection as required by law (see Chapter 5)",
+    "Flashing amber lights are also used on rural mail delivery vehicles and school buses to warn traffic of their presence",
+    "Prescription or made-to-order safety glasses may be used if the user can present written certification that they meet DMV standards",
+    "The address and telephone number at which the employer can be contacted must be included for verification by a magistrate or police officer"
+   ],
+   "correct_idx": 3,
+   "answer": "The address and telephone number at which the employer can be contacted must be included for verification by a magistrate or police officer",
+   "quote": "The address and\ntelephone number at which the employer can be\ncontacted must be included for verification by a\nmagistrate or police officer.",
+   "chip": "NY § 1.46 It also must list your name, date of birth, driver license number license number",
+   "section": "license"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "NY § 1.47",
+   "kind": "recall",
+   "prompt": "What should you do when you drive by yourself between your home and a qualified school course or approved?",
+   "options": [
+    "If your license was suspended as a result of the Zero Tolerance Law, you will be required to pay a $125 civil penalty and a $100 suspension termination fee",
+    "Under New York's \"Implied Consent\" law, when you drive a car in this state you are considered to have given your consent to take this type of test",
+    "The letter also must include the date(s), hour(s) and location(s) of the school course or program activity, your name, date of birth, and driver license number",
+    "COLOR: Red, with white letters MEANING: Come to a full stop, yield the right-of-way to vehicles and pedestrians in or heading toward the intersection"
+   ],
+   "correct_idx": 2,
+   "answer": "The letter also must include the date(s), hour(s) and location(s) of the school course or program activity, your name, date of birth, and driver license number",
+   "quote": "The letter also must include the\ndate(s), hour(s) and location(s) of the school\ncourse or program activity, your name, date of\nbirth, and driver license number.",
+   "chip": "NY § 1.47 When you drive by yourself between your home and a qualified school course or approved",
+   "section": "license"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "NY § 1.52",
+   "kind": "recall",
+   "prompt": "What license must a motorcycle or moped supervising driver hold?",
+   "options": [
+    "A license for any passenger vehicle",
+    "Only a commercial license",
+    "Any class of driver license",
+    "A license valid for the same class of motorcycle or moped"
+   ],
+   "correct_idx": 3,
+   "answer": "A license valid for the same class of motorcycle or moped",
+   "quote": "Your supervising driver must\nhave a driver license valid to operate the same\nclass motorcycle or moped you are driving, and\nmust exercise general supervision and control by\nremaining within one-quarter mile.",
+   "chip": "NY § 1.52 The restrictions in this manual also apply to operating a motorcycle",
+   "section": "license"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "NY § 1.53",
+   "kind": "recall",
+   "prompt": "What rules must you obey when driving outside New York State on a New York permit or junior license?",
+   "options": [
+    "When you drink alcohol or take other drugs, safe driving is not possible",
+    "You must quickly make a decision whether it is safe to go through the intersection",
+    "You must obey that state's permit, junior permit and driver license restrictions that may apply",
+    "If that does not help, use your emergency if you can apply it gradually- but use it gently"
+   ],
+   "correct_idx": 2,
+   "answer": "You must obey that state's permit, junior permit and driver license restrictions that may apply",
+   "quote": "You must obey that state's permit, junior\npermit and driver license restrictions that may\napply.",
+   "chip": "NY § 1.53 You can drive outside New York State with your learner",
+   "section": "license"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "NY § 1.54",
+   "kind": "recall",
+   "prompt": "If you change your address, what must you do?",
+   "options": [
+    "You must write the new address in the space provided on the back of your driver license",
+    "Distracted driving can cause crashes, resulting in injury, death, or property damage",
+    "You must let that vehicle complete its turn before you enter the intersection",
+    "You must notify the department within 60 days of the entry date into service"
+   ],
+   "correct_idx": 0,
+   "answer": "You must write the new address in the space provided on the back of your driver license",
+   "quote": "You must write the new address\nin the space provided on the back of your\ndriver license.",
+   "chip": "NY § 1.54 If you change your address you must notify",
+   "section": "license"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "NY § 1.58",
+   "kind": "recall",
+   "prompt": "What documents must you return to the DMV to renew a New York driver license by mail?",
+   "options": [
+    "Motorcyclists have the same rights and responsibilities as drivers of other vehicles, and must follow the same traffic laws",
+    "To renew by mail, you must return to the DMV your renewal application and a completed Eye Test Report (MV-619) which documents that you passed the vision test",
+    "When overtaking a bicyclist from behind, the law requires you to pass on the left at a safe distance until the bicycle has been cleared",
+    "Drivers are prohibited from operating in these dedicated spaces and must be aware of how bicyclists operate in and around these spaces"
+   ],
+   "correct_idx": 1,
+   "answer": "To renew by mail, you must return to the DMV your renewal application and a completed Eye Test Report (MV-619) which documents that you passed the vision test",
+   "quote": "To renew by mail, you\nmust return to the DMV your renewal application\nand a completed Eye Test Report (MV-619) which\ndocuments that you passed the vision test.",
+   "chip": "NY § 1.58 Enhanced document, your license most likely can be renewed through the mail or through",
+   "section": "license"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "NY § 1.60",
+   "kind": "recall",
+   "prompt": "If you enter military service, what must you do?",
+   "options": [
+    "Roundabouts follow the \"yield-at-entry\" rule in which approaching vehicles must wait for a gap in the circulating flow before entering the circle",
+    "If you are tired when driving you are slower to react, and not as aware as you should be and your judgment will be impaired",
+    "COLOR: Red, with white letters MEANING: Come to a full stop, yield the right-of-way to vehicles and pedestrians in or heading toward the intersection",
+    "You must submit the form, Notification of Military Service (MV-75), available from the DMV website (search under Forms) or at any motor vehicle office"
+   ],
+   "correct_idx": 3,
+   "answer": "You must submit the form, Notification of Military Service (MV-75), available from the DMV website (search under Forms) or at any motor vehicle office",
+   "quote": "You must submit the form,\nNotification of Military Service (MV-75), available\nfrom the DMV website (search under Forms) or at\nany motor vehicle office.",
+   "chip": "NY § 1.60 If you enter military service, your license can be automatically extended throughout",
+   "section": "license"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "NY § 1.61",
+   "kind": "recall",
+   "prompt": "If you are a resident of another state or country and hold a valid driver license there, what must you do?",
+   "options": [
+    "Then, to remain legally licensed, you must apply for a New York driver license within 30 days after you establish you are a New York State resident",
+    "You should know how to safely manage the problems they can present and understand the special rules they must obey",
+    "Then, to remain legally licensed, you must apply for a New York driver license within 15 days after you establish you are a New York State resident",
+    "Then, to remain legally licensed, you must apply for a New York driver license within 30 days before you establish you are a New York State resident"
+   ],
+   "correct_idx": 0,
+   "answer": "Then, to remain legally licensed, you must apply for a New York driver license within 30 days after you establish you are a New York State resident",
+   "quote": "Then, to remain\nlegally licensed, you must apply for a New York\ndriver license within 30 days after you establish\nyou are a New York State resident.",
+   "chip": "NY § 1.61 If you are a resident of another state or country and hold a valid driver license there",
+   "section": "license"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "NY § 1.62",
+   "kind": "recall",
+   "prompt": "If you are a new New York resident with a valid out-of-state license, what must you do?",
+   "options": [
+    "Look quickly over your right shoulder to make sure that you can see at least several feet of pavement between your vehicle and the one you passed",
+    "You must show additional proof of name and date of birth (see \"Applying for your First License\"), and provide your social security number",
+    "What people understand as \"parking\" is legally divided into three categories: parking, standing and stopping",
+    "Road tests are given on city streets, but you should practice on expressways and other types of highways as well"
+   ],
+   "correct_idx": 1,
+   "answer": "You must show additional proof of name and date of birth (see \"Applying for your First License\"), and provide your social security number",
+   "quote": "You must show additional proof of\nname and date of birth (see \"Applying for your\nFirst License\"), and provide your social security\nnumber.",
+   "chip": "NY § 1.62 If you are a new resident with a valid driver license issued by a U.S",
+   "section": "license"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "NY § 1.63",
+   "kind": "recall",
+   "prompt": "What must a new resident licensed outside Canada do to obtain a New York license?",
+   "options": [
+    "Keep the foreign license indefinitely",
+    "Pass required tests, complete the safe-driving course, and surrender the foreign license",
+    "Exchange the license with no testing",
+    "Only complete a vision screening"
+   ],
+   "correct_idx": 1,
+   "answer": "Pass required tests, complete the safe-driving course, and surrender the foreign license",
+   "quote": "other than Canada, you must pass the vision\ntest, complete the safe driving course, turn in\nyour foreign license, and you must pass a written\nand road test.",
+   "chip": "NY § 1.63 If you are a new resident licensed in a country other than Canada other than Canada",
+   "section": "license"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "NY § 1.76",
+   "kind": "recall",
+   "prompt": "What must you do if the insurance coverage for your vehicle has expired?",
+   "options": [
+    "If the insurance coverage for your vehicle has expired, you must turn in the license plates and registration to a motor vehicle office",
+    "If you do not respond that you have received the ticket, you could be found guilty by default conviction",
+    "Solid line with broken line: If you are on the side with the solid line, you cannot pass other vehicles or go across the line except to make a left turn into a driveway",
+    "Go, but yield the right-of-way to other traffic at the intersection as required by law (see Chapter 5)"
+   ],
+   "correct_idx": 0,
+   "answer": "If the insurance coverage for your vehicle has expired, you must turn in the license plates and registration to a motor vehicle office",
+   "quote": "If the insurance\ncoverage for your vehicle has expired, you must\nturn in the license plates and registration to a motor vehicle office.",
+   "chip": "NY § 1.76 Your driver license will be revoked for at least one year if you operate or allow another person to operate",
+   "section": "license"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "NY § 1.82",
+   "kind": "recall",
+   "prompt": "What is required after a suspension under the Zero Tolerance Law before re-licensing?",
+   "options": [
+    "Only completion of a vision test",
+    "Payment of the required suspension termination fee",
+    "A new vehicle registration",
+    "Automatic restoration after thirty days"
+   ],
+   "correct_idx": 1,
+   "answer": "Payment of the required suspension termination fee",
+   "quote": "If your license was suspended as a result of\nthe Zero Tolerance Law, you will be required to\npay a $125 civil penalty and a $100 suspension\ntermination fee.",
+   "chip": "NY § 1.82 In most cases, if your driver license has been suspended for an exact",
+   "section": "license"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "NY § 1.85",
+   "kind": "recall",
+   "prompt": "What assessment applies if you are convicted of traffic violations totaling six points in 18 months in New York?",
+   "options": [
+    "If you are convicted of traffic violations resulting in six points in any 16-month period, you will be required to pay $100 each year for the next three years",
+    "If you are convicted of traffic violations resulting in six points in any 18-month period, you will be required to pay $200 each year for the next three years",
+    "For a used vehicle, proof of ownership is the previous owner's Certificate of Title (MV-999), the correct odometer and salvage disclosure statement and the dealer's Certificate of Sale (MV-50)",
+    "If you are convicted of traffic violations resulting in six points in any 18-month period, you will be required to pay $100 each year for the next three years"
+   ],
+   "correct_idx": 3,
+   "answer": "If you are convicted of traffic violations resulting in six points in any 18-month period, you will be required to pay $100 each year for the next three years",
+   "quote": "violations resulting in six points in any 18-month\nperiod, you will be required to pay $100 each\nyear for the next three years.",
+   "chip": "NY § 1.85 If you are convicted of one or more traffic violations resulting in six points in any 18-month period",
+   "section": "license"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "NY § 1.88",
+   "kind": "recall",
+   "prompt": "What must you prove to register a vehicle in New York State?",
+   "options": [
+    "The table \"Penalties for Alcohol/Drug Related Violations\" describes fines, surcharges, license penalties and possible imprisonment if you are convicted of an alcohol or drug-related violation",
+    "You may enter the intersection to prepare for your left turn if the light is green and no other vehicle ahead of you plans to make a left turn (see \"Turns\" later in this chapter)",
+    "Before you pull into the left lane, look quickly over your left shoulder, through the back side window, to make sure there is no vehicle close behind you in the left lane",
+    "To register a vehicle, you must prove you own the vehicle or that the owner authorizes you to register it, that the vehicle is insured, that state and county sales taxes have been paid, and that the vehicle is inspected"
+   ],
+   "correct_idx": 3,
+   "answer": "To register a vehicle, you must prove you own the vehicle or that the owner authorizes you to register it, that the vehicle is insured, that state and county sales taxes have been paid, and that the vehicle is inspected",
+   "quote": "the vehicle or that the owner authorizes you to\nregister it, that the vehicle is insured, that the\nstate and county sales taxes have been paid and\nprovide any required odometer reading and/or\ndamage disclosure statement.",
+   "chip": "NY § 1.88 To register a vehicle, you must prove you own the vehicle or that the owner authorizes you to register",
+   "section": "license"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "NY § 1.93",
+   "kind": "recall",
+   "prompt": "When buying a used vehicle from a private seller in New York, what disclosure statements are required?",
+   "options": [
+    "The seller must complete and you must acknowledge with your signature, the correct odometer and damage disclosure statements",
+    "The time to consider them, and how to prevent them, is before you become impaired or intoxicated",
+    "The name(s) and vehicle identification number (VIN) on these cards must exactly match the information on the registration application",
+    "If you are to purchase a vehicle that is registered or titled out-of-state, contact a DMV Call Center for more information"
+   ],
+   "correct_idx": 0,
+   "answer": "The seller must complete and you must acknowledge with your signature, the correct odometer and damage disclosure statements",
+   "quote": "The seller must complete and you must acknowledge with\nyour signature, the correct odometer and damage\ndisclosure statements.",
+   "chip": "NY § 1.93 For a used vehicle purchased from a private seller - the proof of ownership is the \"Certificate of Title",
+   "section": "license"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "NY § 2.0",
+   "kind": "recall",
+   "prompt": "If there is no stop line at a stop sign, where must the driver stop?",
+   "options": [
+    "Beside the stop sign regardless of pedestrians",
+    "After crossing the crosswalk",
+    "Inside the intersection",
+    "Before entering the crosswalk"
+   ],
+   "correct_idx": 3,
+   "answer": "Before entering the crosswalk",
+   "quote": "If not, you must\nstop before you enter the crosswalk.",
+   "chip": "NY § 2.0 Stop Sign",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "NY § 2.3",
+   "kind": "recall",
+   "prompt": "What must a driver do in a work zone even if no speed limit is posted?",
+   "options": [
+    "Drive at a reduced speed",
+    "Speed up to clear the zone quickly",
+    "Stop completely at every cone",
+    "Maintain the normal posted speed"
+   ],
+   "correct_idx": 0,
+   "answer": "Drive at a reduced speed",
+   "quote": "Even if no speed limit\nis provided, you must drive at a reduced speed\nthrough the work zone and you must always obey\nthe flag persons.",
+   "chip": "NY § 2.3 Orange, with black letters or symbols",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "NY § 2.5",
+   "kind": "recall",
+   "prompt": "What does New York law require if traffic lights at an intersection are out of service?",
+   "options": [
+    "If you are over 21 years old and are convicted of an alcohol- or drug-related driving violation (e.g., DUI) in another state or in Canada, your New York driver license will be revoked for at least 90 days",
+    "If you are convicted of driving an uninsured vehicle or if you allow another person to drive your uninsured vehicle, your license or privilege to drive in New York State will be revoked for at least one year",
+    "Make sure to include your insurance card with your renewal application if your insurance company has changed and you have not responded to a DMV Insurance Inquiry Letter",
+    "State law requires that if the traffic lights or controls are out of service or do not operate correctly when you approach an intersection, you must come to a stop as you would for a stop sign"
+   ],
+   "correct_idx": 3,
+   "answer": "State law requires that if the traffic lights or controls are out of service or do not operate correctly when you approach an intersection, you must come to a stop as you would for a stop sign",
+   "quote": "State law\nrequires that if the traffic lights or controls are out\nof service or do not operate correctly when you\napproach an intersection, you must come to a\nstop as you would for a stop sign.",
+   "chip": "NY § 2.5 Traffic lights are normally red yellow and green from the top to bottom or left to right",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "NY § 2.7",
+   "kind": "recall",
+   "prompt": "What does a steady green signal mean?",
+   "options": [
+    "Go, but yield to other traffic in the intersection as required by law",
+    "Stop before proceeding in every case",
+    "Go without yielding under any circumstances",
+    "Proceed only if no pedestrians are visible"
+   ],
+   "correct_idx": 0,
+   "answer": "Go, but yield to other traffic in the intersection as required by law",
+   "quote": "STEADY GREEN: Go, but yield the\nright-of-way to other traffic at the\nintersection as required by law (see\nChapter 5).",
+   "chip": "NY § 2.7 The driver of a school bus containing students cannot turn right on any red light",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "NY § 2.11",
+   "kind": "recall",
+   "prompt": "What do lane-use arrows indicate?",
+   "options": [
+    "The direction of nearby exits only",
+    "Which lanes are always closed",
+    "Which lanes must be used",
+    "Where parking is allowed"
+   ],
+   "correct_idx": 2,
+   "answer": "Which lanes must be used",
+   "quote": "Arrows: Arrows show which lanes you must use.",
+   "chip": "NY § 2.11 Lines that separate lanes of traffic that move in the same direction",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "NY § 2.12",
+   "kind": "recall",
+   "prompt": "When approaching an intersection with solid lane lines in New York, when must you enter the correct lane?",
+   "options": [
+    "You must be in the correct lane before you reach the solid line that separates the lanes",
+    "An attempt must be made to repair the malfunction and the cost for repairs must be at least $450",
+    "You must be in the correct lane after you reach the solid line that separates the lanes",
+    "Never race a train to a crossing, never drive around lowered gates, and do not stop on tracks"
+   ],
+   "correct_idx": 0,
+   "answer": "You must be in the correct lane before you reach the solid line that separates the lanes",
+   "quote": "You must be in the correct lane\nbefore you reach the solid line that separates\nthe lanes.",
+   "chip": "NY § 2.12 In this illustration, for example, you can turn right only from the right lane",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "NY § 2.17",
+   "kind": "recall",
+   "prompt": "When drivers from opposite directions reach a New York intersection at the same time, who must yield?",
+   "options": [
+    "If drivers approaching from opposite directions reach an intersection at about the same time, a driver who turns left must yield to traffic that moves straight or turns right",
+    "Under the state's \"zero tolerance\" law, it is a violation for a person under 21 to drive with any BAC that can be measured (.02 to .07)",
+    "If the DMV has your current address, you should receive a renewal notice and instructions in the mail approximately 45 days before your license expires",
+    "Most tires for passenger cars and light trucks have indicators called \"wear bars\" that show across the tire grooves when the minimum tread depth is reached"
+   ],
+   "correct_idx": 0,
+   "answer": "If drivers approaching from opposite directions reach an intersection at about the same time, a driver who turns left must yield to traffic that moves straight or turns right",
+   "quote": "rections reach an intersection at about the\nsame time, a driver that turns left must yield\nto traffic that moves straight or turns right.",
+   "chip": "NY § 2.17 If drivers approaching from opposite di-rections reach an intersection at about the same time",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "NY § 2.18",
+   "kind": "recall",
+   "prompt": "When two vehicles arrive at STOP signs at right angles at the same time in New York, who must yield?",
+   "options": [
+    "Or you can complete this requirement when you take a special Pre-Licensing course available at most licensed driving schools",
+    "When two drivers arrive at STOP signs at the same time and they are at right angles, the driver on the left must yield the right-of-way to the driver on the right",
+    "If there are multiple tracks, wait until you can clearly see down all sets of tracks in both directions for another approaching train before crossing",
+    "No matter from which direction you view a motorcycle (front, back, or side), you'll find they are smaller than most other highway users"
+   ],
+   "correct_idx": 1,
+   "answer": "When two drivers arrive at STOP signs at the same time and they are at right angles, the driver on the left must yield the right-of-way to the driver on the right",
+   "quote": "are at right angles, the driver on the left\nmust yield the right-of-way to the driver on\nthe right.",
+   "chip": "NY § 2.18 STOP signs at the same time and they are at right angles",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "NY § 2.19",
+   "kind": "recall",
+   "prompt": "What must a vehicle entering a New York roadway from a driveway or private road do?",
+   "options": [
+    "Students who are at least age 16 can bring their receipt and completed forms to any state or county motor vehicle office to apply for a learner permit",
+    "Heavy trucks, buses, tractors and semi-trailers must be inspected at special \"Heavy Vehicle\" Inspection Stations and motorcycles at special Motorcycle Inspection Stations",
+    "A vehicle that enters a roadway from a driveway, private road, or another place that is not a roadway must stop and yield the right-of-way to traffic on the roadway and to pedestrians",
+    "If you refuse to take the test after being arrested, your driver license will be suspended when you are arraigned in court on the alcohol or other drug-related charge"
+   ],
+   "correct_idx": 2,
+   "answer": "A vehicle that enters a roadway from a driveway, private road, or another place that is not a roadway must stop and yield the right-of-way to traffic on the roadway and to pedestrians",
+   "quote": "driveway, private road or another place that\nis not a roadway, must stop and yield the\nright-of-way to traffic on the roadway and\nto pedestrians.",
+   "chip": "NY § 2.19 A vehicle that enters a roadway driveway private road or another place that is not a roadway",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "NY § 2.20",
+   "kind": "recall",
+   "prompt": "What general duty do New York drivers have toward pedestrians and bicyclists in all situations?",
+   "options": [
+    "For better visibility during these weather conditions, keep your headlights on low beam",
+    "You are responsible for the safe operation of your vehicle at all times",
+    "You will automatically receive a senior license when you become eligible",
+    "In all situations, drivers must take care to avoid colliding with pedestrians and bicyclists"
+   ],
+   "correct_idx": 3,
+   "answer": "In all situations, drivers must take care to avoid colliding with pedestrians and bicyclists",
+   "quote": "In all situations, drivers must\ntake care to avoid colliding with pedestrians\nand bicyclists.",
+   "chip": "NY § 2.20 This means you must slow down or stop if necessary if necessary",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "NY § 2.21",
+   "kind": "recall",
+   "prompt": "What must a driver never do at a crosswalk?",
+   "options": [
+    "Stop for a pedestrian already crossing",
+    "Wait behind the stop line",
+    "Pass a vehicle stopped to allow a pedestrian to cross",
+    "Yield before entering the crosswalk"
+   ],
+   "correct_idx": 2,
+   "answer": "Pass a vehicle stopped to allow a pedestrian to cross",
+   "quote": "You must never pass a\nvehicle that has stopped at a crosswalk to allow a\npedestrian to go across.",
+   "chip": "NY § 2.21 The law requires you to use turn signal lamps or hand and arm signals to indicate your intention to change",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "NY § 3.0",
+   "kind": "recall",
+   "prompt": "When must a driver make a full stop at a yield sign?",
+   "options": [
+    "Only when the sign is flashing",
+    "Only if the vehicle is a truck",
+    "Never, because a yield sign never requires stopping",
+    "When traffic conditions require it"
+   ],
+   "correct_idx": 3,
+   "answer": "When traffic conditions require it",
+   "quote": "You must come to a full stop at\na YIELD sign if traffic conditions require it.",
+   "chip": "NY § 3.0 Yield Sign",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "NY § 3.1",
+   "kind": "recall",
+   "prompt": "When another vehicle is already turning inside a New York intersection, what must an approaching driver do?",
+   "options": [
+    "Ask the police or motor vehicle authorities in the state you are visiting",
+    "Trains can run on any track, at any time, from either direction",
+    "You must let that vehicle complete its turn before you enter the intersection",
+    "You must let that vehicle complete its turn after you enter the intersection"
+   ],
+   "correct_idx": 2,
+   "answer": "You must let that vehicle complete its turn before you enter the intersection",
+   "quote": "You must let that\nvehicle complete its turn before you enter the\nintersection.",
+   "chip": "NY § 3.1 A driver who approaches an intersection must yield the right-of-way to traffic that is in the intersection",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "NY § 3.4",
+   "kind": "recall",
+   "prompt": "Who has the right-of-way when you approach a traffic circle or rotary in New York?",
+   "options": [
+    "As alcohol physically limits your ability to drive, it also makes you less aware of what is happening to your safe driving abilities",
+    "A driver who approaches a traffic circle or rotary must yield the right-of-way to drivers already in the circle",
+    "All other passengers between the ages of eight (8) and fifteen (15) must be properly restrained by a seat belt, one person per belt",
+    "Most drivers must also complete an approved 5-hour Pre-Licensing Course and pass a road test"
+   ],
+   "correct_idx": 1,
+   "answer": "A driver who approaches a traffic circle or rotary must yield the right-of-way to drivers already in the circle",
+   "quote": "rotary must yield the right-of-way to drivers\nalready in the circle.",
+   "chip": "NY § 3.4 A driver who approaches a traffic circle or rotary must yield the right-of-way to drivers",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "NY § 3.7",
+   "kind": "recall",
+   "prompt": "If you hear a siren nearby in New York but cannot tell where the emergency vehicle is, what must you do?",
+   "options": [
+    "A BAC of more than .05 percent is legal evidence that you are impaired, a BAC of .08 percent or higher is evidence of intoxication, and a BAC of .18 percent or more is evidence of aggravated driving while intoxicated",
+    "Bicyclists must also obey the rules of the road the same as a motor vehicle driver but as a driver you must anticipate that they will not follow the rules of the road",
+    "If you hear a siren or air-horn close by but do not know exactly where the emergency vehicle is, you must safely pull over to the left-side edge of the road and stop until you are sure it is not headed toward you",
+    "Safely pull over to the right-side edge of the road and stop until you are sure it is not headed toward you"
+   ],
+   "correct_idx": 3,
+   "answer": "Safely pull over to the right-side edge of the road and stop until you are sure it is not headed toward you",
+   "quote": "not know exactly where the emergency vehicle\nis, you must safely pull over to the right-side edge\nof the road and stop until you are sure it is not\nheaded toward you.",
+   "chip": "NY § 3.7 If you hear a siren or air-horn close by but do not know exactly where the emergency vehicle",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "NY § 3.8",
+   "kind": "recall",
+   "prompt": "How should drivers respond when an emergency vehicle approaches with lights or siren?",
+   "options": [
+    "Maintain speed because emergency vehicles must yield",
+    "Be cautious even though emergency drivers are required to drive carefully",
+    "Stop immediately in any lane",
+    "Assume the emergency driver can always avoid them"
+   ],
+   "correct_idx": 1,
+   "answer": "Be cautious even though emergency drivers are required to drive carefully",
+   "quote": "Although emergency vehicle drivers\nare required to be careful, you must be cautious\nwhen an emergency vehicle heads toward you.",
+   "chip": "NY § 3.8 An emergency vehicle that uses lights and a siren or air-horn",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "NY § 3.9",
+   "kind": "recall",
+   "prompt": "Besides emergency vehicles, what vehicles does the move-over law cover when they are stopped on the roadway?",
+   "options": [
+    "Only police vehicles",
+    "Only vehicles in construction zones",
+    "Only vehicles with hazard lights off",
+    "Motor vehicles that are parked, stopped, or standing"
+   ],
+   "correct_idx": 3,
+   "answer": "Motor vehicles that are parked, stopped, or standing",
+   "quote": "Drivers are also\nrequired to move over for motor vehicles which\nare parked, stopped or standing on the shoulder\nor any portion of a parkway or controlled-access\nhighway.",
+   "chip": "NY § 3.9 This law requires every driver to exercise care to avoid colliding with an authorized emergency or hazard",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "NY § 3.10",
+   "kind": "recall",
+   "prompt": "How should New York drivers respond to personal vehicles driven by volunteer firefighters displaying blue lights?",
+   "options": [
+    "Most drivers must also complete an approved 5-hour Pre-Licensing Course and pass a road test",
+    "You should know how to safely manage the problems they can present and understand the special rules they must obey",
+    "Your decisions turn into actions that keep your vehicle controlled and ensure you avoid crashes",
+    "While you are not required to yield the right-of-way, you should yield as a courtesy if you can safely do so"
+   ],
+   "correct_idx": 3,
+   "answer": "While you are not required to yield the right-of-way, you should yield as a courtesy if you can safely do so",
+   "quote": "While you are not\nrequired to yield the right-of-way, you should yield\nas a courtesy if you can safely do so.",
+   "chip": "NY § 3.10 Personal vehicles driven by volunteer fire fighters responding to alarms are allowed to display blue",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "NY § 3.16",
+   "kind": "recall",
+   "prompt": "What must you do if the road you enter has two lanes?",
+   "options": [
+    "An air pocket can form there as the weight of the engine pulls the vehicle down front first",
+    "If the road you enter has two lanes, you must turn into its left lane",
+    "Make sure to renew early if your license will expire while you are out of state",
+    "If the road you enter has one lanes, you must turn into its left lane"
+   ],
+   "correct_idx": 1,
+   "answer": "If the road you enter has two lanes, you must turn into its left lane",
+   "quote": "If the road you enter has two lanes, you must\nturn into its left lane.",
+   "chip": "NY § 3.16 Move into the left lane when you prepare turn",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "NY § 3.20",
+   "kind": "recall",
+   "prompt": "If you must turn around, what must you do?",
+   "options": [
+    "If an oncoming driver flashes headlights at you during a period of low visibility, it means your vehicle was difficult to see and you should turn on your headlights",
+    "Use a parking lot, driveway or other area, and, if possible, enter the roadway as you move forward, not backing up",
+    "If the vehicle is removed from the road and not being driven, you must return the plates or you can face civil penalties or registration suspension and/or license suspension",
+    "A driver who approaches a traffic circle or rotary must yield the right-of-way to drivers already in the circle"
+   ],
+   "correct_idx": 1,
+   "answer": "Use a parking lot, driveway or other area, and, if possible, enter the roadway as you move forward, not backing up",
+   "quote": "If you must turn around,\nuse a parking lot, driveway or other area, and, if\npossible, enter the roadway as you move forward,\nnot backing up.",
+   "chip": "NY § 3.20 Do not try a U-turn on a highway unless absolutely necessary absolutely necessary",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "NY § 3.21",
+   "kind": "recall",
+   "prompt": "Where does New York specifically prohibit making a U-turn?",
+   "options": [
+    "If you are eligible for point reduction, as many as four (4) points can be reduced from your driving record",
+    "In addition, it is prohibited for a vehicle to make a U-turn in a school zone",
+    "The decision about when traffic is too close takes experience and judgment",
+    "For motorists 18 years of age or older a pilot Online Pre-Licensing Course is now available"
+   ],
+   "correct_idx": 1,
+   "answer": "In addition, it is prohibited for a vehicle to make a U-turn in a school zone",
+   "quote": "In addition, it is prohibited for a\nvehicle to make a U-turn in a school zone.",
+   "chip": "NY § 3.21 You can make a U-turn only from the left portion of the lane nearest to the centerline of the roadway",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "NY § 3.26",
+   "kind": "recall",
+   "prompt": "When may a driver pass on the right in New York?",
+   "options": [
+    "Whenever the vehicle ahead slows",
+    "Whenever the shoulder is paved",
+    "Only in certain circumstances and only when necessary and safe",
+    "Only after sounding the horn"
+   ],
+   "correct_idx": 2,
+   "answer": "Only in certain circumstances and only when necessary and safe",
+   "quote": "You\nare permitted to pass on the right only in certain\ncircumstances and it must be done only when\nnecessary and safe.",
+   "chip": "NY § 3.26 The law requires that we drive on the right side of the road",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "NY § 3.30",
+   "kind": "recall",
+   "prompt": "What must you do if a vehicle is in the blind spot?",
+   "options": [
+    "To get a REAL ID, you will need to go to a DMV Office on or after October 30, 2017",
+    "If a vehicle is in the blind spot, you may not see it in your mirrors",
+    "You must notify the department within 60 days of the entry date into service",
+    "If this does not help, have your brakes checked by a mechanic"
+   ],
+   "correct_idx": 1,
+   "answer": "If a vehicle is in the blind spot, you may not see it in your mirrors",
+   "quote": "If a vehicle is in the blind spot, you\nmay not see it in your mirrors.",
+   "chip": "NY § 3.30 If conditions are correct to pass, check in your mirrors and signal your lane",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "NY § 3.38",
+   "kind": "recall",
+   "prompt": "What must you do when a stopped New York school bus flashes its red lights?",
+   "options": [
+    "If a parked vehicle or property different from a vehicle is damaged or if a domestic animal is injured, you must try to find the owner or notify the police",
+    "When a school bus flashes its red light(s), traffic that approaches from either direction, even in front of the school and in school parking lots, must stop",
+    "The penalty for a first conviction is a fine up to $150, a mandatory surcharge, a crime victim assistance fee, and possible imprisonment of 15 days",
+    "You may receive a refund of the fee for the second year of a two-year registration, minus a processing fee, if you use the plates & registration only during the first year"
+   ],
+   "correct_idx": 1,
+   "answer": "When a school bus flashes its red light(s), traffic that approaches from either direction, even in front of the school and in school parking lots, must stop",
+   "quote": "light(s), traffic that approaches from either direction, even in front of the school and in school\nparking lots, must stop before it reaches the bus.",
+   "chip": "NY § 3.38 When a stopped school bus flashes its red light(s) traffic that approaches from either direction",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "NY § 3.40",
+   "kind": "recall",
+   "prompt": "What should you do when you stop for a school bus?",
+   "options": [
+    "A steady yellow light means the traffic signal is about to turn red",
+    "Standing is similar to Parking, except that it only relates to receiving or discharging passengers",
+    "Stop before you reach the right curb or any obstacle to the right curb or edge of the road",
+    "You must stop for a school bus even if it is on the opposite side of a divided highway"
+   ],
+   "correct_idx": 3,
+   "answer": "You must stop for a school bus even if it is on the opposite side of a divided highway",
+   "quote": "You must stop for a\nschool bus even if it is on the opposite side of a\ndivided highway.",
+   "chip": "NY § 3.40 When you stop for a school bus, you cannot drive again until the bus starts moving again",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "NY § 3.43",
+   "kind": "recall",
+   "prompt": "When parallel parking a vehicle with additional safety equipment in New York, what must you do?",
+   "options": [
+    "Yield to pedestrians at all crosswalks and intersections, whether marked or unmarked",
+    "Within 30 feet (10 m) of a traffic light, STOP sign or YIELD sign",
+    "You must adjust parallel-parking procedures to the particular situation",
+    "Make sure the windshield washer reservoir is filled with a cleaning solution that resists freezing"
+   ],
+   "correct_idx": 2,
+   "answer": "You must adjust parallel-parking procedures to the particular situation",
+   "quote": "You must\nadjust parallel-parking procedures to the particular situation.",
+   "chip": "NY § 3.43 Some vehicles have additional safety equip-ment (such as back up cameras and range-detecting sensors)",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "NY § 3.62",
+   "kind": "recall",
+   "prompt": "What must a driver do when pets or other distractions are present?",
+   "options": [
+    "Pay attention to the driving task",
+    "Focus on the distraction until it stops",
+    "Let a passenger control the vehicle",
+    "Drive only with both windows closed"
+   ],
+   "correct_idx": 0,
+   "answer": "Pay attention to the driving task",
+   "quote": "You must pay attention to the driving task.",
+   "chip": "NY § 3.62 Properly secure pets in a pet carrier or por-table kennel table kennel",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "NY § 3.66",
+   "kind": "recall",
+   "prompt": "What right-of-way must drivers give blind pedestrians at marked or unmarked crosswalks?",
+   "options": [
+    "Yield only at intersections with signals",
+    "Always give them the right-of-way",
+    "Yield only when they carry a white cane",
+    "Yield only during daylight hours"
+   ],
+   "correct_idx": 1,
+   "answer": "Always give them the right-of-way",
+   "quote": "You must always give them\nthe right-of-way when they are trying to cross at a\nmarked or unmarked crosswalk even if the traffic\nsignals or other right-of-way rules are not in\ntheir favor.",
+   "chip": "NY § 3.66 A special right-of-way law allows blind pedes-trians to go across the road with a guide dog or a white",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "NY § 3.67",
+   "kind": "recall",
+   "prompt": "How should drivers treat bicyclists under right-of-way rules?",
+   "options": [
+    "Pass them without changing speed or position",
+    "Yield to them as they would to another vehicle",
+    "Require them to use only sidewalks",
+    "Treat them as pedestrians in every case"
+   ],
+   "correct_idx": 1,
+   "answer": "Yield to them as they would to another vehicle",
+   "quote": "You\nmust yield the right-of-way to them just as you\nwould to another vehicle.",
+   "chip": "NY § 3.67 The rules of the road and right-of-way apply to and protect these and other highway",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "NY § 3.69",
+   "kind": "recall",
+   "prompt": "What must New York drivers know and anticipate when sharing the road with bicyclists?",
+   "options": [
+    "The address and telephone number at which the employer can be contacted must be included for verification by a magistrate or police officer",
+    "For a second Zero Tolerance violation, the driver license will be revoked for at least one year or until the driver reaches 21, whichever is longer",
+    "Bicyclists must also obey the rules of the road the same as a motor vehicle driver but as a driver you must anticipate that they will not follow the rules of the road",
+    "The effects of alcohol consumption can begin long before you become intoxicated or even legally impaired and begin with the first drink"
+   ],
+   "correct_idx": 2,
+   "answer": "Bicyclists must also obey the rules of the road the same as a motor vehicle driver but as a driver you must anticipate that they will not follow the rules of the road",
+   "quote": "Bicyclists must also\nobey the rules of the road the same as a motor\nvehicle driver but as a driver you must anticipate\nthat they will not follow the rules of the road.",
+   "chip": "NY § 3.69 You must yield the right-of-way to them just you would to another vehicle",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "NY § 4.13",
+   "kind": "recall",
+   "prompt": "What seat belt requirement applies to New York passengers age 16 or older?",
+   "options": [
+    "A passenger age sixteen (16) years of age or older must be properly restrained by a seat belt, one person per belt",
+    "A passenger age sixteen (16) years of age or younger must be properly restrained by a seat belt, one person per belt",
+    "A passenger age sixteen (18) years of age or older must be properly restrained by a seat belt, one person per belt",
+    "If you see a train coming, wait until it passes, and then cross the tracks when it is safe to do so"
+   ],
+   "correct_idx": 0,
+   "answer": "A passenger age sixteen (16) years of age or older must be properly restrained by a seat belt, one person per belt",
+   "quote": "A passenger age sixteen (16) years of age or\nolder must be properly restrained by a seat\nbelt, one person per belt.",
+   "chip": "NY § 4.13 The driver must be properly restrained by a seat belt seat belt",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "NY § 4.14",
+   "kind": "recall",
+   "prompt": "What restraint is required in New York for a child between ages four and seven?",
+   "options": [
+    "Safety features include, but are not limited to: blind spot warning, back up camera, forward collision warning, automatic emergency braking, lane keeping assistance, and active parking assist",
+    "A child between the age of two (2) and seven (7) must be restrained in an appropriate federally approved child restraint system (commonly referred to as a booster seat) used with lap and shoulder belt",
+    "A child between the age of four (4) and seven (7) must be restrained in an appropriate federally approved child restraint system (commonly referred to as a booster seat) used with lap and shoulder belt",
+    "A child between the age of six (6) and seven (7) must be restrained in an appropriate federally approved child restraint system (commonly referred to as a booster seat) used with lap and shoulder belt"
+   ],
+   "correct_idx": 2,
+   "answer": "A child between the age of four (4) and seven (7) must be restrained in an appropriate federally approved child restraint system (commonly referred to as a booster seat) used with lap and shoulder belt",
+   "quote": "A child between the age of four (4) and seven\n(7) must be restrained in an appropriate\nfederally approved child restraint system\n(commonly referred to as a booster seat) used\nwith lap and shoulder belt.",
+   "chip": "NY § 4.14 The driver must make sure that each passenger under the age of sixteen (16) is properly",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "NY § 4.15",
+   "kind": "recall",
+   "prompt": "What restraint is required in New York for passengers between ages eight and fifteen?",
+   "options": [
+    "Road tests are given on city streets, but you should practice on expressways and other types of highways as well",
+    "All other passengers between the ages of four (4) and fifteen (15) must be properly restrained by a seat belt, one person per belt",
+    "All other passengers between the ages of eight (8) and fifteen (15) must be properly restrained by a seat belt, one person per belt",
+    "All other passengers between the ages of twelve (12) and fifteen (15) must be properly restrained by a seat belt, one person per belt"
+   ],
+   "correct_idx": 2,
+   "answer": "All other passengers between the ages of eight (8) and fifteen (15) must be properly restrained by a seat belt, one person per belt",
+   "quote": "eight (8) and fifteen (15) must be properly\nrestrained by a seat belt, one person per\nbelt.",
+   "chip": "NY § 4.15 All other passengers between the ages of eight (8) and fifteen (15) must be properly",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "NY § 4.21",
+   "kind": "recall",
+   "prompt": "What is the yield-at-entry rule at a roundabout?",
+   "options": [
+    "The largest vehicle enters first",
+    "Approaching vehicles must wait for a gap in traffic before entering",
+    "Entering vehicles always have the right-of-way",
+    "Vehicles inside must stop for entering vehicles"
+   ],
+   "correct_idx": 1,
+   "answer": "Approaching vehicles must wait for a gap in traffic before entering",
+   "quote": "Roundabouts follow the \"yield-at-entry\" rule in\nwhich approaching vehicles must wait for a gap in\nthe circulating flow before entering the circle.",
+   "chip": "NY § 4.21 This image represents a common roundabout design",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "NY § 4.32",
+   "kind": "recall",
+   "prompt": "What fine and point penalty can apply for a first hand-held cell phone offense in New York?",
+   "options": [
+    "If your vehicle has anti-lock brakes (ABS), keep your foot with even pressure on the brake pedal",
+    "Look behind you over both shoulders to make sure you will not interfere with pedestrians or oncoming traffic",
+    "For a first offense, you could be required to pay a fine up to $200 and receive five license points",
+    "For a first offense, you could be required to pay a fine up to $350 and receive five license points"
+   ],
+   "correct_idx": 2,
+   "answer": "For a first offense, you could be required to pay a fine up to $200 and receive five license points",
+   "quote": "For a first offense,\nyou could be required to pay a fine up to $200\nand receive five license points.",
+   "chip": "NY § 4.32 A driver can become distracted from safe driving by use of a mobile telephone (like a cellular telephone)",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "NY § 4.47",
+   "kind": "recall",
+   "prompt": "After stopping at a STOP sign with another vehicle approaching, what must a New York driver do?",
+   "options": [
+    "As your vehicle decreases speed, you can also shift into a lower gear",
+    "Do not go across the tracks until the lights and bell have stopped and the crossing gates are completely up",
+    "As part of the application, you must provide your Social Security number",
+    "You must quickly make a decision whether it is safe to go through the intersection"
+   ],
+   "correct_idx": 3,
+   "answer": "You must quickly make a decision whether it is safe to go through the intersection",
+   "quote": "You must quickly make a decision\nwhether it is safe to go through the intersection.",
+   "chip": "NY § 4.47 During each mile you drive, you make hundreds of decisions hundreds of decisions",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "NY § 5.1",
+   "kind": "recall",
+   "prompt": "After a New York driver license revocation period ends, how do you obtain a new license?",
+   "options": [
+    "You must submit the form, Notification of Military Service (MV-75), available from the DMV website (search under Forms) or at any motor vehicle office",
+    "If an aggressive driver is involved in a crash, stop a safe distance from the crash scene",
+    "To get a new license, you must re-apply to the Department of Motor Vehicles (DMV) once the revocation period is over",
+    "Turn the wheels toward the curb or side of the road, so they will keep your vehicle from heading into traffic"
+   ],
+   "correct_idx": 2,
+   "answer": "To get a new license, you must re-apply to the Department of Motor Vehicles (DMV) once the revocation period is over",
+   "quote": "To get a new license, you\nmust re-apply to the Department of Motor\nVehicles (DMV) once the revocation period is\nover.",
+   "chip": "NY § 5.1 If you commit a serious traffic violation or several violations that are less",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "NY § 5.6",
+   "kind": "recall",
+   "prompt": "In current usage, what term is frequently used instead of “accident” for traffic collisions?",
+   "options": [
+    "Crash",
+    "Mishap",
+    "Incident",
+    "Occurrence"
+   ],
+   "correct_idx": 0,
+   "answer": "Crash",
+   "quote": "At this time, except where required by law,\nthe term \"accident\" is frequently replaced by\n\"crash.\" This is because a \"crash\" can normally be\nprevented.",
+   "chip": "NY § 5.6 Traffic Crashes",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "NY § 5.8",
+   "kind": "recall",
+   "prompt": "What driver-responsibility assessment follows a covered drugged-driving conviction or chemical-test refusal?",
+   "options": [
+    "$125 each year for five years",
+    "$250 each year for three years",
+    "$500 one time only",
+    "$100 each year for two years"
+   ],
+   "correct_idx": 1,
+   "answer": "$250 each year for three years",
+   "quote": "cohol combined with drugs, or if you refused to\nsubmit to a chemical test, you will be required to\npay a driver responsibility assessment of $250\neach year for the next three years.",
+   "chip": "NY § 5.8 Driving While Ability Impaired by Drugs, DWAI-al-cohol combined with drugs",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "NY § 5.9",
+   "kind": "recall",
+   "prompt": "How many insurance cards must be presented when registering a vehicle?",
+   "options": [
+    "Two cards",
+    "No cards",
+    "Three cards",
+    "One card"
+   ],
+   "correct_idx": 3,
+   "answer": "One card",
+   "quote": "You must present one card\nwhen you register your vehicle.",
+   "chip": "NY § 5.9 Proof of Insurance",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "NY § 5.11",
+   "kind": "recall",
+   "prompt": "What must a driver understand to prevent many intersection crashes?",
+   "options": [
+    "Only how to accelerate smoothly",
+    "Only how to use high beams",
+    "Right-of-way rules and how to make correct turns",
+    "The names of all intersection types"
+   ],
+   "correct_idx": 2,
+   "answer": "Right-of-way rules and how to make correct turns",
+   "quote": "To prevent this type\nof crash, you must understand the right-of-way\nrules and how to make correct turns.",
+   "chip": "NY § 5.11 Most traffic crashes occur at intersections when a driver makes",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "NY § 5.12",
+   "kind": "recall",
+   "prompt": "What aggressive-driving behavior is illegal?",
+   "options": [
+    "Signaling before changing lanes",
+    "Endangering, threatening, or assaulting another person",
+    "Using the horn to warn of danger",
+    "Driving exactly at the speed limit"
+   ],
+   "correct_idx": 1,
+   "answer": "Endangering, threatening, or assaulting another person",
+   "quote": "To endanger, threaten or\nassault another person is illegal.",
+   "chip": "NY § 5.12 Aggressive driving generally involves the violation of a traffic safety law",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "NY § 5.20",
+   "kind": "recall",
+   "prompt": "How many drinks can raise your BAC to illegal levels for driving in New York?",
+   "options": [
+    "It takes only a few drinks to increase your BAC to levels at which it is illegal to drive",
+    "You might have to turn the wheel left and right several times to get your vehicle completely controlled",
+    "It takes only a few drinks to decrease your BAC to levels at which it is illegal to drive",
+    "If you are tired when driving you are slower to react, and not as aware as you should be and your judgment will be impaired"
+   ],
+   "correct_idx": 0,
+   "answer": "It takes only a few drinks to increase your BAC to levels at which it is illegal to drive",
+   "quote": "to levels at which it is illegal to drive.",
+   "chip": "NY § 5.20 It takes only a few drinks to increase your BAC to levels at which it is illegal to drive",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "NY § 5.32",
+   "kind": "recall",
+   "prompt": "What must a driver pay to be re-licensed after a first Zero Tolerance suspension?",
+   "options": [
+    "No fee if the driver completes a course",
+    "A $100 suspension termination fee and a $125 civil penalty",
+    "A $250 civil penalty only",
+    "A $50 termination fee only"
+   ],
+   "correct_idx": 1,
+   "answer": "A $100 suspension termination fee and a $125 civil penalty",
+   "quote": "The driver then must pay a $100 suspension termination fee and a $125 civil penalty to\nbe re-licensed.",
+   "chip": "NY § 5.32 The legal purchase and possession age for beverages containing alcohol in New York State",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0079",
+   "unit_id": "NY § 5.33",
+   "kind": "recall",
+   "prompt": "After an alcohol or drug license revocation in New York, how is your license reinstated?",
+   "options": [
+    "Lines that separate traffic that moves in opposite directions are yellow",
+    "Have problems corrected by a qualified mechanic as soon as possible",
+    "In most emergencies, you will have a second or two to think before you act",
+    "You must reapply for your license and may have to pass a test"
+   ],
+   "correct_idx": 3,
+   "answer": "You must reapply for your license and may have to pass a test",
+   "quote": "You must reapply for your license and may have to pass a test.",
+   "chip": "NY § 5.33 It is a traffic infraction for a driver or passenger in a motor vehicle on a public highway",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0080",
+   "unit_id": "NY § 5.46",
+   "kind": "recall",
+   "prompt": "What challenging driving situations does New York say a safe driver must learn to handle?",
+   "options": [
+    "To be a good and safe driver, you must learn how to drive on expressways, at night, in bad weather and when an emergency occurs",
+    "If you see a train coming, wait until it passes, and then cross the tracks when it is safe to do so",
+    "Be alert for traffic heading toward you from the left and from the lane you are about to go across",
+    "If you drive slower than the minimum speed you can interfere with the traffic flow and create a dangerous condition"
+   ],
+   "correct_idx": 0,
+   "answer": "To be a good and safe driver, you must learn how to drive on expressways, at night, in bad weather and when an emergency occurs",
+   "quote": "To be a\ngood and safe driver, you must learn how to drive\non expressways, at night, in bad weather and\nwhen an emergency occurs.",
+   "chip": "NY § 5.46 Even under the best conditions, driving requires your full attention and your best judgment",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0081",
+   "unit_id": "NY § 5.51",
+   "kind": "recall",
+   "prompt": "What do flashing red lights, lowered crossing gates, or a bell at a railroad crossing mean?",
+   "options": [
+    "Slow down and cross carefully",
+    "Proceed if the gate has not fully lowered",
+    "Stop only if a train is visible",
+    "Stop at least 15 feet from the tracks"
+   ],
+   "correct_idx": 3,
+   "answer": "Stop at least 15 feet from the tracks",
+   "quote": "lights, lowered\ncrossing gates\nand/or a bell at a\nrailroad crossing\nindicate that you\nmust stop, at least\n15 feet (5 m) from\nthe tracks.",
+   "chip": "NY § 5.51 Flashing red lights lowered crossing gates and/or a bell at a railroad crossing",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0082",
+   "unit_id": "NY § 5.54",
+   "kind": "recall",
+   "prompt": "Which vehicles must stop at all railroad crossings?",
+   "options": [
+    "School buses, buses carrying passengers, and vehicles with explosive or flammable cargo",
+    "Only empty school buses",
+    "Only vehicles hauling gasoline",
+    "Only commercial trucks over 26,000 pounds"
+   ],
+   "correct_idx": 0,
+   "answer": "School buses, buses carrying passengers, and vehicles with explosive or flammable cargo",
+   "quote": "buses with passengers on board and vehicles\nwith explosives or flammable cargo must stop at\nall railroad crossings.",
+   "chip": "NY § 5.54 School buses with or without passengers, other buses with passengers on board and vehicles",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0083",
+   "unit_id": "NY § 5.63",
+   "kind": "recall",
+   "prompt": "How must vehicle fog or driving lights be adjusted and operated in New York?",
+   "options": [
+    "If you are to purchase a vehicle that is registered or titled out-of-state, contact a DMV Call Center for more information",
+    "If you do, the other driver may suddenly recover and pull back into that lane, causing a head-on collision",
+    "Motorcycles are smaller than other vehicles, and they may seem to \"blend in.\" Numbers help tell the story:",
+    "Any fog or driving lights your vehicle has must be arranged, adjusted or operated to avoid dangerous glare to other drivers"
+   ],
+   "correct_idx": 3,
+   "answer": "Any fog or driving lights your vehicle has must be arranged, adjusted or operated to avoid dangerous glare to other drivers",
+   "quote": "Any fog or driving lights your\nvehicle has must be arranged, adjusted or operated to avoid dangerous glare to other drivers.",
+   "chip": "NY § 5.63 You should also dim your lights for pedestrians who approach",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0084",
+   "unit_id": "NY § 5.86",
+   "kind": "recall",
+   "prompt": "What should New York drivers understand when sharing the road with diverse road users?",
+   "options": [
+    "You should know how to safely manage the problems they can present and understand the special rules they must obey",
+    "Make sure the windshield washer reservoir is filled with a cleaning solution that resists freezing",
+    "Inspection stations have yellow and black \"Official Motor Vehicle Inspection Station\" signs",
+    "If you are eligible for point reduction, as many as four (4) points can be reduced from your driving record"
+   ],
+   "correct_idx": 0,
+   "answer": "You should know how to safely manage the problems they can present and understand the special rules they must obey",
+   "quote": "You should know how to safely manage\nthe problems they can present and understand\nthe special rules they must obey.",
+   "chip": "NY § 5.86 As a driver, you must learn to safely share the road with a variety",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0085",
+   "unit_id": "NY § 5.93",
+   "kind": "recall",
+   "prompt": "When there is no traffic control signal in New York, when must drivers yield to pedestrians?",
+   "options": [
+    "If you do not do this, you may have to pay a civil penalty for each day the vehicle was not insured or your vehicle registration can be suspended",
+    "To pass the written test, you must correctly answer at least 14 of the 20 questions asked, but you must correctly answer two of the four questions about road signs",
+    "When there is no traffic control signal, drivers must yield the right-of-way to pedestrians, particularly if a pedestrian is in a crosswalk, or there is potential danger to the pedestrian",
+    "Stop, check again for other traffic, then turn your steering wheel all the way to the left and pull forward to complete your turn when it is safe"
+   ],
+   "correct_idx": 2,
+   "answer": "When there is no traffic control signal, drivers must yield the right-of-way to pedestrians, particularly if a pedestrian is in a crosswalk, or there is potential danger to the pedestrian",
+   "quote": "When there is no traffic control signal,\ndrivers must yield the right-of-way to\npedestrians, particularly if a pedestrian is in\na crosswalk, or there is potential danger to\nthe pedestrian.",
+   "chip": "NY § 5.93 For maximum visibility, keep your windshield clean and headlights",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0086",
+   "unit_id": "NY § 5.94",
+   "kind": "recall",
+   "prompt": "What should New York drivers expect regarding pedestrians with disabilities crossing the street?",
+   "options": [
+    "What some lane lines indicate: One broken line: You can pass other vehicles or change lanes if you can do so safely without interfering with traffic",
+    "You must show additional proof of name and date of birth (see \"Applying for your First License\"), and provide your social security number",
+    "When overtaking a bicyclist from behind, the law requires you to pass on the left at a safe distance until the bicycle has been cleared",
+    "Expect that someone may be entering the roadway or crossing the street who may not see or hear you, including persons with hearing, sight, or mobility disabilities"
+   ],
+   "correct_idx": 3,
+   "answer": "Expect that someone may be entering the roadway or crossing the street who may not see or hear you, including persons with hearing, sight, or mobility disabilities",
+   "quote": "roadway or crossing the street that may not\nsee or hear you - expect that there may\nbe persons with disabilities who may have\nhearing, sight or mobility challenges in and\naround crossings.",
+   "chip": "NY § 5.94 Expect that someone may be entering the roadway or crossing the street that may not see",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0087",
+   "unit_id": "NY § 5.98",
+   "kind": "recall",
+   "prompt": "When are New York bicyclists NOT required to stay to the right side of the road?",
+   "options": [
+    "If the document is not in English, a certified translation by the embassy or consulate of the issuing country is required",
+    "An air pocket can form there as the weight of the engine pulls the vehicle down front first",
+    "When they prepare for a left turn or must move left to avoid hazards, cyclists do not have to remain to the right",
+    "Example: You are stopped at a stop sign and you are going to go straight through the intersection"
+   ],
+   "correct_idx": 2,
+   "answer": "When they prepare for a left turn or must move left to avoid hazards, cyclists do not have to remain to the right",
+   "quote": "When they prepare for a\nleft turn or must move left to avoid hazards,\ncyclists do not have to remain to the right.",
+   "chip": "NY § 5.98 Be aware that the bicyclist near or in front of you can react to road hazards like",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0088",
+   "unit_id": "NY § 5.99",
+   "kind": "recall",
+   "prompt": "What bicycle helmet rule applies to adults in New York?",
+   "options": [
+    "Adults must obey any local laws or regulations about helmet use",
+    "When approaching unmarked, or passive, grade crossings, slow down and be prepared to stop",
+    "You are within 100 feet (30 m) of a railroad crossing on a two-way roadway",
+    "If a vehicle is in the blind spot, you may not see it in your mirrors"
+   ],
+   "correct_idx": 0,
+   "answer": "Adults must obey any local laws or regulations about helmet use",
+   "quote": "Adults must obey any\nlocal laws or regulations about helmet use.",
+   "chip": "NY § 5.99 Never ride on a sidewalk if it is prohibited by local laws local laws",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0089",
+   "unit_id": "NY § 5.101",
+   "kind": "recall",
+   "prompt": "What reflectors must a bicycle sold by a New York dealer be equipped with?",
+   "options": [
+    "For a used vehicle, proof of ownership is the previous owner's Certificate of Title (MV-999), the correct odometer and salvage disclosure statement and the dealer's Certificate of Sale (MV-50)",
+    "The balance of the vehicle will allow it to continue going straight, but a sudden change in speed could send it out of control",
+    "A bicycle sold by a dealer must have wide-angle, spoke-mounted reflectors or reflective tires, a wide-angle rear reflector and pedal reflectors",
+    "Bicyclists must also obey the rules of the road the same as a motor vehicle driver but as a driver you must anticipate that they will not follow the rules of the road"
+   ],
+   "correct_idx": 2,
+   "answer": "A bicycle sold by a dealer must have wide-angle, spoke-mounted reflectors or reflective tires, a wide-angle rear reflector and pedal reflectors",
+   "quote": "A bicycle sold by\na dealer must have wide-angle, spoke-mounted\nreflectors or reflective tires, a wide-angle rear\nreflector and pedal reflectors.",
+   "chip": "NY § 5.101 A bicycle driven on public highways must have adequate brakes and a horn or bell",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0090",
+   "unit_id": "NY § 5.103",
+   "kind": "recall",
+   "prompt": "What may drivers not do in dedicated bicycle lanes and cycle tracks?",
+   "options": [
+    "Use them when traffic is heavy",
+    "Enter them to turn right in every case",
+    "Stop only when bicyclists are visible",
+    "Operate a motor vehicle in those spaces"
+   ],
+   "correct_idx": 3,
+   "answer": "Operate a motor vehicle in those spaces",
+   "quote": "Drivers are\nprohibited from operating in these dedicated\nspaces and must be aware of how bicyclists\noperate in and around these spaces.",
+   "chip": "NY § 5.103 Learn to recognize designated bicycle lanes bike boxes",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0091",
+   "unit_id": "NY § 5.104",
+   "kind": "recall",
+   "prompt": "What is a bike box?",
+   "options": [
+    "A marked intersection area ahead of where traffic must stop",
+    "A bicycle-only parking lane",
+    "A painted lane behind the stop line",
+    "A rack for carrying bicycles on vehicles"
+   ],
+   "correct_idx": 0,
+   "answer": "A marked intersection area ahead of where traffic must stop",
+   "quote": "Bike Box - a marked area at an intersection,\nahead of where traffic is required to stop.",
+   "chip": "NY § 5.104 Bicycle lane - a marked lane dedicated for use by bicycles use by bicycles use by bicycles",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0092",
+   "unit_id": "NY § 5.108",
+   "kind": "recall",
+   "prompt": "What traffic rights and responsibilities do New York motorcyclists have?",
+   "options": [
+    "If you run \"down the track,\" in the same direction as the train, you can be hit with debris when the train hits your vehicle",
+    "The penalty for a first conviction is a fine up to $150, a mandatory surcharge, a crime victim assistance fee, and possible imprisonment of 15 days",
+    "Motorcyclists have the same rights and responsibilities as drivers of other vehicles, and must follow the same traffic laws",
+    "Your learner permit or junior license (Class M or MJ) does not allow you to carry any passenger except your supervising driver"
+   ],
+   "correct_idx": 2,
+   "answer": "Motorcyclists have the same rights and responsibilities as drivers of other vehicles, and must follow the same traffic laws",
+   "quote": "responsibilities as drivers of other vehicles, and\nmust follow the same traffic laws as pedestrians,\nbicyclists and skaters.",
+   "chip": "NY § 5.108 Motorcyclists have the same rights and responsibilities as drivers",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0094",
+   "unit_id": "NY § 5.110",
+   "kind": "recall",
+   "prompt": "What should you do when there is a crash involving a motorcycle and another vehicle and another vehicle?",
+   "options": [
+    "Though motorcyclists are required to wear approved helmets and goggles or a face shield, motorcycles themselves do not offer the rider the protections that you have with other types of vehicles",
+    "If you are a new resident licensed in a country other than Canada, you must pass the vision test, complete the safe driving course, turn in your foreign license, and pass a written and road test",
+    "Your supervising driver must have a driver license valid to operate the same class motorcycle or moped you are driving, and must exercise general supervision and control by remaining within one-quarter mile",
+    "When your vehicle is registered, you will get vehicle plates, a registration document and a registration sticker for the windshield or vehicle plates"
+   ],
+   "correct_idx": 0,
+   "answer": "Though motorcyclists are required to wear approved helmets and goggles or a face shield, motorcycles themselves do not offer the rider the protections that you have with other types of vehicles",
+   "quote": "Though motorcyclists are required to wear approved helmets and goggles or\na face shield, motorcycles themselves do not offer\nthe rider the protections that you have with other\ntypes of vehicles.",
+   "chip": "NY § 5.110 When there is a crash involving a motorcycle and another vehicle and another vehicle",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0095",
+   "unit_id": "NY § 5.113",
+   "kind": "recall",
+   "prompt": "Why must New York drivers check carefully for motorcycles before merging into a lane?",
+   "options": [
+    "The other driver cannot see your car and your view of other traffic will be blocked",
+    "You may not see a motorcycle that is driving in the left portion of the lane you intend to merge into",
+    "Place your hands on opposite sides of the steering wheel, at the 3 and 9 clock positions, to keep them away if the air bag engages",
+    "Avoid alcohol and medications (over-thecounter and prescribed) that may impair performance"
+   ],
+   "correct_idx": 1,
+   "answer": "You may not see a motorcycle that is driving in the left portion of the lane you intend to merge into",
+   "quote": "You\nmay not see a motorcycle that is driving\nin the left portion of the lane you intend to\nmerge into.",
+   "chip": "NY § 5.113 Motorcycles may not take up the entire lane because they are not as wide as other vehicles",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0096",
+   "unit_id": "NY § 5.124",
+   "kind": "recall",
+   "prompt": "What eye protection must motorcyclists wear?",
+   "options": [
+    "Only a windshield with no glasses",
+    "Approved eye protection conforming to equipment regulations",
+    "Any dark sunglasses regardless of standard",
+    "Eye protection only after sunset"
+   ],
+   "correct_idx": 1,
+   "answer": "Approved eye protection conforming to equipment regulations",
+   "quote": "The eye protection must be manufactured in conformity with the regulations\nissued by the Vehicle Equipment Safety Commission (VESC-8).",
+   "chip": "NY § 5.124 Moped Operators",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0097",
+   "unit_id": "NY § 5.125",
+   "kind": "recall",
+   "prompt": "Where are mopeds prohibited from operating in New York?",
+   "options": [
+    "Even if your vehicle has good traction in ice and snow, other drivers will travel with caution",
+    "If the form is not completed by the seller, you will be charged sales tax based on the current fair market value of the vehicle",
+    "Mopeds are not permitted on expressways or other controlled access highways unless posted signs permit it",
+    "If you move to the correct lane at first notice, you will drive in a calmer, more efficient, and safe manner"
+   ],
+   "correct_idx": 2,
+   "answer": "Mopeds are not permitted on expressways or other controlled access highways unless posted signs permit it",
+   "quote": "Mopeds are\nnot permitted on expressways or other controlled\naccess highways unless posted signs permit it.",
+   "chip": "NY § 5.125 Class B and C mopeds can be driven only in the right lane",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0098",
+   "unit_id": "NY § 5.135",
+   "kind": "recall",
+   "prompt": "Why is it dangerous to stay alongside a large truck making a wide right turn in New York?",
+   "options": [
+    "You may not be visible to the driver in the wide area the truck needs for making a turn",
+    "Vehicles with a gross vehicle weight rating (GVWR) more than 8,500 pounds are subject to a Diesel fuel emissions inspection",
+    "The driver then must pay a $100 suspension termination fee and a $125 civil penalty to be re-licensed",
+    "The test is given at participating high schools across New York State"
+   ],
+   "correct_idx": 0,
+   "answer": "You may not be visible to the driver in the wide area the truck needs for making a turn",
+   "quote": "You may\nnot be visible to the driver in the wide area\nthe truck needs for making a turn.",
+   "chip": "NY § 5.135 Because trucks make wide right turns, they move to the left before they turn right",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0099",
+   "unit_id": "NY § 5.138",
+   "kind": "recall",
+   "prompt": "What visual misjudgment can occur when viewing a large truck from a distance?",
+   "options": [
+    "If your vehicle did not pass, the inspector will give you a rejection notice",
+    "A work area speed limit as low as 25 MPH (40 km/h) can be posted",
+    "You must show your insurance identification card if requested",
+    "Also, from a distance it may not appear to be as large as it really is"
+   ],
+   "correct_idx": 3,
+   "answer": "Also, from a distance it may not appear to be as large as it really is",
+   "quote": "Also, from a distance it may not appear to be as large as it really\nis.",
+   "chip": "NY § 5.138 Its larger size will often make it appear to move at a slower speed than it really",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0100",
+   "unit_id": "NY § 5.140",
+   "kind": "recall",
+   "prompt": "What emblem must be displayed on the back of a slow-moving vehicle?",
+   "options": [
+    "A reflective orange triangle",
+    "A red rectangular reflector",
+    "A blue circular sign",
+    "A white diamond-shaped placard"
+   ],
+   "correct_idx": 0,
+   "answer": "A reflective orange triangle",
+   "quote": "The \"slow-moving vehicle\" symbol, a reflective\norange triangle, must be displayed on the back\nof vehicles drawn by animals, most farm vehicles, and construction equipment.",
+   "chip": "NY § 5.140 Slow-Moving Vehicles",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0101",
+   "unit_id": "NY § 5.142",
+   "kind": "recall",
+   "prompt": "What must snowmobile operators do before crossing a roadway?",
+   "options": [
+    "Yield only to large trucks",
+    "Stop and yield to traffic",
+    "Stop only at signalized crossings",
+    "Cross at normal road speed"
+   ],
+   "correct_idx": 1,
+   "answer": "Stop and yield to traffic",
+   "quote": "Before they cross,\nthey must come to a stop and yield to traffic.",
+   "chip": "NY § 5.142 Snowmobiles",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0102",
+   "unit_id": "NY § 5.144",
+   "kind": "recall",
+   "prompt": "How should a driver approach or pass a horse being ridden or led along a road?",
+   "options": [
+    "Quickly before the horse can react",
+    "While sounding the horn repeatedly",
+    "At an acceptable speed and distance from the horse",
+    "Close enough for the rider to hear instructions"
+   ],
+   "correct_idx": 2,
+   "answer": "At an acceptable speed and distance from the horse",
+   "quote": "You must drive at an acceptable speed and\nat an acceptable distance away from the horse.",
+   "chip": "NY § 5.144 The law requires you to be careful when you approach a horse being ridden or walked along",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0103",
+   "unit_id": "NY § 5.146",
+   "kind": "recall",
+   "prompt": "If you are in a crash, what must you do?",
+   "options": [
+    "The longer it takes them to stop",
+    "Stop",
+    "STEADY YELLOW: Be prepared to stop",
+    "Allow more time for overseas mail"
+   ],
+   "correct_idx": 1,
+   "answer": "Stop",
+   "quote": "If you are in a crash, you must stop.",
+   "chip": "NY § 5.146 At The Scene",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0104",
+   "unit_id": "NY § 5.147",
+   "kind": "recall",
+   "prompt": "In New York, what must you do if you damage a parked vehicle or injure a domestic animal?",
+   "options": [
+    "The effects of alcohol consumption can begin long before you become intoxicated or even legally impaired and begin with the first drink",
+    "Blood alcohol content (BAC) is the percentage of alcohol in your blood and is normally determined by a chemical test of breath, blood, urine or saliva",
+    "If a parked vehicle or property different from a vehicle is damaged or if a domestic animal is injured, you must try to find the owner or notify the police",
+    "Your learner permit or junior license (Class M or MJ) does not allow you to carry any passenger except your supervising driver"
+   ],
+   "correct_idx": 2,
+   "answer": "If a parked vehicle or property different from a vehicle is damaged or if a domestic animal is injured, you must try to find the owner or notify the police",
+   "quote": "If a parked vehicle or property different\nfrom a vehicle is damaged or if a domestic animal\nis injured, you must try to find the owner or notify\nthe police.",
+   "chip": "NY § 5.147 It is a criminal violation to leave the scene of an incident that involves a fatality",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0105",
+   "unit_id": "NY § 5.149",
+   "kind": "recall",
+   "prompt": "If you must move an injured person, what must you do?",
+   "options": [
+    "The driver can face a fine of up to $50 if they fail to buckle up",
+    "You should also know that the ability to see well at night decreases with age",
+    "Keep the back and neck as straight as possible",
+    "The chance of being involved in a traffic crash will increase"
+   ],
+   "correct_idx": 2,
+   "answer": "Keep the back and neck as straight as possible",
+   "quote": "If you must\nmove an injured person, keep the back and\nneck as straight as possible.",
+   "chip": "NY § 5.149 Do not move an injured person unless it becomes necessary because of fire or another life",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0106",
+   "unit_id": "NY § 5.151",
+   "kind": "recall",
+   "prompt": "What should you do when you report a crash or incident to your insurance company insurance company?",
+   "options": [
+    "You must file a report with DMV within 10 days of the event",
+    "You must file a report with DMV within 20 days of the event",
+    "When traffic permits, you can move out of the left lane",
+    "The other driver can take this as being challenged"
+   ],
+   "correct_idx": 0,
+   "answer": "You must file a report with DMV within 10 days of the event",
+   "quote": "You must file a report with\nDMV within 10 days of the event.",
+   "chip": "NY § 5.151 When you report a crash or incident to your insurance company insurance company",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0107",
+   "unit_id": "NY § 5.154",
+   "kind": "recall",
+   "prompt": "Even when driving a vehicle with advanced driver-assistance safety features, what must you do?",
+   "options": [
+    "You must be in the correct lane before you reach the solid line that separates the lanes",
+    "You must remain engaged and always focused on the driving task",
+    "On a bright day, sunglasses can reduce glare and eye fatigue",
+    "You should stop at least 20 feet (6 m) away from the bus"
+   ],
+   "correct_idx": 1,
+   "answer": "You must remain engaged and always focused on the driving task",
+   "quote": "You must remain engaged and always\nfocused on the driving task.",
+   "chip": "NY § 5.154 Safety features are meant to assist you in the driving",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0108",
+   "unit_id": "NY § 6.0",
+   "kind": "recall",
+   "prompt": "Why must drivers use extra caution at night?",
+   "options": [
+    "Visibility is reduced",
+    "Headlights are optional at night",
+    "Traffic laws change after sunset",
+    "Roads are always less crowded"
+   ],
+   "correct_idx": 0,
+   "answer": "Visibility is reduced",
+   "quote": "At night, you must use extra caution to\nmake up for reduced visibility.",
+   "chip": "NY § 6.0 Night Driving",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0109",
+   "unit_id": "NY § 6.5",
+   "kind": "recall",
+   "prompt": "What requirement applies to fog lights in New York?",
+   "options": [
+    "They may replace headlights in all conditions",
+    "They may be any color the owner chooses",
+    "They must be correctly installed and of an approved type",
+    "They are prohibited on passenger vehicles"
+   ],
+   "correct_idx": 2,
+   "answer": "They must be correctly installed and of an approved type",
+   "quote": "In New York State, all fog lights must be\ncorrectly installed and of a type approved by the\nCommissioner of DMV.",
+   "chip": "NY § 6.5 Some vehicles have front fog lights or front and back fog lights",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0110",
+   "unit_id": "NY § 6.8",
+   "kind": "recall",
+   "prompt": "Before driving in ice or snow in New York, what must you do first?",
+   "options": [
+    "First clear the ice and snow from your vehicle",
+    "Keep the interior roof light off and dim the dashboard lights",
+    "Workers and work vehicles can be on or near your driving lane",
+    "You must stop and wait for the vehicle to pass before you enter the street"
+   ],
+   "correct_idx": 0,
+   "answer": "First clear the ice and snow from your vehicle",
+   "quote": "If you must drive, first clear the ice\nand snow from your vehicle.",
+   "chip": "NY § 6.8 Driving in Ice or Snow",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0111",
+   "unit_id": "NY § 6.10",
+   "kind": "recall",
+   "prompt": "If you are in a traffic crash, what must you do?",
+   "options": [
+    "Because driving \"under the influence\" is so dangerous, the penalties for alcohol or drugrelated violations are tough and enforcement is important",
+    "If you are arrested for an alcohol or drug related violation, the police officer will likely request that you submit to a chemical test (breath test analyzer)",
+    "Be ready to act in a responsible manner at the scene and obey the law when you report the incident",
+    "Leave enough room between your vehicle and the one ahead so you can stop safely if the other vehicle stops suddenly"
+   ],
+   "correct_idx": 2,
+   "answer": "Be ready to act in a responsible manner at the scene and obey the law when you report the incident",
+   "quote": "If you are in a traffic crash, you must be\nready to act in a responsible manner at the scene\nand obey the law when you report the incident.",
+   "chip": "NY § 6.10 Where are you likely to find an ATV, snow-mobile or horse rider",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0112",
+   "unit_id": "NY § 8.1",
+   "kind": "recall",
+   "prompt": "What must you do to change a New York junior license to a senior license?",
+   "options": [
+    "If that does not help, use your emergency if you can apply it gradually- but use it gently",
+    "One of these lights must be visible from at least 200 feet (60 m) away on each side",
+    "If you were to turn left, you would have to yield to vehicles that approach from both directions",
+    "You must return your certificate and junior license to receive the senior license"
+   ],
+   "correct_idx": 3,
+   "answer": "You must return your certificate and junior license to receive the senior license",
+   "quote": "You must return your certificate and junior\nlicense to receive the senior license.",
+   "chip": "NY § 8.1 Changing a Junior License to a Senior License",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0113",
+   "unit_id": "NY § 8.4",
+   "kind": "recall",
+   "prompt": "How soon must a new New York resident obtain a New York vehicle registration?",
+   "options": [
+    "Within 10 days of establishing residence",
+    "Only when the old registration expires",
+    "Within 90 days of establishing residence",
+    "Within 30 days of establishing residence"
+   ],
+   "correct_idx": 3,
+   "answer": "Within 30 days of establishing residence",
+   "quote": "A new resident\nof the state must get a New York registration\nwithin 30 days of establishing residence.",
+   "chip": "NY § 8.4 A registration allows a vehicle to be driven on public roads and highways",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0114",
+   "unit_id": "NY § 8.5",
+   "kind": "recall",
+   "prompt": "What identity documents must you present when applying for New York vehicle registration?",
+   "options": [
+    "Distracted driving can cause crashes, resulting in injury, death, or property damage",
+    "You must also present proof of name (6 points) and proof of date of birth",
+    "You must also present proof of name (3 points) and proof of date of birth",
+    "When you pass the road test, you will be issued a Junior License (Class DJ or MJ)"
+   ],
+   "correct_idx": 1,
+   "answer": "You must also present proof of name (6 points) and proof of date of birth",
+   "quote": "You must also present proof of name (6 points)\nand proof of date of birth.",
+   "chip": "NY § 8.5 To apply for registration, you must complete a Vehicle Registration/Title Application (MV-82)",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0115",
+   "unit_id": "NY § 8.8",
+   "kind": "recall",
+   "prompt": "For which vehicles is the New York damage disclosure statement NOT required?",
+   "options": [
+    "For information about how points are assessed, see \"The Point System\" in this chapter",
+    "The damage disclosure statement is not required for vehicles six model years old or older",
+    "The damage disclosure statement is not required for vehicles nine model years old or older",
+    "The damage disclosure statement is not required for vehicles nine model years old or younger"
+   ],
+   "correct_idx": 2,
+   "answer": "The damage disclosure statement is not required for vehicles nine model years old or older",
+   "quote": "required for vehicles nine model years old\nor older.",
+   "chip": "NY § 8.8 The damage disclosure statement is not required for vehicles nine model years old",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0116",
+   "unit_id": "NY § 8.11",
+   "kind": "recall",
+   "prompt": "If you buy a vehicle from someone other than a NYS dealer, what must you do?",
+   "options": [
+    "You must also give your 5-hour Pre-Licensing Course Completion Certificate (MV-278) or have a Student Certificate of Completion (MV-285) on file",
+    "When your front wheels are opposite the back bumper of the vehicle ahead, turn the steering wheel the other way while you continue to back up",
+    "You cannot enter and use these lanes unless your vehicle complies with the occupancy or other requirements indicated by signs for the times the special conditions are in effect",
+    "The other side must be signed by the seller if the selling price is below fair market value or if the vehicle is being given as a gift from someone who is not a family member"
+   ],
+   "correct_idx": 3,
+   "answer": "The other side must be signed by the seller if the selling price is below fair market value or if the vehicle is being given as a gift from someone who is not a family member",
+   "quote": "The other\nside must be signed by the seller if the selling\nprice is below fair market value or if the vehicle is\nbeing given as a gift from someone who is not a\nfamily member.",
+   "chip": "NY § 8.11 If you purchase a vehicle from someone other than a NYS registered",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0117",
+   "unit_id": "NY § 8.16",
+   "kind": "recall",
+   "prompt": "If you have not received a renewal notice, what must you do?",
+   "options": [
+    "If the vehicle is removed from the road and not being driven, you must return the plates or you can face civil penalties or registration suspension and/or license suspension",
+    "NOTE: Higher fines, longer jail sentences, and increased license penalties (including lifetime revocation) may result from a third or subsequent conviction within 10 years",
+    "Enclose a separate note that requests the DMV to mail your registration to the other address",
+    "To register a vehicle, you must prove you own the vehicle or that the owner authorizes you to register it, that the vehicle is insured, that state and county sales taxes have been paid, and that the vehicle is inspected"
+   ],
+   "correct_idx": 2,
+   "answer": "Enclose a separate note that requests the DMV to mail your registration to the other address",
+   "quote": "If your registration must be\nsent to an address that is not the mailing address\nyou entered on the application form (MV-82),\nenclose a separate note that requests the DMV\nto mail your registration to the other address.",
+   "chip": "NY § 8.16 If you have not received a renewal notice, you may be able to renew your registration -",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0118",
+   "unit_id": "NY § 8.19",
+   "kind": "recall",
+   "prompt": "If your name has changed and you have not notified the New York DMV, what must you do?",
+   "options": [
+    "The seller must complete and you must acknowledge with your signature, the correct odometer and damage disclosure statements",
+    "Your foreign license will be returned at your request, but only after you return your New York license",
+    "The effects of alcohol consumption can begin long before you become intoxicated or even legally impaired and begin with the first drink",
+    "Visit a DMV office and show proofs of your identity"
+   ],
+   "correct_idx": 3,
+   "answer": "Visit a DMV office and show proofs of your identity",
+   "quote": "notified the DMV, you must visit a DMV office and\nshow proofs of your identity.",
+   "chip": "NY § 8.19 If your name has changed and you have not notified the DMV notified the DMV",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0119",
+   "unit_id": "NY § 8.20",
+   "kind": "recall",
+   "prompt": "Who must sign a New York vehicle registration application submitted in person?",
+   "options": [
+    "The application must be signed by the registrant, not the person who brings the form into the office",
+    "The term \"school course\" does NOT include activities or events for which no scholastic credits are given",
+    "A second violation while under age 21 requires a revocation for one year or until you reach age 21, whichever is longer",
+    "Leave enough room between your vehicle and the one ahead so you can stop safely if the other vehicle stops suddenly"
+   ],
+   "correct_idx": 0,
+   "answer": "The application must be signed by the registrant, not the person who brings the form into the office",
+   "quote": "The application must be signed\nby the registrant, not the person who brings the\nform into the office.",
+   "chip": "NY § 8.20 In person at a state or county motor vehicle office",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0120",
+   "unit_id": "NY § 8.22",
+   "kind": "recall",
+   "prompt": "What is New York's rule on motorcycle license plates when motorcycle insurance expires?",
+   "options": [
+    "Motorcycles must be insured, but you are not required to turn in the vehicle plate when your motorcycle insurance is discontinued or expires",
+    "If possible, move from the right lane when you approach the entrances to allow more room for traffic entering the expressway from the ramp",
+    "A passenger age sixteen (16) years of age or older can face a fine of up to $50 if they fail to buckle up",
+    "In New York State, all fog lights must be correctly installed and of a type approved by the Commissioner of DMV"
+   ],
+   "correct_idx": 0,
+   "answer": "Motorcycles must be insured, but you are not required to turn in the vehicle plate when your motorcycle insurance is discontinued or expires",
+   "quote": "required to turn in the vehicle plate when your\nmotorcycle insurance is discontinued or expires.",
+   "chip": "NY § 8.22 Motorcycles must be insured, but you are not required to turn in the vehicle plate",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0121",
+   "unit_id": "NY § 8.23",
+   "kind": "recall",
+   "prompt": "What must anyone who drives or permits a vehicle to be driven in New York be able to prove?",
+   "options": [
+    "That the driver is a state resident",
+    "That the vehicle passed inspection that week",
+    "That the vehicle is registered in New York",
+    "That the vehicle has acceptable liability insurance"
+   ],
+   "correct_idx": 3,
+   "answer": "That the vehicle has acceptable liability insurance",
+   "quote": "State, this includes people\nwho are not New York residents, must be able\nto prove the vehicle has acceptable liability\ninsurance, (see \"Insurance,\" above, for minimum\ninsurance coverage required).",
+   "chip": "NY § 8.23 Anyone who drives or permits a vehicle to be driven in New York",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0122",
+   "unit_id": "NY § 8.24",
+   "kind": "recall",
+   "prompt": "If you purchase a vehicle from someone who is not a NYS dealer, what must you do?",
+   "options": [
+    "Have the vehicle inspected within 10 days after you register it",
+    "If you purchase a vehicle from someone who is not a NYS dealer, you must have the vehicle inspected within 20 days after you register it",
+    "During the trip, watch for destination signs so you will not get lost, or have to turn or stop suddenly",
+    "If you purchase a vehicle from someone who is not a NYS dealer, you must have the vehicle inspected within 10 days before you register it"
+   ],
+   "correct_idx": 0,
+   "answer": "Have the vehicle inspected within 10 days after you register it",
+   "quote": "If you purchase a vehicle from\nsomeone who is not a NYS dealer, you must have\nthe vehicle inspected within 10 days after you\nregister it.",
+   "chip": "NY § 8.24 Most vehicles sold in New York State must be inspected within 30 days of the date",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0123",
+   "unit_id": "NY § 8.26",
+   "kind": "recall",
+   "prompt": "After a vehicle's first New York safety inspection, when and where must it be inspected again?",
+   "options": [
+    "Under the state's \"Zero Tolerance Law,\" a driver under age 21 will have thier license suspended for six months if found to have a BAC from .02 to .07",
+    "After the first inspection of your vehicle, it must be inspected at an official state-licensed inspection station before the expiration date on the current inspection certificate",
+    "If drivers approaching from opposite directions reach an intersection at about the same time, a driver who turns left must yield to traffic that moves straight or turns right",
+    "The letter must be marked with a date and signed by your employer, and must show the business name, address and telephone number where you work"
+   ],
+   "correct_idx": 1,
+   "answer": "After the first inspection of your vehicle, it must be inspected at an official state-licensed inspection station before the expiration date on the current inspection certificate",
+   "quote": "must be inspected at an official state-licensed\ninspection station before the expiration date on\nthe current inspection certificate.",
+   "chip": "NY § 8.26 After the first inspection of your vehicle, it must be inspected at an official",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0124",
+   "unit_id": "NY § 8.27",
+   "kind": "recall",
+   "prompt": "What does signing a New York registration renewal form certify about your vehicle?",
+   "options": [
+    "When your vehicle has decreased speed, check for traffic behind you, then turn carefully back onto the pavement",
+    "Particularly, left turns can be a very dangerous maneuver for a motor vehicle driver",
+    "Putting your signature on a registration renewal form certifies that the vehicle was inspected as required by law",
+    "An edge line that angles towards the center of the road shows that the road is narrower ahead"
+   ],
+   "correct_idx": 2,
+   "answer": "Putting your signature on a registration renewal form certifies that the vehicle was inspected as required by law",
+   "quote": "form certifies that the vehicle was inspected as\nrequired by law.",
+   "chip": "NY § 8.27 Putting your signature on a registration renewal form certifies that the vehicle was inspected as required by law",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0125",
+   "unit_id": "NY § 8.28",
+   "kind": "recall",
+   "prompt": "What repair cost threshold is required to qualify for a New York emissions inspection waiver?",
+   "options": [
+    "An attempt must be made to repair the malfunction and the cost for repairs must be at least $450",
+    "You should also know that the ability to see well at night decreases with age",
+    "An attempt must be made to repair the malfunction and the cost for repairs must be at least $650",
+    "An attempt must be made to repair the malfunction and the cost for repairs must be at most $450"
+   ],
+   "correct_idx": 0,
+   "answer": "An attempt must be made to repair the malfunction and the cost for repairs must be at least $450",
+   "quote": "An attempt must be made to repair\nthe malfunction and the cost for repairs must be\nat least $450.",
+   "chip": "NY § 8.28 After inspection, the vehicle inspector will issue a sticker for the vehicle to prove it has passed inspection",
+   "section": "vehicle"
+  }
+ ]
+}

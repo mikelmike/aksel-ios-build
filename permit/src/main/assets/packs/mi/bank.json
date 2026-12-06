@@ -1,0 +1,1970 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "mi_driver_handbook",
+ "sections": {
+  "license": 31,
+  "signs": 17,
+  "rules": 19,
+  "laws": 19,
+  "conditions": 12,
+  "freeway": 8,
+  "vehicle": 9
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "MI § 1.1",
+   "kind": "recall",
+   "prompt": "What must you do before applying for a Michigan license if your out-of-state license is suspended or revoked?",
+   "options": [
+    "Contact your previous state to clear any outstanding issues before your application for a Michigan license will be accepted",
+    "When returning to your car, have your keys ready, be aware of your surroundings and of people who appear to be in the wrong place, seem suspect or whose demeanor makes you uncomfortable",
+    "If your out-of-state driver's license is suspended or revoked, you must contact your previous state to clear any outstanding issues after your application for a Michigan license will be accepted",
+    "A restricted motorcycle endorsement (CY 3W restriction) is also issued that allows a rider to operate only three-wheeled motorcycles on Michigan roads"
+   ],
+   "correct_idx": 0,
+   "answer": "Contact your previous state to clear any outstanding issues before your application for a Michigan license will be accepted",
+   "quote": "revoked, you must contact your previous state to\nclear any outstanding issues before your application\nfor a Michigan license will be accepted.",
+   "chip": "MI § 1.1 If your out-of-state driver's license is suspended revoked you must contact your previous state to clear",
+   "section": "license"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "MI § 1.5",
+   "kind": "recall",
+   "prompt": "What tests are required for the covered Michigan license or endorsement?",
+   "options": [
+    "Only an online questionnaire",
+    "No testing if the applicant is an adult",
+    "Only a vision screening",
+    "Written knowledge tests and road tests"
+   ],
+   "correct_idx": 3,
+   "answer": "Written knowledge tests and road tests",
+   "quote": "Written knowledge\ntests and road tests are required.",
+   "chip": "MI § 1.5 Michigan licenses, designators and endorsements Operator's license",
+   "section": "license"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "MI § 1.6",
+   "kind": "recall",
+   "prompt": "How old must you be in Michigan to drive a commercial vehicle across state lines or haul placarded hazmat?",
+   "options": [
+    "You must be at most age 21 to drive a vehicle across state lines or to transport hazardous materials in amounts that require placarding",
+    "You must be at least age 18 to drive a vehicle across state lines or to transport hazardous materials in amounts that require placarding",
+    "You must be at least age 21 to drive a vehicle across state lines or to transport hazardous materials in amounts that require placarding",
+    "Under normal conditions, you apply a steady, firm push on the brake pedal to slow and stop your vehicle"
+   ],
+   "correct_idx": 2,
+   "answer": "You must be at least age 21 to drive a vehicle across state lines or to transport hazardous materials in amounts that require placarding",
+   "quote": "You must be at least age 21 to drive\na vehicle across state lines or to transport hazardous\nmaterials in amounts that require placarding.",
+   "chip": "MI § 1.6 H, X and S will be required depending on the type of commercial vehicle",
+   "section": "license"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "MI § 1.8",
+   "kind": "recall",
+   "prompt": "What Michigan endorsement is required to operate a motorcycle?",
+   "options": [
+    "A standard operator license with no endorsement",
+    "A CY endorsement",
+    "A chauffeur license in every case",
+    "A recreational double R endorsement"
+   ],
+   "correct_idx": 1,
+   "answer": "A CY endorsement",
+   "quote": "Motorcycle endorsement (CY): A CY endorsement\nis required to operate a motorcycle on Michigan\nroads.",
+   "chip": "MI § 1.8 Enhanced licenses and state IDs are also REAL ID compliant",
+   "section": "license"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "MI § 1.9",
+   "kind": "recall",
+   "prompt": "When is a Michigan Recreational Double R endorsement required?",
+   "options": [
+    "For any passenger car towing a small utility trailer",
+    "For a pickup truck pulling a qualifying fifth-wheel trailer",
+    "For a motorcycle pulling a trailer",
+    "For every motor home operated in Michigan"
+   ],
+   "correct_idx": 1,
+   "answer": "For a pickup truck pulling a qualifying fifth-wheel trailer",
+   "quote": "Recreational Double \"R\" endorsement: Required for\na pickup truck pulling a fifth-wheel trailer designed\nfor recreational living purposes, with a second trailer\nattached to the rear of the fifth-wheel trailer.",
+   "chip": "MI § 1.9 You must successfully complete a three-wheeled motorcycle safety course or the written knowledge test",
+   "section": "license"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "MI § 1.16",
+   "kind": "recall",
+   "prompt": "Besides the basic tests, what may Michigan require depending on the license type you seek?",
+   "options": [
+    "Yield right of way to traffic in the left lane",
+    "Never stop on a freeway except for an emergency",
+    "Other tests may be required depending on the type of license",
+    "Pedestrians may be in the area, drive carefully"
+   ],
+   "correct_idx": 2,
+   "answer": "Other tests may be required depending on the type of license",
+   "quote": "Other tests may be required\ndepending on the type of license.",
+   "chip": "MI § 1.16 You also may be required to take a written knowledge test obtain a temporary instruction permit (TIP) and pass",
+   "section": "license"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "MI § 1.17",
+   "kind": "recall",
+   "prompt": "A person applying for a Michigan license has an out-of-state license that expired at least four years ago. What does the cited handbook require?",
+   "options": [
+    "A registration renewal only",
+    "A license issued solely on proof of residency",
+    "A temporary instruction permit (TIP) and a driving skills test",
+    "An automatic Michigan license without testing"
+   ],
+   "correct_idx": 2,
+   "answer": "A temporary instruction permit (TIP) and a driving skills test",
+   "quote": "an out-of-state license that has been expired for at\nleast four years, you must apply for a TIP and pass a\ndriving skills test before a Michigan license may be\nissued.",
+   "chip": "MI § 1.17 If you have an expired foreign driver's license or an out-of-state license",
+   "section": "license"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "MI § 1.19",
+   "kind": "recall",
+   "prompt": "What minimum score is required on the Segment 2 state exam?",
+   "options": [
+    "Fifty percent",
+    "Eighty percent",
+    "Seventy percent",
+    "Sixty percent"
+   ],
+   "correct_idx": 2,
+   "answer": "Seventy percent",
+   "quote": "You must pass the Segment 2\nstate exam with a minimum of 70 percent.",
+   "chip": "MI § 1.19 Learner's License will not need to return to the office for their Level 2 Intermediate License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "MI § 1.22",
+   "kind": "recall",
+   "prompt": "What age and holding-period requirements apply to Michigan's GDL Level 3 Full License?",
+   "options": [
+    "To be eligible, you must be at least age 15 and have held the Level 2 Intermediate License for at least six months",
+    "To be eligible, you must be at least age 17 and have held the Level 2 Intermediate License for at least six months",
+    "To be eligible, you must be at least age 17 and have held the Level 2 Intermediate License for at least three months",
+    "If a work zone is not posted for 45 mph, then the speed limit is the normal speed limit for that area"
+   ],
+   "correct_idx": 1,
+   "answer": "To be eligible, you must be at least age 17 and have held the Level 2 Intermediate License for at least six months",
+   "quote": "GDL Level 3 Full License: To be eligible, you must be at\nleast age 17 and have held the Level 2 Intermediate\nLicense for at least six months.",
+   "chip": "MI § 1.22 Under Kelsey's Law, you may not use a phone driving except for emergencies",
+   "section": "license"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "MI § 1.25",
+   "kind": "recall",
+   "prompt": "What should an applicant study to prepare for Michigan written and road skills tests?",
+   "options": [
+    "Only the license application form",
+    "What Every Driver Must Know and the Driving Skills Test Study Guide",
+    "Only a national driving textbook",
+    "Only the vehicle owner’s manual"
+   ],
+   "correct_idx": 1,
+   "answer": "What Every Driver Must Know and the Driving Skills Test Study Guide",
+   "quote": "skills tests, study What Every Driver Must Know and\nthe Driving Skills Test Study Guide available on our\nwebsite.",
+   "chip": "MI § 1.25 To prepare for the written knowledge and road skills tests skills tests",
+   "section": "license"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "MI § 1.30",
+   "kind": "recall",
+   "prompt": "What proof is required when applying for a Michigan driver license or state ID?",
+   "options": [
+    "Proof of Michigan employment",
+    "A notarized letter from a relative",
+    "Valid proof of U.S. citizenship or legal presence",
+    "Proof of vehicle ownership"
+   ],
+   "correct_idx": 2,
+   "answer": "Valid proof of U.S. citizenship or legal presence",
+   "quote": "presence\nTo apply for a driver's license or state ID card,\nvalid proof of U.S. citizenship or legal presence in\nthe United States must be presented.",
+   "chip": "MI § 1.30 Providing proof of legal presence To apply for a driver's license or state ID card",
+   "section": "license"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "MI § 1.32",
+   "kind": "recall",
+   "prompt": "What should Michigan applicants expect regarding the number of identity documents needed?",
+   "options": [
+    "More than one document may be required",
+    "Less than one document may be required",
+    "School children are in the area",
+    "Seat belts are your best defense in any collision"
+   ],
+   "correct_idx": 0,
+   "answer": "More than one document may be required",
+   "quote": "More than one document may be\nrequired.",
+   "chip": "MI § 1.32 You must also provide proof of identity when applying for a driver's license or state ID card",
+   "section": "license"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "MI § 1.36",
+   "kind": "recall",
+   "prompt": "What happens if you need corrective lenses to pass the Michigan vision test?",
+   "options": [
+    "Only emergency vehicles and law enforcement using their lights and sirens are allowed to drive against the flow of traffic",
+    "If corrective lenses, such as glasses or contact lenses, are needed to pass the test, your driver's license will indicate you must wear them while driving",
+    "If you have such a condition and are renewing your license, please begin the renewal process several weeks before your license expires to allow adequate time for processing",
+    "Safety: Truck \"blind spots.\" hidden from the truck driver's view and this increases the chances that the truck could hit you when it is changing lanes or turning"
+   ],
+   "correct_idx": 1,
+   "answer": "If corrective lenses, such as glasses or contact lenses, are needed to pass the test, your driver's license will indicate you must wear them while driving",
+   "quote": "If corrective lenses,\nsuch as glasses or contact lenses, are needed to\npass the test, your driver's license will indicate you\nmust wear them while driving.",
+   "chip": "MI § 1.36 You will be given a vision test to determine if your vision meets minimum",
+   "section": "license"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "MI § 1.37",
+   "kind": "recall",
+   "prompt": "If you fail the vision test, what must you do?",
+   "options": [
+    "Intersections are one of the highest risk locations for crashes between vehicles and motorcycles, scooters and bicycles",
+    "Your eye-care specialist must complete a vision statement documenting that you meet the vision standards",
+    "Doing so may prevent the person with a disability from getting in or out of the vehicle",
+    "If another driver is gesturing to you when you have made a driving error, let him or her know you are sorry"
+   ],
+   "correct_idx": 1,
+   "answer": "Your eye-care specialist must complete a vision statement documenting that you meet the vision standards",
+   "quote": "must complete a vision statement documenting that\nyou meet the vision standards.",
+   "chip": "MI § 1.37 If you fail the vision test, your eye-care specialist must complete a vision statement documenting that you meet",
+   "section": "license"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "MI § 1.42",
+   "kind": "recall",
+   "prompt": "How long must an applicant practice on a TIP before taking the driving-skills test?",
+   "options": [
+    "At least 7 days",
+    "At least 30 days",
+    "At least 14 days",
+    "At least 90 days"
+   ],
+   "correct_idx": 1,
+   "answer": "At least 30 days",
+   "quote": "You must complete a minimum\nof 30 days of practice driving on a TIP before\ntaking the driving skills test.",
+   "chip": "MI § 1.42 To apply for a TIP, present the following at your local",
+   "section": "license"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "MI § 1.43",
+   "kind": "recall",
+   "prompt": "Where are special Michigan licensing conditions or restrictions shown?",
+   "options": [
+    "Printed on the license",
+    "Only in the medical examiner’s file",
+    "Only on the vehicle registration",
+    "Only in a separate letter"
+   ],
+   "correct_idx": 0,
+   "answer": "Printed on the license",
+   "quote": "If any special licensing conditions\n\nare required, these conditions or restrictions will be\nprinted on the driver's license.",
+   "chip": "MI § 1.43 In some instances, because of medical conditions or other reasons or other reasons",
+   "section": "license"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "MI § 1.48",
+   "kind": "recall",
+   "prompt": "What practice period may be required before the covered driving test?",
+   "options": [
+    "No practice period",
+    "A 30-day practice period",
+    "A five-day practice period",
+    "A six-month practice period in every case"
+   ],
+   "correct_idx": 1,
+   "answer": "A 30-day practice period",
+   "quote": "A 30-day practice period\nmay be required.",
+   "chip": "MI § 1.48 Supervised Driving Guide or through the free mobile app RoadReady.) Held a Level 1 Learner's License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "MI § 1.51",
+   "kind": "recall",
+   "prompt": "What must happen after passing the first part of the Michigan driving-skills test?",
+   "options": [
+    "The written exam must be retaken",
+    "The applicant must pass an on-road driving test",
+    "Only a parking test remains",
+    "The license is issued immediately"
+   ],
+   "correct_idx": 1,
+   "answer": "The applicant must pass an on-road driving test",
+   "quote": "After passing\nthe first part, you must then pass an on-road driving\ntest to receive your driving skills receipt.",
+   "chip": "MI § 1.51 The first part of the driving skills test requires you to pass a series",
+   "section": "license"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "MI § 1.53",
+   "kind": "recall",
+   "prompt": "How long must a Michigan chauffeur or CDL applicant be free of blackouts, fainting spells, or seizures?",
+   "options": [
+    "For a chauffeur's license or a commercial driver's license, you must not have had any blackouts, fainting spells or seizures within the last 6 months",
+    "A change of address for other vehicles you may own that are not connected to your driver's license account must be submitted when conducting a vehicle transaction",
+    "If you believe the officer's conduct was inappropriate, cooperate with any directions you are given and follow up with a call to the officer's supervisor",
+    "For a chauffeur's license or a commercial driver's license, you must not have had any blackouts, fainting spells or seizures within the last 12 months"
+   ],
+   "correct_idx": 3,
+   "answer": "For a chauffeur's license or a commercial driver's license, you must not have had any blackouts, fainting spells or seizures within the last 12 months",
+   "quote": "For a\nchauffeur's license or a commercial driver's license,\nyou must not have had any blackouts, fainting spells\nor seizures within the last 12 months.",
+   "chip": "MI § 1.53 Secretary of State has reason to believe you have had a fainting",
+   "section": "license"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "MI § 1.54",
+   "kind": "recall",
+   "prompt": "Where must a requested physician vision statement be returned?",
+   "options": [
+    "To the county clerk",
+    "To the applicant’s insurance company",
+    "To the vehicle manufacturer",
+    "To the Secretary of State Driver Assessment Section"
+   ],
+   "correct_idx": 3,
+   "answer": "To the Secretary of State Driver Assessment Section",
+   "quote": "The form must be returned\nto the Secretary of State Driver Assessment Section\nwhere the physician's statement will be reviewed\nto determine if you meet Michigan's physical and\nmental standards.",
+   "chip": "MI § 1.54 A vision statement may also be requested cases",
+   "section": "license"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "MI § 1.55",
+   "kind": "recall",
+   "prompt": "What happens if a physician's statement indicates a serious condition when renewing your Michigan license?",
+   "options": [
+    "The motorcycle TIP is a transitory tool used to obtain the Michigan motorcycle endorsement; it is not meant to be used in place of a motorcycle endorsement",
+    "For a chauffeur's license or a commercial driver's license, you must not have had any blackouts, fainting spells or seizures within the last 12 months",
+    "In cold weather, be alert and listen for snowmobiles, watch for trail or crosswalk signs along the roadway and be prepared to stop",
+    "If a physician's statement indicates a serious physical or mental condition at the time you renew your driver's license, you will be required to attend a driver reexamination"
+   ],
+   "correct_idx": 3,
+   "answer": "If a physician's statement indicates a serious physical or mental condition at the time you renew your driver's license, you will be required to attend a driver reexamination",
+   "quote": "physical or mental condition at the time you renew\nyour driver's license, you will be required to attend\na driver reexamination.",
+   "chip": "MI § 1.55 If a physician's statement indicates a serious physical or mental condition at the time you renew",
+   "section": "license"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "MI § 1.57",
+   "kind": "recall",
+   "prompt": "If you need to change your name on your driver's license, what must you do?",
+   "options": [
+    "Under normal conditions, you apply a steady, firm push on the brake pedal to slow and stop your vehicle",
+    "Have your vehicle identification number etched on the car window and main parts to help prevent it from being stolen for parts",
+    "Large commercial trucks have blind spots or \"no zones\" (identified in blue in the image to the right)",
+    "First change your name with the Social Security Administration"
+   ],
+   "correct_idx": 3,
+   "answer": "First change your name with the Social Security Administration",
+   "quote": "If you need\nto change your name on your driver's license, you\nmust first change your name with the Social Security\nAdministration.",
+   "chip": "MI § 1.57 It is important that your driver's license shows your correct name and residential",
+   "section": "license"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "MI § 1.59",
+   "kind": "recall",
+   "prompt": "How must a Michigan address change be submitted for vehicles not connected to your driver's license account?",
+   "options": [
+    "A double solid white line shows a travel path where driving in the same direction is permitted on both sides of the line, but crossing the line is prohibited",
+    "The front passenger air bag must be deactivated if a child in a rear-facing child-restraint system is placed in the front seat",
+    "Use your right hand to open the door, so you will automatically look over your left shoulder for oncoming cyclists and pedestrians",
+    "A change of address for other vehicles you may own that are not connected to your driver's license account must be submitted when conducting a vehicle transaction"
+   ],
+   "correct_idx": 3,
+   "answer": "A change of address for other vehicles you may own that are not connected to your driver's license account must be submitted when conducting a vehicle transaction",
+   "quote": "A\nchange of address for other vehicles you may own\nthat are not connected to your driver's license\naccount must be submitted when conducting a\nvehicle transaction.",
+   "chip": "MI § 1.59 A change of address submitted online will update your driver's license or state ID card and your voter registration",
+   "section": "license"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "MI § 1.62",
+   "kind": "recall",
+   "prompt": "What does Michigan law state about driving without a valid license?",
+   "options": [
+    "A school crossing for children is ahead",
+    "Driving without a valid license is illegal",
+    "A traffic island or obstruction is ahead",
+    "At least two documents are required"
+   ],
+   "correct_idx": 1,
+   "answer": "Driving without a valid license is illegal",
+   "quote": "Driving\nwithout a valid license is illegal.",
+   "chip": "MI § 1.62 The renewal notice is sent to the address listed on department records department records",
+   "section": "license"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "MI § 1.65",
+   "kind": "recall",
+   "prompt": "How often must a Michigan driver renew in person at a Secretary of State office?",
+   "options": [
+    "Every 12 years",
+    "Every 4 years",
+    "Every 20 years",
+    "Every 8 years"
+   ],
+   "correct_idx": 0,
+   "answer": "Every 12 years",
+   "quote": "You must renew your driver's license every 12 years\nat a Secretary of State office.",
+   "chip": "MI § 1.65 Secretary of State offices and at other locations such as select Meijer and Kroger",
+   "section": "license"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "MI § 1.71",
+   "kind": "recall",
+   "prompt": "After obtaining a license, what must a driver continually demonstrate?",
+   "options": [
+    "Attendance at annual driving classes",
+    "A perfect driving record",
+    "Ownership of a registered vehicle",
+    "The skill and knowledge to drive safely"
+   ],
+   "correct_idx": 3,
+   "answer": "The skill and knowledge to drive safely",
+   "quote": "Once you obtain a driver's\nlicense, you must continually show that you have\nthe skill and knowledge to drive safely or your driver's\nlicense may be restricted, suspended or revoked.",
+   "chip": "MI § 1.71 Your driving record",
+   "section": "license"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "MI § 1.74",
+   "kind": "recall",
+   "prompt": "If you believe there are extenuating circumstances for the ticket you received, what must you do?",
+   "options": [
+    "If you are age 18 or older, you must: Obtain a temporary instruction permit before taking a driving skills test",
+    "If oncoming drivers do not dim their headlights, keep your eyes on the right edge of the road ahead",
+    "On freeways with speed limits less than 70 mph, school buses and trucks are restricted to 55 mph",
+    "Submit them when you appear in court"
+   ],
+   "correct_idx": 3,
+   "answer": "Submit them when you appear in court",
+   "quote": "for the ticket you received, these must be submitted\nwhen you appear in court.",
+   "chip": "MI § 1.74 If you believe there are extenuating circumstances for the ticket you received",
+   "section": "license"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "MI § 1.80",
+   "kind": "recall",
+   "prompt": "What is Michigan's rule on smoking marijuana inside a vehicle on a public road?",
+   "options": [
+    "Drivers and their passengers are prohibited from smoking marijuana within the passenger area of a vehicle upon a public way",
+    "Under this law, all drivers are considered to have given consent to the test when they apply for and renew their driver's license",
+    "To apply, you must be at least age 16 and have held your Level 1 Learner's License for at least 6 months",
+    "If you move out of state, please inform your city, township or county clerk in writing that you are moving and to cancel your voter registration"
+   ],
+   "correct_idx": 0,
+   "answer": "Drivers and their passengers are prohibited from smoking marijuana within the passenger area of a vehicle upon a public way",
+   "quote": "Drivers and\ntheir passengers are prohibited from smoking\nmarijuana within the passenger area of a vehicle\nupon a public way.",
+   "chip": "MI § 1.80 The Michigan Office of Highway Safety Planning reports that in Michigan it is legal",
+   "section": "license"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "MI § 1.87",
+   "kind": "recall",
+   "prompt": "What documentation may be required during a Michigan medical driver reexamination?",
+   "options": [
+    "If you feel tired, stop and take a 10-minute break at least every two hours",
+    "The driving skills test will be given by a driver testing business approved by the Secretary of State",
+    "You may also be required to present your current medical, vision or psychological information",
+    "If oncoming drivers do not dim their headlights, keep your eyes on the right edge of the road ahead"
+   ],
+   "correct_idx": 2,
+   "answer": "You may also be required to present your current medical, vision or psychological information",
+   "quote": "You may also be required to\npresent your current medical, vision or psychological\ninformation.",
+   "chip": "MI § 1.87 A reexamination held due to medical issues may require you to pass several",
+   "section": "license"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "MI § 1.93",
+   "kind": "recall",
+   "prompt": "Where can applicants find more information about documents required for a Michigan state ID card?",
+   "options": [
+    "Only from a vehicle dealer",
+    "In the identification-document information in the manual",
+    "Only from a police department",
+    "Only in the vehicle registration instructions"
+   ],
+   "correct_idx": 1,
+   "answer": "In the identification-document information in the manual",
+   "quote": "More information about the documents\nrequired for obtaining a state ID card is available in\nChapter 1 and online at Michigan.gov/SOS.",
+   "chip": "MI § 1.93 Social Security Administration issued within the last",
+   "section": "license"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "MI § 1.99",
+   "kind": "recall",
+   "prompt": "Beginning May 7, 2025, what credential do Michigan residents need for covered domestic flights or federal facilities?",
+   "options": [
+    "A vehicle registration card",
+    "A paper temporary instruction permit",
+    "A REAL ID-compliant credential or other accepted identification",
+    "Any expired state identification card"
+   ],
+   "correct_idx": 2,
+   "answer": "A REAL ID-compliant credential or other accepted identification",
+   "quote": "Beginning May 7, 2025, Michigan residents boarding\na plane for travel in the United States or entering\ncertain federal facilities, military bases and nuclear\npower plants must present a REAL ID-compliant\ndocument.",
+   "chip": "MI § 1.99 State ID cards and REAL ID",
+   "section": "license"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "MI § 2.12",
+   "kind": "recall",
+   "prompt": "What does a double solid white lane line mean in Michigan?",
+   "options": [
+    "Be alert for vehicles and pedestrians that may disregard a traffic signal or other traffic control device and proceed through an intersection without stopping or yielding the right of way",
+    "Look carefully because the single headlight or taillight on a motorcycle, scooter, moped or bicycle can blend into the lights of other vehicles",
+    "If you believe the officer's conduct was inappropriate, cooperate with any directions you are given and follow up with a call to the officer's supervisor",
+    "A double solid white line shows a travel path where driving in the same direction is permitted on both sides of the line, but crossing the line is prohibited"
+   ],
+   "correct_idx": 3,
+   "answer": "A double solid white line shows a travel path where driving in the same direction is permitted on both sides of the line, but crossing the line is prohibited",
+   "quote": "where driving in the same direction is permitted on\nboth sides of the line but crossing the line is prohibited.",
+   "chip": "MI § 2.12 A double solid white line is used to show a travel path where driving in the same direction is permitted",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "MI § 2.13",
+   "kind": "recall",
+   "prompt": "How do traffic rules differ among buses, trucks, mopeds, bicycles, and pedestrians on Michigan roads?",
+   "options": [
+    "When either the yellow light or yellow arrow is lit, the signal is about to change to red and you must stop if you haven't already entered the intersection or can safely stop",
+    "Buses and trucks have specific speed limit restrictions, mopeds and bicycles have restraints as to which roads they may use, and allowances must be made for pedestrians in all cases",
+    "A secondhand child safety seat may not meet federal safety standards, may not work properly, may have missing parts or instructions, and may have been involved in a crash",
+    "If you are using the left-hand lane to pass slower traffic and someone tailgates you, move back into the right-hand lane when it is safe to do so and allow the faster traffic to move ahead"
+   ],
+   "correct_idx": 1,
+   "answer": "Buses and trucks have specific speed limit restrictions, mopeds and bicycles have restraints as to which roads they may use, and allowances must be made for pedestrians in all cases",
+   "quote": "Buses and\ntrucks have specific speed limit restrictions, mopeds\nand bicycles have restraints as to which roads\nthey may use, and allowances must be made for\npedestrians in all cases.",
+   "chip": "MI § 2.13 Lines to help separate and protect Traffic conditions can be quite",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "MI § 2.15",
+   "kind": "recall",
+   "prompt": "What is the purpose of wide white stop lines painted at Michigan intersections?",
+   "options": [
+    "If you need to change your name on your driver's license, you must first change your name with the Social Security Administration",
+    "If you move out of state, please inform your city, township or county clerk in writing that you are moving and to cancel your voter registration",
+    "Stop lines are wide white lines painted across a traffic lane that mark where you must stop your vehicle at intersections",
+    "Whenever you ride, you must be under the constant visual supervision of a licensed motorcycle operator who is at least age 18"
+   ],
+   "correct_idx": 2,
+   "answer": "Stop lines are wide white lines painted across a traffic lane that mark where you must stop your vehicle at intersections",
+   "quote": "lane that mark where you must stop your vehicle at\nintersections.",
+   "chip": "MI § 2.15 Stop lines are wide white lines painted across a traffic lane that mark where you must stop your vehicle at intersections",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "MI § 2.22",
+   "kind": "recall",
+   "prompt": "What uses of a left-turn-only center lane are illegal and dangerous?",
+   "options": [
+    "Leaving the lane after completing a left turn",
+    "Passing other vehicles or using it as a merge lane",
+    "Entering the lane to prepare for a left turn",
+    "Turning left from the lane"
+   ],
+   "correct_idx": 1,
+   "answer": "Passing other vehicles or using it as a merge lane",
+   "quote": "Using this lane to pass other vehicles\nor as a merge lane is illegal and dangerous.",
+   "chip": "MI § 2.22 A left turn only center lane helps traffic flow smoothly by providing a designated lane for left turns",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "MI § 2.23",
+   "kind": "recall",
+   "prompt": "At a Michigan Left, how is a left turn completed?",
+   "options": [
+    "Turn left directly from the right lane",
+    "Use the center lane as a normal left-turn lane",
+    "Stop inside the intersection until traffic clears",
+    "Drive through the intersection or turn right, then make a U-turn at the crossover"
+   ],
+   "correct_idx": 3,
+   "answer": "Drive through the intersection or turn right, then make a U-turn at the crossover",
+   "quote": "Instead, to\nturn left, a person must drive straight through the\nintersection, or turn right, then make a U-turn at a\nmedian crossover.",
+   "chip": "MI § 2.23 Michigan Lefts",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "MI § 2.26",
+   "kind": "recall",
+   "prompt": "At a Michigan Left where Highway A traffic cannot turn left directly onto Highway B, what must drivers do?",
+   "options": [
+    "Doing so may prevent the person with a disability from getting in or out of the vehicle",
+    "On long trips you can become sleepy or hypnotized by the constant hum of the wind, tires and engine",
+    "Instead, drivers must continue past the intersection and turn right into the median crossover",
+    "Instead, drivers must continue past the intersection and turn left into the median crossover"
+   ],
+   "correct_idx": 3,
+   "answer": "Instead, drivers must continue past the intersection and turn left into the median crossover",
+   "quote": "Instead, drivers\nmust continue past the intersection and turn left into\nthe median crossover.",
+   "chip": "MI § 2.26 A traffic is prohibited from making a direct left turn onto Highway B at the intersection",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "MI § 2.27",
+   "kind": "recall",
+   "prompt": "At a Michigan Left where Highway B traffic cannot turn left directly onto Highway A, what must drivers do?",
+   "options": [
+    "If there are no barricades in place at a flooded road, consider finding an alternate route",
+    "When there is snow on the road, proceed over tracks with enough speed to prevent you from becoming stuck at the railroad crossing",
+    "Instead, drivers must turn right onto Highway A, move to the far-left lane and turn left into the median crossover",
+    "Applicants presenting temporary legal presence documents may be issued a state ID card that expires in less than four years"
+   ],
+   "correct_idx": 2,
+   "answer": "Instead, drivers must turn right onto Highway A, move to the far-left lane and turn left into the median crossover",
+   "quote": "Instead,\ndrivers must turn right onto Highway A, move to the\nfar-left lane and turn left into the median crossover.",
+   "chip": "MI § 2.27 Highway B traffic is prohibited from making a direct left turn onto Highway A at the intersection",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "MI § 2.28",
+   "kind": "recall",
+   "prompt": "What should you do when traffic clears?",
+   "options": [
+    "You must have no violations, at-fault crashes or suspensions on your driving record for the 90 days preceding your license application",
+    "Vehicles in the funeral procession must display the florescent orange flag with the appropriate religious symbol (for example, a cross, a star of David or the crescent and star)",
+    "As you pass, be sure you can see the entire cab of the truck in your rearview mirror before signaling and pulling back into the lane",
+    "When drivers are prohibited from making a left turn at an intersection, they must circumvent the intersection and use the appropriate median crossover to complete their turn"
+   ],
+   "correct_idx": 3,
+   "answer": "When drivers are prohibited from making a left turn at an intersection, they must circumvent the intersection and use the appropriate median crossover to complete their turn",
+   "quote": "When\ndrivers are prohibited\nfrom making a left\nturn at an intersection,\nthey must circumvent\nthe intersection and\nuse the appropriate\nmedian crossover to\ncomplete their turn.",
+   "chip": "MI § 2.28 When traffic clears, the driver will make a left turn onto Highway A and continue straight",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "MI § 2.34",
+   "kind": "recall",
+   "prompt": "What should you do when either the yellow light or yellow arrow is lit?",
+   "options": [
+    "When returning to your car, have your keys ready, be aware of your surroundings and of people who appear to be in the wrong place, seem suspect or whose demeanor makes you uncomfortable",
+    "When drivers are prohibited from making a left turn at an intersection, they must circumvent the intersection and use the appropriate median crossover to complete their turn",
+    "Be alert for vehicles and pedestrians that may disregard a traffic signal or other traffic control device and proceed through an intersection without stopping or yielding the right of way",
+    "When either the yellow light or yellow arrow is lit, the signal is about to change to red and you must stop if you haven't already entered the intersection or can safely stop"
+   ],
+   "correct_idx": 3,
+   "answer": "When either the yellow light or yellow arrow is lit, the signal is about to change to red and you must stop if you haven't already entered the intersection or can safely stop",
+   "quote": "signal is about to change to red and you must stop\nif you haven't already entered the intersection or\ncannot safely stop.",
+   "chip": "MI § 2.34 When either the yellow light or yellow arrow is lit, the signal is about to change",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "MI § 2.38",
+   "kind": "recall",
+   "prompt": "When a solid yellow left-turn arrow is lit as you approach a Michigan intersection, what must you do?",
+   "options": [
+    "Indicates where the exit from the freeway is located",
+    "Stop",
+    "Wait until oncoming traffic has a red light",
+    "Bicyclists may be in the area; drive carefully"
+   ],
+   "correct_idx": 1,
+   "answer": "Stop",
+   "quote": "If you are\napproaching the intersection,\nyou must stop.",
+   "chip": "MI § 2.38 A solid yellow arrow warns you that the left turn signal is about to change",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "MI § 2.42",
+   "kind": "recall",
+   "prompt": "What does the white walking-person symbol or \"WALK\" signal mean in Michigan?",
+   "options": [
+    "An alternate adjustment method can further reduce blind spots",
+    "\"WALK\" indicate that traffic must yield and pedestrians may cross",
+    "Traffic is slow in your lane and cars are in the left lane",
+    "Honk to let the bicyclist know you are about to pass"
+   ],
+   "correct_idx": 1,
+   "answer": "\"WALK\" indicate that traffic must yield and pedestrians may cross",
+   "quote": "\"WALK\" indicate that traffic must yield and pedestrians\nmay cross.",
+   "chip": "MI § 2.42 The white symbol of a walking person or the word",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "MI § 3.1",
+   "kind": "recall",
+   "prompt": "When making a lawful left turn on red from one one-way street onto another, what must the driver do first?",
+   "options": [
+    "Come to a complete stop",
+    "Yield only to vehicles behind",
+    "Flash the headlights twice",
+    "Accelerate through the turn"
+   ],
+   "correct_idx": 0,
+   "answer": "Come to a complete stop",
+   "quote": "When making a left turn on red from a\none-way street onto another one-way street, you\nmust first come to a complete stop and check for\ntraffic approaching from the right before turning.",
+   "chip": "MI § 3.1 Right of way when turning",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "MI § 3.2",
+   "kind": "recall",
+   "prompt": "If vehicles remain in an intersection when the light changes, what must entering drivers do?",
+   "options": [
+    "Proceed because the new green light controls",
+    "Sound the horn until they move",
+    "Yield to them before proceeding",
+    "Pass them on the right immediately"
+   ],
+   "correct_idx": 2,
+   "answer": "Yield to them before proceeding",
+   "quote": "If vehicles are\nstill in the intersection when the light changes,\nyou must yield to them before proceeding.",
+   "chip": "MI § 3.2 Right of way at intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "MI § 3.3",
+   "kind": "recall",
+   "prompt": "What must you do when passing a stopped Michigan utility or road-maintenance vehicle with flashing lights?",
+   "options": [
+    "You also must proceed with caution and be ready to yield whenever you are approaching or passing a stopped waste collection, utility service or road maintenance vehicle with its lights flashing",
+    "If your license is restricted, suspended or revoked as a result of the reexamination, you will be informed of your appeal rights and license reinstatement information",
+    "At intersections with vehicle-detection cameras or in-pavement sensors, this sequence may be skipped if there are no left-turning vehicles present",
+    "Be mindful that your vehicle's \"wind blast\" can startle or even push a motorcyclist, scooter operator or bicyclist off balance, increasing the chances of a crash"
+   ],
+   "correct_idx": 0,
+   "answer": "You also must proceed with caution and be ready to yield whenever you are approaching or passing a stopped waste collection, utility service or road maintenance vehicle with its lights flashing",
+   "quote": "You also\nmust proceed with caution and be ready to yield\nwhenever you are approaching or passing a\nstopped waste collection, utility service or road\nmaintenance vehicle with its lights flashing.",
+   "chip": "MI § 3.3 Be prepared to yield",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "MI § 3.5",
+   "kind": "recall",
+   "prompt": "Are Michigan drivers required to pull over for a funeral procession?",
+   "options": [
+    "No, but they should be appropriately respectful",
+    "No, and they should pass immediately",
+    "Yes, every driver must stop completely",
+    "Yes, but only on two-lane roads"
+   ],
+   "correct_idx": 0,
+   "answer": "No, but they should be appropriately respectful",
+   "quote": "Drivers should be appropriately respectful of\nfuneral processions but they are not required to\npull over should they see a funeral procession on\nthe road.",
+   "chip": "MI § 3.5 Right of way and funerals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "MI § 3.6",
+   "kind": "recall",
+   "prompt": "What use is prohibited when a center lane is marked for left turns only?",
+   "options": [
+    "Preparing for a lawful left turn",
+    "Entering the lane briefly before turning",
+    "Turning left from the lane",
+    "Passing or merging in that lane"
+   ],
+   "correct_idx": 3,
+   "answer": "Passing or merging in that lane",
+   "quote": "Using this lane\nfor passing or merging is prohibited if the center\nlane is marked for left turns only.",
+   "chip": "MI § 3.6 Passing on the left",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "MI § 3.11",
+   "kind": "recall",
+   "prompt": "When entering a roundabout, from which direction must drivers yield to approaching traffic?",
+   "options": [
+    "From the left",
+    "Only from behind",
+    "From the right",
+    "Only from directly ahead"
+   ],
+   "correct_idx": 0,
+   "answer": "From the left",
+   "quote": "Vehicles entering from each\nleg of the intersection must yield\nto traffic approaching from the\nleft.",
+   "chip": "MI § 3.11 A roundabout is a circular intersection where entering traffic yields to vehicles traveling counterclockwise around",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "MI § 3.14",
+   "kind": "recall",
+   "prompt": "What requirement must be met to park in a Michigan disability parking space?",
+   "options": [
+    "Disobeying a traffic signal or stop sign or improper passing",
+    "You or your passenger must have a qualifying disability",
+    "The white stopping lines on the pavement are there for a reason",
+    "You are not allowed to ride at night or carry passengers"
+   ],
+   "correct_idx": 1,
+   "answer": "You or your passenger must have a qualifying disability",
+   "quote": "To park in a disability parking space:\n You or your passenger must have a qualifying\ndisability.",
+   "chip": "MI § 3.14 The requirements for obtaining a free-parking sticker are more narrowly defined than for a disability license",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "MI § 3.18",
+   "kind": "recall",
+   "prompt": "Where are the main blind spots around large commercial vehicles in Michigan?",
+   "options": [
+    "Commercial vehicle drivers may not be able to see traffic directly in front of, alongside of, or close behind their vehicles",
+    "Information about driver testing businesses is available on the \"New drivers\" web pages (for under 18 and for 18 and older) on the Secretary of State website",
+    "An autocycle is a motorcycle that has safety belts, a roll bar or roll hoops, a steering wheel, and other equipment required on a motorcycle",
+    "Make certain both the child-safety restraint and your child are properly buckled up before you drive"
+   ],
+   "correct_idx": 0,
+   "answer": "Commercial vehicle drivers may not be able to see traffic directly in front of, alongside of, or close behind their vehicles",
+   "quote": "may not be able to see traffic\ndirectly in front of, alongside\nof, or close behind their\nvehicles.",
+   "chip": "MI § 3.18 Commercial vehicle drivers may not be able to see traffic directly in front",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "MI § 3.20",
+   "kind": "recall",
+   "prompt": "What may happen if you stop past the stop line at a Michigan intersection?",
+   "options": [
+    "If you stop past the line, a commercial vehicle may not be able to complete its turn without hitting you",
+    "Turn the front wheels only enough to keep them pointed in the direction you want to go and no farther",
+    "Adjust the inside rearview mirror so you can see the center of the road and any traffic behind the vehicle",
+    "If a work zone is not posted for 45 mph, then the speed limit is the normal speed limit for that area"
+   ],
+   "correct_idx": 0,
+   "answer": "If you stop past the line, a commercial vehicle may not be able to complete its turn without hitting you",
+   "quote": "If you stop past the line, a commercial\nvehicle may not be able to complete its turn without\nhitting you.",
+   "chip": "MI § 3.20 They may swing wide to the left to safely negotiate a right turn a right turn",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "MI § 3.24",
+   "kind": "recall",
+   "prompt": "What should you watch for when a large vehicle swings wide to turn in Michigan?",
+   "options": [
+    "Make sure your tires are properly inflated and check them for any damage or wear",
+    "Pass by using an adjacent lane when it is legal and safe to do so",
+    "You must pass the Segment 2 state exam with a minimum of 70 percent",
+    "The driver may not see you and could force you off the road"
+   ],
+   "correct_idx": 3,
+   "answer": "The driver may not see you and could force you off the road",
+   "quote": "The driver may not see you\nand could force you off the road.",
+   "chip": "MI § 3.24 Often, a driver must swing out to the left or right before making a turn",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "MI § 3.27",
+   "kind": "recall",
+   "prompt": "What precaution is required to protect pedestrians?",
+   "options": [
+    "Use the horn instead of slowing down",
+    "Take every precaution to avoid a collision",
+    "Yield only inside marked crosswalks",
+    "Stop only when pedestrians make eye contact"
+   ],
+   "correct_idx": 1,
+   "answer": "Take every precaution to avoid a collision",
+   "quote": "You must\ntake every precaution to avoid a collision with a\npedestrian.",
+   "chip": "MI § 3.27 When following a horse and rider or a horse-drawn buggy reduce your speed to 15-20 mph and maintain a safe distance",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "MI § 3.43",
+   "kind": "recall",
+   "prompt": "What is an autocycle?",
+   "options": [
+    "A four-wheel passenger car without doors",
+    "A moped with no seat belts or steering wheel",
+    "A motorcycle with safety belts, a roll bar or hoops, and a steering wheel",
+    "A bicycle with an electric motor"
+   ],
+   "correct_idx": 2,
+   "answer": "A motorcycle with safety belts, a roll bar or hoops, and a steering wheel",
+   "quote": "Autocycles\nAn autocycle is a motorcycle that has safety belts,\na roll bar or roll hoops, a steering wheel and other\nequipment required on a motorcycle.",
+   "chip": "MI § 3.43 Be aware that low-riding, three-wheeled recumbent cyclists and three-wheeled super-recumbent handcycle riders",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "MI § 3.45",
+   "kind": "recall",
+   "prompt": "What following distance does Michigan require for the covered driving situation?",
+   "options": [
+    "A one-second following distance",
+    "A three- to four-second following distance",
+    "A two-car-length gap at all speeds",
+    "A ten-second gap in every condition"
+   ],
+   "correct_idx": 1,
+   "answer": "A three- to four-second following distance",
+   "quote": "A 3- to 4-second following\ndistance is required.",
+   "chip": "MI § 3.45 Stopping distances",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "MI § 5.0",
+   "kind": "recall",
+   "prompt": "What minimum age and license history are required for a Michigan GDL Level 2 license?",
+   "options": [
+    "At least 21 with a driver-education certificate",
+    "At least 16 and completion of the required Level 1 period",
+    "At least 15 with no practice period",
+    "At least 18 with any learner license"
+   ],
+   "correct_idx": 1,
+   "answer": "At least 16 and completion of the required Level 1 period",
+   "quote": "GDL Level 2 Intermediate License: To apply, you\nmust be at least age 16 and have held your Level 1\nLearner's License for at least 6 months.",
+   "chip": "MI § 5.0 Certificate of Completion along with insurance and registration for the vehicle",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "MI § 5.2",
+   "kind": "recall",
+   "prompt": "If you have six or more one-point violations, what must you do?",
+   "options": [
+    "If you have six or more one-point violations, or 12 or more points on your driving record within a two-year period, you will be required to undergo a driver assessment reexamination",
+    "A TIP is issued to people who have never been licensed, who have a foreign license and wish to get a Michigan license, or whose license has been expired for at least four years and wish to reapply",
+    "If you have six or more one-point violations, or 18 or more points on your driving record within a two-year period, you will be required to undergo a driver assessment reexamination",
+    "Driver education Segment 2: To apply, you must present a driving log of at least 30 hours of supervised driving time (including a minimum of 2 hours at night) with your parent, guardian or designated adult"
+   ],
+   "correct_idx": 0,
+   "answer": "If you have six or more one-point violations, or 12 or more points on your driving record within a two-year period, you will be required to undergo a driver assessment reexamination",
+   "quote": "If you have six or more one-point violations, or 12 or\nmore points on your driving record within a two-year\n\nperiod, you will be required to undergo a driver\nassessment reexamination.",
+   "chip": "MI § 5.2 Each traffic violation has a point value, which is set by law in the Michigan Vehicle Code",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "MI § 5.10",
+   "kind": "recall",
+   "prompt": "If you are driving alone in Michigan, what should you do before using a mobile phone?",
+   "options": [
+    "Make your call while your vehicle is safely parked",
+    "Continue driving straight, it is the bicyclist's responsibility to get out of your way",
+    "Under poor or slippery driving conditions, allow even more time to stop",
+    "Depending on conditions, it may be slower than the posted speed limit"
+   ],
+   "correct_idx": 0,
+   "answer": "Make your call while your vehicle is safely parked",
+   "quote": "If you must use a mobile phone, make your call\nwhile your vehicle is safely parked.",
+   "chip": "MI § 5.10 If you are driving alone, plot out destination routes in advance in advance",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "MI § 5.12",
+   "kind": "recall",
+   "prompt": "What must a driver exempt from seat-belt use for a medical condition carry?",
+   "options": [
+    "A doctor’s statement",
+    "A hospital admission record",
+    "A copy of the vehicle registration",
+    "A letter from the vehicle insurer"
+   ],
+   "correct_idx": 0,
+   "answer": "A doctor’s statement",
+   "quote": "Drivers exempt from using a seat belt because\nof a medical condition must carry a doctor's\nstatement.",
+   "chip": "MI § 5.12 The National Highway Traffic Safety Administration reports that seat belts save more than 13,000 lives",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "MI § 5.14",
+   "kind": "recall",
+   "prompt": "Where must children younger than 4 ride when the vehicle has a rear seat?",
+   "options": [
+    "In the front seat if belted",
+    "In any seating position chosen by the parent",
+    "In the rear seat",
+    "On an adult passenger’s lap"
+   ],
+   "correct_idx": 2,
+   "answer": "In the rear seat",
+   "quote": "Children younger than age 4 must be positioned\nin a rear seat if the vehicle is equipped with a rear\nseat.",
+   "chip": "MI § 5.14 Child Passenger Safety Law",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "MI § 5.16",
+   "kind": "recall",
+   "prompt": "Why should you avoid buying a secondhand child safety seat in Michigan?",
+   "options": [
+    "Accessing the permanently installed user interfaces of the device that are integrated into the motor vehicle's electronic systems",
+    "Generally, the safest thing to do if you are involved in a roadside emergency is to stay in your car, with your seat belt buckled, until help arrives",
+    "A secondhand child safety seat may not meet federal safety standards, may not work properly, may have missing parts or instructions, and may have been involved in a crash",
+    "Making a left turn, whether you are turning left out of your driveway or from an alley, or completing a left turn on a green light in an intersection"
+   ],
+   "correct_idx": 2,
+   "answer": "A secondhand child safety seat may not meet federal safety standards, may not work properly, may have missing parts or instructions, and may have been involved in a crash",
+   "quote": "not meet federal safety standards, may not work\nproperly, may have missing parts or instructions\nand there is no way of knowing whether the safety",
+   "chip": "MI § 5.16 Avoid buying secondhand seats as they may not meet federal safety",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "MI § 5.22",
+   "kind": "recall",
+   "prompt": "When must the front passenger air bag be deactivated in Michigan?",
+   "options": [
+    "The front passenger air bag must be deactivated if a child in a rear-facing child-restraint system is placed in the front seat",
+    "When multiple left-turn lanes are present, complete your turn by entering the lane that corresponds to your turn lane",
+    "Applicants presenting temporary legal presence documents may be issued a state ID card that expires in less than four years",
+    "If you move within your city or township, you must change the address on your voter registration"
+   ],
+   "correct_idx": 0,
+   "answer": "The front passenger air bag must be deactivated if a child in a rear-facing child-restraint system is placed in the front seat",
+   "quote": "The front passenger air bag must be deactivated\nif a child in a rear-facing child-restraint system is\nplaced in the front seat.",
+   "chip": "MI § 5.22 Seat belts remain the best protection in rollover, side impact and rear-end crashes",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "MI § 5.31",
+   "kind": "recall",
+   "prompt": "What should you do when an approaching emergency vehicle has its red and blue lights on and its siren?",
+   "options": [
+    "During the 14 days prior to and on election day, you may register to vote at your city or township clerk's office",
+    "If you are still in the intersection when the light turns red, complete your turn as quickly and safely as possible",
+    "In certain situations, traffic was required to halt or slow to 15 mph when a bus was stopped to load or unload students",
+    "In certain situations, traffic was required to halt or slow to 10 mph when a bus was stopped to load or unload students"
+   ],
+   "correct_idx": 2,
+   "answer": "In certain situations, traffic was required to halt or slow to 15 mph when a bus was stopped to load or unload students",
+   "quote": "In certain\nsituations, traffic was required to halt or slow\nto 15 mph when a bus was stopped to load\nor unload students.",
+   "chip": "MI § 5.31 When an approaching emergency vehicle has its red and blue lights on and its siren",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "MI § 5.33",
+   "kind": "recall",
+   "prompt": "Which vehicles must stop for a school bus on a divided roadway under the covered Michigan rule?",
+   "options": [
+    "Every vehicle in both directions in all cases",
+    "Only vehicles in the right lane",
+    "Vehicles on the same side of the road as the bus",
+    "Only vehicles directly behind the bus"
+   ],
+   "correct_idx": 2,
+   "answer": "Vehicles on the same side of the road as the bus",
+   "quote": "Vehicles on the same side of the road as\nthe school bus are required to stop.",
+   "chip": "MI § 5.33 Fines for failing to stop for a school bus are double what would normally be assessed for a moving violation",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "MI § 5.36",
+   "kind": "recall",
+   "prompt": "What should you do when the light is green?",
+   "options": [
+    "You must come to a complete stop and check for traffic before proceeding",
+    "You must come to a complete stop and check for traffic after proceeding",
+    "Returning gestures or becoming angry will not correct your mistake",
+    "If you are approaching the intersection, you must stop"
+   ],
+   "correct_idx": 0,
+   "answer": "You must come to a complete stop and check for traffic before proceeding",
+   "quote": "You must come to a complete stop and\ncheck for traffic before proceeding.",
+   "chip": "MI § 5.36 When the light is green, you may turn once all oncoming traffic",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "MI § 5.41",
+   "kind": "recall",
+   "prompt": "What should you never do at a railroad crossing in Michigan?",
+   "options": [
+    "Obey all traffic signs and signals",
+    "Never walk down or stop on the tracks",
+    "Do not drive when you are tired",
+    "At least two documents are required"
+   ],
+   "correct_idx": 1,
+   "answer": "Never walk down or stop on the tracks",
+   "quote": "Never walk down or stop on the tracks; it is illegal and\ndangerous.",
+   "chip": "MI § 5.41 When approaching any railroad crossing, slow down and look both ways",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "MI § 5.42",
+   "kind": "recall",
+   "prompt": "What should you do when you see devices that warn of railroad crossings and possible oncoming trains?",
+   "options": [
+    "When it begins to rain, the roads are most slippery during the first half hour",
+    "If there is a stop sign at the crossing, you must stop whether or not a train is in sight",
+    "Keep your front wheels pointed straight ahead until you start your turn",
+    "Don't pass when: A solid yellow line is on your side of the center of the road"
+   ],
+   "correct_idx": 1,
+   "answer": "If there is a stop sign at the crossing, you must stop whether or not a train is in sight",
+   "quote": "If there is a stop sign at the crossing, you must stop\nwhether or not a train is in sight.",
+   "chip": "MI § 5.42 When you see devices that warn of railroad crossings and possible oncoming trains",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "MI § 5.49",
+   "kind": "recall",
+   "prompt": "What should you check before opening your door after parking in Michigan?",
+   "options": [
+    "Slow vehicles must use the right lane except when passing or making a left turn",
+    "Check the mirrors for traffic that may not see you before opening the door",
+    "Check the mirrors for traffic that may not see you after opening the door",
+    "When it begins to rain, the roads are most slippery during the first half hour"
+   ],
+   "correct_idx": 1,
+   "answer": "Check the mirrors for traffic that may not see you before opening the door",
+   "quote": "Check the mirrors for traffic that may not see you\nbefore opening the door.",
+   "chip": "MI § 5.49 When exiting your vehicle after parking",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "MI § 5.57",
+   "kind": "recall",
+   "prompt": "What must Michigan drivers do after a crash with no serious injuries?",
+   "options": [
+    "Vehicles involved in crashes that do not result in serious injury or death shall be moved from the main roadway by the driver or a passenger with a valid driver's license if the vehicle can be driven and it is safe to do so",
+    "Failure to obey the law carries the following penalties: Involving authorized emergency vehicles: A civil infraction, unless you injure or kill emergency personnel, then the charge is a felony",
+    "Vehicles in the funeral procession must display the florescent orange flag with the appropriate religious symbol (for example, a cross, a star of David or the crescent and star)",
+    "You also must proceed with caution and be ready to yield whenever you are approaching or passing a stopped waste collection, utility service or road maintenance vehicle with its lights flashing"
+   ],
+   "correct_idx": 0,
+   "answer": "Vehicles involved in crashes that do not result in serious injury or death shall be moved from the main roadway by the driver or a passenger with a valid driver's license if the vehicle can be driven and it is safe to do so",
+   "quote": "serious injury or death shall be moved from the main\nroadway by the driver or a passenger with a valid\ndriver's license if the vehicle can be driven and it\nis safe to do so.",
+   "chip": "MI § 5.57 Vehicles involved in crashes that do not result in serious injury or death shall",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "MI § 6.13",
+   "kind": "recall",
+   "prompt": "When are HOV lanes generally used?",
+   "options": [
+    "Only after midnight",
+    "Only when all other lanes close",
+    "Only for emergency road repairs",
+    "During peak hours such as rush hour"
+   ],
+   "correct_idx": 3,
+   "answer": "During peak hours such as rush hour",
+   "quote": "High Occupancy Vehicle (HOV) lanes are used\nduring peak hours of operation, such as rush hour,\nand vehicles must have two or more occupants\nto use the HOV lane.",
+   "chip": "MI § 6.13 Driving at or Near the Minimum Speed Limit",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "MI § 6.15",
+   "kind": "recall",
+   "prompt": "If you are merging onto a Michigan freeway, what must you do?",
+   "options": [
+    "You must have driven 12 consecutive months without a moving violation, an at-fault crash, a license suspension or a violation of any of the GDL restrictions",
+    "Your stopping distance can be affected by fatigue, how well you pay attention, the type and weight of your vehicle, the condition of your tires and brakes, the type of road surface and the weather",
+    "If you are pregnant, it is recommended that you wear your seat belt with the lap portion of the belt correctly positioned over the hips (not the stomach) and the shoulder portion across the chest",
+    "Adjust your speed and placement so as to merge safely and avoid a crash with traffic already on the freeway"
+   ],
+   "correct_idx": 3,
+   "answer": "Adjust your speed and placement so as to merge safely and avoid a crash with traffic already on the freeway",
+   "quote": "Translation: If you are the vehicle merging onto\n(in this case) the freeway, you are the one who\nmust adjust speed and placement so as to merge\nsafely and avoid a crash with traffic already on the\nfreeway.",
+   "chip": "MI § 6.15 Few topics of discussion get motorists' blood boiling quicker than the proper way to merge",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "MI § 6.23",
+   "kind": "recall",
+   "prompt": "What should you do after driving through deep water in Michigan?",
+   "options": [
+    "To a pedestrian in the crosswalk, even if your traffic light is green",
+    "Keep both hands empty and in plain sight on the steering wheel",
+    "Test them, as they may pull to one side or the other, or they may not hold at all",
+    "Moped license: A valid operator's or chauffeur's license may be used to operate a moped on Michigan roads"
+   ],
+   "correct_idx": 2,
+   "answer": "Test them, as they may pull to one side or the other, or they may not hold at all",
+   "quote": "Test them, as they may\npull to one side or the other, or they may not hold at\nall.",
+   "chip": "MI § 6.23 Brakes may become wet after driving through deep water or during heavy rain",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "MI § 6.28",
+   "kind": "recall",
+   "prompt": "At what visibility distance must Michigan drivers turn on their headlights?",
+   "options": [
+    "A physician or physician's assistant licensed in Michigan or another state must complete the physician's statement",
+    "Points are placed on your driving record only after you have been convicted of a moving violation",
+    "Headlights must be on any time there is not enough daylight to see people and vehicles clearly at 500 feet",
+    "Headlights must be on any time there is not enough daylight to see people and vehicles clearly at 200 feet"
+   ],
+   "correct_idx": 2,
+   "answer": "Headlights must be on any time there is not enough daylight to see people and vehicles clearly at 500 feet",
+   "quote": "Headlights must be on any time there is not\nenough daylight to see people and vehicles\nclearly at 500 feet.",
+   "chip": "MI § 6.28 Nighttime driving is hazardous because your visibility is reduced is reduced",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "MI § 7.0",
+   "kind": "recall",
+   "prompt": "What must you do for emergency or construction vehicles on a Michigan interstate?",
+   "options": [
+    "You must change lanes to yield to emergency or construction vehicles",
+    "If the vehicle is being leased, the person leasing it is responsible",
+    "Do not stop unless it is the only way to safely avoid a collision or other danger",
+    "Even if the vehicle is equipped with air bags, they are not a substitute for wearing a seat belt"
+   ],
+   "correct_idx": 0,
+   "answer": "You must change lanes to yield to emergency or construction vehicles",
+   "quote": "You must change lanes to yield to emergency or\nconstruction vehicles.",
+   "chip": "MI § 7.0 When driving on an interstate highway or full-access controlled freeway controlled freeway",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "MI § 7.1",
+   "kind": "recall",
+   "prompt": "When merging onto a Michigan freeway near commercial vehicles, what should you do?",
+   "options": [
+    "Driver education Segment 1: To apply, you must be at least 14 years, 8 months and have your parent or guardian's permission to start Segment 1",
+    "Commercial vehicles may not be able to move over, so match the flow of traffic as closely as possible, pick your spot, and go",
+    "If all available rear seats are occupied by children under age 4, the child may be positioned in the child-restraint system in the front seat",
+    "You have been in three or more traffic crashes resulting in personal injury or property damage over the past two years"
+   ],
+   "correct_idx": 1,
+   "answer": "Commercial vehicles may not be able to move over, so match the flow of traffic as closely as possible, pick your spot, and go",
+   "quote": "vehicles may not be able to move over, so match\nthe flow of traffic as closely as possible, pick your\nspot and go.",
+   "chip": "MI § 7.1 When merging onto the freeway, commercial vehicles may not be able to move over",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "MI § 7.3",
+   "kind": "recall",
+   "prompt": "How can Michigan drivers help prevent freeway fatigue if they must keep driving?",
+   "options": [
+    "Bright lights shining in their rearview mirrors can be distracting",
+    "Using this lane to pass other vehicles or as a merge lane is illegal and dangerous",
+    "Keep shifting your eyes from one area of the road to another",
+    "You must return to your lane before you get within 200 feet of any oncoming vehicles"
+   ],
+   "correct_idx": 2,
+   "answer": "Keep shifting your eyes from one area of the road to another",
+   "quote": "If you must drive, keep shifting your eyes from one\narea of the road to another.",
+   "chip": "MI § 7.3 Freeway fatigue",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "MI § 8.2",
+   "kind": "recall",
+   "prompt": "What is required to participate in local, state, and federal elections?",
+   "options": [
+    "Vehicle registration",
+    "A Michigan state ID only",
+    "A driver license",
+    "Voter registration"
+   ],
+   "correct_idx": 3,
+   "answer": "Voter registration",
+   "quote": "You must be registered to vote to participate in local,\nstate and federal elections.",
+   "chip": "MI § 8.2 Voter registration",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "MI § 8.4",
+   "kind": "recall",
+   "prompt": "If you move within your city or township, what must you do?",
+   "options": [
+    "In cold weather, you may also want to change the windshield washer fluid to one containing an antifreeze agent",
+    "The driver will usually try to pull over to the side whenever possible to prevent traffic back-ups",
+    "Change the address on your voter registration",
+    "Yield the right of way to pedestrians, emergency vehicles or other traffic at the intersection"
+   ],
+   "correct_idx": 2,
+   "answer": "Change the address on your voter registration",
+   "quote": "Registered voters: If you move within your city or\ntownship, you must change the address on your\nvoter registration.",
+   "chip": "MI § 8.4 A voter registration form may also be downloaded from the website and mailed to your local city or township clerk",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0079",
+   "unit_id": "MI § 8.6",
+   "kind": "recall",
+   "prompt": "If you are a young teen driver, what must you do?",
+   "options": [
+    "Left turns must be made from within the left-turn-only center lane and may be made from either direction",
+    "Come to a complete stop and yield to traffic and pedestrians before proceeding",
+    "Use your low beams when it is foggy, raining or snowing during the day",
+    "Your understanding and judgment may not be as well developed as an experienced driver's"
+   ],
+   "correct_idx": 3,
+   "answer": "Your understanding and judgment may not be as well developed as an experienced driver's",
+   "quote": "Your understanding\nand judgment may not be as well\ndeveloped as an experienced\ndriver's.",
+   "chip": "MI § 8.6 If you are a young teen driver, you may feel uncertain about your skill behind",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0080",
+   "unit_id": "MI § 6.0",
+   "kind": "recall",
+   "prompt": "In Michigan, what are solid white lines used for on a roadway, and may you cross them when passing?",
+   "options": [
+    "Separate same-direction lanes; crossing them to pass is illegal",
+    "They mark temporary passing pockets, and crossing them is permitted on divided highways",
+    "They indicate bus-only buffer zones, and crossing them is allowed below 45 mph",
+    "They separate opposing traffic lanes, and crossing them to pass is allowed in daylight"
+   ],
+   "correct_idx": 0,
+   "answer": "Separate same-direction lanes; crossing them to pass is illegal",
+   "quote": "It is illegal to\ncross solid white lines when passing. Solid white lines\nalso are used to separate lanes of traffic moving\nin the same direction.",
+   "chip": "MI § 6.0 Often called fog lines, these lines help you stay on the road at night or in bad",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0081",
+   "unit_id": "MI § 6.16",
+   "kind": "recall",
+   "prompt": "If you miss your exit ramp on a Michigan freeway, what must you do?",
+   "options": [
+    "Use the paved median crossover carefully after turning on your four-way flashers",
+    "Drive to the next exit, get off, and re-enter in the other direction",
+    "Stop at the gore area and wait for a Michigan Department of Transportation patrol",
+    "Pull onto the right shoulder and back slowly to the ramp if no cars are approaching"
+   ],
+   "correct_idx": 1,
+   "answer": "Drive to the next exit, get off, and re-enter in the other direction",
+   "quote": "If you miss your exit ramp, never back up, turn\naround or use a median crossover.",
+   "chip": "MI § 6.16 Wait until you are fully in the deceleration lane before reducing your speed and then slow down gradually",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0082",
+   "unit_id": "MI § 6.17",
+   "kind": "recall",
+   "prompt": "When is using cruise control NOT recommended according to the Michigan handbook?",
+   "options": [
+    "Whenever your vehicle is traveling within 5 mph below the posted rural speed limit",
+    "During daytime driving on flat two-lane highways with light traffic and clear visibility",
+    "In heavy traffic, near frequent ramps, on slippery roads, or while towing",
+    "On dry rural interstates where traffic volume is light and speeds remain steady"
+   ],
+   "correct_idx": 2,
+   "answer": "In heavy traffic, near frequent ramps, on slippery roads, or while towing",
+   "quote": "Using cruise control in heavy traffic, near large\nnumbers of exit and entrance ramps or when\nroads are slippery from rain, snow or ice is not\nrecommended.",
+   "chip": "MI § 6.17 Cruise control",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0083",
+   "unit_id": "MI § 6.22",
+   "kind": "recall",
+   "prompt": "When it begins to rain in Michigan, during what period are roads most slippery and how much following distance should you allow?",
+   "options": [
+    "Only after rain stops and pavement dries; increase following distance by one car length",
+    "During the first five minutes only at highway speeds; keep your normal three-second gap",
+    "After two full hours of rain because puddles deepen; maintain the standard two-second distance",
+    "During the first half hour from unwashed oil; allow at least twice normal distance"
+   ],
+   "correct_idx": 3,
+   "answer": "During the first half hour from unwashed oil; allow at least twice normal distance",
+   "quote": "When it begins to rain,\nthe roads are most\nslippery during the first\nhalf hour.",
+   "chip": "MI § 6.22 Rain and fog",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0084",
+   "unit_id": "MI § 6.27",
+   "kind": "recall",
+   "prompt": "How should you brake in an emergency stop on snow or ice in a Michigan vehicle WITH anti-lock brakes (ABS)?",
+   "options": [
+    "Shift into neutral first and pull the parking brake halfway while steering gently",
+    "Apply hard, firm pressure from the start and hold it until stopped",
+    "Pump the brake pedal rapidly up and down so the computer never triggers pedal pulsations",
+    "Press the brake lightly until the tires lock, then release completely and steer with the handbrake"
+   ],
+   "correct_idx": 1,
+   "answer": "Apply hard, firm pressure from the start and hold it until stopped",
+   "quote": "With anti-lock brakes, apply the brake with hard,\nfirm pressure from the start and maintain this\npressure until you have stopped.",
+   "chip": "MI § 6.27 How and when you use your brakes will depend on the road and traffic conditions and the type of brakes",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0085",
+   "unit_id": "MI § 6.28",
+   "kind": "recall",
+   "prompt": "In Michigan, within what distance of an oncoming vehicle is it illegal to use or even flash high-beam headlights?",
+   "options": [
+    "Within 300 feet of an oncoming vehicle",
+    "Within 500 feet of an oncoming vehicle",
+    "Within 200 feet of an oncoming vehicle",
+    "Within 1,000 feet of an oncoming vehicle"
+   ],
+   "correct_idx": 1,
+   "answer": "Within 500 feet of an oncoming vehicle",
+   "quote": "It is illegal to use or even flash high-beam headlights\nwithin 500 feet of an oncoming vehicle.",
+   "chip": "MI § 6.28 Nighttime driving is hazardous because your visibility is reduced is reduced",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0086",
+   "unit_id": "MI § 6.29",
+   "kind": "recall",
+   "prompt": "If you are involved in a roadside emergency in Michigan, what is generally the safest thing to do?",
+   "options": [
+    "Exit onto the traffic side of the vehicle to inspect the engine compartment",
+    "Stay inside your vehicle with your seat belt buckled until help arrives",
+    "Walk along the edge of the travel lane toward the nearest freeway overpass",
+    "Stand directly behind the rear bumper waving a cloth to warn oncoming cars"
+   ],
+   "correct_idx": 1,
+   "answer": "Stay inside your vehicle with your seat belt buckled until help arrives",
+   "quote": "Generally,\nthe safest thing to do if you are involved in a roadside\nemergency is to stay in your car, with your seat belt",
+   "chip": "MI § 6.29 Knowing how to handle the unexpected and being prepared for emergencies",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0087",
+   "unit_id": "MI § 6.37",
+   "kind": "recall",
+   "prompt": "When a Michigan law enforcement officer pulls you over at dusk or dark, what should you do inside your vehicle?",
+   "options": [
+    "Reach into the glove box right away for your registration before the officer approaches the door",
+    "Stay buckled, turn on interior lights, open your window, and keep empty hands on the wheel",
+    "Turn off all interior lights, exit the car immediately, and walk back toward the patrol cruiser",
+    "Unbuckle your seat belt and open the driver's door slightly so the officer can hear you clearly"
+   ],
+   "correct_idx": 1,
+   "answer": "Stay buckled, turn on interior lights, open your window, and keep empty hands on the wheel",
+   "quote": "Turn on the\ninterior lights if it is dusk or dark outside. Open your\nwindow.",
+   "chip": "MI § 6.37 If you are pulled over",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0088",
+   "unit_id": "MI § 7.0",
+   "kind": "recall",
+   "prompt": "On a Michigan interstate or controlled-access freeway, which lane must you normally drive in?",
+   "options": [
+    "The right-hand lane, except when passing, yielding, or avoiding hazards",
+    "Any lane regardless of speed as long as you stay within 10 mph of the posted limit",
+    "The left-hand lane, moving right only when preparing to exit within one mile",
+    "The center lane only, reserving both the right and left lanes for commercial trucks"
+   ],
+   "correct_idx": 0,
+   "answer": "The right-hand lane, except when passing, yielding, or avoiding hazards",
+   "quote": "controlled freeway, you must drive in the right-hand\nlane. Exceptions for driving in the left lane are made\nfor the following situations:\n Traffic conditions or congestion make it impossible\nto drive in the right lane.",
+   "chip": "MI § 7.0 When driving on an interstate highway or full-access controlled freeway controlled freeway",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0089",
+   "unit_id": "MI § 7.2",
+   "kind": "recall",
+   "prompt": "Which vehicles and road users are prohibited from entering Michigan freeways?",
+   "options": [
+    "Pedestrians, bikes, mopeds, ATVs, slow vehicles, and cycles 124 cc or less",
+    "Motorcycles with engine sizes of 125 cc or larger and electric compact cars",
+    "Any passenger pickup truck pulling a recreational camper or boat trailer",
+    "School buses, commercial vans, and vehicles carrying two or fewer occupants"
+   ],
+   "correct_idx": 0,
+   "answer": "Pedestrians, bikes, mopeds, ATVs, slow vehicles, and cycles 124 cc or less",
+   "quote": "Pedestrians, small\nmotorcycles of 124 cc or less, mopeds, bicycles,\nall-terrain vehicles and slow-moving vehicles are not\nallowed on freeways.",
+   "chip": "MI § 7.2 Freeway traffic flows in the same direction and does not have stops",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0090",
+   "unit_id": "MI § 7.3",
+   "kind": "recall",
+   "prompt": "To fight freeway fatigue on a long Michigan trip, how often should you stop and for how long?",
+   "options": [
+    "Stop and take a 5-minute break every four hours while drinking caffeinated beverages",
+    "Pull onto the freeway right shoulder for a 15-minute nap whenever your eyes feel heavy",
+    "Open the driver's window slightly and turn up the radio instead of stopping along the route",
+    "Take a 10-minute break at least every two hours instead of relying on coffee"
+   ],
+   "correct_idx": 3,
+   "answer": "Take a 10-minute break at least every two hours instead of relying on coffee",
+   "quote": "If\nyou feel tired, stop and take a 10-minute break at\nleast every two hours.",
+   "chip": "MI § 7.3 Freeway fatigue",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0091",
+   "unit_id": "MI § 7.0",
+   "kind": "recall",
+   "prompt": "Under Michigan freeway rules, who is allowed to drive against the flow of traffic?",
+   "options": [
+    "Commercial mail carriers and utility vans operating during low-traffic hours",
+    "Only emergency vehicles and law enforcement using their lights and sirens",
+    "Tow trucks and highway maintenance vehicles with flashing amber beacons",
+    "Any driver who missed an exit ramp by less than 200 feet on the shoulder"
+   ],
+   "correct_idx": 1,
+   "answer": "Only emergency vehicles and law enforcement using their lights and sirens",
+   "quote": "Only emergency vehicles and law enforcement\nusing their lights and sirens are allowed to drive\nagainst the flow of traffic.",
+   "chip": "MI § 7.0 When driving on an interstate highway or full-access controlled freeway controlled freeway",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0092",
+   "unit_id": "MI § 7.0",
+   "kind": "recall",
+   "prompt": "Where may Michigan drivers enter or leave a controlled-access freeway?",
+   "options": [
+    "Through emergency crossover ramps when no patrol vehicles are nearby",
+    "Only at designated and posted entrances and exits",
+    "At any paved median cut-through where visibility exceeds 500 feet",
+    "Across grassy highway shoulders whenever traffic is stopped by congestion"
+   ],
+   "correct_idx": 1,
+   "answer": "Only at designated and posted entrances and exits",
+   "quote": "You must enter or leave controlled-access roads\nonly at designated and posted entrances and\nexits.",
+   "chip": "MI § 7.0 When driving on an interstate highway or full-access controlled freeway controlled freeway",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0093",
+   "unit_id": "MI § 8.0",
+   "kind": "recall",
+   "prompt": "At what minimum age may a Michigan teen start Driver Education Segment 1, and what classroom hours are required?",
+   "options": [
+    "At least 14 years, 8 months old, with 24 hours of classroom study",
+    "At least 14 years old, with at least 40 hours of classroom instruction",
+    "At least 16 years old, with at least 18 hours of classroom instruction",
+    "At least 15 years, 6 months old, with at least 12 hours of classroom instruction"
+   ],
+   "correct_idx": 0,
+   "answer": "At least 14 years, 8 months old, with 24 hours of classroom study",
+   "quote": "Driver education Segment 1: To apply, you must be\nat least 14 years, 8 months and have your parent or\nguardian's permission to start Segment 1.",
+   "chip": "MI § 8.0 Under Graduated Driver Licensing, you must complete two segments of driver education",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0094",
+   "unit_id": "MI § 8.0",
+   "kind": "recall",
+   "prompt": "What minimum age is required to apply for Michigan's GDL Level 1 Learner's License?",
+   "options": [
+    "At least 15 years, 6 months old, after completing both Segment 1 and Segment 2 courses",
+    "At least 14 years, 9 months old, with a parent or guardian at an SOS office",
+    "At least 14 years old, by submitting an online application without a vision screening",
+    "At least 16 years old, after passing the behind-the-wheel road skills examination"
+   ],
+   "correct_idx": 1,
+   "answer": "At least 14 years, 9 months old, with a parent or guardian at an SOS office",
+   "quote": "GDL Level 1 Learner's License: To apply, you must\nbe at least 14 years, 9 months old, visit a Secretary\nof State office with your parent or legal guardian,\npass the vision and health standards, and present\nthe following documents: Segment 1 Certificate of",
+   "chip": "MI § 8.0 Under Graduated Driver Licensing, you must complete two segments of driver education",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0095",
+   "unit_id": "MI § 8.3",
+   "kind": "recall",
+   "prompt": "What happens in Michigan if the address on your voter registration application differs from the address on file with the Secretary of State?",
+   "options": [
+    "Both addresses stay active separately until your next standard license renewal cycle",
+    "Your voter registration application will be rejected until you apply for a new license",
+    "Your driver's license or state ID will be updated to match voter registration",
+    "Your driver's license is temporarily suspended for 30 days pending address verification"
+   ],
+   "correct_idx": 2,
+   "answer": "Your driver's license or state ID will be updated to match voter registration",
+   "quote": "does not match the residential address on file with\nthe Secretary of State, your driver's license or state ID\ncard will be updated to match your voter registration.",
+   "chip": "MI § 8.3 If the address on your voter registration application does not match the residential address on file",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0096",
+   "unit_id": "MI § 8.5",
+   "kind": "recall",
+   "prompt": "Under Michigan's general cell phone law, how may a GDL Level 3 teen or adult driver legally operate a voice-operated or hands-free device?",
+   "options": [
+    "By manually typing street addresses into a handheld phone mount while moving under 25 mph",
+    "By pressing, tapping, or swiping a single button to activate, deactivate, or select a contact",
+    "By recording short video clips as long as the phone remains below windshield eye level",
+    "By holding the phone against the steering wheel while reading short text messages at red lights"
+   ],
+   "correct_idx": 1,
+   "answer": "By pressing, tapping, or swiping a single button to activate, deactivate, or select a contact",
+   "quote": "A device in a voice-operated or hands-free\nmode as long as you do not continue to use your\nhands to operate it after completing either of the\nfollowing functions:\n Pressing, tapping, or swiping a single button\nto activate or deactivate a function of the\ndevice or to select a name or phone number.",
+   "chip": "MI § 8.5 Under the general cell phone law, teens with a GDL",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0097",
+   "unit_id": "MI § 8.5",
+   "kind": "recall",
+   "prompt": "Under Michigan's Click It or Ticket seat belt law, which passengers must be buckled up in ALL seating positions?",
+   "options": [
+    "Only children younger than age 8 in back seats, plus the driver in the front seat",
+    "Only passengers younger than age 12 in rear seats and front-seat passengers under age 21",
+    "All passengers under age 16 in every seat, plus all front-seat occupants",
+    "All passengers of any age only when traveling on divided highways above 55 mph"
+   ],
+   "correct_idx": 2,
+   "answer": "All passengers under age 16 in every seat, plus all front-seat occupants",
+   "quote": "All passengers younger than age 16 to be buckled\nup, in all seating positions\n All children younger than age 8 or under 4 feet, 9\ninches tall to be in an approved child-safety seat or\nbooster seat in all seating positions.",
+   "chip": "MI § 8.5 Under the general cell phone law, teens with a GDL",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0098",
+   "unit_id": "MI § 8.5",
+   "kind": "recall",
+   "prompt": "In Michigan, at what age and height may a child transition out of a car seat or booster seat?",
+   "options": [
+    "Once they reach age 5 or 4 feet tall",
+    "Once they reach age 6 or 4 feet, 4 inches tall",
+    "Once they reach age 10 or 5 feet tall",
+    "At age 8 or 4 feet, 9 inches tall"
+   ],
+   "correct_idx": 3,
+   "answer": "At age 8 or 4 feet, 9 inches tall",
+   "quote": "All passengers younger than age 16 to be buckled\nup, in all seating positions\n All children younger than age 8 or under 4 feet, 9\ninches tall to be in an approved child-safety seat or\nbooster seat in all seating positions.",
+   "chip": "MI § 8.5 Under the general cell phone law, teens with a GDL",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0099",
+   "unit_id": "MI § 2.0",
+   "kind": "recall",
+   "prompt": "Unless posted otherwise, what are Michigan's maximum and minimum speed limits on freeways?",
+   "options": [
+    "65 mph maximum and 45 mph minimum (with school buses and trucks restricted to 55 mph)",
+    "75 mph maximum and 50 mph minimum (with school buses and trucks restricted to 70 mph)",
+    "60 mph maximum and 40 mph minimum (with school buses and trucks restricted to 50 mph)",
+    "70 mph maximum and 55 mph minimum (trucks and buses capped at 65 mph)"
+   ],
+   "correct_idx": 3,
+   "answer": "70 mph maximum and 55 mph minimum (trucks and buses capped at 65 mph)",
+   "quote": "70 mph maximum/55 mph minimum - On all\nfreeways unless posted otherwise.",
+   "chip": "MI § 2.0 Watch for signs when driving through business districts county",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0100",
+   "unit_id": "MI § 2.6",
+   "kind": "recall",
+   "prompt": "What do fluorescent yellow-green and fluorescent pink traffic signs indicate in Michigan?",
+   "options": [
+    "Yellow-green marks cultural recreation parks; pink marks toll bridges and rest areas",
+    "Yellow-green marks highway work zones; pink indicates mandatory truck-only weigh stations",
+    "Yellow-green: school, pedestrian, or bike areas; pink: incidents or emergencies",
+    "Yellow-green gives interstate exit directions; pink prohibits U-turns and passing zones"
+   ],
+   "correct_idx": 2,
+   "answer": "Yellow-green: school, pedestrian, or bike areas; pink: incidents or emergencies",
+   "quote": "Red: Stop/prohibited/forbidden\nBlue: Service/hospitality\nGreen: Directions/guidance\nYellow: Caution/general warning\nOrange: Caution for construction or\nmaintenance\nBlack: Regulatory/legally allowed or\nprohibited\nWhite: Regulatory/legally allowed or\nprohibited\nFluorescent yellow-green: School, pedestrian\nor bicycle caution\nFluorescent pink: Incident, emergency, or\nunplanned event\nBrown: Recreation/cultural interest",
+   "chip": "MI § 2.6 Traffic sign colors",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0101",
+   "unit_id": "MI § 2.18",
+   "kind": "recall",
+   "prompt": "In Michigan, what does a green-painted bicycle lane indicate, and may drivers use it to make right turns?",
+   "options": [
+    "A shared right-turn pocket where motorists should merge 200 feet ahead of the intersection",
+    "An optional passing strip for mopeds and compact cars during peak commuter rush hours",
+    "A car-bicycle conflict zone; driving, parking, or turning right in it is illegal",
+    "A temporary parking zone allowed for commercial delivery vans between 9 a.m. and 4 p.m."
+   ],
+   "correct_idx": 2,
+   "answer": "A car-bicycle conflict zone; driving, parking, or turning right in it is illegal",
+   "quote": "A green bicycle lane\nindicates a potential point of\nconflict between cars and\nbicycles, usually intersections and\ndriveways.",
+   "chip": "MI § 2.18 A bicycle lane is labeled with special pavement markings and signs and is reserved exclusively for bicyclists",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0102",
+   "unit_id": "MI § 2.25",
+   "kind": "recall",
+   "prompt": "How should Michigan drivers treat an unmarked median crossover at a Michigan Left intersection?",
+   "options": [
+    "Make a direct left turn at the main intersection instead if no opposing cars are visible",
+    "Form two side-by-side turning lanes whenever the pavement looks wide enough for two cars",
+    "Stop halfway across the median to let faster traffic pass on your right side",
+    "Treat any unmarked median crossover as single-lane for one vehicle at a time"
+   ],
+   "correct_idx": 3,
+   "answer": "Treat any unmarked median crossover as single-lane for one vehicle at a time",
+   "quote": "An\nunmarked median crossover should always be\ntreated as a single-lane crossover.",
+   "chip": "MI § 2.25 A multi-lane Michigan Left is designed for two vehicles to turn at a time",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0103",
+   "unit_id": "MI § 2.32",
+   "kind": "recall",
+   "prompt": "Under Michigan traffic signal rules, what must you do if an intersection traffic signal is not working and no officer is directing traffic?",
+   "options": [
+    "Yield only to vehicles turning left while straight-through traffic continues without stopping",
+    "Turn on your hazard flashers and follow directly behind the car ahead without pausing",
+    "Slow down to 15 mph and proceed through without stopping if you are on the wider roadway",
+    "Stop completely, yield to cars already there, and yield to the car on your right"
+   ],
+   "correct_idx": 3,
+   "answer": "Stop completely, yield to cars already there, and yield to the car on your right",
+   "quote": "If a traffic signal is not working,\nand there are no law enforcement officers or other\ntraffic signal devices present to control the flow\nof traffic, come to a complete stop and yield to\nvehicles already at the intersection.",
+   "chip": "MI § 2.32 Green light means proceed with caution after checking for pedestrians and vehicles",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0104",
+   "unit_id": "MI § 2.39",
+   "kind": "recall",
+   "prompt": "In Michigan, what does a flashing yellow left-turn arrow allow you to do?",
+   "options": [
+    "Proceed straight through the intersection only because left turns are temporarily prohibited",
+    "Stop completely at the limit line and wait until a solid green arrow appears before moving",
+    "Turn left after yielding to oncoming green-light traffic, pedestrians, and cyclists",
+    "Turn left immediately with a protected turn because all oncoming traffic is stopped by red lights"
+   ],
+   "correct_idx": 2,
+   "answer": "Turn left after yielding to oncoming green-light traffic, pedestrians, and cyclists",
+   "quote": "the oncoming traffic, which has a green light, is\nclear. Be sure that there is an adequate gap in the\ntraffic and that there are no pedestrians or bicyclists\ncrossing before making your turn.",
+   "chip": "MI § 2.39 A flashing yellow arrow allows you to turn left when the oncoming",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0105",
+   "unit_id": "MI § 3.0",
+   "kind": "recall",
+   "prompt": "Under Michigan's Move Over law, how much must you slow down when passing a stopped emergency vehicle with flashing lights?",
+   "options": [
+    "Slow down at least 5 mph below the posted speed limit while staying in your current lane",
+    "Slow down at least 10 mph below the posted speed limit and move over a lane if traffic allows",
+    "Maintain the posted speed limit as long as you signal before shifting one foot to the left",
+    "Slow down at least 25 mph below the posted speed limit and stop completely beside the vehicle"
+   ],
+   "correct_idx": 1,
+   "answer": "Slow down at least 10 mph below the posted speed limit and move over a lane if traffic allows",
+   "quote": "When you see a stopped emergency vehicle:\n The law requires you to slow down at least 10 mph\nbelow the posted speed limit and move over a\nlane if traffic and conditions allow.",
+   "chip": "MI § 3.0 Yield the right of way to emergency vehicles approaching from any direction with their red and blue",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0106",
+   "unit_id": "MI § 3.6",
+   "kind": "recall",
+   "prompt": "When passing on a two-lane Michigan highway, how far before meeting an oncoming vehicle must you return to your lane?",
+   "options": [
+    "Before you get within 100 feet of any oncoming vehicles",
+    "Before you get within 500 feet of any oncoming vehicles",
+    "Before you get within 200 feet of any oncoming vehicles",
+    "Before you get within 50 feet of any oncoming vehicles"
+   ],
+   "correct_idx": 2,
+   "answer": "Before you get within 200 feet of any oncoming vehicles",
+   "quote": "You must return to your lane before you get within\n200 feet of any oncoming vehicles.",
+   "chip": "MI § 3.6 Passing on the left",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0107",
+   "unit_id": "MI § 3.8",
+   "kind": "recall",
+   "prompt": "Within how many feet of an intersection, railroad crossing, or blocked view near a bridge or tunnel is passing prohibited in Michigan?",
+   "options": [
+    "Within 250 feet of an intersection, railroad crossing, bridge, viaduct, or tunnel",
+    "Within 100 feet of an intersection, railroad crossing, bridge, viaduct, or tunnel",
+    "Within 50 feet of an intersection, railroad crossing, bridge, viaduct, or tunnel",
+    "Within 300 feet of an intersection, railroad crossing, bridge, viaduct, or tunnel"
+   ],
+   "correct_idx": 1,
+   "answer": "Within 100 feet of an intersection, railroad crossing, bridge, viaduct, or tunnel",
+   "quote": "You are within 100 feet of an\nintersection or railroad crossing.",
+   "chip": "MI § 3.8 When passing is prohibited",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0108",
+   "unit_id": "MI § 3.41",
+   "kind": "recall",
+   "prompt": "Under Michigan law, what minimum passing space must you leave between your vehicle and a bicyclist?",
+   "options": [
+    "At least 3 feet of space (and some Michigan cities require a 5-foot passing distance)",
+    "At least 1 foot of space (and some Michigan cities require a 2-foot passing distance)",
+    "At least 2 feet of space (and passing a bicyclist in a no-passing zone is never allowed)",
+    "At least 8 feet of space (and some Michigan cities require a 10-foot passing distance)"
+   ],
+   "correct_idx": 0,
+   "answer": "At least 3 feet of space (and some Michigan cities require a 5-foot passing distance)",
+   "quote": "Michigan law requires that you leave at least 3 feet\nof space between your vehicle and a bicyclist when\npassing.",
+   "chip": "MI § 3.41 Do not use the bicycle lane as a right-turn",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0109",
+   "unit_id": "MI § 3.40",
+   "kind": "recall",
+   "prompt": "Under Michigan law, what engine size and top speed define a moped?",
+   "options": [
+    "Engine not exceeding 50 cc, top speed no greater than 20 mph on level ground, with foot pedals",
+    "Engine not exceeding 100 cc, top speed no greater than 30 mph on level ground, and no gear shifting",
+    "Engine not exceeding 150 cc, top speed no greater than 45 mph on level ground, with manual gears",
+    "Engine not exceeding 250 cc, top speed no greater than 55 mph on level ground, with three wheels"
+   ],
+   "correct_idx": 1,
+   "answer": "Engine not exceeding 100 cc, top speed no greater than 30 mph on level ground, and no gear shifting",
+   "quote": "motor vehicle that:\n Has two or three wheels and is equipped with\nan engine that does not exceed 100 cc piston\ndisplacement,\n Cannot propel itself at a speed greater than 30\nmph on a level surface, and,\n Has a power drive system that does not require\nthe operator to shift gears.",
+   "chip": "MI § 3.40 According to Michigan law, a moped is defined as a motor vehicle",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0110",
+   "unit_id": "MI § 3.45",
+   "kind": "recall",
+   "prompt": "In Michigan, what is the required general following distance on dry or wet pavement, and how far ahead should you look?",
+   "options": [
+    "A 5- to 6-second following distance (up to 10 seconds in bad conditions) and look 10-15 seconds ahead",
+    "A 3- to 4-second following distance (up to 6+ seconds in bad conditions) and look 20-30 seconds ahead",
+    "A 2-second following distance on all roads and look strictly one car length ahead of your bumper",
+    "A 1- to 2-second following distance (up to 3 seconds in bad conditions) and look 5-10 seconds ahead"
+   ],
+   "correct_idx": 1,
+   "answer": "A 3- to 4-second following distance (up to 6+ seconds in bad conditions) and look 20-30 seconds ahead",
+   "quote": "A 3- to 4-second following\ndistance is required.",
+   "chip": "MI § 3.45 Stopping distances",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0111",
+   "unit_id": "MI § 5.2",
+   "kind": "recall",
+   "prompt": "How long do traffic conviction points remain on a Michigan driving record?",
+   "options": [
+    "For one year from the date of conviction",
+    "For two years from the date of conviction",
+    "For three years from the date of conviction",
+    "For five years from the date of conviction"
+   ],
+   "correct_idx": 1,
+   "answer": "For two years from the date of conviction",
+   "quote": "Points placed\non your driving record remain there for two years\nfrom the date of conviction.",
+   "chip": "MI § 5.2 Each traffic violation has a point value, which is set by law in the Michigan Vehicle Code",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0112",
+   "unit_id": "MI § 5.32",
+   "kind": "recall",
+   "prompt": "In Michigan, how far from a stopped school bus with flashing red overhead lights must you stop?",
+   "options": [
+    "At least 10 feet from the school bus only when traveling behind it in the same direction",
+    "At least 20 feet from the school bus until the red lights turn off or the bus resumes travel",
+    "At least 5 feet from the school bus until students step onto the curb or sidewalk",
+    "At least 50 feet from the school bus even across a concrete or grassy divided highway median"
+   ],
+   "correct_idx": 1,
+   "answer": "At least 20 feet from the school bus until the red lights turn off or the bus resumes travel",
+   "quote": "Stop at least 20 feet from a school\nbus with its red overhead lights flashing; it is picking\nup or dropping off passengers.",
+   "chip": "MI § 5.32 Children may dart into the street or out from around parked vehicles parked vehicles",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0113",
+   "unit_id": "MI § 5.31",
+   "kind": "recall",
+   "prompt": "How far behind a moving Michigan emergency vehicle displaying flashing lights and sounding a siren must you stay?",
+   "options": [
+    "At least 200 feet behind the moving emergency vehicle",
+    "At least 500 feet behind the moving emergency vehicle",
+    "At least 300 feet behind the moving emergency vehicle",
+    "At least 150 feet behind the moving emergency vehicle"
+   ],
+   "correct_idx": 1,
+   "answer": "At least 500 feet behind the moving emergency vehicle",
+   "quote": "Stay at least 500 feet behind any moving\nemergency vehicle displaying flashing warning\nlights and sounding a siren.",
+   "chip": "MI § 5.31 When an approaching emergency vehicle has its red and blue lights on and its siren",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0114",
+   "unit_id": "MI § 5.52",
+   "kind": "recall",
+   "prompt": "Under Michigan's no-parking laws, how far from a fire hydrant, a railroad rail, and a stop sign or traffic signal is parking prohibited?",
+   "options": [
+    "Within 5 feet of a fire hydrant, 30 feet of a railroad rail, and 20 feet of a stop sign or signal",
+    "Within 10 feet of a fire hydrant, 25 feet of a railroad rail, and 15 feet of a stop sign or signal",
+    "Within 25 feet of a fire hydrant, 100 feet of a railroad rail, and 50 feet of a stop sign or signal",
+    "Within 15 feet of a fire hydrant, 50 feet of a railroad rail, and 30 feet of a stop sign or signal"
+   ],
+   "correct_idx": 3,
+   "answer": "Within 15 feet of a fire hydrant, 50 feet of a railroad rail, and 30 feet of a stop sign or signal",
+   "quote": "Within 30 feet of a stop sign, traffic light or flashing\nbeacon, including a warning sign.",
+   "chip": "MI § 5.52 The owner of a vehicle parked illegally is responsible for any parking tickets",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0115",
+   "unit_id": "MI § 5.58",
+   "kind": "recall",
+   "prompt": "What should a Michigan driver do if a collision with a deer is unavoidable?",
+   "options": [
+    "Release the steering wheel before impact and shift immediately into park while moving",
+    "Flash your high beams repeatedly and honk your horn while taking your foot off the brake",
+    "Swerve sharply into the oncoming lane or ditch while accelerating to pass behind the animal",
+    "Do not veer for deer; stay in your lane, brake firmly, hold the wheel with both hands, and come to a controlled stop"
+   ],
+   "correct_idx": 3,
+   "answer": "Do not veer for deer; stay in your lane, brake firmly, hold the wheel with both hands, and come to a controlled stop",
+   "quote": "unavoidable\n Do not veer for deer; stay in your lane.",
+   "chip": "MI § 5.58 If a vehicle-deer crash is unavoidable Do not veer",
+   "section": "laws"
+  }
+ ]
+}

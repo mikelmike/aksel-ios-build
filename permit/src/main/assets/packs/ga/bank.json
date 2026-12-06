@@ -1,0 +1,1818 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "ga_driver_handbook",
+ "sections": {
+  "license": 44,
+  "signs": 19,
+  "rules": 13,
+  "driver": 4,
+  "laws": 19,
+  "freeway": 1,
+  "vehicle": 6
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "GA § 1.3",
+   "kind": "recall",
+   "prompt": "How must a Georgia driver complete a name change?",
+   "options": [
+    "By writing the new name on the existing license",
+    "By waiting until the license expires",
+    "According to the requirements listed under the Name Change heading",
+    "By notifying only the county tag office"
+   ],
+   "correct_idx": 2,
+   "answer": "According to the requirements listed under the Name Change heading",
+   "quote": "Name changes must be in accordance with the require­ments listed under the \"Name Change\" heading.",
+   "chip": "GA § 1.3 Fees/Forms of Payment",
+   "section": "license"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "GA § 1.7",
+   "kind": "recall",
+   "prompt": "What documentation requirement may apply when renewing an expired Georgia license?",
+   "options": [
+    "A new fingerprint record in every case",
+    "Only proof of vehicle insurance",
+    "A certified driving-school transcript",
+    "Real ID documentation if it has not already been satisfied"
+   ],
+   "correct_idx": 3,
+   "answer": "Real ID documentation if it has not already been satisfied",
+   "quote": "You must also meet Real ID documentation requirements if you have not already done so.",
+   "chip": "GA § 1.7 Expired License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "GA § 1.8",
+   "kind": "recall",
+   "prompt": "What must a person carry while operating a motor vehicle in Georgia?",
+   "options": [
+    "A printed copy of the license application",
+    "Only a copy of the vehicle registration",
+    "Any government-issued photo identification",
+    "An appropriate driver license or permit"
+   ],
+   "correct_idx": 3,
+   "answer": "An appropriate driver license or permit",
+   "quote": "You must have an appropriate driver's license or permit in your possession while operating a motor vehicle in the State of Georgia.",
+   "chip": "GA § 1.8 Carrying and Displaying Your License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "GA § 1.12",
+   "kind": "recall",
+   "prompt": "When a covered service member drives without obtaining a Georgia license, how must the vehicle be operated?",
+   "options": [
+    "Only inside a military installation",
+    "In accordance with the person’s duties as a member of the armed forces",
+    "For any personal or commercial purpose",
+    "Without regard to license class restrictions"
+   ],
+   "correct_idx": 1,
+   "answer": "In accordance with the person’s duties as a member of the armed forces",
+   "quote": "However, the motor vehicle must be operated in accordance with the duties of the person as a member of the reserve components of the armed forces;\nAny person seeking to obtain a driver's license while he or she is taking the driving examination to obtain a license.",
+   "chip": "GA § 1.12 Not required to obtain a Georgia Driver's License/Permit",
+   "section": "license"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "GA § 1.13",
+   "kind": "recall",
+   "prompt": "Who must be present to sign a Georgia driver license application for an applicant under age 18?",
+   "options": [
+    "For first-time issuance of a State ID Card, you must meet all requirements to obtain a Real ID DL/ID if you have not already done so",
+    "Bicyclists are legally entitled to use every road in Georgia except the interstate and interstate-like highways (limited access highways)",
+    "All applicants under 16 years of age must have a parent, legal guardian or responsible adult present to sign the application and complete a Responsible Adult Affidavit;",
+    "All applicants under 18 years of age must have a parent, legal guardian or responsible adult present to sign the application and complete a Responsible Adult Affidavit;"
+   ],
+   "correct_idx": 3,
+   "answer": "All applicants under 18 years of age must have a parent, legal guardian or responsible adult present to sign the application and complete a Responsible Adult Affidavit;",
+   "quote": "All applicants under 18 years of age must have a parent, legal guardian or responsible adult present to sign the application and complete a Responsible Adult Affidavit;",
+   "chip": "GA § 1.13 Applicants under age 18 - automobile or motorcycle",
+   "section": "license"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "GA § 1.14",
+   "kind": "recall",
+   "prompt": "When applying for some Georgia credentials, what may happen to prior licenses, permits, or ID cards?",
+   "options": [
+    "They are destroyed only after five years",
+    "Only expired cards must be surrendered",
+    "They may all remain active as backups",
+    "Surrender of all valid cards may be required"
+   ],
+   "correct_idx": 3,
+   "answer": "Surrender of all valid cards may be required",
+   "quote": "In some cases, surrender of all valid licenses/permits/ID cards will be required.",
+   "chip": "GA § 1.14 Previous Licenses, Instructional Permits or Identification Cards",
+   "section": "license"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "GA § 1.15",
+   "kind": "recall",
+   "prompt": "How often must Georgia customers age 64 and older complete vision screening?",
+   "options": [
+    "Every eight years",
+    "Every four years",
+    "Every two years",
+    "Only once at age 64"
+   ],
+   "correct_idx": 0,
+   "answer": "Every eight years",
+   "quote": "Customers age 64 and over must successfully complete a vision screening every eight years.",
+   "chip": "GA § 1.15 Vision Requirements",
+   "section": "license"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "GA § 1.16",
+   "kind": "recall",
+   "prompt": "What must first-time Class C applicants satisfy if they do not already have a Real ID credential?",
+   "options": [
+    "Only the road-test requirement",
+    "No identity documentation",
+    "All requirements for a Real ID license or ID",
+    "Only the vision requirement"
+   ],
+   "correct_idx": 2,
+   "answer": "All requirements for a Real ID license or ID",
+   "quote": "For first-time issuance of a Class C License, you must meet all requirements to obtain a Real DL/ID if you have not already done so.",
+   "chip": "GA § 1.16 Class C License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "GA § 1.17",
+   "kind": "recall",
+   "prompt": "For a U.S. citizen exchanging a valid out-of-state license under the covered Georgia process, what else is required?",
+   "options": [
+    "No other documentation or testing",
+    "A new written examination",
+    "A complete driving-history transcript",
+    "Forty hours of supervised driving"
+   ],
+   "correct_idx": 0,
+   "answer": "No other documentation or testing",
+   "quote": "No other documentation or testing is required for U.S. citizens.",
+   "chip": "GA § 1.17 Obtaining a Class C License - Exchanging a Class D License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "GA § 1.18",
+   "kind": "recall",
+   "prompt": "What supervised-driving affidavit must a covered young applicant sign?",
+   "options": [
+    "Completion of 20 daylight hours only",
+    "Completion of 10 hours with any licensed driver",
+    "Completion of a simulator-only driving course",
+    "Completion of 40 hours of supervised driving including required nighttime driving"
+   ],
+   "correct_idx": 3,
+   "answer": "Completion of 40 hours of supervised driving including required nighttime driving",
+   "quote": "You must sign an affidavit verifying that you have completed 40 hours of supervised road driving which includes 6 hours of night driving.",
+   "chip": "GA § 1.18 Obtaining a Class C License - Exchanging a Class C Instructional Permit (CP)",
+   "section": "license"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "GA § 1.19",
+   "kind": "recall",
+   "prompt": "What supervised driving affidavit must a Georgia Class C applicant sign?",
+   "options": [
+    "You must also sign an affidavit affirming that you have completed 25 hours of supervised road driving which includes 6 hours of night driving;",
+    "If the licensee does not hold a CDL at the expiration of the disqualification period, the licensee's ability to apply for a CDL will be restored",
+    "You must also sign an affidavit affirming that you have completed 40 hours of supervised road driving which includes 6 hours of night driving;",
+    "You must also sign an affidavit affirming that you have completed 40 hours of supervised road driving which includes 9 hours of night driving;"
+   ],
+   "correct_idx": 2,
+   "answer": "You must also sign an affidavit affirming that you have completed 40 hours of supervised road driving which includes 6 hours of night driving;",
+   "quote": "You must also sign an affidavit affirming that you have completed 40 hours of supervised road driving which includes 6 hours of night driving;\nApply for a Class C Instructional Permit (CP), which allows you to obtain practical driving experience under the supervision of a licensed driver.",
+   "chip": "GA § 1.19 Obtaining a Class C License - Applicant Is Not Currently Licensed",
+   "section": "license"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "GA § 1.20",
+   "kind": "recall",
+   "prompt": "How soon must a new Georgia resident apply for a Georgia driver license or permit if required?",
+   "options": [
+    "Only before the prior license expires",
+    "Within 90 days of becoming a resident",
+    "Within 10 days of becoming a resident",
+    "Within 30 days of becoming a resident"
+   ],
+   "correct_idx": 3,
+   "answer": "Within 30 days of becoming a resident",
+   "quote": "You must apply for a Georgia driver's license or permit within 30 days of becoming a Georgia resident if you wish to drive upon the highways of this state.",
+   "chip": "GA § 1.20 General Information",
+   "section": "license"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "GA § 1.22",
+   "kind": "recall",
+   "prompt": "What must an under-18 applicant with an out-of-state license satisfy before exchanging it?",
+   "options": [
+    "Only proof of Georgia residence",
+    "Only the vision screening",
+    "No additional Georgia requirements",
+    "Georgia requirements including school registration, driver education, and ADAP"
+   ],
+   "correct_idx": 3,
+   "answer": "Georgia requirements including school registration, driver education, and ADAP",
+   "quote": "All Georgia requirements including school registration, driver education and ADAP are required before the out of state license can be transferred.",
+   "chip": "GA § 1.22 Under Age 18 with valid out of state license or permit",
+   "section": "license"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "GA § 1.23",
+   "kind": "recall",
+   "prompt": "What must an adult applicant know for Social Security verification?",
+   "options": [
+    "The applicant’s full Social Security number",
+    "The number of the applicant’s payroll office",
+    "Only the last four digits of the number",
+    "The applicant’s tax filing status"
+   ],
+   "correct_idx": 0,
+   "answer": "The applicant’s full Social Security number",
+   "quote": "Non-citizens are not required to surrender their foreign non-commercial license or permit;\nBe at least 18 years of age, or 17 years of age if surrendering a valid license equivalent to a Georgia Class C license with no time, route, purpose or passenger restrictions;\nYou must know your full Social Security Number which will be verified with the Social Security Administration.",
+   "chip": "GA § 1.23 18 or Older with a valid out of state license or permit",
+   "section": "license"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "GA § 1.25",
+   "kind": "recall",
+   "prompt": "What are non-government websites offering Georgia DMV information required by law to disclose?",
+   "options": [
+    "Please read the pages of these sites carefully, because by law they are required to inform users that the site is not affiliated with any State or Government Entity",
+    "A certified copy of the marriage license application reflecting the selection of the hyphenated surname must be presented at the time of the request",
+    "The State Department of Veterans Service will denote eligibility on the DS-516; Successfully pass a vision test for the initial issuance of a Class C veteran's license",
+    "Common distractions include but are not limited to talking on a cell phone, texting, reading, eating, grooming, using a navigation device, and adjusting the stereo system"
+   ],
+   "correct_idx": 0,
+   "answer": "Please read the pages of these sites carefully, because by law they are required to inform users that the site is not affiliated with any State or Government Entity",
+   "quote": "Please read the pages of these sites carefully, because by law they are required to inform users that the site is not affiliated with any State or Government Entity.",
+   "chip": "GA § 1.25 Danger: All DMVs are Not Alike!",
+   "section": "license"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "GA § 1.26",
+   "kind": "recall",
+   "prompt": "What must happen to previous ID cards when obtaining the covered Georgia ID card?",
+   "options": [
+    "Only cards from other states are surrendered",
+    "They remain valid until their printed expiration",
+    "They may be kept as backup identification",
+    "All previous ID cards must be surrendered"
+   ],
+   "correct_idx": 3,
+   "answer": "All previous ID cards must be surrendered",
+   "quote": "An 8-year ID card is $32;\nAll previous ID cards must be surrendered;\nIf you no longer have possession of your previous driver's license/ID card/permit to surrender, you must provide a certified copy of your Motor Vehicle Report (MVR) from the previous state.",
+   "chip": "GA § 1.26 State ID Card",
+   "section": "license"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "GA § 1.29",
+   "kind": "recall",
+   "prompt": "What document must a veteran bring for a free Georgia veteran license?",
+   "options": [
+    "A certified birth certificate only",
+    "A letter from the county veterans office",
+    "A military dependent identification card",
+    "The DD-214"
+   ],
+   "correct_idx": 3,
+   "answer": "The DD-214",
+   "quote": "Important: Veterans must bring their DD-214 to any DDS Customer Service Center to be issued a free Veteran's License.",
+   "chip": "GA § 1.29 Licenses for Veterans of the U.S. Armed Forces and their Spouses",
+   "section": "license"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "GA § 1.30",
+   "kind": "recall",
+   "prompt": "What must an unmarried surviving spouse submit for the covered honorary license?",
+   "options": [
+    "A marriage license with no other document",
+    "The death certificate and DD-214 member copy 4",
+    "Only the veteran’s discharge certificate",
+    "A notarized statement from two witnesses"
+   ],
+   "correct_idx": 1,
+   "answer": "The death certificate and DD-214 member copy 4",
+   "quote": "For the unmarried surviving spouse, the death certificate along with the DD-214 , Mbr copy 4 must be submitted to the State Department of Veterans Service to obtain a Certificate of Eligibility.",
+   "chip": "GA § 1.30 Honorary License - NO FEE",
+   "section": "license"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "GA § 1.31",
+   "kind": "recall",
+   "prompt": "Where must a National Guard applicant obtain the Certificate of Eligibility form DS-318?",
+   "options": [
+    "From the local National Guard commanding officer",
+    "From any Georgia tag office",
+    "From a driver-license examiner",
+    "From the applicant’s school registrar"
+   ],
+   "correct_idx": 0,
+   "answer": "From the local National Guard commanding officer",
+   "quote": "A Certificate of Eligibility (DS-318) form must be obtained from the local National Guard Commanding Officer and presented to any DDS Customer Service Center.",
+   "chip": "GA § 1.31 National Guard License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "GA § 1.32",
+   "kind": "recall",
+   "prompt": "What must first-time Class C instructional-permit applicants satisfy if they lack a Secure credential?",
+   "options": [
+    "Only the road-sign examination",
+    "No documentary requirements",
+    "All requirements for a Secure driver license or ID",
+    "Only parental consent"
+   ],
+   "correct_idx": 2,
+   "answer": "All requirements for a Secure driver license or ID",
+   "quote": "For first-time issuance of a Class C Instructional Permit (CP), you must meet all requirements to obtain a Secure DL/ID if you have not already done so.",
+   "chip": "GA § 1.32 Class C lnstructional Permit (CP)",
+   "section": "license"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "GA § 1.33",
+   "kind": "recall",
+   "prompt": "What school document must a Georgia applicant under age 18 present for a Class C Instructional Permit?",
+   "options": [
+    "Guide signs may indicate what road you are on, and how to get to your destination",
+    "If you are under age 18, you will be required to present proof of school enrollment",
+    "If you are under age 21, you will be required to present proof of school enrollment",
+    "Idling a vehicle for 10 seconds will consume more fuel than restarting the engine"
+   ],
+   "correct_idx": 1,
+   "answer": "If you are under age 18, you will be required to present proof of school enrollment",
+   "quote": "If you are under age 18, you will be required to present proof of school enrollment; see information under the \"School Enrollment Requirements\" heading for requirements;\nIf you are under age 18, a parent, legal guardian or responsible adult will have to sign the application, thereby giving their consent for you to obtain a permit.",
+   "chip": "GA § 1.33 Obtaining a Class C Instructional Permit (CP)",
+   "section": "license"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "GA § 1.35",
+   "kind": "recall",
+   "prompt": "What must a first-time Class D applicant satisfy if they lack a Secure credential?",
+   "options": [
+    "All requirements for a Secure driver license or ID",
+    "No proof of identity or residence",
+    "Only a school attendance form",
+    "A commercial medical certificate"
+   ],
+   "correct_idx": 0,
+   "answer": "All requirements for a Secure driver license or ID",
+   "quote": "For first-time is issuance of a Class D License, you must meet all requirements to obtain a Secure DL/ID if you have not already done so.",
+   "chip": "GA § 1.35 Class D Provisional License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "GA § 1.38",
+   "kind": "recall",
+   "prompt": "How many hours of supervised driving experience are required to obtain a Georgia Class D license at age 16 or 17?",
+   "options": [
+    "You must also have completed a cumulative total of at least 25 hours of other driving experience, including at least 6 hours at night",
+    "You must also have completed a cumulative total of at least 40 hours of other driving experience, including at least 6 hours at night",
+    "Because bicyclists may be on any road at any time, drivers must always be alert for bicycle traffic",
+    "You must also have completed a cumulative total of at least 40 hours of other driving experience, including at least 9 hours at night"
+   ],
+   "correct_idx": 1,
+   "answer": "You must also have completed a cumulative total of at least 40 hours of other driving experience, including at least 6 hours at night",
+   "quote": "You must also have completed a cumulative total of at least 40 hours of other driving experience, including at least 6 hours at night.",
+   "chip": "GA § 1.38 Driver Education Requirements",
+   "section": "license"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "GA § 1.39",
+   "kind": "recall",
+   "prompt": "During which nighttime hours is a Georgia Class D provisional license holder prohibited from driving?",
+   "options": [
+    "You must also possess or be eligible to obtain a Class C Driver's license",
+    "A Class D license holder may not drive between the hours of 12:00 a.m. and 8:00 a.m",
+    "A Class D license holder may not drive between the hours of 12:00 a.m. and 5:00 a.m",
+    "A Class D license holder may not drive between the hours of 6:00 a.m. and 5:00 a.m"
+   ],
+   "correct_idx": 2,
+   "answer": "A Class D license holder may not drive between the hours of 12:00 a.m. and 5:00 a.m",
+   "quote": "A Class D license holder may not drive between the hours of 12:00 a.m. and 5:00 a.m.",
+   "chip": "GA § 1.39 Conditions of a Class D Provisional License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "GA § 1.40",
+   "kind": "recall",
+   "prompt": "What must an applicant do while backing during the traditional Georgia road test?",
+   "options": [
+    "Turn the head and look behind the vehicle",
+    "Look only in the left mirror",
+    "Use only the backup camera",
+    "Keep both hands inside the vehicle"
+   ],
+   "correct_idx": 0,
+   "answer": "Turn the head and look behind the vehicle",
+   "quote": "You must turn your head and look behind the vehicle while backing.",
+   "chip": "GA § 1.40 Traditional Road Test",
+   "section": "license"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "GA § 1.41",
+   "kind": "recall",
+   "prompt": "What registration must a motorcycle road-test vehicle have?",
+   "options": [
+    "Only proof of insurance",
+    "No plate if the test is off-road",
+    "A valid registration/license plate or permitted temporary dealership plate",
+    "Only a bill of sale"
+   ],
+   "correct_idx": 2,
+   "answer": "A valid registration/license plate or permitted temporary dealership plate",
+   "quote": "All road test vehicles must have a valid registration/license plate or if equipped with a temporary dealership tag, the applicant must provide the bill of sale for proof of purchase within the last 30 days.",
+   "chip": "GA § 1.41 Road Test For Class M",
+   "section": "license"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "GA § 1.42",
+   "kind": "recall",
+   "prompt": "For the covered Class E or F road test, what license eligibility must the applicant also have?",
+   "options": [
+    "Hold a commercial driver license",
+    "Hold a motorcycle-only license",
+    "Possess or be eligible to obtain a Class C license",
+    "Be eligible only for an instructional permit"
+   ],
+   "correct_idx": 2,
+   "answer": "Possess or be eligible to obtain a Class C license",
+   "quote": "You must also possess or be eligible to obtain a Class C Driver's license.",
+   "chip": "GA § 1.42 Road Test For Class E and F Non-Commercial",
+   "section": "license"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "GA § 1.43",
+   "kind": "recall",
+   "prompt": "What CDL road-skills fee is referenced by the Georgia testing rule?",
+   "options": [
+    "Fifty dollars",
+    "Twenty-five dollars",
+    "One hundred dollars",
+    "Seventy-five dollars"
+   ],
+   "correct_idx": 0,
+   "answer": "Fifty dollars",
+   "quote": "Pursuant to O.C.G.A. §40-5-25 and DDS Rule 1-1-.09(7), the $50.00 Commercial Driver's license (CDL) Road Skills Test fee is now required for each testing attempt.",
+   "chip": "GA § 1.43 Road Test For Class A, B, and C Commercial",
+   "section": "license"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "GA § 1.44",
+   "kind": "recall",
+   "prompt": "After a second or subsequent road-test failure, how long must the applicant wait before retaking the failed portion?",
+   "options": [
+    "Seven days",
+    "Three days",
+    "Thirty days",
+    "One day"
+   ],
+   "correct_idx": 0,
+   "answer": "Seven days",
+   "quote": "2nd or Subsequent Failure: You must wait 7 days before retaking the portion you have failed.",
+   "chip": "GA § 1.44 Results of Pass/Fail",
+   "section": "license"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "GA § 1.45",
+   "kind": "recall",
+   "prompt": "What wireless devices are prohibited while a Georgia knowledge exam is being given?",
+   "options": [
+    "Only laptop computers",
+    "Cellphones, text-messaging devices, and other wireless devices",
+    "Wireless devices only after the exam begins",
+    "Only devices belonging to minors"
+   ],
+   "correct_idx": 1,
+   "answer": "Cellphones, text-messaging devices, and other wireless devices",
+   "quote": "These basic rules must be followed while a knowledge exam is being given:\nYou may not bring pens, pencils, paper, or any other items into the testing area;\nAll cellphones, text messaging devices, and other types of wireless devices are prohibited in the testing area;\nYou may not speak to anyone during the test other than the examiner administering the test.",
+   "chip": "GA § 1.45 Knowledge Exam",
+   "section": "license"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "GA § 1.48",
+   "kind": "recall",
+   "prompt": "When advanced driver-assistance systems are present, what must an applicant still demonstrate?",
+   "options": [
+    "Ability to keep every system engaged",
+    "Ability to disable the steering wheel airbag",
+    "Ability to operate the vehicle without those systems",
+    "Ability to use only the backup camera"
+   ],
+   "correct_idx": 2,
+   "answer": "Ability to operate the vehicle without those systems",
+   "quote": "However, the applicant must demonstrate their ability to operate the vehicle without such technology.",
+   "chip": "GA § 1.48 Advanced Driver Assistance Systems",
+   "section": "license"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "GA § 1.49",
+   "kind": "recall",
+   "prompt": "Who must provide the vehicle for a Georgia Class C or D road test?",
+   "options": [
+    "The examiner chooses any available vehicle",
+    "DDS supplies a vehicle for every test",
+    "The applicant must provide the vehicle",
+    "Only a driving school may provide the vehicle"
+   ],
+   "correct_idx": 2,
+   "answer": "The applicant must provide the vehicle",
+   "quote": "DDS will only administer a Class C or D road test in a four-wheel vehicle;\nYou must provide the vehicle for the road test;\nAll road test vehicles must have a valid registration/license plate, or if equipped with a temporary dealership tag, the applicant must provide the bill of sale for proof of purchase within the last 30 days (7 days if the vehicle is purchased from a third party);\nYour non-commercial road test may be administered in a virtual or traditional format.",
+   "chip": "GA § 1.49 Road Test For Class C or D",
+   "section": "license"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "GA § 1.50",
+   "kind": "recall",
+   "prompt": "Who must ride as a passenger during a Georgia virtual road test?",
+   "options": [
+    "Any licensed driver at least 18 years old",
+    "A parent, guardian, or responsible adult at least 21 years old",
+    "No passenger is allowed in the vehicle",
+    "Only a certified driving instructor"
+   ],
+   "correct_idx": 1,
+   "answer": "A parent, guardian, or responsible adult at least 21 years old",
+   "quote": "A parent, guardian, or other responsible adults; 21 years of age or older must serve as a passenger in the testing vehicle.",
+   "chip": "GA § 1.50 Virtual Road Test",
+   "section": "license"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "GA § 1.51",
+   "kind": "recall",
+   "prompt": "Under the listed online service rule, when may a person request an ID card?",
+   "options": [
+    "Only after surrendering every credential",
+    "When a valid license or permit is on file",
+    "Only when the person has no driving record",
+    "Only after completing a road test"
+   ],
+   "correct_idx": 1,
+   "answer": "When a valid license or permit is on file",
+   "quote": "Make a road test appointment ;\nReinstate your driver's license;\nRenew your driver's license, permit or ID card;\nReplace a lost driver's license, permit, or ID card;\nUpgrade a Class D license to a Class C license;\nChange your address;\nRequest an ID card (must have valid license or permit on file);\nCheck license status and moving violation points;\nCheck CDL Self Certification and Medical Documents status;\nGet suspension information.",
+   "chip": "GA § 1.51 License, Permit, and ID Card Services",
+   "section": "license"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "GA § 1.54",
+   "kind": "recall",
+   "prompt": "If you have moved, what must you do?",
+   "options": [
+    "Georgians can join the registry through the website , when renewing their driver license or ID online, or when obtaining/renewing their license or ID at a local DDS Customer Service Center",
+    "In the event you should fail to satisfy a claim for damage resulting from a motor vehicle crash, and a claim is filed against you under the Safety Responsibility Law, you will receive an order suspending your license",
+    "If you have moved, you must visit a DDS Customer Service Center within 45 days to update your mailing and/or residential address, or you may visit our website to change your address",
+    "Visit a DDS Customer Service Center within 60 days to update your mailing and/or residential address, or change your address on the DDS website"
+   ],
+   "correct_idx": 3,
+   "answer": "Visit a DDS Customer Service Center within 60 days to update your mailing and/or residential address, or change your address on the DDS website",
+   "quote": "If you have moved, you must visit a DDS Customer Service Center within 60 days to update your mailing and/or residential address, or you may visit our website to change your address.",
+   "chip": "GA § 1.54 Address Change",
+   "section": "license"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "GA § 1.55",
+   "kind": "recall",
+   "prompt": "What marriage document may support the covered hyphenated name change?",
+   "options": [
+    "A signed statement from the spouse",
+    "A certified copy of the marriage license application reflecting the selected name",
+    "Any photocopy of the marriage certificate",
+    "A wedding invitation bearing the new name"
+   ],
+   "correct_idx": 1,
+   "answer": "A certified copy of the marriage license application reflecting the selected name",
+   "quote": "A certified copy of the marriage license application reflecting the selection of the hyphenated surname must be presented at the time of the request.",
+   "chip": "GA § 1.55 Name Change",
+   "section": "license"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "GA § 1.56",
+   "kind": "recall",
+   "prompt": "When obtaining another person’s motor vehicle report, what must the receiving person show?",
+   "options": [
+    "Proper identification",
+    "No identification if a form is complete",
+    "A blank check for the fee",
+    "Only the vehicle tag number"
+   ],
+   "correct_idx": 0,
+   "answer": "Proper identification",
+   "quote": "If obtaining a motor vehicle report other than your own, the following is required: Completion of the Request for MVR form (DDS-18) from the licensee naming the person authorized to receive the record, including the full name, date of birth, and Georgia driver's license number of the licensee;\nThe person receiving the report for another individual must also show proper identification.",
+   "chip": "GA § 1.56 Motor Vehicle Reports (MVR)",
+   "section": "license"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "GA § 1.61",
+   "kind": "recall",
+   "prompt": "What must be submitted to verify temporary absence for the covered renewal?",
+   "options": [
+    "Only a signed letter from a friend",
+    "A police report and vehicle title",
+    "A new photograph and nothing else",
+    "Supporting documentation, a completed application, and any required fee"
+   ],
+   "correct_idx": 3,
+   "answer": "Supporting documentation, a completed application, and any required fee",
+   "quote": "Supporting documentation, a completed application and payment of fee (if required) must be submitted to verify that the applicant is eligible to renew in this manner.",
+   "chip": "GA § 1.61 Renewal for Individuals Temporarily Located Out of the State of Georgia",
+   "section": "license"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "GA § 1.63",
+   "kind": "recall",
+   "prompt": "Where does Georgia provide the voter-registration opportunity in the license process?",
+   "options": [
+    "Only on commercial license forms",
+    "In a voter-registration section on each license or ID application",
+    "Only at county election offices",
+    "Only in a separate annual mailing"
+   ],
+   "correct_idx": 1,
+   "answer": "In a voter-registration section on each license or ID application",
+   "quote": "There is a voter registration section on each DDS license/ID issuance application, as required by law.",
+   "chip": "GA § 1.63 Interest in Registering to Vote",
+   "section": "license"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "GA § 1.64",
+   "kind": "recall",
+   "prompt": "What must an applicant show at a DDS customer service center when replacing a lost or stolen license?",
+   "options": [
+    "Proof of vehicle ownership",
+    "A police report in every case",
+    "Proof of identity",
+    "A witness who holds a Georgia license"
+   ],
+   "correct_idx": 2,
+   "answer": "Proof of identity",
+   "quote": "If you wish to apply at a DDS Customer Service Center, you will be required to show proof of identity.",
+   "chip": "GA § 1.64 Lost or Stolen License Replacement",
+   "section": "license"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "GA § 1.65",
+   "kind": "recall",
+   "prompt": "When replacing a lost license, what does it mean if the two check-stub numbers are the same?",
+   "options": [
+    "The license must be reported stolen",
+    "No police report is required",
+    "A police report is always required",
+    "The replacement fee is doubled"
+   ],
+   "correct_idx": 1,
+   "answer": "No police report is required",
+   "quote": "If the two numbers are the same, no police report is required.",
+   "chip": "GA § 1.65 Check Stub",
+   "section": "license"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "GA § 1.67",
+   "kind": "recall",
+   "prompt": "What Secure-credential requirement applies to a first-time Class C instructional permit?",
+   "options": [
+    "Only proof of school enrollment is required",
+    "All Secure driver-license or ID requirements must be met",
+    "Only a parent’s license must be shown",
+    "No identity documents are required"
+   ],
+   "correct_idx": 1,
+   "answer": "All Secure driver-license or ID requirements must be met",
+   "quote": "For first-time issuance of a Class C In­structional Permit (CP), you must meet all requirements to obtain a Real DL/ID if you have not already done so.",
+   "chip": "GA § 1.67 Class C Instructional Permit (CP)",
+   "section": "license"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "GA § 1.79",
+   "kind": "recall",
+   "prompt": "What may a licensee not do while commercial driving privileges are disqualified?",
+   "options": [
+    "Apply for a state identification card",
+    "Ride as a passenger in a commercial vehicle",
+    "Operate any bicycle on a roadway",
+    "Operate a commercial motor vehicle"
+   ],
+   "correct_idx": 3,
+   "answer": "Operate a commercial motor vehicle",
+   "quote": "When commercial driving privileges are dis­qualified, the licensee is prohibited from operating a Commercial Motor Vehicle (CMV).",
+   "chip": "GA § 1.79 Commercial Driving Disqualifications",
+   "section": "license"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "GA § 1.84",
+   "kind": "recall",
+   "prompt": "What happens when the original driver-improvement completion certificate is presented to the court under the covered points-avoidance rule?",
+   "options": [
+    "The driver is exempt from court costs",
+    "The court reduces the assessed fine",
+    "The court dismisses every related charge",
+    "The conviction is removed immediately"
+   ],
+   "correct_idx": 1,
+   "answer": "The court reduces the assessed fine",
+   "quote": "When the original certificate of completion is presented to the court, the court shall reduce the fine assessed by 20 percent and no points shall be assessed against the driver.",
+   "chip": "GA § 1.84 Points Avoidance",
+   "section": "license"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "GA § 2.2",
+   "kind": "recall",
+   "prompt": "Why must Georgia drivers know and understand state turning laws?",
+   "options": [
+    "If there is no crosswalk, stop at a point from which you can best see oncoming traffic",
+    "Limited driving permits are not valid for driving a commercial vehicle",
+    "Allow the motorcyclist to complete the pass and assume proper lane position as quickly as possible",
+    "Drivers must know and understand the law in order to turn safely and avoid crashes"
+   ],
+   "correct_idx": 3,
+   "answer": "Drivers must know and understand the law in order to turn safely and avoid crashes",
+   "quote": "Drivers must know and understand the law in order to turn safely and avoid crashes.",
+   "chip": "GA § 2.2 Turn Signals and Making Turns Safely",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "GA § 2.5",
+   "kind": "recall",
+   "prompt": "On the I-75 South Metro Express Lanes, which vehicles must meet the stated lane requirement?",
+   "options": [
+    "All vehicles, including motorcycles and electric vehicles",
+    "Only commercial trucks",
+    "Only vehicles with three or more occupants",
+    "Only gasoline-powered vehicles"
+   ],
+   "correct_idx": 0,
+   "answer": "All vehicles, including motorcycles and electric vehicles",
+   "quote": "On the I-75 South Metro Express Lanes, all vehicles, including motorcycles and electric vehicles, are required to pay a toll.",
+   "chip": "GA § 2.5 Express Lanes",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "GA § 2.12",
+   "kind": "recall",
+   "prompt": "What must a driver do when a railroad-crossing red light is flashing?",
+   "options": [
+    "Proceed after flashing the headlights",
+    "Slow down and proceed if no train is visible",
+    "Make a complete stop",
+    "Stop only when a gate is lowered"
+   ],
+   "correct_idx": 2,
+   "answer": "Make a complete stop",
+   "quote": "A complete stop is required when a red light is flashing.",
+   "chip": "GA § 2.12 Railroad crossing sign",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "GA § 2.17",
+   "kind": "recall",
+   "prompt": "Where should a driver stop when a stop line is present?",
+   "options": [
+    "At the stop line rather than at the sign or signal itself",
+    "At the sign or signal regardless of pavement markings",
+    "One full car length before the line",
+    "After entering the crosswalk"
+   ],
+   "correct_idx": 0,
+   "answer": "At the stop line rather than at the sign or signal itself",
+   "quote": "Drivers must come to a complete stop at the stop line, when present, not at the actual stop sign or traffic signal.",
+   "chip": "GA § 2.17 Stop Lines",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "GA § 2.19",
+   "kind": "recall",
+   "prompt": "When must a driver stop at a railroad crossing?",
+   "options": [
+    "If warning signals indicate a train is approaching",
+    "Only when carrying passengers",
+    "Only if a stop sign is also posted",
+    "Only after the train enters the crossing"
+   ],
+   "correct_idx": 0,
+   "answer": "If warning signals indicate a train is approaching",
+   "quote": "The driver of the vehicle must stop if warning signals indicate a train is approaching.",
+   "chip": "GA § 2.19 Railroad Crossings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "GA § 2.22",
+   "kind": "recall",
+   "prompt": "What do solid double white lines prohibit?",
+   "options": [
+    "Passing only after sunset",
+    "Lane changes",
+    "All same-direction travel",
+    "Left turns onto private property"
+   ],
+   "correct_idx": 1,
+   "answer": "Lane changes",
+   "quote": "When the double white lines are solid, lane changes are prohibited.",
+   "chip": "GA § 2.22 Double White Lines",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "GA § 2.27",
+   "kind": "recall",
+   "prompt": "When may a motor vehicle enter a bicycle lane?",
+   "options": [
+    "Whenever traffic is congested",
+    "To park for less than five minutes",
+    "Only to cross over it as permitted",
+    "To pass slower vehicles on the right"
+   ],
+   "correct_idx": 2,
+   "answer": "Only to cross over it as permitted",
+   "quote": "Drivers of motor vehicles are prohibited from driving or parking in the bicycle lane, except to cross over it to make a turn.",
+   "chip": "GA § 2.27 Bicycle Lanes",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "GA § 2.28",
+   "kind": "recall",
+   "prompt": "When entering a roundabout, to whom must a driver yield?",
+   "options": [
+    "Traffic already in the roundabout",
+    "Traffic approaching from the right only",
+    "Only large trucks and buses",
+    "Vehicles preparing to exit only"
+   ],
+   "correct_idx": 0,
+   "answer": "Traffic already in the roundabout",
+   "quote": "You must yield to other traffic that is already in the roundabout.",
+   "chip": "GA § 2.28 Navigating a roundabout",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "GA § 2.33",
+   "kind": "recall",
+   "prompt": "How must drivers treat an intersection where the traffic signal is not functioning at all?",
+   "options": [
+    "As an uncontrolled yield intersection",
+    "As a road closed to all traffic",
+    "As a stop intersection",
+    "As though the green light is showing"
+   ],
+   "correct_idx": 2,
+   "answer": "As a stop intersection",
+   "quote": "If a traffic signal is not functioning at all at an intersection, all drivers must treat the intersection as if a stop sign is posted for all directions.",
+   "chip": "GA § 2.33 Traffic Signals and Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "GA § 2.34",
+   "kind": "recall",
+   "prompt": "What does a steady red light require?",
+   "options": [
+    "A stop after entering the intersection",
+    "A stop only if cross traffic is visible",
+    "A slow rolling stop only",
+    "A complete stop before entering the crosswalk or intersection"
+   ],
+   "correct_idx": 3,
+   "answer": "A complete stop before entering the crosswalk or intersection",
+   "quote": "89_red.jpg\nA red light means you must make a complete stop before entering the crosswalk or intersection and wait until the light turns to green before proceeding.",
+   "chip": "GA § 2.34 Red light",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "GA § 2.38",
+   "kind": "recall",
+   "prompt": "How should a driver treat a flashing red light?",
+   "options": [
+    "Slow down and proceed without stopping",
+    "Yield only to vehicles from the right",
+    "Stop only when pedestrians are present",
+    "Stop completely as at a stop sign"
+   ],
+   "correct_idx": 3,
+   "answer": "Stop completely as at a stop sign",
+   "quote": "90_red flash.jpg\nA red flashing light means you must stop completely (treat as you would a stop sign).",
+   "chip": "GA § 2.38 Flashing red light",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "GA § 2.39",
+   "kind": "recall",
+   "prompt": "What does a flashing yellow light require?",
+   "options": [
+    "Slow down and use caution before proceeding",
+    "Proceed at the posted speed without slowing",
+    "Stop completely in every case",
+    "Stop only when another vehicle is visible"
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down and use caution before proceeding",
+   "quote": "90_yellow flash.jpg\nA yellow flashing light means you must slow down and exercise caution before proceeding through the intersection.",
+   "chip": "GA § 2.39 Flashing yellow light",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "GA § 2.47",
+   "kind": "recall",
+   "prompt": "What must a driver do at this sign?",
+   "options": [
+    "Stop only for heavy trucks",
+    "Always stop regardless of traffic",
+    "Proceed first because the driver has priority",
+    "Slow to a reasonable speed and stop if necessary"
+   ],
+   "correct_idx": 3,
+   "answer": "Slow to a reasonable speed and stop if necessary",
+   "quote": "You must slow down to a speed that is reasonable for existing conditions and stop if necessary.",
+   "chip": "GA § 2.47 Triangle signs",
+   "section": "signs",
+   "image": "sign_yield.png"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "GA § 2.49",
+   "kind": "recall",
+   "prompt": "What does a round railroad-crossing sign warn about passing?",
+   "options": [
+    "Passing is prohibited at all railroad crossings",
+    "Passing is allowed after the crossing is clear",
+    "Passing is permitted if no train is visible",
+    "Passing is prohibited only at gated crossings"
+   ],
+   "correct_idx": 0,
+   "answer": "Passing is prohibited at all railroad crossings",
+   "quote": "Passing is prohibited at all railroad crossings.",
+   "chip": "GA § 2.49 Round signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "GA § 2.51",
+   "kind": "recall",
+   "prompt": "What does a red circle with a red slash mean on a regulatory sign?",
+   "options": [
+    "The pictured action is required",
+    "The sign is only a warning",
+    "The rule applies only at night",
+    "The pictured action is not allowed"
+   ],
+   "correct_idx": 3,
+   "answer": "The pictured action is not allowed",
+   "quote": "Remember, a red circle with a red slash from upper left to lower right means \"No.\" The picture within the circle shows what is prohibited.",
+   "chip": "GA § 2.51 Regulatory Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "GA § 2.54",
+   "kind": "recall",
+   "prompt": "What must you do when you see a Georgia \"Do Not Enter\" sign?",
+   "options": [
+    "Stop driving if you feel drowsy",
+    "Stop immediately in a safe place",
+    "A school bus stop safety guide",
+    "You must not continue down the road"
+   ],
+   "correct_idx": 3,
+   "answer": "You must not continue down the road",
+   "quote": "You must not continue down the road.",
+   "chip": "GA § 2.54 Do not enter sign",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "GA § 2.55",
+   "kind": "recall",
+   "prompt": "What does a no-trucks sign prohibit?",
+   "options": [
+    "Trucks from carrying hazardous cargo",
+    "Trucks from using the right lane",
+    "Trucks from entering the roadway",
+    "Trucks from exceeding 25 mph"
+   ],
+   "correct_idx": 2,
+   "answer": "Trucks from entering the roadway",
+   "quote": "42_no trucks.png\nTrucks are prohibited from entering this roadway.",
+   "chip": "GA § 2.55 No trucks sign",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "GA § 2.62",
+   "kind": "recall",
+   "prompt": "How must drivers treat regulatory signs?",
+   "options": [
+    "Obey them in the same manner as traffic laws",
+    "Obey them only in work zones",
+    "Treat them as advisory only",
+    "Follow them only when police are present"
+   ],
+   "correct_idx": 0,
+   "answer": "Obey them in the same manner as traffic laws",
+   "quote": "You must obey them in the same manner as traffic laws.",
+   "chip": "GA § 2.62 Vertical rectangle signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "GA § 2.64",
+   "kind": "recall",
+   "prompt": "What must a driver do at an octagonal stop sign?",
+   "options": [
+    "Stop only if cross traffic is present",
+    "Yield to traffic on the left",
+    "Slow down and proceed without stopping",
+    "Make a complete stop at the marked stop line"
+   ],
+   "correct_idx": 3,
+   "answer": "Make a complete stop at the marked stop line",
+   "quote": "When you come to it, you must make a complete stop at a marked stop line.",
+   "chip": "GA § 2.64 Octagon signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "GA § 3.0",
+   "kind": "recall",
+   "prompt": "What must Georgia drivers do for work-zone vehicles displaying flashing or revolving amber lights?",
+   "options": [
+    "Customers can also have the handicap symbol placed on any other type of license, permit, or identification card",
+    "Work vehicles and heavy equipment will typically have flashing or revolving amber lights.You must yield the right-of-way to these vehicles",
+    "Should the deer or other animal run out in front of your car, slow down as much as possible to minimize the damage of a crash",
+    "To avoid the Front No-Zone, make sure that you can see the entire front of the truck or bus in your rear-view mirror before you merge or pull into that lane of traffic"
+   ],
+   "correct_idx": 1,
+   "answer": "Work vehicles and heavy equipment will typically have flashing or revolving amber lights.You must yield the right-of-way to these vehicles",
+   "quote": "Work vehicles and heavy equipment will typically have flashing or revolving amber lights.You must yield the right-of-way to these vehicles.",
+   "chip": "GA § 3.0 Yield to Amber Lights in Work Zones",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "GA § 3.2",
+   "kind": "recall",
+   "prompt": "What is the maximum fine for violating the postal-carrier or sanitation-worker protection rule?",
+   "options": [
+    "Two hundred fifty dollars",
+    "One thousand dollars",
+    "Five hundred dollars",
+    "One hundred dollars"
+   ],
+   "correct_idx": 0,
+   "answer": "Two hundred fifty dollars",
+   "quote": "Violation of subsection (b) of this Code section shall be punished by a fine of not more 71 than $250.00.",
+   "chip": "GA § 3.2 Passing a Postal Carrier or Sanitation Workers",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "GA § 3.3",
+   "kind": "recall",
+   "prompt": "When a school bus red lights flash and stop signs extend, what is unlawful?",
+   "options": [
+    "Stopping behind the school bus",
+    "Waiting until the signals deactivate",
+    "Turning onto another roadway",
+    "Passing the stopped school bus"
+   ],
+   "correct_idx": 3,
+   "answer": "Passing the stopped school bus",
+   "quote": "Once the flashing lights have turned red and the stop signs have extended from the side of the bus, it is unlawful for any vehicle to pass the stopped school bus while it is loading or unloading passengers.",
+   "chip": "GA § 3.3 Laws Governing Right-of-Way",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "GA § 3.11",
+   "kind": "recall",
+   "prompt": "What does a no-passing-zone sign require?",
+   "options": [
+    "Any passing maneuver must be completed before reaching it",
+    "Passing may begin after the sign if the lane is clear",
+    "Passing is allowed after signaling",
+    "Passing is prohibited only for trucks"
+   ],
+   "correct_idx": 0,
+   "answer": "Any passing maneuver must be completed before reaching it",
+   "quote": "Any passing maneuver must be completed before reaching this sign.",
+   "chip": "GA § 3.11 No passing zone sign",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "GA § 3.17",
+   "kind": "recall",
+   "prompt": "After stopping for a school bus, how long must a driver remain stopped?",
+   "options": [
+    "Until all passengers are out of sight",
+    "Until the bus resumes motion or deactivates its warning signals",
+    "Until the driver can pass on the left",
+    "Until ten seconds have passed"
+   ],
+   "correct_idx": 1,
+   "answer": "Until the bus resumes motion or deactivates its warning signals",
+   "quote": "After stopping, you must remain stopped until the bus resumes motion or deactivates its warning signals AND all loading or unloading passengers have cleared the roadway.",
+   "chip": "GA § 3.17 Sharing the Road With School Buses",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "GA § 3.19",
+   "kind": "recall",
+   "prompt": "On a roadway of four or more lanes with a center turning lane, which traffic must stop for a school bus?",
+   "options": [
+    "Only traffic behind the bus",
+    "All traffic from both directions",
+    "Only traffic in the center lane",
+    "Only vehicles traveling under 35 mph"
+   ],
+   "correct_idx": 1,
+   "answer": "All traffic from both directions",
+   "quote": "When school bus stops for passengers, ALL traffic from both directions must stop.",
+   "chip": "GA § 3.19 Roadway of four lanes or more with a center turning lane:",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "GA § 3.20",
+   "kind": "recall",
+   "prompt": "Why is the right-side No-Zone especially dangerous?",
+   "options": [
+    "Cars accelerate faster on the right side",
+    "Trucks cannot use their right mirrors",
+    "The right lane always ends without warning",
+    "Truck and bus drivers must make wide right turns"
+   ],
+   "correct_idx": 3,
+   "answer": "Truck and bus drivers must make wide right turns",
+   "quote": "The right side No-Zone is particularly dangerous because truck and bus drivers must make wide right turns.",
+   "chip": "GA § 3.20 Sharing the Road With Commercial Motor Vehicles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "GA § 3.27",
+   "kind": "recall",
+   "prompt": "Before turning right on red, what must a driver do first?",
+   "options": [
+    "Make a full stop before the crosswalk",
+    "Slow down without necessarily stopping",
+    "Yield only to vehicles from the right",
+    "Stop after entering the crosswalk"
+   ],
+   "correct_idx": 0,
+   "answer": "Make a full stop before the crosswalk",
+   "quote": "Before turning right on red, drivers must come to a full and complete stop before the crosswalk.",
+   "chip": "GA § 3.27 Turning Right at a Red Traffic Signal",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "GA § 3.29",
+   "kind": "recall",
+   "prompt": "When exiting or entering a driveway, alley, or parking garage, where must drivers stop?",
+   "options": [
+    "Inside the travel lane",
+    "After crossing the sidewalk",
+    "Before the sidewalk area",
+    "Only when pedestrians are visible"
+   ],
+   "correct_idx": 2,
+   "answer": "Before the sidewalk area",
+   "quote": "When exiting or entering a driveway, alley, or parking garage, drivers must stop before the sidewalk area and proceed only after pedestrians have safely passed.",
+   "chip": "GA § 3.29 Exiting and Entering Driveways",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "GA § 3.31",
+   "kind": "recall",
+   "prompt": "Why must drivers always stay alert for bicycles?",
+   "options": [
+    "Bicycles are prohibited after dark",
+    "Bicyclists may be on any road at any time",
+    "Bicyclists always travel in groups",
+    "Bicyclists may use only bicycle lanes"
+   ],
+   "correct_idx": 1,
+   "answer": "Bicyclists may be on any road at any time",
+   "quote": "Because bicyclists may be on any road at any time, drivers must always be alert for bicycle traffic.",
+   "chip": "GA § 3.31 Sharing the Road With Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "GA § 3.32",
+   "kind": "recall",
+   "prompt": "What should drivers remember about bicyclists at night?",
+   "options": [
+    "They must always ride against traffic",
+    "They are prohibited from using reflectors",
+    "They are required to use roadways alone",
+    "They may not always have lights or reflectors"
+   ],
+   "correct_idx": 3,
+   "answer": "They may not always have lights or reflectors",
+   "quote": "Night time bicyclists will not always have lights, and some may not even have reflectors.",
+   "chip": "GA § 3.32 Important Reminders Concerning Bicycle Riders",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0079",
+   "unit_id": "GA § 3.36",
+   "kind": "recall",
+   "prompt": "Why should drivers not rely on a motorcycle’s flashing turn signal?",
+   "options": [
+    "Motorcycles never use turn signals",
+    "A flashing signal always means the rider is stopping",
+    "Motorcycle signals work only at night",
+    "Motorcycle signals may not be self-canceling"
+   ],
+   "correct_idx": 3,
+   "answer": "Motorcycle signals may not be self-canceling",
+   "quote": "Don't be fooled by a flashing turn signal on a motorcycle – motorcycle signals may not be self-canceling and motorcyclists sometimes forget to turn them off.",
+   "chip": "GA § 3.36 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0080",
+   "unit_id": "GA § 3.39",
+   "kind": "recall",
+   "prompt": "How should motorcyclists be treated in traffic?",
+   "options": [
+    "As vehicles that may share any occupied lane",
+    "As pedestrians rather than vehicle operators",
+    "As slow vehicles that must always yield",
+    "With the same courtesies as other road users"
+   ],
+   "correct_idx": 3,
+   "answer": "With the same courtesies as other road users",
+   "quote": "What all this means is, motorcycles are full partners in the traffic mix and must be treated with the same courtesies.",
+   "chip": "GA § 3.39 Partners on the Road",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0081",
+   "unit_id": "GA § 4.2",
+   "kind": "recall",
+   "prompt": "On a Georgia divided highway, which side of the median must drivers travel on?",
+   "options": [
+    "Drivers operating vehicles on divided highways must drive to the right of the median unless directed to do otherwise by a sign, traffic control device, or police officer",
+    "The children of High-way Emergency Response Operators who were permanently disabled or killed in the line of duty are also included",
+    "Drivers operating vehicles on divided highways must drive to the left of the median unless directed to do otherwise by a sign, traffic control device, or police officer",
+    "In the case of a person age 18 up to 21, the suspension of the license for a single 4-point offense is determined by the date the conviction occurred"
+   ],
+   "correct_idx": 0,
+   "answer": "Drivers operating vehicles on divided highways must drive to the right of the median unless directed to do otherwise by a sign, traffic control device, or police officer",
+   "quote": "Drivers operating vehicles on divided highways must drive to the right of the median unless directed to do otherwise by a sign, traffic control device, or police officer.",
+   "chip": "GA § 4.2 Use of Lanes on Expressways",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0082",
+   "unit_id": "GA § 4.3",
+   "kind": "recall",
+   "prompt": "What is Georgia's rule on crossing the solid white gore line when entering a controlled-access highway?",
+   "options": [
+    "All road test vehicles must have a valid registration/license plate or if equipped with a temporary dealership tag, the applicant must provide the bill of sale for proof of purchase within the last 30 days",
+    "You can check the GDOT 511 website for road construction, road closures, exit numbers, and other information to help plan your trip; Check your car before you start",
+    "Drivers entering the controlled access highway are prohibited by law from crossing this solid white line, and are required to continue traveling in the acceleration lane until the solid white line disappears",
+    "The road rules test consists of a set of questions about driver responsibility, knowledge of laws, and safe driving practices applicable to the class of license for which you are applying"
+   ],
+   "correct_idx": 2,
+   "answer": "Drivers entering the controlled access highway are prohibited by law from crossing this solid white line, and are required to continue traveling in the acceleration lane until the solid white line disappears",
+   "quote": "Drivers entering the controlled access highway are prohibited by law from crossing this solid white line, and are required to continue traveling in the acceleration lane until the solid white line disappears.",
+   "chip": "GA § 4.3 Gores",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0083",
+   "unit_id": "GA § 4.6",
+   "kind": "recall",
+   "prompt": "What problem can wet brakes cause?",
+   "options": [
+    "They always lock all four wheels",
+    "They may pull to one side or fail to hold",
+    "They make the accelerator stick open",
+    "They permanently disable the parking brake"
+   ],
+   "correct_idx": 1,
+   "answer": "They may pull to one side or fail to hold",
+   "quote": "Brakes may pull to one side or may not hold at all.",
+   "chip": "GA § 4.6 Fire Accelerator Jammed Brakes Fail Wet Brakes",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0084",
+   "unit_id": "GA § 4.12",
+   "kind": "recall",
+   "prompt": "How much following distance should a driver leave?",
+   "options": [
+    "Only enough room to see the vehicle ahead",
+    "No more than one second behind",
+    "Exactly one car length in every condition",
+    "Enough distance to stop safely"
+   ],
+   "correct_idx": 3,
+   "answer": "Enough distance to stop safely",
+   "quote": "When following another vehicle on any street or highway, there must be enough distance for you to safely stop if the vehicle in front of you suddenly slows down or stops.",
+   "chip": "GA § 4.12 Following Too Closely",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0085",
+   "unit_id": "GA § 5.0",
+   "kind": "recall",
+   "prompt": "Under the Georgia slow-poke law, when may a driver use the passing lane?",
+   "options": [
+    "Whenever the driver is traveling at the speed limit",
+    "When necessary to exit or turn left, among other listed exceptions",
+    "Only when no other vehicles are visible",
+    "Whenever other lanes contain any traffic"
+   ],
+   "correct_idx": 1,
+   "answer": "When necessary to exit or turn left, among other listed exceptions",
+   "quote": "The only exceptions are:\nWhen traffic conditions make it necessary to drive in the passing lane;\nWhen inclement weather, obstructions, or hazards make it necessary to drive in the passing lane;\nWhen compliance with a law of this state or with an official traffic control device makes it necessary to drive in the passing lane;\nWhen your vehicle must be driven in the passing lane to exit or turn left;\nWhen it is necessary to pay a toll or use a pass on toll highways;\nAuthorized emergency vehicles engaged in official duties; or\nVehicles engaged in highway maintenance and construction operations.",
+   "chip": "GA § 5.0 The \"Slow Poke\" Law (House Bill 459)",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0086",
+   "unit_id": "GA § 5.4",
+   "kind": "recall",
+   "prompt": "What does Georgia law prohibit about driving too slowly?",
+   "options": [
+    "Driving so slowly that normal and reasonable traffic movement is impeded",
+    "Driving slowly in a designated slow lane",
+    "Reducing speed for hazardous conditions",
+    "Driving below the maximum speed at any time"
+   ],
+   "correct_idx": 0,
+   "answer": "Driving so slowly that normal and reasonable traffic movement is impeded",
+   "quote": "Drivers are prohibited from driving a motor vehicle at such a slow speed as to impede the normal and reasonable movement of traffic except when a reduced speed is necessary for safe operation.",
+   "chip": "GA § 5.4 Driving Too Slowly",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0087",
+   "unit_id": "GA § 5.11",
+   "kind": "recall",
+   "prompt": "Why should drivers adjust lane position near work zones?",
+   "options": [
+    "Workers are never allowed near open traffic lanes",
+    "Workers may be operating within inches or feet of an open lane",
+    "Cones make every lane narrower than a vehicle",
+    "Work zones never have marked lane edges"
+   ],
+   "correct_idx": 1,
+   "answer": "Workers may be operating within inches or feet of an open lane",
+   "quote": "Sometimes, workers must operate within inches or feet of an open lane of traffic.",
+   "chip": "GA § 5.11 Adjust Your Lane Position",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0088",
+   "unit_id": "GA § 5.13",
+   "kind": "recall",
+   "prompt": "When may a driver enter reversible Express Lanes?",
+   "options": [
+    "Only after crossing a closed gate carefully",
+    "When the gates are closed or closing if traffic is light",
+    "Whenever the lanes appear empty",
+    "Only when the access-control gates are open"
+   ],
+   "correct_idx": 3,
+   "answer": "Only when the access-control gates are open",
+   "quote": "You are prohibited from entering the reversible Express Lanes when the access control gates are closed or closing.",
+   "chip": "GA § 5.13 Controlled-Access Roadways",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0089",
+   "unit_id": "GA § 5.14",
+   "kind": "recall",
+   "prompt": "What does Georgia law prohibit when traveling downhill?",
+   "options": [
+    "Driving below the posted speed limit",
+    "Coasting with the gears or transmission in neutral",
+    "Applying the brakes when necessary",
+    "Using a lower gear to control speed"
+   ],
+   "correct_idx": 1,
+   "answer": "Coasting with the gears or transmission in neutral",
+   "quote": "The driver of any motor vehicle, when traveling down a hill, must not coast with the gears or transmission of the vehicle in neutral.",
+   "chip": "GA § 5.14 Coasting",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0090",
+   "unit_id": "GA § 5.23",
+   "kind": "recall",
+   "prompt": "What does Georgia law say about driving across a dividing section or unpaved median strip?",
+   "options": [
+    "It is unlawful",
+    "It is permitted during emergencies only",
+    "It is legal for vehicles with four-wheel drive",
+    "It is allowed where no sign prohibits it"
+   ],
+   "correct_idx": 0,
+   "answer": "It is unlawful",
+   "quote": "39_Median Strip.jpg\nIt is unlawful to drive across a dividing section, barrier, or unpaved strip which separates two roadways at any point other than at an authorized opening or crossover.",
+   "chip": "GA § 5.23 Median Strip",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0091",
+   "unit_id": "GA § 5.24",
+   "kind": "recall",
+   "prompt": "What must a driver not wear while driving?",
+   "options": [
+    "Corrective lenses required by the license",
+    "A hat that does not cover the eyes",
+    "Ordinary prescription eyeglasses",
+    "Anything that obstructs the driver’s vision"
+   ],
+   "correct_idx": 3,
+   "answer": "Anything that obstructs the driver’s vision",
+   "quote": "Also,the driver must not wear anything which would obstruct his or her vision while driving a motor vehicle.",
+   "chip": "GA § 5.24 Impaired Hearing and Vision",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0092",
+   "unit_id": "GA § 5.25",
+   "kind": "recall",
+   "prompt": "Where may passengers not ride in a vehicle?",
+   "options": [
+    "In any rear seating position",
+    "In a position that interferes with the driver’s view or control",
+    "In a seat equipped with a safety belt",
+    "Behind the front passenger seat"
+   ],
+   "correct_idx": 1,
+   "answer": "In a position that interferes with the driver’s view or control",
+   "quote": "Passengers must not ride in a position that interferes with the driver's view or his or her control of the vehicle.",
+   "chip": "GA § 5.25 Obstructing the Driver's View",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0093",
+   "unit_id": "GA § 5.28",
+   "kind": "recall",
+   "prompt": "During what hours must Georgia drivers turn on their headlights?",
+   "options": [
+    "You must use your headlights between one-half hour after sunset to one-half hour before sunrise",
+    "If it is necessary to stop, raise the hood and activate your hazard lights to indicate difficulty",
+    "Moving a vehicle in this situation does not allow for the driver to be accused of failing to stop and provide information",
+    "Appropriate travel lanes on a roadway utilizing a reversible lane system are indicated as follows:"
+   ],
+   "correct_idx": 0,
+   "answer": "You must use your headlights between one-half hour after sunset to one-half hour before sunrise",
+   "quote": "You must use your headlights between one-half hour after sunset to one-half hour be­fore sunrise; at any time when it is raining; or when visibility is limited.",
+   "chip": "GA § 5.28 Use Headlights Properly",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0094",
+   "unit_id": "GA § 5.29",
+   "kind": "recall",
+   "prompt": "Who must wear a safety belt under Georgia’s front-seat occupant rule?",
+   "options": [
+    "Each occupant in the front seat of a passenger vehicle",
+    "Only front-seat passengers on expressways",
+    "Only the driver",
+    "Only occupants under eighteen"
+   ],
+   "correct_idx": 0,
+   "answer": "Each occupant in the front seat of a passenger vehicle",
+   "quote": "Georgia law states that each occupant in the front seat of a passenger vehicle traveling on Georgia roads and highways must be secured by a seat safety belt (lap and shoulder).",
+   "chip": "GA § 5.29 Safety Belts",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0095",
+   "unit_id": "GA § 5.33",
+   "kind": "recall",
+   "prompt": "Who is responsible when litter is thrown or dropped from a motor vehicle?",
+   "options": [
+    "No one if the vehicle was moving",
+    "The vehicle owner even if absent",
+    "The operator of the vehicle",
+    "Only the passenger who threw it"
+   ],
+   "correct_idx": 2,
+   "answer": "The operator of the vehicle",
+   "quote": "Whenever litter is thrown, deposited, or dropped from any motor vehicle, the operator of the vehicle shall have violated the Litter Control Law.",
+   "chip": "GA § 5.33 Georgia's Litter Control Law",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0096",
+   "unit_id": "GA § 5.37",
+   "kind": "recall",
+   "prompt": "What must a driver do before being able to obey traffic laws?",
+   "options": [
+    "Receive individual notice of each law",
+    "Carry a printed copy of the code",
+    "Memorize every statute number",
+    "Know and understand them"
+   ],
+   "correct_idx": 3,
+   "answer": "Know and understand them",
+   "quote": "To obey the laws, you must first know and understand them.",
+   "chip": "GA § 5.37 3 Most Basic Traffic Laws",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0097",
+   "unit_id": "GA § 5.38",
+   "kind": "recall",
+   "prompt": "How should a driver signal before turning?",
+   "options": [
+    "Only when another vehicle is behind",
+    "For exactly five seconds after turning",
+    "Only while the steering wheel is moving",
+    "Continuously for an adequate distance to alert other drivers"
+   ],
+   "correct_idx": 3,
+   "answer": "Continuously for an adequate distance to alert other drivers",
+   "quote": "You must give a continuous turn signal for an adequate distance to alert other drivers before turning.",
+   "chip": "GA § 5.38 Left Turn",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0098",
+   "unit_id": "GA § 5.39",
+   "kind": "recall",
+   "prompt": "How should you make a right turn?",
+   "options": [
+    "If there is a bicycle lane on the road on which you are traveling, you must yield to bicyclists traveling straight through the intersection after making a right turn;",
+    "If there is a bicycle lane on the road on which you are traveling, you must yield to bicyclists traveling straight through the intersection before making a right turn;",
+    "Conviction of any railroad grade crossing offense while operating a CMV will also result in a disqualification of 60 days for a 1st offense up to 1 year for a third or subsequent violation within a 3 year period",
+    "Whenever litter is thrown, deposited, or dropped from any motor vehicle, the operator of the vehicle shall have violated the Litter Control Law"
+   ],
+   "correct_idx": 1,
+   "answer": "If there is a bicycle lane on the road on which you are traveling, you must yield to bicyclists traveling straight through the intersection before making a right turn;",
+   "quote": "Using appropriate signals, and giving drivers ahead of and behind you adequate notice, activate your right turn signal;\nApproach the intersection in the right lane, staying as close as practicable to the curb or edge of the roadway;\nIf there is a bicycle lane on the road on which you are traveling, you must yield to bicyclists traveling straight through the intersection before making a right turn;\nMake the turn in such a way as to end up in the right lane of the street into which you have turned and avoid entering any other lane of traffic.",
+   "chip": "GA § 5.39 How To Make A Right Turn",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0099",
+   "unit_id": "GA § 5.40",
+   "kind": "recall",
+   "prompt": "How should you make a left turn?",
+   "options": [
+    "The thirteen metro counties covered by the state's inspection and maintenance program are: Cherokee, Clayton, Cobb, Coweta, DeKalb, Douglas, Fayette, Forsyth, Fulton, Gwinnett, Henry, Paulding and Rockdale",
+    "Points are assessed against Georgia residents for out-of-state violations which would be assessed points if committed within Georgia",
+    "You must stop and remain stopped for any pedestrians in the crosswalk of the road you are turning onto until they have cleared the lanes of traffic that you are traveling on",
+    "A Diverging Diamond Interchange (DDI) shifts traffic flow to the opposite side of the road to allow vehicles to enter the freeway by turning left onto an on-ramp without stopping"
+   ],
+   "correct_idx": 2,
+   "answer": "You must stop and remain stopped for any pedestrians in the crosswalk of the road you are turning onto until they have cleared the lanes of traffic that you are traveling on",
+   "quote": "You must stop and remain stopped for any pedestrians in the crosswalk of the road you are turning onto until they have cleared the lanes of traffic that you are traveling on.",
+   "chip": "GA § 5.40 How To Make A Left Turn",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0100",
+   "unit_id": "GA § 5.41",
+   "kind": "recall",
+   "prompt": "Before making a turn through a crosswalk, what must the driver do for pedestrians?",
+   "options": [
+    "Stop and remain stopped for them",
+    "Slowly proceed behind them",
+    "Yield only if they are in the nearest lane",
+    "Sound the horn and continue turning"
+   ],
+   "correct_idx": 0,
+   "answer": "Stop and remain stopped for them",
+   "quote": "Therefore, before making your turn, you must stop and remain stopped for any pedestrians in the crosswalk of the road onto which you wish to turn until they have cleared the lanes of traffic upon which you are traveling.",
+   "chip": "GA § 5.41 Watching for Pedestrians When Making Turns",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0101",
+   "unit_id": "GA § 5.43",
+   "kind": "recall",
+   "prompt": "On a multi-lane two-way highway, when may a driver travel left of the center line?",
+   "options": [
+    "Only when making a lawful left turn or otherwise legally permitted",
+    "Only after sounding the horn",
+    "Whenever passing is convenient",
+    "Whenever no traffic is approaching"
+   ],
+   "correct_idx": 0,
+   "answer": "Only when making a lawful left turn or otherwise legally permitted",
+   "quote": "On a multi-lane, two-way highway, you must never drive to the left of the center line except when making a left turn.",
+   "chip": "GA § 5.43 Making Turns on Multi-Lane Highways",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0102",
+   "unit_id": "GA § 5.52",
+   "kind": "recall",
+   "prompt": "What can happen when a Georgia driver accumulates the specified number of points?",
+   "options": [
+    "The department must suspend the license",
+    "Only a warning letter is issued",
+    "The license fee is increased",
+    "The driver must retake only the vision test"
+   ],
+   "correct_idx": 0,
+   "answer": "The department must suspend the license",
+   "quote": "The Department is required by law to suspend the Georgia license of an individual for an accumulation of points resulting from certain convictions.",
+   "chip": "GA § 5.52 The Points System",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0103",
+   "unit_id": "GA § 5.53",
+   "kind": "recall",
+   "prompt": "If you damage an unattended vehicle, what must you do?",
+   "options": [
+    "Licensed Georgia residents may request that DDS reduce the number of points assessed against their Georgia driver's license up to 7 points once every 5 years",
+    "Either locate the owner or leave your name, address, and the name of the owner of the vehicle you were driving in a conspicuous place where the owner will find it",
+    "To obtain a Class D license at the age of 16 or 17 you must complete both a driver education course approved by DDS and the Alcohol and Drug Awareness Program (ADAP)",
+    "Any security or bond posted with the Department will be held for one year and thereafter until proof is furnished to the Department that you have not been sued as a result of the crash"
+   ],
+   "correct_idx": 1,
+   "answer": "Either locate the owner or leave your name, address, and the name of the owner of the vehicle you were driving in a conspicuous place where the owner will find it",
+   "quote": "Get the same information from the other driver;\nIf you damage an unattended vehicle, you must either locate the owner or leave your name, address, and the name of the owner of the vehicle you were driving, in a conspicuous place where the owner will find it.",
+   "chip": "GA § 5.53 If You Are Involved In A Crash",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0104",
+   "unit_id": "GA § 7.1",
+   "kind": "recall",
+   "prompt": "What visual habit is recommended for expressway driving?",
+   "options": [
+    "Keep eyes fixed on the center lane line",
+    "Focus only on the vehicle directly ahead",
+    "Keep the eyes moving to track surrounding traffic",
+    "Look mainly at the instrument panel"
+   ],
+   "correct_idx": 2,
+   "answer": "Keep the eyes moving to track surrounding traffic",
+   "quote": "You must keep your eyes moving so that you can keep track of what is happening around you at all times.",
+   "chip": "GA § 7.1 Tips For Expressway Driving",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0105",
+   "unit_id": "GA § 8.0",
+   "kind": "recall",
+   "prompt": "What must DDS ask males age 18 during license or ID transactions?",
+   "options": [
+    "Whether they want to register for Selective Service",
+    "Whether they plan to vote in the next election",
+    "Whether they are employed full time",
+    "Whether they have completed military service"
+   ],
+   "correct_idx": 0,
+   "answer": "Whether they want to register for Selective Service",
+   "quote": "At the time of any license or identification card transaction, DDS is required to ask males age 18 whether they have registered with the U.S.",
+   "chip": "GA § 8.0 Selective Service Registration",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0106",
+   "unit_id": "GA § 8.1",
+   "kind": "recall",
+   "prompt": "Under Georgia's teen GDL driver education rules, how many cumulative hours of other driving experience must be completed?",
+   "options": [
+    "You must also have completed a cumulative total of at least 55 hours of other driving experience including at least 6 hours at night",
+    "You must also have completed a cumulative total of at least 40 hours of other driving experience including at least 6 hours at night",
+    "You must also have completed a cumulative total of at least 40 hours of other driving experience including at least 3 hours at night",
+    "You must surrender your Class C Instructional Permit (CP) or affirm on your application that you are unable to surrender the permit"
+   ],
+   "correct_idx": 1,
+   "answer": "You must also have completed a cumulative total of at least 40 hours of other driving experience including at least 6 hours at night",
+   "quote": "An approved driver education course consists of:\neither 30 hours of classroom instruction OR completion of an equivalent online virtual course;\nAND\n6 hours of on-the-road experience with a certified instructor OR completion of the DDS approved Parent/Teen Driver Guide;\nYou must also have completed a cumulative total of at least 40 hours of other driving experience including at least 6 hours at night.",
+   "chip": "GA § 8.1 Driver Education Requirements",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0107",
+   "unit_id": "GA § 8.3",
+   "kind": "recall",
+   "prompt": "What fee must a person pay when requesting revocation of a minor’s permit or license?",
+   "options": [
+    "No fee",
+    "The original license fee again",
+    "A non-refundable fee",
+    "A refundable deposit"
+   ],
+   "correct_idx": 2,
+   "answer": "A non-refundable fee",
+   "quote": "The person requesting revocation of a minor's instructional permit or driver's license must pay a non-refundable fee of $10.00.",
+   "chip": "GA § 8.3 Revocation of Minor's License/Permit",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0108",
+   "unit_id": "GA § 8.4",
+   "kind": "recall",
+   "prompt": "What may an applicant under 18 use to satisfy Georgia’s school-enrollment requirement?",
+   "options": [
+    "Any class schedule regardless of date",
+    "A qualifying official transcript or other listed proof dated within the required period",
+    "A handwritten note from a parent",
+    "A library card showing the student’s name"
+   ],
+   "correct_idx": 1,
+   "answer": "A qualifying official transcript or other listed proof dated within the required period",
+   "quote": "Anyone younger than 18 years of age must present one of the following in order to obtain a driver's license or instructional permit:\nCertificate of School Enrollment (DS-1- obtained from school personnel);\nHigh School Diploma;\nGeneral Education Development (GED);\nSpecial Diploma;\nCertificate of High School Completion;\nCollege or vocational school transcript dated within the last thirty days (official transcript with seal required);\nCertificate of Adult Literacy proving pursuit of a GED (available from the Technical College System of Georgia for those currently enrolled in a GED program);\nDeclaration of Intent for Home Schoolers.",
+   "chip": "GA § 8.4 School Enrollment Requirements",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0109",
+   "unit_id": "GA § 8.5",
+   "kind": "recall",
+   "prompt": "Who must be present for applicants under 18?",
+   "options": [
+    "A DDS-approved driving examiner",
+    "Any licensed driver over eighteen",
+    "Two witnesses who know the applicant",
+    "A responsible adult to sign the application and complete required certification"
+   ],
+   "correct_idx": 3,
+   "answer": "A responsible adult to sign the application and complete required certification",
+   "quote": "All applicants under 18 years of age must have a responsible adult present to sign the application and complete the Responsible Adult Affidavit.",
+   "chip": "GA § 8.5 Responsible Adult Requirements",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0110",
+   "unit_id": "GA § 8.6",
+   "kind": "recall",
+   "prompt": "What minimum age is required for a Georgia Class M motorcycle operator license?",
+   "options": [
+    "Seventeen years old",
+    "Fifteen years old",
+    "Sixteen years old",
+    "Twenty-one years old"
+   ],
+   "correct_idx": 0,
+   "answer": "Seventeen years old",
+   "quote": "The highlights of Joshua's Law include:\nApproved driver education training required to obtain a Class D Provisional license at ages 16 and 17;\nApproved driver education training required to obtain a Class M Instructional Permit (MP) at age 16;\nYou must be 17 years of age to obtain a Class M Motorcycle Operator's License.",
+   "chip": "GA § 8.6 Joshua's Law",
+   "section": "vehicle"
+  }
+ ]
+}

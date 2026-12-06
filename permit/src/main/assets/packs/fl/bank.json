@@ -1,0 +1,2005 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "fl_driver_handbook",
+ "sections": {
+  "license": 38,
+  "signs": 22,
+  "rules": 28,
+  "driver": 11,
+  "laws": 8,
+  "conditions": 5,
+  "vehicle": 5
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "FL § 1.5",
+   "kind": "recall",
+   "prompt": "What happens if a Canadian driver does not surrender their Canadian license when exchanging it in Florida?",
+   "options": [
+    "Only a vision exam is ever required",
+    "The driver must wait one year to apply",
+    "The license is exchanged without any testing",
+    "Class E examinations will be required"
+   ],
+   "correct_idx": 3,
+   "answer": "Class E examinations will be required",
+   "quote": "If not surrendered, Class E exams\nwill be required.",
+   "chip": "FL § 1.5 South Korea",
+   "section": "license"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "FL § 1.6",
+   "kind": "recall",
+   "prompt": "What license authorization is required to operate a two- or three-wheel motorcycle over 50 cc in Florida?",
+   "options": [
+    "A standard Class E license with no added authorization",
+    "A learner permit regardless of engine size",
+    "A motorcycle endorsement or motorcycle-only license",
+    "A commercial driver license"
+   ],
+   "correct_idx": 2,
+   "answer": "A motorcycle endorsement or motorcycle-only license",
+   "quote": "Motorcycles: To operate any two or\nthree wheel motorcycle, whose engine\nsize is more than 50 cc, you are required\nto have a motorcycle endorsement on\nyour driver license or hold a `Motorcycle\nOnly' license.",
+   "chip": "FL § 1.6 Class E allows drivers to operate non-commercial vehicles with Gross Vehicle Weight Rating",
+   "section": "license"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "FL § 1.11",
+   "kind": "recall",
+   "prompt": "When a U.S. citizen uses a birth certificate for a Florida license or ID, who must have issued it?",
+   "options": [
+    "The birth certificate must be issued by a government agency",
+    "Passing is permitted in this lane when safe to do so",
+    "Merge into traffic when you can do so safely",
+    "Your speed must not exceed the posted speed in this area"
+   ],
+   "correct_idx": 0,
+   "answer": "The birth certificate must be issued by a government agency",
+   "quote": "The birth\ncertificate must be issued by a\ngovernment agency.",
+   "chip": "FL § 1.11 US Citizens must provide one of the following original or certified",
+   "section": "license"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "FL § 1.14",
+   "kind": "recall",
+   "prompt": "Which customs document must be unexpired and include required attachments for the covered Florida credential application?",
+   "options": [
+    "A Social Security card only",
+    "Form DS-2019 by itself",
+    "Form I-94",
+    "A foreign vehicle registration"
+   ],
+   "correct_idx": 2,
+   "answer": "Form I-94",
+   "quote": "(Form I-94, not expired, with\nrequired supporting attachments).",
+   "chip": "FL § 1.14 Customs and Border Protection",
+   "section": "license"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "FL § 1.15",
+   "kind": "recall",
+   "prompt": "What document must accompany a J-1 or J-2 classification?",
+   "options": [
+    "A certified school transcript",
+    "A Form I-94 marked as expired",
+    "A Florida voter registration card",
+    "A DS-2019"
+   ],
+   "correct_idx": 3,
+   "answer": "A DS-2019",
+   "quote": "J-1 or J-2 designation must be\naccompanied by a DS-2019.",
+   "chip": "FL § 1.15 Certain classifications require additional documentation",
+   "section": "license"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "FL § 1.20",
+   "kind": "recall",
+   "prompt": "What requirement applies to the name shown on your Social Security document for a Florida license or ID?",
+   "options": [
+    "If additional points are accumulated, the restriction is extended for 90 days for every additional point received",
+    "When entering or leaving an alley, driveway, or private road, you must stop for pedestrians on the sidewalk",
+    "The name on your social security document must match the name that you wish to have on your driver license ID card",
+    "Get out of the vehicle immediately-- do NOT call 911 until you are out of the vehicle!"
+   ],
+   "correct_idx": 2,
+   "answer": "The name on your social security document must match the name that you wish to have on your driver license ID card",
+   "quote": "ment must match the name that you\nwish to have on your driver license ID\ncard.",
+   "chip": "FL § 1.20 The name on your social security docu-ment must match the name that you wish",
+   "section": "license"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "FL § 1.25",
+   "kind": "recall",
+   "prompt": "What driving experience must a parent, guardian, or responsible adult certify for a minor driver?",
+   "options": [
+    "At least 100 hours of driving, all completed at night",
+    "At least 20 hours of driving in daylight only",
+    "At least 30 hours with no nighttime requirement",
+    "At least 50 hours of driving, including 10 hours at night"
+   ],
+   "correct_idx": 3,
+   "answer": "At least 50 hours of driving, including 10 hours at night",
+   "quote": "ble adult 21 years old or older, must\ncertify that the driver has had at\nleast 50 hours of driving experience,\nof which 10 hours were at night.",
+   "chip": "FL § 1.25 A parent, legal guardian, or responsi-ble adult 21 years old or older",
+   "section": "license"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "FL § 1.26",
+   "kind": "recall",
+   "prompt": "When must a Florida applicant complete the TLSAE course?",
+   "options": [
+    "Only after accumulating six points",
+    "Only when renewing after age eighty",
+    "If the applicant has never held a driver license in any state",
+    "Only when applying for a motorcycle endorsement"
+   ],
+   "correct_idx": 2,
+   "answer": "If the applicant has never held a driver license in any state",
+   "quote": "* You must complete a TLSAE course if you have\nnever held-- or do not have in your possession-- a\ndriver license in any state, country, or jurisdiction\nand are applying for a learner's or driver license.",
+   "chip": "FL § 1.26 Must be in compliance with school attendance",
+   "section": "license"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "FL § 1.27",
+   "kind": "recall",
+   "prompt": "How can the signer cancel consent for a minor driver’s Florida license?",
+   "options": [
+    "Appear with the minor at any traffic court",
+    "Notify the minor’s school attendance office",
+    "Write to FLHSMV requesting withdrawal of consent",
+    "Destroy the minor’s physical license"
+   ],
+   "correct_idx": 2,
+   "answer": "Write to FLHSMV requesting withdrawal of consent",
+   "quote": "To cancel the license, the signer must write a letter to FLHSMV requesting to withdraw their consent for the minor driver, and include the minor driver's complete\nname, date of birth, and license number.",
+   "chip": "FL § 1.27 Parental Consent for Minors",
+   "section": "license"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "FL § 1.28",
+   "kind": "recall",
+   "prompt": "What must an emancipated minor show when applying?",
+   "options": [
+    "Proof of full-time employment only",
+    "A certified court order",
+    "A signed parental consent form",
+    "A letter from a school principal"
+   ],
+   "correct_idx": 1,
+   "answer": "A certified court order",
+   "quote": "Emancipated minors must show certified court\norder.",
+   "chip": "FL § 1.28 Division of Motorist Services",
+   "section": "license"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "FL § 1.29",
+   "kind": "recall",
+   "prompt": "What must applicants list on a Florida driver-license application?",
+   "options": [
+    "Physical or mental issues that might affect driving",
+    "Every traffic ticket received since childhood",
+    "The names of all vehicle passengers",
+    "Only allergies unrelated to driving"
+   ],
+   "correct_idx": 0,
+   "answer": "Physical or mental issues that might affect driving",
+   "quote": "You must list any physical or mental issues that might affect your driving on your\ndriver license application.",
+   "chip": "FL § 1.29 Physical & Mental Requirements",
+   "section": "license"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "FL § 1.30",
+   "kind": "recall",
+   "prompt": "What does the covered employment driving restriction allow?",
+   "options": [
+    "Driving to and from work and required on-the-job driving",
+    "Driving anywhere within the driver’s home county",
+    "Unrestricted driving during daylight hours",
+    "Driving only to medical appointments"
+   ],
+   "correct_idx": 0,
+   "answer": "Driving to and from work and required on-the-job driving",
+   "quote": "Driving privilege is limited to driving to and\nfrom work and on-the-job driving required by an employer or occupation.",
+   "chip": "FL § 1.30 Restriction Codes",
+   "section": "license"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "FL § 1.31",
+   "kind": "recall",
+   "prompt": "If you need an ID card, what must you do?",
+   "options": [
+    "Present required identification, proof of Social Security number, and proof of residential address",
+    "During the day, red flags at least 18 inches square must mark the extremities of the load",
+    "Signs, posters, or stickers on the windshield or windows (except if required by law)",
+    "Turn your wheels so that if your car starts to move, it will roll away from traffic or into the curb"
+   ],
+   "correct_idx": 0,
+   "answer": "Present required identification, proof of Social Security number, and proof of residential address",
+   "quote": "Present required identification,\nproof of Social Security number,\nand proof of residential address.",
+   "chip": "FL § 1.31 If you need an ID card, you can apply at any driver license service",
+   "section": "license"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "FL § 1.32",
+   "kind": "recall",
+   "prompt": "What must a licensed driver do to obtain a Florida ID card?",
+   "options": [
+    "Keep both credentials active",
+    "Register a vehicle in Florida first",
+    "Surrender the driver license",
+    "Pass the Class E road test again"
+   ],
+   "correct_idx": 2,
+   "answer": "Surrender the driver license",
+   "quote": "wish to obtain a Florida ID card must\nsurrender their driver license.",
+   "chip": "FL § 1.32 Persons holding a driver license who wish to obtain a Florida ID card must surrender",
+   "section": "license"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "FL § 1.33",
+   "kind": "recall",
+   "prompt": "If you are homeless, what must you do?",
+   "options": [
+    "Parking in this space is only for vehicles displaying an official disabled parking permit and transporting a person with a disability",
+    "The veteran will need to provide a copy of their DD214 or other approved discharge document at the time of issuance",
+    "You must provide a current letter from a local homeless shelter verifying that you are homeless and meet the identification documentation requirements",
+    "If you show a law enforcement officer an insurance card when you know the insurance has been canceled--or if you falsify the card--you may be arrested and charged with a second-degree misdemeanor"
+   ],
+   "correct_idx": 2,
+   "answer": "You must provide a current letter from a local homeless shelter verifying that you are homeless and meet the identification documentation requirements",
+   "quote": "You must provide a\ncurrent letter from a local homeless\nshelter verifying that you are homeless\nand meet the identification documentation requirements.",
+   "chip": "FL § 1.33 If you are homeless, you can get an ID card at no cost",
+   "section": "license"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "FL § 1.38",
+   "kind": "recall",
+   "prompt": "For the covered identification requirement, may a post office box replace a physical residential address?",
+   "options": [
+    "Yes, any post office box is sufficient",
+    "Yes, if the person has no fixed address",
+    "Only when renewed annually",
+    "No, a post office box may not replace the physical residential address"
+   ],
+   "correct_idx": 3,
+   "answer": "No, a post office box may not replace the physical residential address",
+   "quote": "Post Office box\nnumbers may not be used in place of a\nphysical residential address.",
+   "chip": "FL § 1.38 The sexual predator or sexual offender must identify him or herself as such and provide their place",
+   "section": "license"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "FL § 1.44",
+   "kind": "recall",
+   "prompt": "What must a Florida driver do after receiving a new driver license?",
+   "options": [
+    "Keep the old license as a backup",
+    "Return the old license to a police agency",
+    "Destroy the old license as required by law",
+    "Carry both old and new licenses for thirty days"
+   ],
+   "correct_idx": 2,
+   "answer": "Destroy the old license as required by law",
+   "quote": "After receiving the new driver license,\ndestroy your old license as required by\nFlorida law.",
+   "chip": "FL § 1.44 Visiting your local driver license service center or tax collector's office",
+   "section": "license"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "FL § 1.47",
+   "kind": "recall",
+   "prompt": "What must immigrants and non-immigrants do before changing their name on a Florida license or ID?",
+   "options": [
+    "Immigrants and non-immigrants must have their name changed on USCIS documents before changing their name on a Florida driver license or ID card",
+    "The veteran will need to provide a copy of their DD214 or other approved discharge document at the time of issuance",
+    "You must have a valid driver license to operate an LSV, and the LSV must: only be operated on streets with a posted speed limit is 35 MPH or less",
+    "Immigrants and non-immigrants must have their name changed on USCIS documents after changing their name on a Florida driver license or ID card"
+   ],
+   "correct_idx": 0,
+   "answer": "Immigrants and non-immigrants must have their name changed on USCIS documents before changing their name on a Florida driver license or ID card",
+   "quote": "must have your name changed on\nyour USCIS documents before you\ncan change your name on your\nFlorida driver license or ID card.",
+   "chip": "FL § 1.47 Immigrants and Non-Immigrants must have your name changed on your USCIS documents before",
+   "section": "license"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "FL § 1.51",
+   "kind": "recall",
+   "prompt": "What documents are required for a first Florida driver-license issuance?",
+   "options": [
+    "Only a birth certificate and one utility bill",
+    "Primary identification, proof of Social Security number, and two proofs of residential address",
+    "Proof of insurance plus a vehicle title",
+    "A passport and a Florida voter card only"
+   ],
+   "correct_idx": 1,
+   "answer": "Primary identification, proof of Social Security number, and two proofs of residential address",
+   "quote": "social security number, and two\nproofs of residential address are\nrequired if you have not been\nissued a Florida driver license or ID\ncard in a field office since January\n1, 2010.",
+   "chip": "FL § 1.51 Primary identification, proof of social security",
+   "section": "license"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "FL § 1.54",
+   "kind": "recall",
+   "prompt": "What must Florida drivers age 80 or older do when renewing?",
+   "options": [
+    "Complete a written law exam",
+    "Pass a vision exam",
+    "Surrender their license automatically",
+    "Pass a road test every year"
+   ],
+   "correct_idx": 1,
+   "answer": "Pass a vision exam",
+   "quote": "Drivers 80 Years Old and Older\nAll drivers who are 80 years of age or older and who are renewing their driver license\nare required to pass a vision exam.",
+   "chip": "FL § 1.54 Renewing Online",
+   "section": "license"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "FL § 1.56",
+   "kind": "recall",
+   "prompt": "What is required if you are under 21 in Florida and receive a suspension for a Blood Alcohol Level (BAL) of .02 to .05?",
+   "options": [
+    "Two rear reflectors, one on each side.* * Every motor vehicle, trailer, semitrailer, and pole trailer must have two or more stop lamps (one stop lamp is permitted on vehicles built before January 1, 1972)",
+    "If you are under 25 years old and receive a notice of suspension for driving with a Blood Alcohol Level (BAL) of .02 to .05, you must complete a TLSAE course in order to reinstate your driver license on a hardship basis",
+    "Complete a TLSAE course in order to reinstate your driver license on a hardship basis",
+    "Marked with \"sharrows.\" These markings alert motorists that bicyclists may use the entire lane, indicate to bicyclists where to ride, and discourage bicycling in the wrong direction"
+   ],
+   "correct_idx": 2,
+   "answer": "Complete a TLSAE course in order to reinstate your driver license on a hardship basis",
+   "quote": "If you are under 21 years old and receive a notice of suspension for driving with a\nBlood Alcohol Level (BAL) of .02 to .05, you must complete a TLSAE course in order to\nreinstate your driver license on a hardship basis.",
+   "chip": "FL § 1.56 Overview",
+   "section": "license"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "FL § 1.57",
+   "kind": "recall",
+   "prompt": "Within how many days must you choose an option to satisfy a Florida traffic citation?",
+   "options": [
+    "You are required to choose one of the three options within 30 days of receiving the citation",
+    "You are required to choose one of the three options within 60 days of receiving the citation",
+    "When approaching a highway-railroad crossing, slow down and be ready to stop",
+    "When entering or exiting a roundabout, drivers must yield to pedestrians in the crosswalks"
+   ],
+   "correct_idx": 0,
+   "answer": "You are required to choose one of the three options within 30 days of receiving the citation",
+   "quote": "You are required to choose one\nof the three options within 30 days of\nreceiving the citation.",
+   "chip": "FL § 1.57 A full list of your options for satisfying your traffic citation is on the back of the citation",
+   "section": "license"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "FL § 1.65",
+   "kind": "recall",
+   "prompt": "Under Florida vision standards, what acuity is required in the remaining eye if one eye is blind or 20/200 or worse?",
+   "options": [
+    "If one eye is blind or 20/400 or worse, the other eye must be 20/40 or better with or without corrective lenses",
+    "If one eye is blind or 20/200 or worse, the other eye must be 20/40 or better with or without corrective lenses",
+    "Get out of the vehicle immediately-- do NOT call 911 until you are out of the vehicle!",
+    "If one eye is blind or 20/100 or worse, the other eye must be 20/40 or better with or without corrective lenses"
+   ],
+   "correct_idx": 1,
+   "answer": "If one eye is blind or 20/200 or worse, the other eye must be 20/40 or better with or without corrective lenses",
+   "quote": "If one eye is blind or 20/200 or\nworse, the other eye must be 20/40\nor better with or without corrective\nlenses.",
+   "chip": "FL § 1.65 You must wear corrective lenses when you drive if you need to wear contact lenses",
+   "section": "license"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "FL § 1.67",
+   "kind": "recall",
+   "prompt": "What vehicle must an applicant provide for the Florida driving-skills test?",
+   "options": [
+    "A vehicle supplied by the testing office",
+    "Any vehicle, even if uninsured",
+    "A vehicle with a valid license plate and insurance",
+    "Only a vehicle owned by a driving school"
+   ],
+   "correct_idx": 2,
+   "answer": "A vehicle with a valid license plate and insurance",
+   "quote": "You must provide a vehicle (with a valid\nlicense plate and insurance) for the\ndriving skills test.",
+   "chip": "FL § 1.67 Driving Skills Test",
+   "section": "license"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "FL § 1.70",
+   "kind": "recall",
+   "prompt": "What must a Florida driver follow beyond the rules of the road to keep the driving privilege?",
+   "options": [
+    "Only recommendations in vehicle advertisements",
+    "The additional laws that apply to maintaining the privilege",
+    "Rules chosen by the driver’s insurer",
+    "Only local parking ordinances"
+   ],
+   "correct_idx": 1,
+   "answer": "The additional laws that apply to maintaining the privilege",
+   "quote": "In addition to the rules of the road, you\nmust also abide by the following laws in order to maintain your driving privilege.",
+   "chip": "FL § 1.70 Your Driving Privilege",
+   "section": "license"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "FL § 1.71",
+   "kind": "recall",
+   "prompt": "If you don't maintain insurance coverage throughout the vehicle registration period, what must you do?",
+   "options": [
+    "Be prepared to stop when following buses or trucks; many are required to stop at railroad crossings even when gates are up or lights are not flashing",
+    "Turn in the vehicle license plate to any driver license service center",
+    "Should you elect to have your vision exam at a local driver license service center, please schedule an appointment so that we can serve you more efficiently",
+    "Bicyclists may use the full lane when making a left turn, passing, avoiding hazards, or when a lane is too narrow for them and a car to share it safely"
+   ],
+   "correct_idx": 1,
+   "answer": "Turn in the vehicle license plate to any driver license service center",
+   "quote": "If you don't maintain insurance coverage throughout the vehicle registration period,\nyou must turn in the vehicle license plate to any driver license service center.",
+   "chip": "FL § 1.71 No-Fault Law",
+   "section": "license"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "FL § 1.76",
+   "kind": "recall",
+   "prompt": "What minimum Bodily Injury Liability (BIL) insurance coverage is required in Florida after a DUI conviction?",
+   "options": [
+    "The coverage required in such a case must be at least $250,000 BIL for injuries to one person, $300,000 BIL for injuries to two or more people, and $50,000 PDL",
+    "You must provide a current letter from a local homeless shelter verifying that you are homeless and meet the identification documentation requirements",
+    "The coverage required in such a case must be at least $100,000 BIL for injuries to one person, $500,000 BIL for injuries to two or more people, and $50,000 PDL",
+    "The coverage required in such a case must be at least $100,000 BIL for injuries to one person, $300,000 BIL for injuries to two or more people, and $50,000 PDL"
+   ],
+   "correct_idx": 3,
+   "answer": "The coverage required in such a case must be at least $100,000 BIL for injuries to one person, $300,000 BIL for injuries to two or more people, and $50,000 PDL",
+   "quote": "The coverage\nrequired in such a case must be at least\n$100,000 BIL for injuries to one person,\n$300,000 BIL for injuries to two or more\npeople, and $50,000 PDL.",
+   "chip": "FL § 1.76 Depending on your driving record, you may have to obtain additional insurance beyond",
+   "section": "license"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "FL § 1.77",
+   "kind": "recall",
+   "prompt": "What higher insurance coverage limits does Florida require after an injury crash or serious-offense revocation?",
+   "options": [
+    "The required coverage for these cases are $10,000 BIL for injuries to one person, $50,000 BIL for injuries to two or more people, $10,000 PDL;",
+    "The required coverage for these cases are $5,000 BIL for injuries to one person, $20,000 BIL for injuries to two or more people, $10,000 PDL;",
+    "The required coverage for these cases are $10,000 BIL for injuries to one person, $20,000 BIL for injuries to two or more people, $10,000 PDL;",
+    "You must have a valid driver license to operate an LSV, and the LSV must: only be operated on streets with a posted speed limit is 35 MPH or less"
+   ],
+   "correct_idx": 2,
+   "answer": "The required coverage for these cases are $10,000 BIL for injuries to one person, $20,000 BIL for injuries to two or more people, $10,000 PDL;",
+   "quote": "The required\ncoverage for these cases are $10,000 BIL\nfor injuries to one person, $20,000 BIL for\ninjuries to two or more people, $10,000\nPDL; OR $30,000 combined single limits.",
+   "chip": "FL § 1.77 Other higher coverage limits are required by law",
+   "section": "license"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "FL § 1.79",
+   "kind": "recall",
+   "prompt": "What supervision and time restrictions apply initially to minors holding a Florida learner's license?",
+   "options": [
+    "Minors holding a learner's license must be accompanied by a licensed driver age 25 or older, and must only drive during daylight hours",
+    "Minors holding a learner's license must be accompanied by a licensed driver age 21 or older, and must only drive during daylight hours",
+    "High Occupancy Vehicle (HOV) lanes are identified by signs/diamond pavement symbols, and are separated by a striped buffer zone",
+    "Minors holding a learner's license must be accompanied by a licensed driver age 21 or younger, and must only drive during daylight hours"
+   ],
+   "correct_idx": 1,
+   "answer": "Minors holding a learner's license must be accompanied by a licensed driver age 21 or older, and must only drive during daylight hours",
+   "quote": "must be accompanied by a\nlicensed driver age 21 or older, and\nmust only drive during daylight\nhours.",
+   "chip": "FL § 1.79 Minors holding a learner's license must be accompanied by a licensed driver age 21 or older",
+   "section": "license"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "FL § 1.80",
+   "kind": "recall",
+   "prompt": "If you have a mobility impairment, what must you do?",
+   "options": [
+    "Immigrants are legally accorded the privilege of residing permanently in the US and are issued immigrant visas or adjusted to permanent resident status by the United States Citizenship and Immigration Service (USCIS)",
+    "However, you must display a disabled parking permit or plate to park in these designated spaces and the vehicle must actually be transporting the person with the disability who owns the permit or registration",
+    "Primary identification, proof of social security number, and two proofs of residential address are required if you have not been issued a Florida driver license or ID card",
+    "Bicyclists may ride out of the bike lane into the travel lane for their own safety due to: narrow roads, to avoid obstacles or pavement hazards, or to prepare for a left turn"
+   ],
+   "correct_idx": 1,
+   "answer": "However, you must display a disabled parking permit or plate to park in these designated spaces and the vehicle must actually be transporting the person with the disability who owns the permit or registration",
+   "quote": "However, you\nmust display a disabled parking permit\nor plate to park in these designated\nspaces and the vehicle must actually be\ntransporting the person with the disability who owns the permit or registration.",
+   "chip": "FL § 1.80 If you have a mobility impairment, you don't have to pay parking fees on any public",
+   "section": "license"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "FL § 1.88",
+   "kind": "recall",
+   "prompt": "What is required for a driver under 21 with a BAL of .05 or higher?",
+   "options": [
+    "Attendance at a substance-abuse course",
+    "Thirty days in jail",
+    "Installation of an ignition interlock in every case",
+    "Permanent license revocation"
+   ],
+   "correct_idx": 0,
+   "answer": "Attendance at a substance-abuse course",
+   "quote": "Any driver under 21 with a BAL of .05 or\nhigher is required to attend a substance\nabuse course.",
+   "chip": "FL § 1.88 Zero Tolerance",
+   "section": "license"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "FL § 1.94",
+   "kind": "recall",
+   "prompt": "At what age will a Florida passenger be charged individually for failing to wear a required safety belt?",
+   "options": [
+    "Passengers 16 years old or older will be charged with the violation if they fail to wear a safety belt when required by law",
+    "Passengers 18 years old or older will be charged with the violation if they fail to wear a safety belt when required by law",
+    "Children under 13 should be secured in the rear seat because airbags can injure or kill young children in the front seat",
+    "Passengers 18 years old or younger will be charged with the violation if they fail to wear a safety belt when required by law"
+   ],
+   "correct_idx": 1,
+   "answer": "Passengers 18 years old or older will be charged with the violation if they fail to wear a safety belt when required by law",
+   "quote": "Passengers 18 years old or older will be\ncharged with the violation if they fail to\nwear a safety belt when required by law.",
+   "chip": "FL § 1.94 It is the parent or guardian's responsibil-ity to supply a proper child restraint when transporting",
+   "section": "license"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "FL § 1.96",
+   "kind": "recall",
+   "prompt": "What is required of passengers riding on a Florida school bus equipped with safety belts?",
+   "options": [
+    "If you receive a ticket for a non-criminal moving violation, the violation was not in a CMV and you do not hold a CDL, you may elect to attend a basic driver improvement course in lieu of points on your driving record",
+    "If you are found at fault in a crash where anyone was injured and transported to a medical treatment facility, or it is your second collision in a two-year period, you must attend a Traffic Collision Avoidance Course",
+    "Passengers on a school bus equipped with safety belts or restraint systems shall wear a properly adjusted and fastened safety belt or restraint at all times while the school bus is in operation",
+    "The officer may also take you to jail for driving with a suspended license, which is a first-degree misdemeanor punishable by up to a year in jail and a $1,000 fine"
+   ],
+   "correct_idx": 2,
+   "answer": "Passengers on a school bus equipped with safety belts or restraint systems shall wear a properly adjusted and fastened safety belt or restraint at all times while the school bus is in operation",
+   "quote": "with safety belts or restraint systems\nshall wear a properly adjusted and fastened safety belt or restraint at all times\nwhile the school bus is in operation.",
+   "chip": "FL § 1.96 Passengers on a school bus equipped with safety belts or restraint systems shall wear a properly",
+   "section": "license"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "FL § 1.99",
+   "kind": "recall",
+   "prompt": "Who is responsible for knowing the speed limit on the roadway?",
+   "options": [
+    "Every motorist",
+    "Only drivers with out-of-state licenses",
+    "Only drivers in speed zones",
+    "Only commercial vehicle operators"
+   ],
+   "correct_idx": 0,
+   "answer": "Every motorist",
+   "quote": "All motorists must obey speed\nlimits and are responsible for knowing\nthe speed limit on the roadway.",
+   "chip": "FL § 1.99 Speeding endangers everyone road",
+   "section": "license"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "FL § 1.100",
+   "kind": "recall",
+   "prompt": "What penalties apply when speeding infractions occur in a Florida school zone or construction zone?",
+   "options": [
+    "If you don't maintain insurance coverage throughout the vehicle registration period, you must turn in the vehicle license plate to any driver license service center",
+    "Fines are doubled when speeding infractions occur within a school zone or construction zone, with possible civil penalties up to $500, and you can be required to complete a driver improvement course",
+    "Motorcycles: To operate any two or three wheel motorcycle, whose engine size is more than 50 cc, you are required to have a motorcycle endorsement on your driver license or hold a `Motorcycle Only' license",
+    "Fines are doubled when speeding infractions occur within a school zone or construction zone, with possible civil penalties up to $1,000, and you can be required to complete a driver improvement course"
+   ],
+   "correct_idx": 3,
+   "answer": "Fines are doubled when speeding infractions occur within a school zone or construction zone, with possible civil penalties up to $1,000, and you can be required to complete a driver improvement course",
+   "quote": "infractions occur within a school\nzone or construction zone, with\npossible civil penalties up to\n$1,000, and you can be required to\ncomplete a driving course.",
+   "chip": "FL § 1.100 Fines are doubled when speeding infractions occur within a school zone or construction zone",
+   "section": "license"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "FL § 1.101",
+   "kind": "recall",
+   "prompt": "If you were convicted of a traffic offense in Florida, what must you do?",
+   "options": [
+    "Pass the extended driving test with a driver license examiner",
+    "The center lane is shared, allowing left turns in both directions of travel",
+    "The windshield must be free of any stickers not required by law",
+    "You may make a turn in the direction of the arrow"
+   ],
+   "correct_idx": 0,
+   "answer": "Pass the extended driving test with a driver license examiner",
+   "quote": "You must:\ncomplete a 12 hour Advanced\nDriver Improvement (ADI) course;\nreceive 4 hours of behind-thewheel training from a Florida\nlicensed commercial driving school\n(CDS); and\npass the extended driving test with\na driver license examiner.",
+   "chip": "FL § 1.101 If you were convicted of, or pleaded nolo contendre (no contest) to your third traffic offense",
+   "section": "license"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "FL § 1.104",
+   "kind": "recall",
+   "prompt": "What unlawful use of a license can cost the privilege to drive?",
+   "options": [
+    "Showing the license when lawfully requested",
+    "Allowing the license to be used for an illegal purpose",
+    "Carrying the license while driving",
+    "Using the license as ordinary identification"
+   ],
+   "correct_idx": 1,
+   "answer": "Allowing the license to be used for an illegal purpose",
+   "quote": "Allow your license to be used for a purpose that is against the law.",
+   "chip": "FL § 1.104 Losing the Privilege to Drive",
+   "section": "license"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "FL § 1.111",
+   "kind": "recall",
+   "prompt": "If you buy a vehicle from an individual, what must you do?",
+   "options": [
+    "A left turn may be completed in any lane lawfully available-- or safe--for the desired direction of travel",
+    "Obtain the title from the individual and apply for a certificate of title in your name",
+    "If a person is taking medication, they should be sure to check the label for warnings about the medication's effects prior to driving",
+    "Before you register your car in Florida, you must show proof of Personal Injury Protection (PIP) and Property Damage Liability (PDL) coverage"
+   ],
+   "correct_idx": 1,
+   "answer": "Obtain the title from the individual and apply for a certificate of title in your name",
+   "quote": "If you buy a vehicle from an individual,\nyou must obtain the title from the individual and apply for a certificate of title\nin your name.",
+   "chip": "FL § 1.111 The cost of your license plate will depend on the type and weight",
+   "section": "license"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "FL § 2.2",
+   "kind": "recall",
+   "prompt": "What does a single broken white lane line mean?",
+   "options": [
+    "Only vehicles turning left may cross it",
+    "Traffic moves the same direction on both sides and may cross only when necessary to avoid a hazard",
+    "Traffic may never cross under any circumstances",
+    "Traffic moves in opposite directions on both sides"
+   ],
+   "correct_idx": 1,
+   "answer": "Traffic moves the same direction on both sides and may cross only when necessary to avoid a hazard",
+   "quote": "You may travel in the same\ndirection on both sides of this line, but do not cross the\nline unless you must do so to avoid a hazard.",
+   "chip": "FL § 2.2 White Lane Lines",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "FL § 2.3",
+   "kind": "recall",
+   "prompt": "What must vehicles do at double solid white lines?",
+   "options": [
+    "Cross only when no traffic is visible",
+    "Cross only to pass slower traffic",
+    "Change lanes after signaling",
+    "Not pass or cross the lines"
+   ],
+   "correct_idx": 3,
+   "answer": "Not pass or cross the lines",
+   "quote": "Vehicles moving in either direction must not pass/\ncross these lines.",
+   "chip": "FL § 2.3 Double White Line",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "FL § 2.5",
+   "kind": "recall",
+   "prompt": "What must motorists do for pedestrians in a crosswalk?",
+   "options": [
+    "Yield only when the crosswalk is marked with lights",
+    "Always yield the right-of-way",
+    "Stop only when pedestrians are in the nearest lane",
+    "Proceed if the traffic signal is green"
+   ],
+   "correct_idx": 1,
+   "answer": "Always yield the right-of-way",
+   "quote": "Motorists must always yield the right-of-way to\npedestrians in a crosswalk.",
+   "chip": "FL § 2.5 Marked Crosswalks",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "FL § 2.6",
+   "kind": "recall",
+   "prompt": "How may drivers use a center turn lane on a Florida two-way roadway?",
+   "options": [
+    "Stop when the lights begin to flash and before the gate lowers across your road lane",
+    "Once the countdown starts and the hand is flashing, it is no longer safe to enter the crosswalk",
+    "Two-way roadway with center lane: drivers from either direction may use the center lane for left turns",
+    "If your name has changed, you will need to provide the approved documents establishing your new name"
+   ],
+   "correct_idx": 2,
+   "answer": "Two-way roadway with center lane: drivers from either direction may use the center lane for left turns",
+   "quote": "Two-way roadway with center lane: drivers from either\ndirection may use the center lane for left turns; you must\nnot use for passing.",
+   "chip": "FL § 2.6 Lane is marked with a curved arrow and the word",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "FL § 2.13",
+   "kind": "recall",
+   "prompt": "At an all-way stop, which traffic must stop?",
+   "options": [
+    "Traffic in all directions",
+    "Only vehicles turning left",
+    "Only traffic facing the smaller sign",
+    "Only traffic on the minor road"
+   ],
+   "correct_idx": 0,
+   "answer": "Traffic in all directions",
+   "quote": "Traffic in\nall directions must stop.",
+   "chip": "FL § 2.13 Regulatory Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "FL § 2.14",
+   "kind": "recall",
+   "prompt": "What does a speed-limit sign require?",
+   "options": [
+    "Maintain exactly the posted speed at all times",
+    "Follow the limit only when traffic is heavy",
+    "Do not exceed the posted speed in the area",
+    "Treat the number as the recommended minimum speed"
+   ],
+   "correct_idx": 2,
+   "answer": "Do not exceed the posted speed in the area",
+   "quote": "Your speed\nmust not exceed the posted\nspeed in this area.",
+   "chip": "FL § 2.14 Vehicles proceed through the intersection in the order that they arrived",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "FL § 2.15",
+   "kind": "recall",
+   "prompt": "At an intersection marked for turn lanes, what may traffic in the lane next to a mandatory left-turn lane do?",
+   "options": [
+    "Turn right only",
+    "Turn left or continue straight ahead as indicated",
+    "Stop regardless of the signal",
+    "Continue straight only"
+   ],
+   "correct_idx": 1,
+   "answer": "Turn left or continue straight ahead as indicated",
+   "quote": "At the intersection ahead, traffic in the left\nlane must turn left and\ntraffic in the adjoining lane\nmay turn left or continue\nstraight ahead.",
+   "chip": "FL § 2.15 Posted in active school and work zones work zones",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "FL § 2.16",
+   "kind": "recall",
+   "prompt": "What should you do when entering a right turn lane you may encounter bicyclists traveling straight?",
+   "options": [
+    "Do not drive when you are tired",
+    "To obtain an ID card, you must: 1",
+    "The \"speeding buffer\" is a myth",
+    "You must wait for the green signal"
+   ],
+   "correct_idx": 3,
+   "answer": "You must wait for the green signal",
+   "quote": "You must wait\nfor the green signal.",
+   "chip": "FL § 2.16 When entering a right turn lane you may encounter bicyclists traveling straight",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "FL § 2.17",
+   "kind": "recall",
+   "prompt": "What does a Florida \"One Way\" regulatory arrow sign require?",
+   "options": [
+    "Adjust the seat so you can reach all controls",
+    "Must be free of any stickers not required by law",
+    "Passing multiple vehicles is dangerous",
+    "You must travel only in the direction of the arrow"
+   ],
+   "correct_idx": 3,
+   "answer": "You must travel only in the direction of the arrow",
+   "quote": "You must\ntravel only in the\ndirection of the arrow.",
+   "chip": "FL § 2.17 You must turn either to the right",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "FL § 2.18",
+   "kind": "recall",
+   "prompt": "What does a Florida \"No Passing\" regulatory sign mean?",
+   "options": [
+    "The court will then decide the penalty",
+    "You may not pass another vehicle",
+    "You are not allowed to drive up to 10",
+    "You may begin to cross the street"
+   ],
+   "correct_idx": 1,
+   "answer": "You may not pass another vehicle",
+   "quote": "You may\nnot pass another vehicle.",
+   "chip": "FL § 2.18 Slower traffic must stay in the right lane",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "FL § 2.21",
+   "kind": "recall",
+   "prompt": "What does this warning sign tell drivers to do?",
+   "options": [
+    "Don't stop too far away from the stop line",
+    "Blood may be drawn if you are unconscious",
+    "The right lane ends and traffic must merge left",
+    "Once it is filed, you will then be able to renew online or by mail"
+   ],
+   "correct_idx": 2,
+   "answer": "The right lane ends and traffic must merge left",
+   "quote": "The\nright lane ends and traffic\nmust merge left.",
+   "chip": "FL § 2.21 The roadway is about to change to two-way",
+   "section": "signs",
+   "image": "sign_lane_ends.png"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "FL § 2.28",
+   "kind": "recall",
+   "prompt": "When may road users disregard a traffic signal?",
+   "options": [
+    "When they are already inside the intersection",
+    "Whenever the intersection appears empty",
+    "When an officer is directing traffic",
+    "Only when driving a motorcycle"
+   ],
+   "correct_idx": 2,
+   "answer": "When an officer is directing traffic",
+   "quote": "Drivers, pedestrians, and bicycle riders must\nobey these signals except when an officer is directing traffic.",
+   "chip": "FL § 2.28 Traffic Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "FL § 2.29",
+   "kind": "recall",
+   "prompt": "Before turning at a Florida red light where right-on-red is allowed, to whom must you yield?",
+   "options": [
+    "A left turn may be completed in any lane lawfully available-- or safe--for the desired direction of travel",
+    "Before turning, you must yield the right-of-way to pedestrians in the crosswalk and oncoming traffic",
+    "After turning, you must yield the right-of-way to pedestrians in the crosswalk and oncoming traffic",
+    "On a two-lane road, pass a bicyclist as you would a slow-moving vehicle, and only when it is safe to do so"
+   ],
+   "correct_idx": 1,
+   "answer": "Before turning, you must yield the right-of-way to pedestrians in the crosswalk and oncoming traffic",
+   "quote": "Before turning, you must yield the right-of-way to pedestrians\nin the crosswalk and oncoming traffic.",
+   "chip": "FL § 2.29 Red Light",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "FL § 2.32",
+   "kind": "recall",
+   "prompt": "When proceeding under the covered green-arrow movement, who must the driver still yield to?",
+   "options": [
+    "Vehicles and pedestrians lawfully in the intersection",
+    "Only emergency vehicles",
+    "Only vehicles approaching from the left",
+    "No one under any circumstances"
+   ],
+   "correct_idx": 0,
+   "answer": "Vehicles and pedestrians lawfully in the intersection",
+   "quote": "You must yield the right-of-way to vehicles and pedestrians in the\nintersection.",
+   "chip": "FL § 2.32 Green Arrow",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "FL § 2.34",
+   "kind": "recall",
+   "prompt": "What does a usable-lane signal mean?",
+   "options": [
+    "The lane is reserved only for emergency vehicles",
+    "The lane may be used while all other signs and signals are obeyed",
+    "The lane may be used without regard to other signals",
+    "The lane is closing immediately ahead"
+   ],
+   "correct_idx": 1,
+   "answer": "The lane may be used while all other signs and signals are obeyed",
+   "quote": "You may use this lane and you must also obey all other\nsigns and signals.",
+   "chip": "FL § 2.34 Lane Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "FL § 2.35",
+   "kind": "recall",
+   "prompt": "What must a driver do at a ramp meter before entering the expressway?",
+   "options": [
+    "Wait for the green signal",
+    "Stop only when traffic is heavy",
+    "Proceed without stopping after flashing headlights",
+    "Enter on every yellow signal"
+   ],
+   "correct_idx": 0,
+   "answer": "Wait for the green signal",
+   "quote": "You must wait for the green\nsignal before entering the expressway.",
+   "chip": "FL § 2.35 Ramp signals control the rate of vehicles entering an expressway",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "FL § 2.36",
+   "kind": "recall",
+   "prompt": "What must drivers do when directed by a work-zone sign, flagger, or officer?",
+   "options": [
+    "Stop only after entering the work area",
+    "Maintain speed unless workers are visible",
+    "Obey only permanent signs, not flaggers",
+    "Reduce speed and use caution as directed"
+   ],
+   "correct_idx": 3,
+   "answer": "Reduce speed and use caution as directed",
+   "quote": "Failure to do so is illegal and is dangerous to those working in\nthe construction zone.",
+   "chip": "FL § 2.36 Specialized Signs and Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "FL § 2.37",
+   "kind": "recall",
+   "prompt": "What does Florida law prohibit at a drawbridge gate?",
+   "options": [
+    "Stopping behind the gate until it opens",
+    "Driving around or under the gate while down or moving",
+    "Waiting for the operator’s signal",
+    "Crossing after the bridge is fully lowered"
+   ],
+   "correct_idx": 1,
+   "answer": "Driving around or under the gate while down or moving",
+   "quote": "It's against the law to drive around or under a gate--\neither down or while being opened or closed--and it is extremely\ndangerous.",
+   "chip": "FL § 2.37 Drawbridge Signal",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "FL § 2.38",
+   "kind": "recall",
+   "prompt": "What does a pedestrian crossing sign or signal require motorists to do?",
+   "options": [
+    "Slow only if pedestrians are already close",
+    "Yield only when no traffic signal is present",
+    "Stop and yield to pedestrians in the crosswalk",
+    "Sound the horn before passing through"
+   ],
+   "correct_idx": 2,
+   "answer": "Stop and yield to pedestrians in the crosswalk",
+   "quote": "Motorists must stop and yield to\npedestrians in the crosswalk.",
+   "chip": "FL § 2.38 Pedestrian Signs & Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "FL § 2.41",
+   "kind": "recall",
+   "prompt": "When must a road user stop before a railroad-highway crossing?",
+   "options": [
+    "Only if the vehicle is a truck",
+    "Only when a gate is fully horizontal",
+    "Only after a train enters the crossing",
+    "When warning devices are flashing or a train is approaching"
+   ],
+   "correct_idx": 3,
+   "answer": "When warning devices are flashing or a train is approaching",
+   "quote": "Any driver, bicyclist or pedestrian approaching a railroad-highway\ncrossing must stop if:\nthe warning devices are flashing;\nthe crossing gate is lowered;\na human flagger is warning of an approaching train; and/or\nan approaching train is clearly visible.",
+   "chip": "FL § 2.41 Railroad Crossing Signs & Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "FL § 2.42",
+   "kind": "recall",
+   "prompt": "Why should Florida drivers be prepared to stop when following buses or trucks near railroad tracks?",
+   "options": [
+    "You will be asked to take a blood test, a urine test, or a breath test if a law enforcement officer has reasonable cause to believe that you are under the influence of alcohol or drugs while driving",
+    "Be prepared to stop when following buses or trucks; many are required to stop at railroad crossings even when gates are up or lights are not flashing",
+    "A truck or any vehicle towing another vehicle must not follow within 300 feet of another truck or another vehicle in tow",
+    "The required coverage for these cases are $10,000 BIL for injuries to one person, $20,000 BIL for injuries to two or more people, $10,000 PDL;"
+   ],
+   "correct_idx": 1,
+   "answer": "Be prepared to stop when following buses or trucks; many are required to stop at railroad crossings even when gates are up or lights are not flashing",
+   "quote": "trucks; many are required to stop at railroad crossings even\nwhen gates are up/lights are not flashing.",
+   "chip": "FL § 2.42 Be Prepared to Stop When Following Buses or Trucks",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "FL § 2.44",
+   "kind": "recall",
+   "prompt": "If you pass your exit, what must you do?",
+   "options": [
+    "Go to the next one",
+    "After three months, may drive until 10 pm",
+    "Shock can be very serious and can cause death",
+    "Obey any NO TURN ON RED or STOP HERE signs"
+   ],
+   "correct_idx": 0,
+   "answer": "Go to the next one",
+   "quote": "If you pass your exit, you\nmust go to the next one.",
+   "chip": "FL § 2.44 Signal your intent to merge onto the highway the highway the highway",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "FL § 3.2",
+   "kind": "recall",
+   "prompt": "If the rear window of a Florida vehicle has a covering that makes it nontransparent, what rearview equipment does the cited handbook require?",
+   "options": [
+    "One interior mirror regardless of visibility",
+    "No mirrors if the vehicle has a backup camera",
+    "A mirror on the driver’s side only, with no visibility standard",
+    "Side mirrors on both sides providing at least 200 feet of rearward view"
+   ],
+   "correct_idx": 3,
+   "answer": "Side mirrors on both sides providing at least 200 feet of rearward view",
+   "quote": "Rear Window: If the rear window is covered by or treated with any material that\nmakes it non-transparent, the vehicle must be equipped with side mirrors on both\nsides that allow the driver a rearview of at least 200 feet.",
+   "chip": "FL § 3.2 Inspect Your Vehicle",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "FL § 3.13",
+   "kind": "recall",
+   "prompt": "What should you do when stopped behind another vehicle on an incline?",
+   "options": [
+    "Registrations may be renewed up to 90 days prior to the expiration date",
+    "It's against the law to follow a fire truck responding to an emergency closer than 200 feet",
+    "It's against the law to follow a fire truck responding to an emergency closer than 500 feet",
+    "At a two-way stop, the turning vehicle yields to the vehicle going straight"
+   ],
+   "correct_idx": 2,
+   "answer": "It's against the law to follow a fire truck responding to an emergency closer than 500 feet",
+   "quote": "It's against\nthe law to follow a fire truck\nresponding to an emergency\ncloser than 500 feet.",
+   "chip": "FL § 3.13 When stopped behind another vehicle on an incline",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "FL § 3.14",
+   "kind": "recall",
+   "prompt": "Why should a driver avoid following directly behind a truck, bus, van, or trailer too closely?",
+   "options": [
+    "Its wider turns make lane changes illegal",
+    "Its brakes always stop faster than a car",
+    "Its driver may not be able to see the vehicle directly behind",
+    "It is prohibited from using mirrors"
+   ],
+   "correct_idx": 2,
+   "answer": "Its driver may not be able to see the vehicle directly behind",
+   "quote": "Drivers of trucks, buses,\nvans, or vehicles pulling trailers\nmay not be able to see your\nvehicle when you are directly\nbehind them.",
+   "chip": "FL § 3.14 Vehicles with a blocked rear view",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "FL § 3.15",
+   "kind": "recall",
+   "prompt": "What minimum following distance must a Florida truck or towing vehicle keep behind another truck or towed vehicle?",
+   "options": [
+    "Unless you are turning, exiting a highway, or changing lanes, always stay between the lines marking your lane",
+    "A sign below the crossbuck will show the number of tracks if there is more than one track",
+    "A truck or any vehicle towing another vehicle must not follow within 500 feet of another truck or another vehicle in tow",
+    "A truck or any vehicle towing another vehicle must not follow within 300 feet of another truck or another vehicle in tow"
+   ],
+   "correct_idx": 3,
+   "answer": "A truck or any vehicle towing another vehicle must not follow within 300 feet of another truck or another vehicle in tow",
+   "quote": "vehicle must not follow within 300 feet\nof another truck or another vehicle in\ntow.",
+   "chip": "FL § 3.15 A truck or any vehicle towing another vehicle must not follow within 300 feet",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "FL § 3.16",
+   "kind": "recall",
+   "prompt": "What is the purpose of painted stop lines at Florida intersections?",
+   "options": [
+    "Many intersections are marked with stop lines to show where you must come to a complete stop",
+    "You must move the vehicle so all four wheels are out of traffic lanes as soon as possible",
+    "If you shut off your engine, you will lose the ability to steer the car",
+    "Motorists must always yield the right-of-way to pedestrians in a crosswalk"
+   ],
+   "correct_idx": 0,
+   "answer": "Many intersections are marked with stop lines to show where you must come to a complete stop",
+   "quote": "lines to show where you must come to a\ncomplete stop.",
+   "chip": "FL § 3.16 Many intersections are marked with stop lines to show where you must come to a complete stop",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "FL § 3.17",
+   "kind": "recall",
+   "prompt": "If vehicles arrive at an intersection at about the same time, who must yield?",
+   "options": [
+    "The larger vehicle always proceeds first",
+    "Each driver must yield to the driver on the left",
+    "Each driver must yield to the driver on the right",
+    "The fastest vehicle may proceed first"
+   ],
+   "correct_idx": 2,
+   "answer": "Each driver must yield to the driver on the right",
+   "quote": "If vehicles arrive at approximately the same time, each driver must\nyield to the drivers on their right.",
+   "chip": "FL § 3.17 Vehicles proceed through the intersection in the order they arrived",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "FL § 3.18",
+   "kind": "recall",
+   "prompt": "At an open Florida intersection without traffic controls, when must you yield right-of-way?",
+   "options": [
+    "Unless you are turning, exiting a highway, or changing lanes, always stay between the lines marking your lane",
+    "When you plan to make a left turn and a vehicle is approaching from the opposite direction",
+    "The bridge is in operation and the roadway is closed to all pedestrian and motor vehicle traffic",
+    "You must activate your signal before moving into the left lane to let others know that you are about to change lanes to pass"
+   ],
+   "correct_idx": 1,
+   "answer": "When you plan to make a left turn and a vehicle is approaching from the opposite direction",
+   "quote": "When you\nenter an open intersection, you must\nyield the right-of-way if:\na vehicle is already in the\nintersection;\nyou enter or cross a state highway\nfrom a secondary road;\nyou enter a paved road from an\nunpaved road; or\nyou plan to make a left turn and a\nvehicle is approaching from the\nopposite direction.",
+   "chip": "FL § 3.18 An open intersection is one without traffic control signs or signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "FL § 3.20",
+   "kind": "recall",
+   "prompt": "What must Florida drivers do when entering or exiting a roundabout?",
+   "options": [
+    "When entering or exiting a roundabout, drivers must yield to pedestrians in the crosswalks",
+    "At many crossings, the crossbuck sign has flashing red lights and bells",
+    "You cannot get a license plate until you have a title to prove that you own the vehicle",
+    "If one eye is blind or 20/200 or worse, the other eye must be 20/40 or better with or without corrective lenses"
+   ],
+   "correct_idx": 0,
+   "answer": "When entering or exiting a roundabout, drivers must yield to pedestrians in the crosswalks",
+   "quote": "about, drivers must yield to pedestrians\nin the crosswalks.",
+   "chip": "FL § 3.20 Entering or Exiting a Roundabout",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "FL § 3.22",
+   "kind": "recall",
+   "prompt": "What must you do if your vehicle breaks down?",
+   "options": [
+    "Vehicles moving in either direction must not pass/ cross these lines",
+    "East-West routes have even numbers and North-South have odd numbers",
+    "Move it completely off the pavement",
+    "Doubling the speed means the braking distance and impact are 4 times greater"
+   ],
+   "correct_idx": 2,
+   "answer": "Move it completely off the pavement",
+   "quote": "If your\nvehicle breaks down, you must\nmove it completely of the pavement.",
+   "chip": "FL § 3.22 Never drive across or park median",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "FL § 3.26",
+   "kind": "recall",
+   "prompt": "What must you do if the speed limit is 20 mph or less?",
+   "options": [
+    "If the speed limit is 20 MPH or less, you must travel at 8 MPH",
+    "If the speed limit is 10 MPH or less, you must travel at 5 MPH",
+    "If the speed limit is 20 MPH or less, you must travel at 5 MPH",
+    "Doubling the speed means the braking distance and impact are 4 times greater"
+   ],
+   "correct_idx": 2,
+   "answer": "If the speed limit is 20 MPH or less, you must travel at 5 MPH",
+   "quote": "If the speed limit is 20 MPH or less,\nyou must travel at 5 MPH.",
+   "chip": "FL § 3.26 On a Two-Lane Roadway",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "FL § 3.31",
+   "kind": "recall",
+   "prompt": "What must a driver do before moving left to pass another vehicle?",
+   "options": [
+    "Sound the horn continuously",
+    "Activate the turn signal",
+    "Flash the brake lights twice",
+    "Shift into neutral briefly"
+   ],
+   "correct_idx": 1,
+   "answer": "Activate the turn signal",
+   "quote": "You must activate your signal\nbefore moving into the left lane to\nlet others know that you are\nabout to change lanes to pass.",
+   "chip": "FL § 3.31 Uphill without Curb",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "FL § 3.36",
+   "kind": "recall",
+   "prompt": "What should you do when you double the speed car you increase its force of impact four times?",
+   "options": [
+    "After stopping, you may turn right if there is not a NO TURN ON RED sign and the way is clear",
+    "Roads become slick during rainstorms and especially if it has not rained in a while (oil build-up on the highway)",
+    "A second refusal will result in an 18 month suspension and a first degree misdemeanor",
+    "You must obey the speed limit and you are responsible for knowing the speed limit when you are driving"
+   ],
+   "correct_idx": 3,
+   "answer": "You must obey the speed limit and you are responsible for knowing the speed limit when you are driving",
+   "quote": "You must\nobey the speed limit and you are responsible for knowing the speed limit when\nyou are driving.",
+   "chip": "FL § 3.36 When you double the speed car you increase its force of impact four times",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "FL § 3.38",
+   "kind": "recall",
+   "prompt": "What does Florida law prohibit regarding driving too slowly?",
+   "options": [
+    "You must not drive so slowly that you block or delay traffic moving at normal, safe speeds",
+    "When a CMV is coming from the opposite direction, keep to the right to avoid a sideswipe crash",
+    "A DUI (Driving Under the Influence) conviction must remain on your driving record for 75 years",
+    "Failure to do so is illegal and is dangerous to those working in the construction zone"
+   ],
+   "correct_idx": 0,
+   "answer": "You must not drive so slowly that you block or delay traffic moving at normal, safe speeds",
+   "quote": "You must not drive so slowly that\nyou block or delay traffic moving at\nnormal, safe speeds.",
+   "chip": "FL § 3.38 Driving too slowly is also against Florida law",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "FL § 3.46",
+   "kind": "recall",
+   "prompt": "What rule applies when Florida bicyclists ride on sidewalks?",
+   "options": [
+    "If your identity and legal presence is verified, you will be issued a driver license or ID card",
+    "Place your right arm on the back of the passenger seat and turn around so that you can look directly through the rear window",
+    "Drivers, pedestrians, and bicycle riders must obey these signals except when an officer is directing traffic",
+    "Bicyclists may also ride on sidewalks, but they must yield to pedestrians on sidewalks and in crosswalks"
+   ],
+   "correct_idx": 3,
+   "answer": "Bicyclists may also ride on sidewalks, but they must yield to pedestrians on sidewalks and in crosswalks",
+   "quote": "Bicyclists may also ride on sidewalks, but they must yield to pedestrians on sidewalks and in crosswalks.",
+   "chip": "FL § 3.46 Overview",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "FL § 3.47",
+   "kind": "recall",
+   "prompt": "When you must cross into a bike lane to make a turn, what should you do?",
+   "options": [
+    "If you keep one of these in your vehicle, be sure it is within reach in case of an emergency",
+    "Emotions can distract you from your driving because your mind is focused on other issues, not driving",
+    "When you must cross into a bike lane to make a turn, yield to any bicyclist and make your turn behind the bicyclist",
+    "Approach in the proper lane, come to a complete stop before reaching the stop line or crosswalk, and remain stopped until you can move safely"
+   ],
+   "correct_idx": 2,
+   "answer": "When you must cross into a bike lane to make a turn, yield to any bicyclist and make your turn behind the bicyclist",
+   "quote": "When you must cross into a bike lane to make a turn, yield to any bicyclist and\nmake your turn behind the bicyclist.",
+   "chip": "FL § 3.47 Rules for Motorists",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "FL § 3.48",
+   "kind": "recall",
+   "prompt": "What traffic rules must bicyclists obey?",
+   "options": [
+    "No rules when riding on the shoulder",
+    "Only stop signs, not traffic signals",
+    "All traffic controls and signals",
+    "Only rules that mention bicycles"
+   ],
+   "correct_idx": 2,
+   "answer": "All traffic controls and signals",
+   "quote": "Bicyclists must obey all traffic controls and signals.",
+   "chip": "FL § 3.48 Rules for Bicyclists",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "FL § 3.49",
+   "kind": "recall",
+   "prompt": "What rule applies to Florida bicyclists carrying a child in a bicycle seat or carrier?",
+   "options": [
+    "Bicyclists must not leave a child in a seat or carrier when they are not in immediate control of the bicycle",
+    "If your name has changed, you will need to provide the approved documents establishing your new name",
+    "You are responsible for taking driving seriously, understanding that your choices before and while behind the wheel affect everyone on the roadway",
+    "The vehicle the person is driving must have an out-side rear-view mirror (left side) on the car"
+   ],
+   "correct_idx": 0,
+   "answer": "Bicyclists must not leave a child in a seat or carrier when they are not in immediate control of the bicycle",
+   "quote": "Bicyclists must not leave a child\nin a seat or carrier when they are\nnot in immediate control of the\nbicycle.",
+   "chip": "FL § 3.49 However, they must yield right-of-way to pedestrians and must give an audible signal before passing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "FL § 3.56",
+   "kind": "recall",
+   "prompt": "Who must yield the right-of-way to emergency vehicles using sirens or flashing lights in Florida?",
+   "options": [
+    "If you are under 21 years old and receive a notice of suspension for driving with a Blood Alcohol Level (BAL) of .02 to .05, you must complete a TLSAE course in order to reinstate your driver license on a hardship basis",
+    "You must comply if you own a motor vehicle that has been in the state for 90 days (consecutive or non-consecutive) during the last 365 days",
+    "If you reach an intersection where you wish to turn and are not in the proper lane, drive to the next intersection and then make the turn from the proper lane",
+    "Motorists, bicyclists, and pedestrians must yield the right-of-way to law enforcement vehicles, fire engines, and other emergency vehicles using sirens or flashing lights"
+   ],
+   "correct_idx": 3,
+   "answer": "Motorists, bicyclists, and pedestrians must yield the right-of-way to law enforcement vehicles, fire engines, and other emergency vehicles using sirens or flashing lights",
+   "quote": "must yield the right-of-way to law\nenforcement vehicles, fire engines, and\nother emergency vehicles using sirens or\nflashing lights.",
+   "chip": "FL § 3.56 Motorists, bicyclists, and pedestrians must yield the right-of-way to law enforcement vehicles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0079",
+   "unit_id": "FL § 3.57",
+   "kind": "recall",
+   "prompt": "What right-of-way rule applies to funeral processions in Florida?",
+   "options": [
+    "Before you drive from a parked position, make sure the roadway is clear",
+    "Motorists, bicyclists, and pedestrians must yield the right-of-way to funeral processions",
+    "Within 30 days from the date you received the traffic citation and prior to attending class, you must: 1",
+    "After receiving the new driver license, destroy your old license as required by Florida law"
+   ],
+   "correct_idx": 1,
+   "answer": "Motorists, bicyclists, and pedestrians must yield the right-of-way to funeral processions",
+   "quote": "must yield the right-of-way to funeral\nprocessions.",
+   "chip": "FL § 3.57 Motorists, bicyclists, and pedestrians must yield the right-of-way to funeral processions",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0080",
+   "unit_id": "FL § 3.58",
+   "kind": "recall",
+   "prompt": "What identification must drivers age 18 or older carry when operating a golf cart on a Florida public road?",
+   "options": [
+    "Your emotional state can alter the way you react--or overreact--to driving situations",
+    "Drivers 18 years old or older must possesses a valid form of government-issued photographic identification",
+    "Drivers 18 years old or younger must possesses a valid form of government-issued photographic identification",
+    "Drivers 21 years old or older must possesses a valid form of government-issued photographic identification"
+   ],
+   "correct_idx": 1,
+   "answer": "Drivers 18 years old or older must possesses a valid form of government-issued photographic identification",
+   "quote": "Drivers 18 years\nold or older must possesses a valid\nform of government-issued photographic identification.",
+   "chip": "FL § 3.58 A golf cart must not be driven on a public road or street by anyone under the age",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0081",
+   "unit_id": "FL § 3.60",
+   "kind": "recall",
+   "prompt": "Why should child safety seats not be used in Low-Speed Vehicles (LSVs) in Florida?",
+   "options": [
+    "Car seats are not crash tested for LSVs and may not perform as designed",
+    "When possible, have someone outside the vehicle to help you back up",
+    "You must not make a complete turn to go in the opposite direction",
+    "When the yellow light is flashing, the drawbridge is in operation"
+   ],
+   "correct_idx": 0,
+   "answer": "Car seats are not crash tested for LSVs and may not perform as designed",
+   "quote": "Car seats\nare not crash tested for LSVs and\nmay not perform as designed.",
+   "chip": "FL § 3.60 Child passenger safety seats should not be used on golf carts or other low speed vehicles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0082",
+   "unit_id": "FL § 3.64",
+   "kind": "recall",
+   "prompt": "How long must a Florida driver under 18 hold a learner's license before getting a Motorcycle Only license?",
+   "options": [
+    "If under 18, you must hold a learner's license for 18 months with no moving violation convictions prior to the issuance of a Motorcycle Only license",
+    "If under 21, you must hold a learner's license for 12 months with no moving violation convictions prior to the issuance of a Motorcycle Only license",
+    "If additional points are accumulated, the restriction is extended for 90 days for every additional point received",
+    "If under 18, you must hold a learner's license for 12 months with no moving violation convictions prior to the issuance of a Motorcycle Only license"
+   ],
+   "correct_idx": 3,
+   "answer": "If under 18, you must hold a learner's license for 12 months with no moving violation convictions prior to the issuance of a Motorcycle Only license",
+   "quote": "If under 18, you must hold a\nlearner's license for 12 months\nwith no moving violation convictions prior to the issuance of a\nMotorcycle Only license.",
+   "chip": "FL § 3.64 Be aware of your surroundings at all times and follow the tips",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0083",
+   "unit_id": "FL § 3.67",
+   "kind": "recall",
+   "prompt": "What registration and riding-area rules apply to motorcycles and mopeds in Florida?",
+   "options": [
+    "Two-way roadway with center lane: drivers from either direction may use the center lane for left turns",
+    "High Occupancy Vehicle (HOV) lanes are identified by signs/diamond pavement symbols, and are separated by a striped buffer zone",
+    "Children under age 4 must be in a safety seat and children ages 4 and 5 must be in either a safety seat or a booster seat",
+    "Motorcycles and mopeds: must be registered annually and have the proper tag; and must not be operated on bicycle paths or foot paths"
+   ],
+   "correct_idx": 3,
+   "answer": "Motorcycles and mopeds: must be registered annually and have the proper tag; and must not be operated on bicycle paths or foot paths",
+   "quote": "Motorcycles and mopeds:\nmust be registered annually\nand have the proper tag; and\nmust not be operated on\nbicycle paths or foot paths.",
+   "chip": "FL § 3.67 Operators of motorcycles and mopeds do not have to carry Personal Injury Protection",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0084",
+   "unit_id": "FL § 3.69",
+   "kind": "recall",
+   "prompt": "What must a motorist do for a pedestrian crossing at a marked crossing or intersection?",
+   "options": [
+    "Stop and remain stopped",
+    "Stop only if the pedestrian is in the driver’s lane",
+    "Slow down and pass carefully behind the pedestrian",
+    "Yield by swerving into another lane"
+   ],
+   "correct_idx": 0,
+   "answer": "Stop and remain stopped",
+   "quote": "You must stop and remain\nstopped for pedestrians crossing\na street or driveway at any marked\ncrossing, or intersection.",
+   "chip": "FL § 3.69 Rules for Motorists",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0085",
+   "unit_id": "FL § 3.70",
+   "kind": "recall",
+   "prompt": "Where may pedestrians not walk when a sidewalk is available?",
+   "options": [
+    "On the roadway",
+    "On the left side of the road",
+    "On the shoulder facing traffic",
+    "In a marked crosswalk"
+   ],
+   "correct_idx": 0,
+   "answer": "On the roadway",
+   "quote": "Pedestrians must not walk on the\nroadway if a sidewalk is available.",
+   "chip": "FL § 3.70 Rules for Pedestrians",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0086",
+   "unit_id": "FL § 3.73",
+   "kind": "recall",
+   "prompt": "When stopped for a Florida school bus, how long must you remain stopped?",
+   "options": [
+    "You must remain stopped until the stop signal is withdrawn and all children are clear of the roadway",
+    "Students of all ages may take the exams with a provider that offers them in an in-person setting",
+    "You are not eligible for online renewal if: Your previous renewal was by phone, mail, or online",
+    "When driving slower than the flow of traffic, keep right so others may safely pass"
+   ],
+   "correct_idx": 0,
+   "answer": "You must remain stopped until the stop signal is withdrawn and all children are clear of the roadway",
+   "quote": "You\nmust remain stopped until the stop\nsignal is withdrawn and all children are\nclear of the roadway.",
+   "chip": "FL § 3.73 On a two-way street or highway, all drivers moving in either direction must stop",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0087",
+   "unit_id": "FL § 3.75",
+   "kind": "recall",
+   "prompt": "Where must you stop when children or school crossing guards are in a Florida crosswalk?",
+   "options": [
+    "Should you elect to have your vision exam at a local driver license service center, please schedule an appointment so that we can serve you more efficiently",
+    "When children or school crossing guards are present in a crosswalk, you must yield and stop at the stop line and not in the crosswalk",
+    "High Occupancy Vehicle (HOV) lanes are identified by signs/diamond pavement symbols, and are separated by a striped buffer zone",
+    "Be more than 15 feet long unless you are towing poles, pipes, machinery, or other objects that cannot be easily taken apart"
+   ],
+   "correct_idx": 1,
+   "answer": "When children or school crossing guards are present in a crosswalk, you must yield and stop at the stop line and not in the crosswalk",
+   "quote": "When\nchildren or school crossing guards are\npresent in a crosswalk, you must yield\nand stop at the stop line and not in the\ncrosswalk.",
+   "chip": "FL § 3.75 Crossing guards are the first to enter and last to exit a crosswalk to indicate",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0088",
+   "unit_id": "FL § 3.76",
+   "kind": "recall",
+   "prompt": "Which farm vehicles must display a slow-moving vehicle sign on Florida public highways?",
+   "options": [
+    "Farm vehicles designed for operation at speeds more than 25 MPH must display this sign on the rear when using public highways (not limited access or interstates)",
+    "A parent, legal guardian, or responsible adult 21 years old or older must certify that the driver has had at least 50 hours of driving experience, of which 10 hours must be at night",
+    "Farm vehicles designed for operation at speeds less than 25 MPH must display this sign on the rear when using public highways (not limited access or interstates)",
+    "Farm vehicles designed for operation at speeds less than 15 MPH must display this sign on the rear when using public highways (not limited access or interstates)"
+   ],
+   "correct_idx": 2,
+   "answer": "Farm vehicles designed for operation at speeds less than 25 MPH must display this sign on the rear when using public highways (not limited access or interstates)",
+   "quote": "speeds less than 25 MPH must display\nthis sign on the rear when using public\nhighways (not limited access/interstates).",
+   "chip": "FL § 3.76 Farm vehicles designed for operation at speeds less than 25 MPH must display this sign",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0089",
+   "unit_id": "FL § 4.8",
+   "kind": "recall",
+   "prompt": "How can strong emotions affect your ability to drive safely in Florida?",
+   "options": [
+    "Cancellations Your license can be CANCELED (void and terminated) if: Your license was issued in error",
+    "You may not be able to drive safely if you are worried, excited, crying, angry, or depressed",
+    "The blood must be drawn by a doctor, nurse, or other health professional",
+    "When entering or exiting a roundabout, drivers must yield to pedestrians in the crosswalks"
+   ],
+   "correct_idx": 1,
+   "answer": "You may not be able to drive safely if you are worried, excited, crying, angry, or depressed",
+   "quote": "You may not be able to drive\nsafely if you are worried, excited, crying,\nangry, or depressed.",
+   "chip": "FL § 4.8 Emotions can have an effect on driving safely",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0090",
+   "unit_id": "FL § 4.11",
+   "kind": "recall",
+   "prompt": "When must a covered nonresident obtain Florida registration and license plate?",
+   "options": [
+    "Only after living in Florida for one year",
+    "Within 90 days after becoming a resident",
+    "Immediately upon crossing the state line",
+    "Within 10 days after beginning employment or school enrollment"
+   ],
+   "correct_idx": 3,
+   "answer": "Within 10 days after beginning employment or school enrollment",
+   "quote": "or engages in a trade, profession or\noccupation in Florida; or enrolls children\nto be educated in a Florida public\nschool, must obtain the registration\ncertificate and license plate within 10\ndays after beginning employment or\nenrollment.",
+   "chip": "FL § 4.11 Non-residents who accept employment or engages in a trade",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0091",
+   "unit_id": "FL § 4.12",
+   "kind": "recall",
+   "prompt": "What must be proved at each vehicle registration renewal?",
+   "options": [
+    "Required insurance, unless it is electronically on file and updated",
+    "Ownership of the vehicle for five years",
+    "Completion of a vehicle inspection",
+    "A Florida driver-license number for every household member"
+   ],
+   "correct_idx": 0,
+   "answer": "Required insurance, unless it is electronically on file and updated",
+   "quote": "Each\ntime you renew, you must prove that you\nhave the required insurance, unless it's\non file and electronically updated.",
+   "chip": "FL § 4.12 Registrations expire at midnight on the birthday of the first owner listed",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0092",
+   "unit_id": "FL § 4.13",
+   "kind": "recall",
+   "prompt": "What does Florida law require regarding stickers on a vehicle windshield?",
+   "options": [
+    "Slow down and be prepared to stop or adjust speed to traffic",
+    "Once it is filed, you will then be able to renew online or by mail",
+    "You must wait for the green signal before entering the expressway",
+    "The windshield must be free of any stickers not required by law"
+   ],
+   "correct_idx": 3,
+   "answer": "The windshield must be free of any stickers not required by law",
+   "quote": "Must be free of any stickers not required by\nlaw.",
+   "chip": "FL § 4.13 Must be safety glass and may not be covered or treated with any material that makes",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0093",
+   "unit_id": "FL § 4.17",
+   "kind": "recall",
+   "prompt": "What does a blind-spot warning system use to alert the driver?",
+   "options": [
+    "A steering-wheel vibration only at highway speed",
+    "An audio or visual warning about vehicles in adjacent lanes",
+    "A camera displayed continuously in the mirror",
+    "Automatic braking whenever a vehicle is near"
+   ],
+   "correct_idx": 1,
+   "answer": "An audio or visual warning about vehicles in adjacent lanes",
+   "quote": "alert drivers with an audio or visual\nwarning if there are vehicles in\nadjacent lanes that the driver may\nnot see when making a lane change.",
+   "chip": "FL § 4.17 Blind Spot Warning systems alert drivers with an audio or visual warning if there",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0094",
+   "unit_id": "FL § 4.28",
+   "kind": "recall",
+   "prompt": "How must Florida drivers with conventional (non-ABS) brakes stop during an emergency skid?",
+   "options": [
+    "If you are stopped behind a CMV on an upgrade, leave space in case the CMV drifts back when it starts to move",
+    "Be prepared to stop when following buses or trucks; many are required to stop at railroad crossings even when gates are up or lights are not flashing",
+    "Drivers with conventional brakes must pump the brakes in order to stop in an emergency situation where traction is lost and the vehicle slides",
+    "A load that extends beyond the sides of a vehicle and more than four feet beyond its rear must be clearly marked"
+   ],
+   "correct_idx": 2,
+   "answer": "Drivers with conventional brakes must pump the brakes in order to stop in an emergency situation where traction is lost and the vehicle slides",
+   "quote": "Drivers with conventional brakes must pump the brakes in order to stop in an\nemergency situation where traction is lost and the vehicle slides.",
+   "chip": "FL § 4.28 Drivers with ABS need to press down hard on the brake pedal",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0095",
+   "unit_id": "FL § 4.29",
+   "kind": "recall",
+   "prompt": "What bumper requirement applies to automobiles and pickup trucks?",
+   "options": [
+    "Bumpers must be exactly level with the headlights",
+    "Only a rear bumper is ever required",
+    "Bumpers may be removed if the vehicle is used locally",
+    "Front and rear bumpers must be mounted within certain height levels"
+   ],
+   "correct_idx": 3,
+   "answer": "Front and rear bumpers must be mounted within certain height levels",
+   "quote": "Owners of automobiles and pickup trucks are required to have front and rear bumpers\nmounted within certain height levels.",
+   "chip": "FL § 4.29 Bumper Height Requirements",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0096",
+   "unit_id": "FL § 4.32",
+   "kind": "recall",
+   "prompt": "Under the Florida handbook excerpt, how many stop lamps are generally required on motor vehicles, trailers, semitrailers, and pole trailers?",
+   "options": [
+    "Two or more, with an exception for certain vehicles built before January 1, 1972",
+    "No stop lamps if turn signals work",
+    "Exactly one regardless of manufacture year",
+    "At least four on every vehicle"
+   ],
+   "correct_idx": 0,
+   "answer": "Two or more, with an exception for certain vehicles built before January 1, 1972",
+   "quote": "side.*\n* Every motor vehicle, trailer, semitrailer, and pole\ntrailer must have two or more stop lamps (one\nstop lamp is permitted on vehicles built before\nJanuary 1, 1972).",
+   "chip": "FL § 4.32 Two rear reflectors, one on each side.* * Every motor",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0097",
+   "unit_id": "FL § 4.33",
+   "kind": "recall",
+   "prompt": "What is the general maximum length of a drawbar or towing connection?",
+   "options": [
+    "Twenty-five feet for all trailers",
+    "No maximum if the connection is strong",
+    "Ten feet in every situation",
+    "Fifteen feet unless a listed load exception applies"
+   ],
+   "correct_idx": 3,
+   "answer": "Fifteen feet unless a listed load exception applies",
+   "quote": "The drawbar/towing connection must:\nbe strong enough to pull all towed\nweight;\nnot be more than 15 feet long\nunless you are towing poles, pipes,\nmachinery, or other objects that\ncannot be easily taken apart; and\nhave a white flag at least 12 inches\nsquare attached to it if it is chain,\nrope, or cable.",
+   "chip": "FL § 4.33 Drawbar Or Towing Connection",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0098",
+   "unit_id": "FL § 4.34",
+   "kind": "recall",
+   "prompt": "When must a load be clearly marked?",
+   "options": [
+    "When it extends beyond the vehicle’s sides or more than four feet beyond the rear",
+    "Only if the load weighs more than 100 pounds",
+    "Only when the vehicle travels at night",
+    "Whenever any load is carried inside the vehicle"
+   ],
+   "correct_idx": 0,
+   "answer": "When it extends beyond the vehicle’s sides or more than four feet beyond the rear",
+   "quote": "vehicle and more than four feet or more\nbeyond its rear must be clearly marked.",
+   "chip": "FL § 4.34 A load that extends beyond the sides of a vehicle and more than four feet or more beyond",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0099",
+   "unit_id": "FL § 4.35",
+   "kind": "recall",
+   "prompt": "When transporting projecting logs or poles in Florida, when must the amber strobe-type lamp be operational?",
+   "options": [
+    "Stop and call 911, *FHP (*347), or local law enforcement",
+    "Pedestrians must not walk on the roadway if a sidewalk is available",
+    "The lamp must be operational and seen any time of day or night",
+    "You must not make a right turn at this intersection (also No Left Turn)"
+   ],
+   "correct_idx": 2,
+   "answer": "The lamp must be operational and seen any time of day or night",
+   "quote": "The\nlamp must be operational and seen any\ntime of day or night.",
+   "chip": "FL § 4.35 If the trailer or motor vehicle is trans-porting logs porting logs",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0100",
+   "unit_id": "FL § 5.0",
+   "kind": "recall",
+   "prompt": "How often may a Florida driver elect to attend a basic driver improvement course for a moving violation?",
+   "options": [
+    "By law, you have agreed by signing your driver license to take these tests if asked",
+    "You must return to the right side of the road before coming within 200 feet of any approaching vehicle",
+    "You may not make an election under this subsection if you have made this election in the preceding 12 months",
+    "You may not make an election under this subsection if you have made this election in the preceding 6 months"
+   ],
+   "correct_idx": 2,
+   "answer": "You may not make an election under this subsection if you have made this election in the preceding 12 months",
+   "quote": "You may\nnot make an election under this\nsubsection if you have made this\nelection in the preceding 12\nmonths.",
+   "chip": "FL § 5.0 If, as a result of a moving violation, you elect to attend and complete a basic driver",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0101",
+   "unit_id": "FL § 5.2",
+   "kind": "recall",
+   "prompt": "In Florida DUI cases involving death or serious injury, who must draw the blood sample?",
+   "options": [
+    "If they do not show their credentials, you may ask to see them",
+    "The blood must be drawn by a doctor, nurse, or other health professional",
+    "Fines will be doubled if you are cited for speeding in this area",
+    "Have the knowledge, skills, and experience to drive safely"
+   ],
+   "correct_idx": 1,
+   "answer": "The blood must be drawn by a doctor, nurse, or other health professional",
+   "quote": "The blood must be drawn by a doctor,\nnurse, or other health professional.",
+   "chip": "FL § 5.2 In DUI cases involving death or serious injury you will be required to take a blood test with or without",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0102",
+   "unit_id": "FL § 5.6",
+   "kind": "recall",
+   "prompt": "If you are found at fault in a crash where anyone was injured and transported, what must you do?",
+   "options": [
+    "Enrolls children to be educated in a Florida public school, must obtain the registration certificate and license plate within 10 days after beginning employment or enrollment",
+    "Passengers on a school bus equipped with safety belts or restraint systems shall wear a properly adjusted and fastened safety belt or restraint at all times while the school bus is in operation",
+    "Attend a Traffic Collision Avoidance Course",
+    "Drivers under the age of 18 who accumulate six or more points within a 12-month period are automatically restricted to driving for \"Business Purposes ONLY\" for one year"
+   ],
+   "correct_idx": 2,
+   "answer": "Attend a Traffic Collision Avoidance Course",
+   "quote": "anyone was injured and transported to a\nmedical treatment facility, or it is your\nsecond collision in a two-year period,\nyou will be required by law to attend a\nTraffic Collision Avoidance Course.",
+   "chip": "FL § 5.6 If you are found at fault in a crash where anyone was injured and transported",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0103",
+   "unit_id": "FL § 5.8",
+   "kind": "recall",
+   "prompt": "Within how many days of a first-time Florida DUI arrest must a driver appear at a BAR office to elect the waiver review option?",
+   "options": [
+    "Tampering can cause damage your vehicle, increased air pollution, lower gas mileage, less vehicle efficiency and breathing difficulties",
+    "To elect this option, the driver must appear at a BAR office within 10 days of the DUI arrest, and request the waiver review option and pay a non-refundable fee",
+    "To elect this option, the driver must appear at a BAR office within 5 days of the DUI arrest, and request the waiver review option and pay a non-refundable fee",
+    "Each time you renew, you must prove that you have the required insurance, unless it's on file and electronically updated"
+   ],
+   "correct_idx": 1,
+   "answer": "To elect this option, the driver must appear at a BAR office within 10 days of the DUI arrest, and request the waiver review option and pay a non-refundable fee",
+   "quote": "To elect this option, the\ndriver must appear at a BAR office within\n10 days of the DUI arrest, and request the\nwaiver review option and pay a non-refundable fee.",
+   "chip": "FL § 5.8 A first time DUI offender who has never had prior DUI related offenses",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0104",
+   "unit_id": "FL § 5.12",
+   "kind": "recall",
+   "prompt": "How long does a DUI conviction remain on a Florida driving record?",
+   "options": [
+    "A DUI (Driving Under the Influence) conviction must remain on your driving record for 75 years",
+    "Let the officer know if you have a weapon in the vehicle upon first contact",
+    "A DUI (Driving Under the Influence) conviction must remain on your driving record for 85 years",
+    "Always carry proof of insurance when you or someone else is driving your vehicle"
+   ],
+   "correct_idx": 0,
+   "answer": "A DUI (Driving Under the Influence) conviction must remain on your driving record for 75 years",
+   "quote": "A DUI (Driving Under the\nInfluence) conviction must remain on\nyour driving record for 75 years.",
+   "chip": "FL § 5.12 Because drinking alcohol and driving so dangerous so dangerous",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0105",
+   "unit_id": "FL § 5.16",
+   "kind": "recall",
+   "prompt": "If you are in a Florida crash that results in death, injury, or property damage, what must you do?",
+   "options": [
+    "Parking in this space is only for vehicles displaying an official disabled parking permit and transporting a person with a disability",
+    "Revocations Your license must be REVOKED (termination of driving privilege) if you are found guilty of (or department records show):",
+    "When you must cross into a bike lane to make a turn, yield to any bicyclist and make your turn behind the bicyclist",
+    "If you are involved in a crash that results in death, injury, or property damage, it is your duty required by law to give information and render aid"
+   ],
+   "correct_idx": 3,
+   "answer": "If you are involved in a crash that results in death, injury, or property damage, it is your duty required by law to give information and render aid",
+   "quote": "in death, injury or property damage, it's\nyour duty--required by law--to give\ninformation and render aid.",
+   "chip": "FL § 5.16 If you are involved in a crash that results in death in death",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0106",
+   "unit_id": "FL § 5.17",
+   "kind": "recall",
+   "prompt": "When a Florida property-damage crash does not require a police report, within how many days must you report it to FLHSMV?",
+   "options": [
+    "If a person is taking medication, they should be sure to check the label for warnings about the medication's effects prior to driving",
+    "If the crash results in vehicle or property damage and does not require a law enforcement report, you must make a written report of the crash to FLHSMV within 10 days",
+    "If you fail to provide proof of new insurance, your driver license and license plate can be suspended for up to three years",
+    "If the crash results in vehicle or property damage and does not require a law enforcement report, you must make a written report of the crash to FLHSMV within 5 days"
+   ],
+   "correct_idx": 1,
+   "answer": "If the crash results in vehicle or property damage and does not require a law enforcement report, you must make a written report of the crash to FLHSMV within 10 days",
+   "quote": "damage and does not require a law\nenforcement report, you must make a\nwritten report of the crash to FLHSMV\nwithin 10 days.",
+   "chip": "FL § 5.17 If the crash results in vehicle or property damage and does not require a law enforcement report",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0107",
+   "unit_id": "FL § 5.18",
+   "kind": "recall",
+   "prompt": "If you hit an unattended vehicle or other property in Florida, what must you do?",
+   "options": [
+    "Minors holding a learner's license must be accompanied by a licensed driver age 21 or older, and must only drive during daylight hours",
+    "Hitting a \"soft object\" like a garden hedge is better than hitting a solid object like a tree or post",
+    "All applicants for a driver license or ID card must present one of the following original or certified documents: Social Security card",
+    "Make every attempt to locate the owner and notify law enforcement"
+   ],
+   "correct_idx": 3,
+   "answer": "Make every attempt to locate the owner and notify law enforcement",
+   "quote": "vehicle or other property, you must make\nevery attempt to locate the owner and\nnotify law enforcement.",
+   "chip": "FL § 5.18 If you are in a crash with an unattended vehicle or other property",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0108",
+   "unit_id": "FL § 6.1",
+   "kind": "recall",
+   "prompt": "What must a driver do in low-visibility conditions?",
+   "options": [
+    "Use only parking lights",
+    "Use high beams in every situation",
+    "Turn off all exterior lights",
+    "Turn on the headlights"
+   ],
+   "correct_idx": 3,
+   "answer": "Turn on the headlights",
+   "quote": "When driving in low visibility conditions:\nYou must turn on your headlights.",
+   "chip": "FL § 6.1 Low Visibility",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0109",
+   "unit_id": "FL § 6.11",
+   "kind": "recall",
+   "prompt": "Under what conditions will a Florida law enforcement officer complete a written crash report?",
+   "options": [
+    "Two rear reflectors, one on each side.* * Every motor vehicle, trailer, semitrailer, and pole trailer must have two or more stop lamps (one stop lamp is permitted on vehicles built before January 1, 1972)",
+    "A law enforcement officer will complete a written report if the crash involves a charge of DUI or results in death, injury, or property damage to the extent a vehicle must be towed",
+    "If a train is coming, run in a 45-degree angle away from the tracks, but in a direction toward the train; you will be less likely to be hit by your vehicle or debris from the collision",
+    "Allow pedestrians to cross, pull over and stop for emergency vehicles, and don't enter an intersection where you will interfere with other traffic"
+   ],
+   "correct_idx": 1,
+   "answer": "A law enforcement officer will complete a written report if the crash involves a charge of DUI or results in death, injury, or property damage to the extent a vehicle must be towed",
+   "quote": "a written report if the crash involves a\ncharge of DUI or results in death, injury,\nor property damage to the extent a\nvehicle must be towed.",
+   "chip": "FL § 6.11 A law enforcement officer will complete a written report if the crash involves a charge of DUI",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0110",
+   "unit_id": "FL § 6.16",
+   "kind": "recall",
+   "prompt": "What must you do if your disabled vehicle cannot be moved out of a Florida traffic lane by yourself?",
+   "options": [
+    "Have it moved as soon as possible",
+    "US Citizen: A person born in the US, its territories, Naturalized, or one who has obtained a Certificate of Citizenship from the US Department of State",
+    "If you are stopped behind a CMV on an upgrade, leave space in case the CMV drifts back when it starts to move",
+    "If you accumulate too many points in a certain period of time, your license will be suspended and can be revoked"
+   ],
+   "correct_idx": 0,
+   "answer": "Have it moved as soon as possible",
+   "quote": "If you can't\nmove it, you must have it moved\nas soon as possible.",
+   "chip": "FL § 6.16 Check brake lights to make sure they're clean and working properly",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0111",
+   "unit_id": "FL § 6.17",
+   "kind": "recall",
+   "prompt": "How must Florida drivers with anti-lock brakes (ABS) brake in an emergency skid?",
+   "options": [
+    "Drivers with anti-lock brakes (ABS) must press down hard on the brake pedal, hold it, and steer out of danger",
+    "The veteran will need to provide a copy of their DD214 or other approved discharge document at the time of issuance",
+    "The required coverage for these cases are $10,000 BIL for injuries to one person, $20,000 BIL for injuries to two or more people, $10,000 PDL;",
+    "Your vehicle must always have a current license plate and you must always have your vehicle's registration when you are driving"
+   ],
+   "correct_idx": 0,
+   "answer": "Drivers with anti-lock brakes (ABS) must press down hard on the brake pedal, hold it, and steer out of danger",
+   "quote": "Drivers\nwith anti-lock brakes (ABS) must press\ndown hard on the brake pedal, hold it,\nand steer out of danger.",
+   "chip": "FL § 6.17 To stop in an emergency situation where traction is lost traction is lost",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0112",
+   "unit_id": "FL § 6.24",
+   "kind": "recall",
+   "prompt": "What problem can wet brakes cause?",
+   "options": [
+    "They make steering impossible",
+    "They always lock both front wheels",
+    "They permanently damage the tires",
+    "They may pull to one side or fail to hold"
+   ],
+   "correct_idx": 3,
+   "answer": "They may pull to one side or fail to hold",
+   "quote": "Brakes may pull to one side or\nmay not hold at all.",
+   "chip": "FL § 6.24 Wet Brakes",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0113",
+   "unit_id": "FL § 8.1",
+   "kind": "recall",
+   "prompt": "What should you do when you are behind the wheel?",
+   "options": [
+    "Any driver under 21 with a BAL of .05 or higher is required to attend a substance abuse course",
+    "Your acceptance and signature on a traffic ticket is not an admission of guilt",
+    "Painted lines or pavement markings are not considered barriers",
+    "Florida's population includes residents and tourists who travel on state roadways"
+   ],
+   "correct_idx": 3,
+   "answer": "Florida's population includes residents and tourists who travel on state roadways",
+   "quote": "Florida's population includes residents and\ntourists who travel on state roadways; you must\nalways exercise caution and pay attention to your\nactions, those of other drivers, and the roadway\nitself.",
+   "chip": "FL § 8.1 When you are behind the wheel, you should be knowledgeable of traffic laws and how",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0114",
+   "unit_id": "FL § 8.6",
+   "kind": "recall",
+   "prompt": "What proof of residential address must Florida applicants living with another person present?",
+   "options": [
+    "If additional points are accumulated, the restriction is extended for 90 days for every additional point received",
+    "Individuals living with another person must present two documents and a letter from that person",
+    "Your vehicle must always have a current license plate and you must always have your vehicle's registration when you are driving",
+    "Let the officer know if you have a weapon in the vehicle upon first contact"
+   ],
+   "correct_idx": 1,
+   "answer": "Individuals living with another person must present two documents and a letter from that person",
+   "quote": "* Individuals living with another person must\npresent two documents and a letter from that\nperson.",
+   "chip": "FL § 8.6 Registration Form completed by local sheriff's department local sheriff's department local sheriff's department",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0115",
+   "unit_id": "FL § 8.7",
+   "kind": "recall",
+   "prompt": "What insurance proof is required to obtain a Florida license plate and registration?",
+   "options": [
+    "You can determine if the vehicle has ABS by looking for a lighted ABS symbol on the dashboard after starting the engine, checking the owner's manual, or asking the dealer",
+    "To get a license plate, you must show proof of Florida insurance (in most cases, you need a Florida driver license to get insurance.) You must also prove that you own your vehicle by showing your certificate of title",
+    "Bicyclists may ride out of the bike lane into the travel lane for their own safety due to: narrow roads, to avoid obstacles or pavement hazards, or to prepare for a left turn",
+    "Rear Window: If the rear window is covered by or treated with any material that makes it non-transparent, the vehicle must be equipped with side mirrors on both sides that allow the driver a rearview of at least 200 feet"
+   ],
+   "correct_idx": 1,
+   "answer": "To get a license plate, you must show proof of Florida insurance (in most cases, you need a Florida driver license to get insurance.) You must also prove that you own your vehicle by showing your certificate of title",
+   "quote": "license plate, you must show proof of\nFlorida insurance (in most cases, you\nneed a Florida driver license to get\ninsurance.) You must also prove that you\nown your vehicle by showing your certificate of title.",
+   "chip": "FL § 8.7 To get a registration certificate and license plate license plate",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0116",
+   "unit_id": "FL § 8.8",
+   "kind": "recall",
+   "prompt": "What standard applies to vehicle equipment?",
+   "options": [
+    "Equipment standards apply only to commercial vehicles",
+    "The equipment must meet certain legal standards",
+    "Only new vehicles need proper equipment",
+    "Any equipment is legal if it works"
+   ],
+   "correct_idx": 1,
+   "answer": "The equipment must meet certain legal standards",
+   "quote": "The equipment on your car must meet certain standards.",
+   "chip": "FL § 8.8 Equipment Standards",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0117",
+   "unit_id": "FL § 8.9",
+   "kind": "recall",
+   "prompt": "What items are generally not permitted on a windshield or windows?",
+   "options": [
+    "Factory-installed rear-window defroster lines",
+    "Signs, posters, or stickers unless required by law",
+    "The manufacturer’s original tinted glass",
+    "Required inspection or registration decals"
+   ],
+   "correct_idx": 1,
+   "answer": "Signs, posters, or stickers unless required by law",
+   "quote": "Signs, posters, or stickers on the windshield or windows (except if required by\nlaw).",
+   "chip": "FL § 8.9 Equipment NOT Permitted",
+   "section": "vehicle"
+  }
+ ]
+}

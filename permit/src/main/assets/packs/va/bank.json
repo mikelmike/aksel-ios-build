@@ -1,0 +1,1257 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "va_driver_handbook",
+ "sections": {
+  "license": 10,
+  "signs": 8,
+  "rules": 12,
+  "laws": 10,
+  "conditions": 6,
+  "vehicle": 11,
+  "driver": 10,
+  "freeway": 6
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "VA § 1.1",
+   "kind": "recall",
+   "prompt": "If you fail the exam and you are under age 18, what must you do?",
+   "options": [
+    "By law, wait a full 15 days before you can retake the exam",
+    "You will be restricted to driving a bus designed to carry 15 occupants (including the driver)",
+    "If you fail the exam and you are under age 18, by law you must wait a full 25 days before you can retake the exam",
+    "If you fail the exam and you are under age 16, by law you must wait a full 15 days before you can retake the exam"
+   ],
+   "correct_idx": 0,
+   "answer": "By law, wait a full 15 days before you can retake the exam",
+   "quote": "If you fail the exam and you are under age 18, by law you must wait a full 15 days before you can retake the exam.",
+   "chip": "VA § 1.1 Two-Part Knowledge Exam, Road Skills & Vision Standards",
+   "section": "license"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "VA § 1.2",
+   "kind": "recall",
+   "prompt": "What must a driver do to reinstate their license after a suspension period has ended?",
+   "options": [
+    "You can reinstate your license without taking any exams if the suspension was less than six months",
+    "You are not required to show proof of legal presence unless your license was expired for more than two years",
+    "You may pay the required fees and reinstate your license at the end of the suspension period",
+    "You must complete a driver improvement program before paying any fees"
+   ],
+   "correct_idx": 2,
+   "answer": "You may pay the required fees and reinstate your license at the end of the suspension period",
+   "quote": "You may pay the required fees and reinstate your license at the end of the suspension period. Also, you will be required to show proof of legal presence, which means you are either a U.S.",
+   "chip": "VA § 1.2 License Suspension, Revocation & Driver Improvement Program",
+   "section": "license"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "VA § 1.4",
+   "kind": "recall",
+   "prompt": "What must a new resident to Virginia do within 30 days of moving here regarding their vehicle?",
+   "options": [
+    "Keep the out-of-state registration card in the glove compartment",
+    "Pay the $500 uninsured motor vehicle fee without obtaining insurance",
+    "Display only the front license plate on the vehicle",
+    "Register the vehicle and obtain Virginia license plates"
+   ],
+   "correct_idx": 3,
+   "answer": "Register the vehicle and obtain Virginia license plates",
+   "quote": "Titles, Registrations, License Plates, Decals Title and register your vehicle and obtain Virginia license plates within 30 days of moving to Virginia. License plates must be displayed on the front and rear of the vehicle.",
+   "chip": "VA § 1.4 Address Changes, New to Virginia & Insurance Requirements",
+   "section": "license"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "VA § 2.1",
+   "kind": "recall",
+   "prompt": "What must a driver do if a red arrow is displayed and they intend to turn left?",
+   "options": [
+    "Stop if you intend to move in the direction of the arrow",
+    "Proceed after a brief stop if no signs are posted",
+    "Turn left immediately if no vehicles are present",
+    "Ignore the red arrow if it is not flashing"
+   ],
+   "correct_idx": 0,
+   "answer": "Stop if you intend to move in the direction of the arrow",
+   "quote": "Red arrow: A red arrow means you must stop if you intend to move in the direction of the arrow. You may not proceed in the direction of the arrow as long as the red arrow is displayed, unless signs are posted at the intersection that read “Right on Red Arrow After Stop” or “Left on Red Arrow After Stop.” Virginia law prohibits right and left turns at red arrow lights.",
+   "chip": "VA § 2.1 Traffic Signals & Lane Use Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "VA § 2.2",
+   "kind": "recall",
+   "prompt": "What shape is used to warn drivers about school zones or school crossings?",
+   "options": [
+    "Pentagon",
+    "Triangle",
+    "Circle",
+    "Diamond"
+   ],
+   "correct_idx": 0,
+   "answer": "Pentagon",
+   "quote": "Pentagon (School Zone/School Crossing): This five-sided shape marks school zones and warns you about school crossings. Two signs may be used together to show the actual location of the crosswalk.",
+   "chip": "VA § 2.2 Traffic Signs, Shapes, Colors & Work Zones",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "VA § 3.2",
+   "kind": "recall",
+   "prompt": "When should you signal for a turn or lane change?",
+   "options": [
+    "100 feet ahead of your turn",
+    "Before you begin your turn",
+    "As you start your turn",
+    "When you see other vehicles approaching"
+   ],
+   "correct_idx": 0,
+   "answer": "100 feet ahead of your turn",
+   "quote": "When you plan to turn, signal three or four seconds, 100 feet, ahead of your turn. Be aware that drivers planning to turn into your lane may not know exactly where you will turn; drivers may pull out in front of you.",
+   "chip": "VA § 3.2 Over-Correcting, Turning, U-Turns & Turn Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "VA § 3.3",
+   "kind": "recall",
+   "prompt": "What must you do if the lane is not wide enough to allow for a threefoot clearance?",
+   "options": [
+    "International driver's licenses marketed by private sector businesses are not valid and do not allow you to legally operate a motor vehicle",
+    "Roundabout: These signs indicate a circular intersection with an island in the center is ahead",
+    "If the lane is not wide enough to allow for a threefoot clearance, the motorist must change lanes to pass safely",
+    "The recommended PSI (pounds per square inch) is located in the vehicle owner's manual or the driver's side door jamb of the vehicle"
+   ],
+   "correct_idx": 2,
+   "answer": "If the lane is not wide enough to allow for a threefoot clearance, the motorist must change lanes to pass safely",
+   "quote": "If the lane is not wide enough to allow for a threefoot clearance, the motorist must change lanes to pass safely.",
+   "chip": "VA § 3.3 Sharing the Road: Pedestrians, Bicycles, Motorcycles & Light Rail",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "VA § 3.4",
+   "kind": "recall",
+   "prompt": "When parking next to a curb on a public road, how close should you park?",
+   "options": [
+    "more than two feet from the curb",
+    "within one foot of the curb",
+    "exactly two feet from the curb",
+    "within three feet of the curb"
+   ],
+   "correct_idx": 1,
+   "answer": "within one foot of the curb",
+   "quote": "You may not park more than one foot from the curb. On a two-way street, park on the right side of the road.",
+   "chip": "VA § 3.4 Backing & Parking Regulations",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "VA § 5.2",
+   "kind": "recall",
+   "prompt": "What should a driver do immediately after a traffic crash involving property damage?",
+   "options": [
+    "Leave the scene without exchanging information.",
+    "Move the vehicle to the side of the road only if it is safe to do so.",
+    "Ignore the crash and wait for police to arrive.",
+    "Report the crash to the police as quickly as possible."
+   ],
+   "correct_idx": 3,
+   "answer": "Report the crash to the police as quickly as possible.",
+   "quote": "Motor vehicle crashes involving property damage, personal injury or death must be reported to the police.",
+   "chip": "VA § 5.2 Traffic Crashes, Deer Hazards & Traffic Stops",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "VA § 6.1",
+   "kind": "recall",
+   "prompt": "When should you use your headlights?",
+   "options": [
+    "You must use your headlights at night and at other times when it's hard to see",
+    "You must use your headlights only when visibility is reduced to 500 feet",
+    "You should only use your headlights during the day",
+    "You should turn on your headlights only when parked on a hill"
+   ],
+   "correct_idx": 0,
+   "answer": "You must use your headlights at night and at other times when it's hard to see",
+   "quote": "You must use your headlights at night and at other times when it’s hard to see. You must be alert and pay attention to what is going on around you.",
+   "chip": "VA § 6.1 Visibility, Headlights & Hazardous Conditions",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "VA § 8.2",
+   "kind": "recall",
+   "prompt": "When driving with a learner's permit, who must be seated in the front passenger seat?",
+   "options": [
+    "A licensed driver at least 18 years of age",
+    "A licensed driver at least 16 years of age",
+    "A licensed driver at least 21 years of age",
+    "A licensed driver at least 19 years of age"
+   ],
+   "correct_idx": 2,
+   "answer": "A licensed driver at least 21 years of age",
+   "quote": "A learner’s permit allows you to operate a motor vehicle when a licensed driver at least 21 years of age is seated in the front passenger seat. The driver with you must hold a valid driver’s license, be alert and able to assist you while you are driving.",
+   "chip": "VA § 8.2 Learner's Permit & Teen GDL Restrictions",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "VA § 4.1",
+   "kind": "recall",
+   "prompt": "What should a driver do if they notice another driver is drowsy while operating a vehicle?",
+   "options": [
+    "Ignore the situation and continue driving without taking action.",
+    "Attempt to follow the drowsy driver closely to encourage them to wake up.",
+    "Find a safe place to stop or ask a passenger to call law enforcement.",
+    "Roll down the window and consume caffeine to stay alert."
+   ],
+   "correct_idx": 2,
+   "answer": "Find a safe place to stop or ask a passenger to call law enforcement.",
+   "quote": "If you observe a drowsy driver, find a safe place to stop or ask a passenger to call law enforcement. Be able to describe the location, vehicle and actions you observed.",
+   "chip": "VA § 4.1 Aggressive, Distracted, Drowsy & Impaired Driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "VA § 7.1",
+   "kind": "recall",
+   "prompt": "When approaching a toll plaza in Virginia, what should a driver without an E-ZPass transponder do?",
+   "options": [
+    "Enter high speed lanes reserved for E-ZPass vehicles if possible.",
+    "Ignore signs and use any lane available.",
+    "Look for and follow signs with the purple E-ZPass logo.",
+    "Look for and follow signs for cash only lanes."
+   ],
+   "correct_idx": 3,
+   "answer": "Look for and follow signs for cash only lanes.",
+   "quote": "If you do not have a transponder, as you approach a toll plaza, look for and follow signs for cash only lanes.",
+   "chip": "VA § 7.1 High Occupancy Vehicle (HOV) Lanes & Toll Plazas",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "VA § 5.1",
+   "kind": "recall",
+   "prompt": "According to Virginia law, what is the maximum speed limit for passenger vehicles in school, business, and residential areas unless otherwise posted?",
+   "options": [
+    "45 MPH",
+    "25 MPH",
+    "35 MPH",
+    "55 MPH"
+   ],
+   "correct_idx": 1,
+   "answer": "25 MPH",
+   "quote": "Unless there is a speed limit sign stating otherwise, the maximum speed limit for passenger vehicles and motorcycles is 25 MPH for school, business and residential areas; 35 MPH for unpaved roads and 55 MPH for all other roads.",
+   "chip": "VA § 5.1 Speed Limits, Stopping & School Buses",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "VA § 5.1",
+   "kind": "recall",
+   "prompt": "When must you stop for a school bus that has its red lights flashing and stop sign extended?",
+   "options": [
+    "You must stop only if the bus is loading or unloading passengers and the signals are not on.",
+    "You must stop only if you are traveling in the same direction as the bus on a two-lane road.",
+    "You must stop only if the bus is on the same side of a divided road with a median.",
+    "You must stop when approaching from any direction on a highway, private road, or school driveway."
+   ],
+   "correct_idx": 3,
+   "answer": "You must stop when approaching from any direction on a highway, private road, or school driveway.",
+   "quote": "• You must stop for stopped school buses with flashing red lights and an extended stop sign when you approach from any direction on a highway, private road or school driveway. Stop and remain stopped until all persons are clear and the bus moves again.",
+   "chip": "VA § 5.1 Speed Limits, Stopping & School Buses",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "VA § 8.1",
+   "kind": "recall",
+   "prompt": "When should a child ride facing forward in a child safety seat or booster seat?",
+   "options": [
+    "Until the child is tall enough to use the vehicle's seat belt alone.",
+    "Until they are 2 years old.",
+    "Until the air bag is turned off in the front seat.",
+    "Until at least age 8, or until they can attain a proper seat belt fit."
+   ],
+   "correct_idx": 3,
+   "answer": "Until at least age 8, or until they can attain a proper seat belt fit.",
+   "quote": "Children should ride facing forward in a child safety seat or booster seat until at least age 8, or until they can attain a proper seat belt fit.",
+   "chip": "VA § 8.1 Seat Belts, Air Bags & Child Safety Seats",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "VA § 3.1",
+   "kind": "recall",
+   "prompt": "You are entering an intersection with no traffic signals or signs, and another vehicle arrives at the same time from the opposite direction. What should you do?",
+   "options": [
+    "Proceed first since you arrived at the same time.",
+    "Wait for the vehicle on the right to signal before proceeding.",
+    "Allow the vehicle on the right to go first.",
+    "Honk to let the other driver know you are there."
+   ],
+   "correct_idx": 2,
+   "answer": "Allow the vehicle on the right to go first.",
+   "quote": "• When vehicles from different directions arrive at the same time at an intersection with no signs or signals, the driver on the left must allow the driver on the right to go first.",
+   "chip": "VA § 3.1 Yielding the Right-of-Way & Roundabouts",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "VA § 4.2",
+   "kind": "recall",
+   "prompt": "If a driver refuses a breath test or has a BAC of .08% or higher and is charged with DUI, how long is the administrative license suspension for a first offense?",
+   "options": [
+    "Sixty days",
+    "Three hours",
+    "Seven days",
+    "Until the trial"
+   ],
+   "correct_idx": 2,
+   "answer": "Seven days",
+   "quote": "• for seven days, for a first offense",
+   "chip": "VA § 4.2 Alcohol and the Law, Open Containers & Under-21 Violations",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "VA § 5.2",
+   "kind": "recall",
+   "prompt": "After hitting a deer, what should a driver do to ensure proper handling of the situation?",
+   "options": [
+    "Attempt to move the deer from the road if it is still alive.",
+    "Ignore the incident and continue driving without stopping.",
+    "Report the crash to law enforcement as soon as possible.",
+    "Move the vehicle to the side of the road and wait for assistance."
+   ],
+   "correct_idx": 2,
+   "answer": "Report the crash to law enforcement as soon as possible.",
+   "quote": "If you hit a large animal, report it to law enforcement.",
+   "chip": "VA § 5.2 Traffic Crashes, Deer Hazards & Traffic Stops",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "VA § 1.2",
+   "kind": "recall",
+   "prompt": "Under Virginia law, when must a driver aged 18 or older complete a driver improvement clinic?",
+   "options": [
+    "If they accumulate 18 demerit points within 12 months or 24 points within 18 months.",
+    "If they accumulate 12 demerit points within 24 months or 18 points within 12 months.",
+    "If they accumulate 12 demerit points within 12 months or 18 points within 24 months.",
+    "If they accumulate 12 demerit points within 18 months or 18 points within 24 months."
+   ],
+   "correct_idx": 2,
+   "answer": "If they accumulate 12 demerit points within 12 months or 18 points within 24 months.",
+   "quote": "Age 18 or Older: DMV will require you to complete a driver improvement clinic if you accumulate 12 demerit points within 12 months or 18 points within 24 months. If you do not complete the clinic within 90 days, DMV will suspend your driving privilege.",
+   "chip": "VA § 1.2 License Suspension, Revocation & Driver Improvement Program",
+   "section": "license"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "VA § 6.1",
+   "kind": "recall",
+   "prompt": "When driving in heavy fog, what should a driver do to improve visibility and safety?",
+   "options": [
+    "Increase your speed to clear the fog more quickly.",
+    "Use low-beam headlights and look for road edge markings to guide you.",
+    "Turn off headlights to avoid reflecting light back into your eyes.",
+    "Use high-beam headlights to increase visibility for other drivers."
+   ],
+   "correct_idx": 1,
+   "answer": "Use low-beam headlights and look for road edge markings to guide you.",
+   "quote": "Use low-beam headlights in heavy fog and look for road edge markings to guide you. Even light fog reduces visibility and your ability to judge distances, so slow down.",
+   "chip": "VA § 6.1 Visibility, Headlights & Hazardous Conditions",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "VA § 6.1",
+   "kind": "recall",
+   "prompt": "When driving in Virginia during the first half-hour of rain, what should a driver be especially cautious of?",
+   "options": [
+    "Braking should be done quickly to reduce stopping distance.",
+    "Roads are more likely to be slippery due to oil mixing with water.",
+    "Snow should be removed from the roof and hood before driving.",
+    "Ice on bridges freezes after other road surfaces."
+   ],
+   "correct_idx": 1,
+   "answer": "Roads are more likely to be slippery due to oil mixing with water.",
+   "quote": "When rain begins, during the first half-hour, roads are more likely to be slippery due to oil on the road surface mixing with water. Use caution when driving through ponded water, and avoid it if possible.",
+   "chip": "VA § 6.1 Visibility, Headlights & Hazardous Conditions",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "VA § 8.1",
+   "kind": "recall",
+   "prompt": "According to Virginia law, where is it illegal to transport children under age 16 in a pickup truck, even if it has a camper shell?",
+   "options": [
+    "In the back seat without a safety seat",
+    "In the bed of the pickup truck",
+    "In the front passenger seat",
+    "In the back seat with a safety seat"
+   ],
+   "correct_idx": 1,
+   "answer": "In the bed of the pickup truck",
+   "quote": "• It is illegal to transport children under age 16 in the bed of a pickup truck, even if equipped with a camper shell.",
+   "chip": "VA § 8.1 Seat Belts, Air Bags & Child Safety Seats",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "VA § 8.1",
+   "kind": "recall",
+   "prompt": "When wearing a seat belt, where should the lap belt be positioned for maximum safety?",
+   "options": [
+    "Across your chest and over your shoulder",
+    "Over your shoulder and across your chest",
+    "Low on your lap and against your thighs",
+    "Behind your back or under your arm"
+   ],
+   "correct_idx": 2,
+   "answer": "Low on your lap and against your thighs",
+   "quote": "Remember to wear your lap belt low on your lap and against your thighs. Wear your shoulder belt over your shoulder and across your chest.",
+   "chip": "VA § 8.1 Seat Belts, Air Bags & Child Safety Seats",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "VA § 8.1",
+   "kind": "recall",
+   "prompt": "When a police officer pulls you over at night, what should you do to comply with the rules?",
+   "options": [
+    "Turn off your engine and radio, but keep your hands on the dashboard.",
+    "Roll up your window to avoid being seen by the officer.",
+    "Turn on your vehicle’s interior lights and keep your safety belt fastened.",
+    "Refuse to show your driver’s license until you reach the police station."
+   ],
+   "correct_idx": 2,
+   "answer": "Turn on your vehicle’s interior lights and keep your safety belt fastened.",
+   "quote": "• If you are pulled over at night, turn on your vehicle’s interior lights.",
+   "chip": "VA § 8.1 Seat Belts, Air Bags & Child Safety Seats",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "VA § 5.1",
+   "kind": "recall",
+   "prompt": "According to Virginia’s traffic laws, where should your hands be positioned on the steering wheel while driving?",
+   "options": [
+    "At the 8 o’clock and 4 o’clock positions, using your fingers and thumbs",
+    "At the 9 o’clock and 3 o’clock positions, gripping the wheel with your palms",
+    "At the 7 o’clock and 5 o’clock positions, with your hands resting lightly on the wheel",
+    "At the 10 o’clock and 2 o’clock positions, using your palms for better control"
+   ],
+   "correct_idx": 0,
+   "answer": "At the 8 o’clock and 4 o’clock positions, using your fingers and thumbs",
+   "quote": "If your steering wheel were a clock, your hands should be at the 8 o’clock and 4 o’clock positions. Hold the wheel with your fingers and thumbs. Avoid gripping it with your palms.",
+   "chip": "VA § 5.1 Speed Limits, Stopping & School Buses",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "VA § 3.1",
+   "kind": "recall",
+   "prompt": "When entering an interstate from an entrance ramp, what must a driver do?",
+   "options": [
+    "Accelerate to merge quickly.",
+    "Stop and wait for a gap in traffic.",
+    "Signal other drivers to make way.",
+    "Yield to traffic already on the highway."
+   ],
+   "correct_idx": 3,
+   "answer": "Yield to traffic already on the highway.",
+   "quote": "• Drivers entering an interstate from an entrance ramp must yield the right-of-way to traffic already on the highway.",
+   "chip": "VA § 3.1 Yielding the Right-of-Way & Roundabouts",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "VA § 3.1",
+   "kind": "recall",
+   "prompt": "You are approaching a roundabout and plan to turn right. What should you do as you enter the roundabout?",
+   "options": [
+    "Stay to the right as you enter the roundabout.",
+    "Stay in the center of the lane as you enter the roundabout.",
+    "Signal left and enter the roundabout in the left lane.",
+    "Move to the left lane as you enter the roundabout."
+   ],
+   "correct_idx": 0,
+   "answer": "Stay to the right as you enter the roundabout.",
+   "quote": "If you plan to turn right, stay to the right as you enter the roundabout. If you plan to go straight, you may stay in either lane (if it is a dual lane circular intersection).",
+   "chip": "VA § 3.1 Yielding the Right-of-Way & Roundabouts",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "VA § 3.1",
+   "kind": "recall",
+   "prompt": "When entering a roundabout, what should a driver do before changing lanes or taking an exit?",
+   "options": [
+    "Change lanes immediately without checking for other vehicles.",
+    "Quickly glance over the shoulder to check for vehicles in the blind spot.",
+    "Assume no vehicles are in the blind spot since they are not visible in the mirrors.",
+    "Rely solely on the rearview mirror to check for vehicles behind."
+   ],
+   "correct_idx": 1,
+   "answer": "Quickly glance over the shoulder to check for vehicles in the blind spot.",
+   "quote": "Quickly glance over your shoulder and check for any vehicles that may be in your blind spot.",
+   "chip": "VA § 3.1 Yielding the Right-of-Way & Roundabouts",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "VA § 7.2",
+   "kind": "recall",
+   "prompt": "Under what condition is it legal to pass another vehicle on the right side of the road?",
+   "options": [
+    "If the vehicle you are passing has signaled and is making a left turn.",
+    "If you are trying to overtake a vehicle that is stopped at a traffic light.",
+    "If the vehicle you are passing is moving slowly in the left lane on a two-lane road.",
+    "If you are on a road with no passing zones marked."
+   ],
+   "correct_idx": 0,
+   "answer": "If the vehicle you are passing has signaled and is making a left turn.",
+   "quote": "• you may pass on the right if the vehicle you are passing has signaled and is making a left turn. Be cautious because the vehicle you are passing may be blocking your view or blocking the view of other drivers.",
+   "chip": "VA § 7.2 Changing Lanes & Passing on Highways",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "VA § 7.2",
+   "kind": "recall",
+   "prompt": "When passing another vehicle on a multi-lane highway, what should a driver do before beginning the pass?",
+   "options": [
+    "Stay in the left lane for more than 10 seconds after passing the vehicle.",
+    "Check traffic ahead, behind, and in the blind spot before attempting to pass.",
+    "Signal and then accelerate without checking traffic ahead or behind.",
+    "Complete the pass after entering a No Passing zone if traffic is heavy."
+   ],
+   "correct_idx": 1,
+   "answer": "Check traffic ahead, behind, and in the blind spot before attempting to pass.",
+   "quote": "When passing another vehicle:\n\n• check the traffic ahead of you, behind you and in your blind spot before you attempt to pass. Signal and then accelerate to pass.",
+   "chip": "VA § 7.2 Changing Lanes & Passing on Highways",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "VA § 2.2",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Merge: Two lanes of traffic moving in the same direction are about to become one.' What should drivers in both lanes do?",
+   "options": [
+    "Stop completely and wait for the other lane to clear.",
+    "Signal other drivers to move out of the way.",
+    "Speed up to get through the merge quickly.",
+    "Merge safely when it is clear and appropriate to do so."
+   ],
+   "correct_idx": 3,
+   "answer": "Merge safely when it is clear and appropriate to do so.",
+   "quote": "Merge: Two lanes of traffic moving in the same direction are about to become one. Drivers in both lanes are responsible for merging safely.",
+   "chip": "VA § 2.2 Traffic Signs, Shapes, Colors & Work Zones",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "VA § 1.2",
+   "kind": "recall",
+   "prompt": "If a driver under the age of 21 is convicted of driving after illegally consuming alcohol with a BAC of at least .02 percent but less than .08 percent, what penalty must the court impose?",
+   "options": [
+    "A suspension of your driving privilege for six months from the date of conviction",
+    "A requirement to complete 25 hours of community service",
+    "A mandatory fine of $250",
+    "A suspension of your driving privilege for one year from the date of conviction"
+   ],
+   "correct_idx": 3,
+   "answer": "A suspension of your driving privilege for one year from the date of conviction",
+   "quote": "• a suspension of your driving privilege for one year from the date of conviction, and",
+   "chip": "VA § 1.2 License Suspension, Revocation & Driver Improvement Program",
+   "section": "license"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "VA § 1.2",
+   "kind": "recall",
+   "prompt": "If a driver is caught operating a vehicle after their license has been suspended due to an alcohol-related offense, how long will the vehicle be impounded immediately?",
+   "options": [
+    "The vehicle will be impounded immediately for 15 days.",
+    "The vehicle will be impounded immediately for 30 days.",
+    "The vehicle will be impounded immediately for 45 days.",
+    "The vehicle will be impounded immediately for 60 days."
+   ],
+   "correct_idx": 1,
+   "answer": "The vehicle will be impounded immediately for 30 days.",
+   "quote": "Your vehicle will be impounded immediately for 30 days if you are caught driving after your license has been suspended for an alcohol-related offense. The court can impound the vehicle for an additional 90 days if you are convicted.",
+   "chip": "VA § 1.2 License Suspension, Revocation & Driver Improvement Program",
+   "section": "license"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "VA § 8.2",
+   "kind": "recall",
+   "prompt": "When must a person who is 19 or older present a driver’s education certificate of completion to apply for a driver’s license in Virginia?",
+   "options": [
+    "After holding a learner’s permit for 60 days",
+    "After completing a driver’s education course",
+    "After turning 21",
+    "After passing the driving test"
+   ],
+   "correct_idx": 0,
+   "answer": "After holding a learner’s permit for 60 days",
+   "quote": "If you are age 19 or older, you must hold a learner’s permit for 60 days, or present a driver’s education certificate of completion to apply for a driver’s license. For more information about obtaining a learner’s permit, refer to the Parents in the Driver’s Seat (DMV 16) publication available at dmv.virginia.gov and DMV customer service centers.",
+   "chip": "VA § 8.2 Learner's Permit & Teen GDL Restrictions",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "VA § 5.2",
+   "kind": "recall",
+   "prompt": "If you are involved in a traffic crash in Virginia and no one is injured, what should you do first?",
+   "options": [
+    "Stop at the scene and move your vehicle from the road if possible.",
+    "Ignore the crash and drive away to avoid trouble.",
+    "Call the police immediately and wait for them to arrive.",
+    "Exchange information with other drivers before checking for injuries."
+   ],
+   "correct_idx": 0,
+   "answer": "Stop at the scene and move your vehicle from the road if possible.",
+   "quote": "Drivers must move vehicles from the road immediately if the vehicles are able to be moved, no one is injured and the driver is capable of safely doing so.",
+   "chip": "VA § 5.2 Traffic Crashes, Deer Hazards & Traffic Stops",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "VA § 3.2",
+   "kind": "recall",
+   "prompt": "When making a left turn in Virginia, which action should a driver take to ensure safety and proper lane selection?",
+   "options": [
+    "Be in the furthest left lane possible, turning into the leftmost lane on the intersecting road unless pavement markings indicate otherwise.",
+    "Signal your intent only after beginning the turn, once the way is clear.",
+    "Be in the furthest right lane possible, turning into the rightmost lane on the intersecting road unless pavement markings indicate otherwise.",
+    "Keep your front wheels turned slightly to the right until you complete the turn."
+   ],
+   "correct_idx": 0,
+   "answer": "Be in the furthest left lane possible, turning into the leftmost lane on the intersecting road unless pavement markings indicate otherwise.",
+   "quote": "To make a left turn you should be in the furthest left lane possible, turning into the leftmost lane on the intersecting road, unless pavement markings lead you otherwise; or, unless multiple left turn lanes are provided.",
+   "chip": "VA § 3.2 Over-Correcting, Turning, U-Turns & Turn Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "VA § 3.2",
+   "kind": "recall",
+   "prompt": "When making a right turn, where should you position your vehicle before beginning the turn?",
+   "options": [
+    "In the lane furthest to the right",
+    "In the leftmost lane",
+    "In the center of the lane",
+    "In the lane closest to the oncoming traffic"
+   ],
+   "correct_idx": 0,
+   "answer": "In the lane furthest to the right",
+   "quote": "To make a right turn you should be in the lane furthest to the right. Signal your intent to turn by using the proper turn signal.",
+   "chip": "VA § 3.2 Over-Correcting, Turning, U-Turns & Turn Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "VA § 7.3",
+   "kind": "recall",
+   "prompt": "When driving a vehicle with a light to medium trailer attached, what should a driver do if the trailer begins to sway?",
+   "options": [
+    "Speed up to stabilize the trailer and reduce swaying.",
+    "Slow down immediately to regain control of the vehicle and trailer.",
+    "Ignore the swaying and continue driving at the same speed.",
+    "Steer sharply to the left or right to counteract the swaying."
+   ],
+   "correct_idx": 1,
+   "answer": "Slow down immediately to regain control of the vehicle and trailer.",
+   "quote": "• if your trailer starts to sway, slow down",
+   "chip": "VA § 7.3 Space Cushion, Following Distance, Blind Spots & Large Trucks",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "VA § 7.3",
+   "kind": "recall",
+   "prompt": "When driving in the city, how far ahead should you focus your eyes to identify potential risks early?",
+   "options": [
+    "only at traffic signals",
+    "approximately one block",
+    "the middle of the road",
+    "the next intersection"
+   ],
+   "correct_idx": 1,
+   "answer": "approximately one block",
+   "quote": "Expert drivers try to focus their eyes 20 to 30 seconds ahead. In the city, that equals approximately one block. Avoid staring at the middle of the road.",
+   "chip": "VA § 7.3 Space Cushion, Following Distance, Blind Spots & Large Trucks",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "VA § 2.3",
+   "kind": "recall",
+   "prompt": "When driving in a lane marked with a curved arrow and the word 'ONLY', what must you do?",
+   "options": [
+    "You may ignore the arrow if it is unclear.",
+    "You must turn in the direction of the arrow.",
+    "You must continue straight regardless of the arrow.",
+    "You may turn or go straight if there is no traffic."
+   ],
+   "correct_idx": 1,
+   "answer": "You must turn in the direction of the arrow.",
+   "quote": "If you are in a lane marked with a curved arrow or a curved arrow and the word ONLY, you must turn in the direction of the arrow. If your lane is marked with both a curved and straight arrow, you may turn or go straight.",
+   "chip": "VA § 2.3 Pavement Markings & Painted Curbs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "VA § 1.3",
+   "kind": "recall",
+   "prompt": "What type of license is required to operate a school bus designed to carry 15 occupants (including the driver) in Virginia?",
+   "options": [
+    "A commercial driver’s license (CDL) without any endorsement",
+    "A driver’s license with a hazardous materials endorsement",
+    "A regular driver’s license with a school bus endorsement",
+    "An international driver’s license with a school bus endorsement"
+   ],
+   "correct_idx": 2,
+   "answer": "A regular driver’s license with a school bus endorsement",
+   "quote": "However, you will need to take the commercial driver and school bus tests to obtain the school bus endorsement on your driver’s license. You will be restricted to driving a bus designed to carry 15 occupants (including the driver).",
+   "chip": "VA § 1.3 Driver's License Types & Eligibility",
+   "section": "license"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "VA § 8.3",
+   "kind": "recall",
+   "prompt": "When should a driver check their tires for wear and damage using the penny test according to Virginia's vehicle safety guidelines?",
+   "options": [
+    "Only when the tire appears to be worn down",
+    "Once every six months or during an annual inspection",
+    "Every time the vehicle is driven",
+    "Once every month or before a long road trip"
+   ],
+   "correct_idx": 3,
+   "answer": "Once every month or before a long road trip",
+   "quote": "Once every month, or before a long road trip, check your tires for wear and damage problems by using the penny test.",
+   "chip": "VA § 8.3 Vehicle Safety & Tire Safety Inspections",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "VA § 3.3",
+   "kind": "recall",
+   "prompt": "When driving near The Tide light rail tracks in Norfolk, what should a driver do before turning across train tracks?",
+   "options": [
+    "You may stop briefly on the tracks to check for oncoming trains.",
+    "Assume trains are only on the tracks during rush hours.",
+    "It is safe to proceed if the crossing gates are raised.",
+    "Always look both ways before turning across train tracks."
+   ],
+   "correct_idx": 3,
+   "answer": "Always look both ways before turning across train tracks.",
+   "quote": "• Always look both ways before turning across train tracks.",
+   "chip": "VA § 3.3 Sharing the Road: Pedestrians, Bicycles, Motorcycles & Light Rail",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "VA § 3.3",
+   "kind": "recall",
+   "prompt": "When passing a bicyclist on a roadway, what is the minimum amount of space a motorist must maintain according to Virginia law?",
+   "options": [
+    "A motorist must maintain at least four feet of clearance when passing a bicyclist.",
+    "A motorist must maintain at least five feet of clearance when passing a bicyclist.",
+    "A motorist must maintain at least two feet of clearance when passing a bicyclist.",
+    "At least three feet of clearance must be maintained when passing a bicyclist."
+   ],
+   "correct_idx": 3,
+   "answer": "At least three feet of clearance must be maintained when passing a bicyclist.",
+   "quote": "State law requires motorists to pass cyclists with at least three feet of clearance. If the lane is not wide enough to allow for a threefoot clearance, the motorist must change lanes to pass safely.",
+   "chip": "VA § 3.3 Sharing the Road: Pedestrians, Bicycles, Motorcycles & Light Rail",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "VA § 1.4",
+   "kind": "recall",
+   "prompt": "If you are a new driver to Virginia and have regained your driving privileges, how long must you keep your insurance company's certificate of insurance on file?",
+   "options": [
+    "For as long as you have a valid driver's license in Virginia",
+    "For three years from the date you regain your driving privileges",
+    "For one year from the date you regain your driving privileges",
+    "For five years from the date you regain your driving privileges"
+   ],
+   "correct_idx": 1,
+   "answer": "For three years from the date you regain your driving privileges",
+   "quote": "You will have to file this certificate of insurance for three years from the date you regain your driving privileges.",
+   "chip": "VA § 1.4 Address Changes, New to Virginia & Insurance Requirements",
+   "section": "license"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "VA § 1.4",
+   "kind": "recall",
+   "prompt": "If you move to Virginia and start driving, how long do you have to obtain a Virginia driver’s license?",
+   "options": [
+    "Within 30 days of moving to Virginia",
+    "Within 15 days of moving to Virginia",
+    "Within 60 days of moving to Virginia",
+    "Within 90 days of moving to Virginia"
+   ],
+   "correct_idx": 2,
+   "answer": "Within 60 days of moving to Virginia",
+   "quote": "If you are a new Virginia resident and drive, you must obtain a Virginia driver’s license within 60 days of moving here. Titles, Registrations, License Plates, Decals Title and register your vehicle and obtain Virginia license plates within 30 days of moving to Virginia.",
+   "chip": "VA § 1.4 Address Changes, New to Virginia & Insurance Requirements",
+   "section": "license"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "VA § 3.4",
+   "kind": "recall",
+   "prompt": "Under Virginia law, when is it illegal to park a vehicle?",
+   "options": [
+    "Within 15 feet of a gas station entrance",
+    "Within 15 feet of the entrance to a fire, ambulance, or rescue squad station",
+    "Within 10 feet of the entrance to a fire, ambulance, or rescue squad station",
+    "Within 15 feet of a grocery store entrance"
+   ],
+   "correct_idx": 1,
+   "answer": "Within 15 feet of the entrance to a fire, ambulance, or rescue squad station",
+   "quote": "• within 15 feet of the entrance to a fire, ambulance or rescue squad station",
+   "chip": "VA § 3.4 Backing & Parking Regulations",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "VA § 4.1",
+   "kind": "recall",
+   "prompt": "Under Virginia law, what BAC level could result in a DUI conviction for a driver who is 21 years of age or older?",
+   "options": [
+    "A blood alcohol content (BAC) of .08 percent or higher",
+    "A blood alcohol content (BAC) of .10 percent or higher",
+    "A blood alcohol content (BAC) of .05 percent or higher",
+    "A blood alcohol content (BAC) of .02 percent or higher"
+   ],
+   "correct_idx": 0,
+   "answer": "A blood alcohol content (BAC) of .08 percent or higher",
+   "quote": "Legally, drivers age 21 or older are considered to be driving under the influence (DUI) if your blood alcohol content (BAC) is .08 percent or higher. If your driving is impaired, you can be convicted of driving under the influence with a BAC lower than .08 percent.",
+   "chip": "VA § 4.1 Aggressive, Distracted, Drowsy & Impaired Driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "VA § 4.1",
+   "kind": "recall",
+   "prompt": "According to research, what is one reason why the risk of being involved in an alcohol-related crash increases significantly after drinking?",
+   "options": [
+    "Drinking improves reaction time in most people.",
+    "Even a small amount of alcohol can impair vision, judgment, and coordination.",
+    "Alcohol reduces the likelihood of making poor decisions on the road.",
+    "Alcohol increases the ability to multitask while driving."
+   ],
+   "correct_idx": 1,
+   "answer": "Even a small amount of alcohol can impair vision, judgment, and coordination.",
+   "quote": "Just one alcoholic drink can affect your driving ability because even a small amount of alcohol affects the brain’s functions – particularly vision, judgment, and coordination. Because alcohol affects your judgment and driving ability, your chances of being in a crash are seven times greater if you drive after drinking than if you drive sober.",
+   "chip": "VA § 4.1 Aggressive, Distracted, Drowsy & Impaired Driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "VA § 4.1",
+   "kind": "recall",
+   "prompt": "What should a driver do if they notice another driver showing signs of drowsy driving?",
+   "options": [
+    "Follow the drowsy driver closely to encourage them to pull over.",
+    "Find a safe place to stop or ask a passenger to call law enforcement.",
+    "Ignore the situation unless the driver swerves or crashes.",
+    "Try to wake the driver by honking the horn repeatedly."
+   ],
+   "correct_idx": 1,
+   "answer": "Find a safe place to stop or ask a passenger to call law enforcement.",
+   "quote": "If you observe a drowsy driver, find a safe place to stop or ask a passenger to call law enforcement. Be able to describe the location, vehicle and actions you observed.",
+   "chip": "VA § 4.1 Aggressive, Distracted, Drowsy & Impaired Driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "VA § 4.1",
+   "kind": "recall",
+   "prompt": "Under Virginia law, when is it allowed for a driver to use a mobile phone while operating a vehicle?",
+   "options": [
+    "When the driver is using the phone to make a call with a hands-free device while driving",
+    "When the driver is using the phone to enter directions into a navigation app while driving",
+    "When the phone is used solely for navigation and not held or operated while driving",
+    "When the driver is using the phone to send text messages while driving"
+   ],
+   "correct_idx": 2,
+   "answer": "When the phone is used solely for navigation and not held or operated while driving",
+   "quote": "A mobile phone or other telecommunications device may be used for navigation, as long as the driver is not entering information or holding it while driving.",
+   "chip": "VA § 4.1 Aggressive, Distracted, Drowsy & Impaired Driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "VA § 4.1",
+   "kind": "recall",
+   "prompt": "If you are attending a social event where alcohol will be consumed, what is the best way to ensure you can get home safely?",
+   "options": [
+    "Drink one alcoholic beverage and rely on your ability to drive carefully.",
+    "Assume that one drink will not affect your driving ability even if you are on cold medicine.",
+    "Plan ahead for a sober ride home by using alternative transportation or having a sober driver.",
+    "Take medication for allergies before drinking to reduce the effects of alcohol."
+   ],
+   "correct_idx": 2,
+   "answer": "Plan ahead for a sober ride home by using alternative transportation or having a sober driver.",
+   "quote": "When attending a social event where alcohol will be consumed, plan ahead for a sober ride home by using alternative transportation or having a sober driver. Combining alcohol with other drugs usually multiplies the effects of both and can have a disastrous effect on your ability to drive.",
+   "chip": "VA § 4.1 Aggressive, Distracted, Drowsy & Impaired Driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "VA § 4.1",
+   "kind": "recall",
+   "prompt": "What should a driver do to avoid drowsy driving before a trip?",
+   "options": [
+    "Drink coffee and continue driving without rest.",
+    "Take a nap during the trip if feeling drowsy.",
+    "Get plenty of quality sleep before a trip.",
+    "Consume heavy meals to stay alert."
+   ],
+   "correct_idx": 2,
+   "answer": "Get plenty of quality sleep before a trip.",
+   "quote": "To avoid drowsy driving:\n\n• Get plenty of quality sleep before a trip.",
+   "chip": "VA § 4.1 Aggressive, Distracted, Drowsy & Impaired Driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "VA § 6.1",
+   "kind": "recall",
+   "prompt": "What should a driver do when encountering heavy fog while driving in Virginia?",
+   "options": [
+    "Turn on windshield wipers to help see through the fog more clearly.",
+    "Use high-beam headlights to increase visibility as much as possible.",
+    "Use low-beam headlights and look for road edge markings to guide you.",
+    "Increase your speed to get through the fog as quickly as possible."
+   ],
+   "correct_idx": 2,
+   "answer": "Use low-beam headlights and look for road edge markings to guide you.",
+   "quote": "Use low-beam headlights in heavy fog and look for road edge markings to guide you. Even light fog reduces visibility and your ability to judge distances, so slow down.",
+   "chip": "VA § 6.1 Visibility, Headlights & Hazardous Conditions",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "VA § 2.1",
+   "kind": "recall",
+   "prompt": "You approach an intersection where the traffic light has just turned green, but a pedestrian is still crossing the street. What should you do?",
+   "options": [
+    "Turn right immediately if there is no oncoming traffic.",
+    "Wait for the pedestrian to finish crossing before proceeding.",
+    "Signal to the pedestrian to hurry up and finish crossing.",
+    "Proceed immediately since the light is green."
+   ],
+   "correct_idx": 1,
+   "answer": "Wait for the pedestrian to finish crossing before proceeding.",
+   "quote": "If a traffic light changes from red to green while a pedestrian is in the street, allow the pedestrian to cross the street before turning. Out of service signals: When traffic signals are not working because of a power outage or other problem and not displaying any lights, you are required to stop, proceeding through the intersection as though it were an all-way stop.",
+   "chip": "VA § 2.1 Traffic Signals & Lane Use Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "VA § 2.1",
+   "kind": "recall",
+   "prompt": "Under what condition is it allowed to turn left on a red light in Virginia?",
+   "options": [
+    "You are on a one-way street turning left onto another one-way street, and you do not come to a complete stop but yield to pedestrians and other traffic.",
+    "You are on a one-way street turning left onto a two-way street, and you come to a complete stop and yield to pedestrians and other traffic.",
+    "You are on a two-way street turning left onto a one-way street, and you come to a complete stop and yield to pedestrians and other traffic.",
+    "You are on a one-way street turning left onto another one-way street, and you come to a complete stop and yield to pedestrians and other traffic."
+   ],
+   "correct_idx": 3,
+   "answer": "You are on a one-way street turning left onto another one-way street, and you come to a complete stop and yield to pedestrians and other traffic.",
+   "quote": "Left turn on red: You may turn left at a red light if you are on a one-way street and turning left onto another one-way street while the traffic signal displays a red light. Before turning, you must come to a complete stop.",
+   "chip": "VA § 2.1 Traffic Signals & Lane Use Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "VA § 2.1",
+   "kind": "recall",
+   "prompt": "You see a lane marked with a red X signal. What should you do?",
+   "options": [
+    "You may drive in the lane if no other vehicles are present.",
+    "You may drive in the lane if it is after 8 PM.",
+    "You may drive in the lane if traffic is heavy.",
+    "Never drive in the lane marked with a red X signal."
+   ],
+   "correct_idx": 3,
+   "answer": "Never drive in the lane marked with a red X signal.",
+   "quote": "Red X: Never drive in a lane marked with a red X signal.",
+   "chip": "VA § 2.1 Traffic Signals & Lane Use Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "VA § 7.1",
+   "kind": "recall",
+   "prompt": "What should a driver do when seeing a painted curb in Virginia?",
+   "options": [
+    "Check with the local authority for specific rules about parking there.",
+    "Park there without any restrictions since it is clearly marked.",
+    "Assume it is a standard parking space with no special restrictions.",
+    "Ignore the painted curb as it is not an official traffic control device."
+   ],
+   "correct_idx": 0,
+   "answer": "Check with the local authority for specific rules about parking there.",
+   "quote": "A painted curb means that you must follow special rules to park there. Check with the locality for specific meanings.",
+   "chip": "VA § 7.1 High Occupancy Vehicle (HOV) Lanes & Toll Plazas",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "VA § 5.1",
+   "kind": "recall",
+   "prompt": "What is the consequence of driving between 81 and 85 MPH in a 65-MPH zone in Virginia?",
+   "options": [
+    "You are subject to an additional $150 fine if convicted.",
+    "You are subject to an additional $50 fine if convicted.",
+    "You are subject to an additional $200 fine if convicted.",
+    "You are subject to an additional $100 fine if convicted."
+   ],
+   "correct_idx": 3,
+   "answer": "You are subject to an additional $100 fine if convicted.",
+   "quote": "You are subject to an additional $100 fine if convicted of driving between 81 and 85 MPH in a 65-MPH zone. It is illegal to use radar detectors in Virginia.",
+   "chip": "VA § 5.1 Speed Limits, Stopping & School Buses",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "VA § 5.1",
+   "kind": "recall",
+   "prompt": "What is the maximum speed limit for passenger vehicles in a residential area in Virginia if there is no speed limit sign?",
+   "options": [
+    "55 MPH",
+    "45 MPH",
+    "25 MPH",
+    "35 MPH"
+   ],
+   "correct_idx": 2,
+   "answer": "25 MPH",
+   "quote": "Unless there is a speed limit sign stating otherwise, the maximum speed limit for passenger vehicles and motorcycles is 25 MPH for school, business and residential areas; 35 MPH for unpaved roads and 55 MPH for all other roads.",
+   "chip": "VA § 5.1 Speed Limits, Stopping & School Buses",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "VA § 5.1",
+   "kind": "recall",
+   "prompt": "What should a driver with a vehicle equipped with antilock brakes do when braking in an emergency situation?",
+   "options": [
+    "Pump the brake pedal rapidly to maintain control.",
+    "Release the brake pedal completely and reapply it in short bursts.",
+    "Apply steady pressure to the brake pedal without pumping it.",
+    "Hold the brake pedal partially depressed until the vehicle comes to a stop."
+   ],
+   "correct_idx": 2,
+   "answer": "Apply steady pressure to the brake pedal without pumping it.",
+   "quote": "Remember, never pump antilock brakes.",
+   "chip": "VA § 5.1 Speed Limits, Stopping & School Buses",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "VA § 8.1",
+   "kind": "recall",
+   "prompt": "Where is the safest place to install a child safety seat in a vehicle?",
+   "options": [
+    "On the floor of the back seat",
+    "In the front passenger seat",
+    "In the center of the back seat",
+    "Against the side window in the back seat"
+   ],
+   "correct_idx": 2,
+   "answer": "In the center of the back seat",
+   "quote": "• The safest place to install a child safety seat is in the center of the back seat.",
+   "chip": "VA § 8.1 Seat Belts, Air Bags & Child Safety Seats",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "VA § 8.1",
+   "kind": "recall",
+   "prompt": "According to Virginia law, which of the following is required for all passengers in a vehicle?",
+   "options": [
+    "All passengers must wear a safety belt, regardless of their seating position.",
+    "Only front seat passengers are required to wear a safety belt.",
+    "Passengers in the rear seat are not required to wear a safety belt if the vehicle has air bags.",
+    "Passengers under 18 must be secured in a child safety seat, but older passengers may choose not to wear a belt."
+   ],
+   "correct_idx": 0,
+   "answer": "All passengers must wear a safety belt, regardless of their seating position.",
+   "quote": "Under Virginia law, the driver and all passengers, both front and rear, must wear safety belts. A driver transporting anyone younger than age 18 must ensure that the passenger is properly secured in a safety belt, booster seat or child safety seat no matter where the child is seated in the vehicle.",
+   "chip": "VA § 8.1 Seat Belts, Air Bags & Child Safety Seats",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "VA § 8.1",
+   "kind": "recall",
+   "prompt": "When determining if a child is ready to use a regular seat belt instead of a child safety seat, which of the following is a requirement?",
+   "options": [
+    "The child is able to unbuckle the seat belt by themselves.",
+    "The child is able to sit with knees bent at a 90-degree angle.",
+    "The child is able to sit all the way back against the vehicle seat back.",
+    "The child is able to reach the dashboard with both hands."
+   ],
+   "correct_idx": 2,
+   "answer": "The child is able to sit all the way back against the vehicle seat back.",
+   "quote": "• Able to sit all the way back against the vehicle seat back",
+   "chip": "VA § 8.1 Seat Belts, Air Bags & Child Safety Seats",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "VA § 4.1",
+   "kind": "recall",
+   "prompt": "If you encounter an aggressive driver on the road, what is the best way to protect yourself?",
+   "options": [
+    "Stay out of the way and avoid eye contact or responding to their gestures.",
+    "Speed up to challenge the aggressive driver and show dominance.",
+    "Make direct eye contact to intimidate the aggressive driver.",
+    "Try to out-maneuver the aggressive driver by changing lanes suddenly."
+   ],
+   "correct_idx": 0,
+   "answer": "Stay out of the way and avoid eye contact or responding to their gestures.",
+   "quote": "If you see an aggressive driver, stay out of the way. Don’t challenge the aggressive driver by speeding up or trying to out-maneuver him. Avoid eye contact and ignore his gestures and shouting.",
+   "chip": "VA § 4.1 Aggressive, Distracted, Drowsy & Impaired Driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "VA § 4.1",
+   "kind": "recall",
+   "prompt": "Which of the following is an example of aggressive driving as defined by Virginia law?",
+   "options": [
+    "Wearing a seatbelt while driving",
+    "Using turn signals when changing lanes",
+    "Driving 5 mph below the speed limit in a residential area",
+    "Failing to yield the right-of-way to an overtaking vehicle"
+   ],
+   "correct_idx": 3,
+   "answer": "Failing to yield the right-of-way to an overtaking vehicle",
+   "quote": "This dangerous driving behavior is defined by Virginia law as the intent to harass, intimidate, injure or obstruct another person while committing one or more traffic offenses such as failing to stop or yield the right-of-way, avoiding a traffic control device or failing to give way to an overtaking vehicle.",
+   "chip": "VA § 4.1 Aggressive, Distracted, Drowsy & Impaired Driving",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "VA § 6.1",
+   "kind": "recall",
+   "prompt": "When should you switch to low-beam headlights while driving on a city street with no lighting?",
+   "options": [
+    "Whenever you meet oncoming traffic to avoid blinding the other driver",
+    "When the other driver does not dim his headlights",
+    "Only when you are within 500 feet of the vehicle ahead",
+    "When you are within 200 feet of the vehicle ahead on a highway"
+   ],
+   "correct_idx": 0,
+   "answer": "Whenever you meet oncoming traffic to avoid blinding the other driver",
+   "quote": "Switch to low-beams whenever you meet oncoming traffic to avoid blinding the other driver. When following, use low-beams whenever you are within 200 feet of the vehicle ahead.",
+   "chip": "VA § 6.1 Visibility, Headlights & Hazardous Conditions",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "VA § 6.1",
+   "kind": "recall",
+   "prompt": "What should a driver do before starting to drive in snowy conditions to ensure safety for other motorists?",
+   "options": [
+    "Drive quickly to reach your destination before conditions worsen, despite the increased danger of losing control on slippery surfaces.",
+    "Only clear the windshield and front lights to maintain visibility for the driver, but leave snow on the roof and rear of the vehicle.",
+    "Apply brakes firmly to test the vehicle's stopping distance on icy roads, even though this can increase the risk of skidding and loss of control.",
+    "Remove snow and ice from the entire car, including the roof, hood, and rear, to prevent it from flying off and creating a hazard."
+   ],
+   "correct_idx": 3,
+   "answer": "Remove snow and ice from the entire car, including the roof, hood, and rear, to prevent it from flying off and creating a hazard.",
+   "quote": "Remove snow and ice from your entire car, including the roof, hood and rear of the vehicle, before you start driving. Snow and ice left on the car can fly off when the vehicle is moving and create a hazard for other motorists.",
+   "chip": "VA § 6.1 Visibility, Headlights & Hazardous Conditions",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "VA § 2.1",
+   "kind": "recall",
+   "prompt": "When approaching a traffic signal, what must a driver do if there are no police officers present?",
+   "options": [
+    "Cut through nearby parking lots to avoid waiting at the signal.",
+    "Ignore signals if they are not clearly visible from the road.",
+    "Obey all signs and signals as they are in place for traffic control.",
+    "Follow the direction of any nearby pedestrians instead of the signal."
+   ],
+   "correct_idx": 2,
+   "answer": "Obey all signs and signals as they are in place for traffic control.",
+   "quote": "Obey all signs and signals unless directed by a police officer; always follow the officer’s direction.",
+   "chip": "VA § 2.1 Traffic Signals & Lane Use Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "VA § 5.1",
+   "kind": "recall",
+   "prompt": "Under what condition must a driver come to a complete stop and remain stopped until all children are clear of the roadway and the bus moves again?",
+   "options": [
+    "When a vehicle ahead of you is signaling to turn left but there is no oncoming traffic",
+    "When approaching a school bus that is stopped to load or unload children",
+    "When entering a highway from a private road and there is no stop sign present",
+    "When approaching a traffic light that is turning yellow and you are in the intersection"
+   ],
+   "correct_idx": 1,
+   "answer": "When approaching a school bus that is stopped to load or unload children",
+   "quote": "In the following pictures, the red vehicles must stop and remain stopped until all children are clear of the roadway and the bus moves again.",
+   "chip": "VA § 5.1 Speed Limits, Stopping & School Buses",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0079",
+   "unit_id": "VA § 8.1",
+   "kind": "recall",
+   "prompt": "Under what condition can a child who is at least 8 years old sit without a booster seat in a vehicle?",
+   "options": [
+    "The child is tall enough to sit without slouching and can keep knees bent over the edge of the seat, but is not yet 8 years old.",
+    "The child is riding in the front passenger seat with the air bag turned on and is under 2 years old.",
+    "The lap belt lies snugly across the upper thighs and the shoulder belt lies snugly across the shoulder and chest.",
+    "The child is under 2 years old and the seat is rear facing, but is riding in a vehicle manufactured before January 1, 1968."
+   ],
+   "correct_idx": 2,
+   "answer": "The lap belt lies snugly across the upper thighs and the shoulder belt lies snugly across the shoulder and chest.",
+   "quote": "• Lap belt lies snugly across the upper thighs",
+   "chip": "VA § 8.1 Seat Belts, Air Bags & Child Safety Seats",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0080",
+   "unit_id": "VA § 1.1",
+   "kind": "recall",
+   "prompt": "What must a Virginia applicant under 18 do if they want to take the road skills test without first holding a learner’s permit for 60 days?",
+   "options": [
+    "Have a licensed driver certify that they practiced driving tasks with you.",
+    "Complete a driver education course at an approved driving school.",
+    "Submit a behind-the-wheel checklist completed by a family member.",
+    "Wait 60 days after obtaining a learner’s permit before taking the test."
+   ],
+   "correct_idx": 1,
+   "answer": "Complete a driver education course at an approved driving school.",
+   "quote": "For applicants under 18, the road skills test will be given as part of the driver education course taken at a public, private or commercial driving school. If you are home schooled, refer to the Home-Schooled In-Car Driver Education Information Sheet (HS 3) for more information about taking the road skills test.",
+   "chip": "VA § 1.1 Two-Part Knowledge Exam, Road Skills & Vision Standards",
+   "section": "license"
+  }
+ ]
+}

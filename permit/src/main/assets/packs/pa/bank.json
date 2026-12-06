@@ -1,0 +1,1579 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "pa_driver_handbook",
+ "sections": {
+  "license": 17,
+  "signs": 27,
+  "rules": 11,
+  "driver": 26,
+  "laws": 6,
+  "conditions": 1,
+  "vehicle": 4
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "PA § 1.0",
+   "kind": "recall",
+   "prompt": "What should an applicant do with the permit forms after a failed test?",
+   "options": [
+    "Destroy them immediately",
+    "Keep them safe and bring them when tested again",
+    "Give them to the supervising driver",
+    "Mail them to PennDOT"
+   ],
+   "correct_idx": 1,
+   "answer": "Keep them safe and bring them when tested again",
+   "quote": "Keep your forms in a safe place since you must bring them with you when\nyou are tested again.",
+   "chip": "PA § 1.0 Non-Commercial Learner'S Permit Information",
+   "section": "license"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "PA § 1.1",
+   "kind": "recall",
+   "prompt": "How is the optional $1 organ-donor contribution paid?",
+   "options": [
+    "It is added to the driver-license fee and included in payment",
+    "It must be paid only in cash",
+    "It is collected by the organ-donor registry",
+    "It is billed separately each month"
+   ],
+   "correct_idx": 0,
+   "answer": "It is added to the driver-license fee and included in payment",
+   "quote": "The $1 contribution is added to the driver's license fee\nand must be included in your payment when you send your form to PennDOT.",
+   "chip": "PA § 1.1 Organ Donor Designation",
+   "section": "license"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "PA § 1.2",
+   "kind": "recall",
+   "prompt": "Who qualifies for the Pennsylvania veterans designation?",
+   "options": [
+    "A person who served in the U.S. Armed Forces including a reserve component",
+    "Only active-duty personnel",
+    "Only veterans with a service-connected disability",
+    "Only combat veterans"
+   ],
+   "correct_idx": 0,
+   "answer": "A person who served in the U.S. Armed Forces including a reserve component",
+   "quote": "To qualify, you must have served in the United States Armed Forces,\nincluding a reserve component or the National Guard, and have been discharged or released from such service\nunder conditions other than dishonorable.",
+   "chip": "PA § 1.2 Veterans Designation",
+   "section": "license"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "PA § 1.3",
+   "kind": "recall",
+   "prompt": "What information is PennDOT required by law to obtain?",
+   "options": [
+    "Social Security number, height, and eye color",
+    "Employer name and income",
+    "Blood type and medical history",
+    "Vehicle mileage and insurance company"
+   ],
+   "correct_idx": 0,
+   "answer": "Social Security number, height, and eye color",
+   "quote": "The Department is required by law to obtain your Social Security number, height and eye color under the provisions\nof Section 1510(a) and/or 1609(a)(4) of the Pennsylvania Vehicle Code.",
+   "chip": "PA § 1.3 Social Security Number Information",
+   "section": "license"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "PA § 1.4",
+   "kind": "recall",
+   "prompt": "Are international driving permits required for the covered foreign visitors?",
+   "options": [
+    "Yes, always",
+    "Only for drivers under twenty-one",
+    "Only when renting a vehicle",
+    "No, but they are strongly recommended"
+   ],
+   "correct_idx": 3,
+   "answer": "No, but they are strongly recommended",
+   "quote": "International driving permits are strongly recommended, but not required.",
+   "chip": "PA § 1.4 Pennsylvania Vision Standards",
+   "section": "license"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "PA § 1.5",
+   "kind": "recall",
+   "prompt": "In the cited Pennsylvania handbook, which vehicle combination meets the described Class A licensing weight criterion?",
+   "options": [
+    "A passenger car towing a bicycle rack",
+    "A combination rated at least 26,001 pounds with the towed vehicle rated over 10,000 pounds",
+    "Any vehicle pulling a trailer of exactly 500 pounds",
+    "Any single vehicle weighing 5,000 pounds"
+   ],
+   "correct_idx": 1,
+   "answer": "A combination rated at least 26,001 pounds with the towed vehicle rated over 10,000 pounds",
+   "quote": "CLASS A (minimum age 18): Required to operate any combination of vehicles with a gross weight rating of\n26,001 pounds or more, where the vehicle(s) being towed is/are in excess of 10,000 pounds.",
+   "chip": "PA § 1.5 Classes Of Driver'S Licenses",
+   "section": "license"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "PA § 1.7",
+   "kind": "recall",
+   "prompt": "What does the examiner check before the road test begins?",
+   "options": [
+    "That the vehicle is less than ten years old",
+    "That the tank is completely full",
+    "That the driver owns the vehicle",
+    "That the vehicle has the required valid documents and equipment"
+   ],
+   "correct_idx": 3,
+   "answer": "That the vehicle has the required valid documents and equipment",
+   "quote": "Before the test begins, a driver license examiner will check to see that your vehicle has a valid registration card,\ncurrent insurance, valid state inspection sticker and, if required, a valid emissions sticker.",
+   "chip": "PA § 1.7 Road Test",
+   "section": "license"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "PA § 1.9",
+   "kind": "recall",
+   "prompt": "May a vehicle equipped with an advanced parking guidance system be used for the test?",
+   "options": [
+    "Only if the system is disabled",
+    "Only for the written portion",
+    "No, never",
+    "Yes, under the stated testing rules"
+   ],
+   "correct_idx": 3,
+   "answer": "Yes, under the stated testing rules",
+   "quote": "Note: Vehicles equipped with Advanced Parking Guidance Systems (self parking vehicles) can be used for testing;\nhowever, the self parking feature must be turned off and is not permitted to be activated during the Road Test.",
+   "chip": "PA § 1.9 Practice Test App",
+   "section": "license"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "PA § 1.10",
+   "kind": "recall",
+   "prompt": "What does a steady red traffic arrow mean in the Pennsylvania handbook excerpt?",
+   "options": [
+    "Proceed if no vehicles are visible",
+    "The lane is open to traffic in that direction",
+    "Turn in the arrow’s direction after slowing without stopping",
+    "Stop and do not turn in the arrow’s direction"
+   ],
+   "correct_idx": 3,
+   "answer": "Stop and do not turn in the arrow’s direction",
+   "quote": "A STEADY RED ARROW means you must stop and may not turn in the direction the arrow points.",
+   "chip": "PA § 1.10 Red, Yellow And Green Traffic Lights And Arrows",
+   "section": "license"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "PA § 1.14",
+   "kind": "recall",
+   "prompt": "In Pennsylvania, what document must an unlicensed driver submit to acknowledge a suspension or revocation?",
+   "options": [
+    "If you are under 18 years of age, you may not take your Road Test for six (6) months after you have received your learner's permit and you must have completed the 65 hours of behind-the-wheel skill-building requirements",
+    "In the case of an unlicensed driver, an Acknowledgement of Suspension/Revocation (Form DL-16LC) or an affidavit acknowledging the sanction must be surrendered to PennDOT in lieu of a driver's license/learner's permit",
+    "The Department is required by law to obtain your Social Security number, height and eye color under the provisions of Section 1510(a) and/or 1609(a)(4) of the Pennsylvania Vehicle Code",
+    "All vehicles in a funeral procession must have their headlights and emergency flashers turned on and bear a flag or other insignia designating them as part of the procession"
+   ],
+   "correct_idx": 1,
+   "answer": "In the case of an unlicensed driver, an Acknowledgement of Suspension/Revocation (Form DL-16LC) or an affidavit acknowledging the sanction must be surrendered to PennDOT in lieu of a driver's license/learner's permit",
+   "quote": "In the case of an unlicensed driver, an Acknowledgement of Suspension/Revocation\n(Form DL-16LC) or an affidavit acknowledging the sanction must be surrendered to PennDOT in lieu of a driver's\nlicense/learner's permit.",
+   "chip": "PA § 1.14 Do not hand the officer your wallet - just the requested items requested items",
+   "section": "license"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "PA § 1.15",
+   "kind": "recall",
+   "prompt": "What should you do if you are stopped by the police?",
+   "options": [
+    "Keep your eyes focused on where you are going, and look for a safe place to pull off of the road",
+    "Failure to stop and render aid in the event of a vehicle accident resulting in the death or personal injury of another (Section 3742)",
+    "When they are arranged vertically, red is always on top and green on the bottom",
+    "You must follow the directions of the officer at the time of the stop or you may be subject to arrest"
+   ],
+   "correct_idx": 3,
+   "answer": "You must follow the directions of the officer at the time of the stop or you may be subject to arrest",
+   "quote": "You must follow the directions of the officer at the time of the stop or you may be subject to arrest.",
+   "chip": "PA § 1.15 What To Do If You Are Stopped By The Police",
+   "section": "license"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "PA § 1.17",
+   "kind": "recall",
+   "prompt": "What is required for second and third DUI offenses at any impairment level?",
+   "options": [
+    "Thirty days in jail in every case",
+    "An ignition interlock device",
+    "A vehicle breath tester permanently removed after one week",
+    "A lifetime license revocation"
+   ],
+   "correct_idx": 1,
+   "answer": "An ignition interlock device",
+   "quote": "For second and third offenses at any level of impairment, you will\nbe required to have an ignition interlock system (dashboard breath tester) installed in your vehicle for one (1) year.",
+   "chip": "PA § 1.17 Severe Penalties",
+   "section": "license"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "PA § 1.20",
+   "kind": "recall",
+   "prompt": "What must a driver do to drive safely?",
+   "options": [
+    "Drive the same speed in every condition",
+    "Follow one fixed rule in all conditions",
+    "Focus only on the vehicle ahead",
+    "Stay alert and make decisions from changing information"
+   ],
+   "correct_idx": 3,
+   "answer": "Stay alert and make decisions from changing information",
+   "quote": "To drive safely, you must be alert, make\ndecisions based on ever-changing information present in the environment and be able to maneuver based on these\ndecisions.",
+   "chip": "PA § 1.20 Penalty First Offense Second Offense Third Offense",
+   "section": "license"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "PA § 1.21",
+   "kind": "recall",
+   "prompt": "What may happen to an underage driver arrested and detained for blood, breath, or urine testing?",
+   "options": [
+    "Nothing until age twenty-one",
+    "The vehicle is automatically sold",
+    "The testing-related license consequences described by law may apply",
+    "Only a warning letter is issued"
+   ],
+   "correct_idx": 2,
+   "answer": "The testing-related license consequences described by law may apply",
+   "quote": "In addition, if you are underage and are arrested\nand detained for blood, breath and/or urine testing, parental consent to conduct these tests is not required, but the\npolice will notify your parents of the arrest.",
+   "chip": "PA § 1.21 Underage Drinking",
+   "section": "license"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "PA § 1.22",
+   "kind": "recall",
+   "prompt": "What must a Pennsylvania driver do after a name or address change?",
+   "options": [
+    "Notify PennDOT as required",
+    "Apply for a new Social Security number",
+    "Notify only the insurance company",
+    "Wait until license expiration"
+   ],
+   "correct_idx": 0,
+   "answer": "Notify PennDOT as required",
+   "quote": "In accordance with Section 1515 of the Pennsylvania Vehicle Code, if your name or address is changed, you must\nnotify PennDOT within 15 days of that change even if moving out of state.",
+   "chip": "PA § 1.22 Required Notification for Change in Name or Address",
+   "section": "license"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "PA § 1.23",
+   "kind": "recall",
+   "prompt": "Who must wear seat belts in covered Pennsylvania vehicles?",
+   "options": [
+    "Drivers and front-seat passengers",
+    "Only occupants on highways",
+    "Only rear-seat passengers",
+    "Only drivers under eighteen"
+   ],
+   "correct_idx": 0,
+   "answer": "Drivers and front-seat passengers",
+   "quote": "In accordance with Section 4581 of the Pennsylvania Vehicle Code, it is a law in Pennsylvania that:\n All drivers and front seat passengers in vehicles, light trucks and motor homes must wear seat belts.",
+   "chip": "PA § 1.23 Seat Belt Law",
+   "section": "license"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "PA § 2.2",
+   "kind": "recall",
+   "prompt": "At a ramp-metering signal, when may a driver enter the highway?",
+   "options": [
+    "During a flashing yellow indication",
+    "After the signal turns green",
+    "When the ramp appears empty",
+    "After slowing slightly"
+   ],
+   "correct_idx": 1,
+   "answer": "After the signal turns green",
+   "quote": "You must wait for the green signal before you enter the highway.",
+   "chip": "PA § 2.2 Ramp-Metering Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "PA § 2.3",
+   "kind": "recall",
+   "prompt": "What does a steady yellow X over a lane mean?",
+   "options": [
+    "Use the lane only for passing",
+    "Stop immediately in that lane",
+    "Speed up to clear the lane",
+    "Change lanes because the lane direction is ending or reversing"
+   ],
+   "correct_idx": 3,
+   "answer": "Change lanes because the lane direction is ending or reversing",
+   "quote": "A steady yellow \"X\" over a traffic lane means you must change lanes because the direction of travel\nfor that lane is about to be reversed.",
+   "chip": "PA § 2.3 Lane Use Control Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "PA § 2.4",
+   "kind": "recall",
+   "prompt": "What must you do at a flashing red traffic light in Pennsylvania?",
+   "options": [
+    "You must come to a complete stop",
+    "Have your emergency brake on C",
+    "The traffic signal ahead is broken C",
+    "If you have to use your brakes, brake gently"
+   ],
+   "correct_idx": 0,
+   "answer": "You must come to a complete stop",
+   "quote": "You\nmust come to a\ncomplete stop.",
+   "chip": "PA § 2.4 A flashing red light has the same meaning as a STOP",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "PA § 1.10",
+   "kind": "recall",
+   "prompt": "What does a flashing yellow arrow mean?",
+   "options": [
+    "Turn with complete right-of-way",
+    "Stop and wait for a green arrow",
+    "Do not turn in that direction",
+    "Turn in the arrow direction with caution after yielding"
+   ],
+   "correct_idx": 3,
+   "answer": "Turn in the arrow direction with caution after yielding",
+   "quote": "A FLASHING YELLOW ARROW means you may turn in the direction of the arrow with caution,\nhowever, you must first yield to oncoming traffic and pedestrians.",
+   "chip": "PA § 1.10 Red, Yellow And Green Traffic Lights And Arrows",
+   "section": "license"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "PA § 2.6",
+   "kind": "recall",
+   "prompt": "Why should drivers remain alert near pedestrian signals?",
+   "options": [
+    "Pedestrians never cross against signals",
+    "Signals remove all pedestrian danger",
+    "Drivers always have priority at green",
+    "Pedestrians may not obey the signal"
+   ],
+   "correct_idx": 3,
+   "answer": "Pedestrians may not obey the signal",
+   "quote": "Be alert for\npedestrians, who may not obey the signal.",
+   "chip": "PA § 2.6 Pedestrian Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "PA § 2.7",
+   "kind": "recall",
+   "prompt": "What should a driver do near a blind pedestrian using a white cane or guide dog?",
+   "options": [
+    "Pass closely at normal speed",
+    "Sound the horn continuously",
+    "Proceed if the pedestrian is not yet in the lane",
+    "Yield and take special care not to endanger the pedestrian"
+   ],
+   "correct_idx": 3,
+   "answer": "Yield and take special care not to endanger the pedestrian",
+   "quote": "When driving near a blind pedestrian who is carrying a white cane or walking with a guide dog, you must slow\ndown, always yield the right-of-way and then proceed with caution.",
+   "chip": "PA § 2.7 Blind Pedestrians",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "PA § 2.8",
+   "kind": "recall",
+   "prompt": "What is the maximum speed in a flashing Pennsylvania school zone?",
+   "options": [
+    "15 mph",
+    "20 mph",
+    "25 mph",
+    "35 mph"
+   ],
+   "correct_idx": 0,
+   "answer": "15 mph",
+   "quote": "You must\ntravel no faster than 15 mph when the yellow signals are flashing or during the time periods indicated\non the sign.",
+   "chip": "PA § 2.8 School Zone Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "PA § 2.9",
+   "kind": "recall",
+   "prompt": "When must a driver stop at a railroad crossing?",
+   "options": [
+    "Only if the vehicle carries passengers",
+    "When there is a signal of an approaching train",
+    "Only when a gate is fully lowered",
+    "Only during daylight hours"
+   ],
+   "correct_idx": 1,
+   "answer": "When there is a signal of an approaching train",
+   "quote": "You are required to stop at all railroad crossings when there is a signal of an approaching train.",
+   "chip": "PA § 2.9 Railroad Crossing Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "PA § 2.12",
+   "kind": "recall",
+   "prompt": "What does the manual say about slowing down without fully stopping where a stop is required?",
+   "options": [
+    "It is illegal",
+    "It is allowed for experienced drivers",
+    "It is permitted outside intersections",
+    "It is legal if traffic is light"
+   ],
+   "correct_idx": 0,
+   "answer": "It is illegal",
+   "quote": "Slowing down without coming to a full stop is illegal.",
+   "chip": "PA § 2.12 Regulatory Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "PA § 2.14",
+   "kind": "recall",
+   "prompt": "What does a Pennsylvania prohibition sign for trucks, bicycles, or pedestrians mean?",
+   "options": [
+    "The purpose of the point system is to help to improve driving habits and to ensure safe driving",
+    "The date on the sticker tells you when your vehicle must be inspected again",
+    "NOTE: headphones/ear pieces can only be used in one ear for communication purposes",
+    "Operators of trucks, bicycles, and pedestrians may not use roadways where these signs are posted"
+   ],
+   "correct_idx": 3,
+   "answer": "Operators of trucks, bicycles, and pedestrians may not use roadways where these signs are posted",
+   "quote": "may not use roadways where\nthese signs are posted.",
+   "chip": "PA § 2.14 Operators of trucks, bicycles and pedestrians may not use roadways where these signs are posted",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "PA § 2.17",
+   "kind": "recall",
+   "prompt": "What does a Pennsylvania dual-lane left-turn lane-control sign tell drivers in each lane to do?",
+   "options": [
+    "At the intersection ahead, traffic in the left lane must turn right and traffic in the adjoining lane may turn left or continue straight",
+    "Sometimes thumping noises start before a tire blows out, but you usually will not know ahead of time when a tire will blow",
+    "At the intersection ahead, traffic in the left lane must turn left and traffic in the adjoining lane may turn left or continue straight",
+    "If the sign is accompanied by a downward-pointing arrow, it means you are at the school zone crosswalk"
+   ],
+   "correct_idx": 2,
+   "answer": "At the intersection ahead, traffic in the left lane must turn left and traffic in the adjoining lane may turn left or continue straight",
+   "quote": "intersection ahead traffic in the left lane\nmust turn left and traffic in the adjoining\nlane may turn left or continue straight.",
+   "chip": "PA § 2.17 This sign indicates that at the intersection ahead traffic in the left lane must turn left",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "PA § 2.19",
+   "kind": "recall",
+   "prompt": "If your Pennsylvania lane is controlled by a turn-only sign, what must you do?",
+   "options": [
+    "Even on dry pavement, it takes more than 250 feet to stop if you are moving at 55 mph",
+    "When setting up an appointment to take your test, you may also use the Pennsylvania Relay Service",
+    "Make the turn",
+    "You will not always know this and be able to take corrective action, unless your vision is examined regularly"
+   ],
+   "correct_idx": 2,
+   "answer": "Make the turn",
+   "quote": "arrow and the word \"ONLY,\" when you reach the\nintersection, you must make the turn.",
+   "chip": "PA § 2.19 If you are in a lane controlled by a sign with a turn arrow and the word \"ONLY,\" when you reach the intersection",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "PA § 2.20",
+   "kind": "recall",
+   "prompt": "When a left-turn sign permits the turn, what must the driver still do?",
+   "options": [
+    "Wait for a green arrow in every case",
+    "Yield to oncoming traffic",
+    "Turn without slowing",
+    "Yield only to pedestrians"
+   ],
+   "correct_idx": 1,
+   "answer": "Yield to oncoming traffic",
+   "quote": "left turn is permitted,\nbut you must yield to\noncoming traffic.",
+   "chip": "PA § 2.20 This sign indicates a left turn",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "PA § 2.21",
+   "kind": "recall",
+   "prompt": "What does a Pennsylvania flashing yellow left-turn arrow sign allow?",
+   "options": [
+    "If you have a TDD system, you should use 1-800-654-5984 when accessing the Pennsylvania Relay Service",
+    "But, knowing what to do in certain critical driving situations can still make a difference",
+    "When passing, you must allow at least four (4) feet between your vehicle and a bicycle in order to pass safely",
+    "A left turn is permitted when the yellow arrow is flashing, but you must yield to oncoming traffic"
+   ],
+   "correct_idx": 3,
+   "answer": "A left turn is permitted when the yellow arrow is flashing, but you must yield to oncoming traffic",
+   "quote": "is permitted when the yellow\narrow is flashing, but you\nmust yield to oncoming\ntraffic.",
+   "chip": "PA § 2.21 This sign indicates a left turn is permitted when the yellow arrow is flashing",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "PA § 2.30",
+   "kind": "recall",
+   "prompt": "Why use extra care on a road-entering curve?",
+   "options": [
+    "The speed limit is always 15 mph",
+    "Curves never have hidden entrances",
+    "A driver entering the main road may not see approaching traffic",
+    "Traffic entering always stops completely"
+   ],
+   "correct_idx": 2,
+   "answer": "A driver entering the main road may not see approaching traffic",
+   "quote": "A driver preparing to enter the main road may not be able to\nsee you approaching from around the curve and may pull out in front of you, leaving you little\nroom to avoid a crash, if you are traveling too fast.",
+   "chip": "PA § 2.30 Road Entering Curve",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "PA § 2.32",
+   "kind": "recall",
+   "prompt": "At a merge, who must yield?",
+   "options": [
+    "Traffic in the left lane",
+    "Traffic already on the major roadway",
+    "The largest vehicle",
+    "Traffic entering the major roadway"
+   ],
+   "correct_idx": 3,
+   "answer": "Traffic entering the major roadway",
+   "quote": "Entering traffic must yield to traffic already on the major roadway.",
+   "chip": "PA § 2.32 Merging Traffic",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "PA § 2.36",
+   "kind": "recall",
+   "prompt": "When a right lane ends, what must traffic in that lane do?",
+   "options": [
+    "Merge right onto the shoulder",
+    "Merge left",
+    "Continue without changing lanes",
+    "Stop immediately"
+   ],
+   "correct_idx": 1,
+   "answer": "Merge left",
+   "quote": "In these examples, the traffic\nin the right lane must merge left.",
+   "chip": "PA § 2.36 Lane Ends",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "PA § 2.46",
+   "kind": "recall",
+   "prompt": "Why does Pennsylvania post a Traffic Signal Ahead warning sign before some intersections?",
+   "options": [
+    "You may not be able to see it because of a curve or hill",
+    "TO MAINTAIN CONTROL ON CURVES, YOU MUST SLOW DOWN",
+    "To avoid a crash, do not pass until the turning action is complete",
+    "Snow, ice, slush and rain can cause wheel-spin and loss of control"
+   ],
+   "correct_idx": 0,
+   "answer": "You may not be able to see it because of a curve or hill",
+   "quote": "You may not be\nable to see it because of a curve or\nhill.",
+   "chip": "PA § 2.46 A traffic signal is present at the intersection ahead intersection ahead",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "PA § 2.47",
+   "kind": "recall",
+   "prompt": "Why does Pennsylvania post a Stop Ahead warning sign before some intersections?",
+   "options": [
+    "Drivers going straight must yield to drivers turning left at the intersection D",
+    "You may not be able to see it because of a curve, hill or something else blocking your view",
+    "More people who are tired or who are driving under the influence are likely to be on the road at night",
+    "The same turns-on-red that are allowed for a steady red signal are allowed for a steady red arrow"
+   ],
+   "correct_idx": 1,
+   "answer": "You may not be able to see it because of a curve, hill or something else blocking your view",
+   "quote": "You may not be\nable to see it because of a curve, hill\nor something else blocking your\nview.",
+   "chip": "PA § 2.47 A STOP sign is present at the intersection ahead intersection ahead",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "PA § 2.53",
+   "kind": "recall",
+   "prompt": "Besides a physical object, what can create a roadside hazard?",
+   "options": [
+    "A roadside condition such as soft shoulder or drop-off",
+    "Only an overhead sign",
+    "Only a painted lane line",
+    "Only another vehicle"
+   ],
+   "correct_idx": 0,
+   "answer": "A roadside condition such as soft shoulder or drop-off",
+   "quote": "In some cases, there may not be a\nphysical object involved, but rather a roadside condition such as a drop-off or an abrupt change in the roadway\nalignment.",
+   "chip": "PA § 2.53 Objects Adjacent To The Roadway",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "PA § 2.61",
+   "kind": "recall",
+   "prompt": "What are your options when driving in a Pennsylvania lane marked EXIT ONLY?",
+   "options": [
+    "To manage your drinking responsibly, do not drink more than one (1) drink per hour, if you are of legal drinking age",
+    "Change lanes, or exit the highway if you stay in this lane",
+    "Look for vehicles coming toward you in the same lane, and make sure there is a big enough gap before you turn across oncoming traffic",
+    "The minimum penalties for underage drinking are as follows: A fine of up to $500 plus court costs"
+   ],
+   "correct_idx": 1,
+   "answer": "Change lanes, or exit the highway if you stay in this lane",
+   "quote": "If you are in a lane posted with\nan EXIT ONLY, you may change lanes, or you must exit\nthe highway if you stay in this lane.",
+   "chip": "PA § 2.61 If a yellow panel with the message EXIT ONLY is on a highway sign highway sign",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "PA § 2.64",
+   "kind": "recall",
+   "prompt": "What does a Pennsylvania \"TO\" route marker assembly with a straight arrow indicate?",
+   "options": [
+    "In this situation, the road may be designed with jughandles for making left turns",
+    "Special signals may also be placed directly over lanes to control traffic",
+    "Continue ahead",
+    "Slamming on the brakes can lock your wheels, causing your vehicle to skid"
+   ],
+   "correct_idx": 2,
+   "answer": "Continue ahead",
+   "quote": "Traffic Route 22, you must\ncontinue ahead.",
+   "chip": "PA § 2.64 The supplemental arrow on this route marker assembly means you are approaching a right turn",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "PA § 2.68",
+   "kind": "recall",
+   "prompt": "When passing on a two-lane road, which lane must the passing driver use?",
+   "options": [
+    "The right shoulder",
+    "Any available parking lane",
+    "The same lane as the vehicle ahead",
+    "The lane belonging to oncoming traffic"
+   ],
+   "correct_idx": 3,
+   "answer": "The lane belonging to oncoming traffic",
+   "quote": "When passing, you must use the lane\nbelonging to oncoming traffic.",
+   "chip": "PA § 2.68 A single, broken yellow centerline shows the center two-way two-lane road",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "PA § 2.69",
+   "kind": "recall",
+   "prompt": "When may you pass on a two-way Pennsylvania road marked with both a solid and broken yellow centerline?",
+   "options": [
+    "In the case of an unlicensed driver, an Acknowledgement of Suspension/Revocation (Form DL-16LC) or an affidavit acknowledging the sanction must be surrendered to PennDOT in lieu of a driver's license/learner's permit",
+    "You should stop if a train is approaching and has sounded its audible signal or is plainly visible and in hazardous proximity to the crossing",
+    "You may pass if the broken line is on your side of the road and safe conditions exist, but you may not pass when a solid yellow line is on your side of the road",
+    "You will see ONE WAY signs, WRONG WAY signs and DO NOT ENTER signs all together at roads intersecting with divided highways"
+   ],
+   "correct_idx": 2,
+   "answer": "You may pass if the broken line is on your side of the road and safe conditions exist, but you may not pass when a solid yellow line is on your side of the road",
+   "quote": "You\nmay pass if the broken line is on your side of the road and\nsafe conditions exist, but you may not pass when a solid\nyellow line is on your side of the road.",
+   "chip": "PA § 2.69 The combination of a solid yellow and a broken yellow centerline also shows the center of a two-way roadway",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "PA § 2.70",
+   "kind": "recall",
+   "prompt": "Which lane lines may you cross to pass on a multi-lane Pennsylvania road, and which may you not cross?",
+   "options": [
+    "If you are following too closely and the vehicle ahead of you stops or slows suddenly, you will not be able to avoid a crash",
+    "Proceed cautiously and keep moving at a safe speed as you drive through the work zone; do not slow or stop to watch roadwork",
+    "Motorists who do not comply with the law may face a fine of $25, but with fees and other associated costs, the penalty would approach $100",
+    "You may cross the broken white lines to pass, (be sure the passing lane is clear) but you may not cross the double yellow centerlines to pass"
+   ],
+   "correct_idx": 3,
+   "answer": "You may cross the broken white lines to pass, (be sure the passing lane is clear) but you may not cross the double yellow centerlines to pass",
+   "quote": "You may\ncross the broken white lines to pass, (be sure the passing lane\nis clear) but you may not cross the double yellow centerlines\nto pass.",
+   "chip": "PA § 2.70 Marking patterns like these may be found on many three-Iane or five-lane",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "PA § 2.72",
+   "kind": "recall",
+   "prompt": "What may not be attached to a rearview mirror?",
+   "options": [
+    "Anything that might block or impair vision",
+    "Official inspection documents",
+    "Only objects smaller than a hand",
+    "Air fresheners under one inch"
+   ],
+   "correct_idx": 0,
+   "answer": "Anything that might block or impair vision",
+   "quote": "You\nmay not hang, place or attach anything to the rearview mirror that might block or impair vision through the front\nwindshield.",
+   "chip": "PA § 2.72 Choosing Safety First",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "PA § 2.73",
+   "kind": "recall",
+   "prompt": "If lane signs and markings assign the right lane to right turns, what must a driver in that lane do?",
+   "options": [
+    "Change lanes without regard to markings",
+    "Turn left from the lane",
+    "Continue straight",
+    "Turn right"
+   ],
+   "correct_idx": 3,
+   "answer": "Turn right",
+   "quote": "The signs and markings here indicate you must turn right if you are\nin the right lane.",
+   "chip": "PA § 2.73 Signs and pavement markings for lane assignment",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "PA § 2.75",
+   "kind": "recall",
+   "prompt": "What should drivers do when they see DO NOT ENTER or WRONG WAY signs?",
+   "options": [
+    "Notice and obey them",
+    "Ignore them on local roads",
+    "Follow them only at night",
+    "Treat them as warnings only"
+   ],
+   "correct_idx": 0,
+   "answer": "Notice and obey them",
+   "quote": "You must take notice of the DO NOT ENTER and WRONG WAY signs.",
+   "chip": "PA § 2.75 One Way, Wrong Way And Do Not Enter Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "PA § 3.0",
+   "kind": "recall",
+   "prompt": "What must a driver do at the covered red signal?",
+   "options": [
+    "Proceed after slowing",
+    "Cross when no traffic is visible",
+    "Turn left immediately",
+    "Wait for the signal to turn green"
+   ],
+   "correct_idx": 3,
+   "answer": "Wait for the signal to turn green",
+   "quote": "You must wait for the\nsignal to turn green.",
+   "chip": "PA § 3.0 A SPEED LIMIT sign indicates the maximum legal speed under ideal conditions for the stretch of highway",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "PA § 3.1",
+   "kind": "recall",
+   "prompt": "What must vehicles display in reserved disability parking spaces?",
+   "options": [
+    "A signed permission note",
+    "Authorized registration plates or parking placards",
+    "Any temporary paper tag",
+    "Only a driver-license copy"
+   ],
+   "correct_idx": 1,
+   "answer": "Authorized registration plates or parking placards",
+   "quote": "Vehicles parked in these spaces\nmust display authorized registration plates or parking placards.",
+   "chip": "PA § 3.1 Reserved Parking",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "PA § 3.4",
+   "kind": "recall",
+   "prompt": "What information can lane-use signs provide?",
+   "options": [
+    "Only the posted speed limit",
+    "Only parking restrictions",
+    "Which lanes may or must be used for turns",
+    "Only nearby road names"
+   ],
+   "correct_idx": 2,
+   "answer": "Which lanes may or must be used for turns",
+   "quote": "Some signs show what lanes you\ncan or must use for turns.",
+   "chip": "PA § 3.4 Turning, Merging And Passing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "PA § 3.6",
+   "kind": "recall",
+   "prompt": "Who may use a center left-turn lane to begin a left turn?",
+   "options": [
+    "Only vehicles in the nearest lane",
+    "Drivers traveling in either direction",
+    "Only drivers turning left from the main road",
+    "Only vehicles exiting private driveways"
+   ],
+   "correct_idx": 1,
+   "answer": "Drivers traveling in either direction",
+   "quote": "Drivers traveling in either direction must use this lane to begin their left turns, and drivers entering the road may\nalso use this lane to end their left turn from a cross street before entering the traffic stream.",
+   "chip": "PA § 3.6 Turning From Or Into A Center Turn Lane",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "PA § 3.7",
+   "kind": "recall",
+   "prompt": "Before turning right at a red light, what must a driver do?",
+   "options": [
+    "Stop first and yield to pedestrians and cross traffic",
+    "Yield only to vehicles from the right",
+    "Slow down and turn if clear",
+    "Stop only if a sign requires it"
+   ],
+   "correct_idx": 0,
+   "answer": "Stop first and yield to pedestrians and cross traffic",
+   "quote": "Before making the right\nturn, you must always stop first, and yield to pedestrians and cross traffic.",
+   "chip": "PA § 3.7 Turning Right At A Red Light",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "PA § 3.8",
+   "kind": "recall",
+   "prompt": "Why is passing near an intersection especially hazardous in Pennsylvania?",
+   "options": [
+    "Generally speaking, the majority of applicants for a Pennsylvania driver's license will be operators of regular passenger vehicles, pick-up trucks or vans",
+    "In Pennsylvania, physicians must report to PennDOT individuals whom they have diagnosed as having a condition that could impair their ability to drive safely",
+    "Also, a driver turning onto the roadway and into the left lane will not expect to find you in that lane and may not even look your way",
+    "Callers should safely pull off the road to call the system, or check for travel delays before heading out"
+   ],
+   "correct_idx": 2,
+   "answer": "Also, a driver turning onto the roadway and into the left lane will not expect to find you in that lane and may not even look your way",
+   "quote": "Also, a driver turning onto the roadway and into\nthe left lane will not expect to find you in that lane and may not even look\nyour way.",
+   "chip": "PA § 3.8 Passing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "PA § 3.9",
+   "kind": "recall",
+   "prompt": "What does Pennsylvania's right-of-way law actually establish at intersections?",
+   "options": [
+    "The law does not give anyone the right-of-way at intersections; it only says who must yield",
+    "DO NOT DRIVE AFTER DRINKING ANY AMOUNT OF ALCOHOL, AND KEEP THE DRINKER FROM DRIVING!",
+    "If you are under 21, you are considered to be driving under the influence if your blood alcohol level is .02 or greater",
+    "As a general rule, broken traffic lines can be crossed and solid lines cannot, except when making a turn"
+   ],
+   "correct_idx": 0,
+   "answer": "The law does not give anyone the right-of-way at intersections; it only says who must yield",
+   "quote": "intersections; it only says who must yield.",
+   "chip": "PA § 3.9 The law does not give anyone the right-of-way intersections it only says who must yield",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "PA § 3.10",
+   "kind": "recall",
+   "prompt": "When must Pennsylvania drivers yield right-of-way to pedestrians at a signalized corner?",
+   "options": [
+    "Before passing, you must first decide whether you can maneuver around the bicyclist",
+    "A quick stop could lead to the bicyclist crashing into your vehicle",
+    "On a downgrade, the truck's momentum will cause it to go faster, so you may need to increase your speed",
+    "When the driver is turning a corner and pedestrians are crossing with the light"
+   ],
+   "correct_idx": 3,
+   "answer": "When the driver is turning a corner and pedestrians are crossing with the light",
+   "quote": "Drivers must yield to pedestrians when they are: a) crossing at any intersection without a traffic light (with\nor without a crosswalk); b) crossing the roadway in marked crosswalks, whether or not at an intersection;\nc) walking on a sidewalk crossing a driveway or alley; and d) when the driver is turning a corner and\npedestrians are crossing with the light.",
+   "chip": "PA § 3.10 Laws governing who must yield in different driving situations are listed below",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "PA § 3.11",
+   "kind": "recall",
+   "prompt": "When you must park on the roadway, what should you do?",
+   "options": [
+    "The No-Zone represents danger areas around trucks and buses where crashes are more likely to occur",
+    "THE SPEED LIMIT IS _______ MILES PER HOUR WHEN THE YELLOW LIGHTS ARE FLASHING ON THE SCHOOL ZONE SPEED SIGN",
+    "When you must park on the roadway, use your four-way flashers and give enough room to passing vehicles",
+    "You must use your headlights properly at night and other times, as required by law"
+   ],
+   "correct_idx": 2,
+   "answer": "When you must park on the roadway, use your four-way flashers and give enough room to passing vehicles",
+   "quote": "When you must park on the roadway, use your four-way flashers and give enough room to passing vehicles.",
+   "chip": "PA § 3.11 Parking",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "PA § 3.13",
+   "kind": "recall",
+   "prompt": "When may a vehicle use disability parking under the covered rule?",
+   "options": [
+    "Only when the disabled person is driving",
+    "Whenever the owner has a doctor appointment",
+    "When operated by or for transporting the eligible disabled person",
+    "Whenever the placard is displayed regardless of passenger"
+   ],
+   "correct_idx": 2,
+   "answer": "When operated by or for transporting the eligible disabled person",
+   "quote": "The vehicle must be operated by or for the transportation of the disabled person or severely disabled veteran.",
+   "chip": "PA § 3.13 Parking Areas For Persons With Disabilities",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "PA § 3.14",
+   "kind": "recall",
+   "prompt": "How does Pennsylvania law classify bicyclists and their travel speed?",
+   "options": [
+    "Bicyclists are considered to be vehicle operators and are expected to obey all traffic laws; however, they may travel at less than the posted maximum speed and may not be cited for impeding traffic",
+    "Bicyclists are considered to be vehicle operators and are expected to obey all traffic laws; however, they may travel at more than the posted minimum speed and may not be cited for impeding traffic",
+    "To qualify, you must have served in the United States Armed Forces, including a reserve component or the National Guard, and have been discharged or released from such service under conditions other than dishonorable",
+    "Bicyclists are considered to be vehicle operators and are expected to obey all traffic laws; however, they may travel at less than the posted minimum speed and may not be cited for impeding traffic"
+   ],
+   "correct_idx": 3,
+   "answer": "Bicyclists are considered to be vehicle operators and are expected to obey all traffic laws; however, they may travel at less than the posted minimum speed and may not be cited for impeding traffic",
+   "quote": "Bicyclists are considered to be vehicle operators and are expected to obey all traffic laws; however, they may\ntravel at less than the posted minimum speed and may not be cited for impeding traffic.",
+   "chip": "PA § 3.14 Safe Passing Is The Law",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "PA § 4.4",
+   "kind": "recall",
+   "prompt": "What must Pennsylvania physicians report to PennDOT?",
+   "options": [
+    "Every patient who wears glasses",
+    "Every minor illness",
+    "Only conditions after a crash",
+    "Diagnosed conditions specified by law that may affect driving"
+   ],
+   "correct_idx": 3,
+   "answer": "Diagnosed conditions specified by law that may affect driving",
+   "quote": "In Pennsylvania, physicians must\nreport to PennDOT individuals whom they have diagnosed as having a condition that could impair their ability to\ndrive safely.",
+   "chip": "PA § 4.4 Health Factors",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "PA § 4.6",
+   "kind": "recall",
+   "prompt": "How many areas of space around a vehicle must a driver manage?",
+   "options": [
+    "Eight",
+    "Two",
+    "Four",
+    "Six"
+   ],
+   "correct_idx": 3,
+   "answer": "Six",
+   "quote": "As shown in the diagram to the right, there are six\n(6) areas of space around your vehicle you must be\nable to manage.",
+   "chip": "PA § 4.6 Managing Space",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "PA § 4.12",
+   "kind": "recall",
+   "prompt": "Why look far enough ahead while driving?",
+   "options": [
+    "To see and react to things early and avoid last-minute moves",
+    "To avoid checking mirrors",
+    "To read roadside signs only",
+    "To maintain a constant speed"
+   ],
+   "correct_idx": 0,
+   "answer": "To see and react to things early and avoid last-minute moves",
+   "quote": "To avoid last minute moves, you must look far\nenough ahead to see and react to things early.",
+   "chip": "PA § 4.12 Looking Ahead",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "PA § 4.15",
+   "kind": "recall",
+   "prompt": "How often should a driver check traffic behind?",
+   "options": [
+    "Only before stopping",
+    "Only at intersections",
+    "Only when changing lanes",
+    "As often as possible"
+   ],
+   "correct_idx": 3,
+   "answer": "As often as possible",
+   "quote": "You must also check traffic behind you as often as possible.",
+   "chip": "PA § 4.15 Looking Behind",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "PA § 4.16",
+   "kind": "recall",
+   "prompt": "Besides the posted speed limit, what must drivers consider when choosing speed?",
+   "options": [
+    "Only the flow of nearby trucks",
+    "Only the vehicle’s maximum speed",
+    "Only the time of day",
+    "Road, visibility, and traffic conditions"
+   ],
+   "correct_idx": 3,
+   "answer": "Road, visibility, and traffic conditions",
+   "quote": "In addition to the posted speed limit, you must consider road conditions,\nvisibility conditions and the flow of other traffic in choosing a safe speed to drive.",
+   "chip": "PA § 4.16 Managing Speed",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "PA § 4.20",
+   "kind": "recall",
+   "prompt": "What must drivers do when approaching an emergency scene, police stop, or tow truck?",
+   "options": [
+    "Continue at the posted speed",
+    "Move over or slow down as required",
+    "Stop in the lane regardless of traffic",
+    "Move only when lights are red"
+   ],
+   "correct_idx": 1,
+   "answer": "Move over or slow down as required",
+   "quote": "Also, when you are approaching an emergency scene, police stop or a tow truck picking up a disabled vehicle,\nyou must move into a nonadjacent lane.",
+   "chip": "PA § 4.20 Traffic Flow",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "PA § 4.23",
+   "kind": "recall",
+   "prompt": "If you must drive below 40 mph on a limited access highway, what must you do?",
+   "options": [
+    "If a person is qualified to operate only a motorcycle or motor-driven cycle, he/she will be issued a Class M driver's license",
+    "If you must drive below 55 mph on a limited access highway, use your hazard (four-way) flashers to warn the drivers behind you",
+    "You will then have a good view of the road ahead, and the truck driver can give you plenty of warning for a stop or a turn",
+    "Use your hazard (four-way) flashers to warn the drivers behind you"
+   ],
+   "correct_idx": 3,
+   "answer": "Use your hazard (four-way) flashers to warn the drivers behind you",
+   "quote": "If you must drive below 40 mph on a limited access highway, use your hazard (four-way)\nflashers to warn the drivers behind you.",
+   "chip": "PA § 4.23 Communicating Your Intentions To Other Drivers",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "PA § 4.24",
+   "kind": "recall",
+   "prompt": "How far before turning must Pennsylvania drivers signal when required?",
+   "options": [
+    "At least 100 feet",
+    "At least 25 feet",
+    "At least 50 feet",
+    "At least 300 feet"
+   ],
+   "correct_idx": 0,
+   "answer": "At least 100 feet",
+   "quote": "Under Pennsylvania law, you\nmust always use your turn signals at least\n100 feet before turning, if you are driving\nless than 35 mph.",
+   "chip": "PA § 4.24 Signaling tells others you want to make turn but it does not give you the right to make a turn",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "PA § 4.36",
+   "kind": "recall",
+   "prompt": "What must drivers do to maintain control on curves?",
+   "options": [
+    "Slow down",
+    "Accelerate through the curve",
+    "Brake only after exiting",
+    "Steer sharply at the midpoint"
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down",
+   "quote": "TO MAINTAIN CONTROL ON CURVES, YOU MUST SLOW DOWN.",
+   "chip": "PA § 4.36 Negotiating Curves",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "PA § 4.39",
+   "kind": "recall",
+   "prompt": "What is a weaving lane used for?",
+   "options": [
+    "Only for emergency stopping",
+    "Only for exiting traffic",
+    "Only for passing slower vehicles",
+    "It is shared by traffic entering and exiting the highway"
+   ],
+   "correct_idx": 3,
+   "answer": "It is shared by traffic entering and exiting the highway",
+   "quote": "Traffic\nentering and exiting the highway must share the weaving lane.",
+   "chip": "PA § 4.39 Entering Highways",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "PA § 4.41",
+   "kind": "recall",
+   "prompt": "Even when entering traffic must yield to highway traffic, what should highway drivers sometimes do?",
+   "options": [
+    "Show courtesy that helps avoid a crash",
+    "Block access to the entrance lane",
+    "Accelerate to prevent merging",
+    "Force entering vehicles to stop"
+   ],
+   "correct_idx": 0,
+   "answer": "Show courtesy that helps avoid a crash",
+   "quote": "Even though the entering driver is required to yield the right-of-way to\nyou, such a courtesy on your part keeps traffic moving smoothly.",
+   "chip": "PA § 4.41 Traveling On Highways",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "PA § 4.43",
+   "kind": "recall",
+   "prompt": "When parking uphill or downhill where there is no curb, what must the driver do?",
+   "options": [
+    "Use the center of the shoulder",
+    "Pull as far off the roadway as possible",
+    "Stop beside the traveled lane",
+    "Park with two wheels on the roadway"
+   ],
+   "correct_idx": 1,
+   "answer": "Pull as far off the roadway as possible",
+   "quote": "If it has no curb, you must pull as far off of the roadway as possible.",
+   "chip": "PA § 4.43 DOWNHILL or UPHILL Parking",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "PA § 4.45",
+   "kind": "recall",
+   "prompt": "Who must drivers yield to in work zones?",
+   "options": [
+    "Only police vehicles",
+    "Only heavy trucks",
+    "Workers and construction vehicles",
+    "Only vehicles with flashing lights"
+   ],
+   "correct_idx": 2,
+   "answer": "Workers and construction vehicles",
+   "quote": "Drivers must yield the right-of-way to workers and construction\nvehicles in work zones.",
+   "chip": "PA § 4.45 Moving operations, such as line painting, crack sealing and mowing sometimes use shadow",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "PA § 4.46",
+   "kind": "recall",
+   "prompt": "How should drivers approach railroad crossings?",
+   "options": [
+    "Use the horn instead of slowing",
+    "Cross quickly without looking",
+    "Be especially alert",
+    "Assume trains stop for road traffic"
+   ],
+   "correct_idx": 2,
+   "answer": "Be especially alert",
+   "quote": "You must be especially alert when approaching all railroad crossings.",
+   "chip": "PA § 4.46 Railroad Crossings",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "PA § 4.48",
+   "kind": "recall",
+   "prompt": "What must drivers do near schools?",
+   "options": [
+    "Stop only when children are visible",
+    "Follow buses closely through stops",
+    "Use caution only during morning hours",
+    "Observe school-zone speed limits and stop for school buses with flashing red signals"
+   ],
+   "correct_idx": 3,
+   "answer": "Observe school-zone speed limits and stop for school buses with flashing red signals",
+   "quote": "You must observe school zone speed limits and stop for school buses when red signals are flashing.",
+   "chip": "PA § 4.48 Pedestrians",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "PA § 4.50",
+   "kind": "recall",
+   "prompt": "When may a driver sound the horn close to a bicyclist?",
+   "options": [
+    "Only when necessary to avoid a crash",
+    "Only outside city limits",
+    "Whenever the bicyclist is slow",
+    "Whenever passing closely"
+   ],
+   "correct_idx": 0,
+   "answer": "Only when necessary to avoid a crash",
+   "quote": "Do not sound your horn close to bicyclists, unless you must do so to avoid a crash.",
+   "chip": "PA § 4.50 Bicyclists",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "PA § 4.51",
+   "kind": "recall",
+   "prompt": "How much lane space must drivers allow motorcyclists and moped drivers?",
+   "options": [
+    "Half a lane if traffic is light",
+    "Only the right edge of the lane",
+    "Only as much space as a bicycle",
+    "One complete lane"
+   ],
+   "correct_idx": 3,
+   "answer": "One complete lane",
+   "quote": "According to the law, you must allow the motorcyclist/moped driver to use one (1) complete lane.",
+   "chip": "PA § 4.51 Motorcyclists And Moped Drivers",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "PA § 4.53",
+   "kind": "recall",
+   "prompt": "Why is following a truck too closely dangerous?",
+   "options": [
+    "The following vehicle may be unable to stop in time",
+    "The truck driver cannot see ahead",
+    "Trucks always stop more slowly",
+    "The truck blocks all road signs"
+   ],
+   "correct_idx": 0,
+   "answer": "The following vehicle may be unable to stop in time",
+   "quote": "However, a vehicle following too closely still may not\nbe able to stop quickly enough to avoid rear-ending the truck.",
+   "chip": "PA § 4.53 Following A Truck",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "PA § 4.54",
+   "kind": "recall",
+   "prompt": "Why must large trucks make wide turns at corners in Pennsylvania?",
+   "options": [
+    "Hearing is also important to let you know an emergency vehicle (police, fire, ambulance) is approaching or to detect a train at a railroad crossing",
+    "Truck drivers must make wide turns so the rear of the truck or the rear of a tractor trailer can clear the corner or any other standing obstructions",
+    "If there is no right lane, you can encourage the tailgater to move around you by waiting until the road ahead is clear, then tapping your brakes gently to slowly reduce your speed",
+    "As you scan the driving scene, watch for: Vehicles that and people who enter the road ahead of you and may be moving much slower"
+   ],
+   "correct_idx": 1,
+   "answer": "Truck drivers must make wide turns so the rear of the truck or the rear of a tractor trailer can clear the corner or any other standing obstructions",
+   "quote": "Truck drivers must make wide turns so the rear of the truck or the rear of\na tractor trailer can clear the corner or any other standing obstructions.",
+   "chip": "PA § 4.54 Turns",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "PA § 4.55",
+   "kind": "recall",
+   "prompt": "What is the purpose of pilot vehicles?",
+   "options": [
+    "Warn motorists about oversized loads or slow-moving vehicles",
+    "Escort only out-of-state vehicles",
+    "Inspect bridges before trucks cross",
+    "Clear traffic for emergency vehicles only"
+   ],
+   "correct_idx": 0,
+   "answer": "Warn motorists about oversized loads or slow-moving vehicles",
+   "quote": "Pilot vehicles are required by law to help warn motorists of oversized loads and/or slow moving vehicles.",
+   "chip": "PA § 4.55 Oversized Loads",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "PA § 4.59",
+   "kind": "recall",
+   "prompt": "What does Pennsylvania require when driving near a school bus?",
+   "options": [
+    "Treat it like any other large vehicle",
+    "Follow the special school-bus rules",
+    "Stop only when children are outside",
+    "Pass it only on the left in every case"
+   ],
+   "correct_idx": 1,
+   "answer": "Follow the special school-bus rules",
+   "quote": "Pennsylvania has special rules you must follow when you drive near a school bus.",
+   "chip": "PA § 4.59 School Buses",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "PA § 4.61",
+   "kind": "recall",
+   "prompt": "During an emergency situation, whose directions must drivers obey?",
+   "options": [
+    "Only other motorists",
+    "Only highway signs",
+    "Any uniformed police officer or authorized person directing traffic",
+    "Only traffic signals"
+   ],
+   "correct_idx": 2,
+   "answer": "Any uniformed police officer or authorized person directing traffic",
+   "quote": "When you hear a siren or see a vehicle approaching from any direction with flashing red lights or a\ncombination of red and blue lights, you must:\nDuring an emergency situation, all drivers must obey the direction of any uniformed police officer, sheriff,\nconstable or any properly attired person, including fire police.",
+   "chip": "PA § 4.61 Emergency Vehicles And Situations",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "PA § 4.62",
+   "kind": "recall",
+   "prompt": "Under Pennsylvania's Steer Clear Law, who may report violations when police are not present?",
+   "options": [
+    "When roads get slick, you should: Reduce your speed by 5 to 10 mph on wet roads and increase your following distance to five (5) or six (6) seconds",
+    "In cases where law enforcement may not be present, the law allows road workers and emergency responders to report violations by motorists",
+    "The vehicle being parked must display a disabled person or disabled veteran registration plate/parking placard",
+    "The examiner will note how you control your vehicle, use turn signals to communicate with other drivers or use any other vehicle controls that may become necessary during the test"
+   ],
+   "correct_idx": 1,
+   "answer": "In cases where law enforcement may not be present, the law allows road workers and emergency responders to report violations by motorists",
+   "quote": "In cases where law enforcement may not be present, the\nlaw allows road workers and emergency responders to report violations by motorists.",
+   "chip": "PA § 4.62 Steer Clear Law",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0079",
+   "unit_id": "PA § 4.64",
+   "kind": "recall",
+   "prompt": "What speed limit applies when carrying passengers in an open-bed or open-flatbed truck under the covered rule?",
+   "options": [
+    "No more than 45 mph",
+    "No more than 55 mph",
+    "No more than 25 mph",
+    "No more than 35 mph"
+   ],
+   "correct_idx": 3,
+   "answer": "No more than 35 mph",
+   "quote": "An open-bed pickup truck or open flatbed truck may not be driven at a speed of more than 35 mph, if any person\nis occupying the bed of the truck.",
+   "chip": "PA § 4.64 Passengers In An Open-Bed Truck",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0080",
+   "unit_id": "PA § 4.68",
+   "kind": "recall",
+   "prompt": "What skill is needed to steer out of an emergency while keeping control?",
+   "options": [
+    "Good steering skills",
+    "Continuous horn use",
+    "Hard braking only",
+    "Rapid acceleration only"
+   ],
+   "correct_idx": 0,
+   "answer": "Good steering skills",
+   "quote": "But, you must have good steering skills to keep control of your vehicle in\nan emergency.",
+   "chip": "PA § 4.68 Steering Your Way Out Of An Emergency",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0081",
+   "unit_id": "PA § 4.76",
+   "kind": "recall",
+   "prompt": "What lights must vehicles in a Pennsylvania funeral procession use?",
+   "options": [
+    "Only high-beam headlights",
+    "Only brake lights",
+    "Headlights and emergency flashers",
+    "Only parking lights"
+   ],
+   "correct_idx": 2,
+   "answer": "Headlights and emergency flashers",
+   "quote": "All vehicles in a funeral procession must have their headlights and emergency flashers turned on and bear a flag\nor other insignia designating them as part of the procession.",
+   "chip": "PA § 4.76 Funeral Procession",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0083",
+   "unit_id": "PA § 5.2",
+   "kind": "recall",
+   "prompt": "To whom must Pennsylvania motorists yield when entering and exiting a roundabout?",
+   "options": [
+    "Motorists must yield to pedestrians when entering and exiting a roundabout",
+    "You may see a vehicle you did not see the first time you looked",
+    "The right edge of the road is marked with a solid white line",
+    "You may also see flashing white lights used in addition to these lights"
+   ],
+   "correct_idx": 0,
+   "answer": "Motorists must yield to pedestrians when entering and exiting a roundabout",
+   "quote": "Pedestrians - Motorists must yield to pedestrians when entering and exiting a roundabout.",
+   "chip": "PA § 5.2 The most frequent cause of crashes at roundabouts is drivers who fail to yield before they enter",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0084",
+   "unit_id": "PA § 5.4",
+   "kind": "recall",
+   "prompt": "What insurance must Pennsylvania drivers maintain on a registered vehicle?",
+   "options": [
+    "Insurance only for financed vehicles",
+    "Automobile liability insurance",
+    "Collision coverage in every case",
+    "Coverage only for interstate driving"
+   ],
+   "correct_idx": 1,
+   "answer": "Automobile liability insurance",
+   "quote": "According to Pennsylvania state law, you must maintain automobile liability insurance on your registered\nvehicle at all times.",
+   "chip": "PA § 5.4 Driving Without Insurance",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0085",
+   "unit_id": "PA § 5.5",
+   "kind": "recall",
+   "prompt": "If drivers involved in a Pennsylvania crash are too hurt to call police, what must witnesses do?",
+   "options": [
+    "If you are within the intersection or cannot stop safely before entering the intersection, continue through carefully",
+    "If the drivers of the vehicles are hurt and cannot call the police, then witnesses at or near the crash scene must call for help",
+    "If drivers cannot move over because of traffic or other conditions, they must reduce their speed",
+    "Proceed cautiously and keep moving at a safe speed as you drive through the work zone; do not slow or stop to watch roadwork"
+   ],
+   "correct_idx": 1,
+   "answer": "If the drivers of the vehicles are hurt and cannot call the police, then witnesses at or near the crash scene must call for help",
+   "quote": "If the drivers of the vehicles are hurt and cannot call the police, then\nwitnesses at or near the crash scene must call for help.",
+   "chip": "PA § 5.5 Crashes",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0086",
+   "unit_id": "PA § 5.9",
+   "kind": "recall",
+   "prompt": "What restraint rule applies to children ages 8 through 17 in Pennsylvania?",
+   "options": [
+    "They may ride unrestrained in back",
+    "They must always use booster seats",
+    "They need belts only on highways",
+    "They must be buckled in a seat belt no matter where they ride"
+   ],
+   "correct_idx": 3,
+   "answer": "They must be buckled in a seat belt no matter where they ride",
+   "quote": "Children ages eight (8) and older, but under age 18 must be buckled in a seat belt, no matter where they ride\nin the vehicle (front or back seat).",
+   "chip": "PA § 5.9 Air Bag Safety Information",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0087",
+   "unit_id": "PA § 5.11",
+   "kind": "recall",
+   "prompt": "Why does Pennsylvania provide alternative knowledge-test methods?",
+   "options": [
+    "The written test is being discontinued",
+    "Some applicants prefer shorter tests",
+    "Some applicants have trouble reading or cannot take the standard test",
+    "All applicants must test orally"
+   ],
+   "correct_idx": 2,
+   "answer": "Some applicants have trouble reading or cannot take the standard test",
+   "quote": "Some people who take the Knowledge Test may have trouble reading or in some cases, may not be able to read\nand would feel more comfortable if the test were read to them.",
+   "chip": "PA § 5.11 Alternative Testing Method",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0088",
+   "unit_id": "PA § 5.17",
+   "kind": "recall",
+   "prompt": "If you are under 18 years of age, what must you do?",
+   "options": [
+    "You may not take the Road Test for six (6) months after receiving your learner's permit, and you must have completed the 65 hours of behind-the-wheel skill-building requirements",
+    "If you are under 18 years of age, you may not take your Road Test for nine (9) months after you have received your learner's permit and you must have completed the 65 hours of behind-the-wheel skill-building requirements",
+    "If you are under 18 years of age, you may not take your Road Test for three (3) months after you have received your learner's permit and you must have completed the 65 hours of behind-the-wheel skill-building requirements",
+    "Your entire vehicle must be completely inside the space, and you cannot make contact with any of the uprights to the rear or front of your vehicle, cross over the painted line, or go up onto or over the curb"
+   ],
+   "correct_idx": 0,
+   "answer": "You may not take the Road Test for six (6) months after receiving your learner's permit, and you must have completed the 65 hours of behind-the-wheel skill-building requirements",
+   "quote": "Remember: If you are under 18 years of age, you may not take your Road Test for six (6) months after\nyou have received your learner's permit and you must have completed the 65 hours of\nbehind-the-wheel skill-building requirements.",
+   "chip": "PA § 5.17 Road Test And Special Point Examination Appointments",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0089",
+   "unit_id": "PA § 6.2",
+   "kind": "recall",
+   "prompt": "Why should drivers avoid following snow plows closely?",
+   "options": [
+    "Plows are prohibited from stopping",
+    "Plows often turn around and their drivers cannot see vehicles behind them",
+    "Plows always travel at highway speed",
+    "Salt always disables vehicle brakes"
+   ],
+   "correct_idx": 1,
+   "answer": "Plows often turn around and their drivers cannot see vehicles behind them",
+   "quote": "Plows must often turn around,\nand their drivers cannot see you behind them.",
+   "chip": "PA § 6.2 Snow Plows",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0090",
+   "unit_id": "PA § 8.0",
+   "kind": "recall",
+   "prompt": "Where must a supervising driver sit for a junior learner?",
+   "options": [
+    "In the rear seat behind the driver",
+    "In the front seat",
+    "In any passenger seat",
+    "Outside the vehicle"
+   ],
+   "correct_idx": 1,
+   "answer": "In the front seat",
+   "quote": "The\nsupervising driver must sit in the front seat.",
+   "chip": "PA § 8.0 Junior Learner'S Permit Information",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0091",
+   "unit_id": "PA § 8.1",
+   "kind": "recall",
+   "prompt": "What must a junior driver carry for covered work-related exceptions?",
+   "options": [
+    "A copy of the vehicle registration",
+    "A notarized affidavit or certificate of authorization from the employer",
+    "A signed note from any passenger",
+    "A letter from the school principal"
+   ],
+   "correct_idx": 1,
+   "answer": "A notarized affidavit or certificate of authorization from the employer",
+   "quote": "In these cases, you must carry a notarized affidavit\nor certificate of authorization from your employer, supervisor or fire chief indicating your probable schedule of\nactivities.",
+   "chip": "PA § 8.1 Junior Driver'S License Information",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0092",
+   "unit_id": "PA § 8.3",
+   "kind": "recall",
+   "prompt": "How must headlights be used at night and other required times?",
+   "options": [
+    "Properly as required by law",
+    "Only on high beam",
+    "Only when rain is heavy",
+    "Only outside city limits"
+   ],
+   "correct_idx": 0,
+   "answer": "Properly as required by law",
+   "quote": "You must use your headlights properly at night and other times, as required by law.",
+   "chip": "PA § 8.3 Teen Crashfact",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0093",
+   "unit_id": "PA § 8.5",
+   "kind": "recall",
+   "prompt": "What does the inspection sticker date tell the vehicle owner?",
+   "options": [
+    "When the vehicle must be inspected again",
+    "When the registration expires",
+    "When insurance must be renewed",
+    "When the tires were installed"
+   ],
+   "correct_idx": 0,
+   "answer": "When the vehicle must be inspected again",
+   "quote": "The date on the\nsticker tells you when your vehicle must be inspected again.",
+   "chip": "PA § 8.5 Vehicle Safety And Emissions Inspection",
+   "section": "vehicle"
+  }
+ ]
+}

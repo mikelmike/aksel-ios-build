@@ -1,0 +1,1035 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "wv_driver_handbook",
+ "sections": {
+  "signs": 5,
+  "rules": 15,
+  "laws": 17,
+  "conditions": 6,
+  "vehicle": 9,
+  "license": 7,
+  "driver": 1
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "WV § 2.0",
+   "kind": "recall",
+   "prompt": "What should a driver do when approaching a curve?",
+   "options": [
+    "Sound the horn continuously",
+    "Accelerate through the curve",
+    "Look only at the lane ahead",
+    "Check traffic thoroughly in all directions"
+   ],
+   "correct_idx": 3,
+   "answer": "Check traffic thoroughly in all directions",
+   "quote": "Curves\nWhen approaching a curve, check traffic thoroughly in all directions.",
+   "chip": "WV § 2.0 Curves",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "WV § 3.2",
+   "kind": "recall",
+   "prompt": "What speed should a driver use in business or residential areas?",
+   "options": [
+    "Exactly 25 mph in every area",
+    "A speed reasonable and prudent for existing conditions, within the limit",
+    "Any speed if traffic is light",
+    "Always the maximum posted speed"
+   ],
+   "correct_idx": 1,
+   "answer": "A speed reasonable and prudent for existing conditions, within the limit",
+   "quote": "Observe and follow speed limits and always drive at speeds that are\nreasonable and prudent for the existing conditions.",
+   "chip": "WV § 3.2 Business or Residential Areas",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "WV § 3.3",
+   "kind": "recall",
+   "prompt": "Who are often victims of improper turns by vehicle operators?",
+   "options": [
+    "Pedestrians and bicyclists",
+    "Only commercial drivers",
+    "Only passengers in the turning vehicle",
+    "Only other vehicle operators"
+   ],
+   "correct_idx": 0,
+   "answer": "Pedestrians and bicyclists",
+   "quote": "Pedestrians and bicyclists are often victims of improper\nturns by vehicle operators.",
+   "chip": "WV § 3.3 Turning Maneuvers",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "WV § 3.5",
+   "kind": "recall",
+   "prompt": "What should you do if another driver fails to follow right-of-way rules?",
+   "options": [
+    "Speed up to establish position",
+    "Use the horn and continue",
+    "Give the right-of-way",
+    "Insist on your legal position"
+   ],
+   "correct_idx": 2,
+   "answer": "Give the right-of-way",
+   "quote": "There are certain rules to help determine the right-of-way, but if the other driver\ndoes not follow these rules, give the right-of-way.",
+   "chip": "WV § 3.5 Passing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "WV § 3.6",
+   "kind": "recall",
+   "prompt": "Why must drivers use special care around motorcycles?",
+   "options": [
+    "They are prohibited from using full lanes",
+    "They cannot be seen in mirrors",
+    "They are difficult to see and may stop more quickly or dart forward without warning",
+    "They always travel more slowly than cars"
+   ],
+   "correct_idx": 2,
+   "answer": "They are difficult to see and may stop more quickly or dart forward without warning",
+   "quote": "Sharing the Road with Motorcycles\nMotorcycles are difficult to see, can often stop more quickly than vehicles, and can dart in front of you\nwith no warning.",
+   "chip": "WV § 3.6 Sharing the Road with Motorcycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "WV § 3.7",
+   "kind": "recall",
+   "prompt": "Why must drivers be extra alert for bicycles?",
+   "options": [
+    "The number of bicycles on the road has greatly increased",
+    "Bicycles always ride against traffic",
+    "Bicycles are prohibited from most roads",
+    "Bicycles are invisible at night"
+   ],
+   "correct_idx": 0,
+   "answer": "The number of bicycles on the road has greatly increased",
+   "quote": "Sharing the Road with Bicycles\nBecause of the great increase in the number of bicycles on the road, drivers must be extra alert for\nbicycles at all times.",
+   "chip": "WV § 3.7 Sharing the Road with Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "WV § 3.8",
+   "kind": "recall",
+   "prompt": "Where should drivers be especially careful for children?",
+   "options": [
+    "Only during school hours",
+    "In residential areas, school zones, and places where children are likely to be present",
+    "Only near playgrounds with fences",
+    "Only at marked crossings"
+   ],
+   "correct_idx": 1,
+   "answer": "In residential areas, school zones, and places where children are likely to be present",
+   "quote": "Children at Play\nAs a driver, be extra careful in residential areas, school zones and at times and places where children\nare likely to be around.",
+   "chip": "WV § 3.8 Children at Play",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "WV § 3.10",
+   "kind": "recall",
+   "prompt": "What is the purpose of a special interstate exit lane?",
+   "options": [
+    "To let drivers slow down before reaching the exit ramp",
+    "To provide emergency parking only",
+    "To allow passing on the right",
+    "To let drivers accelerate onto the highway"
+   ],
+   "correct_idx": 0,
+   "answer": "To let drivers slow down before reaching the exit ramp",
+   "quote": "Exit Lanes\nMost interstate exits have a special lane for you to slow down in before you reach the exit ramp.",
+   "chip": "WV § 3.10 Exit Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "WV § 3.11",
+   "kind": "recall",
+   "prompt": "Where should flares be placed after a breakdown according to the manual?",
+   "options": [
+    "At least one mile apart",
+    "One vehicle length behind the vehicle and another about 300 feet back",
+    "Only in front of the vehicle",
+    "Both directly beside the vehicle"
+   ],
+   "correct_idx": 1,
+   "answer": "One vehicle length behind the vehicle and another about 300 feet back",
+   "quote": "Put a flare about one (1) vehicle length behind your vehicle and another about 300 feet back.",
+   "chip": "WV § 3.11 Manual excerpt 12",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "WV § 3.13",
+   "kind": "recall",
+   "prompt": "What can cause fatigue while driving?",
+   "options": [
+    "Lack of sleep or driving too long",
+    "Only cold weather",
+    "Only drinking coffee",
+    "Driving with passengers"
+   ],
+   "correct_idx": 0,
+   "answer": "Lack of sleep or driving too long",
+   "quote": "Fatigue\nFatigue may be caused by lack of sleep or driving too long.",
+   "chip": "WV § 3.13 Fatigue",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "WV § 3.14",
+   "kind": "recall",
+   "prompt": "If your headlights fail on a lighted highway, what should you do?",
+   "options": [
+    "Move off the roadway onto the shoulder or other available space as soon as safely possible",
+    "Speed up to reach better lighting",
+    "Turn on hazard lights and stop in the lane",
+    "Continue at reduced speed to the next exit"
+   ],
+   "correct_idx": 0,
+   "answer": "Move off the roadway onto the shoulder or other available space as soon as safely possible",
+   "quote": "Headlights Fail\nIf the highway is lighted, get off the roadway onto the shoulder or other available space, as soon\nand safely as possible.",
+   "chip": "WV § 3.14 Headlights Fail",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "WV § 5.0",
+   "kind": "recall",
+   "prompt": "Can an insurance image displayed on a wireless communication device be valid proof in West Virginia?",
+   "options": [
+    "No, paper proof is always required",
+    "Only if the officer approves it",
+    "Only for drivers under twenty-one",
+    "Yes, if it is displayed as provided by law"
+   ],
+   "correct_idx": 3,
+   "answer": "Yes, if it is displayed as provided by law",
+   "quote": "An image displayed on a wireless communication device, as provided in\n17D-2A-4, is also a valid proof of insurance.",
+   "chip": "WV § 5.0 DMV",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "WV § 5.3",
+   "kind": "recall",
+   "prompt": "At what blood-alcohol concentration is a driver presumed to be driving under the influence in West Virginia?",
+   "options": [
+    "0.02 percent or more",
+    "0.08 percent or more",
+    "0.05 percent or more",
+    "0.10 percent or more"
+   ],
+   "correct_idx": 1,
+   "answer": "0.08 percent or more",
+   "quote": "If a driver's BAC is 0.08 percent\nor more, they are presumed to be driving under the influence.",
+   "chip": "WV § 5.3 Knowing Your Limits",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "WV § 6.0",
+   "kind": "recall",
+   "prompt": "If a resident of West Virginia wants to apply for a driver's license, which of the following is the correct place to go?",
+   "options": [
+    "Only the Martinsburg DMV regional office, which is open on Saturdays.",
+    "Only the Kanawha City DMV regional office, which is open on Saturdays.",
+    "Any DMV regional office, as long as it is open during regular business hours.",
+    "Only the DMV regional office in the applicant's hometown, regardless of hours."
+   ],
+   "correct_idx": 2,
+   "answer": "Any DMV regional office, as long as it is open during regular business hours.",
+   "quote": "WHERE TO TEST OR APPLY FOR A DRIVER'S LICENSE\nA WV resident can apply for a WV instruction permit, driver's license, or identification card at any DMV regional\noffice. All DMV regional offices are open Monday-Friday 8:30 am - 5:00 pm; with the exceptions of Kanawha\nCity, which is open Monday - Friday 8:00 am - 6:00 pm and Saturday from 8 am - 12 pm, and the\nMartinsburg regional office is also open on Saturday from 8:00 am - 12:00 pm.",
+   "chip": "WV § 6.0 Driver's License",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "WV § 3.12",
+   "kind": "recall",
+   "prompt": "Which action is clearly described in the manual as a sign of an inattentive driver?",
+   "options": [
+    "Maintaining a steady speed on the highway",
+    "Using a hands-free phone while driving",
+    "Driving with one arm out the window",
+    "Checking the rearview mirror frequently"
+   ],
+   "correct_idx": 2,
+   "answer": "Driving with one arm out the window",
+   "quote": "You can easily be identified as an inattentive driver if you drive with one (1) arm out the window,\ntalk to a passenger, gesture with one (1) hand, or pay little attention to traffic flow.",
+   "chip": "WV § 3.12 Bad Driving Habits",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "WV § 5.0",
+   "kind": "recall",
+   "prompt": "Under West Virginia law, when is it allowed to use an electronic communication device while driving a motor vehicle on a public street or highway?",
+   "options": [
+    "When the device is held in one hand while driving.",
+    "When the device is used with hands-free equipment.",
+    "When the device is used only for emergency calls.",
+    "When the driver is parked and not moving."
+   ],
+   "correct_idx": 1,
+   "answer": "When the device is used with hands-free equipment.",
+   "quote": "The Use of Communication Devices While Operating a Motor Vehicle\nThe use of any electronic communications device while driving a motor vehicle on a public street\nor highway is prohibited unless the use is accomplished by hands-free equipment. Statistics show\nthat a driver's concentration drops by 20 - 33 percent when using a wireless communication device.",
+   "chip": "WV § 5.0 DMV",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "WV § 5.0",
+   "kind": "recall",
+   "prompt": "What will happen if a driver in West Virginia fails to provide proof of liability insurance when required?",
+   "options": [
+    "Your insurance company will automatically cover any penalties on your behalf.",
+    "You will only be fined a small amount and not face any license or registration consequences.",
+    "You will be allowed to continue driving without any consequences as long as you pay the registration fee.",
+    "Your driver's license and vehicle registration may be suspended, and you may be charged a penalty fee."
+   ],
+   "correct_idx": 3,
+   "answer": "Your driver's license and vehicle registration may be suspended, and you may be charged a penalty fee.",
+   "quote": "Failure to provide proof of West Virginia liability insurance will result in the suspension of your\ndriver's license as well as your vehicle registration along with reinstatement and/or penalty fees. West\nVirginia's mandatory insurance law allows DMV to directly verify insurance coverage electronically with\ninsurance companies.",
+   "chip": "WV § 5.0 DMV",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "WV § 2.1",
+   "kind": "recall",
+   "prompt": "When visibility is reduced due to fog or darkness, what should an applicant do if they cannot clearly see the letters on a traffic sign?",
+   "options": [
+    "Stop the vehicle immediately and wait for better visibility",
+    "Attempt to read the sign by turning on high beams only",
+    "Recognize the sign's shape and color and respond accordingly",
+    "Ignore the sign since it is difficult to read"
+   ],
+   "correct_idx": 2,
+   "answer": "Recognize the sign's shape and color and respond accordingly",
+   "quote": "If fading light, fog, rain, snow, or darkness make it\ndifficult to see the letters, applicants should still know how to recognize a sign and respond accordingly.",
+   "chip": "WV § 2.1 Traffic Check Traffic Check",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "WV § 8.0",
+   "kind": "recall",
+   "prompt": "What must a driver do if they are unable to complete all questions within the time limit on the West Virginia knowledge examination?",
+   "options": [
+    "The driver may ask the examiner to extend the time limit for a few minutes to finish the test.",
+    "Unanswered questions will be reviewed by the DMV and may be scored differently based on the review.",
+    "Any questions not answered in the prescribed time will be considered incorrect.",
+    "The driver can immediately retake the exam without waiting for a scheduled appointment."
+   ],
+   "correct_idx": 2,
+   "answer": "Any questions not answered in the prescribed time will be considered incorrect.",
+   "quote": "There is a time limit on the test and any questions not answered in the prescribed time will\nbe considered incorrect.\nAudio versions of the knowledge examination are available for the reading impaired.",
+   "chip": "WV § 8.0 Knowledge Examination",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "WV § 8.0",
+   "kind": "recall",
+   "prompt": "Under West Virginia law, which of the following is required for first-time applicants of a driver's license or motorcycle-only license after passing the road skills test?",
+   "options": [
+    "Providing a certificate of completion from a state-approved driving school prior to testing.",
+    "Completing a short DUI awareness course and receiving a card or stamp showing completion.",
+    "Paying an additional fee for the DUI awareness course as a separate requirement.",
+    "Submitting a medical examination report to the DMV as part of the licensing process."
+   ],
+   "correct_idx": 1,
+   "answer": "Completing a short DUI awareness course and receiving a card or stamp showing completion.",
+   "quote": "DUI Awareness Cards\nThe DMV requires that all first-time applicants for a driver's license or motorcycle-only West Virginia\ndriver's license complete a short DUI awareness course given upon passing the road skills test.",
+   "chip": "WV § 8.0 Knowledge Examination",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "WV § 5.1",
+   "kind": "recall",
+   "prompt": "Under what condition would a motorist not be eligible for a point reduction after completing a course?",
+   "options": [
+    "If the motorist has no points on their record",
+    "If the course was not approved by the DMV",
+    "If the course was completed within 6 months of the offense",
+    "If the motorist is under the age of 18"
+   ],
+   "correct_idx": 1,
+   "answer": "If the course was not approved by the DMV",
+   "quote": "Only specific courses are approved for this point reduction. If you take a class without approval from the\nDMV or take the class prior to the points appearing on your record, you will not be eligible for the point\ndeduction.",
+   "chip": "WV § 5.1 WV Code 17C-14-15",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "WV § 5.1",
+   "kind": "recall",
+   "prompt": "Under West Virginia law, which of the following is not considered a violation when using an electronic communications device while driving?",
+   "options": [
+    "Reporting a fire to the appropriate authorities",
+    "Texting while driving on a highway",
+    "Sending personal emails while stopped at a red light",
+    "Using a phone to navigate to a destination"
+   ],
+   "correct_idx": 0,
+   "answer": "Reporting a fire to the appropriate authorities",
+   "quote": "Use of an electronic communications device to report a fire, traffic crash, serious road hazard, or\nemergency to the appropriate authorities, or use by a law-enforcement officer, firefighter, emergency\nmedical technician, paramedic, or the operator of an authorized emergency vehicle in the performance\nof their official duties are not violations of this law.",
+   "chip": "WV § 5.1 WV Code 17C-14-15",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "WV § 5.1",
+   "kind": "recall",
+   "prompt": "Under West Virginia's point system, how many points must a driver accumulate before receiving a letter of caution from the DMV?",
+   "options": [
+    "Twelve points",
+    "Eight points",
+    "Six points",
+    "Four points"
+   ],
+   "correct_idx": 2,
+   "answer": "Six points",
+   "quote": "When you have six (6) points or more on your record, the DMV will send you a letter of caution, urging\nyou to be careful while driving and obedient of traffic laws.",
+   "chip": "WV § 5.1 WV Code 17C-14-15",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "WV § 6.1",
+   "kind": "recall",
+   "prompt": "What is the main goal of the driver examination program in West Virginia, as described in the manual?",
+   "options": [
+    "To issue temporary permits to new drivers while they complete additional training and practice hours before obtaining a full license",
+    "To collect fees for driver's license applications and use the revenue to fund road maintenance and safety improvements",
+    "To provide fundamental education in traffic safety and match driving ability with accepted standards for safe driving",
+    "To ensure all drivers pass a written test before obtaining a license and also complete a vision screening as part of the licensing process"
+   ],
+   "correct_idx": 2,
+   "answer": "To provide fundamental education in traffic safety and match driving ability with accepted standards for safe driving",
+   "quote": "The driver examination program provides fundamental education in traffic\nsafety and allows you to match your driving ability with accepted standards for\nsafe driving.\ndmv.wv.gov",
+   "chip": "WV § 6.1 FOREWORD",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "WV § 6.9",
+   "kind": "recall",
+   "prompt": "When driving on an interstate highway in West Virginia, what should a driver do if they see a truck entering the highway?",
+   "options": [
+    "Speed up to move ahead of the truck quickly.",
+    "Ignore the truck and continue driving at the same speed.",
+    "Signal the truck to change lanes immediately.",
+    "Give the truck extra time and space to adjust to traffic flow."
+   ],
+   "correct_idx": 3,
+   "answer": "Give the truck extra time and space to adjust to traffic flow.",
+   "quote": "Be cooperative and give them extra time and space to adjust to the traffic flow.\nSlower traffic should drive in the right-hand lane, except when passing.",
+   "chip": "WV § 6.9 Notice on ADA Compliance and Grievances",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "WV § 3.9",
+   "kind": "recall",
+   "prompt": "When entering an interstate highway in West Virginia, how should a driver approach the interchange?",
+   "options": [
+    "Stop at the entrance ramp and wait for traffic to clear before entering.",
+    "Use the designated connecting roads at the interchange to enter the interstate.",
+    "Merge directly onto the interstate from the main road without using any connecting roads.",
+    "Drive onto the interstate from the shoulder of the highway."
+   ],
+   "correct_idx": 1,
+   "answer": "Use the designated connecting roads at the interchange to enter the interstate.",
+   "quote": "An interchange is the intersection of two (2)\nhighways at different levels (over and under) with separate connecting roads for transferring traffic from\none highway to the other.\nThis design feature enables vehicles to cross, enter, or leave either road without interfering with other\nvehicles.",
+   "chip": "WV § 3.9 Route Numbering and Navigation",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "WV § 3.9",
+   "kind": "recall",
+   "prompt": "When driving on an interstate and needing to exit, what should a driver do to ensure a smooth and safe maneuver?",
+   "options": [
+    "Wait until the last moment to check for exit signs and then make a quick decision.",
+    "Rely on the speed of the vehicle to make up for any last-minute lane changes.",
+    "Ignore the guide signs and follow the traffic flow without planning.",
+    "Pay attention to the guide signs well in advance to allow time to change lanes."
+   ],
+   "correct_idx": 3,
+   "answer": "Pay attention to the guide signs well in advance to allow time to change lanes.",
+   "quote": "On interstates, the first guide sign for an interchange is placed well in advance of the point where\nyou must turn off. This permits ample time to change lanes and exit smoothly. You should pay attention\nto the guide signs to avoid hazardous last-minute maneuvers.",
+   "chip": "WV § 3.9 Route Numbering and Navigation",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "WV § 1.1",
+   "kind": "recall",
+   "prompt": "What must a new resident do within 30 days of establishing residency in West Virginia if they want to drive in the state?",
+   "options": [
+    "Renew an out-of-state license.",
+    "Take a driver's education course.",
+    "Apply for a West Virginia driver's license.",
+    "Complete a defensive driving course."
+   ],
+   "correct_idx": 2,
+   "answer": "Apply for a West Virginia driver's license.",
+   "quote": "New Resident\nAfter establishing WV residency, new residents who want to drive in WV must apply for a\nWV driver's license within 30 days. If you have a valid, non expired out-of-state driver's license, you\nare eligible to transfer the out-of-state driver's license.",
+   "chip": "WV § 1.1 First-Time Applicant",
+   "section": "license"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "WV § 8.1",
+   "kind": "recall",
+   "prompt": "If you fail the road skills test during your driver examination, how soon can you take another examination?",
+   "options": [
+    "You can take another examination after three days if you practice more.",
+    "You must wait at least one week before taking another examination.",
+    "You can take another examination the same day if you ask nicely.",
+    "You can take another examination the next day without any restrictions."
+   ],
+   "correct_idx": 1,
+   "answer": "You must wait at least one week before taking another examination.",
+   "quote": "Retest Information\nApplicants who fail either the knowledge or road skills test may not be tested twice within a period\nof one (1) week, in accordance with 17B-2-6, West Virginia State Code.",
+   "chip": "WV § 8.1 Seat Belt",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "WV § 8.1",
+   "kind": "recall",
+   "prompt": "Before beginning the driving examination, what must a driver applicant do to ensure proper control of the vehicle?",
+   "options": [
+    "Adjust the vehicle seat and rear view mirror before driving.",
+    "Rest one elbow on the window to maintain balance.",
+    "Signal with arm or directional lights as soon as the test begins.",
+    "Keep both hands on the steering wheel only when turning."
+   ],
+   "correct_idx": 0,
+   "answer": "Adjust the vehicle seat and rear view mirror before driving.",
+   "quote": "Adjust the vehicle seat and rear view mirror before driving. Proper seat adjustment assures better\ncontrol of the vehicle. A properly adjusted rear view mirror helps you see the vehicle behind you when\nyou must slow down, change lanes or turn.",
+   "chip": "WV § 8.1 Seat Belt",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "WV § 2.2",
+   "kind": "recall",
+   "prompt": "When encountering a sign that uses a picture instead of text, what should a driver focus on to understand its meaning?",
+   "options": [
+    "The number of vehicles near the sign",
+    "The shape and color of the sign",
+    "The location of the sign on the road",
+    "The time of day the sign is seen"
+   ],
+   "correct_idx": 1,
+   "answer": "The shape and color of the sign",
+   "quote": "The shapes and colors of signs are a very helpful indicator as to what they are trying to tell you. Take\nnotice the next time you are a passenger in a vehicle to all of the signs you see and what they are for.",
+   "chip": "WV § 2.2 Guide Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "WV § 5.3",
+   "kind": "recall",
+   "prompt": "A driver in West Virginia has a blood alcohol concentration (BAC) of 0.06 percent. What could happen to them?",
+   "options": [
+    "They are only subject to legal action if their BAC reaches 0.08 percent.",
+    "They may still be arrested for driving under the influence of alcohol (DUI).",
+    "They are automatically allowed to drive without any legal consequences.",
+    "They are guaranteed not to be arrested for any alcohol-related offense."
+   ],
+   "correct_idx": 1,
+   "answer": "They may still be arrested for driving under the influence of alcohol (DUI).",
+   "quote": "Persons with this level of alcohol in their\nbodies can be arrested for driving under the influence of alcohol (DUI).",
+   "chip": "WV § 5.3 Knowing Your Limits",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "WV § 1.2",
+   "kind": "recall",
+   "prompt": "What type of driver's license is issued to applicants who are 18 to 20 years old in West Virginia?",
+   "options": [
+    "A horizontal driver's license with a landscape background",
+    "A driver's license with no color coding",
+    "A vertical driver's license or instruction permit that is color-coded red",
+    "A vertical driver's license or instruction permit that is color-coded blue"
+   ],
+   "correct_idx": 3,
+   "answer": "A vertical driver's license or instruction permit that is color-coded blue",
+   "quote": "Applicants 18 to 20 years old, are issued a vertical driver's license or instruction permit\nthat is color-coded blue. These two (2) distinctions immediately alert law enforcement officials and\nretailers of the cardholder's age.",
+   "chip": "WV § 1.2 Duplicate Driver's License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "WV § 8.3",
+   "kind": "recall",
+   "prompt": "When meeting an oncoming vehicle at night, what should a driver do to avoid being blinded by the oncoming headlights?",
+   "options": [
+    "Speed up to get past the oncoming vehicle quickly, and keep your eyes focused on the oncoming headlights to maintain awareness of the road.",
+    "Slow down, keep to the right of the traffic lane, and look well in front of the vehicle at the right edge of the road.",
+    "Turn on high beams as soon as the oncoming vehicle is visible, and continue driving at the same speed without adjusting your position in the lane.",
+    "Look directly into the oncoming headlights to improve visibility, while maintaining a steady speed and staying in your lane."
+   ],
+   "correct_idx": 1,
+   "answer": "Slow down, keep to the right of the traffic lane, and look well in front of the vehicle at the right edge of the road.",
+   "quote": "When meeting an oncoming vehicle\nat night, slow down, keep to the right of your traffic lane, and look well in front of your vehicle at the\nright edge of the road. When meeting another vehicle at night, dim your headlight beams within 500\nfeet of the other vehicle.",
+   "chip": "WV § 8.3 Light Conditions",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "WV § 2.0",
+   "kind": "recall",
+   "prompt": "When approaching a curve, what should a driver do before entering it?",
+   "options": [
+    "Keep your vehicle in the lane after entering the curve",
+    "Check traffic only in the direction you are traveling",
+    "Reduce your speed so further braking is not required in the curve",
+    "Increase your speed to maintain control through the curve"
+   ],
+   "correct_idx": 2,
+   "answer": "Reduce your speed so further braking is not required in the curve",
+   "quote": "Before entering the curve,\nreduce your speed so further braking is not required in the curve, and keep vehicle in the lane.\nContinue checking traffic in all directions, maintaining a safe speed through the curve, and follow\nposted warning signs.",
+   "chip": "WV § 2.0 Curves",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "WV § 3.0",
+   "kind": "recall",
+   "prompt": "When making a lane change during the driving test, what should a driver do first?",
+   "options": [
+    "Change lanes only when the traffic light turns green, regardless of surrounding traffic conditions.",
+    "Immediately signal and move into the adjacent lane without checking traffic, assuming other drivers will yield.",
+    "Wait for the vehicle in front to signal before changing lanes, even if the road is clear and safe.",
+    "Check traffic by looking in the mirrors and over the shoulder to ensure it is safe to change lanes."
+   ],
+   "correct_idx": 3,
+   "answer": "Check traffic by looking in the mirrors and over the shoulder to ensure it is safe to change lanes.",
+   "quote": "You should make necessary traffic checks first by looking in your\nmirrors and checking your blind spots by looking over your shoulder (head check). Make sure you\nuse the correct turn signal and smoothly change lanes when it is safe to do so.",
+   "chip": "WV § 3.0 Basic Vehicle Control Skills Test",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "WV § 8.4",
+   "kind": "recall",
+   "prompt": "When evaluating road conditions in West Virginia, which of the following factors should be considered?",
+   "options": [
+    "The color of road signs",
+    "The number of traffic signals on the road",
+    "The availability of rest areas along the route",
+    "The presence of poorly marked or unmarked roads"
+   ],
+   "correct_idx": 3,
+   "answer": "The presence of poorly marked or unmarked roads",
+   "quote": "Road conditions to consider are curves,\nhills, pavement width, multiple lanes, road surfaces, poorly marked or unmarked roads, shoulders, and\ndrop-offs.\nVehicle Conditions (State Inspection Law)\nYou cannot safely drive 10 feet or 10 miles in an unsafe vehicle.",
+   "chip": "WV § 8.4 Braking & ABS",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "WV § 5.4",
+   "kind": "recall",
+   "prompt": "Under what condition is participation in the Interlock Program mandatory for a driver in West Virginia?",
+   "options": [
+    "If the driver has been revoked for two or more DUIs or related offenses within a ten-year period",
+    "If the driver has a single DUI conviction and chooses to participate voluntarily",
+    "If the driver is under the age of 21 and has a blood alcohol concentration of 0.08 or higher",
+    "If the driver has completed a DUI education program but still has a suspended license"
+   ],
+   "correct_idx": 0,
+   "answer": "If the driver has been revoked for two or more DUIs or related offenses within a ten-year period",
+   "quote": "If the driver has been revoked for two (2) or more DUI's or related offenses\nwithin a ten-year period, participation is mandatory. If a driver submits an application and is approved\na minimum revocation period.",
+   "chip": "WV § 5.4 Penalties for Driving Under the Influence",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "WV § 4.0",
+   "kind": "recall",
+   "prompt": "What should a driver do when encountering an arrogant or aggressive driver on the road?",
+   "options": [
+    "Avoid engaging in competition and maintain calm, respectful driving behavior.",
+    "Speed up to match the aggressive driver's pace and show confidence.",
+    "Try to outmaneuver the aggressive driver to assert dominance on the road.",
+    "Ignore the aggressive driver and continue driving exactly as usual."
+   ],
+   "correct_idx": 0,
+   "answer": "Avoid engaging in competition and maintain calm, respectful driving behavior.",
+   "quote": "Don't\nallow yourself to become an arrogant driver or involve yourself in competition with an arrogant driver.",
+   "chip": "WV § 4.0 Arrogance and Aggressiveness",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "WV § 6.0",
+   "kind": "recall",
+   "prompt": "Which of the following is a correct time to apply for a driver's license at a DMV regional office in West Virginia?",
+   "options": [
+    "Monday through Friday from 9:00 am to 6:00 pm at most regional offices",
+    "Monday through Friday from 8:30 am to 5:00 pm at most regional offices",
+    "Monday through Friday from 8:00 am to 5:30 pm at most regional offices",
+    "Monday through Friday from 7:00 am to 4:00 pm at most regional offices"
+   ],
+   "correct_idx": 1,
+   "answer": "Monday through Friday from 8:30 am to 5:00 pm at most regional offices",
+   "quote": "All DMV regional offices are open Monday-Friday 8:30 am - 5:00 pm; with the exceptions of Kanawha\nCity, which is open Monday - Friday 8:00 am - 6:00 pm and Saturday from 8 am - 12 pm, and the\nMartinsburg regional office is also open on Saturday from 8:00 am - 12:00 pm.",
+   "chip": "WV § 6.0 Driver's License",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "WV § 1.0",
+   "kind": "recall",
+   "prompt": "What happens to the temporary Driver's License after the application is accepted at the DMV?",
+   "options": [
+    "The temporary Driver's License is not issued until the new card has been produced and the applicant has completed a background check.",
+    "A temporary Driver's License is issued at the time the application is accepted at DMV for use during the production and shipping of this card.",
+    "The temporary Driver's License is mailed to the applicant's address one week after the application is accepted, once the new card has been produced.",
+    "The temporary Driver's License is only valid for 72 hours after the application is accepted and is not renewed automatically."
+   ],
+   "correct_idx": 1,
+   "answer": "A temporary Driver's License is issued at the time the application is accepted at DMV for use during the production and shipping of this card.",
+   "quote": "A temporary Driver's License is issued at the time the application is accepted at\nDMV for use during the production and shipping of this card.",
+   "chip": "WV § 1.0 Manual excerpt 1",
+   "section": "license"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "WV § 1.0",
+   "kind": "recall",
+   "prompt": "What must an applicant provide when applying for, renewing, or obtaining a duplicate driver's license or ID card in West Virginia?",
+   "options": [
+    "Specific documents as required by the state",
+    "A completed application form only",
+    "A notarized statement confirming identity",
+    "Proof of employment at the time of application"
+   ],
+   "correct_idx": 0,
+   "answer": "Specific documents as required by the state",
+   "quote": "Applicants applying for, renewing, or obtaining a duplicate driver's license or ID card are required to\nprovide specific documents. The documents you need to bring to the DMV depends on what type of card\nyou choose.",
+   "chip": "WV § 1.0 Manual excerpt 1",
+   "section": "license"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "WV § 5.0",
+   "kind": "recall",
+   "prompt": "What must a driver carry in their vehicle at all times according to West Virginia law?",
+   "options": [
+    "A certificate of insurance and a completed application for vehicle registration along with a duplicate registration card",
+    "A valid vehicle registration card and a copy of the vehicle's title and a notarized statement of insurance coverage",
+    "A valid vehicle registration card and a notarized statement of insurance coverage that is not issued by the insurance company",
+    "A valid vehicle registration card and a certificate of insurance or other proof of West Virginia liability insurance"
+   ],
+   "correct_idx": 3,
+   "answer": "A valid vehicle registration card and a certificate of insurance or other proof of West Virginia liability insurance",
+   "quote": "In addition, a certificate of insurance or other proof of West Virginia liability insurance, which can\nbe obtained from your insurance company, must be carried in your vehicle at all times, along with a\nvalid vehicle registration card.",
+   "chip": "WV § 5.0 DMV",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "WV § 5.0",
+   "kind": "recall",
+   "prompt": "What can happen if a driver's insurance is not verified by the company and they cannot prove they have insurance?",
+   "options": [
+    "You may be fined only if you are caught driving without insurance, but no other penalties will apply if you can show proof of insurance later.",
+    "You may be subject to a penalty fee, suspension of your driver's license, as well as your vehicle registration plate.",
+    "You may be required to complete a state-approved traffic safety course and pay a small administrative fee.",
+    "You may receive a warning letter from the DMV, but no further action will be taken unless you fail to provide proof within a specified time period."
+   ],
+   "correct_idx": 1,
+   "answer": "You may be subject to a penalty fee, suspension of your driver's license, as well as your vehicle registration plate.",
+   "quote": "If the\ncompany does not verify your insurance information and you are unable to prove otherwise, you may\nbe subject to a penalty fee, suspension of your driver's license, as well as your vehicle registration plate.\nIf the DMV receives a ticket or crash report indicating that you did not have West Virginia\nliability insurance, you may be subject to a suspension of your driver's license, as well as\nsuspension of your vehicle registration plate.",
+   "chip": "WV § 5.0 DMV",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "WV § 5.1",
+   "kind": "recall",
+   "prompt": "If you need more information about point bearing offenses in West Virginia, what should you do?",
+   "options": [
+    "Contact the DMV at 1-800-642-9066",
+    "Check page 20 of the manual for details",
+    "Call your local police department",
+    "Visit the state website for traffic laws"
+   ],
+   "correct_idx": 0,
+   "answer": "Contact the DMV at 1-800-642-9066",
+   "quote": "For more information you may contact the DMV at 1-800-642-9066. The most common point\nbearing offenses are listed on page 20.",
+   "chip": "WV § 5.1 WV Code 17C-14-15",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "WV § 5.1",
+   "kind": "recall",
+   "prompt": "Under what condition can a driver in West Virginia have three points removed from their driving record?",
+   "options": [
+    "By completing an approved eight-hour defensive driving class.",
+    "By taking a defensive driving class before points appear on the record.",
+    "By taking a defensive driving class more than once within 12 months.",
+    "By taking a defensive driving class that is not approved by the DMV."
+   ],
+   "correct_idx": 0,
+   "answer": "By completing an approved eight-hour defensive driving class.",
+   "quote": "You may have three (3) points deducted from your record by completing an approved eight (8)\nhour defensive driving class. Motorists are only eligible for this point reduction once every 12 months.",
+   "chip": "WV § 5.1 WV Code 17C-14-15",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "WV § 5.1",
+   "kind": "recall",
+   "prompt": "Under West Virginia law, which of the following is a valid exception to the use of an electronic communications device while driving?",
+   "options": [
+    "Reporting a fire to the appropriate authorities using an electronic communications device",
+    "Using a phone to send a text message while driving on a highway during a non-emergency situation",
+    "Using a phone to listen to music while driving in a residential area when no passengers are present",
+    "Using a phone to check email while driving during a lunch break when the vehicle is parked in a safe location"
+   ],
+   "correct_idx": 0,
+   "answer": "Reporting a fire to the appropriate authorities using an electronic communications device",
+   "quote": "Use of an electronic communications device to report a fire, traffic crash, serious road hazard, or\nemergency to the appropriate authorities, or use by a law-enforcement officer, firefighter, emergency\nmedical technician, paramedic, or the operator of an authorized emergency vehicle in the performance\nof their official duties are not violations of this law.",
+   "chip": "WV § 5.1 WV Code 17C-14-15",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "WV § 5.1",
+   "kind": "recall",
+   "prompt": "How long does a traffic violation remain on a driver's record in West Virginia according to the DMV point system?",
+   "options": [
+    "Three years from the date of conviction",
+    "Five years from the date of conviction",
+    "Two years from the date of conviction",
+    "One year from the date of conviction"
+   ],
+   "correct_idx": 2,
+   "answer": "Two years from the date of conviction",
+   "quote": "Points remain on your driving record for two (2) years from the conviction date.\nWhen you have six (6) points or more on your record, the DMV will send you a letter of caution, urging\nyou to be careful while driving and obedient of traffic laws.",
+   "chip": "WV § 5.1 WV Code 17C-14-15",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "WV § 6.1",
+   "kind": "recall",
+   "prompt": "Why does the manual describe driving as a privilege in West Virginia?",
+   "options": [
+    "Because it is only available to those who can afford a vehicle",
+    "Because it is a right guaranteed by the state constitution",
+    "Because it carries many responsibilities and must be earned and carefully guarded",
+    "Because it is a temporary permit granted by the Department of Transportation"
+   ],
+   "correct_idx": 2,
+   "answer": "Because it carries many responsibilities and must be earned and carefully guarded",
+   "quote": "FOREWORD\nDriving a motor vehicle in West Virginia is a privilege that carries\nmany responsibilities. This privilege must first be earned and then\ncarefully guarded or it may be lost.\nYour well-being, as well as the safety of the occupants in your vehicle,\ndepends upon your ability to safely operate a motor vehicle.",
+   "chip": "WV § 6.1 FOREWORD",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "WV § 6.1",
+   "kind": "recall",
+   "prompt": "Under what condition can a driver in West Virginia lose their driver's license?",
+   "options": [
+    "If they drive a vehicle that is not registered in their name",
+    "If they fail to complete a driver's education course",
+    "If they fail to continue demonstrating safe driving behavior",
+    "If they do not have insurance on their vehicle"
+   ],
+   "correct_idx": 2,
+   "answer": "If they fail to continue demonstrating safe driving behavior",
+   "quote": "However, the driving privilege can be lost if you do not continue to show you\nare a safe driver. You can lose your driver's license for a short time, a long time, or\na lifetime.",
+   "chip": "WV § 6.1 FOREWORD",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "WV § 1.1",
+   "kind": "recall",
+   "prompt": "What must a driver in West Virginia do if they move to a new address within the state?",
+   "options": [
+    "Inform the U.S. Post Office and assume the DMV will update records automatically.",
+    "Call the DMV within 10 days to report the address change.",
+    "Notify the DMV in writing within 20 days of the address change.",
+    "Update their address on the DMV website within 30 days of moving."
+   ],
+   "correct_idx": 2,
+   "answer": "Notify the DMV in writing within 20 days of the address change.",
+   "quote": "In-State Change of Address\nIf you change your address you are required to notify, in writing, the DMV within 20 days of the\nchange. Failure to do this subjects you to a possible fine or imprisonment.",
+   "chip": "WV § 1.1 First-Time Applicant",
+   "section": "license"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "WV § 1.1",
+   "kind": "recall",
+   "prompt": "What must a person do before applying for a West Virginia driver's license if they have a driver's license from another state?",
+   "options": [
+    "Take a driving test in West Virginia regardless of their current license status",
+    "Confirm they are not under suspension in any other state or jurisdiction",
+    "Pay a $50 fee to the West Virginia Department of Transportation",
+    "Submit a copy of their current driver's license from another state"
+   ],
+   "correct_idx": 1,
+   "answer": "Confirm they are not under suspension in any other state or jurisdiction",
+   "quote": "It is important to confirm that you\nare not under suspension in any other state or jurisdiction before attempting to obtain a driver's license\nin WV.",
+   "chip": "WV § 1.1 First-Time Applicant",
+   "section": "license"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "WV § 8.1",
+   "kind": "recall",
+   "prompt": "What should a driver do to ensure they can see the vehicle behind them when slowing down, changing lanes, or turning?",
+   "options": [
+    "Use the side mirrors exclusively and keep both hands on the dashboard.",
+    "Rest one elbow on the window to better monitor traffic behind.",
+    "Signal early and look over the shoulder before making any lane changes.",
+    "Keep both hands on the steering wheel and avoid resting the elbow in the window."
+   ],
+   "correct_idx": 3,
+   "answer": "Keep both hands on the steering wheel and avoid resting the elbow in the window.",
+   "quote": "Keep both hands on the steering wheel and do not rest your\nelbow in the window.\nThe examiner will direct you during the test while observing whether or not you give the proper signals,\nuse good judgement in traffic, and have the proper regard for pedestrians and traffic control systems.",
+   "chip": "WV § 8.1 Seat Belt",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "WV § 3.0",
+   "kind": "recall",
+   "prompt": "What should a driver do before beginning the test exercises during the driving examination?",
+   "options": [
+    "Wait for the examiner to complete all instructions before doing anything.",
+    "Review the entire manual on their own before the examiner gives instructions.",
+    "Immediately begin the test exercises without asking any questions.",
+    "Ask questions if needed before starting the test exercises."
+   ],
+   "correct_idx": 3,
+   "answer": "Ask questions if needed before starting the test exercises.",
+   "quote": "Instructions\nThe examiner will give you detailed instructions for completing the test exercises and you will be\ngiven the opportunity to ask questions.\nScoring",
+   "chip": "WV § 3.0 Basic Vehicle Control Skills Test",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "WV § 2.0",
+   "kind": "recall",
+   "prompt": "When conducting a Driver Skills Test for a Class E license in West Virginia, what information must be included on the DMV-DT-1 form?",
+   "options": [
+    "The accompanying driver's name, license number, and the vehicle's VIN.",
+    "The driver's name, license or permit number, and the vehicle's tag number and year/make.",
+    "The driver's name, Social Security number, and the examiner's signature and number.",
+    "The vehicle's insurance company and policy number, along with the test date and time."
+   ],
+   "correct_idx": 1,
+   "answer": "The driver's name, license or permit number, and the vehicle's tag number and year/make.",
+   "quote": "DMV-DT-1\nREV 7/2014\nDriver Information Driver Skills Test (Class E)\nName: Last First MI Vehicle Tag Number / State\nDriver License or Permit # Social Sec. # Date of Birth Vehicle Year/Make\nSignature of Examiner Examiner Number Date of Test Insurance Co.",
+   "chip": "WV § 2.0 Curves",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "WV § 1.11",
+   "kind": "recall",
+   "prompt": "Under West Virginia driving laws, how many points are assigned for a violation involving the use of a wireless communication device for talking or texting while driving?",
+   "options": [
+    "6 points",
+    "3 points",
+    "5 points",
+    "2 points"
+   ],
+   "correct_idx": 1,
+   "answer": "3 points",
+   "quote": "VALUES\nFleeing from an Officer 8\nSpeeding in a School Zone 6\nReckless Driving 6\nHit & Run (Leaving the Scene or Failure to Reveal ID) 6\nSpeeding 20mph or More Over the Speed Limit 6\nSpeeding 15mph to 19mph Over the Speed Limit 5\nSpeeding 11mph to 14mph Over the Speed Limit 3\n3 or More Wireless Communication Device\nViolations (Any Combination of Talking and/or Texting) 3\nPassing Violation 3\nFailure to Yield Violation 3\nFailure to Obey Traffic Light 3\nFailure to Obey Stop Sign 3\nHazardous Driving 3\nDriving Left of Center 3\nOFFENSES POINT",
+   "chip": "WV § 1.11 Mandatory Driver's License Revocation",
+   "section": "license"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "WV § 8.3",
+   "kind": "recall",
+   "prompt": "When driving east during sunrise, what is a defensive action to help avoid a crash situation due to too much natural light?",
+   "options": [
+    "Increasing speed to quickly pass the glare zone.",
+    "Using the sun visor and wearing sunglasses to reduce glare.",
+    "Looking directly at the sun to improve visibility.",
+    "Relying solely on high-beam headlights to counteract the brightness."
+   ],
+   "correct_idx": 1,
+   "answer": "Using the sun visor and wearing sunglasses to reduce glare.",
+   "quote": "The proper use of the sun visor, wearing sunglasses, a reduction of speed, and an\nincrease in your alertness would be defensive action. On bright days of summer or winter, sunglasses\nmay also be advisable to reduce the glare from glass and chrome on other vehicles or the glare from\nsnow.",
+   "chip": "WV § 8.3 Light Conditions",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "WV § 8.3",
+   "kind": "recall",
+   "prompt": "When driving at night or in poor visibility conditions, what should a driver do to ensure they can see and be seen by others?",
+   "options": [
+    "Turn on headlights only when it is completely dark outside.",
+    "Keep headlights off unless there is a law enforcement vehicle nearby.",
+    "Turn on headlights as soon as it gets dark or visibility is impaired.",
+    "Use only parking lights when driving in fog or heavy rain."
+   ],
+   "correct_idx": 2,
+   "answer": "Turn on headlights as soon as it gets dark or visibility is impaired.",
+   "quote": "It is the law and a good idea to turn on your headlights, not just your parking\nlights, when it begins to get dark or any time visibility may be impaired (for example, fog, smoke, extreme\ncloudiness).",
+   "chip": "WV § 8.3 Light Conditions",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "WV § 5.3",
+   "kind": "recall",
+   "prompt": "What is true about a driver's blood alcohol concentration (BAC) and the presumption of impairment in West Virginia?",
+   "options": [
+    "A BAC of 0.05 percent or less always means a driver is not impaired, but other factors can still affect driving ability.",
+    "A BAC of less than 0.08 percent cannot result in a license revocation, but it can still lead to legal consequences depending on the situation.",
+    "A BAC of more than 0.05 percent but less than 0.08 percent can be used as evidence that a driver's ability to drive is impaired.",
+    "A BAC of 0.08 percent or more is the only level that can lead to a presumption of driving under the influence, but lower levels may still be considered in some cases."
+   ],
+   "correct_idx": 2,
+   "answer": "A BAC of more than 0.05 percent but less than 0.08 percent can be used as evidence that a driver's ability to drive is impaired.",
+   "quote": "Knowing Your Limits\nIn West Virginia, a BAC of more than 0.05 percent and less than 0.08 percent is relevant evidence to\npresume that a person is driving while his or her ability to drive is impaired. If a driver's BAC is 0.08 percent\nor more, they are presumed to be driving under the influence.",
+   "chip": "WV § 5.3 Knowing Your Limits",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "WV § 5.2",
+   "kind": "recall",
+   "prompt": "What happens to a driver under the age of 21 in West Virginia if any amount of alcohol is found in their system while driving?",
+   "options": [
+    "They will be arrested but not lose their license.",
+    "They will lose their driver's license.",
+    "They will be required to attend a drinking education program.",
+    "They will receive a warning and a fine."
+   ],
+   "correct_idx": 1,
+   "answer": "They will lose their driver's license.",
+   "quote": "West Virginia has a zero tolerance law for drivers\nunder the age of 21 who unwisely and illegally choose to drive with any measurable alcohol in their system.\nThis means that if you are under the age of 21 and any amount of alcohol is found in your system, you\nwill lose your driver's license.",
+   "chip": "WV § 5.2 VALUES",
+   "section": "laws"
+  }
+ ]
+}

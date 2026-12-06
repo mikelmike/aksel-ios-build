@@ -1,0 +1,192 @@
+{
+ "id": "emt",
+ "name": "EMT-Basic Exam Prep",
+ "evalSize": 20,
+ "passPct": 70,
+ "milesGoal": 500,
+ "ui": "tabs",
+ "accent": "C82829",
+ "mock": {
+  "size": 70,
+  "minutes": 120,
+  "weights": {
+   "airway": 14,
+   "cardio": 16,
+   "trauma": 12,
+   "medical": 20,
+   "ops": 8
+  }
+ },
+ "sections": [
+  {
+   "id": "airway",
+   "label": "Airway, Respiration & Ventilation",
+   "core": true,
+   "exam": 14,
+   "color": "C82829"
+  },
+  {
+   "id": "cardio",
+   "label": "Cardiology & Resuscitation",
+   "core": true,
+   "exam": 16,
+   "color": "DC2626"
+  },
+  {
+   "id": "trauma",
+   "label": "Trauma",
+   "core": true,
+   "exam": 12,
+   "color": "D97706"
+  },
+  {
+   "id": "medical",
+   "label": "Medical & OB/GYN",
+   "core": true,
+   "exam": 20,
+   "color": "0284C7"
+  },
+  {
+   "id": "ops",
+   "label": "EMS Operations",
+   "core": true,
+   "exam": 8,
+   "color": "0F766E"
+  }
+ ],
+ "books": [
+  {
+   "id": "ems",
+   "label": "EMS Clinical Reference",
+   "default": true,
+   "prefix": "EMS §"
+  }
+ ],
+ "focus": {
+  "buckets": [
+   {
+    "id": "ems_airway",
+    "label": "NREMT · Airway, Respiration & Ventilation",
+    "sections": [
+     "airway"
+    ],
+    "units": [
+     "EMS § 101 Airway Anatomy, Patency, and Manual Maneuvers",
+     "EMS § 102 Oropharyngeal and Nasopharyngeal Airway Adjuncts",
+     "EMS § 103 Airway Suctioning, Clearing, and Foreign Body Obstruction",
+     "EMS § 104 Respiratory Physiology, Assessment, and Hypoxia",
+     "EMS § 105 Pulse Oximetry, Capnography, and Oxygen Delivery Devices",
+     "EMS § 106 Bag-Valve-Mask Ventilation and Assisted Ventilations",
+     "EMS § 107 CPAP Therapy and Noninvasive Positive Pressure Ventilation",
+     "EMS § 108 Oxygen Cylinders, Regulators, Safety, and Tank Duration Math",
+     "EMS § 109 Tracheostomy Care, Stoma Ventilation, and Special Airways",
+     "EMS § 110 Acute Respiratory Distress and Thoracic Ventilation Compromise"
+    ]
+   },
+   {
+    "id": "ems_cardio",
+    "label": "NREMT · Cardiology & Resuscitation",
+    "sections": [
+     "cardio"
+    ],
+    "units": [
+     "EMS § 111 High-Quality Adult BLS and CPR Mechanics",
+     "EMS § 112 Pediatric and Infant Resuscitation Standards",
+     "EMS § 113 Automated External Defibrillator Operations and Special Situations",
+     "EMS § 114 Acute Coronary Syndromes, Angina, and Myocardial Infarction",
+     "EMS § 115 Prehospital Aspirin and Nitroglycerin Administration",
+     "EMS § 116 Congestive Heart Failure, Pulmonary Edema, and Hypertensive Crisis",
+     "EMS § 117 Aortic Aneurysm, Aortic Dissection, and Peripheral Vascular Emergencies",
+     "EMS § 118 Cerebrovascular Accidents and Prehospital Stroke Assessment",
+     "EMS § 119 Pathophysiology and Classifications of Shock",
+     "EMS § 120 Post-Resuscitation Care, ROSC, and Mechanical Adjuncts"
+    ]
+   },
+   {
+    "id": "ems_trauma",
+    "label": "NREMT · Trauma",
+    "sections": [
+     "trauma"
+    ],
+    "units": [
+     "EMS § 121 Trauma Primary Assessment, XABCDE, and Mechanism of Injury",
+     "EMS § 122 External Hemorrhage Control, Tourniquets, and Hemostatic Dressings",
+     "EMS § 123 Thoracic Trauma: Pneumothorax, Hemothorax, Flail Chest, and Tamponade",
+     "EMS § 124 Traumatic Brain Injury, Intracranial Pressure, and Glasgow Coma Scale",
+     "EMS § 125 Spinal Trauma and Selective Spinal Motion Restriction",
+     "EMS § 126 Soft-Tissue Injuries, Impaled Objects, Amputations, and Eviscerations",
+     "EMS § 127 Thermal, Chemical, Electrical, and Inhalation Burns & Rule of Nines",
+     "EMS § 128 Musculoskeletal Trauma, Splinting, Traction Splints, and Compartment Syndrome",
+     "EMS § 129 Maxillofacial, Ocular, and Neck Trauma",
+     "EMS § 130 Special Trauma Populations: Pediatric, Geriatric, and Pregnant Trauma"
+    ]
+   },
+   {
+    "id": "ems_medical",
+    "label": "NREMT · Medical & OB/GYN",
+    "sections": [
+     "medical"
+    ],
+    "units": [
+     "EMS § 131 Endocrine Emergencies: Hypoglycemia, DKA, and HHS",
+     "EMS § 132 Anaphylaxis and Epinephrine Auto-Injector Administration",
+     "EMS § 133 Respiratory Medical Emergencies: Asthma, COPD, Pneumonia, and PE",
+     "EMS § 134 Neurologic Emergencies: Seizures, Status Epilepticus, and Syncope",
+     "EMS § 135 Toxicology, Opioid Overdose, Naloxone, and Toxidromes",
+     "EMS § 136 Abdominal, Renal, and Hematologic Medical Emergencies",
+     "EMS § 137 Environmental Emergencies: Heat Illness, Hypothermia, Drowning, and Bites",
+     "EMS § 138 Behavioral Emergencies, Excited Delirium, and Crisis Intervention",
+     "EMS § 139 Obstetrics, Normal Delivery, OB Emergencies, and APGAR Scoring",
+     "EMS § 140 Pediatric Assessment Triangle and Pediatric Medical Emergencies"
+    ]
+   },
+   {
+    "id": "ems_ops",
+    "label": "NREMT · EMS Operations",
+    "sections": [
+     "ops"
+    ],
+    "units": [
+     "EMS § 141 EMS Systems, Quality Improvement, and Medical Direction",
+     "EMS § 142 Workforce Safety, Stress Management, and Infection Control",
+     "EMS § 143 Medical-Legal Principles: Consent, Refusal, and Advance Directives",
+     "EMS § 144 HIPAA, Documentation, Mandatory Reporting, and Crime Scenes",
+     "EMS § 145 EMS Communications, Radio Etiquette, and Patient Handoff",
+     "EMS § 146 Lifting, Moving, Body Mechanics, and Patient Packaging",
+     "EMS § 147 Ambulance Operations, Emergency Driving, and Highway Scene Safety",
+     "EMS § 148 Vehicle Extrication, Technical Rescue, and Air Medical LZ Operations",
+     "EMS § 149 Hazardous Materials Response and CBRNE Operations",
+     "EMS § 150 National Incident Management System (ICS) and START / JumpSTART Triage"
+    ]
+   }
+  ]
+ },
+ "strings": {
+  "exam_name": "the NREMT EMT-Basic cognitive exam",
+  "unit": "pts",
+  "unit_long": "points",
+  "mascot": "🚑",
+  "setup_title": "Aksel",
+  "setup_tagline": "Every answer shows the standard it comes from.",
+  "setup_sub": "Offline, private, and account-free prep for the NREMT EMT-Basic cognitive exam — every answer carries a clinical reference receipt and a worked rationale.",
+  "settings_sub": "EMT-Basic settings — goal, build info, reset",
+  "goal_unit": "questions",
+  "setup_coverage": "All 5 NREMT domains: airway/respiration/ventilation, cardiology & resuscitation, trauma, medical & OB/GYN, and EMS operations. Every answer carries a reference receipt and worked rationale.",
+  "scope_prompt": "What are you testing for? — tap off what you don't need",
+  "scope_label": "Domains",
+  "doc_desc": "50-unit EMS Clinical Reference (EMS § 101-150)",
+  "share_pitch": "Offline NREMT EMT-Basic prep. Clinical scenarios with receipts and worked rationales. No account, no ads, works fully offline.",
+  "pass_sub": "that's the real bar. One step closer to certification.",
+  "goal_line": "$goal cards today — keep the streak alive",
+  "manual_prompt": "The clinical reference text itself — the standard behind every answer",
+  "manual_hint": "or search the clinical reference",
+  "explain_title": "Worked rationale:",
+  "wrong_says": "The answer:",
+  "flashcards": "Flashcards",
+  "ask": "Ask",
+  "disclaimer": "This app is an independent educational study aid and does NOT represent a government entity or the NREMT. Educational exam-prep content only — not clinical or medical advice.",
+  "sources": "https://www.ems.gov/education/\nhttps://www.nhtsa.gov/road-safety/emergency-medical-services",
+  "footer_disclaimer": "Independent EMT-Basic study aid · Not affiliated with NREMT or NHTSA",
+  "terms": "This app is an independent educational study aid and does NOT represent a government entity or the NREMT. Educational exam-prep content only — not clinical or medical advice.\n\nPublic Reference Sources:\nhttps://www.ems.gov/education/\nhttps://www.nhtsa.gov/road-safety/emergency-medical-services"
+ }
+}

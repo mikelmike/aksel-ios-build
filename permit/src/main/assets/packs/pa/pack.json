@@ -1,0 +1,97 @@
+{
+ "id": "permit",
+ "name": "Permit Prep",
+ "evalSize": 10,
+ "passPct": 83,
+ "milesGoal": 800,
+ "mock": {
+  "size": 18,
+  "minutes": 0
+ },
+ "sections": [
+  {
+   "id": "laws",
+   "label": "Traffic laws",
+   "core": true,
+   "exam": 6,
+   "color": "58A6FF"
+  },
+  {
+   "id": "signs",
+   "label": "Signs & signals",
+   "core": true,
+   "exam": 27,
+   "color": "4ECDC4"
+  },
+  {
+   "id": "rules",
+   "label": "Rules of the road",
+   "core": true,
+   "exam": 11,
+   "color": "C77DFF"
+  },
+  {
+   "id": "driver",
+   "label": "The driver",
+   "core": true,
+   "exam": 26,
+   "color": "FF8C5A"
+  },
+  {
+   "id": "conditions",
+   "label": "Conditions",
+   "core": false,
+   "exam": 1,
+   "color": "7FD4F2"
+  },
+  {
+   "id": "vehicle",
+   "label": "Vehicle & teen GDL",
+   "core": true,
+   "exam": 4,
+   "color": "66D9A3"
+  },
+  {
+   "id": "license",
+   "label": "License & points",
+   "core": false,
+   "exam": 15,
+   "color": "F48FB1"
+  }
+ ],
+ "books": [
+  {
+   "id": "pa",
+   "label": "PA handbook",
+   "title": "Pennsylvania Driver's Manual (PUB 95)",
+   "sub": "official PennDOT",
+   "asset": "packs/pa/manuals/pa_drivers_manual.pdf",
+   "prefix": "PA §"
+  },
+  {
+   "id": "text",
+   "label": "Handbook text",
+   "default": true,
+   "prefix": "PA §"
+  }
+ ],
+ "strings": {
+  "exam_name": "the PennDOT test",
+  "unit": "mi",
+  "unit_long": "miles",
+  "mascot": "🚗",
+  "setup_title": "Aksel",
+  "setup_tagline": "Every answer shows the official rule it comes from.",
+  "setup_sub": "Study offline for the Pennsylvania permit test. Right or wrong, every answer shows the exact handbook rule it comes from — and if the handbook doesn't say it, the app tells you straight.",
+  "setup_coverage": "The Pennsylvania permit test — signs, traffic laws, safe driving, teen GDL rules, and license penalties.",
+  "scope_prompt": "What are you testing for? — tap off what you don't need",
+  "scope_label": "Topics",
+  "doc_desc": "Pennsylvania driver handbook text",
+  "share_pitch": "Offline Pennsylvania permit-test prep. Every answer shows the exact handbook quote it came from. No account, no ads, works fully offline.",
+  "terms": "Aksel is a study aid, not legal advice. Answers quote the bundled Pennsylvania driver handbook — laws change, so verify against the current official handbook before test day. Scores are self-reported; passing here doesn't guarantee passing the real exam. No warranty.",
+  "pass_sub": "that's the real bar. One step closer to the license.",
+  "goal_line": "$goal cards today — the road keeps rolling",
+  "manual_prompt": "The handbook text itself — the source behind every answer",
+  "manual_hint": "or search the handbook text"
+ }
+}

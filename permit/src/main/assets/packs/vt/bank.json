@@ -1,0 +1,1017 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "vt_driver_handbook",
+ "sections": {
+  "conditions": 12,
+  "laws": 10,
+  "rules": 13,
+  "signs": 2,
+  "vehicle": 14,
+  "license": 8
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "VT § 6.0",
+   "kind": "recall",
+   "prompt": "Which of the following is a Vermont state holiday observed on a Monday?",
+   "options": [
+    "Martin Luther King, Jr. Day",
+    "Independence Day",
+    "Veterans' Day",
+    "Bennington Battle Day"
+   ],
+   "correct_idx": 0,
+   "answer": "Martin Luther King, Jr. Day",
+   "quote": "VERMONT STATE HOLIDAYS\nNew Year's Day January 1st\nMartin Luther King, Jr. Day 3rd Monday in January\nPresidents' Day 3rd Monday in February\nTown Meeting Day 1st Tuesday in March",
+   "chip": "VT § 6.0 Manual excerpt 1",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "VT § 5.0",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in Vermont, which of the following is a valid form of proof for identity and date of birth?",
+   "options": [
+    "A social security card with the applicant's name and date of birth",
+    "A valid passport that includes the applicant's full name and date of birth",
+    "A school transcript that lists the applicant's name and birth date",
+    "A utility bill showing the applicant's current address and date of birth"
+   ],
+   "correct_idx": 1,
+   "answer": "A valid passport that includes the applicant's full name and date of birth",
+   "quote": "If your name is different than what's indicated on your documents, you must provide\nproof of legal change (marriage certificate, divorce decree, court order, etc.)\nIdentity and date of birth:\nMust provide one of the following:",
+   "chip": "VT § 5.0 Chapter 3",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "VT § 3.0",
+   "kind": "recall",
+   "prompt": "When practicing driving with a Learner's Permit, what should a new driver focus on first?",
+   "options": [
+    "Driving on busy roads with heavy traffic",
+    "Focusing on parallel parking techniques first",
+    "Learning to drive at high speeds immediately",
+    "Practicing driving with hands in the proper position"
+   ],
+   "correct_idx": 3,
+   "answer": "Practicing driving with hands in the proper position",
+   "quote": "Practice driving with your hands in the proper position. If you look at the steering\nwheel as the face of a clock, a 9 and 3 or an 8 and 4 position is recommended.",
+   "chip": "VT § 3.0 HOW TO DRIVE SAFELY",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "VT § 2.0",
+   "kind": "recall",
+   "prompt": "When backing out of a driveway, what should a driver be especially watchful for?",
+   "options": [
+    "Signs indicating a school zone",
+    "Other vehicles turning into the driveway",
+    "Children who may be playing behind the vehicle",
+    "Pedestrians crossing the street ahead of the vehicle"
+   ],
+   "correct_idx": 2,
+   "answer": "Children who may be playing behind the vehicle",
+   "quote": "Children\nmay run behind or be playing behind your vehicle.",
+   "chip": "VT § 2.0 Children at Play",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "VT § 2.0",
+   "kind": "recall",
+   "prompt": "When walking on a road without sidewalks at dusk, which action should you take to stay safe?",
+   "options": [
+    "Walk on the right side of the road with your back to traffic and carry a flashlight.",
+    "Walk on the left side of the road facing traffic and wear light-colored or reflective clothing.",
+    "Walk on the left side of the road facing traffic and avoid wearing any reflective clothing.",
+    "Walk on the right side of the road with your back to traffic and wear dark clothing."
+   ],
+   "correct_idx": 1,
+   "answer": "Walk on the left side of the road facing traffic and wear light-colored or reflective clothing.",
+   "quote": "If\nthere are no sidewalks, you should walk as far as possible to the left side of the road\nfacing traffic.\nUse crosswalks. The main purpose of crosswalks is to encourage pedestrians to cross\nonly at certain locations where crossings can be made safely.",
+   "chip": "VT § 2.0 Children at Play",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "VT § 8.0",
+   "kind": "recall",
+   "prompt": "What must a driver ensure about the vehicle before taking the road test in Vermont?",
+   "options": [
+    "The vehicle must have a working radio and air conditioning.",
+    "The vehicle must have functional safety belts installed.",
+    "The vehicle must have a special license plate for road tests.",
+    "The vehicle must have a backup camera installed."
+   ],
+   "correct_idx": 1,
+   "answer": "The vehicle must have functional safety belts installed.",
+   "quote": "No\nroad test will be given in a vehicle that does not have safety belts. Emergency/parking\nbrakes must be adequate to hold the vehicle in neutral on any grade on which it is\noperated, both with the vehicle headed uphill or downhill.",
+   "chip": "VT § 8.0 Windshield & Visibility",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "VT § 8.0",
+   "kind": "recall",
+   "prompt": "What must a driver do if they fail a road test in Vermont?",
+   "options": [
+    "Wait at least one week before taking another test.",
+    "Wait at least one month before taking another test.",
+    "Wait at least one year before taking another test.",
+    "Wait at least one day before taking another test."
+   ],
+   "correct_idx": 0,
+   "answer": "Wait at least one week before taking another test.",
+   "quote": "If you fail the road test for any reason, you must wait at least one week before\ntaking another test. If you fail a road test three times, a minimum waiting period of\none month is required.",
+   "chip": "VT § 8.0 Windshield & Visibility",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "VT § 8.0",
+   "kind": "recall",
+   "prompt": "Under what condition is a rental vehicle acceptable for a road test in Vermont?",
+   "options": [
+    "If the rental company agrees to share responsibility with the applicant and the vehicle is registered in the state.",
+    "If the rental company provides a letter accepting full responsibility for the road test.",
+    "If the rental vehicle has valid insurance coverage and is not displaying any special license plates.",
+    "If the rental vehicle is less than five years old and has passed a recent safety inspection."
+   ],
+   "correct_idx": 1,
+   "answer": "If the rental company provides a letter accepting full responsibility for the road test.",
+   "quote": "Rental vehicles may not be used for road tests unless the rental company provides a\nletter accepting full responsibility if the applicant takes the road test in the rental vehicle.\nVehicles that are displaying dealer registration are not acceptable unless you are an\nimmediate family member of the dealership.",
+   "chip": "VT § 8.0 Windshield & Visibility",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "VT § 6.1",
+   "kind": "recall",
+   "prompt": "What must a driver do if they want to have their permit reinstated after it has been suspended?",
+   "options": [
+    "Pay any additional fees required by the DMV.",
+    "Provide a letter of recommendation from a licensed driver.",
+    "Attend a mandatory driving course within 30 days.",
+    "Submit a new application without mentioning the suspension."
+   ],
+   "correct_idx": 0,
+   "answer": "Pay any additional fees required by the DMV.",
+   "quote": "Additional fees will be due to\nDMV in order to be reinstated.\n23 V.S.A.",
+   "chip": "VT § 6.1 Green Mtn Mall,",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "VT § 5.1",
+   "kind": "recall",
+   "prompt": "When may a driver legally cross railroad tracks after coming to a full stop at a rail crossing?",
+   "options": [
+    "Only if the driver sees a train approaching from either direction.",
+    "After waiting for at least 30 seconds at the stop line.",
+    "As soon as the vehicle comes to a complete stop, regardless of signals.",
+    "When it is safe to do so, as indicated by railroad warning signals."
+   ],
+   "correct_idx": 3,
+   "answer": "When it is safe to do so, as indicated by railroad warning signals.",
+   "quote": "After bringing the vehicle to a full STOP\nwhen required in the above cases, the motor\nvehicle may be driven across the tracks\nwhen it is safe to do so. NOTE: Pedestrians, bicyclists, and moped riders also must\nobserve railroad warning signals and may not cross railroad tracks until it is safe to do\nso.",
+   "chip": "VT § 5.1 Bicycles",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "VT § 5.1",
+   "kind": "recall",
+   "prompt": "When a driver comes to a full stop at an intersection, what should they do before proceeding?",
+   "options": [
+    "Assume pedestrians will yield to the vehicle.",
+    "Look only in the direction of oncoming traffic.",
+    "Signal other drivers to move out of the way.",
+    "Check for pedestrians who may be crossing the street."
+   ],
+   "correct_idx": 3,
+   "answer": "Check for pedestrians who may be crossing the street.",
+   "quote": "Many crashes are the result of pedestrians not paying attention to or entering traffic\ncarelessly, while other crashes are caused by drivers who fail to yield the right-of-way or\ndo not use caution when pedestrians are present.",
+   "chip": "VT § 5.1 Bicycles",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "VT § 1.1",
+   "kind": "recall",
+   "prompt": "What resource is recommended for studying for the Learner's Permit test in Vermont?",
+   "options": [
+    "A driving app from another state",
+    "A local driving school",
+    "DriveVermont",
+    "A printed manual from the DMV"
+   ],
+   "correct_idx": 2,
+   "answer": "DriveVermont",
+   "quote": "DriveVermont to learn the rules of the road and\nhow to drive safely while you study for your\nLearner's Permit test. You can also find out\nwhat you need to know before you take your\nwritten or road test.",
+   "chip": "VT § 1.1 Learner's Permit test",
+   "section": "license"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "VT § 3.1",
+   "kind": "recall",
+   "prompt": "When preparing to make a left turn at an intersection, what should a driver do to ensure the vehicle behind understands their intention to turn?",
+   "options": [
+    "Move suddenly from the right lane to the left lane to position for the turn.",
+    "Position your vehicle within one foot of the centerline immediately upon arriving at the intersection.",
+    "Signal 3 to 5 seconds in advance to warn others of your intention to turn.",
+    "Check the side view mirror to see if the vehicle behind is following too closely."
+   ],
+   "correct_idx": 2,
+   "answer": "Signal 3 to 5 seconds in advance to warn others of your intention to turn.",
+   "quote": "Upon approaching an intersection at which you wish to make a left turn, you must\nsignal 3 to 5 seconds in advance to warn others of your intention to\nturn. Then as you gradually slow down, check the rear view mirror to\nsee that the driver of the vehicle behind you has understood your\nsignal.",
+   "chip": "VT § 3.1 Left Turns",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "VT § 8.1",
+   "kind": "recall",
+   "prompt": "What factor most directly affects the distance a vehicle travels from the moment a driver sees danger until the brakes are applied?",
+   "options": [
+    "The speed at which the vehicle is traveling",
+    "The type of vehicle being driven",
+    "The color of the traffic signal",
+    "The time of day when driving occurs"
+   ],
+   "correct_idx": 0,
+   "answer": "The speed at which the vehicle is traveling",
+   "quote": "The higher the driving speed, the further the\nvehicle will travel before the driver is able to apply the brakes. The distance your vehicle\ntravels from the time the brakes are applied to the time that the\nvehicle is brought to a stop is called braking distance.",
+   "chip": "VT § 8.1 Braking & ABS",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "VT § 8.1",
+   "kind": "recall",
+   "prompt": "When must a driver use a turn signal before making a turn or changing lanes?",
+   "options": [
+    "As soon as the driver decides to turn or change lanes",
+    "At least 100 feet before making a turn or changing lanes",
+    "After the driver has already begun turning or changing lanes",
+    "Only when other drivers are visible in the rearview mirror"
+   ],
+   "correct_idx": 1,
+   "answer": "At least 100 feet before making a turn or changing lanes",
+   "quote": "Signals\nThe law states that a driver must use a turn signal not less than 100 feet before making\na turn or changing lanes. Signaling three to five seconds before any of these actions\ncovers this requirement.",
+   "chip": "VT § 8.1 Braking & ABS",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "VT § 6.2",
+   "kind": "recall",
+   "prompt": "When applying for a corrected Driver's License in Vermont due to a name change, what must you bring with you to the DMV?",
+   "options": [
+    "A letter from the Social Security Administration confirming your eligibility for an SSN",
+    "A copy of your birth certificate with your new name",
+    "A W-2 form showing your new name and Social Security number",
+    "Your updated Social Security card with your new name"
+   ],
+   "correct_idx": 3,
+   "answer": "Your updated Social Security card with your new name",
+   "quote": "You must bring your updated Social Security card with you when applying for a\ncorrected Driver's License or ID card in your new name. For information on how to do\nthis, visit socialsecurity.gov.",
+   "chip": "VT § 6.2 Social Security Information",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "VT § 6.2",
+   "kind": "recall",
+   "prompt": "What must a temporary foreign national not authorized for employment do to obtain a Vermont driver's license?",
+   "options": [
+    "Submit a completed application and pay the full fee upfront in order to begin the process of obtaining a driver's license",
+    "Provide a valid passport and proof of address in Vermont to confirm eligibility for a driver's license",
+    "Attend an in-person interview at the Vermont DMV office to complete the application process for a driver's license",
+    "Present documentation from the Social Security Administration verifying they do not have an SSN"
+   ],
+   "correct_idx": 3,
+   "answer": "Present documentation from the Social Security Administration verifying they do not have an SSN",
+   "quote": "Foreign Nationals\nIf you are a temporary foreign national not authorized for employment, you are\nrequired to present documentation from Social Security Administration verifying you do\nnot have an SSN. Vermont DMV will verify your USCIS number.",
+   "chip": "VT § 6.2 Social Security Information",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "VT § 5.2",
+   "kind": "recall",
+   "prompt": "How does alcohol affect a driver's ability to feel speed while driving?",
+   "options": [
+    "Alcohol has no effect on a driver's perception of speed.",
+    "Alcohol helps a driver better estimate their speed.",
+    "Alcohol increases a driver's sensitivity to speed.",
+    "Alcohol can make a driver less aware of how fast they are going."
+   ],
+   "correct_idx": 3,
+   "answer": "Alcohol can make a driver less aware of how fast they are going.",
+   "quote": "Feelings (Senses) - Your feelings are suppressed; you don't feel speed so you won't\nrealize that you could be speeding.\nReaction time - It will take you longer to react and move your foot from the gas pedal\nto the brake.",
+   "chip": "VT § 5.2 Manual excerpt 3",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "VT § 1.2",
+   "kind": "recall",
+   "prompt": "What is a violation that could occur when someone applies for a driver's permit in Vermont?",
+   "options": [
+    "Providing a false address on the application form",
+    "Failing to complete the vision test during the application process",
+    "Not paying the required application fee at the time of submission",
+    "Using a name that is not the applicant's own in the application"
+   ],
+   "correct_idx": 3,
+   "answer": "Using a name that is not the applicant's own in the application",
+   "quote": "any other type of vehicle or vessel by false representation, or who uses an assumed name\nor name not his or her own in an application for Driver's License, or Learner's Permit or\nin an application for non-driver identification card, or in an application for motor vehicle",
+   "chip": "VT § 1.2 Applicant By False Representation",
+   "section": "license"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "VT § 3.1",
+   "kind": "recall",
+   "prompt": "When preparing to make a right turn, what should a driver do to signal their intention to other drivers?",
+   "options": [
+    "Signal 3 to 5 seconds in advance to warn others of your intention to turn.",
+    "Signal only if there are vehicles behind you in the lane.",
+    "Signal after slowing down to ensure you are not speeding during the turn.",
+    "Signal immediately before beginning the turn to avoid confusion."
+   ],
+   "correct_idx": 0,
+   "answer": "Signal 3 to 5 seconds in advance to warn others of your intention to turn.",
+   "quote": "Upon approaching an intersection at which you wish to make a left turn, you must\nsignal 3 to 5 seconds in advance to warn others of your intention to\nturn. Then as you gradually slow down, check the rear view mirror to\nsee that the driver of the vehicle behind you has understood your\nsignal.",
+   "chip": "VT § 3.1 Left Turns",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "VT § 3.2",
+   "kind": "recall",
+   "prompt": "When should a driver increase their following distance beyond the 4-second rule?",
+   "options": [
+    "When there are no other vehicles on the road",
+    "When the driver is in a hurry to reach their destination",
+    "When driving in poor road conditions or when visibility is limited",
+    "When the vehicle in front is traveling at a slower speed"
+   ],
+   "correct_idx": 2,
+   "answer": "When driving in poor road conditions or when visibility is limited",
+   "quote": "However, if you are driving in poor\nroad conditions, when visibility is poor or driving at higher speeds, you should allow\nmore than four seconds of following distance. The distance between your vehicle and the\nvehicle in front of you should be determined by speed and existing conditions.",
+   "chip": "VT § 3.2 Right Turns",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "VT § 3.2",
+   "kind": "recall",
+   "prompt": "When making a right turn at an intersection in Vermont, what should a driver do immediately before starting the turn?",
+   "options": [
+    "Keep close to the left side of the road while turning.",
+    "Check the mirror and center the vehicle in your lane before starting the turn.",
+    "Search the intersection left, front, right, and quickly left again just before starting your turn.",
+    "Turn into the nearest lane only if there are three or more lanes going in your direction."
+   ],
+   "correct_idx": 2,
+   "answer": "Search the intersection left, front, right, and quickly left again just before starting your turn.",
+   "quote": "Search the intersection left, front, right and quickly left again just before starting your\nturn.\nKeep close to right while turning.",
+   "chip": "VT § 3.2 Right Turns",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "VT § 8.2",
+   "kind": "recall",
+   "prompt": "What should a driver do if the ABS warning light remains on after starting the vehicle?",
+   "options": [
+    "Ignore the light since it is normal for it to stay on after starting.",
+    "Continue driving but be aware that the ABS system is not functioning.",
+    "Turn off the vehicle and restart it to reset the ABS system.",
+    "Immediately pull over and have the ABS system inspected by a mechanic."
+   ],
+   "correct_idx": 1,
+   "answer": "Continue driving but be aware that the ABS system is not functioning.",
+   "quote": "Note: If your ABS light stays on after you begin to drive, your vehicle's ABS system is\nnot working. However, the vehicle does still have brakes.\nReduced Visibility",
+   "chip": "VT § 8.2 How to Avoid Skidding",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "VT § 8.2",
+   "kind": "recall",
+   "prompt": "You are driving on a slippery road and need to slow down. What is the correct action to take?",
+   "options": [
+    "Rapidly press and release the brake pedal to slow down quickly.",
+    "Shift into a higher gear and increase speed to prevent skidding.",
+    "Take your foot off the gas pedal and gently apply steady pressure to the brakes.",
+    "Sudden braking and quickly turning the steering wheel to maintain control."
+   ],
+   "correct_idx": 2,
+   "answer": "Take your foot off the gas pedal and gently apply steady pressure to the brakes.",
+   "quote": "To slow down on a slippery road, you should take\nyour foot off the gas pedal to lower your speed and help keep your vehicle under control.\nIf you need to slow down more, gently \"squeeze\" your brakes with a slow, steady\npressure.",
+   "chip": "VT § 8.2 How to Avoid Skidding",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "VT § 8.2",
+   "kind": "recall",
+   "prompt": "If your vehicle begins to skid, what should you do first to help regain control?",
+   "options": [
+    "Hold the steering wheel steady and wait for the skid to stop on its own.",
+    "Steer in the direction you want the vehicle to go.",
+    "Hit the brakes hard to stop the skid immediately.",
+    "Turn the steering wheel in the opposite direction of the skid."
+   ],
+   "correct_idx": 1,
+   "answer": "Steer in the direction you want the vehicle to go.",
+   "quote": "Steer in the direction you want the vehicle to go.\nYou might have to steer left and right a few times to get your vehicle completely\nunder control.",
+   "chip": "VT § 8.2 How to Avoid Skidding",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "VT § 6.3",
+   "kind": "recall",
+   "prompt": "When applying for a Vermont Driver's License, which of the following is an acceptable way to prove your current street address?",
+   "options": [
+    "A post office box number as your primary residential address.",
+    "A utility bill that lists the service address.",
+    "A receipt for a package delivered to a post office box.",
+    "A letter from a friend confirming your address in Vermont."
+   ],
+   "correct_idx": 1,
+   "answer": "A utility bill that lists the service address.",
+   "quote": "If mail is not received at the street address, provide any two (2) of the following which\nshow street address:\nUtility bill (must list service address).\nProperty tax bill with physical location.",
+   "chip": "VT § 6.3 Vermont Residency & Current Address",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "VT § 6.3",
+   "kind": "recall",
+   "prompt": "What must a Vermont driver's permit applicant provide if they reside with others and do not receive mail at their street address?",
+   "options": [
+    "Proof of a Vermont utility bill in their name showing their current address and account number.",
+    "A notarized statement from a neighbor verifying their current Vermont address for at least six months.",
+    "A copy of their most recent federal tax return filed with the IRS.",
+    "A completed Vermont Residency Certification form submitted with the application."
+   ],
+   "correct_idx": 3,
+   "answer": "A completed Vermont Residency Certification form submitted with the application.",
+   "quote": "If the applicant resides with others and gets no mail at their street address:\nCompleted Vermont Residency Certification and submit with application.\nU.S.",
+   "chip": "VT § 6.3 Vermont Residency & Current Address",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "VT § 5.3",
+   "kind": "recall",
+   "prompt": "What should a driver do if they plan to drink alcohol and need to get home safely?",
+   "options": [
+    "Call a friend who is also planning to drink and ask them to drive, believing that they will remain sober enough to operate the vehicle safely.",
+    "Ignore the potential risks of drinking and assume that they will be able to drive home without any issues, even after consuming alcohol.",
+    "Make sure a designated driver agrees not to drink and is responsible for getting others home safely.",
+    "Drink alcohol and then attempt to drive home, assuming that their judgment will not be impaired."
+   ],
+   "correct_idx": 2,
+   "answer": "Make sure a designated driver agrees not to drink and is responsible for getting others home safely.",
+   "quote": "A designated driver\nagrees not to drink or use other drugs, and is responsible for getting the others home\nsafely.\nCall a parent, or other responsible person to arrange a safe ride home.",
+   "chip": "VT § 5.3 Other Drugs",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "VT § 5.3",
+   "kind": "recall",
+   "prompt": "What is a direct consequence of being convicted of driving under the influence of drugs in Vermont?",
+   "options": [
+    "You will be required to attend a drug rehabilitation program.",
+    "Your driver's license will be suspended.",
+    "You will be placed on probation for one year.",
+    "You will be fined $500 and receive a warning."
+   ],
+   "correct_idx": 1,
+   "answer": "Your driver's license will be suspended.",
+   "quote": "If you are convicted of DUI or driving after taking drugs, your license will be\nsuspended. You must pay a large fine, lawyer fees, pay for an alcohol education class,\nyou may go to jail and your insurance will increase.",
+   "chip": "VT § 5.3 Other Drugs",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "VT § 1.3",
+   "kind": "recall",
+   "prompt": "What document is required for a Vermont driver's permit application if the applicant's name on the license will differ from the name on their primary source document?",
+   "options": [
+    "A valid, unexpired passport issued by any country and accompanied by a notarized statement confirming the name change",
+    "A notarized statement explaining the name change and signed by a licensed attorney or official from the applicant's home state",
+    "A birth certificate issued by the applicant's home state that includes a legal name change endorsement from a court or government agency",
+    "Evidence of the name change from a court, governmental body, or other entity as determined by the Commissioner"
+   ],
+   "correct_idx": 3,
+   "answer": "Evidence of the name change from a court, governmental body, or other entity as determined by the Commissioner",
+   "quote": "mechanism permitted by State law or regulation), evidence of the name change\nthrough the presentation of documents issued by a court, governmental body or other\nentity as determined by the Commissioner is required. DMV will maintain copies of",
+   "chip": "VT § 1.3 Manual excerpt 4",
+   "section": "license"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "VT § 1.3",
+   "kind": "recall",
+   "prompt": "When applying for an Enhanced Driver's License (EDL) in Vermont, what additional documentation is required beyond proof of identity, Social Security Number, and Vermont residency?",
+   "options": [
+    "A photocopy of a valid passport",
+    "A birth certificate from another state",
+    "A notarized statement of residency",
+    "Proof of U.S. Citizenship"
+   ],
+   "correct_idx": 3,
+   "answer": "Proof of U.S. Citizenship",
+   "quote": "citizens returning from Canada, Mexico, the Caribbean, or Bermuda, by land or\nsea, are required to present a U.S. Passport, U.S. Passport Card or an Enhanced Driver's\nLicense (EDL). An EDL requires proof of US Citizenship in addition to proof of Identity,\nSSN and Vermont Residency.",
+   "chip": "VT § 1.3 Manual excerpt 4",
+   "section": "license"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "VT § 3.3",
+   "kind": "recall",
+   "prompt": "When driving in Vermont, under what condition must a driver reduce their speed to ensure safety?",
+   "options": [
+    "When driving on a clear, straight road with no traffic",
+    "When driving through a construction zone",
+    "When driving on a highway with no posted speed limit",
+    "When driving during daylight hours on a rural road"
+   ],
+   "correct_idx": 1,
+   "answer": "When driving through a construction zone",
+   "quote": "At intersections, on curves, in heavy traffic, through\nconstruction zones, during bad weather, and when pedestrians or bicyclists are present,\nyou must drive at a speed that is safe for the driving conditions. Many crashes are caused\nby driving too fast for conditions.",
+   "chip": "VT § 3.3 Follow These Steps for Four-Second Safety Spacing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "VT § 3.3",
+   "kind": "recall",
+   "prompt": "You are following another vehicle on a road. The vehicle ahead is passing a parked car. When should you start counting seconds to check your following distance?",
+   "options": [
+    "Start counting as the rear of the vehicle ahead passes the parked car.",
+    "Start counting when the front of the vehicle ahead reaches the parked car.",
+    "Start counting when you reach the parked car.",
+    "Start counting as soon as you see the vehicle ahead begin to move."
+   ],
+   "correct_idx": 0,
+   "answer": "Start counting as the rear of the vehicle ahead passes the parked car.",
+   "quote": "Start counting seconds as the rear of that vehicle passes the checkpoint.",
+   "chip": "VT § 3.3 Follow These Steps for Four-Second Safety Spacing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "VT § 8.3",
+   "kind": "recall",
+   "prompt": "When driving at night at 40 miles per hour with low beam headlights, what is the primary risk described in the manual?",
+   "options": [
+    "You may not be able to stop in time to avoid a collision because you cannot see far enough ahead.",
+    "You can rely on your daytime running lights to see clearly enough for safe driving.",
+    "You are required to use high beam headlights to see farther ahead.",
+    "You are allowed to drive without headlights if there are no other vehicles on the road."
+   ],
+   "correct_idx": 0,
+   "answer": "You may not be able to stop in time to avoid a collision because you cannot see far enough ahead.",
+   "quote": "This means\nthat you cannot see far enough ahead to stop in the space you can see, and you may not\nbe able to avoid a collision.",
+   "chip": "VT § 8.3 Daytime Driving",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "VT § 8.3",
+   "kind": "recall",
+   "prompt": "Under what condition should a driver in Vermont always use at least their low beam headlights during the daytime?",
+   "options": [
+    "When driving in conditions where visibility is reduced by snow, rain, or fog",
+    "When driving behind a vehicle that has its hazard lights on and no other lights are on",
+    "When driving in residential areas between 7:00 AM and 7:00 PM and there is no sunlight",
+    "When driving on highways with speed limits above 55 mph and no other vehicles are present"
+   ],
+   "correct_idx": 0,
+   "answer": "When driving in conditions where visibility is reduced by snow, rain, or fog",
+   "quote": "Remember, when snow, rain, and fog limit visibility you must turn your headlights on.\nThe best practice is to always drive with at least your low beam headlights on, even in\nthe daytime.",
+   "chip": "VT § 8.3 Daytime Driving",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "VT § 8.3",
+   "kind": "recall",
+   "prompt": "When driving at night and approaching an oncoming vehicle, what should a driver do to avoid being blinded by the oncoming headlights?",
+   "options": [
+    "Look ahead toward the right edge of the highway until the bright lights have passed.",
+    "Turn on high beams to signal the other driver to dim their lights.",
+    "Speed up to reduce the time spent in the glare of the oncoming headlights.",
+    "Stare directly at the oncoming headlights to get a better view of the road."
+   ],
+   "correct_idx": 0,
+   "answer": "Look ahead toward the right edge of the highway until the bright lights have passed.",
+   "quote": "Approaching Headlights\nIf you look directly at oncoming lights, you could be blinded for several seconds. To\navoid being temporarily blinded, you should look ahead towards the right edge of the\n\nhighway until the bright lights have gone by and your vision has returned to normal.",
+   "chip": "VT § 8.3 Daytime Driving",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "VT § 6.4",
+   "kind": "recall",
+   "prompt": "If you move to Vermont and already have a valid driver's license from another state, how long do you have to obtain a Vermont driver's license?",
+   "options": [
+    "You must obtain a Vermont license within 30 days of moving into the state.",
+    "You must obtain a Vermont license within 90 days of moving into the state.",
+    "You must obtain a Vermont license within 60 days of moving into the state.",
+    "You must obtain a Vermont license within 10 days of moving into the state."
+   ],
+   "correct_idx": 2,
+   "answer": "You must obtain a Vermont license within 60 days of moving into the state.",
+   "quote": "A person who has moved into the state from another jurisdiction with a\nvalid license from that state shall obtain a Vermont license within 60 days of moving into\nthe state.\nIn accordance with state and federal law, any person holding a commercial driver's\nlicense from another state must transfer their commercial driver's license within 30 days\nof establishing residency in Vermont.",
+   "chip": "VT § 6.4 Licenses",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "VT § 5.4",
+   "kind": "recall",
+   "prompt": "What is a sign that a driver may be experiencing drowsy driving?",
+   "options": [
+    "Driving with both hands on the wheel at all times",
+    "Maintaining a steady speed throughout the trip",
+    "Having problems focusing or keeping your eyes open",
+    "Listening to loud music to stay alert"
+   ],
+   "correct_idx": 2,
+   "answer": "Having problems focusing or keeping your eyes open",
+   "quote": "Some signs of drowsy driving are:\n\nHaving problems focusing or keeping your eyes open\nYawning repeatedly",
+   "chip": "VT § 5.4 Fatigue & Sleep",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "VT § 5.4",
+   "kind": "recall",
+   "prompt": "What should a driver do if they feel drowsy while driving?",
+   "options": [
+    "Drink a cup of coffee and continue driving.",
+    "Find a safe place to pull over and stop.",
+    "Open the window and turn up the radio to stay alert.",
+    "Try to stay awake by talking to a passenger."
+   ],
+   "correct_idx": 1,
+   "answer": "Find a safe place to pull over and stop.",
+   "quote": "If you become drowsy while you're on the road, find a\nsafe place to pull over and stop. Opening your window and turning up your radio will not\nkeep you awake.",
+   "chip": "VT § 5.4 Fatigue & Sleep",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "VT § 1.4",
+   "kind": "recall",
+   "prompt": "When applying for a Vermont Driver Privilege Card, which of the following is required to be provided as part of the application process?",
+   "options": [
+    "A completed application form with self-designated descriptors",
+    "Proof of Vermont residency",
+    "Documentation confirming eye color",
+    "Proof of legal presence in the United States"
+   ],
+   "correct_idx": 1,
+   "answer": "Proof of Vermont residency",
+   "quote": "The Driver Privilege Card is available to anyone that is a Vermont Resident. Issuance\nof the DPC does not require proof of legal presence or US citizenship.",
+   "chip": "VT § 1.4 Manual excerpt 5",
+   "section": "license"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "VT § 3.4",
+   "kind": "recall",
+   "prompt": "When parking on a two-lane road, where must the right wheels of your vehicle be positioned?",
+   "options": [
+    "Centered between the left and right sides of the road.",
+    "At least 24 inches away from the right side of the road or curb.",
+    "As close as possible to the center line of the road.",
+    "Within 12 inches of the right side of the road or curb."
+   ],
+   "correct_idx": 3,
+   "answer": "Within 12 inches of the right side of the road or curb.",
+   "quote": "A vehicle parked on a 2-lane road must have the right wheels within 12 inches of the\nright side of the road or curb. On a one-way road the vehicle must be positioned within\n12 inches of the side of the road.",
+   "chip": "VT § 3.4 Right-of-way",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "VT § 3.4",
+   "kind": "recall",
+   "prompt": "You are approaching a four-way stop intersection and arrive at the same time as another vehicle coming from a different direction. What should you do?",
+   "options": [
+    "Proceed first since you arrived at the same time.",
+    "Wait until the other vehicle moves first.",
+    "Yield to the vehicle on your right.",
+    "Signal your intention to proceed before entering the intersection."
+   ],
+   "correct_idx": 2,
+   "answer": "Yield to the vehicle on your right.",
+   "quote": "When two vehicles approach a four-way stop\nintersection at approximately the same time,\ncoming from different directions, the driver on the\nleft should yield the right-of-way to the driver on\nthe right.",
+   "chip": "VT § 3.4 Right-of-way",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "VT § 3.4",
+   "kind": "recall",
+   "prompt": "What should a driver do before entering an intersection to ensure safety?",
+   "options": [
+    "Assume other drivers will yield to you.",
+    "Wait for a traffic light to turn green before checking.",
+    "Check in all directions to make sure the path is clear.",
+    "Look only to the left before entering the intersection."
+   ],
+   "correct_idx": 2,
+   "answer": "Check in all directions to make sure the path is clear.",
+   "quote": "Before entering any intersection, you must always search in all directions. Be sure\nyou have a clear path before entering the intersection.",
+   "chip": "VT § 3.4 Right-of-way",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "VT § 8.4",
+   "kind": "recall",
+   "prompt": "What should a driver do if they notice the brake pedal goes down too far while driving?",
+   "options": [
+    "Ignore the pedal movement and continue driving as long as the brakes feel firm.",
+    "Check the brake pads and replace them if they are worn.",
+    "Add more brake fluid to the reservoir without checking for leaks.",
+    "Have the brake fluid checked immediately as there may be a leak in the system."
+   ],
+   "correct_idx": 3,
+   "answer": "Have the brake fluid checked immediately as there may be a leak in the system.",
+   "quote": "If you notice that the\nbrake pedal goes down too far, have the brake fluid checked at once as there may be a\nleak in the system.",
+   "chip": "VT § 8.4 Brakes",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "VT § 6.5",
+   "kind": "recall",
+   "prompt": "What must a Vermont driver's permit applicant do to show they have completed the required driving practice hours?",
+   "options": [
+    "Complete a 6-hour driving course at a licensed driving school.",
+    "Use the Driving Practice Log Sheet (form VN-219) or the RoadReady App to track the hours.",
+    "Submit a completed Driver Education Certificate to the examiner.",
+    "Have a host parent sign the application if they are a foreign exchange student."
+   ],
+   "correct_idx": 1,
+   "answer": "Use the Driving Practice Log Sheet (form VN-219) or the RoadReady App to track the hours.",
+   "quote": "You can use the Driving\nPractice Log Sheet (form VN-219) or the RoadReady App to track your\nprogress. Note: The law requires the 40 hours of driving practice to be in addition to\nthe 6 hours of behind-the-wheel driving required for successful completion of driver\neducation.",
+   "chip": "VT § 6.5 Parking",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "VT § 6.5",
+   "kind": "recall",
+   "prompt": "What must an applicant under 18 do to transfer an out-of-state junior driver's license to Vermont?",
+   "options": [
+    "Complete 40 hours of driving with a licensed instructor and show a valid out-of-state license.",
+    "Provide proof of completing a state-approved driver education program and passing required examinations.",
+    "Submit a completed practice log sheet and pass a written test only.",
+    "Pass a road test conducted by a DMV licensed high school instructor and provide a birth certificate."
+   ],
+   "correct_idx": 1,
+   "answer": "Provide proof of completing a state-approved driver education program and passing required examinations.",
+   "quote": "Transferring an Out-of-State Junior Driver's License (applicants under 18)\nYou may convert your out-of-state Junior Driver's License and obtain a Vermont\nJunior Driver's License by: (1) successfully passing the required examinations; (2)\nproviding proof (see What Do I Need to Get a Junior Driver's License, #2 above) of\nsuccessful completion of a state approved Driver Education program; (3) providing proof\nof completion of an additional 40 hours of driving.",
+   "chip": "VT § 6.5 Parking",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "VT § 6.5",
+   "kind": "recall",
+   "prompt": "What must a driver have ready before arriving for a road test appointment in Vermont?",
+   "options": [
+    "A printed copy of the vehicle's maintenance history",
+    "A completed application form with a signature from a licensed driver",
+    "A valid insurance card that includes the vehicle identification number",
+    "A letter from the Vermont Department of Motor Vehicles confirming the appointment"
+   ],
+   "correct_idx": 2,
+   "answer": "A valid insurance card that includes the vehicle identification number",
+   "quote": "Be prepared: Check for a valid insurance card as required by Vermont Law and\nvehicle registration before arriving for your appointment. Failure to show a valid\ninsurance card and a registration certificate will prevent testing.",
+   "chip": "VT § 6.5 Parking",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "VT § 6.5",
+   "kind": "recall",
+   "prompt": "Where can a driver obtain the service described in the manual excerpt?",
+   "options": [
+    "Using a self-study online course",
+    "Through a certified instructor who is not an examiner",
+    "At schools that have enrolled in the testing program",
+    "At any DMV office in the state"
+   ],
+   "correct_idx": 2,
+   "answer": "At schools that have enrolled in the testing program",
+   "quote": "This service is provided only at schools that have enrolled in the\ntesting program, and by those instructors who have been certified as examiners by the",
+   "chip": "VT § 6.5 Parking",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "VT § 5.5",
+   "kind": "recall",
+   "prompt": "Under Vermont law, when is it illegal for a driver to use a portable electronic device while operating a motor vehicle on a public highway?",
+   "options": [
+    "It is illegal to use a portable electronic device only during school hours.",
+    "It is illegal to use a portable electronic device only if the driver is under 21 years old.",
+    "It is illegal to use a portable electronic device while the vehicle is stationary.",
+    "It is illegal to use a portable electronic device only when the vehicle is moving."
+   ],
+   "correct_idx": 2,
+   "answer": "It is illegal to use a portable electronic device while the vehicle is stationary.",
+   "quote": "It is against the law for drivers to use a portable electronic device while operating a\nmotor vehicle on a public highway in Vermont, including while the vehicle is\nstationary\nA person who violates this law shall be subject to a fine of not less than $100.00 and\nnot more than $200.00 for a first violation, and of not less than $250.00 and not more\nthan $500.00 for a second or subsequent violation.",
+   "chip": "VT § 5.5 Cell Phones and other Electronic Devices",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "VT § 5.5",
+   "kind": "recall",
+   "prompt": "You need to make a phone call while driving. What should you do according to the rules?",
+   "options": [
+    "Place the phone on the dashboard so it can be seen.",
+    "Answer the call and speak while driving.",
+    "Use a hands-free device to talk while driving.",
+    "Stop at a safe place before making your call."
+   ],
+   "correct_idx": 3,
+   "answer": "Stop at a safe place before making your call.",
+   "quote": "If a call needs to be made, ask a passenger in the vehicle to place the call for you or\nstop at a safe place before making your call.",
+   "chip": "VT § 5.5 Cell Phones and other Electronic Devices",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "VT § 1.5",
+   "kind": "recall",
+   "prompt": "What must a 16-year-old Vermont resident do before taking the Learner's Permit test?",
+   "options": [
+    "Submit a letter from a school confirming completion of a driver training course.",
+    "Have their parent or legal guardian sign the application.",
+    "Provide proof of enrollment in a Vermont Driver Education course.",
+    "Be accompanied by a licensed driver during the test."
+   ],
+   "correct_idx": 1,
+   "answer": "Have their parent or legal guardian sign the application.",
+   "quote": "A parent or legal guardian must sign the\napplication before you can take the test. If you are a foreign exchange student, you\nmay obtain a Foreign Exchange Parental Authorization Form (VL-036) to be signed\nby a parent or legal guardian.",
+   "chip": "VT § 1.5 Types of Licenses",
+   "section": "license"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "VT § 1.5",
+   "kind": "recall",
+   "prompt": "What must a foreign exchange student under 18 do before a learner's permit can be issued?",
+   "options": [
+    "Have a host parent sign a Foreign Exchange Parental Authorization Form (VL-036) and complete a driving course",
+    "Submit a clean driving record from their home country and pay the required permit fees",
+    "Have a parent or legal guardian sign a Foreign Exchange Parental Authorization Form (VL-036)",
+    "Pass a driving test with a licensed instructor present and provide proof of insurance"
+   ],
+   "correct_idx": 2,
+   "answer": "Have a parent or legal guardian sign a Foreign Exchange Parental Authorization Form (VL-036)",
+   "quote": "If you are a foreign exchange student, you\nmay obtain a Foreign Exchange Parental Authorization Form (VL-036) to be signed\nby a parent or legal guardian. A host parent cannot sign.",
+   "chip": "VT § 1.5 Types of Licenses",
+   "section": "license"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "VT § 3.5",
+   "kind": "recall",
+   "prompt": "Under Vermont traffic laws, where is it illegal to park a vehicle?",
+   "options": [
+    "Within 15 feet of a crosswalk at an intersection",
+    "Within 10 feet of a crosswalk at an intersection",
+    "Within 20 feet of a crosswalk at an intersection",
+    "Within 20 feet of a traffic light"
+   ],
+   "correct_idx": 2,
+   "answer": "Within 20 feet of a crosswalk at an intersection",
+   "quote": "In front of any driveway\nWithin 6 feet of a fire hydrant\nWithin 20 feet of a crosswalk at an intersection\nWithin 30 feet of a flashing red or yellow light, stop sign, or traffic light\nWithin 20 feet of the driveway of a fire station or across the street within 75 feet of\nthe driveway, when there are signs",
+   "chip": "VT § 3.5 On a sidewalk",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "VT § 3.5",
+   "kind": "recall",
+   "prompt": "When entering a multi-lane roundabout, what must a driver do before selecting the proper lane?",
+   "options": [
+    "Change lanes immediately after entering the roundabout, even if lane assignment signs are present.",
+    "Ignore lane markings and follow the flow of traffic, assuming it is safe to do so.",
+    "Check lane assignment signs and pavement markings before entering the roundabout.",
+    "Signal only after exiting the roundabout, regardless of the lane selected when entering."
+   ],
+   "correct_idx": 2,
+   "answer": "Check lane assignment signs and pavement markings before entering the roundabout.",
+   "quote": "Some roundabouts have more than one circulating lane for traffic. These require the\nuser to pay special attention to the lane assignment signs and pavement markings before\nentering the roundabout in order to select the proper lane.",
+   "chip": "VT § 3.5 On a sidewalk",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "VT § 3.5",
+   "kind": "recall",
+   "prompt": "You are entering a two-lane roundabout with no signs or arrows. Which lane is permitted to make a right turn or through movement?",
+   "options": [
+    "Both lanes are permitted to make right turning or through movements.",
+    "The left lane is permitted to make right turning or through movements.",
+    "Neither lane is permitted to make right turning or through movements.",
+    "The right lane is permitted to make right turning or through movements."
+   ],
+   "correct_idx": 3,
+   "answer": "The right lane is permitted to make right turning or through movements.",
+   "quote": "When entering a two-lane roundabout with no\nsigns or arrows the right lane is permitted to make\nright turning or through movements while the left\nlane is permitted to make left turns or through\nmovements.",
+   "chip": "VT § 3.5 On a sidewalk",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "VT § 8.5",
+   "kind": "recall",
+   "prompt": "When should a driver replace a burned-out bulb in their vehicle's lighting system?",
+   "options": [
+    "After the next scheduled maintenance appointment, regardless of the time",
+    "Only when the bulb completely stops working and cannot be repaired",
+    "Whenever the driver notices a decrease in overall vehicle performance",
+    "As soon as possible, using the manufacturer's recommended replacement"
+   ],
+   "correct_idx": 3,
+   "answer": "As soon as possible, using the manufacturer's recommended replacement",
+   "quote": "When bulbs burn out, they should be replaced right away\nwith the manufacturer's recommended replacements.",
+   "chip": "VT § 8.5 Lights",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "VT § 8.5",
+   "kind": "recall",
+   "prompt": "Which of the following is a rule that must be followed to ensure a driver can see clearly while operating a vehicle?",
+   "options": [
+    "A driver must keep the radio on while driving in urban areas to stay updated on traffic and weather conditions.",
+    "Nothing should be in the driver's way while driving, including objects, passengers, or pets.",
+    "A driver must keep a spare tire in the vehicle at all times to ensure it is always prepared for emergencies.",
+    "A driver must use a horn only when passing another vehicle to alert them of their presence."
+   ],
+   "correct_idx": 1,
+   "answer": "Nothing should be in the driver's way while driving, including objects, passengers, or pets.",
+   "quote": "Other Things to Keep In Mind\nA driver has to be able to see clearly to the front and sides of the vehicle, so nothing\nshould be in the way. Objects carried in the vehicle, passengers, or pets should not be in\nthe driver's way while driving.",
+   "chip": "VT § 8.5 Lights",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "VT § 1.6",
+   "kind": "recall",
+   "prompt": "Under what condition can a person with a Junior Driver's License carry passengers in the front seat during the first three months of holding the license?",
+   "options": [
+    "Only if a licensed and unimpaired parent or guardian is in the front seat.",
+    "If the passenger is a certified driver education instructor who is not licensed or unimpaired.",
+    "If the passenger is a licensed driver over the age of 21 and is a family member.",
+    "If the passenger is a sibling who has a valid driver's license and is at least 25 years old."
+   ],
+   "correct_idx": 0,
+   "answer": "Only if a licensed and unimpaired parent or guardian is in the front seat.",
+   "quote": "With a valid Learner's Permit, you may drive anywhere, anytime in Vermont if there\nis a licensed and unimpaired parent or guardian, or a licensed or certified unimpaired\ndriver education instructor or a licensed and unimpaired individual 25 years of age or\nolder riding in the front seat. Before driving in any other state, you must contact that\nstate's Motor Vehicle Department or law enforcement agency to see if it is legal to drive\nin that state with a Vermont Learner's Permit.",
+   "chip": "VT § 1.6 Questions and Answers about Junior Driver's Licenses",
+   "section": "license"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "VT § 6.6",
+   "kind": "recall",
+   "prompt": "What must a student have in order to be issued a Driver Education Examination Certificate in Vermont?",
+   "options": [
+    "A recommendation from a school counselor along with a signed application from a parent or guardian",
+    "A completed application for a full driver's license that has been submitted to the DMV",
+    "Proof of insurance and a valid out-of-state permit that meets Vermont requirements",
+    "A passed road test administered by a high school driver education instructor"
+   ],
+   "correct_idx": 3,
+   "answer": "A passed road test administered by a high school driver education instructor",
+   "quote": "A student who passed the road test which was given by the high school driver\neducation instructor will be issued a Driver Education Examination Certificate. This\ncertificate, valid Vermont Learner's Permit, license application completed and signed by\nparent or legal guardian, road test and licensing fee, and proof of Vermont residency are\nall required for license issue.",
+   "chip": "VT § 6.6 Customer Service Office",
+   "section": "conditions"
+  }
+ ]
+}

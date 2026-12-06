@@ -1,0 +1,521 @@
+=== ASVAB § 101 Distance, Rate, and Time ===
+Distance equals rate multiplied by time (d = r * t), so time equals distance divided by rate (t = d / r) and rate equals distance divided by time (r = d / t).
+
+Average speed over a multi-leg trip equals total distance divided by total travel time, not the simple average of the individual leg speeds.
+
+When two objects travel toward each other or in opposite directions, their relative closing or separation speed equals the sum of their individual speeds (r1 + r2).
+
+When a faster object pursues a slower object moving in the same direction, the catch-up speed equals the difference of their speeds (r_fast - r_slow).
+
+Always convert mixed time units before multiplying: divide minutes by 60 to express time in hours, and convert feet per second to miles per hour using 1 mile = 5,280 feet.
+
+=== ASVAB § 102 Ratios, Proportions, and Scale ===
+A proportion equates two ratios (a / b = c / d) and is solved by cross-multiplying so that a * d = b * c.
+
+To divide a total quantity according to a ratio a : b, find the sum of parts (a + b), divide the total by that sum to get the value of one part, and multiply by each share.
+
+Map scale problems use equivalent ratios: multiply the measured map distance by the ground units per map unit to compute actual ground distance.
+
+A unit rate expresses the quantity per single unit of measure, such as cost per ounce, rounds per soldier, or miles per hour, enabling direct comparison.
+
+When scaling a recipe or supply ration from one squad size to another, multiply every component by the ratio of the target headcount to the baseline headcount.
+
+=== ASVAB § 103 Percentages, Tax, Discount, and Interest ===
+To find a percentage of a number, convert the percent to a decimal by dividing by 100 and multiply by the base amount.
+
+Percent increase or decrease equals the absolute change divided by the original value, multiplied by 100 percent: ((new - original) / original) * 100%.
+
+A discount of d% leaves (100 - d)% of the original price, while a sales tax or markup of t% multiplies the price by (1 + t / 100).
+
+Successive percentage changes are applied multiplicatively to each updated amount, not added together as a single combined percent.
+
+Simple interest is calculated using I = P * r * t, where P is principal, r is the annual interest rate as a decimal, and t is time in years.
+
+Standard overtime pay pays time-and-a-half (1.5 times the regular hourly rate) for every hour worked beyond the regular 40-hour workweek.
+
+=== ASVAB § 104 Combined Work Rates and Flow ===
+If one worker or machine completes a job alone in T hours, its work rate is 1 / T of the job per hour.
+
+When two independent workers or pumps work together, their combined rate equals the sum of their individual rates: 1 / T_combined = 1 / T1 + 1 / T2.
+
+When an inlet fills a tank while a drain empties it simultaneously, the net fill rate equals the fill rate minus the drain rate: 1 / T_net = 1 / T_in - 1 / T_out.
+
+For tasks with constant total labor (worker-hours = workers * hours), doubling the number of workers at the same pace cuts completion time in half.
+
+When one crew starts early before a second crew joins, subtract the fraction already completed from 1, then divide the remaining fraction by their combined rate.
+
+=== ASVAB § 105 Averages, Weighted Means, and Fuel Economy ===
+The arithmetic mean (average) equals the sum of all values divided by the number of values, so the total sum equals the mean multiplied by the count.
+
+To find the missing score needed to achieve a target average across n tests, multiply the target average by n and subtract the sum of scores already earned.
+
+A weighted average multiplies each group's mean by its count or weight, adds those products, and divides by the total weight.
+
+Fuel consumed equals distance traveled divided by fuel economy in miles per gallon (gallons = miles / mpg), and total range equals tank capacity multiplied by mpg.
+
+To compare total trip cost, compute gallons required first, then multiply gallons by the price per gallon and add any fixed tolls or fees.
+
+=== ASVAB § 106 Practical Geometry, Area, and Volume ===
+The area of a rectangle equals length times width (A = l * w), and its perimeter equals twice the sum of length and width (P = 2l + 2w).
+
+To find the number of tiles, paint cans, or sod rolls needed to cover a surface, divide the net surface area by the coverage per unit and round up to whole units when purchasing.
+
+The volume of a rectangular prism (box or storage bay) equals length times width times height (V = l * w * h).
+
+Area conversions square the linear scale factor (1 square yard = 9 square feet; 1 square foot = 144 square inches), and volume conversions cube it (1 cubic yard = 27 cubic feet).
+
+To find the area of a border, walkway, or remaining wall around openings, subtract the inner or cutout area from the total outer rectangular area.
+
+=== ASVAB § 107 Linear Equations and Inequalities ===
+Evaluate mathematical expressions in strict order of operations (PEMDAS): parentheses, exponents, multiplication and division from left to right, then addition and subtraction from left to right.
+
+To solve a linear equation, apply the distributive property a(b + c) = ab + ac, combine like terms, and perform inverse operations equally on both sides to isolate the variable.
+
+When multiplying or dividing both sides of a linear inequality by a negative number, you must reverse the direction of the inequality symbol.
+
+An absolute value equation |ax + b| = c (with c >= 0) splits into two linear equations: ax + b = c and ax + b = -c.
+
+To rearrange a literal formula for a target variable, treat all other letters as constants and undo operations in reverse order.
+
+=== ASVAB § 108 Systems of Linear Equations ===
+A system of two linear equations can be solved by substitution—isolating one variable in one equation and substituting that expression into the other equation.
+
+In the elimination method, multiply one or both equations by constants so a variable has opposite coefficients, then add the equations to cancel that variable.
+
+The intersection point (x, y) of two lines is the unique ordered pair that satisfies both equations simultaneously.
+
+Two linear equations with identical slopes and different y-intercepts represent parallel lines and have no solution.
+
+=== ASVAB § 109 Factoring and Quadratic Equations ===
+To expand the product of two binomials (a + b)(c + d), apply FOIL—multiply First, Outer, Inner, and Last terms and combine like terms.
+
+A monic quadratic x^2 + bx + c factors as (x + p)(x + q) where p + q = b and p * q = c.
+
+A difference of two squares always factors as a^2 - b^2 = (a - b)(a + b).
+
+By the zero-product property, if (x - r1)(x - r2) = 0, then the solutions (roots) are x = r1 and x = r2.
+
+For any quadratic equation ax^2 + bx + c = 0, the quadratic formula gives x = (-b +/- sqrt(b^2 - 4ac)) / (2a), and the discriminant b^2 - 4ac determines the number of real roots.
+
+=== ASVAB § 110 Exponents, Radicals, and Scientific Notation ===
+Exponent rules for a common base: multiply by adding exponents (a^m * a^n = a^(m+n)), divide by subtracting exponents (a^m / a^n = a^(m-n)), and raise a power to a power by multiplying exponents ((a^m)^n = a^(m*n)).
+
+Any nonzero base raised to the zero power equals 1 (a^0 = 1), and a negative exponent indicates a reciprocal (a^(-n) = 1 / a^n).
+
+To simplify a square root, factor out the largest perfect square factor using sqrt(a * b) = sqrt(a) * sqrt(b).
+
+Only like radicals with the same radicand can be added or subtracted directly after each radical is simplified.
+
+In scientific notation a * 10^n (where 1 <= a < 10), multiply numbers by multiplying their coefficients and adding the powers of 10, then normalize the coefficient if needed.
+
+=== ASVAB § 111 Coordinate Geometry and Linear Functions ===
+The slope of a line passing through (x1, y1) and (x2, y2) is m = (y2 - y1) / (x2 - x1), measuring vertical rise over horizontal run.
+
+In slope-intercept form y = mx + b, m is the slope and b is the y-intercept where the line crosses the vertical axis (x = 0).
+
+Parallel lines have equal slopes (m1 = m2), while perpendicular lines have slopes that are negative reciprocals (m1 * m2 = -1).
+
+The midpoint of a segment joining (x1, y1) and (x2, y2) is ((x1 + x2)/2, (y1 + y2)/2), and its length is given by the distance formula d = sqrt((x2 - x1)^2 + (y2 - y1)^2).
+
+To evaluate a function f(x) at a value k, substitute k for every occurrence of x and simplify using order of operations.
+
+=== ASVAB § 112 Plane Geometry, Solids, and Probability ===
+In any triangle, the three interior angles sum to 180 degrees; complementary angles sum to 90 degrees and supplementary angles sum to 180 degrees.
+
+The sum of interior angles of any n-sided polygon equals (n - 2) * 180 degrees.
+
+In a right triangle with legs a and b and hypotenuse c, the Pythagorean theorem states a^2 + b^2 = c^2.
+
+For a circle of radius r (diameter d = 2r), the circumference is C = 2*pi*r = pi*d and the area is A = pi*r^2.
+
+The area of a triangle is A = (1/2) * b * h, the area of a trapezoid is A = (1/2) * (b1 + b2) * h, and the volume of a cylinder is V = pi * r^2 * h.
+
+For equally likely outcomes, basic probability equals favorable outcomes divided by total possible outcomes, and n factorial (n!) is the product of all positive integers from 1 to n.
+
+=== ASVAB § 113 Context Clues and Sentence Structure ===
+Context clues inside a sentence—such as definitions, appositives, or restatements—often directly reveal the meaning of an unfamiliar word.
+
+Contrast signal words such as although, however, yet, despite, and whereas indicate that the target word means the opposite of a nearby clue phrase.
+
+Cause-and-effect connectors such as because, therefore, consequently, and since link an unfamiliar word to its logical outcome or reason.
+
+When testing a synonym in context, substitute each candidate back into the original sentence and verify both logical meaning and part of speech.
+
+=== ASVAB § 114 Common Latin and Greek Prefixes ===
+Negation and reversal prefixes such as un-, in-, im-, il-, ir-, non-, and dis- flip a root word to its opposite or indicate absence.
+
+Directional Latin prefixes identify spatial or logical relationships: sub- (under), super- (above), trans- (across), inter- (between), intra- (within), and circum- (around).
+
+Time and sequence prefixes clarify order: pre- and ante- mean before, post- means after, and re- means again or back.
+
+Quantity and quality prefixes signal scale or evaluation: bene- (good), mal- (bad), omni- (all), mono- (one), and poly- or multi- (many).
+
+=== ASVAB § 115 High-Frequency Roots and Suffixes ===
+Latin action roots power hundreds of English words: duc/duct (lead), fer (carry), port (carry), ject (throw), mit/miss (send), rupt (break), and tract (pull).
+
+Perception and speech roots include spec/spect (look), aud (hear), dic/dict (say), voc/vok (call), scrib/script (write), and cred (believe).
+
+Greek roots commonly tested on the ASVAB include chron (time), path (feeling or suffering), phil (love), phob (fear), graph (write), and morph (form).
+
+Suffixes reliably signal part of speech: -tion/-ment/-ity form nouns, -ous/-ive/-able/-al form adjectives, and -ize/-ify/-ate form verbs.
+
+=== ASVAB § 116 Formal, Operational, and Military Lexicon ===
+ASVAB Word Knowledge frequently tests formal, analytical, and operational vocabulary used in technical manuals, directives, and briefings.
+
+Action verbs in formal directives distinguish precise shades of authority—such as rescind (cancel), corroborate (confirm), expedite (speed up), and stipulate (require).
+
+Descriptive adjectives in briefings evaluate reliability, clarity, and rigor—such as succinct (brief and clear), meticulous (very careful), tenuous (weak), and prudent (wise and cautious).
+
+Abstract nouns name states or conditions—such as consensus (general agreement), discrepancy (difference), anomaly (irregularity), and resilience (ability to recover).
+
+=== ASVAB § 117 Connotation, Register, and Precision ===
+Denotation is a word's literal dictionary definition, whereas connotation is the positive, neutral, or negative emotional tone it carries in use.
+
+Strong synonyms match both core meaning and intensity: frugal carries a prudent positive tone, whereas miserly conveys selfish stinginess.
+
+Register distinguishes formal technical usage from informal speech; select the option that matches the exact conceptual precision of the stem word.
+
+Beware distractors that share a similar sound, spelling, or topic category with the stem word without sharing its actual definition.
+
+=== ASVAB § 118 Commonly Confused Words and Antonyms ===
+Commonly confused pairs differ sharply in meaning: affect (verb, to influence) vs effect (noun, result), and elicit (draw out) vs illicit (illegal).
+
+Spatial and temporal look-alikes require care: eminent (distinguished) vs imminent (about to happen), and stationary (not moving) vs stationery (writing paper).
+
+Precision pairs include discreet (tactful/careful) vs discrete (separate/distinct), and complement (complete/enhance) vs compliment (praise).
+
+Distinguish disinterested (impartial, unbiased) from uninterested (bored, indifferent), and mitigate (make less severe) from militate (work against).
+
+=== ASVAB § 119 Main Idea and Primary Purpose ===
+The main idea captures the central point that unifies the entire paragraph—broad enough to cover the whole passage yet specific enough to match its actual scope.
+
+Avoid main-idea distractors that focus on only one minor supporting detail or make sweeping claims that go beyond what the paragraph discusses.
+
+Primary purpose questions ask why the author wrote the passage—such as to explain a mechanism, compare two methods, warn of a hazard, or clarify a misconception.
+
+=== ASVAB § 120 Stated Details and Factual Retrieval ===
+Stated-detail questions test accurate retrieval of explicit facts, numbers, limits, or exceptions presented directly in the passage.
+
+Rely strictly on what the paragraph states; outside background knowledge or reasonable-sounding assumptions that are not in the text are traps.
+
+Watch closely for qualifying words such as except, least, primarily, only under, and before, which reverse or narrow which detail is correct.
+
+=== ASVAB § 121 Logical Inference and Conclusions ===
+A valid inference is a conclusion that follows logically and necessarily from the evidence stated in the paragraph, without leaping to speculation.
+
+Eliminate inference choices containing extreme qualifiers like always, never, proves conclusively, or the sole cause unless the passage itself makes an absolute claim.
+
+When combining two sentences to draw an inference, verify that every part of the conclusion is anchored in explicit details from the text.
+
+=== ASVAB § 122 Cause, Effect, and Procedural Sequence ===
+Cause-and-effect questions require distinguishing the triggering factor from the resulting outcome, especially when a passage lists the result before the cause.
+
+Procedural and policy paragraphs often specify mandatory order of steps or conditional thresholds using words such as prior to, once, unless, and provided that.
+
+Trace multi-step processes carefully from start to finish rather than picking the most prominent step mentioned in the paragraph.
+
+=== ASVAB § 123 Vocabulary in Passage Context ===
+Vocabulary-in-context questions ask how a word functions in that specific paragraph, often testing a secondary, technical, or figurative sense rather than the most common definition.
+
+Read the sentence before and after the target word, then mentally substitute each choice to confirm that the paragraph's logic remains intact.
+
+=== ASVAB § 124 Author Tone, Perspective, and Evidence ===
+Author tone reflects the writer's attitude through word choice—objective and informative in technical writing, or cautious, skeptical, or admiring in analytical passages.
+
+Evidence questions ask which specific detail or example from the passage backs up a particular claim or explains why a recommendation is made.
+
+Distinguish the author's own conclusion from an opposing viewpoint or historical belief that the author introduces only to contrast or correct it.
+
+=== ASVAB § 125 Cell Biology, Genetics, and Ecology ===
+In eukaryotic cells, the nucleus houses DNA, mitochondria generate ATP through cellular respiration, ribosomes synthesize proteins, and chloroplasts perform photosynthesis in plant cells.
+
+Mitosis produces two genetically identical diploid daughter cells for growth and repair, whereas meiosis produces four genetically varied haploid gametes for sexual reproduction.
+
+In DNA base pairing, adenine pairs with thymine (A-T) and cytosine pairs with guanine (C-G); in RNA, uracil replaces thymine.
+
+In Mendelian genetics, a cross between two heterozygous parents (Aa x Aa) produces a 1:2:1 genotypic ratio (AA:Aa:aa) and a 3:1 dominant-to-recessive phenotypic ratio.
+
+Photosynthesis converts carbon dioxide, water, and sunlight into glucose and oxygen, while cellular respiration breaks down glucose with oxygen to release energy, carbon dioxide, and water.
+
+In an ecosystem energy pyramid, producers (autotrophs) form the base and only about 10 percent of energy transfers from one trophic level to the next; decomposers recycle nutrients.
+
+=== ASVAB § 126 Human Anatomy, Physiology, and Nutrition ===
+The human heart has four chambers: the right side pumps deoxygenated blood to the lungs (pulmonary circulation) and the left side pumps oxygenated blood to the body (systemic circulation).
+
+Arteries carry blood away from the heart under high pressure, veins carry blood back toward the heart with one-way valves, and capillaries allow gas and nutrient exchange.
+
+Red blood cells (erythrocytes) carry oxygen via hemoglobin, white blood cells (leukocytes) defend against pathogens, and platelets initiate blood clotting.
+
+In the nervous system, the cerebellum coordinates balance and fine motor movement, the medulla oblongata regulates involuntary breathing and heart rate, and the cerebrum governs higher thought.
+
+Most nutrient absorption occurs in the small intestine through fingerlike villi, while the large intestine reabsorbs water and the liver produces bile to emulsify fats.
+
+Homeostasis maintains stable internal conditions; the pancreas secretes insulin to lower blood glucose and glucagon to raise it, while kidneys filter nitrogenous wastes into urine.
+
+=== ASVAB § 127 Atomic Structure, Bonding, and the Periodic Table ===
+An atom consists of positively charged protons and neutral neutrons in the nucleus, surrounded by negatively charged electrons in energy shells.
+
+Atomic number equals the number of protons (identifying the element), mass number equals protons plus neutrons, and isotopes of an element have the same proton count but different neutron counts.
+
+Ionic bonds form when atoms transfer electrons (typically between metals and nonmetals), whereas covalent bonds form when nonmetal atoms share electron pairs.
+
+On the periodic table, elements in the same vertical group share the same number of valence electrons and similar chemical properties; Group 18 noble gases have full outer shells and are chemically inert.
+
+Group 1 alkali metals are highly reactive with one valence electron, while Group 17 halogens have seven valence electrons and readily form salts with metals.
+
+=== ASVAB § 128 Chemical Reactions, Solutions, and pH ===
+By the law of conservation of mass, matter is neither created nor destroyed in a chemical reaction, so the total mass of reactants equals the total mass of products.
+
+A physical change alters form or state without creating a new substance (such as melting or dissolving), whereas a chemical change forms new substances with different molecular bonds (such as rusting or combustion).
+
+Density equals mass divided by volume (density = m / V); an object floats in a liquid if its average density is less than the density of the liquid.
+
+The pH scale runs from 0 to 14: values below 7 are acidic (higher H+ concentration), 7 is neutral, and values above 7 are basic (alkaline); each whole pH unit represents a tenfold change in acidity.
+
+Neutralization occurs when an acid reacts with a base to produce a salt and water; exothermic reactions release heat to the surroundings while endothermic reactions absorb heat.
+
+Phase transitions include melting (solid to liquid), vaporization (liquid to gas), condensation (gas to liquid), freezing (liquid to solid), and sublimation (solid directly to gas).
+
+=== ASVAB § 129 Earth Science, Weather, and Astronomy ===
+Earth's layers from surface to center are the crust, mantle, liquid outer core, and solid iron-nickel inner core; tectonic plates move atop the ductile asthenosphere.
+
+Divergent plate boundaries pull apart to form mid-ocean ridges, convergent boundaries collide to build mountains or subduction trenches, and transform boundaries slide laterally causing earthquakes.
+
+Igneous rock forms from cooled magma or lava, sedimentary rock forms from compacted and cemented sediments, and metamorphic rock forms when existing rock is transformed by intense heat and pressure.
+
+Earth's atmosphere layers upward are troposphere (where weather occurs), stratosphere (containing the ozone layer), mesosphere (where meteors burn), thermosphere, and exosphere.
+
+A barometer measures atmospheric pressure—falling pressure signals approaching storms—and a cold front forces warm air rapidly upward, often generating thunderstorms.
+
+The eight planets in order from the Sun are Mercury, Venus, Earth, Mars (terrestrial inner planets), Jupiter, Saturn, Uranus, and Neptune (outer giants); lunar gravity drives ocean tides, with spring tides occurring at full and new moons.
+
+=== ASVAB § 130 Classical Physics, Waves, and Thermodynamics ===
+Newton's laws: an object maintains constant velocity unless acted on by a net force (First Law), net force equals mass times acceleration F = m * a (Second Law), and every action has an equal and opposite reaction (Third Law).
+
+Kinetic energy equals (1/2) * m * v^2, gravitational potential energy equals m * g * h, and total mechanical energy is conserved in the absence of friction.
+
+Temperature conversions: F = (9/5)*C + 32, C = (5/9)*(F - 32), and Kelvin K = C + 273.15 (absolute zero is 0 K or -273.15 C).
+
+Heat transfers by conduction (direct contact through solids), convection (bulk circulation of liquids or gases), and radiation (electromagnetic waves traveling even through a vacuum).
+
+Wave speed equals frequency multiplied by wavelength (v = f * lambda); sound is a longitudinal mechanical wave requiring a medium, whereas light is a transverse electromagnetic wave that travels through a vacuum.
+
+From longest wavelength (lowest frequency) to shortest wavelength (highest frequency), the electromagnetic spectrum runs: radio, microwave, infrared, visible, ultraviolet, X-ray, and gamma ray.
+
+=== ASVAB § 131 Electrical Fundamentals and Ohm's Law ===
+Ohm's Law relates voltage, current, and resistance: V = I * R, where V is in volts (V), I is in amperes (A), and R is in ohms (ohm); equivalently I = V / R and R = V / I.
+
+Voltage (electromotive force) is electrical potential difference between two points, current is the rate of charge flow in coulombs per second (1 A = 1 C/s), and resistance opposes current flow.
+
+Conductors such as copper and silver have abundant free electrons and very low resistance, insulators such as rubber and glass resist electron flow, and semiconductors such as silicon sit between them.
+
+In American Wire Gauge (AWG), a smaller gauge number indicates a thicker wire cross-section, lower electrical resistance, and greater safe current-carrying capacity (ampacity).
+
+Resistance of a uniform wire increases with length and resistivity and decreases as cross-sectional area increases (R = rho * L / A).
+
+=== ASVAB § 132 Electrical Power, Energy, and Efficiency ===
+Electrical power equals voltage multiplied by current (P = V * I), measured in watts (W); combining with Ohm's Law yields P = I^2 * R and P = V^2 / R.
+
+Electrical energy consumption is measured in kilowatt-hours (kWh): divide power in watts by 1,000 to obtain kilowatts, then multiply by operating hours.
+
+Power dissipated as heat in a resistor rises with the square of the current (P = I^2 * R), so doubling current through a fixed resistance quadruples power dissipation.
+
+Electrical efficiency equals useful output power divided by total input power multiplied by 100 percent; the difference is lost mainly as heat.
+
+=== ASVAB § 133 Series, Parallel, and Combination Circuits ===
+In a series circuit, current is identical through every component, total resistance is the sum of individual resistances (R_total = R1 + R2 + ...), and voltage drops divide in proportion to resistance.
+
+In a parallel circuit, voltage is identical across every branch, total current equals the sum of branch currents, and total resistance satisfies 1 / R_total = 1 / R1 + 1 / R2 + ... (always less than the smallest branch resistor).
+
+For two resistors in parallel, total resistance equals product over sum: R_total = (R1 * R2) / (R1 + R2); for n identical resistors R in parallel, R_total = R / n.
+
+In a series voltage divider with supply Vs across R1 and R2, the voltage across R2 equals Vs * R2 / (R1 + R2).
+
+An open circuit breaks the conductive path so current drops to zero (infinite resistance), whereas a short circuit bypasses the load with near-zero resistance causing dangerously high current.
+
+=== ASVAB § 134 Alternating Current, Transformers, and Reactance ===
+Direct current (DC) flows continuously in one direction (as from batteries), whereas alternating current (AC) periodically reverses direction; standard U.S. utility AC oscillates at 60 hertz (60 cycles per second).
+
+Frequency f (in hertz) and period T (in seconds) are reciprocals: f = 1 / T and T = 1 / f.
+
+For a sinusoidal AC waveform, root-mean-square (RMS) voltage equals approximately 0.707 times peak voltage (V_rms = V_peak / sqrt(2)), representing the equivalent DC heating value.
+
+An ideal transformer steps AC voltage up or down strictly according to its turns ratio: V_secondary / V_primary = N_secondary / N_primary, while current scales inversely (I_s / I_p = N_p / N_s); transformers require AC and do not work on steady DC.
+
+Capacitors store energy in an electric field and oppose voltage changes; capacitors in parallel add directly (C_total = C1 + C2), while capacitors in series combine reciprocally (1 / C_total = 1 / C1 + 1 / C2).
+
+Inductors (coils) store energy in a magnetic field and oppose rapid changes in current; capacitive reactance decreases as frequency rises, while inductive reactance increases as frequency rises.
+
+=== ASVAB § 135 Electronic Components, Semiconductors, and Logic ===
+Standard 4-band resistor color codes map digits 0-9 as: Black=0, Brown=1, Red=2, Orange=3, Yellow=4, Green=5, Blue=6, Violet=7, Gray=8, White=9; the third band is the power-of-10 multiplier and the fourth is tolerance (Gold +/-5%, Silver +/-10%).
+
+A diode is a P-N junction semiconductor that conducts readily when forward-biased and blocks current when reverse-biased; rectifiers use diodes to convert AC into pulsating DC.
+
+A light-emitting diode (LED) emits photons when forward-biased and requires a series current-limiting resistor to prevent burnout.
+
+A transistor (such as a BJT with base, collector, and emitter, or a MOSFET with gate, drain, and source) uses a small input signal to amplify current/voltage or act as a fast electronic switch.
+
+A relay uses an electromagnetic coil to mechanically open or close isolated switch contacts, allowing a low-current control circuit to switch a high-current load.
+
+Digital logic gates: AND outputs 1 only when all inputs are 1; OR outputs 1 when at least one input is 1; NOT inverts its input; NAND is inverted AND; XOR outputs 1 only when inputs differ.
+
+=== ASVAB § 136 Circuit Protection, Grounding, and Test Instruments ===
+Fuses and circuit breakers are overcurrent protection devices wired in series with the hot conductor; a fuse melts a sacrificial element once, while a circuit breaker trips and can be reset.
+
+A Ground-Fault Circuit Interrupter (GFCI) monitors current imbalance between hot and neutral conductors and trips within milliseconds (around 5 mA) to prevent lethal electric shock near water.
+
+Earth grounding connects exposed metal enclosures to ground potential so a hot-wire fault trips the breaker rapidly instead of energizing the chassis.
+
+To measure current, an ammeter must be connected in series with the circuit; to measure voltage, a voltmeter must be connected in parallel across the component.
+
+An ohmmeter supplies its own small test voltage and must only be connected to a completely de-energized, isolated component to avoid damaging the meter or corrupting the reading.
+
+Proper electronics soldering heats both the component lead and circuit pad with the iron tip before applying rosin-core solder, avoiding cold dull joints and excess solder bridges.
+
+=== ASVAB § 137 Internal Combustion Engine Fundamentals ===
+A four-stroke internal combustion engine completes one power cycle in four piston strokes (two full crankshaft revolutions): Intake (air-fuel drawn in), Compression (charge compressed), Power (spark ignites charge driving piston down), and Exhaust (burned gases expelled).
+
+The connecting rod and crankshaft convert the piston's linear reciprocating up-and-down motion into smooth rotary motion to drive the drivetrain.
+
+The camshaft opens and closes intake and exhaust valves in precise synchronization with the pistons via a timing belt or timing chain, rotating at exactly half the crankshaft speed (1:2).
+
+Piston rings seal the combustion chamber against gas blow-by, transfer heat to the cylinder wall, and scrape excess lubricating oil back to the oil pan.
+
+A flywheel stores rotational inertia to smooth out power pulses between cylinder firings, and compression ratio compares total cylinder volume at bottom dead center to clearance volume at top dead center.
+
+Diesel engines lack spark plugs; instead, they compress air to very high temperatures and inject fuel that auto-ignites from the heat of compression.
+
+=== ASVAB § 138 Cooling, Lubrication, Fuel, and Exhaust Systems ===
+In a liquid cooling system, the water pump circulates coolant through engine jackets to the radiator where airflow removes heat, while the thermostat stays closed during warm-up and opens at operating temperature.
+
+Antifreeze (typically a 50/50 ethylene glycol and water mix) lowers the freezing point, raises the boiling point, and prevents internal corrosion.
+
+The lubrication system uses an oil pump to pressurize motor oil through galleries to bearings and moving parts, reducing friction and wear while carrying away heat; SAE multi-grade oil like 5W-30 flows like 5-weight when cold and protects like 30-weight at operating temperature.
+
+Electronic fuel injection (EFI) uses the engine control unit (ECU) with inputs from the mass airflow (MAF) sensor and oxygen (O2) sensor to maintain an ideal stoichiometric air-fuel ratio near 14.7:1 for gasoline.
+
+A catalytic converter chemically converts toxic exhaust pollutants (carbon monoxide, unburned hydrocarbons, and nitrogen oxides) into carbon dioxide, water vapor, and nitrogen gas, while the muffler dampens exhaust noise.
+
+A turbocharger uses exhaust gas flow to spin a turbine coupled to an intake compressor, forcing denser air into the cylinders to increase engine power.
+
+=== ASVAB § 139 Automotive Electrical, Brakes, Drivetrain, and Chassis ===
+The automotive 12-volt battery supplies high cranking current to the starter motor via the starter solenoid, while the belt-driven alternator generates AC and rectifies it to DC to recharge the battery and power accessories while running.
+
+The ignition coil acts as a step-up transformer converting 12 volts into tens of thousands of volts so spark plugs fire across their electrode gap at the top of the compression stroke.
+
+Hydraulic braking systems multiply pedal force via a vacuum brake booster and master cylinder, pushing incompressible brake fluid to disc calipers or drum wheel cylinders; ABS rapidly pulses brake pressure to prevent wheel lockup during hard stops.
+
+A manual transmission uses a friction clutch to disconnect engine torque during gear shifts, whereas an automatic transmission uses a fluid-coupled torque converter.
+
+The differential allows the left and right drive wheels to rotate at different speeds when turning corners while still transferring torque; constant-velocity (CV) joints deliver smooth torque through steering angles on front-wheel-drive axles.
+
+Wheel alignment angles include camber (inward or outward tilt of the top of the tire), caster (forward or rearward tilt of the steering axis affecting straight-line stability), and toe (whether front edges of tires point inward or outward).
+
+=== ASVAB § 140 Hand Tools: Wrenches, Pliers, Hammers, and Saws ===
+A box-end or 6-point socket wrench grips all six flats of a hex bolt head, reducing slippage and rounding compared to an open-end wrench; a flare-nut (line) wrench wraps five sides of soft brass brake or fuel line fittings.
+
+A torque wrench measures exact rotational tightening force (in ft-lb or N-m) so critical fasteners like cylinder head bolts and lug nuts meet manufacturer specification without stripping or under-tightening.
+
+Needle-nose pliers grip small objects in tight recesses, locking pliers (Vise-Grips) clamp firmly as a portable vise, diagonal cutters snip wire cleanly, and slip-joint or tongue-and-groove pliers expand to grip larger round pipes.
+
+A claw hammer drives and pulls nails in carpentry, a ball-peen hammer shapes metal and sets rivets, a rubber mallet strikes finished surfaces without marring, and a dead-blow hammer filled with shot minimizes rebound.
+
+A crosscut saw has beveled knife-like teeth designed to cut across wood grain, whereas a rip saw has chisel-shaped teeth designed to cut parallel to the wood grain.
+
+A hacksaw uses a fine-toothed tensioned blade to cut metal and plastic, a coping saw cuts tight intricate curves in thin wood, and wood chisels and hand planes pare and smooth timber.
+
+=== ASVAB § 141 Measuring, Layout, Fasteners, and Joining ===
+A micrometer measures outside dimensions to 0.001 inch (or 0.01 mm) accuracy, a vernier or digital caliper measures inside, outside, and depth dimensions, and a feeler gauge checks narrow clearances such as spark plug gaps and valve lash.
+
+A combination square verifies 90-degree and 45-degree angles and serves as a depth gauge, a framing square lays out rafters and stair stringers, a spirit level checks horizontal/vertical alignment, and a plumb bob establishes true vertical using gravity.
+
+Unified National Coarse (UNC) threads resist stripping in soft materials and assemble quickly, while Unified National Fine (UNF) threads offer greater tensile strength and resist loosening under vibration.
+
+A tap cuts internal threads inside a drilled hole, whereas a die cuts external threads onto a cylindrical rod or bolt; always use cutting oil and back off periodically to break chips.
+
+Lock washers and nylon-insert lock nuts resist vibration loosening, flat washers distribute clamping load, cotter pins lock castellated nuts on axles, and pop rivets join thin sheet metal from one accessible side.
+
+Common woodworking joints: dovetail joints resist pulling apart in drawers, mortise-and-tenon joints provide strong structural framing, dadoes are channels cut across the grain, rabbets are L-shaped edge recesses, and miter joints hide end grain at 45-degree corners.
+
+=== ASVAB § 142 Metalworking, Welding, Power Tools, and Shop Safety ===
+In welding, SMAW (stick) uses a flux-coated consumable electrode, MIG (GMAW) feeds continuous wire with shielding gas for fast production, and TIG (GTAW) uses a non-consumable tungsten electrode for high-precision clean welds.
+
+Brazing and soldering join metals using a filler melted below the base metal's melting point—soldering below 450 C (840 F) and brazing above 450 C—without melting the base workpieces.
+
+Heat treatment of steel: hardening heats and rapidly quenches steel to maximize hardness, tempering gently reheats hardened steel to reduce brittleness and restore toughness, and annealing heats and slowly cools metal to soften it and relieve stress.
+
+A center punch creates a small dimple in metal to keep a twist drill bit from wandering at startup, and a countersink bevels a hole rim so a flat-head screw sits flush.
+
+Table saw safety requires a riving knife or splitter to prevent wood from pinching the rear of the spinning blade and causing violent kickback, plus a push stick for narrow rip cuts.
+
+Shop safety fundamentals: wear ANSI-rated eye protection, secure loose clothing and hair away from rotating spindles, verify lockout/tagout before servicing machinery, and use Class B extinguishers for flammable liquids and Class C for energized electrical fires.
+
+=== ASVAB § 143 Levers, Torque, and Rotational Equilibrium ===
+Torque (moment of force) equals force multiplied by perpendicular lever-arm distance from the fulcrum (tau = F * d).
+
+A lever is in rotational equilibrium when clockwise torque equals counterclockwise torque: F1 * d1 = F2 * d2.
+
+Ideal mechanical advantage (IMA) of a lever equals the effort arm length divided by the load arm length (IMA = d_effort / d_load), so Effort = Load / IMA.
+
+First-class levers place the fulcrum between effort and load (crowbar, seesaw, pliers); second-class levers place the load between fulcrum and effort (wheelbarrow, nutcracker, always IMA > 1); third-class levers place the effort between fulcrum and load (tweezers, fishing rod, human forearm, trading force for speed and reach).
+
+=== ASVAB § 144 Pulleys, Gears, and Belt Drives ===
+A single fixed pulley only changes the direction of the applied force and provides an ideal mechanical advantage of 1 (Effort = Load).
+
+For an ideal movable pulley or block-and-tackle system, IMA equals the number of rope segments directly supporting the movable load; effort force equals Load / IMA, while rope pulled equals IMA * load lift height.
+
+When two gears mesh directly, they rotate in opposite directions and obey the speed-teeth relation N1 * RPM1 = N2 * RPM2, so a smaller driver gear turns a larger driven gear slower with proportionally greater torque.
+
+An idler gear placed between two gears reverses rotation so the driver and final driven gear turn in the same direction, without changing the overall speed ratio between them.
+
+A worm gear provides very high gear reduction and self-locking action at right angles, bevel gears transmit rotation between intersecting shafts, and a rack-and-pinion converts rotary motion into linear motion.
+
+In belt-and-pulley drives, an open belt rotates both pulleys in the same direction while a crossed belt reverses the driven pulley's rotation; speed is inversely proportional to pulley diameter (D1 * RPM1 = D2 * RPM2).
+
+=== ASVAB § 145 Inclined Planes, Wedges, Screws, and Wheel-and-Axle ===
+An inclined plane reduces the force required to lift a load by spreading the work over a longer ramp: IMA = ramp length / vertical height (L / h), so ideal effort force equals Weight * (h / L).
+
+A wedge functions as a moving double inclined plane (such as an axe or chisel) that converts forward driving force into outward splitting force; a longer, thinner wedge has higher mechanical advantage.
+
+A wheel-and-axle (such as a steering wheel, doorknob, or crank winch) has IMA = R_wheel / r_axle when effort is applied to the outer wheel rim.
+
+A screw is an inclined plane wrapped around a cylinder; its ideal mechanical advantage equals the circumference of the turning handle divided by the thread pitch (IMA = 2 * pi * r / pitch).
+
+Actual mechanical advantage (AMA = Load / actual Effort) is always less than IMA because of friction; mechanical efficiency equals (AMA / IMA) * 100% or (useful work out / total work in) * 100%.
+
+=== ASVAB § 146 Work, Power, Energy, Friction, and Springs ===
+Mechanical work equals the force component in the direction of motion multiplied by displacement (W = F * d), measured in joules (N*m) or foot-pounds (ft*lb); holding a stationary load without movement does zero mechanical work.
+
+Mechanical power is the rate of doing work (P = W / t = F * v); 1 watt equals 1 joule per second, and 1 mechanical horsepower equals 550 ft*lb/s (approximately 746 watts).
+
+Friction opposes relative sliding motion and equals the coefficient of friction times the normal force (f = mu * N); static friction (to start motion) is typically greater than kinetic friction (once sliding).
+
+By Hooke's Law, the force required to stretch or compress an ideal spring is proportional to displacement: F = k * x, where k is the spring constant.
+
+Identical or combined springs arranged in parallel share the load so their stiffness adds (k_eq = k1 + k2), whereas springs connected end-to-end in series stretch cumulatively so total stiffness drops (1 / k_eq = 1 / k1 + 1 / k2).
+
+Centripetal force acts radially inward toward the center of a circular path to keep an object curving; if the tether breaks, inertia carries the object straight along the tangent line.
+
+=== ASVAB § 147 Hydraulics, Fluid Pressure, and Buoyancy ===
+Pascal's Law states that pressure applied to an enclosed incompressible fluid transmits undiminished in all directions: P = F1 / A1 = F2 / A2.
+
+Because a hydraulic cylinder's cross-sectional area scales with the square of its radius or diameter (A = pi * r^2), doubling the output piston diameter multiplies the output force by four while dividing piston travel distance by four (A1 * d1 = A2 * d2).
+
+Hydrostatic fluid pressure depends only on fluid density, gravity, and vertical depth below the free surface (P = rho * g * h), regardless of the container's width or shape.
+
+Archimedes' principle states that the upward buoyant force on a submerged or floating body equals the weight of the fluid it displaces.
+
+Bernoulli's principle states that where a steady fluid stream flows faster through a constriction (Venturi effect), its static pressure drops—a principle key to aircraft lift and carburetors.
+
+A siphon transfers liquid over an obstacle using atmospheric pressure and gravity, requiring the discharge outlet to sit lower than the source fluid surface.
+
+=== ASVAB § 148 Structural Forces, Materials, and Thermal Mechanics ===
+Structural stresses: tension pulls a member apart (cables), compression pushes or crushes it (columns), shear slices across a cross-section (bolts/rivets), and torsion twists a shaft along its axis.
+
+A triangle is the only inherently rigid polygon with pinned joints, which is why bridges, cranes, and roof trusses divide loads into triangular frames.
+
+An object remains stable as long as a vertical plumb line from its center of gravity falls inside its base of support; lowering the center of gravity and widening the base increases stability.
+
+Most solids expand linearly when heated and contract when cooled; a bimetallic strip bonds two metals with different expansion coefficients so heating bends the strip toward the metal that expands less.
+
+For small swings, the period of a simple pendulum depends on string length and gravitational acceleration (longer pendulum swings slower), and is independent of the bob's mass.

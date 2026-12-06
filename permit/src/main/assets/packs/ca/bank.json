@@ -1,0 +1,1768 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "ca_driver_handbook",
+ "sections": {
+  "license": 15,
+  "signs": 15,
+  "rules": 11,
+  "driver": 17,
+  "laws": 19,
+  "conditions": 10,
+  "freeway": 7,
+  "vehicle": 9
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "CA § 1.3",
+   "kind": "recall",
+   "prompt": "Before receiving a California driver’s license, which tests does the handbook say an applicant must pass?",
+   "options": [
+    "Only a written road-sign test",
+    "Only a traffic-sign recognition test",
+    "The knowledge and behind-the-wheel driving tests",
+    "Only the vehicle-registration inspection"
+   ],
+   "correct_idx": 2,
+   "answer": "The knowledge and behind-the-wheel driving tests",
+   "quote": "Before you can get a driver's license in California, you are required\nto pass the knowledge and behind-the-wheel drive tests based on\ninformation in this handbook.",
+   "chip": "CA § 1.3 Overview",
+   "section": "license"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "CA § 1.7",
+   "kind": "recall",
+   "prompt": "According to the California handbook excerpt, what must an applicant provide when requesting a state identification card?",
+   "options": [
+    "A behind-the-wheel driving-test completion certificate",
+    "Identity and residency documentation plus a Social Security number",
+    "Only a valid vehicle registration",
+    "Only proof of automobile insurance"
+   ],
+   "correct_idx": 1,
+   "answer": "Identity and residency documentation plus a Social Security number",
+   "quote": "To get an ID, you must provide your\nidentity document, residency documents, and social security number.",
+   "chip": "CA § 1.7 ID Cards",
+   "section": "license"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "CA § 1.8",
+   "kind": "recall",
+   "prompt": "If you do not have a driver's license from California or another state, what must you do?",
+   "options": [
+    "If you do not have a driver's license from California or another state, you must apply for an instruction permit after taking the behind-the-wheel drive test to get your driver's license",
+    "Consuming alcohol: If a law enforcement officer suspects you of consuming alcohol, they can require you to take a hand-held breath test, PAS, or another chemical test",
+    "Apply for an instruction permit before taking the behind-the-wheel drive test to get your driver's license",
+    "All members of the public have a right to file a complaint against any law enforcement agency, and it is against the law for any government employee to retaliate against you for doing so"
+   ],
+   "correct_idx": 2,
+   "answer": "Apply for an instruction permit before taking the behind-the-wheel drive test to get your driver's license",
+   "quote": "If you do not have a driver's license from California or another state, you\nmust apply for an instruction permit before taking the behind-the-wheel\ndrive test to get your driver's license.",
+   "chip": "CA § 1.8 Driver's License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "CA § 1.10",
+   "kind": "recall",
+   "prompt": "If a minor’s parents or guardians share joint custody, who must sign the instruction-permit application?",
+   "options": [
+    "A driving instructor may sign instead",
+    "Only the parent who carries insurance must sign",
+    "Both parents or guardians must sign",
+    "Either parent may sign alone"
+   ],
+   "correct_idx": 2,
+   "answer": "Both parents or guardians must sign",
+   "quote": "If your parents or guardians\nshare joint custody of you, both must sign.",
+   "chip": "CA § 1.10 Applying For An Instruction Permit",
+   "section": "license"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "CA § 1.11",
+   "kind": "recall",
+   "prompt": "What must a California driving-school instructor carry?",
+   "options": [
+    "An instructor identification card",
+    "A student driver logbook",
+    "A copy of the school insurance policy",
+    "A commercial driver license"
+   ],
+   "correct_idx": 0,
+   "answer": "An instructor identification card",
+   "quote": "Instructors must carry an instructor's ID\ncard.",
+   "chip": "CA § 1.11 Driving Schools",
+   "section": "license"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "CA § 1.13",
+   "kind": "recall",
+   "prompt": "Which applicant renewing a California driver’s license may have to take a behind-the-wheel test?",
+   "options": [
+    "Only someone who recently changed a mailing address",
+    "Only someone who has purchased a new vehicle",
+    "Every applicant regardless of circumstance",
+    "A driver with a vision or medical condition"
+   ],
+   "correct_idx": 3,
+   "answer": "A driver with a vision or medical condition",
+   "quote": "Upon renewal, drivers with a vision or\nmedical condition may be required to take a behind-the-wheel test.",
+   "chip": "CA § 1.13 Driver's License Tests",
+   "section": "license"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "CA § 1.14",
+   "kind": "recall",
+   "prompt": "During a California DMV behind-the-wheel test, which vehicle feature is not permitted to do the driving task for the applicant?",
+   "options": [
+    "Automated parallel parking",
+    "Mirrors used for checking blind spots",
+    "A functioning turn signal",
+    "Working brake lights"
+   ],
+   "correct_idx": 0,
+   "answer": "Automated parallel parking",
+   "quote": "Therefore, advanced driver assistance systems\ntechnologies, such as automated parallel parking, lane departure, and\nadaptive cruise control, are not permitted during the drive test.",
+   "chip": "CA § 1.14 Other Things to Know for Your Behind-the-Wheel Test",
+   "section": "license"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "CA § 1.16",
+   "kind": "recall",
+   "prompt": "After moving to a new address, how soon must a California driver notify DMV?",
+   "options": [
+    "Within 10 days",
+    "Within 90 days",
+    "Within 30 days",
+    "Only at the next renewal"
+   ],
+   "correct_idx": 0,
+   "answer": "Within 10 days",
+   "quote": "If you move, you must notify DMV of your new address within ten days.",
+   "chip": "CA § 1.16 Change Your Address",
+   "section": "license"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "CA § 1.17",
+   "kind": "recall",
+   "prompt": "When required while replacing or renewing a California driver license, what document must be provided?",
+   "options": [
+    "A valid identity document",
+    "A certified copy of the driver’s birth certificate",
+    "A vehicle title in the driver’s name",
+    "Proof of automobile insurance"
+   ],
+   "correct_idx": 0,
+   "answer": "A valid identity document",
+   "quote": "If so, you will be required to\nprovide a valid identity document.",
+   "chip": "CA § 1.17 Replace or Renew Your Driver's License",
+   "section": "license"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "CA § 1.20",
+   "kind": "recall",
+   "prompt": "What proof must be shown when reinstating after the covered suspension or revocation?",
+   "options": [
+    "A copy of the driver’s vehicle registration",
+    "Proof that the vehicle passed a smog inspection",
+    "A signed letter from the driver’s employer",
+    "Proof of financial responsibility such as SR 22 or SR 1P"
+   ],
+   "correct_idx": 3,
+   "answer": "Proof of financial responsibility such as SR 22 or SR 1P",
+   "quote": "You must show proof of financial\nresponsibility (such as SR 22/SR 1P).",
+   "chip": "CA § 1.20 Suspension or Revocation",
+   "section": "license"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "CA § 1.22",
+   "kind": "recall",
+   "prompt": "If you get into a collision, what must you do?",
+   "options": [
+    "Failing to stop or leaving the scene of an accident is called a hit-and-run",
+    "Exiting To exit a highway safely: Know your exit and be aware of when it is approaching",
+    "If FSP cannot start your vehicle, they will have it towed (free of charge) to a CHP-approved location",
+    "Show proof to the other drivers involved in the collision"
+   ],
+   "correct_idx": 3,
+   "answer": "Show proof to the other drivers involved in the collision",
+   "quote": "If you get into a collision, you must show proof\nto the other drivers involved in the collision.",
+   "chip": "CA § 1.22 Requirements, and Collisions",
+   "section": "license"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "CA § 1.24",
+   "kind": "recall",
+   "prompt": "What should you do if you are in a collision?",
+   "options": [
+    "At an intersection on a green traffic light or green arrow, unless a NO U-TURN sign is posted",
+    "In some cases, children under 8 years old may ride in the front seat of a vehicle in a federally-approved child passenger restraint system",
+    "You must make a report to law enforcement within 12 hours of the collision if anyone is injured or killed",
+    "You must make a report to law enforcement within 24 hours of the collision if anyone is injured or killed"
+   ],
+   "correct_idx": 3,
+   "answer": "You must make a report to law enforcement within 24 hours of the collision if anyone is injured or killed",
+   "quote": "You must make a report to law enforcement within 24 hours of the\ncollision if anyone is injured or killed.",
+   "chip": "CA § 1.24 What to Do if You Are in a Collision",
+   "section": "license"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "CA § 1.25",
+   "kind": "recall",
+   "prompt": "Who must file the required collision report in California?",
+   "options": [
+    "Only the vehicle owner’s insurance company",
+    "Only the driver who caused the collision",
+    "The driver or the driver’s representative, regardless of fault",
+    "Only a police officer who responds"
+   ],
+   "correct_idx": 2,
+   "answer": "The driver or the driver’s representative, regardless of fault",
+   "quote": "You (or\nyour representative) must file a report whether or not you caused the\ncollision.",
+   "chip": "CA § 1.25 Reporting a Collision",
+   "section": "license"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "CA § 1.27",
+   "kind": "recall",
+   "prompt": "How may a California driver license restriction be imposed?",
+   "options": [
+    "Only after a court trial",
+    "Only at the driver’s request",
+    "Only by a licensed driving school",
+    "By DMV or because the law requires it"
+   ],
+   "correct_idx": 3,
+   "answer": "By DMV or because the law requires it",
+   "quote": "Restrictions may be imposed by\nDMV or required by law.",
+   "chip": "CA § 1.27 Driver's License Restrictions",
+   "section": "license"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "CA § 1.28",
+   "kind": "recall",
+   "prompt": "If you are 70 years old or older at the time your driver's license expires, what must you do?",
+   "options": [
+    "Entering traffic: When entering traffic, you must proceed with caution and yield to the traffic already occupying the lanes",
+    "If you are 70 years old or younger at the time your driver's license expires, you are required to renew your driver's license in person and pass a vision test",
+    "If you are 80 years old or older at the time your driver's license expires, you are required to renew your driver's license in person and pass a vision test",
+    "If you are 70 years old or older at the time your driver's license expires, you are required to renew your driver's license in person and pass a vision test"
+   ],
+   "correct_idx": 3,
+   "answer": "If you are 70 years old or older at the time your driver's license expires, you are required to renew your driver's license in person and pass a vision test",
+   "quote": "If you are 70 years old or older at the time your driver's license expires,\nyou are required to renew your driver's license in person and pass a\nvision test.",
+   "chip": "CA § 1.28 Driver's License Renewal",
+   "section": "license"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "CA § 2.8",
+   "kind": "recall",
+   "prompt": "How much distance must a driver maintain when passing a person riding a bicycle?",
+   "options": [
+    "At least five feet",
+    "Exactly one full traffic lane",
+    "At least three feet",
+    "At least one foot"
+   ],
+   "correct_idx": 2,
+   "answer": "At least three feet",
+   "quote": "Three (3) feet of distance\nmust be maintained\nbetween the car and cyclist.",
+   "chip": "CA § 2.8 Bicycle Lanes",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "CA § 2.11",
+   "kind": "recall",
+   "prompt": "May a driver turn right after stopping at a red arrow signal?",
+   "options": [
+    "Yes, unless a sign prohibits it",
+    "Only when no pedestrians are present",
+    "No, a right turn is not allowed at a red arrow",
+    "Yes, after stopping and yielding"
+   ],
+   "correct_idx": 2,
+   "answer": "No, a right turn is not allowed at a red arrow",
+   "quote": "You may not turn right if you are stopped at a red arrow light.",
+   "chip": "CA § 2.11 Right Turn Against a Red Arrow",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "CA § 2.13",
+   "kind": "recall",
+   "prompt": "When turning right from a lane that has a traffic light or sign on the right curb, what must you do?",
+   "options": [
+    "The examiner may give two or more instructions at one time to determine whether you can understand and properly follow both directions",
+    "At the end of your suspension or revocation, you may apply for a replacement driver's license",
+    "If there is a traffic light or sign on the right curb of the right turn lane, you must obey that light or sign",
+    "If there is a traffic light or sign on the left curb of the right turn lane, you must obey that light or sign"
+   ],
+   "correct_idx": 2,
+   "answer": "If there is a traffic light or sign on the right curb of the right turn lane, you must obey that light or sign",
+   "quote": "If there is a\ntraffic light or sign on the right curb of\nthe right turn lane, you must obey that\nlight or sign.",
+   "chip": "CA § 2.13 You may make your turn even if there is a red light for vehicles going straight through the intersection",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "CA § 2.28",
+   "kind": "recall",
+   "prompt": "If you must stop on a freeway, what must you do?",
+   "options": [
+    "To get your driver's license after you have your instruction permit, you need to: Practice driving with a California-licensed driver who is at least 18 years old (25 for minors)",
+    "If you cause serious injury or death while driving under the influence of drugs or alcohol, you may face civil lawsuits",
+    "Park completely off the pavement and stay in your vehicle with the doors locked until help arrives",
+    "Your insurance must cover at least: $30,000 for a single death or injury. $60,000 for death or injury to more than one person. $15,000 for property damage"
+   ],
+   "correct_idx": 2,
+   "answer": "Park completely off the pavement and stay in your vehicle with the doors locked until help arrives",
+   "quote": "If you must stop on a freeway, park completely off the pavement and stay\nin your vehicle with the doors locked until help arrives.",
+   "chip": "CA § 2.28 Example of crosshatched",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "CA § 2.30",
+   "kind": "recall",
+   "prompt": "During a California law enforcement stop, where must the reason for the stop be documented?",
+   "options": [
+    "Do not overtake and pass a light rail vehicle or streetcar on the left side, whether it is moving or standing, unless: The tracks are so close to the right side that the passenger vehicle cannot pass on the right",
+    "The reason for the stop must be documented on the traffic citation also known as a traffic ticket issued or law enforcement report completed for violating traffic laws",
+    "Your insurance must cover at least: $30,000 for a single death or injury. $60,000 for death or injury to more than one person. $15,000 for property damage",
+    "REQUEST FOR REGULAR RE-EXAMINATION OF DRIVER (Officer's Instructions on reverse.) The driver listed below should be re-examined by DMV, but does not require a Priority Re-examination"
+   ],
+   "correct_idx": 1,
+   "answer": "The reason for the stop must be documented on the traffic citation also known as a traffic ticket issued or law enforcement report completed for violating traffic laws",
+   "quote": "The reason for the stop must be\ndocumented on the traffic citation also known as a traffic ticket issued or\nlaw enforcement report completed for violating traffic laws.",
+   "chip": "CA § 2.30 During a Law Enforcement Stop",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "CA § 2.31",
+   "kind": "recall",
+   "prompt": "If you are told to exit the vehicle or stay inside, what must you do?",
+   "options": [
+    "Do as instructed",
+    "Do not use high-beam headlights in areas where they are illegal",
+    "The speed limit for a blind intersection is 15 mph",
+    "If so, you will be required to provide a valid identity document"
+   ],
+   "correct_idx": 0,
+   "answer": "Do as instructed",
+   "quote": "If you are told to exit the\nvehicle or stay inside, you must do so.",
+   "chip": "CA § 2.31 Your Rights During the Enforcement Stop",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "CA § 2.37",
+   "kind": "recall",
+   "prompt": "When vehicles, pedestrians, and bicyclists meet on the road, what must the others do?",
+   "options": [
+    "Assume the driver will always yield",
+    "Wait for the person who has the right-of-way",
+    "Enter together and let the fastest proceed",
+    "Proceed in the order of largest vehicle first"
+   ],
+   "correct_idx": 1,
+   "answer": "Wait for the person who has the right-of-way",
+   "quote": "Other vehicles, bicyclists, and\npedestrians must wait for the person who has the right-of-way.",
+   "chip": "CA § 2.37 Warning Signs",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "CA § 3.0",
+   "kind": "recall",
+   "prompt": "What must a qualifying low- or zero-emission vehicle display to use an HOV lane?",
+   "options": [
+    "A diamond-shaped parking placard",
+    "A carpool registration card",
+    "A special DMV-issued decal",
+    "A commercial vehicle inspection sticker"
+   ],
+   "correct_idx": 2,
+   "answer": "A special DMV-issued decal",
+   "quote": "You must\ndisplay a special DMV-issued decal.",
+   "chip": "CA § 3.0 Passing Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "CA § 3.3",
+   "kind": "recall",
+   "prompt": "If you drive a noncommercial vehicle, what must you do?",
+   "options": [
+    "If you drive a noncommercial vehicle, you are usually required to stay with your vehicle",
+    "Windshield wipers: control arm or switch - You may be required to show they function",
+    "To safely pass, the hill or curve should be at least one-third of a mile ahead",
+    "For most vehicles, the blind spots are at the sides, slightly behind the driver"
+   ],
+   "correct_idx": 0,
+   "answer": "If you drive a noncommercial vehicle, you are usually required to stay with your vehicle",
+   "quote": "If you drive a noncommercial vehicle,\nyou are usually required to stay with your vehicle.",
+   "chip": "CA § 3.3 Parking at Colored Curbs",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "CA § 4.0",
+   "kind": "recall",
+   "prompt": "Why must California drivers stay alert at all times on the road?",
+   "options": [
+    "If there is a traffic light or sign on the right curb of the right turn lane, you must obey that light or sign",
+    "You must be alert to quickly decide the correct course of action in any type of traffic situation, including unexpected ones",
+    "Separated bikeway: Is physically separated from motor vehicle traffic and for exclusive use of bicyclists",
+    "If FSP cannot start your vehicle, they will have it towed (free of charge) to a CHP-approved location"
+   ],
+   "correct_idx": 1,
+   "answer": "You must be alert to quickly decide the correct course of action in any type of traffic situation, including unexpected ones",
+   "quote": "Physical and Mental - You must be alert to quickly decide the correct\ncourse of action in any type of traffic situation, including unexpected\nones.",
+   "chip": "CA § 4.0 Overview",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "CA § 4.5",
+   "kind": "recall",
+   "prompt": "Besides darkness and poor visibility, when else must headlights be used?",
+   "options": [
+    "Whenever driving in a residential area",
+    "When a road sign states that headlights must be on",
+    "Only when driving faster than 55 mph",
+    "Only when windshield wipers are off"
+   ],
+   "correct_idx": 1,
+   "answer": "When a road sign states that headlights must be on",
+   "quote": "When a road sign states that headlights must be on.",
+   "chip": "CA § 4.5 Using Your Headlights",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "CA § 4.6",
+   "kind": "recall",
+   "prompt": "Why is improper use of emergency flashers dangerous?",
+   "options": [
+    "Other drivers may not see the vehicle in time to avoid a collision",
+    "The flashers always disable the brake lights",
+    "The flashers use too much fuel",
+    "Other drivers may mistake the vehicle for emergency personnel"
+   ],
+   "correct_idx": 0,
+   "answer": "Other drivers may not see the vehicle in time to avoid a collision",
+   "quote": "Other drivers may\nnot see your vehicle in time to avoid a collision.",
+   "chip": "CA § 4.6 Using Your Emergency Flashers",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "CA § 4.14",
+   "kind": "recall",
+   "prompt": "Why is sun glare especially dangerous?",
+   "options": [
+    "It may make the driver unable to control the vehicle",
+    "It automatically removes the right-of-way",
+    "It prevents other vehicles from using headlights",
+    "It makes traffic lights impossible to repair"
+   ],
+   "correct_idx": 0,
+   "answer": "It may make the driver unable to control the vehicle",
+   "quote": "You may not be able to control your vehicle.",
+   "chip": "CA § 4.14 Sun Glare",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "CA § 4.17",
+   "kind": "recall",
+   "prompt": "In a heavy rainstorm or snowstorm, visibility may drop to what distance?",
+   "options": [
+    "No more than one-half mile ahead",
+    "No more than 300 feet ahead",
+    "No more than 100 feet ahead",
+    "No more than 500 feet ahead"
+   ],
+   "correct_idx": 2,
+   "answer": "No more than 100 feet ahead",
+   "quote": "In\na heavy rainstorm or snowstorm, you may not be able to see more than\n100 feet in front of your vehicle.",
+   "chip": "CA § 4.17 Slippery Roads",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "CA § 4.26",
+   "kind": "recall",
+   "prompt": "How must children be secured in a vehicle?",
+   "options": [
+    "In a federally approved child passenger restraint system or safety belt",
+    "Only by an adult passenger’s arms",
+    "With the shoulder belt placed behind the child",
+    "In any cushion that raises the child’s seating position"
+   ],
+   "correct_idx": 0,
+   "answer": "In a federally approved child passenger restraint system or safety belt",
+   "quote": "You must secure children with a federally-approved child passenger\nrestraint system or safety belt.",
+   "chip": "CA § 4.26 Child Restraint System and Safety Seats",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "CA § 4.34",
+   "kind": "recall",
+   "prompt": "What is one possible cause of an overheating engine?",
+   "options": [
+    "The headlights may be improperly aimed",
+    "The tires may have too much tread",
+    "The fuel tank may be completely full",
+    "The engine may not have the correct level of antifreeze"
+   ],
+   "correct_idx": 3,
+   "answer": "The engine may not have the correct level of antifreeze",
+   "quote": "The engine may not have the correct\nlevel of antifreeze.",
+   "chip": "CA § 4.34 Overheating Conditions",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "CA § 4.38",
+   "kind": "recall",
+   "prompt": "If you must return or make a call, what must you do?",
+   "options": [
+    "Law enforcement may impound your vehicle and you may have to pay a storage fee",
+    "Pull safely off the road",
+    "When it is raining, use your low-beam headlights",
+    "Senior drivers may consider: Limiting or not driving at night"
+   ],
+   "correct_idx": 1,
+   "answer": "Pull safely off the road",
+   "quote": "If\nyou must return or make a call, pull safely off the road.",
+   "chip": "CA § 4.38 Cell Phones and Texting",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "CA § 4.42",
+   "kind": "recall",
+   "prompt": "What does the California handbook say senior drivers may eventually need to do?",
+   "options": [
+    "Once your vehicle has stabilized, continue to slow down and pull off the road where and when it's safe",
+    "The vehicle facing downhill has more control when backing up the hill",
+    "However, the time may come when we must limit or stop driving temporarily or permanently",
+    "When it is safe, the bicyclist should move to a position that allows vehicles to pass"
+   ],
+   "correct_idx": 2,
+   "answer": "However, the time may come when we must limit or stop driving temporarily or permanently",
+   "quote": "However, the time may come when\nwe must limit or stop driving temporarily or permanently.",
+   "chip": "CA § 4.42 Overview",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "CA § 5.9",
+   "kind": "recall",
+   "prompt": "What must drivers do when pedestrians are crossing even while DON’T WALK or the raised hand is flashing?",
+   "options": [
+    "Proceed because the pedestrians no longer have protection",
+    "Yield to the pedestrians",
+    "Stop only if the pedestrians are already in the nearest lane",
+    "Sound the horn and continue through the crosswalk"
+   ],
+   "correct_idx": 1,
+   "answer": "Yield to the pedestrians",
+   "quote": "Drivers must yield to pedestrians, even if the DON'T\nWALK light is flashing.",
+   "chip": "CA § 5.9 Flashing DON'T WALK or Flashing Raised Hand",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "CA § 5.13",
+   "kind": "recall",
+   "prompt": "Why must a driver not pass a vehicle stopped at a crosswalk?",
+   "options": [
+    "A pedestrian may be crossing out of the driver’s view",
+    "The stopped vehicle has automatic emergency priority",
+    "The stopped vehicle may be about to turn right",
+    "Passing is never legal on a two-lane roadway"
+   ],
+   "correct_idx": 0,
+   "answer": "A pedestrian may be crossing out of the driver’s view",
+   "quote": "You may not be able to\nsee a pedestrian crossing the street.",
+   "chip": "CA § 5.13 Tricycle Quadricycle Standard",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "CA § 5.34",
+   "kind": "recall",
+   "prompt": "What does California's Move Over and Slow Down law require when approaching emergency or road work vehicles?",
+   "options": [
+    "DMV will place you on probation, suspend, or revoke your driving privilege",
+    "When another driver is close behind you and wishes to drive faster, move to the right",
+    "Drivers must move over and slow down for emergency and road work vehicles",
+    "For most vehicles, the blind spots are at the sides, slightly behind the driver"
+   ],
+   "correct_idx": 2,
+   "answer": "Drivers must move over and slow down for emergency and road work vehicles",
+   "quote": "Drivers must move over and slow down for emergency and road work\nvehicles.",
+   "chip": "CA § 5.34 Move Over and Slow Down",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "CA § 5.36",
+   "kind": "recall",
+   "prompt": "When a California school bus flashes its red lights, what must drivers approaching from either direction do?",
+   "options": [
+    "When the bus flashes red lights (located at the top, front, and back of the bus), you must stop from either direction until the children are safely across the street and the lights stop flashing",
+    "Drivers with a physical or mental condition can be referred to DMV by a physician, law enforcement, or family member by submitting a completed Request for Driver Reexamination (DS 699) form",
+    "You do not have a right to interfere with the officer's lawful duties during the enforcement stop, and you should not reach into concealed areas to retrieve your recording device without the officer's permission",
+    "All members of the public have a right to file a complaint against any law enforcement agency, and it is against the law for any government employee to retaliate against you for doing so"
+   ],
+   "correct_idx": 0,
+   "answer": "When the bus flashes red lights (located at the top, front, and back of the bus), you must stop from either direction until the children are safely across the street and the lights stop flashing",
+   "quote": "-- When the bus flashes red lights (located at the top, front, and\nback of the bus), you must stop from either direction until the\nchildren are safely across the street and the lights stop flashing.",
+   "chip": "CA § 5.36 All vehicles must stop for school buses",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "CA § 5.38",
+   "kind": "recall",
+   "prompt": "What should drivers watch for near railroad or light-rail tracks?",
+   "options": [
+    "Pedestrians crossing against all signals",
+    "Vehicles that must stop before crossing the tracks",
+    "Only trains traveling faster than traffic",
+    "Vehicles that always have the right-of-way"
+   ],
+   "correct_idx": 1,
+   "answer": "Vehicles that must stop before crossing the tracks",
+   "quote": "Watch for vehicles that must stop before they cross train tracks.",
+   "chip": "CA § 5.38 Near Railroad or Light Rail Tracks",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "CA § 5.43",
+   "kind": "recall",
+   "prompt": "How quickly must a driver request a DMV administrative hearing after being served notice of proposed action?",
+   "options": [
+    "Within five working days of conviction",
+    "Within 30 days of being served",
+    "Within 10 days of being served",
+    "Before the end of the same calendar year"
+   ],
+   "correct_idx": 2,
+   "answer": "Within 10 days of being served",
+   "quote": "If you received\nnotification that a proposed action is being taken against your driving\nprivilege, you must request a hearing within 10 days of being served or\n14 days from the date the notice is mailed.",
+   "chip": "CA § 5.43 Administrative Hearing",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "CA § 5.44",
+   "kind": "recall",
+   "prompt": "Is an attorney required at a DMV hearing?",
+   "options": [
+    "Yes, every driver must bring an attorney",
+    "Yes, unless the driver is under eighteen",
+    "No, representation by an attorney is not required",
+    "Only for hearings involving suspension"
+   ],
+   "correct_idx": 2,
+   "answer": "No, representation by an attorney is not required",
+   "quote": "Representation by an attorney is not\nrequired.",
+   "chip": "CA § 5.44 Your Hearing Rights",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "CA § 5.47",
+   "kind": "recall",
+   "prompt": "Where must an open alcoholic container be kept in a vehicle?",
+   "options": [
+    "Anywhere if the bottle is less than half full",
+    "In the trunk or a place where passengers do not sit",
+    "In the glove compartment if resealed",
+    "Under the driver’s seat and tightly covered"
+   ],
+   "correct_idx": 1,
+   "answer": "In the trunk or a place where passengers do not sit",
+   "quote": "If it is open, you must keep\nthe container in the trunk or place where passengers do not sit.",
+   "chip": "CA § 5.47 Products in a Vehicle",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "CA § 5.50",
+   "kind": "recall",
+   "prompt": "If you agreed to take a preliminary alcohol screening (PAS) or breath test, what must you do?",
+   "options": [
+    "Entering traffic: When entering traffic, you must proceed with caution and yield to the traffic already occupying the lanes",
+    "Wait to use your instruction permit until you start behind-the-wheel driver training with an instructor who will validate the permit",
+    "If you agreed to take a preliminary alcohol screening (PAS) or breath test, you may still be required to take a blood or urine test to detect the presence of drugs",
+    "If you do not pass your vision test, you will be asked to have your eye doctor complete a Report of Vision Examination (DL 62) form"
+   ],
+   "correct_idx": 2,
+   "answer": "If you agreed to take a preliminary alcohol screening (PAS) or breath test, you may still be required to take a blood or urine test to detect the presence of drugs",
+   "quote": "If you agreed to\ntake a preliminary alcohol screening (PAS) or breath test, you may still be\nrequired to take a blood or urine test to detect the presence of drugs.",
+   "chip": "CA § 5.50 DUI Arrests",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "CA § 5.51",
+   "kind": "recall",
+   "prompt": "If an alcohol container has been opened, where must it be transported?",
+   "options": [
+    "In the trunk or a place where passengers do not sit",
+    "In the center console if the seal is broken",
+    "On the rear seat if the cap is replaced",
+    "In any seating area if no one is drinking"
+   ],
+   "correct_idx": 0,
+   "answer": "In the trunk or a place where passengers do not sit",
+   "quote": "If opened, the alcohol must be kept in\nthe trunk or place where passengers do not sit.",
+   "chip": "CA § 5.51 DUI Convictions",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "CA § 5.52",
+   "kind": "recall",
+   "prompt": "What minimum insurance coverage is required for death or injury to more than one person?",
+   "options": [
+    "$100,000",
+    "$30,000",
+    "$60,000",
+    "$15,000"
+   ],
+   "correct_idx": 2,
+   "answer": "$60,000",
+   "quote": "Your insurance must cover at least:\n $30,000 for a single death or injury.\n $60,000 for death or injury to more than one person.",
+   "chip": "CA § 5.52 Insurance Requirements",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "CA § 6.1",
+   "kind": "recall",
+   "prompt": "What must a driver do in heavy traffic or bad weather?",
+   "options": [
+    "Follow other vehicles more closely",
+    "Drive slower",
+    "Maintain the posted speed exactly",
+    "Use hazard lights and stop in place"
+   ],
+   "correct_idx": 1,
+   "answer": "Drive slower",
+   "quote": "You must drive slower when there is heavy traffic or bad weather.",
+   "chip": "CA § 6.1 Heavy Traffic or Bad Weather",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "CA § 6.5",
+   "kind": "recall",
+   "prompt": "What must the officer do with the priority reexamination notice form?",
+   "options": [
+    "Keep every copy inside the patrol vehicle",
+    "Give a copy of the form to the driver",
+    "Mail the only copy to the driver’s employer",
+    "Destroy the form after filing the report"
+   ],
+   "correct_idx": 1,
+   "answer": "Give a copy of the form to the driver",
+   "quote": "You must give a copy of\nthis form to the driver.",
+   "chip": "CA § 6.5 Priority Reexamination",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "CA § 6.6",
+   "kind": "recall",
+   "prompt": "What must you do if the above box is checked?",
+   "options": [
+    "Ride at least 10 inches from the airbag cover, as long as you can maintain full control of your vehicle",
+    "No matter what age you are, it is illegal to drive after: Drinking excessive amounts of alcohol in any form",
+    "When you are operating vehicle controls that require you to remove a hand from the steering wheel",
+    "If the above box is checked, you must contact the Department of Motor Vehicles (DMV) for a re-examination under CVC 12818 and 12819"
+   ],
+   "correct_idx": 3,
+   "answer": "If the above box is checked, you must contact the Department of Motor Vehicles (DMV) for a re-examination under CVC 12818 and 12819",
+   "quote": "If the above box is checked, you must contact the Department of Motor Vehicles (DMV) for a re-examination under CVC 12818\nand 12819.",
+   "chip": "CA § 6.6 Instructions To Driver",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "CA § 7.1",
+   "kind": "recall",
+   "prompt": "If your vehicle becomes disabled on a California freeway and you must get out, which side should you exit from?",
+   "options": [
+    "Fines are also doubled in highway construction or maintenance zones when workers are present",
+    "Limiting when and where a person may drive, such as no night or freeway driving",
+    "Exit on the right side so you are away from traffic if you must get out of the vehicle",
+    "Exit on the left side so you are away from traffic if you must get out of the vehicle"
+   ],
+   "correct_idx": 2,
+   "answer": "Exit on the right side so you are away from traffic if you must get out of the vehicle",
+   "quote": "Exit on the right side so you are away from traffic if you must get out\nof the vehicle.",
+   "chip": "CA § 7.1 If Your Vehicle Becomes Disabled on the Freeway",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "CA § 8.0",
+   "kind": "recall",
+   "prompt": "What must a provisional driver’s family-transportation note include?",
+   "options": [
+    "The driver’s school schedule and employer address",
+    "A list of every route the driver expects to use",
+    "The reason, the family member, and when the need will end",
+    "Only the parent’s signature and license plate number"
+   ],
+   "correct_idx": 2,
+   "answer": "The reason, the family member, and when the need will end",
+   "quote": "The note must state the\nreason you need to drive, the family member, and date when the\nneed will end.",
+   "chip": "CA § 8.0 Minor's Restrictions and Exceptions",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "CA § 8.2",
+   "kind": "recall",
+   "prompt": "When you sell a vehicle, what should you do?",
+   "options": [
+    "When you sell a vehicle, you must notify DMV within three days by completing a Notice of Transfer and Release of Liability at dmv.ca.gov/nrl",
+    "When you sell a vehicle, you must notify DMV within five days by completing a Notice of Transfer and Release of Liability at dmv.ca.gov/nrl",
+    "If no lanes are marked and there are four or more lanes in your direction, you may only drive in the two lanes closest to the right edge of the road",
+    "NOTE: A child in a rear-facing child passenger restraint system may not ride in the front seat of an airbag-equipped vehicle"
+   ],
+   "correct_idx": 1,
+   "answer": "When you sell a vehicle, you must notify DMV within five days by completing a Notice of Transfer and Release of Liability at dmv.ca.gov/nrl",
+   "quote": "When you sell a vehicle, you must notify DMV within five days\nby completing a Notice of Transfer and Release of Liability at\ndmv.ca.gov/nrl.",
+   "chip": "CA § 8.2 Buying or Selling a Vehicle",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "CA § 8.3",
+   "kind": "recall",
+   "prompt": "What requirement applies to vehicles registered in California?",
+   "options": [
+    "They need no registration if used for work",
+    "They are exempt from emission rules for twenty days",
+    "They must meet California requirements including emission controls",
+    "They may follow only the standards of the prior state"
+   ],
+   "correct_idx": 2,
+   "answer": "They must meet California requirements including emission controls",
+   "quote": "All vehicles registered in California are required to meet California\nrequirements including vehicle emission controls in support of\nCalifornia's clean air standards.",
+   "chip": "CA § 8.3 Out-of-State Vehicles",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "CA § 3.0",
+   "kind": "recall",
+   "prompt": "Which kind of lane is shown here?",
+   "options": [
+    "A diamond symbol and the words Carpool Lane painted on the road surface",
+    "A solid green triangle and double broken yellow centerlines along the lane",
+    "A circular blue emblem and dashed red boundary lines along the right edge",
+    "White chevron stripes paired with flashing overhead amber arrow signals"
+   ],
+   "correct_idx": 0,
+   "answer": "A diamond symbol and the words Carpool Lane painted on the road surface",
+   "quote": "The road surface in an HOV lane is marked with a diamond symbol and\nthe words Carpool Lane.",
+   "chip": "CA § 3.0 Passing Lanes",
+   "section": "rules",
+   "image": "sign_hov_lane.png"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "CA § 3.1",
+   "kind": "recall",
+   "prompt": "When parallel parking in California, how much longer than your vehicle should the parking space be?",
+   "options": [
+    "At least ten feet longer than your vehicle on city streets",
+    "At least three feet longer than your vehicle",
+    "At least eight feet longer than your vehicle",
+    "At least one foot longer than your vehicle"
+   ],
+   "correct_idx": 1,
+   "answer": "At least three feet longer than your vehicle",
+   "quote": "Look for a space at least\nthree feet longer than your vehicle.",
+   "chip": "CA § 3.1 Parallel parking is when you park in line with the road and other parked",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "CA § 3.1",
+   "kind": "recall",
+   "prompt": "Before backing into a California parallel parking space, how much space should you leave beside the parked car ahead?",
+   "options": [
+    "About two feet between your vehicle and the vehicle next to you",
+    "About six inches between your vehicle and the vehicle next to you",
+    "About six feet between your vehicle and the vehicle next to you",
+    "About five feet between your vehicle and the vehicle next to you"
+   ],
+   "correct_idx": 0,
+   "answer": "About two feet between your vehicle and the vehicle next to you",
+   "quote": "Leave about two feet between\nyour vehicle and the vehicle next to you.",
+   "chip": "CA § 3.1 Parallel parking is when you park in line with the road and other parked",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "CA § 3.3",
+   "kind": "recall",
+   "prompt": "What does a painted white curb mean when stopping in California?",
+   "options": [
+    "Stop only long enough to pick up or drop off passengers",
+    "No stopping, standing, or parking at any time of day or night",
+    "Park for up to 30 minutes while loading commercial freight",
+    "Parking is reserved exclusively for disabled placard holders"
+   ],
+   "correct_idx": 0,
+   "answer": "Stop only long enough to pick up or drop off passengers",
+   "quote": "White: Stop only long enough to\npick up or drop off passengers.",
+   "chip": "CA § 3.3 Parking at Colored Curbs",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "CA § 3.3",
+   "kind": "recall",
+   "prompt": "What does a painted green curb signify in California?",
+   "options": [
+    "Parking is restricted strictly to zero-emission electric vehicles",
+    "Stop for commercial freight loading while remaining inside the car",
+    "Park for a limited time posted on signs or the curb",
+    "Stop only for active passenger pickup and immediate mail drop-off"
+   ],
+   "correct_idx": 2,
+   "answer": "Park for a limited time posted on signs or the curb",
+   "quote": "Green: Park for a limited time. The\ntime limit may be posted on signs or\npainted on the curb.",
+   "chip": "CA § 3.3 Parking at Colored Curbs",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "CA § 3.3",
+   "kind": "recall",
+   "prompt": "In California, what does a painted red curb indicate?",
+   "options": [
+    "Overnight residential parking permitted between 10 p.m. and 6 a.m.",
+    "No stopping, standing, or parking except bus-only zones",
+    "Reserved parking for vehicles displaying a disabled license plate",
+    "Short-term loading of commercial freight for up to fifteen minutes"
+   ],
+   "correct_idx": 1,
+   "answer": "No stopping, standing, or parking except bus-only zones",
+   "quote": "Red: No stopping, standing, or parking. Buses may stop at a red zone\nmarked for buses only.",
+   "chip": "CA § 3.3 Parking at Colored Curbs",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "CA § 3.4",
+   "kind": "recall",
+   "prompt": "How far from a fire hydrant or fire station driveway must you park in California?",
+   "options": [
+    "At least 50 feet from the hydrant or driveway",
+    "At least 30 feet from the hydrant or fire station driveway",
+    "At least 15 feet from the hydrant or driveway",
+    "At least 5 feet from the hydrant or driveway"
+   ],
+   "correct_idx": 2,
+   "answer": "At least 15 feet from the hydrant or driveway",
+   "quote": "Within 15 feet of a fire hydrant or fire station driveway.",
+   "chip": "CA § 3.4 Illegal Parking",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "CA § 3.4",
+   "kind": "recall",
+   "prompt": "How close to an unmarked or marked crosswalk without a curb extension is parking prohibited in California?",
+   "options": [
+    "Within 20 feet of the crosswalk",
+    "Within 35 feet of any marked crosswalk",
+    "Within 50 feet of the crosswalk",
+    "Within 10 feet of the crosswalk"
+   ],
+   "correct_idx": 0,
+   "answer": "Within 20 feet of the crosswalk",
+   "quote": "Within 20 feet of an unmarked or marked crosswalk, or within 15 feet\nof a crosswalk where a curb extension is present.",
+   "chip": "CA § 3.4 Illegal Parking",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "CA § 3.5",
+   "kind": "recall",
+   "prompt": "Under California law, how far behind a moving emergency vehicle with lights or siren on must you stay?",
+   "options": [
+    "At least 500 feet behind any moving emergency vehicle",
+    "At least 300 feet behind the emergency vehicle",
+    "At least 100 feet behind the emergency vehicle",
+    "At least 150 feet behind the emergency vehicle"
+   ],
+   "correct_idx": 1,
+   "answer": "At least 300 feet behind the emergency vehicle",
+   "quote": "It is against the law to follow within 300 feet of any fire engine, law\nenforcement vehicle, ambulance, or other emergency vehicle when their\nsiren or flashing lights are on.",
+   "chip": "CA § 3.5 Give the right-of-way to any law enforcement",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "CA § 6.0",
+   "kind": "recall",
+   "prompt": "When riding a bicycle at night in California, how far away must the front white lamp be visible?",
+   "options": [
+    "Visible from 300 feet ahead",
+    "Visible from 50 feet ahead",
+    "Visible from 600 feet ahead on dark roads",
+    "Visible from 100 feet ahead"
+   ],
+   "correct_idx": 0,
+   "answer": "Visible from 300 feet ahead",
+   "quote": "Your\nbicycle must have the following equipment:\n A front lamp with a white light visible from 300 feet.",
+   "chip": "CA § 6.0 Bicycling at Night",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "CA § 6.0",
+   "kind": "recall",
+   "prompt": "At night in California, from what distance must a bicycle's rear red reflector or rear red light be visible?",
+   "options": [
+    "Visible from 250 feet to the rear in clear weather",
+    "Visible from 150 feet to the rear",
+    "Visible from 500 feet to the rear",
+    "Visible from 900 feet to the rear"
+   ],
+   "correct_idx": 2,
+   "answer": "Visible from 500 feet to the rear",
+   "quote": "A built-in rear red reflector, solid red light, or flashing red light. This\nmust be visible from 500 feet.",
+   "chip": "CA § 6.0 Bicycling at Night",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "CA § 6.1",
+   "kind": "recall",
+   "prompt": "In California, which lane must you use when towing a trailer or driving a truck with three or more axles?",
+   "options": [
+    "The center travel lane unless exiting immediately to the right side",
+    "The far-left passing lane whenever freeway speeds exceed 55 mph",
+    "The far-right lane or a lane marked for slower vehicles",
+    "Any open traffic lane provided your hazard flashers remain turned on"
+   ],
+   "correct_idx": 2,
+   "answer": "The far-right lane or a lane marked for slower vehicles",
+   "quote": "Towing\nYou must drive in the far-right lane or a lane marked for slower vehicles\nwhen you:\n Tow a vehicle or trailer.",
+   "chip": "CA § 6.1 Heavy Traffic or Bad Weather",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "CA § 6.2",
+   "kind": "recall",
+   "prompt": "When your vehicle is stuck in snow or mud in California, what should you do first to rock it free?",
+   "options": [
+    "Apply the parking brake halfway while pumping the accelerator rapidly in reverse",
+    "Shift into high gear, turn the front wheels sharply left, and spin the tires fast",
+    "Turn the front wheels side to side continuously while holding the brake pedal down",
+    "Shift into a low gear, keep the front wheels straight, and press the gas gently"
+   ],
+   "correct_idx": 3,
+   "answer": "Shift into a low gear, keep the front wheels straight, and press the gas gently",
+   "quote": "Shift into a low gear and keep the front wheels straight.",
+   "chip": "CA § 6.2 Stuck in Snow or Mud",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "CA § 6.3",
+   "kind": "recall",
+   "prompt": "If you must drive in heavy fog or smoke in California, which headlights should you use?",
+   "options": [
+    "Use only your parking lights so oncoming traffic can judge your vehicle width",
+    "Use your high-beam headlights to cut further through thick fog or heavy smoke",
+    "Use your low-beam headlights because high beams reflect back and cause glare",
+    "Alternate between high beams and hazard flashers every few seconds while moving"
+   ],
+   "correct_idx": 2,
+   "answer": "Use your low-beam headlights because high beams reflect back and cause glare",
+   "quote": "Use your low-beam headlights. High-beam headlights will reflect back\nand cause glare.",
+   "chip": "CA § 6.3 Fog or Heavy Smoke",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "CA § 6.3",
+   "kind": "recall",
+   "prompt": "If heavy fog becomes too thick to drive safely in California, what does the handbook advise?",
+   "options": [
+    "Slow down to 15 mph in the right traffic lane with your high-beam headlights turned on",
+    "Continue driving slowly along the highway shoulder while sounding your horn periodically",
+    "Pull off the road, activate your emergency flashers, and wait for conditions to improve",
+    "Follow directly behind a commercial truck's taillights to guide your lane position"
+   ],
+   "correct_idx": 2,
+   "answer": "Pull off the road, activate your emergency flashers, and wait for conditions to improve",
+   "quote": "If the fog becomes too thick to drive safely, consider pulling off the road.",
+   "chip": "CA § 6.3 Fog or Heavy Smoke",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "CA § 6.4",
+   "kind": "recall",
+   "prompt": "Under California law, what can serve as the legal basis for a DMV driver reexamination?",
+   "options": [
+    "Accumulating a single non-moving parking ticket within a twelve-month period",
+    "A physical or mental condition or poor driving record, not age",
+    "Reaching age 65 automatically regardless of the driver's health or driving history",
+    "Changing your residential address between two different California counties"
+   ],
+   "correct_idx": 1,
+   "answer": "A physical or mental condition or poor driving record, not age",
+   "quote": "A physical or mental condition\nor poor driver's record can be the basis for a reexamination, not a driver's\nage.",
+   "chip": "CA § 6.4 Overview",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "CA § 7.0",
+   "kind": "recall",
+   "prompt": "What do large broken lines painted along a California freeway lane usually indicate?",
+   "options": [
+    "The lane is ending or exiting, so prepare to exit or merge",
+    "The posted freeway speed limit increases by 10 mph past the upcoming overpass",
+    "A temporary toll collection zone requires vehicles to stop and pay at a booth",
+    "A high-occupancy carpool lane begins ahead and requires three or more occupants"
+   ],
+   "correct_idx": 0,
+   "answer": "The lane is ending or exiting, so prepare to exit or merge",
+   "quote": "If you are\ndriving in a lane marked with broken lines, be\nprepared to exit the freeway or for the lane\nto end.",
+   "chip": "CA § 7.0 Ending freeway and street lanes are usually marked with large broken lines",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "CA § 7.1",
+   "kind": "recall",
+   "prompt": "If your vehicle breaks down on a California freeway, what phone number can you dial for roadside assistance?",
+   "options": [
+    "Dial 211 from your cell phone or flag down freeway traffic",
+    "Dial 411 from your cell phone or walk to the nearest exit ramp",
+    "Dial 311 from your cell phone or wait for a passing tow truck",
+    "Dial 511 from your cell phone or use a roadside call box"
+   ],
+   "correct_idx": 3,
+   "answer": "Dial 511 from your cell phone or use a roadside call box",
+   "quote": "Dial 511 from your cell phone or locate a call box for assistance.",
+   "chip": "CA § 7.1 If Your Vehicle Becomes Disabled on the Freeway",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "CA § 7.1",
+   "kind": "recall",
+   "prompt": "After checking a disabled vehicle on a California freeway, how should you re-enter and wait for help?",
+   "options": [
+    "Leave the doors unlocked and sit on the hood so passing patrols can spot you clearly",
+    "Re-enter from the right side away from traffic and stay buckled inside",
+    "Re-enter from the driver's side door and stand beside the trunk to wave down drivers",
+    "Walk along the left shoulder toward the next exit ramp while carrying a white cloth"
+   ],
+   "correct_idx": 1,
+   "answer": "Re-enter from the right side away from traffic and stay buckled inside",
+   "quote": "Get back into the vehicle\nfrom the right side (away from traffic).",
+   "chip": "CA § 7.1 If Your Vehicle Becomes Disabled on the Freeway",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "CA § 7.1",
+   "kind": "recall",
+   "prompt": "Under what circumstances is it safer to exit and stay away from a disabled vehicle on a California freeway?",
+   "options": [
+    "Whenever traffic is moving below 45 mph and you want to inspect the tires on the traffic side",
+    "Anytime your battery dies and you intend to ask passing motorists for a quick jump start",
+    "During nighttime hours so you can stand behind the vehicle holding a flashlight toward traffic",
+    "When there is not enough shoulder space, a guardrail, and a safe area away from freeway lanes"
+   ],
+   "correct_idx": 3,
+   "answer": "When there is not enough shoulder space, a guardrail, and a safe area away from freeway lanes",
+   "quote": "There are certain circumstances where it is safer to get out of your\nvehicle and stay away.",
+   "chip": "CA § 7.1 If Your Vehicle Becomes Disabled on the Freeway",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "CA § 7.1",
+   "kind": "recall",
+   "prompt": "During commute times, which free roadside service does the CHP Freeway Service Patrol (FSP) provide?",
+   "options": [
+    "Tow disabled motorcycles and haul commercial trailers to authorized repair garages",
+    "Give a gallon of gas, jump-start a battery, refill a radiator, or change a flat",
+    "Recommend private towing companies and certified body shops after a freeway collision",
+    "Tow disabled vehicles directly to a private repair shop or the driver's home residence"
+   ],
+   "correct_idx": 1,
+   "answer": "Give a gallon of gas, jump-start a battery, refill a radiator, or change a flat",
+   "quote": "If you get stuck on the freeway because your\nvehicle stops running, FSP will:\n Provide a gallon of gas if you run out.",
+   "chip": "CA § 7.1 If Your Vehicle Becomes Disabled on the Freeway",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "CA § 7.1",
+   "kind": "recall",
+   "prompt": "If the CHP Freeway Service Patrol (FSP) cannot restart your disabled vehicle, what will they do?",
+   "options": [
+    "Have it towed free to a CHP-approved location and notify an auto club or tow service",
+    "Tow it directly to any private mechanic or residence within 25 miles for a flat state fee",
+    "Push the vehicle to the nearest freeway off-ramp and issue an immediate mechanical citation",
+    "Leave the vehicle on the shoulder for 24 hours until the driver arranges a private tow truck"
+   ],
+   "correct_idx": 0,
+   "answer": "Have it towed free to a CHP-approved location and notify an auto club or tow service",
+   "quote": "If FSP cannot start your vehicle, they will have it towed (free of charge) to\na CHP-approved location.",
+   "chip": "CA § 7.1 If Your Vehicle Becomes Disabled on the Freeway",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "CA § 8.0",
+   "kind": "recall",
+   "prompt": "During the first 12 months of holding a California provisional license, between what hours may a minor not drive?",
+   "options": [
+    "Between 10 p.m. and 6 a.m.",
+    "Between midnight and 4 a.m.",
+    "Between 9 p.m. and 6 a.m.",
+    "Between 11 p.m. and 5 a.m."
+   ],
+   "correct_idx": 3,
+   "answer": "Between 11 p.m. and 5 a.m.",
+   "quote": "As a provisional driver, you cannot drive:\n Between 11 p.m. and 5 a.m. during the first 12 months you have your\nlicense.",
+   "chip": "CA § 8.0 Minor's Restrictions and Exceptions",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "CA § 8.0",
+   "kind": "recall",
+   "prompt": "In California, how old must a supervising California-licensed driver be for a provisional driver carrying passengers under 20?",
+   "options": [
+    "At least 30 years old with a commercial license",
+    "At least 25 years old (or a parent or guardian)",
+    "At least 21 years old (or any licensed older sibling)",
+    "At least 18 years old with two years of driving"
+   ],
+   "correct_idx": 1,
+   "answer": "At least 25 years old (or a parent or guardian)",
+   "quote": "With passengers under 20 years old, unless your parent or guardian\nor other California-licensed driver (at least 25 years old) rides with\nyou.",
+   "chip": "CA § 8.0 Minor's Restrictions and Exceptions",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "CA § 8.0",
+   "kind": "recall",
+   "prompt": "What documentation must a California provisional driver carry when driving during restricted hours for work reasons?",
+   "options": [
+    "A note signed by the employer confirming the minor's employment",
+    "A verbal confirmation from a coworker who rides in the front seat",
+    "A letter notarized by the local police department before each shift",
+    "A copy of the vehicle's current smog inspection and title certificate"
+   ],
+   "correct_idx": 0,
+   "answer": "A note signed by the employer confirming the minor's employment",
+   "quote": "Must drive for work reasons. You must carry a note signed by your\nemployer.",
+   "chip": "CA § 8.0 Minor's Restrictions and Exceptions",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "CA § 8.2",
+   "kind": "recall",
+   "prompt": "When you buy a vehicle in California, within how many days must you transfer ownership to your name?",
+   "options": [
+    "Within 20 days of buying the vehicle",
+    "Within 30 days of purchasing the vehicle",
+    "Within 10 days of buying the vehicle",
+    "Within 5 days of buying the vehicle"
+   ],
+   "correct_idx": 2,
+   "answer": "Within 10 days of buying the vehicle",
+   "quote": "When you buy a vehicle, you have 10 days to transfer ownership to your\nname.",
+   "chip": "CA § 8.2 Buying or Selling a Vehicle",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "CA § 8.2",
+   "kind": "recall",
+   "prompt": "When you sell a vehicle in California, within how many days must you notify DMV with a Release of Liability?",
+   "options": [
+    "Within five days of selling",
+    "Within 10 days of selling the vehicle",
+    "Within 15 days of selling the vehicle",
+    "Within 30 days of selling the vehicle"
+   ],
+   "correct_idx": 0,
+   "answer": "Within five days of selling",
+   "quote": "When you sell a vehicle, you must notify DMV within five days\nby completing a Notice of Transfer and Release of Liability at\ndmv.ca.gov/nrl.",
+   "chip": "CA § 8.2 Buying or Selling a Vehicle",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "CA § 8.3",
+   "kind": "recall",
+   "prompt": "After becoming a California resident or taking a job in California, how many days do you have to register an out-of-state vehicle?",
+   "options": [
+    "Within 60 days of establishing California residency",
+    "Within 10 days of establishing residency",
+    "Within 45 days of establishing residency",
+    "Within 20 days of establishing residency"
+   ],
+   "correct_idx": 3,
+   "answer": "Within 20 days of establishing residency",
+   "quote": "You have 20 days to register your vehicle after you become\na resident or get a job in California.",
+   "chip": "CA § 8.3 Out-of-State Vehicles",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0079",
+   "unit_id": "CA § 2.0",
+   "kind": "recall",
+   "prompt": "In California, how far in advance should you signal before making a turn, and how soon before changing lanes on a freeway?",
+   "options": [
+    "At least 200 feet before turning and at least ten seconds before changing lanes on a freeway",
+    "At least 100 feet before turning and at least five seconds before changing lanes on a freeway",
+    "At least 300 feet before turning and at least three seconds before changing lanes on a freeway",
+    "At least 50 feet before turning and at least two seconds before changing lanes on a freeway"
+   ],
+   "correct_idx": 1,
+   "answer": "At least 100 feet before turning and at least five seconds before changing lanes on a freeway",
+   "quote": "At least five seconds before you change lanes on a freeway.",
+   "chip": "CA § 2.0 Signals, Horns, And Headlights",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0080",
+   "unit_id": "CA § 2.6",
+   "kind": "recall",
+   "prompt": "What is the maximum distance you may drive inside a California center left turn lane?",
+   "options": [
+    "No more than 50 feet in the center left turn lane",
+    "No more than 500 feet in the center left turn lane",
+    "No more than 200 feet in the center left turn lane",
+    "No more than 350 feet in the center left turn lane"
+   ],
+   "correct_idx": 2,
+   "answer": "No more than 200 feet in the center left turn lane",
+   "quote": "You may only drive for 200 feet in the center\nleft turn lane.",
+   "chip": "CA § 2.6 Center Left Turn Lanes",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0081",
+   "unit_id": "CA § 2.7",
+   "kind": "recall",
+   "prompt": "On a two-lane California road where passing is unsafe, when must a slow driver use a turnout area?",
+   "options": [
+    "When ten or more vehicles are following behind you",
+    "When two or more vehicles are following behind you",
+    "When three or more vehicles are following behind you",
+    "When five or more vehicles are following behind you"
+   ],
+   "correct_idx": 3,
+   "answer": "When five or more vehicles are following behind you",
+   "quote": "pass when you are driving slowly on a two-lane road, where\npassing is unsafe, and there are five or more vehicles following you.",
+   "chip": "CA § 2.7 You must use a turnout area or lane to let other vehicles pass when you are driving slowly on a two-lane road",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0082",
+   "unit_id": "CA § 2.15",
+   "kind": "recall",
+   "prompt": "In California, when is it legal to make a left turn against a red traffic light?",
+   "options": [
+    "When turning left at a red arrow if no oncoming vehicles appear within 200 feet",
+    "When turning left from a center turn lane onto a two-way residential street at night",
+    "When turning from a one-way street onto another one-way street with no prohibiting sign",
+    "When turning from any two-way street onto a divided highway after stopping completely"
+   ],
+   "correct_idx": 2,
+   "answer": "When turning from a one-way street onto another one-way street with no prohibiting sign",
+   "quote": "You may turn left against a red light when you are turning from a oneway street onto a one-way street.",
+   "chip": "CA § 2.15 Left Turn Against a Red Light",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0083",
+   "unit_id": "CA § 2.16",
+   "kind": "recall",
+   "prompt": "In a California residential district, when is making a U-turn permitted?",
+   "options": [
+    "When no vehicles are approaching you within 200 feet",
+    "When no vehicles are approaching you within 500 feet",
+    "When no vehicles are approaching you within 50 feet",
+    "When no vehicles are approaching you within 100 feet"
+   ],
+   "correct_idx": 0,
+   "answer": "When no vehicles are approaching you within 200 feet",
+   "quote": "In a residential district if no vehicles are approaching you within 200\nfeet.",
+   "chip": "CA § 2.16 U-Turn",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0084",
+   "unit_id": "CA § 2.22",
+   "kind": "recall",
+   "prompt": "Within how many feet of an intersection, bridge, tunnel, or railroad crossing is passing prohibited in California?",
+   "options": [
+    "Within 250 feet of an intersection, bridge, tunnel, or railroad crossing",
+    "Within 100 feet of an intersection, bridge, tunnel, or railroad crossing",
+    "Within 300 feet of an intersection, bridge, tunnel, or railroad crossing",
+    "Within 50 feet of an intersection, bridge, tunnel, or railroad crossing"
+   ],
+   "correct_idx": 1,
+   "answer": "Within 100 feet of an intersection, bridge, tunnel, or railroad crossing",
+   "quote": "Within 100 feet of an intersection, bridge, tunnel, railroad crossing, or\nother hazardous area.",
+   "chip": "CA § 2.22 Crossing or Entering Traffic",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0085",
+   "unit_id": "CA § 2.27",
+   "kind": "recall",
+   "prompt": "When parking headed uphill with a curb in California, which way must you turn your front wheels?",
+   "options": [
+    "Turn your front wheels sharply toward the curb (right toward the sidewalk)",
+    "Keep your front wheels pointed straight ahead parallel with the street curb",
+    "Turn your front wheels toward the curb only if the street grade exceeds 10%",
+    "Turn your front wheels away from the curb (left toward the center of the road)"
+   ],
+   "correct_idx": 3,
+   "answer": "Turn your front wheels away from the curb (left toward the center of the road)",
+   "quote": "Headed uphill: Turn your front wheels away from the curb (lefttowards the center of the road) and let your vehicle roll back a few\ninches.",
+   "chip": "CA § 2.27 Turn the wheels so the vehicle will not roll",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0086",
+   "unit_id": "CA § 2.25",
+   "kind": "recall",
+   "prompt": "In California, how far from the curb must your vehicle be once parallel parked?",
+   "options": [
+    "Parallel and within 6 inches of the curb",
+    "Parallel and within 30 inches of the curb",
+    "Parallel and within 18 inches of the curb",
+    "Parallel and within 24 inches of the curb"
+   ],
+   "correct_idx": 2,
+   "answer": "Parallel and within 18 inches of the curb",
+   "quote": "Your vehicle should now be\nparallel and within 18 inches of the curb.",
+   "chip": "CA § 2.25 Stop once your rear bumper is aligned with the front of your parking",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0087",
+   "unit_id": "CA § 4.5",
+   "kind": "recall",
+   "prompt": "In California, when must you dim your high-beam headlights to low beams?",
+   "options": [
+    "Within 300 feet of an oncoming vehicle or within 500 feet of a vehicle you are following",
+    "Within 200 feet of an oncoming vehicle or within 100 feet of a vehicle you are following",
+    "Within 500 feet of an oncoming vehicle or within 300 feet of a vehicle you are following",
+    "Within 1,000 feet of an oncoming vehicle or within 600 feet of a vehicle you are following"
+   ],
+   "correct_idx": 2,
+   "answer": "Within 500 feet of an oncoming vehicle or within 300 feet of a vehicle you are following",
+   "quote": "Dim your high-beam\nheadlights to low beams within 500 feet of a vehicle coming toward you\nor within 300 feet of a vehicle you are following.",
+   "chip": "CA § 4.5 Using Your Headlights",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0088",
+   "unit_id": "CA § 4.8",
+   "kind": "recall",
+   "prompt": "How far ahead should California drivers scan the road to give themselves time to react to hazards?",
+   "options": [
+    "At least 3 seconds ahead of your vehicle",
+    "At least 10 seconds ahead of your vehicle",
+    "At least 25 seconds ahead of your vehicle",
+    "At least 5 seconds ahead of your vehicle"
+   ],
+   "correct_idx": 1,
+   "answer": "At least 10 seconds ahead of your vehicle",
+   "quote": "moves and hazards, always keep your eyes moving and scan the road at\nleast 10 seconds ahead of your vehicle.",
+   "chip": "CA § 4.8 To give yourself time to react, avoid last minute moves and hazards moves and hazards",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0089",
+   "unit_id": "CA § 4.17",
+   "kind": "recall",
+   "prompt": "In a heavy rainstorm or snowstorm in California where you cannot see farther than 100 feet, what is the maximum safe speed?",
+   "options": [
+    "No faster than 50 mph",
+    "No faster than 45 mph",
+    "No faster than 15 mph",
+    "No faster than 30 mph"
+   ],
+   "correct_idx": 3,
+   "answer": "No faster than 30 mph",
+   "quote": "If you cannot see farther than 100 feet,\nit is not safe to drive faster than 30 mph.",
+   "chip": "CA § 4.17 Slippery Roads",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0090",
+   "unit_id": "CA § 4.17",
+   "kind": "recall",
+   "prompt": "How should California drivers adjust their speed on a wet road versus packed snow?",
+   "options": [
+    "Reduce speed by 20 to 25 mph on a wet road and reduce speed by a quarter on packed snow",
+    "Maintain the posted limit on a wet road and reduce speed by 10 mph on packed snow",
+    "Reduce speed by 5 to 10 mph on a wet road and reduce speed by half on packed snow",
+    "Reduce speed by 15 mph on a wet road and stop completely whenever snow covers the road"
+   ],
+   "correct_idx": 2,
+   "answer": "Reduce speed by 5 to 10 mph on a wet road and reduce speed by half on packed snow",
+   "quote": "Adjust your speed for different conditions:\n Wet road: Reduce your speed by 5 to 10 mph.",
+   "chip": "CA § 4.17 Slippery Roads",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0091",
+   "unit_id": "CA § 4.27",
+   "kind": "recall",
+   "prompt": "How far away from the center of the steering wheel airbag cover should California drivers sit?",
+   "options": [
+    "At least 10 inches measured from the steering wheel center to your breastbone",
+    "At least 6 inches measured from the steering wheel center to your breastbone",
+    "At least 4 inches measured from the steering wheel center to your breastbone",
+    "At least 20 inches measured from the steering wheel center to your breastbone"
+   ],
+   "correct_idx": 0,
+   "answer": "At least 10 inches measured from the steering wheel center to your breastbone",
+   "quote": "Ride at least 10 inches from the airbag cover, as long as you can maintain\nfull control of your vehicle.",
+   "chip": "CA § 4.27 Air Bags",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0092",
+   "unit_id": "CA § 4.28",
+   "kind": "recall",
+   "prompt": "Under California law, at what age is it illegal to leave a child unattended in a vehicle, and how old must a supervisor be?",
+   "options": [
+    "Illegal for a child 8 years old or younger unless supervised by someone at least 15 years old",
+    "Illegal for a child 4 years old or younger unless supervised by someone at least 16 years old",
+    "Illegal for a child 10 years old or younger unless supervised by someone at least 18 years old",
+    "Illegal for a child 6 years old or younger unless supervised by someone at least 12 years old"
+   ],
+   "correct_idx": 3,
+   "answer": "Illegal for a child 6 years old or younger unless supervised by someone at least 12 years old",
+   "quote": "It is illegal to leave a child who is six years old or younger unattended in\na vehicle.",
+   "chip": "CA § 4.28 Unattended Children and Pets",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0093",
+   "unit_id": "CA § 4.29",
+   "kind": "recall",
+   "prompt": "Unless otherwise posted, what is the maximum speed limit on most California highways and on two-lane undivided highways?",
+   "options": [
+    "55 mph on most highways and 45 mph on two-lane undivided highways or when towing a trailer",
+    "65 mph on most highways and 55 mph on two-lane undivided highways or when towing a trailer",
+    "70 mph on most highways and 60 mph on two-lane undivided highways or when towing a trailer",
+    "75 mph on most highways and 65 mph on two-lane undivided highways or when towing a trailer"
+   ],
+   "correct_idx": 1,
+   "answer": "65 mph on most highways and 55 mph on two-lane undivided highways or when towing a trailer",
+   "quote": "Unless otherwise posted, the ideal\nmaximum speed limit on most California highways is 65 mph. It is 55 mph\non a two-lane undivided highway and for vehicles towing trailers.",
+   "chip": "CA § 4.29 Manage Your Speed",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0094",
+   "unit_id": "CA § 4.35",
+   "kind": "recall",
+   "prompt": "If your vehicle stalls on a California train track with a train approaching and warning lights flashing, which way should you run?",
+   "options": [
+    "Stay buckled inside the vehicle with the doors locked while calling 911 on your mobile phone",
+    "Exit immediately and run straight away from the train along the same side as the crossing gate",
+    "Exit immediately and run away from the tracks diagonally toward the direction the train is coming from",
+    "Exit immediately and run directly down the center of the tracks in the direction the train is heading"
+   ],
+   "correct_idx": 2,
+   "answer": "Exit immediately and run away from the tracks diagonally toward the direction the train is coming from",
+   "quote": "Run away\nfrom the tracks diagonally in the direction\nthe train is coming from.",
+   "chip": "CA § 4.35 If your vehicle stalls or stops while blocking part of a train track with a train approaching and warning",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0095",
+   "unit_id": "CA § 5.8",
+   "kind": "recall",
+   "prompt": "What must California drivers do when a traffic light is completely out of service at an intersection?",
+   "options": [
+    "Yield only to vehicles turning left while through-lane traffic continues at normal speed",
+    "Slow down to 15 mph and proceed through without stopping if the cross street looks clear",
+    "Stop as if controlled by STOP signs in all directions, then proceed cautiously when safe",
+    "Turn on your hazard flashers and follow closely behind the vehicle directly ahead of you"
+   ],
+   "correct_idx": 2,
+   "answer": "Stop as if controlled by STOP signs in all directions, then proceed cautiously when safe",
+   "quote": "When a traffic light is not working, stop as if the intersection\nis controlled by STOP signs in all directions.",
+   "chip": "CA § 5.8 Traffic Light Not Working",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0096",
+   "unit_id": "CA § 5.15",
+   "kind": "recall",
+   "prompt": "When two vehicles meet on a steep, narrow California mountain road where neither can pass, who has the right-of-way?",
+   "options": [
+    "Both vehicles must back up simultaneously until reaching the nearest paved turnout area",
+    "The vehicle facing downhill has the right-of-way, and the uphill vehicle should back up",
+    "The larger or heavier vehicle always has the right-of-way regardless of travel direction",
+    "The vehicle facing uphill has the right-of-way, and the downhill vehicle should back up"
+   ],
+   "correct_idx": 3,
+   "answer": "The vehicle facing uphill has the right-of-way, and the downhill vehicle should back up",
+   "quote": "If two vehicles meet on a steep narrow road and neither vehicle can\npass, the vehicle facing uphill has the right-of-way. The vehicle facing\ndownhill has more control when backing up the hill.",
+   "chip": "CA § 5.15 Mountain Roads",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0097",
+   "unit_id": "CA § 5.35",
+   "kind": "recall",
+   "prompt": "What is the California speed limit within 500 feet of a school when children are outside or crossing the street?",
+   "options": [
+    "10 mph (though some school zones may be posted as high as 20 mph)",
+    "35 mph (though some school zones may be posted as low as 25 mph)",
+    "30 mph (though some school zones may be posted as low as 20 mph)",
+    "25 mph (though some school zones may be posted as low as 15 mph)"
+   ],
+   "correct_idx": 3,
+   "answer": "25 mph (though some school zones may be posted as low as 15 mph)",
+   "quote": "The speed limit is 25 mph within 500\nfeet of a school while children are\noutside or crossing the street.",
+   "chip": "CA § 5.35 Around Children",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0098",
+   "unit_id": "CA § 5.37",
+   "kind": "recall",
+   "prompt": "What is the California speed limit for a blind intersection and for an alley?",
+   "options": [
+    "20 mph at a blind intersection and 25 mph in an alley",
+    "10 mph at a blind intersection and 20 mph in an alley",
+    "15 mph at both a blind intersection and in an alley",
+    "25 mph at both a blind intersection and in an alley"
+   ],
+   "correct_idx": 2,
+   "answer": "15 mph at both a blind intersection and in an alley",
+   "quote": "The speed\nlimit for a blind intersection is 15 mph.",
+   "chip": "CA § 5.37 Blind Intersections",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0099",
+   "unit_id": "CA § 5.39",
+   "kind": "recall",
+   "prompt": "When cargo extends more than 4 feet past the rear bumper in California, how must it be marked during the day and at night?",
+   "options": [
+    "A 12-inch red or fluorescent orange square flag by day and two red lights at night",
+    "A 6-inch yellow triangular flag by day and one flashing amber strobe light at night",
+    "A 24-inch blue hazard pennant by day and a single green clearance light at night",
+    "An 18-inch white reflective banner by day and two white spotlight lamps at night"
+   ],
+   "correct_idx": 0,
+   "answer": "A 12-inch red or fluorescent orange square flag by day and two red lights at night",
+   "quote": "-- Cargo that extends more than 4 feet from the back-rear bumper\nof the vehicle must display a 12-inch red or fluorescent orange\nsquare flag.",
+   "chip": "CA § 5.39 Other Important Roadway Information",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0100",
+   "unit_id": "CA § 5.42",
+   "kind": "recall",
+   "prompt": "How often may a California driver attend traffic violator school to keep a one-point citation off their insurance record?",
+   "options": [
+    "Once in any 18-month period",
+    "Once in any 12-month period",
+    "Once in any 36-month period",
+    "Once in any 6-month period"
+   ],
+   "correct_idx": 0,
+   "answer": "Once in any 18-month period",
+   "quote": "You can\ndo this once in any 18-month period.",
+   "chip": "CA § 5.42 Traffic Violator School",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0101",
+   "unit_id": "CA § 5.47",
+   "kind": "recall",
+   "prompt": "Under California law, what are the illegal Blood Alcohol Concentration (BAC) limits for adults 21+, drivers under 21, and commercial drivers?",
+   "options": [
+    "0.08% for drivers over 21, 0.01% for drivers under 21, and 0.04% for commercial drivers",
+    "0.08% for drivers over 21, 0.04% for drivers under 21, and 0.02% for commercial drivers",
+    "0.10% for drivers over 21, 0.02% for drivers under 21, and 0.06% for commercial drivers",
+    "0.05% for drivers over 21, 0.02% for drivers under 21, and 0.08% for commercial drivers"
+   ],
+   "correct_idx": 0,
+   "answer": "0.08% for drivers over 21, 0.01% for drivers under 21, and 0.04% for commercial drivers",
+   "quote": "It is illegal for you to drive if you have a BAC of:\n 0.08% or higher if you are over 21 years old.",
+   "chip": "CA § 5.47 Products in a Vehicle",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0102",
+   "unit_id": "CA § 5.51",
+   "kind": "recall",
+   "prompt": "How long does a DUI conviction remain on a California driver's record?",
+   "options": [
+    "For 20 years on your driver's record",
+    "For 3 years on your driver's record",
+    "For 5 years on your driver's record",
+    "For 10 years on your driver's record"
+   ],
+   "correct_idx": 3,
+   "answer": "For 10 years on your driver's record",
+   "quote": "All DUI convictions remain on your driver's record for 10 years.",
+   "chip": "CA § 5.51 DUI Convictions",
+   "section": "laws"
+  }
+ ]
+}

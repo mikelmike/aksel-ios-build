@@ -1,0 +1,1259 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "ia_driver_handbook",
+ "sections": {
+  "driver": 2,
+  "laws": 7,
+  "license": 1,
+  "rules": 22,
+  "signs": 11,
+  "vehicle": 13,
+  "conditions": 17
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "IA § 4.0",
+   "kind": "recall",
+   "prompt": "What should a driver do if they notice another driver showing signs of aggressive driving?",
+   "options": [
+    "Slow down or pull over to avoid them.",
+    "Speed up to get ahead of them.",
+    "Ignore them and continue driving normally.",
+    "Honk repeatedly to warn them."
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down or pull over to avoid them.",
+   "quote": "If another driver is showing signs of aggressive driving, slow down or pull over to avoid them. If the driver\nis driving so dangerously that you're worried, try to get off the roadway by turning right or taking the\nnext exit if it's safe to do so.",
+   "chip": "IA § 4.0 PAG E",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "IA § 5.0",
+   "kind": "recall",
+   "prompt": "If a vehicle breaks down on an interstate outside city limits, what should the driver do to help prevent additional crashes?",
+   "options": [
+    "Leave the vehicle where it is and call for help immediately.",
+    "Move the vehicle out of the driving lane as soon as possible.",
+    "Turn on hazard lights and stay inside the vehicle until help arrives.",
+    "Place warning triangles 100 feet behind the vehicle on the highway."
+   ],
+   "correct_idx": 1,
+   "answer": "Move the vehicle out of the driving lane as soon as possible.",
+   "quote": "MOVE CRASHED VEHICLES OUT OF THE DRIVING\n\nLANES TO HELP PREVENT OTHER CRASHES AND\nKEEP TRAFFIC FLOWING.\n55K\nOlQJ",
+   "chip": "IA § 5.0 Railroad Crossings",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "IA § 1.0",
+   "kind": "recall",
+   "prompt": "When driving a vehicle registered in Iowa, what must you always carry with you while operating the vehicle?",
+   "options": [
+    "Your license or permit and a valid driver's education certificate from an approved course.",
+    "Your license or permit and a signed agreement from your insurance provider confirming coverage details.",
+    "Your license or permit and a copy of your vehicle's maintenance records, including inspection and repair logs.",
+    "Your license or permit, current proof of registration, and an insurance card (printed or electronic)."
+   ],
+   "correct_idx": 3,
+   "answer": "Your license or permit, current proof of registration, and an insurance card (printed or electronic).",
+   "quote": "Drivers of vehicles registered in\n\nIowa must also carry current proof of registration\nand an insurance card (printed or electronic) to\nverify proof of liability insurance. Failure to do so\ncould result in fines and possible impoundment of\nthe vehicle.",
+   "chip": "IA § 1.0 CHAPTER 2 TRAFFIC SIGNS & RULES",
+   "section": "license"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "IA § 3.0",
+   "kind": "recall",
+   "prompt": "You see a no passing zone sign on the road. What does this sign indicate?",
+   "options": [
+    "It shows where you can legally pass other vehicles.",
+    "It warns of a nearby school zone where speed limits are reduced.",
+    "It marks the beginning of a section where passing is not safe.",
+    "It indicates that passing is allowed if the road is clear."
+   ],
+   "correct_idx": 2,
+   "answer": "It marks the beginning of a section where passing is not safe.",
+   "quote": "These signs mark where it is not\nsafe to pass another vehicle. The no\npassing zone sign is located at the\nbeginning of the no passing zone.",
+   "chip": "IA § 3.0 PAG E",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "IA § 3.0",
+   "kind": "recall",
+   "prompt": "When driving on a road with a minimum speed limit, what should a driver do if the speed is too fast for them?",
+   "options": [
+    "Use another route if the minimum speed is too fast for them.",
+    "Increase speed to meet the minimum limit immediately.",
+    "Ignore the sign and drive at a slower speed.",
+    "Signal other drivers and continue at the minimum speed."
+   ],
+   "correct_idx": 0,
+   "answer": "Use another route if the minimum speed is too fast for them.",
+   "quote": "If this\nminimum speed is too fast for you,\nthen you should use another route.\nLANE CONTROL SIGNS",
+   "chip": "IA § 3.0 PAG E",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "IA § 3.0",
+   "kind": "recall",
+   "prompt": "You see a 'DO NOT ENTER' sign at a roadway opening. What should you do?",
+   "options": [
+    "Stop briefly, then enter the roadway opening if no traffic is visible.",
+    "Continue forward slowly and check for oncoming traffic.",
+    "Do not enter the roadway opening and find an alternative route.",
+    "Enter the roadway opening and proceed with caution."
+   ],
+   "correct_idx": 2,
+   "answer": "Do not enter the roadway opening and find an alternative route.",
+   "quote": "You will see this sign at roadway\nopenings you are not to enter. You will\nsee them at exit ramps, in crossovers\non divided roadways, and at numerous\nlocations on one-way roads.",
+   "chip": "IA § 3.0 PAG E",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "IA § 2.0",
+   "kind": "recall",
+   "prompt": "What does this sign indicate?",
+   "options": [
+    "This sign warns of a stop sign ahead that requires you to come to a complete stop.",
+    "This sign shows the speed limit for the upcoming road segment.",
+    "This sign marks a school area or school crossing where children may be present.",
+    "This sign indicates a railroad crossing with multiple tracks ahead."
+   ],
+   "correct_idx": 2,
+   "answer": "This sign marks a school area or school crossing where children may be present.",
+   "quote": "PENTAGON\nSchool crossing. Signs mark\nschool areas and school crossings.\nCROSSBUCK",
+   "chip": "IA § 2.0 Railroad Crossings",
+   "section": "signs",
+   "image": "sign_school_crossing.png"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "IA § 2.0",
+   "kind": "recall",
+   "prompt": "What is the primary purpose of this sign?",
+   "options": [
+    "To indicate the location of historical or cultural sites",
+    "To warn of temporary road work or construction ahead",
+    "To alert you to special road hazards that require caution",
+    "To show the speed limit for the upcoming road segment"
+   ],
+   "correct_idx": 2,
+   "answer": "To alert you to special road hazards that require caution",
+   "quote": "DIAMOND\nWarning. Alerts you to special road\nhazards. Words or pictures on the\nsign will show you why you need\nto slow down or use extra caution.",
+   "chip": "IA § 2.0 Railroad Crossings",
+   "section": "signs",
+   "image": "sign_warning_diamond.png"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "IA § 8.0",
+   "kind": "recall",
+   "prompt": "What should drivers do to ensure headlights are effective for visibility at night?",
+   "options": [
+    "Replacing headlights with brighter bulbs if vision is poor.",
+    "Using high beams whenever other vehicles are present.",
+    "Adjusting headlights to shine directly into oncoming traffic.",
+    "Keeping headlights clean to maintain their effectiveness."
+   ],
+   "correct_idx": 3,
+   "answer": "Keeping headlights clean to maintain their effectiveness.",
+   "quote": "Dirt on the lenses can cut\nthe light's effectiveness by 50 percent.",
+   "chip": "IA § 8.0 TO DRIVE",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "IA § 8.0",
+   "kind": "recall",
+   "prompt": "What should a driver do to ensure clear visibility while driving in cold weather conditions?",
+   "options": [
+    "Replace any broken windows only if the vehicle is involved in a collision.",
+    "Fill the windshield washer fluid only when the temperature is below freezing.",
+    "Use windshield wipers only when the temperature is above freezing.",
+    "Keep the windshield clean and clear of snow, ice, or frost before driving."
+   ],
+   "correct_idx": 3,
+   "answer": "Keep the windshield clean and clear of snow, ice, or frost before driving.",
+   "quote": "Clear snow, ice, or frost from all windows. Clean\nthe front, side, and back windows before you drive.",
+   "chip": "IA § 8.0 TO DRIVE",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "IA § 6.1",
+   "kind": "recall",
+   "prompt": "You are approaching a railroad crossing with flashing lights and a lowered gate. What should you do?",
+   "options": [
+    "Stop and wait until the lights stop flashing and the gate rises before proceeding.",
+    "Try to go around the gate if it is only slightly lowered.",
+    "Slow down and look for a train, then proceed carefully if no train is visible.",
+    "Continue through the crossing quickly since the signals may be malfunctioning."
+   ],
+   "correct_idx": 0,
+   "answer": "Stop and wait until the lights stop flashing and the gate rises before proceeding.",
+   "quote": "If the lights are flashing\nor gates are down, it means a train is approaching.\nAlways obey these warning signals. Do not cross\nwhen lights are flashing or try to go around the gate.\nPASSIVELY PROTECTED",
+   "chip": "IA § 6.1 PASSIVELY PROTECTED",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "IA § 6.1",
+   "kind": "recall",
+   "prompt": "You are approaching an actively protected railroad crossing and your vehicle stalls on the tracks. What should you do immediately?",
+   "options": [
+    "Try to restart the vehicle and quickly move off the tracks if it starts, but do not attempt to move if it stalls.",
+    "Get everyone out of the vehicle and move to a safe distance away from the tracks.",
+    "Stay inside the vehicle and wait for a train to pass, even if you hear a train approaching.",
+    "Call 911 and wait for help to arrive, but stay in the vehicle until assistance is near."
+   ],
+   "correct_idx": 1,
+   "answer": "Get everyone out of the vehicle and move to a safe distance away from the tracks.",
+   "quote": "If your vehicle gets stuck or stalls at a crossing,\nget everyone out and far away immediately, even\nif you do not see a train.",
+   "chip": "IA § 6.1 PASSIVELY PROTECTED",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "IA § 6.1",
+   "kind": "recall",
+   "prompt": "When approaching a railroad crossing with no gates, what should a driver do to ensure safety?",
+   "options": [
+    "Proceed quickly if no train is visible.",
+    "Rely on the reflective stripes on rail cars to signal when it is safe to cross.",
+    "Always stop and look both ways down the tracks before proceeding.",
+    "Assume trains only come on the track closest to your direction of travel."
+   ],
+   "correct_idx": 2,
+   "answer": "Always stop and look both ways down the tracks before proceeding.",
+   "quote": "Look for a train before proceeding.\n\nWait, Look Both Ways\nAlways expect a train.",
+   "chip": "IA § 6.1 PASSIVELY PROTECTED",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "IA § 5.1",
+   "kind": "recall",
+   "prompt": "According to Iowa law, which of the following is required for all passengers in the front seats of a vehicle?",
+   "options": [
+    "Seat belts are only required for front-seat passengers, not for those in the back.",
+    "Everyone must be properly buckled before the vehicle ever moves.",
+    "Passengers under 18 must be buckled, but adults may remain unbuckled.",
+    "Only the driver must be buckled, and passengers may choose to unbuckle."
+   ],
+   "correct_idx": 1,
+   "answer": "Everyone must be properly buckled before the vehicle ever moves.",
+   "quote": "Before the vehicle ever moves, everyone should be\nproperly buckled. Car crashes are the number one\nkiller of teenagers.",
+   "chip": "IA § 5.1 Manual excerpt 2",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "IA § 5.1",
+   "kind": "recall",
+   "prompt": "According to Iowa law, which statement correctly describes the seat belt requirement for a child who is 5 years old and weighs 30 pounds?",
+   "options": [
+    "The child must be secured in a seat belt if the child chooses not to use a child restraint system.",
+    "The child must be secured in a seat belt if the child is riding in the front seat of the vehicle.",
+    "The child must be secured in a child restraint system, such as a safety seat or booster seat, not a seat belt.",
+    "The child must be secured in a seat belt if the vehicle does not have a rear-facing child restraint system."
+   ],
+   "correct_idx": 2,
+   "answer": "The child must be secured in a child restraint system, such as a safety seat or booster seat, not a seat belt.",
+   "quote": "A child under six years old must be secured in a child restraint system\n(a safety seat or booster seat, not a seat belt).\nA child from the age of six up to the age of 18 must be secured in a child restraint\nsystem or by a seat belt, in all seating positions (front and back).",
+   "chip": "IA § 5.1 Manual excerpt 2",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "IA § 3.1",
+   "kind": "recall",
+   "prompt": "You are approaching a railroad crossing and see advance warning signs. What should you do as you get closer to the tracks?",
+   "options": [
+    "Eliminate distractions, put your windows down, and turn off your music.",
+    "Ignore the signs and continue driving without changing your behavior.",
+    "Speed up to cross the tracks quickly before the train arrives.",
+    "Stop on the tracks to check for an oncoming train."
+   ],
+   "correct_idx": 0,
+   "answer": "Eliminate distractions, put your windows down, and turn off your music.",
+   "quote": "As\nyou're approaching tracks, eliminate distractions,\nput your windows down, and turn off your music.\nSee figure 2.2 for common railroad crossing signs and\nsignals.",
+   "chip": "IA § 3.1 Route",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "IA § 3.1",
+   "kind": "recall",
+   "prompt": "You approach a traffic signal with a steady red arrow. What must you do?",
+   "options": [
+    "Proceed through the intersection if no vehicles are present.",
+    "Turn left or right immediately if the way is clear.",
+    "Come to a complete stop before the intersection.",
+    "Slow down and prepare to stop, but do not come to a full stop."
+   ],
+   "correct_idx": 2,
+   "answer": "Come to a complete stop before the intersection.",
+   "quote": "Steady red arrow\nDrivers turning left or right must stop.\nSteady yellow arrow",
+   "chip": "IA § 3.1 Route",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "IA § 3.1",
+   "kind": "recall",
+   "prompt": "If you notice a signal malfunction at a highway-railroad crossing, what should you do immediately?",
+   "options": [
+    "Use your phone to take a photo of the malfunction and share it on social media.",
+    "Honk your horn repeatedly to alert nearby drivers of the problem.",
+    "Call the emergency number posted at the crossing to notify the railroad.",
+    "Drive slowly through the crossing and continue to your destination."
+   ],
+   "correct_idx": 2,
+   "answer": "Call the emergency number posted at the crossing to notify the railroad.",
+   "quote": "If you become aware of a signal\nmalfunction or other dangerous situation (such as a\nstalled vehicle, other obstruction, or track damage),\ncall the number posted to notify the appropriate\nrailroad (see bottom right image of ENS sign).",
+   "chip": "IA § 3.1 Route",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "IA § 2.1",
+   "kind": "recall",
+   "prompt": "You are driving on a one-way road and see a sign that says 'TWO-WAY TRAFFIC.' What should you do?",
+   "options": [
+    "Slow down and stop completely before proceeding, even if the road is clear and there are no other vehicles nearby",
+    "Keep to the right because you are leaving a one-way road and entering a two-way road.",
+    "Move to the left side of the road immediately, assuming there is no oncoming traffic.",
+    "Continue driving straight without changing lanes, even though traffic may be coming from the opposite direction."
+   ],
+   "correct_idx": 1,
+   "answer": "Keep to the right because you are leaving a one-way road and entering a two-way road.",
+   "quote": "Keep to the right\nbecause you are leaving\na one-way road and\nentering a two-way road.\nDIVIDED HIGHWAY",
+   "chip": "IA § 2.1 ONLY ONLY ONLY",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "IA § 2.1",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'LANE ENDS.' What should you do when approaching this sign?",
+   "options": [
+    "Continue in your lane until it ends and then stop.",
+    "Be prepared to merge with traffic and yield when necessary.",
+    "Increase your speed to clear the lane before it ends.",
+    "Signal other drivers to stop and let you pass first."
+   ],
+   "correct_idx": 1,
+   "answer": "Be prepared to merge with traffic and yield when necessary.",
+   "quote": "Traffic must yield\nwhen merging.\nFARM MACHINERY",
+   "chip": "IA § 2.1 ONLY ONLY ONLY",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "IA § 2.1",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'SLIPPERY WHEN WET' ahead. What should you do?",
+   "options": [
+    "Increase your speed to clear the area quickly.",
+    "Ignore the sign unless it is raining heavily.",
+    "Honk your horn to warn other drivers.",
+    "Slow down and be prepared for reduced traction."
+   ],
+   "correct_idx": 3,
+   "answer": "Slow down and be prepared for reduced traction.",
+   "quote": "Slow down under these\nconditions.\nCHEVRON SIGN",
+   "chip": "IA § 2.1 ONLY ONLY ONLY",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "IA § 8.1",
+   "kind": "recall",
+   "prompt": "What should a driver do if their vehicle is hard to turn or does not turn when the steering wheel is first turned?",
+   "options": [
+    "Test the suspension system for bounce.",
+    "Inspect the exhaust system for leaks.",
+    "Have the steering checked by a mechanic.",
+    "Check the windshield wipers for proper function."
+   ],
+   "correct_idx": 2,
+   "answer": "Have the steering checked by a mechanic.",
+   "quote": "If the vehicle is hard to turn or does not turn when\nthe steering wheel is first turned, have the steering\nchecked by a mechanic.\nSUSPENSION SYSTEM",
+   "chip": "IA § 8.1 Windshield & Visibility",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "IA § 6.2",
+   "kind": "recall",
+   "prompt": "You see multiple tracks and are unsure if a train is approaching. What should you do before proceeding?",
+   "options": [
+    "Wait until you can see clearly down the tracks in both directions before proceeding.",
+    "Proceed slowly while looking in both directions, but continue moving forward if no train is visible.",
+    "Honk your horn and continue driving, assuming no train is near since you haven't heard any.",
+    "Check for trains only in the direction you are traveling, and proceed if nothing is seen in that direction only."
+   ],
+   "correct_idx": 0,
+   "answer": "Wait until you can see clearly down the tracks in both directions before proceeding.",
+   "quote": "Wait until you can\nmay mean multiple trains. Wait until you can\nsee clearly down the tracks in both directions\nsee clearly down the tracks in both directions\nbefore proceeding.",
+   "chip": "IA § 6.2 Call the number on the",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "IA § 5.2",
+   "kind": "recall",
+   "prompt": "Why is it important to always wear a seat belt, even during short trips around town?",
+   "options": [
+    "Because seat belts are uncomfortable and should only be used when driving on highways, and are not needed for short distances.",
+    "Because over half of all traffic deaths happen within 25 miles of home, and seat belts can help prevent crashes and injuries.",
+    "Because seat belts can trap you inside a car during a crash, making it harder to escape, and are only useful in extreme situations.",
+    "Because seat belts are only necessary on long trips, not short ones, and are not needed when driving near home."
+   ],
+   "correct_idx": 1,
+   "answer": "Because over half of all traffic deaths happen within 25 miles of home, and seat belts can help prevent crashes and injuries.",
+   "quote": "\"Seat belts are good on long trips, but I do\nnot need them if I am driving around town.\"\nOver half of all traffic deaths happen within 25 miles\nof home. Many occur on roads with speed limits of\nless than 45 mph.\n\"Seat belts can trap you inside a car.\"\nIt takes less than a second to undo a seat belt.",
+   "chip": "IA § 5.2 Distracted Driving",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "IA § 3.2",
+   "kind": "recall",
+   "prompt": "When driving through a work zone with a flagger using a stop/slow paddle, what should a driver do?",
+   "options": [
+    "Follow the instructions given by the flagger.",
+    "Ignore the flagger and continue at the posted speed limit.",
+    "Stop only if the flagger raises a red flag.",
+    "Drive slowly but do not stop unless signaled by a police officer."
+   ],
+   "correct_idx": 0,
+   "answer": "Follow the instructions given by the flagger.",
+   "quote": "Follow their\ninstructions. They should be wearing\nfluorescent yellow green or orange vests,\nshirts or jackets. They will normally use\nstop/slow signs.",
+   "chip": "IA § 3.2 FLAGGERS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "IA § 2.2",
+   "kind": "recall",
+   "prompt": "When approaching a school crossing, what must a driver do according to the updated Iowa traffic code?",
+   "options": [
+    "Yield to children and anyone using a pedestrian conveyance crossing the street.",
+    "Speed up to clear the crossing quickly, assuming no one is present near the school area.",
+    "Stop only if a school bus is present, even if children are crossing the street without the bus.",
+    "Ignore the crossing if no children are visible, as long as there are no signs indicating a school zone."
+   ],
+   "correct_idx": 0,
+   "answer": "Yield to children and anyone using a pedestrian conveyance crossing the street.",
+   "quote": "The new law states that vehicles\nmust yield the right of way to pedestrians on foot and those using any human powered device, also known as a\npedestrian conveyance.\nPedestrian conveyances are defined as any human-powered device by which a pedestrian may move other than by\nwalking or by which a pedestrian may move another person.",
+   "chip": "IA § 2.2 ADVANCE SCHOOL",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "IA § 2.2",
+   "kind": "recall",
+   "prompt": "What does this emblem on the rear of a vehicle indicate?",
+   "options": [
+    "The vehicle is heading to a rest area or fuel station.",
+    "The vehicle is traveling 35 mph or less.",
+    "The vehicle is part of a road construction crew.",
+    "The vehicle is traveling on an interstate highway."
+   ],
+   "correct_idx": 1,
+   "answer": "The vehicle is traveling 35 mph or less.",
+   "quote": "PAG E\nCH A P TER 2\n2.5 SLOW-MOVING VEHICLE SIGN\nA reflective orange triangle on the rear of a vehicle means it is traveling 35 mph or\nless. You may see this sign on road maintenance equipment, farm vehicles, or horsedrawn wagons.",
+   "chip": "IA § 2.2 ADVANCE SCHOOL",
+   "section": "signs",
+   "image": "sign_slow_vehicle.png"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "IA § 2.2",
+   "kind": "recall",
+   "prompt": "When driving in Iowa, under what condition must you yield the right of way to a person using a human-powered device that is not for walking?",
+   "options": [
+    "When they are on a pedestrian conveyance and moving on the road",
+    "When they are pushing a shopping cart across the street",
+    "When they are riding a skateboard on a sidewalk",
+    "When they are walking with a cane on the sidewalk"
+   ],
+   "correct_idx": 0,
+   "answer": "When they are on a pedestrian conveyance and moving on the road",
+   "quote": "NOW\nAs of July 1, 2024\nDrivers must yield the right of way to pedestrians, bicyclists,\nor any person on a PEDESTRIAN CONVEYANCE.\n'PEDESTRIAN CONVEYANCE': ANY HUMAN-POWERED DEVICE",
+   "chip": "IA § 2.2 ADVANCE SCHOOL",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "IA § 2.2",
+   "kind": "recall",
+   "prompt": "When driving on an Interstate U.S. Highway in Iowa, what should a driver do if they need to stop for a prolonged period due to a breakdown?",
+   "options": [
+    "Move the vehicle to the right shoulder of the road and turn on hazard lights.",
+    "Park the vehicle on the left side of the road and use a warning triangle.",
+    "Stop on the travel lane and wait for assistance without moving.",
+    "Pull the vehicle onto the median and turn on the headlights."
+   ],
+   "correct_idx": 0,
+   "answer": "Move the vehicle to the right shoulder of the road and turn on hazard lights.",
+   "quote": "Interstate U.S.\nHighway\nIowa",
+   "chip": "IA § 2.2 ADVANCE SCHOOL",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "IA § 8.2",
+   "kind": "recall",
+   "prompt": "What should a driver do if the bicycle, pedestrian, or obstacle detection system begins to emit continuous beeps?",
+   "options": [
+    "Check the rearview mirror to confirm the presence of an obstacle.",
+    "Take immediate action to avoid a collision, as a crash is imminent.",
+    "Slow down gradually and continue driving as usual.",
+    "Ignore the beeps, as the system is likely malfunctioning."
+   ],
+   "correct_idx": 1,
+   "answer": "Take immediate action to avoid a collision, as a crash is imminent.",
+   "quote": "A crash is imminent when the\nbeeps become continuous.\nYou should not depend on bicycle, pedestrian, or obstacle detection.",
+   "chip": "IA § 8.2 Bicycle, Pedestrian, and Obstacle Detection",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "IA § 6.3",
+   "kind": "recall",
+   "prompt": "When adjusting your seat and mirrors before driving, what is the most important reason to ensure they are set correctly for you?",
+   "options": [
+    "To improve fuel economy",
+    "To reduce the need for regular maintenance",
+    "To safely control the vehicle",
+    "To make the vehicle look more professional"
+   ],
+   "correct_idx": 2,
+   "answer": "To safely control the vehicle",
+   "quote": "The proper seat and mirror position are important to\nsafely control the vehicle. Adjust the driver's seat and\nmirrors before driving to ensure they're set correctly\nfor you.",
+   "chip": "IA § 6.3 HORN",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "IA § 6.3",
+   "kind": "recall",
+   "prompt": "When adjusting your seat for safe driving, what is the correct position to ensure quick movement between the brake and accelerator?",
+   "options": [
+    "Your heel should touch the floor and you should be able to pivot quickly between the brake and accelerator.",
+    "Your heel should be lifted slightly off the floor to allow for more legroom and improve comfort during long drives.",
+    "Your heel should be positioned on the passenger side floor for balance and to reduce strain on the driver's legs.",
+    "Your heel should be placed on the center console for better control and to maintain a relaxed posture while driving."
+   ],
+   "correct_idx": 0,
+   "answer": "Your heel should touch the floor and you should be able to pivot quickly between the brake and accelerator.",
+   "quote": "Move the seat forward or\nbackward so that your heel touches the floor and you\ncan pivot quickly between the brake and accelerator.",
+   "chip": "IA § 6.3 HORN",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "IA § 6.3",
+   "kind": "recall",
+   "prompt": "When adjusting the left-side mirror for maximum safety, how should it be positioned?",
+   "options": [
+    "Set the left-side mirror so the driver can see the entire side of the car when leaning toward the left window.",
+    "Position the left-side mirror so the driver can see the rear window clearly.",
+    "Set the left-side mirror so you can barely see the side of the car when sitting up straight.",
+    "Adjust the left-side mirror so the entire side of the car is visible when sitting up straight."
+   ],
+   "correct_idx": 2,
+   "answer": "Set the left-side mirror so you can barely see the side of the car when sitting up straight.",
+   "quote": "Left-side mirror: Lean your head toward the left-side\nwindow, and set the left mirror so you can barely see\nthe side of the car. When sitting up straight, the car\nshould no longer be visible in the mirror.",
+   "chip": "IA § 6.3 HORN",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "IA § 3.3",
+   "kind": "recall",
+   "prompt": "You approach a lane marked with a solid yellow line and a dashed yellow line on either side. What is the primary use of this lane?",
+   "options": [
+    "It is a special-use lane for emergency vehicles only.",
+    "It is a passing lane for vehicles traveling in the same direction.",
+    "It is reserved for vehicles making left turns from either direction.",
+    "It is for through traffic only, not for turning."
+   ],
+   "correct_idx": 2,
+   "answer": "It is reserved for vehicles making left turns from either direction.",
+   "quote": "PAG E\nCH A P TER 2\n2.16 SHARED LEFT-TURN LANE\nShared left-turn lanes are reserved for vehicles making left turns\nfrom either direction. On the pavement, left-turn arrows for traffic in\none direction alternate with left-hand arrows for traffic coming from\nthe other direction.",
+   "chip": "IA § 3.3 B Different",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "IA § 3.3",
+   "kind": "recall",
+   "prompt": "You see a lane marked with a double-dashed yellow line and a green arrow overhead. What does this indicate about the lane's use?",
+   "options": [
+    "The lane is available for use in the direction indicated by the green arrow.",
+    "The lane is closed to all traffic at this time and cannot be used for any purpose.",
+    "The lane is reserved for emergency vehicles only during specific times of the day.",
+    "The lane is for pedestrians only during certain hours and is not available for vehicle use."
+   ],
+   "correct_idx": 0,
+   "answer": "The lane is available for use in the direction indicated by the green arrow.",
+   "quote": "A green arrow means you can use\nthe lane beneath it; a red \"X\" means you may not. A flashing yellow\n\"X\" means the lane is only for turning.",
+   "chip": "IA § 3.3 B Different",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "IA § 2.3",
+   "kind": "recall",
+   "prompt": "When approaching a work zone with temporary traffic signs and devices, what should a driver do?",
+   "options": [
+    "Speed up to get through the work zone quickly.",
+    "Ignore the signs since they are only for construction workers.",
+    "Stay alert and drive cautiously, as fines may double in work area zones.",
+    "Assume the workers will move out of the way if you drive fast."
+   ],
+   "correct_idx": 2,
+   "answer": "Stay alert and drive cautiously, as fines may double in work area zones.",
+   "quote": "Stay alert and drive\ncautiously as fines may double in work area zones.",
+   "chip": "IA § 2.3 YIELD if a train is",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "IA § 2.3",
+   "kind": "recall",
+   "prompt": "You are approaching a railroad crossing and see an advance warning sign. What should you do?",
+   "options": [
+    "Slow down, look, listen and be prepared to stop",
+    "Speed up to cross before the train arrives",
+    "Stop immediately and wait for the train to pass",
+    "Ignore the sign and continue at the same speed"
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down, look, listen and be prepared to stop",
+   "quote": "Slow down, look, listen and be\nprepared to stop. Typically, this\nprepared to stop. Typically, this\nis the first sign you see when\nis the first sign you see when\napproaching a railroad crossing.",
+   "chip": "IA § 2.3 YIELD if a train is",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "IA § 8.3",
+   "kind": "recall",
+   "prompt": "What should a driver do if the high-speed alert sounds while driving?",
+   "options": [
+    "Increase speed to override the alert and continue driving, believing the system is incorrectly warning you.",
+    "Carefully slow the car to the appropriate posted speed limit by releasing the accelerator or lightly braking.",
+    "Immediately slam the brakes to quickly reduce speed, even if it may cause instability or loss of control.",
+    "Ignore the alert and continue driving at the current speed, assuming the system is malfunctioning."
+   ],
+   "correct_idx": 1,
+   "answer": "Carefully slow the car to the appropriate posted speed limit by releasing the accelerator or lightly braking.",
+   "quote": "If a\nwarning sounds, you should carefully slow the car to the appropriate posted speed limit\nby releasing the accelerator or lightly braking. Don't slam the brakes to maintain a safe\nspeed.",
+   "chip": "IA § 8.3 Forward Collision Warning Systems",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "IA § 6.4",
+   "kind": "recall",
+   "prompt": "What could happen if a driver is distracted and causes the death of another person while operating a vehicle in Iowa?",
+   "options": [
+    "They could face more than $1,000 in fines, have their license suspended, and be charged with vehicular homicide.",
+    "They could receive a warning and a small fine, but no license suspension, and no criminal charges would be filed.",
+    "They could be arrested but not charged with any criminal offense, and their license would not be suspended.",
+    "They could be required to attend a driving course and pay a minimal fee, and their license would remain fully valid."
+   ],
+   "correct_idx": 0,
+   "answer": "They could face more than $1,000 in fines, have their license suspended, and be charged with vehicular homicide.",
+   "quote": "If you drive distracted and cause the death of another\nperson, you could face more than $1,000 in fines,\nhave your license suspended, and depending on the\ncircumstances, be charged with vehicular homicide.",
+   "chip": "IA § 6.4 Healthcare professionals in the course of",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "IA § 6.4",
+   "kind": "recall",
+   "prompt": "Under what condition is a driver under 18 allowed to use a phone while driving in Iowa?",
+   "options": [
+    "When the driver is using a hands-free device while driving on a highway",
+    "When the driver is making an emergency call to a family member during a non-emergency situation",
+    "When the driver is talking to a law enforcement officer while the vehicle is in motion",
+    "When the vehicle is completely stopped off the traveled portion of the roadway"
+   ],
+   "correct_idx": 3,
+   "answer": "When the vehicle is completely stopped off the traveled portion of the roadway",
+   "quote": "TALKING ON THE PHONE\nDrivers under the age of 18 with an instruction\npermit, intermediate license, or special minor\nrestricted license are prohibited from making and\nreceiving calls and talking on the phone while driving\nunless their vehicle is at a complete stop off the\ntraveled portion of the roadway.",
+   "chip": "IA § 6.4 Healthcare professionals in the course of",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "IA § 3.4",
+   "kind": "recall",
+   "prompt": "When making a turn, which action should a driver take to help prevent collisions with oncoming traffic?",
+   "options": [
+    "Stay in your lane until you complete the turn.",
+    "Signal early and change lanes before turning.",
+    "Move into the nearest lane after starting the turn.",
+    "Turn into the lane farthest from the one you came from."
+   ],
+   "correct_idx": 0,
+   "answer": "Stay in your lane until you complete the turn.",
+   "quote": "Once you have completed your turn, you can change to another lane if you need to.\nFigure 2.9: When making turns, stay in your lane and turn into the lane closest to the one you came from.\nDON'T BE A\nIN THE\nPAIN\nLANE",
+   "chip": "IA § 3.4 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "IA § 3.4",
+   "kind": "recall",
+   "prompt": "You are driving on a road with three or more lanes going in the same direction. Which lane should you stay in unless you need to pass?",
+   "options": [
+    "The left lane",
+    "The right or center lane",
+    "The lane closest to the direction you want to go",
+    "The shoulder lane"
+   ],
+   "correct_idx": 1,
+   "answer": "The right or center lane",
+   "quote": "On a road with three or more lanes stay in the right or center lane\nexcept to pass. If there is a lot of entering traffic, it's best to use the center lane.",
+   "chip": "IA § 3.4 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "IA § 3.4",
+   "kind": "recall",
+   "prompt": "When may a motorist legally drive in a bicycle lane according to the rules?",
+   "options": [
+    "At any time as long as the bicycle lane is marked with green paint and there are no bicyclists present in the lane",
+    "When there is no other traffic in the adjacent lanes and the motorist is traveling at a speed below 15 mph",
+    "Whenever the traffic signal indicates a green light for bicycles and the motorist is turning into a side street",
+    "Only when making a turning movement and looking carefully beside and behind the vehicle for bicyclists"
+   ],
+   "correct_idx": 3,
+   "answer": "Only when making a turning movement and looking carefully beside and behind the vehicle for bicyclists",
+   "quote": "Motorists may only drive in bicycle lanes\nwhen making turning movements and\nmust look carefully beside and behind their\nvehicle for bicyclists and cross with care.\nFigure 2.10: Green bicycle lane\nSHARED LANE MARKINGS",
+   "chip": "IA § 3.4 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "IA § 8.4",
+   "kind": "recall",
+   "prompt": "When should a driver come to a complete stop at a red traffic light, even if right turns on red are allowed?",
+   "options": [
+    "When there is a school bus stopped with its flashing lights on and stop arms extended, but it is not near a school zone.",
+    "When the traffic light is malfunctioning and no other signals are visible, but there are no pedestrians or vehicles in the intersection.",
+    "When a visually impaired person with a cane or guide dog is walking close enough that they could be in danger.",
+    "When there is a railroad crossing with flashing lights ahead, but the crossing gates are not yet down and no train is approaching."
+   ],
+   "correct_idx": 2,
+   "answer": "When a visually impaired person with a cane or guide dog is walking close enough that they could be in danger.",
+   "quote": "When a visually impaired person with a cane\n(often white or red-tipped) or guide dog is\nwalking in front of you or close enough to\nyou that the person could be in danger.\nSee page 12 regarding stops at railroad crossings and\npage 20 for stops when approaching school buses\ndisplaying flashing lights and/or stop arms.",
+   "chip": "IA § 8.4 Following Distance",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "IA § 8.4",
+   "kind": "recall",
+   "prompt": "When driving in normal conditions, how long should an inexperienced driver maintain a following distance behind the vehicle ahead?",
+   "options": [
+    "Four seconds at all speeds",
+    "At least three seconds",
+    "Six seconds unless traffic is heavy",
+    "Two seconds if the road is dry"
+   ],
+   "correct_idx": 1,
+   "answer": "At least three seconds",
+   "quote": "An inexperienced or beginning driver should\nmaintain at least a three-second following\ndistance under normal driving conditions.",
+   "chip": "IA § 8.4 Following Distance",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "IA § 8.4",
+   "kind": "recall",
+   "prompt": "What should a driver do if they need to signal to the driver behind them that they are about to slow down or stop unexpectedly?",
+   "options": [
+    "Tap the brake pedal three or four times quickly.",
+    "Flash the headlights rapidly three times.",
+    "Press and hold the brake pedal until the vehicle stops.",
+    "Honk the horn three short blasts."
+   ],
+   "correct_idx": 0,
+   "answer": "Tap the brake pedal three or four times quickly.",
+   "quote": "If you are going to stop or slow down at a place\nwhere another driver does not expect it, or if the\nvehicle behind you is following too closely, tap your\nbrake pedal three or four times quickly. This will let\nthose behind you know you are about to slow down.",
+   "chip": "IA § 8.4 Following Distance",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "IA § 6.5",
+   "kind": "recall",
+   "prompt": "What is the minimum length of driving privilege revocation for an underage driver in Iowa if their BAC is .02 or more?",
+   "options": [
+    "60 days",
+    "180 days",
+    "120 days",
+    "90 days"
+   ],
+   "correct_idx": 0,
+   "answer": "60 days",
+   "quote": "An underage driver will\nhave their driving privileges revoked for a minimum\nof 60 days and for a minimum of 180 days if the\nBAC is .08 or more. Offenders under age 18 are not\neligible for a temporary restricted license while their\nlicense is revoked for OWI.",
+   "chip": "IA § 6.5 Manual excerpt 6",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "IA § 6.5",
+   "kind": "recall",
+   "prompt": "You are driving and begin to feel very drowsy. You notice that you are having trouble keeping your head up and are yawning repeatedly. What should you do next?",
+   "options": [
+    "Take a break, pull over to a safe spot, or switch drivers.",
+    "Drink a strong cup of coffee and keep driving.",
+    "Continue driving but reduce your speed significantly.",
+    "Ignore the symptoms and push through to your destination."
+   ],
+   "correct_idx": 0,
+   "answer": "Take a break, pull over to a safe spot, or switch drivers.",
+   "quote": "Drowsy drivers have slow reaction times, often\nswerve in and out of lanes, veer off the road, and are\nmore likely to cause a crash. You should take a break,\npull over to a safe spot, or switch drivers if you\nnotice any of the following:\nDaydreaming or wandering thoughts.",
+   "chip": "IA § 6.5 Manual excerpt 6",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "IA § 3.5",
+   "kind": "recall",
+   "prompt": "You are driving and see a pedestrian hybrid beacon that has just started flashing red lights at the top. What must you do?",
+   "options": [
+    "Honk your horn to alert the pedestrian.",
+    "Stop and wait until the crosswalk is clear before proceeding.",
+    "Speed up to clear the intersection quickly.",
+    "Continue through the intersection without stopping."
+   ],
+   "correct_idx": 1,
+   "answer": "Stop and wait until the crosswalk is clear before proceeding.",
+   "quote": "After a short time, the top two\nred lights will begin flashing. Motorists must stop if\nthey haven't already done so, and may then proceed\nwith caution if the crosswalk is clear.\nFigure 2.13: Rectangular rapid flashing beacon\nFigure 2.14: Pedestrian hybrid beacon\n2.21 SIGHT-IMPAIRED PEDESTRIANS\nIf your vehicle is approaching a person being led by a harnessed service animal, walking with a cane that is white\nor white with a red tip, the person is likely visually impaired.",
+   "chip": "IA § 3.5 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "IA § 3.5",
+   "kind": "recall",
+   "prompt": "When a Rectangular Rapid Flashing Beacon is flashing, what must a motorist do?",
+   "options": [
+    "Ignore the beacon unless a pedestrian is already in the crosswalk, and proceed with caution otherwise.",
+    "Speed up to clear the crosswalk quickly, believing the beacon is not active.",
+    "Stop for anyone within the crosswalk and be alert for anyone about to enter the crosswalk.",
+    "Continue driving slowly through the crosswalk without stopping, assuming no pedestrians are present."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop for anyone within the crosswalk and be alert for anyone about to enter the crosswalk.",
+   "quote": "Motorists must stop for anyone within\nthe crosswalk and be alert for anyone about to enter\nthe crosswalk when the beacon is flashing.",
+   "chip": "IA § 3.5 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "IA § 8.5",
+   "kind": "recall",
+   "prompt": "When driving at night and encountering glare from oncoming headlights, what should a driver do to reduce the glare?",
+   "options": [
+    "Stare directly into the oncoming headlights to get used to the glare.",
+    "Turn on high beams to blind the other driver.",
+    "Speed up to get past the glare quickly.",
+    "Look toward the right side of the road and adjust the rearview mirror."
+   ],
+   "correct_idx": 3,
+   "answer": "Look toward the right side of the road and adjust the rearview mirror.",
+   "quote": "Looking toward the right side\nof the road and adjusting the rearview mirror can help to reduce headlight glare.\nHeadlights should be turned on before the sun goes down to make the car more visible.",
+   "chip": "IA § 8.5 Following Distance",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "IA § 8.5",
+   "kind": "recall",
+   "prompt": "When approaching rural roads, what should a driver do if they see slow-moving or large vehicles like farm equipment or bicycles?",
+   "options": [
+    "Speed up to pass quickly and safely.",
+    "Slow down and be prepared to stop if necessary.",
+    "Assume the other driver will move out of the way.",
+    "Honk repeatedly to alert the other driver."
+   ],
+   "correct_idx": 1,
+   "answer": "Slow down and be prepared to stop if necessary.",
+   "quote": "It is important to\nidentify these vehicles early and slow down when\napproaching.",
+   "chip": "IA § 8.5 Following Distance",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "IA § 6.6",
+   "kind": "recall",
+   "prompt": "When driving a vehicle with an automatic transmission, what is the purpose of the 'L' position on the gear selector?",
+   "options": [
+    "To allow the vehicle to move forward in the highest possible gear",
+    "To disengage the engine from the wheels and allow the vehicle to roll freely",
+    "To lock the vehicle in place and prevent movement",
+    "To limit the engine's speed by restricting the transmission to a lower gear"
+   ],
+   "correct_idx": 3,
+   "answer": "To limit the engine's speed by restricting the transmission to a lower gear",
+   "quote": "P - \"Park\" locks the vehicle for parking\nR - \"Reverse\" for moving in reverse\nN - \"Neutral\" to leave the engine idle\nD - \"Drive\" to move the vehicle forward\nL - \"Low Gear*\" to limit the engine's speed*\n*Note: this may also be represented as\n\"3, 2, 1\" indicating the maximum gear the\nautomatic transmission may shift to.",
+   "chip": "IA § 6.6 PAG E",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "IA § 3.6",
+   "kind": "recall",
+   "prompt": "You are waiting at a red light and plan to turn right. What must you do before proceeding?",
+   "options": [
+    "Assume pedestrians will move out of the way if you start turning.",
+    "Yield to any pedestrians crossing the street you are turning into.",
+    "Wait for the light to turn green without checking for pedestrians.",
+    "Only check for oncoming traffic, not pedestrians."
+   ],
+   "correct_idx": 1,
+   "answer": "Yield to any pedestrians crossing the street you are turning into.",
+   "quote": "Drivers crossing a sidewalk, entering or\nexiting a driveway, alley, or parking lot\nmust yield to pedestrians. It is illegal to\ndrive on a sidewalk except to cross it.",
+   "chip": "IA § 3.6 WHEN TO YIELD THE RIGHT-OF-WAY",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "IA § 3.6",
+   "kind": "recall",
+   "prompt": "When entering a road from a private driveway, under what condition must you yield the right-of-way?",
+   "options": [
+    "You must yield only if a pedestrian is crossing the road.",
+    "You must yield only if there is a stop sign at the driveway.",
+    "You must yield to any vehicle or pedestrian already on the road.",
+    "You must yield only if another vehicle is approaching from the left."
+   ],
+   "correct_idx": 2,
+   "answer": "You must yield to any vehicle or pedestrian already on the road.",
+   "quote": "WHEN TO YIELD THE RIGHT-OF-WAY\nWhere vehicles or pedestrians are likely to meet one another and there are no signs or signals to regulate traffic,\nthere are rules that say who must yield the right-of-way. These rules tell drivers who goes first and who must wait\nin different traffic situations.",
+   "chip": "IA § 3.6 WHEN TO YIELD THE RIGHT-OF-WAY",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "IA § 3.6",
+   "kind": "recall",
+   "prompt": "You are driving on a main road when a vehicle pulls out of a driveway. What must you do?",
+   "options": [
+    "Yield to the vehicle coming from the driveway.",
+    "Speed up to pass the vehicle before it enters the road.",
+    "Honk your horn to signal the vehicle to stop.",
+    "Assume the vehicle will stop and continue without changing speed."
+   ],
+   "correct_idx": 0,
+   "answer": "Yield to the vehicle coming from the driveway.",
+   "quote": "Drivers entering a road from a driveway,\nalley, or roadside must yield to\nvehicles already on the main road.",
+   "chip": "IA § 3.6 WHEN TO YIELD THE RIGHT-OF-WAY",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "IA § 8.6",
+   "kind": "recall",
+   "prompt": "If your tire suddenly goes flat while driving, what is the safest immediate action to take?",
+   "options": [
+    "Hold the steering wheel tightly and keep the vehicle going straight.",
+    "Immediately stop on the road to check the tire and assess the situation.",
+    "Steer sharply to the left to avoid losing control and attempt to regain stability.",
+    "Accelerate to maintain speed and stability while trying to keep the vehicle under control."
+   ],
+   "correct_idx": 0,
+   "answer": "Hold the steering wheel tightly and keep the vehicle going straight.",
+   "quote": "Hold the steering wheel tightly and\nkeep the vehicle going straight.\nSlow down gradually.",
+   "chip": "IA § 8.6 PAG E",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "IA § 8.6",
+   "kind": "recall",
+   "prompt": "If your headlights suddenly go out while driving, what should you do first?",
+   "options": [
+    "Try the headlight switch a few times.",
+    "Immediately pull off the road and stop.",
+    "Turn on your emergency flashers and continue driving.",
+    "Turn on your high beams and keep driving."
+   ],
+   "correct_idx": 0,
+   "answer": "Try the headlight switch a few times.",
+   "quote": "LIGHTS\nIf your headlights suddenly go out:\nTry the headlight switch a few times.\nTry turning on your high beams.",
+   "chip": "IA § 8.6 PAG E",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "IA § 6.7",
+   "kind": "recall",
+   "prompt": "What method does the manual recommend for determining a safe following distance in normal traffic and good weather conditions?",
+   "options": [
+    "Following the vehicle ahead at a distance that is equal to the speed in feet",
+    "Maintaining a distance that is half the speed of the vehicle in miles per hour",
+    "Using the 3- to 4-second rule to establish and maintain a safe following distance",
+    "Keeping a distance of exactly 3 car lengths behind the vehicle ahead"
+   ],
+   "correct_idx": 2,
+   "answer": "Using the 3- to 4-second rule to establish and maintain a safe following distance",
+   "quote": "Since the greatest chance of a collision is in front of\nyou, using the 3- to 4-second rule will help you\nestablish and maintain a safe following distance and\nprovide adequate time for you to brake to a stop if\nnecessary.",
+   "chip": "IA § 6.7 MANUAL TRANSMISSION",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "IA § 6.7",
+   "kind": "recall",
+   "prompt": "When accelerating in a vehicle with a manual transmission, what is the correct way to begin moving forward smoothly?",
+   "options": [
+    "Shift into reverse first, then press the gas pedal while holding the clutch down, which is incorrect for moving forward.",
+    "Depress the clutch with your left foot, shift the gear stick with your right hand, and slowly step on the gas pedal while releasing the clutch.",
+    "Press the gas pedal fully before depressing the clutch and shifting gears, which can cause the vehicle to jerk forward unexpectedly.",
+    "Release the clutch quickly while pressing the gas pedal to accelerate rapidly, which may cause the engine to stall or the vehicle to lurch forward."
+   ],
+   "correct_idx": 1,
+   "answer": "Depress the clutch with your left foot, shift the gear stick with your right hand, and slowly step on the gas pedal while releasing the clutch.",
+   "quote": "Step 1: Depress the clutch with your left foot\nStep 2: Shift the gear stick with your right hand\nStep 3: Slowly step on the gas pedal while simultaneously releasing the clutch\nRepeat this process when \"downshifting\" or when you need to slow down to come to a stop.",
+   "chip": "IA § 6.7 MANUAL TRANSMISSION",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "IA § 6.7",
+   "kind": "recall",
+   "prompt": "When stopping a vehicle, which factor most directly affects how quickly the vehicle can come to a complete stop?",
+   "options": [
+    "The condition of the road surface",
+    "The time of day",
+    "The type of music playing",
+    "The color of the vehicle"
+   ],
+   "correct_idx": 0,
+   "answer": "The condition of the road surface",
+   "quote": "Even if your car and your reflexes are in top condition, different road surfaces still affect how fast you stop. Loose\ngravel roads, snow and ice, or even dry pavement may cause your vehicle to skid if the brakes are applied too hard.",
+   "chip": "IA § 6.7 MANUAL TRANSMISSION",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "IA § 3.7",
+   "kind": "recall",
+   "prompt": "You are driving on a two-lane road and see an emergency vehicle approaching with sirens and flashing lights. What should you do?",
+   "options": [
+    "Pull over to the right edge of the road as soon as it is safe to do so.",
+    "Continue driving straight through the intersection without slowing down.",
+    "Speed up to get out of the way before the emergency vehicle arrives.",
+    "Stop immediately in the middle of the road and wait for the emergency vehicle to pass."
+   ],
+   "correct_idx": 0,
+   "answer": "Pull over to the right edge of the road as soon as it is safe to do so.",
+   "quote": "2.23 EMERGENCY VEHICLES\nYield the right-of-way to a police vehicle, fire engine, ambulance, or other emergency vehicle using a siren\nor air horn, and/or red or blue flashing lights by taking the following actions:\nPull over to the right edge of the road, or as near to the right as possible, when you see or hear an\nemergency vehicle approaching from any direction.\nIf you are in an intersection (including roundabouts), drive through the intersection before you pull over.",
+   "chip": "IA § 3.7 UNCONTROLLED (UNMARKED) INTERSECTIONS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "IA § 3.7",
+   "kind": "recall",
+   "prompt": "You are driving near an uncontrolled intersection and see a pedestrian crossing the street. What must you do?",
+   "options": [
+    "You are not required to yield unless the pedestrian is carrying a cane.",
+    "You may continue through the intersection without slowing down.",
+    "You must yield or stop for pedestrians in marked or unmarked crosswalks.",
+    "You should only stop if the pedestrian is in a marked crosswalk."
+   ],
+   "correct_idx": 2,
+   "answer": "You must yield or stop for pedestrians in marked or unmarked crosswalks.",
+   "quote": "You must yield or stop for pedestrians\nin marked or unmarked crosswalks.\nUNCONTROLLED (UNMARKED) INTERSECTIONS\nAt an intersection where there is no stop sign or traffic signal, it's the responsibility of all drivers to slow down\nand approach carefully.",
+   "chip": "IA § 3.7 UNCONTROLLED (UNMARKED) INTERSECTIONS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "IA § 6.8",
+   "kind": "recall",
+   "prompt": "When driving in wet or slippery conditions, what should a driver do to maintain safety and visibility?",
+   "options": [
+    "Reduce your following distance to two or three seconds to allow for quicker reaction times.",
+    "Ignore the weather and continue driving at your usual speed without adjusting your driving habits.",
+    "Use cruise control to maintain a steady speed while driving in wet or slippery conditions.",
+    "Drive slower than normal and increase your following distance to five or six seconds."
+   ],
+   "correct_idx": 3,
+   "answer": "Drive slower than normal and increase your following distance to five or six seconds.",
+   "quote": "Drive slower than normal and increase your\nfollowing distance to five or six seconds.",
+   "chip": "IA § 6.8 Following Distance",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "IA § 3.8",
+   "kind": "recall",
+   "prompt": "You are parking on a roadway with a curb. What should you do to follow the rules?",
+   "options": [
+    "Park as close to the center of the roadway as possible.",
+    "Park within 18 inches of the curb or closer if there is a curb.",
+    "Park directly in front of a private driveway.",
+    "Park so that your vehicle is completely off the roadway."
+   ],
+   "correct_idx": 1,
+   "answer": "Park within 18 inches of the curb or closer if there is a curb.",
+   "quote": "If there is a curb, park within\n18 inches of the curb or closer.",
+   "chip": "IA § 3.8 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "IA § 3.8",
+   "kind": "recall",
+   "prompt": "You are driving on a four-lane highway and see a school bus with its stop arm extended. What must you do?",
+   "options": [
+    "Stop immediately, even if the bus has not stopped yet.",
+    "Slow to 20 mph and be prepared to stop, and stop if the bus stops.",
+    "Speed up to pass the bus quickly before it stops completely.",
+    "Continue at your current speed and only slow if the bus begins to move."
+   ],
+   "correct_idx": 1,
+   "answer": "Slow to 20 mph and be prepared to stop, and stop if the bus stops.",
+   "quote": "When you see amber warning lights flashing, you must\nslow your vehicle to no more than 20 mph and be\nprepared to stop. Stop in front of the school bus when the\nschool bus stops and its stop arm is extended.",
+   "chip": "IA § 3.8 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "IA § 4.0",
+   "kind": "recall",
+   "prompt": "When driving in conditions that require extra caution, what should a driver do to ensure they can react to unexpected situations?",
+   "options": [
+    "Assume other drivers will always follow traffic signals and yield properly.",
+    "Rely on other drivers to make space for you when merging.",
+    "Plan your movements anticipating the worst-case scenario.",
+    "Ignore the posted speed limit and drive faster to get through traffic quickly."
+   ],
+   "correct_idx": 2,
+   "answer": "Plan your movements anticipating the worst-case scenario.",
+   "quote": "Plan your movements anticipating the worst-case scenario.",
+   "chip": "IA § 4.0 PAG E",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "IA § 5.0",
+   "kind": "recall",
+   "prompt": "You are driving on a bridge outside city limits and approach a stopped vehicle with flashing lights. What must you do?",
+   "options": [
+    "Speed up to clear the area quickly and avoid any potential delays, even if it means increasing your speed above the posted limit.",
+    "Ignore the flashing lights unless there are visible emergency personnel nearby and you can see them clearly in your rearview mirror.",
+    "Change lanes if it is safe and possible, or slow down and be prepared to stop if a lane change is not possible.",
+    "Stop immediately and remain stopped until the vehicle moves again, even if it is not safe or if you are blocking traffic."
+   ],
+   "correct_idx": 2,
+   "answer": "Change lanes if it is safe and possible, or slow down and be prepared to stop if a lane change is not possible.",
+   "quote": "PAG E\nCH A P TER 2\n2.27 APPROACHING STOPPED VEHICLES\nIOWA'S MOVE OVER OR SLOW DOWN LAW\nIowa's Move Over or Slow Down Law requires motorists to change lanes when approaching any of the\nfollowing stopped vehicles displaying flashing lights:\nAny stopped emergency, tow, recovery, maintenance, construction, solid waste,\nor recycling collection vehicle that has its flashing lights activated.",
+   "chip": "IA § 5.0 Railroad Crossings",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "IA § 5.0",
+   "kind": "recall",
+   "prompt": "Under Iowa law, where is it illegal to park on a bridge outside city limits?",
+   "options": [
+    "Next to a parked delivery truck",
+    "On the shoulder of the bridge",
+    "Within 10 feet of a traffic light",
+    "Closer than five feet from a fire hydrant"
+   ],
+   "correct_idx": 3,
+   "answer": "Closer than five feet from a fire hydrant",
+   "quote": "Closer than five feet from a fire hydrant;\nor in a designated hydrant red zone.\nCloser than 10 feet from a stop sign.",
+   "chip": "IA § 5.0 Railroad Crossings",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "IA § 6.2",
+   "kind": "recall",
+   "prompt": "You are approaching a railroad crossing with a blue and white Emergency Notification System (ENS) sign. What should you do if there is a problem or emergency at the crossing?",
+   "options": [
+    "Ignore the ENS sign and call the railroad company directly.",
+    "Call 911 and ask for the crossing ID number.",
+    "Use the emergency number on the ENS sign but do not mention the crossing ID.",
+    "Call the number on the ENS sign and provide the crossing ID to the dispatcher."
+   ],
+   "correct_idx": 3,
+   "answer": "Call the number on the ENS sign and provide the crossing ID to the dispatcher.",
+   "quote": "Call the number on the\nblue and white Emergency\nNotification System (ENS)\nsign. Share the crossing ID\nnumber with the dispatcher.\nIf there is no sign, call 911.",
+   "chip": "IA § 6.2 Call the number on the",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "IA § 5.3",
+   "kind": "recall",
+   "prompt": "After being involved in a crash that results in property damage of $1,500, what must a driver do within 72 hours of the incident?",
+   "options": [
+    "Notify the Department of Transportation",
+    "Report the crash to law enforcement",
+    "Submit a written statement to the court",
+    "File a police report with the insurance company"
+   ],
+   "correct_idx": 1,
+   "answer": "Report the crash to law enforcement",
+   "quote": "It is state law to report a crash to the police involving injury or death to another person, or\nproperty damage of more than $1,500. Failure to do so within 72 hours of the incident\nwill result in the loss of your driving privileges and further penalties.",
+   "chip": "IA § 5.3 Parking",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "IA § 8.3",
+   "kind": "recall",
+   "prompt": "When using a forward collision warning system, what should a driver understand about how the system functions?",
+   "options": [
+    "The system will automatically brake if the driver does not respond to the warning.",
+    "The system warns the driver but does not automatically brake for them.",
+    "The system only provides a visual warning and no other forms of alert.",
+    "The system only activates when the vehicle is traveling below 20 mph."
+   ],
+   "correct_idx": 1,
+   "answer": "The system warns the driver but does not automatically brake for them.",
+   "quote": "The warning alone\nwill not automatically brake for the driver. Forward collision warning scans the road\nahead while driving.",
+   "chip": "IA § 8.3 Forward Collision Warning Systems",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "IA § 3.8",
+   "kind": "recall",
+   "prompt": "You are driving on a four-lane highway and see a school bus stopped with its stop arm extended and flashing amber lights. What must you do?",
+   "options": [
+    "Slow down and prepare to stop, but you may proceed if the bus does not move for more than 30 seconds and no students are present.",
+    "Continue driving without stopping, as the bus is only stopping for students on the opposite side of the road and you are not in the same lane.",
+    "Stop behind the school bus no closer than 15 feet from the rear of the bus and remain stopped until the stop arm is retracted.",
+    "Pass the school bus carefully as long as you stay in your lane, but only if there are no students crossing the road."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop behind the school bus no closer than 15 feet from the rear of the bus and remain stopped until the stop arm is retracted.",
+   "quote": "Stop\nbehind the school bus when the school bus stops and its\nstop arm is extended. Stop no closer than 15 feet from\nthe rear of the bus, and remain stopped until the stop\narm is retracted and the school bus starts moving again.\nProceed with caution.",
+   "chip": "IA § 3.8 Center Turn Lanes",
+   "section": "rules"
+  }
+ ]
+}

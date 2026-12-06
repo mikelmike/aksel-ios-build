@@ -1,0 +1,1699 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "mn_driver_handbook",
+ "sections": {
+  "conditions": 19,
+  "driver": 1,
+  "freeway": 2,
+  "rules": 22,
+  "laws": 18,
+  "signs": 8,
+  "license": 19,
+  "vehicle": 10
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "MN § 6.0",
+   "kind": "recall",
+   "prompt": "What is the consequence if a person refuses to follow instructions given by a DVS staff member during a driver's permit exam?",
+   "options": [
+    "You will be required to complete a driver's education course before retaking the exam.",
+    "You will be fined immediately and not allowed to retake the exam for six months.",
+    "You will be given a warning and allowed to continue the exam.",
+    "You will be asked to leave the premises and law enforcement will be contacted."
+   ],
+   "correct_idx": 3,
+   "answer": "You will be asked to leave the premises and law enforcement will be contacted.",
+   "quote": "You will be asked to leave the premises and law enforcement\nwill be contacted if any of these behaviors occur.",
+   "chip": "MN § 6.0 THE FOLLOWING BEHAVIORS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "MN § 6.0",
+   "kind": "recall",
+   "prompt": "When using the pre-application feature for a driver's license in Minnesota, how far in advance should you start your application online to avoid needing to complete a paper application?",
+   "options": [
+    "No more than 30 days before visiting a driver's license office",
+    "Exactly 15 days before visiting a driver's license office",
+    "Only on the day of your visit to the driver's license office",
+    "At least 60 days before visiting a driver's license office"
+   ],
+   "correct_idx": 0,
+   "answer": "No more than 30 days before visiting a driver's license office",
+   "quote": "Start\nyour application online using the pre-application feature no more than 30 days before visiting a driver's\nlicense office to avoid completing a paper application.",
+   "chip": "MN § 6.0 THE FOLLOWING BEHAVIORS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "MN § 4.0",
+   "kind": "recall",
+   "prompt": "Under Minnesota law, when is it illegal to drive with a load or passengers that obstruct your view?",
+   "options": [
+    "When the load or passengers block your view to the left side only",
+    "When the load or passengers block your view to the front or sides of the vehicle",
+    "When the load or passengers block your view to the rear of the vehicle",
+    "When the load or passengers block your view to the right side only"
+   ],
+   "correct_idx": 1,
+   "answer": "When the load or passengers block your view to the front or sides of the vehicle",
+   "quote": "Obstructed view\nIt is illegal to drive a vehicle packed with a load or occupied by more than three people in the front seat.\nThe items or people will obstruct your view to the front or sides of the vehicle or interfere with your ability\nto control the vehicle.",
+   "chip": "MN § 4.0 Manual excerpt 1",
+   "section": "driver"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "MN § 7.0",
+   "kind": "recall",
+   "prompt": "Under what condition are transit buses allowed to use the shoulder of a freeway or expressway in Minnesota?",
+   "options": [
+    "When main-line traffic speeds are less than 35 miles per hour",
+    "When main-line traffic speeds are greater than 50 miles per hour",
+    "When main-line traffic speeds are between 40 and 50 miles per hour",
+    "When main-line traffic speeds are exactly 35 miles per hour"
+   ],
+   "correct_idx": 0,
+   "answer": "When main-line traffic speeds are less than 35 miles per hour",
+   "quote": "Buses can use the shoulder only when main-line traffic speeds are less than 35 miles per hour. Bus drivers\non the shoulder may not exceed the speed of main-line traffic by more than 15 miles per hour and may\nnever exceed 35 miles per hour.",
+   "chip": "MN § 7.0 Traffic Signals",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "MN § 3.25",
+   "kind": "recall",
+   "prompt": "When approaching a ramp meter on a Minnesota freeway during peak hours, what should a driver do when the light turns green?",
+   "options": [
+    "Proceed only after the light turns green and wait for your turn to move forward.",
+    "Go through the red light if no other vehicles are present.",
+    "Drive through the meter as quickly as possible regardless of the light.",
+    "Ignore the light and merge directly onto the freeway."
+   ],
+   "correct_idx": 0,
+   "answer": "Proceed only after the light turns green and wait for your turn to move forward.",
+   "quote": "Only one car may proceed each time the light is green.",
+   "chip": "MN § 3.25 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "MN § 5.0",
+   "kind": "recall",
+   "prompt": "You are 19 years old and applying for a driver's permit. Which of the following must be true about your instruction permit before you can apply?",
+   "options": [
+    "I have had my instruction permit for at least one month.",
+    "I have had my instruction permit for at least six months.",
+    "I have had my instruction permit for at least two months.",
+    "I have had my instruction permit for at least three months."
+   ],
+   "correct_idx": 3,
+   "answer": "I have had my instruction permit for at least three months.",
+   "quote": "If 19 years of age or older:\nI have had my instruction permit for at least three months.",
+   "chip": "MN § 5.0 MINNESOTA DRIVER'S MANUAL",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "MN § 3.0",
+   "kind": "recall",
+   "prompt": "What is the legal consequence of interfering with the work of a DVS employee in Minnesota?",
+   "options": [
+    "It is only a civil offense and not a criminal act.",
+    "It is allowed if done in good faith and for public safety.",
+    "It may result in a warning or verbal reprimand.",
+    "It is a crime and violates Minnesota Statute 609.50, Subdivision 5."
+   ],
+   "correct_idx": 3,
+   "answer": "It is a crime and violates Minnesota Statute 609.50, Subdivision 5.",
+   "quote": "It is a crime to interfere with the work of a DVS employee. Minnesota Statute 609.50, Subdivision 5.",
+   "chip": "MN § 3.0 MINNESOTA",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "MN § 3.0",
+   "kind": "recall",
+   "prompt": "When you see a school bus stopped with its red lights flashing, what must you do?",
+   "options": [
+    "Honk your horn and proceed with caution.",
+    "Speed up to pass the bus quickly.",
+    "Continue driving if the stop arm is not extended.",
+    "Stop your vehicle at least 20 feet from the bus."
+   ],
+   "correct_idx": 3,
+   "answer": "Stop your vehicle at least 20 feet from the bus.",
+   "quote": "When\nyou see a school bus that is stopped with its red lights flashing, you must stop your vehicle at least 20\nfeet from the bus.\nReminder: You must stop for flashing red school bus lights even if the stop arm doesn't swing out.",
+   "chip": "MN § 3.0 MINNESOTA",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "MN § 2.0",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'Yield.' What should you do?",
+   "options": [
+    "Turn left immediately to avoid the sign, even if it means entering a restricted or unsafe area.",
+    "Slow down or stop if necessary and give the right of way to all other vehicles and pedestrians.",
+    "Ignore the sign and continue driving without changing speed, assuming other drivers will yield to you.",
+    "Come to a complete stop and wait for all traffic to clear before proceeding, even if there is no immediate danger."
+   ],
+   "correct_idx": 1,
+   "answer": "Slow down or stop if necessary and give the right of way to all other vehicles and pedestrians.",
+   "quote": "Yield\nSlow down or stop if necessary. Give the right of way to all other vehicles\nand pedestrians. Wait until it is safe to proceed.",
+   "chip": "MN § 2.0 MINNESOTA DRIVER'S MANUAL",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "MN § 2.0",
+   "kind": "recall",
+   "prompt": "You are driving on an interstate with a minimum speed limit posted. Under what condition are you allowed to drive slower than the minimum speed limit?",
+   "options": [
+    "If you are following another vehicle that is driving below the minimum speed",
+    "If bad weather or poor road conditions make it necessary",
+    "If you are driving during rush hour traffic",
+    "If you are driving a vehicle that cannot reach the minimum speed"
+   ],
+   "correct_idx": 1,
+   "answer": "If bad weather or poor road conditions make it necessary",
+   "quote": "Do not drive slower than the minimum posted limit unless bad weather\nor poor road conditions make it necessary.",
+   "chip": "MN § 2.0 MINNESOTA DRIVER'S MANUAL",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "MN § 7.1",
+   "kind": "recall",
+   "prompt": "You are driving on a freeway when you see the flashing lights of an emergency vehicle on the shoulder of the road. What should you do if it is possible to do so safely?",
+   "options": [
+    "Turn on your hazard lights and continue driving normally.",
+    "Stop immediately in your current lane.",
+    "Move a lane away from the emergency vehicle.",
+    "Speed up to get out of the way quickly."
+   ],
+   "correct_idx": 2,
+   "answer": "Move a lane away from the emergency vehicle.",
+   "quote": "Emergency vehicles on the freeway\nWhen you see the flashing lights of an ambulance, fire truck or police car on the shoulder of the road,\nyou must move a lane away from the emergency vehicle if it is possible to do so safely.",
+   "chip": "MN § 7.1 Manual excerpt 2",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "MN § 5.1",
+   "kind": "recall",
+   "prompt": "Under what condition is it allowed for a driver in Minnesota to not wear a seat belt while driving?",
+   "options": [
+    "A driver who is engaged in work that involves frequent exiting and entering the vehicle but is driving above 25 mph.",
+    "A farm worker driving a pickup truck while wearing only a lap belt.",
+    "A rural mail carrier delivering mail for the U.S. Postal Service and driving at or below 25 mph.",
+    "A passenger in a vehicle made before January 1, 1965, who is not wearing a seat belt."
+   ],
+   "correct_idx": 2,
+   "answer": "A rural mail carrier delivering mail for the U.S. Postal Service and driving at or below 25 mph.",
+   "quote": "Engaged in work that involves frequent exiting and entering the vehicle, as long as you do not\ndrive faster than 25 mph.\nA rural mail carrier delivering mail for the U.S. Postal Service.\nDriving or riding in a pickup truck while engaged in farm work.",
+   "chip": "MN § 5.1 Manual excerpt 2",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "MN § 5.1",
+   "kind": "recall",
+   "prompt": "Under Minnesota law, when is a driver not legally required to wear a seat belt?",
+   "options": [
+    "When the driver is under the age of 18",
+    "When the vehicle is parked on private property",
+    "When wearing a seat belt that is not properly adjusted",
+    "When driving a passenger vehicle in reverse"
+   ],
+   "correct_idx": 3,
+   "answer": "When driving a passenger vehicle in reverse",
+   "quote": "You are not legally required to wear a seat belt if you are:\nDriving a passenger vehicle in reverse.\nIn a seat where all seat belts are being used by other passengers.",
+   "chip": "MN § 5.1 Manual excerpt 2",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "MN § 1.1",
+   "kind": "recall",
+   "prompt": "Under what condition can a nonresident drive on public roads in Minnesota without a valid Minnesota driver's license or permit?",
+   "options": [
+    "If they are employed by a Minnesota-based company and are driving a commercial motor vehicle for work purposes but do not have a valid Minnesota or out-of-state driver's license.",
+    "If they are a Minnesota resident who has not yet obtained a Minnesota driver's license and is driving a vehicle registered in another state.",
+    "If they are at least 18 years old, their home country does not require drivers to be licensed, and the vehicle is registered for the current year in their home country.",
+    "If they are a nonresident who is at least 15 years old and has a valid driver's license from their home state but is visiting Minnesota for less than 30 days."
+   ],
+   "correct_idx": 2,
+   "answer": "If they are at least 18 years old, their home country does not require drivers to be licensed, and the vehicle is registered for the current year in their home country.",
+   "quote": "You are not a Minnesota resident, are at least 18 years old, your home country does not require drivers\nto be licensed and the vehicle you drive is registered for the current year in your home country.",
+   "chip": "MN § 1.1 Knowledge Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "MN § 1.1",
+   "kind": "recall",
+   "prompt": "You are 22 years old and moving to Minnesota from another state. Your previous driver's license is still valid and unexpired. What must you do to get a Minnesota driver's license?",
+   "options": [
+    "Pass a written test and a vision test.",
+    "Pass a vision test and complete an application.",
+    "Pass a road test and a vision test.",
+    "Pass a written test, a vision test, and a road test."
+   ],
+   "correct_idx": 1,
+   "answer": "Pass a vision test and complete an application.",
+   "quote": "If you are 21 years of age or older and moving to Minnesota from another state, certain U.S. territories or\nCanada, you can get a license by passing a vision test and completing an application. You are not required\nto take a written test or road test if you present a valid, unexpired driver's license.",
+   "chip": "MN § 1.1 Knowledge Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "MN § 1.1",
+   "kind": "recall",
+   "prompt": "How long can someone drive a vehicle in Minnesota without a valid license or permit?",
+   "options": [
+    "For up to 90 days in any calendar year",
+    "For up to 30 days in any calendar year",
+    "For up to 120 days in any calendar year",
+    "For up to 60 days in any calendar year"
+   ],
+   "correct_idx": 0,
+   "answer": "For up to 90 days in any calendar year",
+   "quote": "You can\ndrive this vehicle in Minnesota for up to 90 days in any calendar year without a valid license or permit.",
+   "chip": "MN § 1.1 Knowledge Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "MN § 3.1",
+   "kind": "recall",
+   "prompt": "What must a driver present when taking the road test in Minnesota?",
+   "options": [
+    "A valid driver's license and a completed application form along with a temporary insurance certificate.",
+    "A valid instruction permit and current proof of insurance with the original insurance card or policy.",
+    "A signed vehicle inspection report and a copy of the insurance policy from a different provider.",
+    "A valid instruction permit and a notarized statement of insurance that is not current or valid."
+   ],
+   "correct_idx": 1,
+   "answer": "A valid instruction permit and current proof of insurance with the original insurance card or policy.",
+   "quote": "To take the road test, you must present your valid instruction permit and current proof of insurance\nwith the original insurance card or policy. If you are under 18, you must also present a supervised\ndriving log and a certificate of course completion (\"White Card\") proving you completed an approved\ndriver education course and behind-the-wheel instruction.",
+   "chip": "MN § 3.1 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "MN § 3.1",
+   "kind": "recall",
+   "prompt": "What must a driver do during a road test in Minnesota if they are using a vehicle with parking assist?",
+   "options": [
+    "They can use the parking assist feature only for perpendicular parking.",
+    "They cannot use the parking assist feature for parallel parking during the test.",
+    "They can use the parking assist feature for all types of parking.",
+    "They must disable the parking assist feature before the test begins."
+   ],
+   "correct_idx": 1,
+   "answer": "They cannot use the parking assist feature for parallel parking during the test.",
+   "quote": "Vehicles with parking assist cannot use this feature for parallel parking during the test.\nIf you fail two consecutive road tests, you will be charged a $20 fee for each subsequent test.",
+   "chip": "MN § 3.1 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "MN § 3.1",
+   "kind": "recall",
+   "prompt": "What must a driver under 18 provide during a road test in Minnesota?",
+   "options": [
+    "A supervised driving log and a certificate of course completion proving they completed an approved driver education course and behind-the-wheel instruction.",
+    "A signed statement from a parent confirming they have completed a driver education course and that they have received 30 hours of supervised driving practice.",
+    "A letter from a driving instructor verifying they have completed 50 hours of practice driving and that they have passed a written exam on traffic laws.",
+    "A copy of their school transcript showing completion of a driver education class and proof of 20 hours of driving practice with a licensed instructor."
+   ],
+   "correct_idx": 0,
+   "answer": "A supervised driving log and a certificate of course completion proving they completed an approved driver education course and behind-the-wheel instruction.",
+   "quote": "If you are under 18, you must also present a supervised\ndriving log and a certificate of course completion (\"White Card\") proving you completed an approved\ndriver education course and behind-the-wheel instruction. You must provide your own vehicle for the\ntest.",
+   "chip": "MN § 3.1 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "MN § 2.1",
+   "kind": "recall",
+   "prompt": "You see a sign warning of an intersection with a slow-moving vehicle. What should you do next?",
+   "options": [
+    "Adjust your speed or prepare to change lanes.",
+    "Assume the slow-moving vehicle will stop for you.",
+    "Speed up to clear the intersection quickly.",
+    "Honk your horn to alert the slow-moving vehicle."
+   ],
+   "correct_idx": 0,
+   "answer": "Adjust your speed or prepare to change lanes.",
+   "quote": "Adjust your vehicle speed or prepare to change\nlanes when you see this sign.",
+   "chip": "MN § 2.1 Railroad Crossings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "MN § 2.1",
+   "kind": "recall",
+   "prompt": "You see a railroad crossing with an 'exempt' sign. What must you do before proceeding?",
+   "options": [
+    "Look in both directions for trains even though you are not required to stop",
+    "Check for trains only if there are more than two tracks but not otherwise",
+    "Stop for 10 seconds before proceeding even though the sign allows you to continue without stopping",
+    "Ignore the sign and proceed without looking for trains because it only applies to certain vehicles"
+   ],
+   "correct_idx": 0,
+   "answer": "Look in both directions for trains even though you are not required to stop",
+   "quote": "An \"exempt\" sign means that bus and truck drivers, who are usually required\nto stop at railroad crossings, may proceed without stopping. However, drivers\nstill need to look in both directions for trains.",
+   "chip": "MN § 2.1 Railroad Crossings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "MN § 2.1",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'School Zone' ahead. What should you do?",
+   "options": [
+    "Watch for children and be prepared to stop.",
+    "Honk your horn to alert children.",
+    "Speed up to clear the area quickly.",
+    "Continue at the same speed and ignore the sign."
+   ],
+   "correct_idx": 0,
+   "answer": "Watch for children and be prepared to stop.",
+   "quote": "School Zone\nThese yellow or fluorescent yellow-green, pentagon-shaped warning signs\nindicate that a school or an approved school crosswalk is ahead. Watch for\nchildren and be prepared to stop.",
+   "chip": "MN § 2.1 Railroad Crossings",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "MN § 6.2",
+   "kind": "recall",
+   "prompt": "During a road test in Minnesota, which of the following actions would immediately result in failing the exam?",
+   "options": [
+    "Disobeying a traffic law.",
+    "Driving slightly above the speed limit.",
+    "Making a slow and cautious left turn.",
+    "Failing to signal before turning."
+   ],
+   "correct_idx": 0,
+   "answer": "Disobeying a traffic law.",
+   "quote": "These actions will cause you to fail the road test immediately:\nDisobeying a traffic law.\nDriving dangerously, carelessly or recklessly, including any action that could result in a traffic crash.\nInability to control your vehicle or complete a maneuver without assistance from the examiner.",
+   "chip": "MN § 6.2 Ability to park on a hill",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "MN § 5.2",
+   "kind": "recall",
+   "prompt": "When must a child who is 9 years old stop using a booster seat and start using only a seat belt?",
+   "options": [
+    "When they are 10 years old or taller than 4 feet 9 inches and have reached the age of 10",
+    "When they are 9 years old and have outgrown their car seat but are still within the booster seat's weight limit",
+    "When they are 9 years old or exceed the weight or height limit of the booster seat",
+    "When they are 8 years old or weigh more than 60 pounds but are still under the height limit for the booster seat"
+   ],
+   "correct_idx": 2,
+   "answer": "When they are 9 years old or exceed the weight or height limit of the booster seat",
+   "quote": "When a child is 9 years old, or they exceed the weight or height limit of the booster seat, they\nmust sit without the booster and be secured with a seat belt.",
+   "chip": "MN § 5.2 Manual excerpt 3",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "MN § 1.2",
+   "kind": "recall",
+   "prompt": "Under what condition would a driver who is 19 years old or older and has had an instruction permit for less than three months be prohibited from obtaining a driver's license?",
+   "options": [
+    "The individual has held an instruction permit for at least six months, but has not passed the written knowledge test.",
+    "A court has ruled you mentally incompetent and the Department of Public Safety has determined that you cannot drive safely.",
+    "The individual has completed a driver education course and passed a vision test, but has not yet completed the required number of driving hours.",
+    "The individual has no prior traffic violations and has passed the driving test, but has not completed a driver education course."
+   ],
+   "correct_idx": 1,
+   "answer": "A court has ruled you mentally incompetent and the Department of Public Safety has determined that you cannot drive safely.",
+   "quote": "A court has ruled you mentally incompetent and the Department of Public Safety has determined\nthat you cannot drive safely.\nThe Commissioner of Public Safety has determined you cannot drive safely due to a physical or\nmental disability.",
+   "chip": "MN § 1.2 Chapter 1 Your license to drive",
+   "section": "license"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "MN § 3.2",
+   "kind": "recall",
+   "prompt": "Under Minnesota traffic law, when must you drive on the left side of the road instead of the right side?",
+   "options": [
+    "When you are driving on a road with a speed limit of 45 mph.",
+    "When the road has two marked lanes.",
+    "When passing another vehicle going in the same direction.",
+    "When the road is closed for construction on the left side."
+   ],
+   "correct_idx": 2,
+   "answer": "When passing another vehicle going in the same direction.",
+   "quote": "On all wide roads, you must drive on the right side of the road except:\nWhen passing another vehicle going in the same direction.\nWhen the right side of the road is closed for construction or repair.",
+   "chip": "MN § 3.2 MINNESOTA DRIVER'S MANUAL",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "MN § 2.2",
+   "kind": "recall",
+   "prompt": "What should a driver do when they see a sign indicating that workers are performing maintenance on the roadway?",
+   "options": [
+    "Slow down and adjust your lane position to stay away from workers.",
+    "Continue at the posted speed limit without changing lanes.",
+    "Speed up to pass the work zone quickly.",
+    "Ignore the sign and proceed as usual."
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down and adjust your lane position to stay away from workers.",
+   "quote": "Slow down and adjust your lane position to stay away from workers.\nReduced speeds are often posted in work zones.",
+   "chip": "MN § 2.2 Traffic Arrows",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "MN § 2.2",
+   "kind": "recall",
+   "prompt": "You see a blue sign while driving. What is the most likely purpose of this sign?",
+   "options": [
+    "It points out historic sites, parks, or other points of interest.",
+    "It shows the names of streets or routes and bicycle routes.",
+    "It indicates the distance to the nearest city or interstate interchange.",
+    "It directs you to services such as gas, food, or rest areas."
+   ],
+   "correct_idx": 3,
+   "answer": "It directs you to services such as gas, food, or rest areas.",
+   "quote": "Motorist services signs\nBlue signs direct you to services such as telephones, gas, food, motels, hospitals and rest areas.",
+   "chip": "MN § 2.2 Traffic Arrows",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "MN § 2.2",
+   "kind": "recall",
+   "prompt": "Under what condition is it permissible to enter an intersection controlled by a traffic signal even if you cannot immediately clear it?",
+   "options": [
+    "If you are making a turn that allows the vehicle to safely leave the intersection.",
+    "If you are waiting for a pedestrian to cross the street.",
+    "If you are entering the intersection to make a U-turn.",
+    "If you are following another vehicle that has already entered the intersection."
+   ],
+   "correct_idx": 0,
+   "answer": "If you are making a turn that allows the vehicle to safely leave the intersection.",
+   "quote": "Making a turn that allows the vehicle to safely leave the intersection.",
+   "chip": "MN § 2.2 Traffic Arrows",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "MN § 6.3",
+   "kind": "recall",
+   "prompt": "Under Minnesota's provisional license rules, which of the following is a requirement for a teen to apply for a provisional license?",
+   "options": [
+    "Complete a driver education course approved by the Minnesota Department of Education.",
+    "Pass a written exam administered by the county sheriff's office.",
+    "Have a sibling who is at least 21 years old sign and approve the license application.",
+    "Submit a log showing at least 50 hours of supervised driving, including 15 nighttime hours."
+   ],
+   "correct_idx": 3,
+   "answer": "Submit a log showing at least 50 hours of supervised driving, including 15 nighttime hours.",
+   "quote": "- If not taking the parent class, your teen must submit a log showing at least 50 hours of supervised\ndriving, including 15 nighttime hours.\nHave passed a road test.",
+   "chip": "MN § 6.3 Be at least 16 years old",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "MN § 6.3",
+   "kind": "recall",
+   "prompt": "What is a requirement for qualifying for a provisional license in Minnesota?",
+   "options": [
+    "Have held an instruction permit for six months with no convictions for moving or alcohol/controlled-substance violations.",
+    "Have completed a parent class and submitted a log showing at least 50 hours of supervised driving, but only if you are 17 years old.",
+    "Submit a supervised driving log and have a full driver's license, which is not required for provisional license eligibility.",
+    "Be at least 17 years old and have completed a driver education program, but not necessarily with an instruction permit."
+   ],
+   "correct_idx": 0,
+   "answer": "Have held an instruction permit for six months with no convictions for moving or alcohol/controlled-substance violations.",
+   "quote": "Have held an instruction permit for six months with no convictions for moving or alcohol/controlled-substance violations.",
+   "chip": "MN § 6.3 Be at least 16 years old",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "MN § 5.3",
+   "kind": "recall",
+   "prompt": "If a driver's license is revoked due to not having insurance, what must the driver do to reinstate their driving privileges?",
+   "options": [
+    "Pass a written test, pay a $30 reinstatement fee, apply for a new license, and provide a medical certificate.",
+    "Pass a written test, pay a $30 reinstatement fee, apply for a new license, and complete a defensive driving course.",
+    "Pass a written test, pay a $30 reinstatement fee, apply for a new license, and submit a vehicle registration form.",
+    "Pass a written test, pay a $30 reinstatement fee, apply for a new license, and submit an insurance certificate."
+   ],
+   "correct_idx": 3,
+   "answer": "Pass a written test, pay a $30 reinstatement fee, apply for a new license, and submit an insurance certificate.",
+   "quote": "If your driving privileges are revoked for lack of insurance, you must:\nPass a written test.\nPay a $30 reinstatement fee in addition to any court fines or citations.\nApply for a new driver's license.\nSubmit an insurance certificate from your insurance company.",
+   "chip": "MN § 5.3 What to do in a traffic crash",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "MN § 5.3",
+   "kind": "recall",
+   "prompt": "After being involved in a traffic crash in Minnesota, what must a driver do immediately to ensure safety and comply with the law?",
+   "options": [
+    "Stop the vehicle if possible and pull out of the driving lane onto the shoulder.",
+    "Only call for help if there are visible injuries or damage to the vehicles.",
+    "Ignore the crash and continue driving to avoid legal trouble.",
+    "Immediately leave the scene and call the police from a nearby location."
+   ],
+   "correct_idx": 0,
+   "answer": "Stop the vehicle if possible and pull out of the driving lane onto the shoulder.",
+   "quote": "What to do in a traffic crash\nIf you are involved in a crash, you must take certain actions to ensure safety and comply with the law:\nStop. If possible, pull out of the driving lane onto the shoulder. Turn off the ignition to reduce the\nrisk of fire.",
+   "chip": "MN § 5.3 What to do in a traffic crash",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "MN § 1.3",
+   "kind": "recall",
+   "prompt": "What is required to obtain a standard driver's license in Minnesota starting October 1, 2023?",
+   "options": [
+    "You are not required to show proof of legal presence in the U.S.",
+    "You must provide a birth certificate and proof of legal presence.",
+    "You must show a document proving legal presence in the U.S.",
+    "You must provide a valid U.S. passport as proof of identity."
+   ],
+   "correct_idx": 0,
+   "answer": "You are not required to show proof of legal presence in the U.S.",
+   "quote": "Starting Oct. 1, 2023, you can get\nyour card, regardless of your immigration status. The law removes the need to show proof of legal\npresence in the U.S.",
+   "chip": "MN § 1.3 Manual excerpt 4",
+   "section": "license"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "MN § 1.3",
+   "kind": "recall",
+   "prompt": "When applying for a Minnesota driver's license or ID, what must you do if you do not have a current or recently expired Minnesota driver's license, ID, or permit?",
+   "options": [
+    "Show a library card and a school transcript to verify your education and local presence",
+    "Submit a credit card statement and a bank letter to confirm your financial stability and residence",
+    "Present two documents, one of which must contain your full name and date of birth",
+    "Provide a utility bill and a rental agreement as proof of address and residency"
+   ],
+   "correct_idx": 2,
+   "answer": "Present two documents, one of which must contain your full name and date of birth",
+   "quote": "If you do not have one of these items, you must present two documents. One document must contain\nyour full name and your date of birth. These documents are referred to as primary and secondary\ndocuments and may include a birth certificate, passport or Social Security card.",
+   "chip": "MN § 1.3 Manual excerpt 4",
+   "section": "license"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "MN § 3.3",
+   "kind": "recall",
+   "prompt": "When should a driver activate their turn signal before making a turn?",
+   "options": [
+    "At least 50 feet before turning",
+    "As soon as the driver begins to turn",
+    "Only after the driver has completed the turn",
+    "At least 100 feet before turning"
+   ],
+   "correct_idx": 3,
+   "answer": "At least 100 feet before turning",
+   "quote": "Activate your\nsignal at least 100 feet before turning. Keep signaling until you have completed the turn or lane change.",
+   "chip": "MN § 3.3 Railroad Crossings",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "MN § 3.3",
+   "kind": "recall",
+   "prompt": "When should a driver slow down because it takes longer to stop and is easier to skid when turning?",
+   "options": [
+    "When passing a school bus",
+    "On gravel or dirt roads",
+    "On highways with multiple lanes",
+    "When driving on a bridge"
+   ],
+   "correct_idx": 1,
+   "answer": "On gravel or dirt roads",
+   "quote": "On gravel or dirt roads, you need to slow down because it takes longer to stop and is easier to skid\nwhen turning.",
+   "chip": "MN § 3.3 Railroad Crossings",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "MN § 3.3",
+   "kind": "recall",
+   "prompt": "When changing lanes, what should a driver do to ensure there is enough space in the new lane before moving into it?",
+   "options": [
+    "Signal your intention but do not look over your shoulder.",
+    "Rely only on the side mirrors to check for vehicles.",
+    "Check the lane by turning your head to look for vehicles.",
+    "Assume other drivers will move out of the way if needed."
+   ],
+   "correct_idx": 2,
+   "answer": "Check the lane by turning your head to look for vehicles.",
+   "quote": "Turn your head to check the lane you are\nmoving into for vehicles. Don't rely solely on mirrors; you may miss vehicles in your blind spots.",
+   "chip": "MN § 3.3 Railroad Crossings",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "MN § 8.3",
+   "kind": "recall",
+   "prompt": "Under Minnesota law, when can a window that transmits less than 50 percent of available light be used in a vehicle?",
+   "options": [
+    "On the side windows of passenger cars if approved by the vehicle manufacturer and the window is not used in urban areas.",
+    "Only on the rear window of a pickup truck or the rear and side windows of a van, limousine, or funeral home vehicle.",
+    "On the windshield of any vehicle as long as it is not the driver's side and the window is not used during nighttime driving.",
+    "On the front and rear windows of any vehicle if it is tinted for privacy and the vehicle is registered as a commercial vehicle."
+   ],
+   "correct_idx": 1,
+   "answer": "Only on the rear window of a pickup truck or the rear and side windows of a van, limousine, or funeral home vehicle.",
+   "quote": "If it transmits less than 50 percent or reflects more than 20 percent of\navailable light, you can only use it on the rear window of a pickup truck or the rear and side windows\nof a van, limousine or vehicle used by a funeral home.",
+   "chip": "MN § 8.3 Windshield and windows",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "MN § 8.3",
+   "kind": "recall",
+   "prompt": "Which of the following is allowed on a windshield according to Minnesota law?",
+   "options": [
+    "A decorative mirror hanging between the driver and the windshield.",
+    "A navigation system mounted on the top center of the windshield.",
+    "A window tint applied to the windshield that does not show the light transmission percentage.",
+    "A state safety inspection sticker placed on the windshield."
+   ],
+   "correct_idx": 3,
+   "answer": "A state safety inspection sticker placed on the windshield.",
+   "quote": "Labels and stickers allowed by state law, such as state and national park stickers, safety inspection stickers\nand EZpass devices, can be placed on your windshield.\nGlobal positioning and other navigation systems can be mounted near the bottom part of the windshield.",
+   "chip": "MN § 8.3 Windshield and windows",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "MN § 6.4",
+   "kind": "recall",
+   "prompt": "Under what condition may a driver with a Class D license legally tow a trailer that weighs more than 10,000 pounds?",
+   "options": [
+    "If the combined gross vehicle weight of the vehicle and trailer is 26,000 pounds or less",
+    "If the trailer weighs more than 10,000 pounds and the vehicle weighs more than 10,000 pounds",
+    "If the trailer weighs more than 10,000 pounds and the vehicle weighs less than 5,000 pounds",
+    "If the trailer weighs exactly 15,000 pounds and the vehicle weighs 15,000 pounds"
+   ],
+   "correct_idx": 0,
+   "answer": "If the combined gross vehicle weight of the vehicle and trailer is 26,000 pounds or less",
+   "quote": "Chapter 1: Your license to drive\nMINNESOTA DRIVER'S MANUAL\nYou may also tow a trailer or other vehicle if either of the following is true:\nIt has a gross vehicle weight of 10,000 pounds or less\nIt has a gross vehicle weight of more than 10,000 pounds, but the combined gross vehicle weight\nof the vehicle and trailer is 26,000 pounds or less.",
+   "chip": "MN § 6.4 Class D license",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "MN § 5.4",
+   "kind": "recall",
+   "prompt": "You see a student safety patrol helping children cross the street. What must you do?",
+   "options": [
+    "Honk your horn and proceed carefully.",
+    "Slow down but do not stop.",
+    "Come to a complete stop.",
+    "Continue driving at the same speed."
+   ],
+   "correct_idx": 2,
+   "answer": "Come to a complete stop.",
+   "quote": "School safety patrol\nWhen you see a student safety patrol helping schoolmates cross a street or highway, you must come to\na complete stop. You must also stop for adult crossing guards displaying a stop sign or flag.",
+   "chip": "MN § 5.4 Passing a school bus",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "MN § 5.4",
+   "kind": "recall",
+   "prompt": "You are driving on a divided highway and see a school bus with its red lights flashing on the opposite side of the divider. What must you do?",
+   "options": [
+    "You must slow down to 15 mph and proceed with caution.",
+    "You must stop immediately and wait until the bus stops flashing its lights.",
+    "You must stop for 10 seconds before continuing.",
+    "You do not need to stop because the bus is on the opposite side of the divider."
+   ],
+   "correct_idx": 3,
+   "answer": "You do not need to stop because the bus is on the opposite side of the divider.",
+   "quote": "If you are driving on a divided roadway,\nyou do not need to stop for a school bus with red lights flashing if it is on the opposite side of the divider.\nA law enforcement officer with probable cause to believe you have violated this law may arrest you within\nfour hours of the violation.",
+   "chip": "MN § 5.4 Passing a school bus",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "MN § 1.4",
+   "kind": "recall",
+   "prompt": "When applying for a Minnesota enhanced driver's license, which of the following must be provided in person?",
+   "options": [
+    "A marriage license and a bank statement from a financial institution outside of Minnesota",
+    "A copy of a birth certificate and a rental agreement that proves residency in another state",
+    "Proof of Minnesota residency, such as an electric bill or phone bill",
+    "A valid passport and a school transcript from a non-Minnesota institution"
+   ],
+   "correct_idx": 2,
+   "answer": "Proof of Minnesota residency, such as an electric bill or phone bill",
+   "quote": "Two types of documents must be submitted to prove Minnesota residency, such as an electric bill or\nphone bill, and a tax return.\nAn enhanced driver's license or ID must list your Minnesota residence address.",
+   "chip": "MN § 1.4 REAL ID",
+   "section": "license"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "MN § 1.4",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in Minnesota and you have legally changed your name, what must you provide in person?",
+   "options": [
+    "A copy of your old driver's license with the old name and a statement explaining the change.",
+    "A notarized letter explaining the name change and detailing the legal process that occurred.",
+    "A birth certificate with the new name and a letter from a government official confirming the change.",
+    "A certified marriage certificate, court order, or divorce decree showing the name change."
+   ],
+   "correct_idx": 3,
+   "answer": "A certified marriage certificate, court order, or divorce decree showing the name change.",
+   "quote": "You must present a certified marriage certificate, a certified court order specifying the name\nchange or a certified divorce decree specifying the name change. If you have had multiple name changes,\nyou must provide documentation for all of those changes.",
+   "chip": "MN § 1.4 REAL ID",
+   "section": "license"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "MN § 3.4",
+   "kind": "recall",
+   "prompt": "When waiting to make a left turn at a green light with oncoming traffic, where should you position your car?",
+   "options": [
+    "Stay in the right lane and wait for the light to turn red, then proceed when it is safe to do so.",
+    "Move to the middle of the road to see better, but remain cautious of oncoming traffic.",
+    "Wait behind the stop line until the light turns yellow, and then move forward when it is safe to do so.",
+    "Position your car into the intersection where your body is even with the curb line."
+   ],
+   "correct_idx": 3,
+   "answer": "Position your car into the intersection where your body is even with the curb line.",
+   "quote": "When waiting to make a left turn at a green light with oncoming traffic, position your car into the\nintersection where your body is even with the curb line. You may only be able to make the turn\nwhen the light changes to yellow.",
+   "chip": "MN § 3.4 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "MN § 3.4",
+   "kind": "recall",
+   "prompt": "When preparing to change lanes, what should a driver do to ensure there are no vehicles or pedestrians in their blind spots?",
+   "options": [
+    "Only check blind spots when driving near commercial vehicles.",
+    "Rely solely on the rearview and side mirrors to check for vehicles.",
+    "Quickly turn their head to check the area outside their mirrors.",
+    "Assume other drivers will see them and signal before changing lanes."
+   ],
+   "correct_idx": 2,
+   "answer": "Quickly turn their head to check the area outside their mirrors.",
+   "quote": "Before changing lanes or turning, quickly turn your head to look for\nhidden pedestrians or vehicles. Avoid driving in other drivers' blind spots.",
+   "chip": "MN § 3.4 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "MN § 8.4",
+   "kind": "recall",
+   "prompt": "You are driving in heavy rain and cannot see more than 500 feet ahead. What should you do according to the rules?",
+   "options": [
+    "Use your headlights on low beam and increase your following distance.",
+    "Turn on your high beams to improve visibility for other drivers.",
+    "Pull off the road and stop until visibility improves.",
+    "Drive at the same speed as usual and rely on your rearview mirrors."
+   ],
+   "correct_idx": 0,
+   "answer": "Use your headlights on low beam and increase your following distance.",
+   "quote": "Your headlights must be used when you cannot see more than 500 feet ahead\nand when it is raining, snowing, sleeting or hailing. Keep them on low beam to reduce glare. If you\ncannot see a safe distance ahead, pull off the road and stop until visibility improves.",
+   "chip": "MN § 8.4 Skidding",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "MN § 8.4",
+   "kind": "recall",
+   "prompt": "What should a driver do immediately if their vehicle begins to hydroplane?",
+   "options": [
+    "Steer sharply to regain control.",
+    "Increase speed to break through the water layer.",
+    "Take your foot off the gas pedal.",
+    "Apply the brakes firmly to stop quickly."
+   ],
+   "correct_idx": 2,
+   "answer": "Take your foot off the gas pedal.",
+   "quote": "If your tires begin to hydroplane, take your foot off\nthe gas pedal.\nHydroplaning is less likely to occur at normal highway speeds if your vehicle has good tires with deep\ntreads, which allow water to escape.",
+   "chip": "MN § 8.4 Skidding",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "MN § 6.5",
+   "kind": "recall",
+   "prompt": "If you are in active military service with the U.S. Armed Forces and have a valid Minnesota driver's license, when must you renew your license?",
+   "options": [
+    "You must renew your license every two years while in active military service, even if you are not separated or discharged.",
+    "You must renew your license only if you move out of state during your service, but not if you remain in Minnesota.",
+    "You must renew your license within one year of your separation or discharge from active military service.",
+    "You must renew your license immediately after entering active military service, regardless of your length of service."
+   ],
+   "correct_idx": 2,
+   "answer": "You must renew your license within one year of your separation or discharge from active military service.",
+   "quote": "You must renew your license within one year of your separation or discharge from active military service\nby presenting your Minnesota driver's license and your DD-214 military discharge papers.",
+   "chip": "MN § 6.5 St, Suite 180, St",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "MN § 6.5",
+   "kind": "recall",
+   "prompt": "If you are moving to Minnesota with an out-of-state driver's license that has been expired for more than a year and are still in the military, what document must you provide to possibly waive the road test?",
+   "options": [
+    "A copy of your expired driver's license",
+    "A certificate of good conduct from your previous state",
+    "An In-Service letter from your commanding officer",
+    "A letter of discharge from the military"
+   ],
+   "correct_idx": 2,
+   "answer": "An In-Service letter from your commanding officer",
+   "quote": "If you are still in the military, you need to provide an In-Service letter from\nyour commanding officer.\nFee and tax exemptions for veterans with total service-connected\ndisability\nVeterans with a 100 percent total-service connected disability are now exempt from sales, registration\nand wheelage taxes for up to two vehicles.",
+   "chip": "MN § 6.5 St, Suite 180, St",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "MN § 5.5",
+   "kind": "recall",
+   "prompt": "You are driving in heavy traffic and notice a sudden slowdown ahead. What should you do first to help avoid a collision?",
+   "options": [
+    "Speed up to pass the slow-moving vehicles quickly and safely.",
+    "Immediately come to a complete stop and wait for the traffic to clear completely.",
+    "Adjust your speed to match the flow of traffic and use your horn if needed to alert others.",
+    "Change lanes without checking your blind spots to keep moving forward."
+   ],
+   "correct_idx": 2,
+   "answer": "Adjust your speed to match the flow of traffic and use your horn if needed to alert others.",
+   "quote": "Adjust your speed appropriately.\nAdjust your position, direction or both.",
+   "chip": "MN § 5.5 Chapter 6 Driving conditions",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "MN § 5.5",
+   "kind": "recall",
+   "prompt": "When driving in areas like intersections or near schools, what should a driver focus on to help avoid potential hazards?",
+   "options": [
+    "Checking the dashboard for warning lights only",
+    "Looking only at the road directly in front of the vehicle",
+    "Finding potential escape routes ahead, to the sides, and behind",
+    "Focusing only on the speedometer and mirrors"
+   ],
+   "correct_idx": 2,
+   "answer": "Finding potential escape routes ahead, to the sides, and behind",
+   "quote": "Focus on finding potential escape routes around intersections, shopping areas, schools and\ncommercial zones. Search for:\nOncoming traffic that may turn in front of you.",
+   "chip": "MN § 5.5 Chapter 6 Driving conditions",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "MN § 1.5",
+   "kind": "recall",
+   "prompt": "If you are being released from prison in Minnesota, under what condition can you get a valid temporary driver's license without paying outstanding fines or reinstatement fees?",
+   "options": [
+    "If you complete a driver's education course before release.",
+    "If you have no prior traffic violations in the past five years.",
+    "If you pay a $50 application fee in advance.",
+    "If you meet the eligibility requirements set by the state."
+   ],
+   "correct_idx": 3,
+   "answer": "If you meet the eligibility requirements set by the state.",
+   "quote": "Reintegration license\nIf you are being released from prison in Minnesota, you may be qualified to get a valid temporary driver's\nlicense without paying outstanding fines or reinstatement fees. You must meet eligibility requirements.\nThe license expires 15 months after it is issued and is canceled if you break traffic laws and lose driving\nprivileges.",
+   "chip": "MN § 1.5 Translation of documents",
+   "section": "license"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "MN § 1.5",
+   "kind": "recall",
+   "prompt": "When providing a non-English document for a driver's permit in Minnesota, which requirement must the translator fulfill?",
+   "options": [
+    "The translator must be a family member of the subject of the document.",
+    "The translator must certify that the translation is true and accurate, with all words correctly translated.",
+    "The translator must be fluent in English but does not need to be competent in the original language.",
+    "The translator must provide a summary of the document rather than a full translation."
+   ],
+   "correct_idx": 1,
+   "answer": "The translator must certify that the translation is true and accurate, with all words correctly translated.",
+   "quote": "The translation of the document is true and accurate, meaning all words on the presented document\nhave been correctly translated.\nThe translator is not related by blood or marriage to the subject of the document.",
+   "chip": "MN § 1.5 Translation of documents",
+   "section": "license"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "MN § 3.5",
+   "kind": "recall",
+   "prompt": "When making a left turn in Minnesota, where should you position your vehicle before beginning the turn?",
+   "options": [
+    "In the lane farthest from the center line.",
+    "In the lane closest to the center line.",
+    "In the lane closest to the right curb.",
+    "In the middle of the road."
+   ],
+   "correct_idx": 1,
+   "answer": "In the lane closest to the center line.",
+   "quote": "Left turns\nLeft turn: After checking traffic behind you and\nsignaling your intent, move into the lane closest\nto the center line. If there are no lines marking\nthe lanes, move your vehicle to the right of the\ncenter of the road.",
+   "chip": "MN § 3.5 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "MN § 8.5",
+   "kind": "recall",
+   "prompt": "If the front wheels of your vehicle do not respond when you turn the steering wheel, what should you do first?",
+   "options": [
+    "Ease up on the accelerator and reduce speed gradually.",
+    "Apply the brakes immediately to regain control.",
+    "Shift gears quickly to try to stabilize the vehicle.",
+    "Increase speed to try to correct the steering failure."
+   ],
+   "correct_idx": 0,
+   "answer": "Ease up on the accelerator and reduce speed gradually.",
+   "quote": "Steering failure\nIf the front wheels of your vehicle do not respond when you turn the steering wheel, ease up on the\naccelerator. Do not brake unless it is necessary to avoid a crash.\nYour vehicle may balance on its own and travel in a straight path as you reduce speed.",
+   "chip": "MN § 8.5 Blowouts",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "MN § 8.5",
+   "kind": "recall",
+   "prompt": "You are driving on a narrow road with limited visibility due to trees blocking your view. What should you do to warn others of your presence?",
+   "options": [
+    "Stop your vehicle and wait until visibility improves.",
+    "Use your horn to alert other drivers and pedestrians.",
+    "Turn on your hazard lights and continue driving slowly.",
+    "Signal other drivers with hand gestures and continue driving."
+   ],
+   "correct_idx": 1,
+   "answer": "Use your horn to alert other drivers and pedestrians.",
+   "quote": "Driving on narrow roads and hills\nWhen you approach curves on narrow roads, or in areas where brush and trees block your view of the\nroad ahead, you can use your horn to warn other drivers or pedestrians that you are on the road.",
+   "chip": "MN § 8.5 Blowouts",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "MN § 8.5",
+   "kind": "recall",
+   "prompt": "You are driving on a narrow road and notice your brake pedal slowly sinking when you press it. What should you do first?",
+   "options": [
+    "Shift into a lower gear and continue driving until you can pull over safely.",
+    "Check for a warning light and try pumping the brake pedal to build pressure.",
+    "Steer sharply to the side of the road to avoid any potential obstacles.",
+    "Immediately apply the emergency/parking brake to stop the vehicle as quickly as possible."
+   ],
+   "correct_idx": 1,
+   "answer": "Check for a warning light and try pumping the brake pedal to build pressure.",
+   "quote": "Brake failure\nA brake pedal that sinks slowly when pressure is applied is a sign that your vehicle's brakes may be\nfailing. A warning light should come on if there is a serious problem.\nIf your brake pedal suddenly sinks all the way to the floor, try pumping the pedal to build pressure.",
+   "chip": "MN § 8.5 Blowouts",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "MN § 6.6",
+   "kind": "recall",
+   "prompt": "If you are a Peace Corps volunteer serving outside Minnesota and had a valid Minnesota driver's license when you started, what must you do to keep your license valid during your service?",
+   "options": [
+    "You must renew your license within six months of starting your service.",
+    "You do not need to renew your license until your service ends, no matter how long your service lasts.",
+    "You must renew your license every two years while serving outside Minnesota.",
+    "You must surrender your license immediately and apply for a new one in the state where you are serving."
+   ],
+   "correct_idx": 1,
+   "answer": "You do not need to renew your license until your service ends, no matter how long your service lasts.",
+   "quote": "Peace Corps and federal foreign service employees\nIf you are serving outside Minnesota as a Peace Corps volunteer or as an employee of a federal\ndepartment or agency assigned to foreign service, and you had a valid Minnesota driver's license\nwhen you started, you do not need to renew your license until your service ends, no matter how\nlong your service lasts. To keep your driving record up to date, submit documents showing your\nstart date to DVS.",
+   "chip": "MN § 6.6 Chapter 1 Your license to drive",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "MN § 6.6",
+   "kind": "recall",
+   "prompt": "When applying for a Minnesota license or ID card, at what age must a U.S. citizen or resident register with the Selective Service if they are between 18 and 26?",
+   "options": [
+    "At the age of 21, if they are a U.S. citizen or resident between 18 and 26",
+    "At the age of 18, if they are a U.S. citizen or resident between 18 and 26",
+    "At the age of 19, if they are a U.S. citizen or resident between 18 and 26",
+    "At the age of 20, if they are a U.S. citizen or resident between 18 and 26"
+   ],
+   "correct_idx": 1,
+   "answer": "At the age of 18, if they are a U.S. citizen or resident between 18 and 26",
+   "quote": "Selective Service\nIf you are a U.S. citizen or resident between the ages of 18 and 26, you will be registered with the U.S.\nSelective Service, more commonly known as the draft, when you apply for any Minnesota license or\nID card.",
+   "chip": "MN § 6.6 Chapter 1 Your license to drive",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "MN § 5.6",
+   "kind": "recall",
+   "prompt": "If your vehicle crashes into a utility pole, what should you do first?",
+   "options": [
+    "Check for injuries before calling for help.",
+    "Stay in your vehicle and call 911.",
+    "Try to move the vehicle away from the pole.",
+    "Immediately get out of the vehicle and walk away."
+   ],
+   "correct_idx": 1,
+   "answer": "Stay in your vehicle and call 911.",
+   "quote": "Vehicle crash with a utility pole or power box\nIf your car comes into contact with a utility pole, wire or power box, you should:\nStay in your vehicle and call 911.\nOnly get out of the vehicle if it is on fire.",
+   "chip": "MN § 5.6 Fatigue & Sleep",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "MN § 5.6",
+   "kind": "recall",
+   "prompt": "What should a driver do to reduce the risk of carbon monoxide poisoning while warming up their vehicle in a garage?",
+   "options": [
+    "Avoid idling the vehicle in the garage.",
+    "Keep the garage door closed while idling.",
+    "Use the vehicle's heater without starting the engine.",
+    "Open the vehicle windows fully while idling."
+   ],
+   "correct_idx": 0,
+   "answer": "Avoid idling the vehicle in the garage.",
+   "quote": "To reduce the risk of carbon monoxide poisoning and possible death:\nAvoid idling a vehicle in a garage. A safer place to warm up a vehicle is in the driveway.\nAvoid sitting in a vehicle with the engine idling.",
+   "chip": "MN § 5.6 Fatigue & Sleep",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "MN § 1.6",
+   "kind": "recall",
+   "prompt": "What must a driver do if their peripheral vision is less than 105 degrees during a vision screening?",
+   "options": [
+    "Retake the vision screening after one week and provide a doctor's note if needed.",
+    "See an eye doctor and return the doctor's report to the DVS Driver Evaluation Unit.",
+    "Pay a fine and retake the written exam as a requirement for license renewal.",
+    "Submit a medical certificate from a general physician to the DVS Driver Evaluation Unit for review."
+   ],
+   "correct_idx": 1,
+   "answer": "See an eye doctor and return the doctor's report to the DVS Driver Evaluation Unit.",
+   "quote": "If your peripheral vision is less than 105 degrees or you fail the vision screening, you will be asked to see\nan eye doctor and return the doctor's report to the DVS Driver Evaluation Unit. The report will determine\nif you see well enough to drive safely or if you need vision correction or other restrictions.",
+   "chip": "MN § 1.6 Knowledge Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "MN § 1.6",
+   "kind": "recall",
+   "prompt": "What is a requirement for taking the written test for a Class D driver's permit in Minnesota?",
+   "options": [
+    "You must show proper identification before taking the test.",
+    "You must bring your own headphones for the test.",
+    "You must complete a practice test first.",
+    "You must take the test in a group of at least three people."
+   ],
+   "correct_idx": 0,
+   "answer": "You must show proper identification before taking the test.",
+   "quote": "You must show proper identification before taking the test. If you are under 18, you must also present a\ncertificate of enrollment (\"Blue Card\" or \"Pink Card\") from an approved driver education course, showing\nthat you have completed the required classroom instruction and enrolled in behind-the-wheel training.",
+   "chip": "MN § 1.6 Knowledge Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "MN § 3.6",
+   "kind": "recall",
+   "prompt": "When entering a roundabout, what should a driver do first?",
+   "options": [
+    "Accelerate to enter quickly and avoid delays.",
+    "Yield to vehicles already in the roundabout.",
+    "Change lanes to the left before entering.",
+    "Signal other drivers to stop before entering."
+   ],
+   "correct_idx": 1,
+   "answer": "Yield to vehicles already in the roundabout.",
+   "quote": "When entering a roundabout:\nYield to vehicles already in the roundabout. Do not enter until all traffic from the left has cleared.",
+   "chip": "MN § 3.6 Roundabouts",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "MN § 3.6",
+   "kind": "recall",
+   "prompt": "You are driving a large vehicle in a multi-lane roundabout and another large vehicle approaches at the same time. What should you do?",
+   "options": [
+    "Assume the other vehicle will yield to you since you are on the right.",
+    "Merge into the other vehicle's lane to avoid stopping.",
+    "Yield to the vehicle on the left by reducing speed or stopping if necessary.",
+    "Speed up to enter the roundabout before the other vehicle."
+   ],
+   "correct_idx": 2,
+   "answer": "Yield to the vehicle on the left by reducing speed or stopping if necessary.",
+   "quote": "In multi-lane roundabouts, if two large vehicles approach and drive through at the same time,\nthe driver on the right must yield to the vehicle on the left, reducing speed or stopping if necessary.\nMultiple turn lanes: If there are signs or lane markings for two or more turning lanes,\nstay in your lane during the turn.",
+   "chip": "MN § 3.6 Roundabouts",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0067",
+   "unit_id": "MN § 8.6",
+   "kind": "recall",
+   "prompt": "If your headlights suddenly fail while driving on a dark, deserted road, what should you do immediately?",
+   "options": [
+    "Pull over to the side of the road and wait for help to arrive.",
+    "Turn on your radio to signal for assistance from other drivers.",
+    "Continue driving at the same speed and rely on your dashboard lights for visibility.",
+    "Slow down and keep your vehicle on the pavement until you can move safely onto the shoulder."
+   ],
+   "correct_idx": 3,
+   "answer": "Slow down and keep your vehicle on the pavement until you can move safely onto the shoulder.",
+   "quote": "If all your lights fail on a dark,\ndeserted road, slow down and keep your vehicle on the pavement until you can move safely onto\nthe shoulder.",
+   "chip": "MN § 8.6 Overheating",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0068",
+   "unit_id": "MN § 8.6",
+   "kind": "recall",
+   "prompt": "If your gas pedal sticks while driving, what should you do first to try to free it?",
+   "options": [
+    "Hook your toe under the pedal and raise it.",
+    "Turn on your hazard lights and continue driving.",
+    "Steer the vehicle onto the shoulder immediately.",
+    "Apply the brakes and shift into reverse."
+   ],
+   "correct_idx": 0,
+   "answer": "Hook your toe under the pedal and raise it.",
+   "quote": "Stuck gas pedal\nIf your gas pedal sticks, you may be able to free it by hooking your toe under the pedal and raising it.\nIf this does not work, apply the brakes and shift into neutral to disengage the engine.",
+   "chip": "MN § 8.6 Overheating",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0069",
+   "unit_id": "MN § 8.6",
+   "kind": "recall",
+   "prompt": "If your windshield wipers suddenly fail while driving in heavy rain, what should you do first?",
+   "options": [
+    "Brake suddenly to stop the vehicle immediately.",
+    "Speed up to try to clear the windshield manually.",
+    "Ignore the failure and continue driving as usual.",
+    "Slow down and activate your hazard warning lights."
+   ],
+   "correct_idx": 3,
+   "answer": "Slow down and activate your hazard warning lights.",
+   "quote": "Windshield wiper failure or sudden opening of hood\nIf your windshield wipers suddenly fail in heavy rain or snow, slow down and activate your hazard warning\nlights. Do not brake suddenly if other vehicles are behind you.",
+   "chip": "MN § 8.6 Overheating",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0070",
+   "unit_id": "MN § 6.7",
+   "kind": "recall",
+   "prompt": "Under what condition can a person use the fast track service to obtain a state ID card in Minnesota?",
+   "options": [
+    "When applying for a first-time ID card and not upgrading a license",
+    "When applying for a replacement ID card and not upgrading a license",
+    "When applying for a driver's license for the first time and not upgrading a license",
+    "When applying for an enhanced ID card and not upgrading a license"
+   ],
+   "correct_idx": 1,
+   "answer": "When applying for a replacement ID card and not upgrading a license",
+   "quote": "You may not fast track your services when applying for the first time, for enhanced driver's licenses and\nID cards, or when upgrading a license.",
+   "chip": "MN § 6.7 Windshield & Visibility",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0071",
+   "unit_id": "MN § 6.7",
+   "kind": "recall",
+   "prompt": "Under what condition would the Department of Vehicle Services (DVS) issue a Minnesota state ID card to someone who already has a valid driver's license?",
+   "options": [
+    "If the person has no other form of identification and is applying for a standard ID card",
+    "If the person is applying for a temporary ID card only and does not intend to drive",
+    "If the person is under the age of 18 and does not have a valid driver's license",
+    "If the person provides a downgrade statement giving up their driving privileges"
+   ],
+   "correct_idx": 3,
+   "answer": "If the person provides a downgrade statement giving up their driving privileges",
+   "quote": "DVS will not issue an identification card to someone\nwho already has a valid driver's license or instruction permit without a downgrade statement stating\nthe person is giving up their driving privileges.",
+   "chip": "MN § 6.7 Windshield & Visibility",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0072",
+   "unit_id": "MN § 5.7",
+   "kind": "recall",
+   "prompt": "What must a driver do after passing all required tests for a new license in Minnesota?",
+   "options": [
+    "Attend a driver education seminar before applying.",
+    "Submit a medical certificate to the Department of Public Safety.",
+    "Pay a $500 reinstatement fee to the court.",
+    "Apply for a new license after all testing requirements are met."
+   ],
+   "correct_idx": 3,
+   "answer": "Apply for a new license after all testing requirements are met.",
+   "quote": "You must apply for a new license after all your testing requirements are met.",
+   "chip": "MN § 5.7 Revocation",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0073",
+   "unit_id": "MN § 5.7",
+   "kind": "recall",
+   "prompt": "Under what condition may a driver's license be revoked in Minnesota?",
+   "options": [
+    "If you are convicted of driving a motor vehicle while under the influence of drugs or alcohol.",
+    "If you are convicted of failing to wear a seatbelt in a motor vehicle during a traffic stop.",
+    "If you are convicted of making a left turn on a red light without yielding to oncoming traffic.",
+    "If you are convicted of speeding in a school zone and the speed was significantly above the limit."
+   ],
+   "correct_idx": 0,
+   "answer": "If you are convicted of driving a motor vehicle while under the influence of drugs or alcohol.",
+   "quote": "Are convicted of driving a motor vehicle while under the influence of drugs or alcohol.\nAre convicted of a felony in which you used a motor vehicle.",
+   "chip": "MN § 5.7 Revocation",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0074",
+   "unit_id": "MN § 1.7",
+   "kind": "recall",
+   "prompt": "If you are under 18 and applying for a driver's license in Minnesota, whose approval is required for your application?",
+   "options": [
+    "A sibling over the age of 18",
+    "A school principal",
+    "One of your parents",
+    "A local police officer"
+   ],
+   "correct_idx": 2,
+   "answer": "One of your parents",
+   "quote": "Chapter 1: Your license to drive\nMINNESOTA DRIVER'S MANUAL\nParent's approval for under age 18\nIf you are under 18, your application for a driver's license or instruction permit must be approved\nby one of the following:\nOne of your parents",
+   "chip": "MN § 1.7 Provisional License Rules",
+   "section": "license"
+  },
+  {
+   "id": "pm.0075",
+   "unit_id": "MN § 1.7",
+   "kind": "recall",
+   "prompt": "What is a requirement for someone under 18 years old in Minnesota before they can take the road test?",
+   "options": [
+    "They must complete a driver education course first.",
+    "They must be accompanied by a licensed driver at all times.",
+    "They must hold an instruction permit for at least six months.",
+    "They must have no prior traffic violations on their record."
+   ],
+   "correct_idx": 2,
+   "answer": "They must hold an instruction permit for at least six months.",
+   "quote": "Under the GDL system, if you are 18 years old or younger, you must hold an instruction permit for at least\nsix months before taking the road test. After passing the road test, you may apply for your license.",
+   "chip": "MN § 1.7 Provisional License Rules",
+   "section": "license"
+  },
+  {
+   "id": "pm.0076",
+   "unit_id": "MN § 3.7",
+   "kind": "recall",
+   "prompt": "Under what condition is it legal to make a U-turn on a divided highway in Minnesota?",
+   "options": [
+    "When the driver is on a curve where other drivers can see them from 1,000 feet away, which is actually a location where U-turns are specifically illegal.",
+    "When there is no 'No U-Turn' sign and the driver is on an interstate freeway, where U-turns are explicitly prohibited by law.",
+    "When the driver is near the top of a hill and there is no oncoming traffic, which is a place where U-turns are also explicitly illegal due to limited visibility.",
+    "When the driver can do so without disrupting other traffic and the roadway has two or more lanes in the same direction."
+   ],
+   "correct_idx": 3,
+   "answer": "When the driver can do so without disrupting other traffic and the roadway has two or more lanes in the same direction.",
+   "quote": "When necessary, a driver may turn the vehicle into the farthest lane and temporarily use the shoulder\nto make a U-turn on a roadway with two or more lanes in the same direction.",
+   "chip": "MN § 3.7 Work Zones",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0077",
+   "unit_id": "MN § 6.8",
+   "kind": "recall",
+   "prompt": "Which vehicle is allowed to use strobe lamps according to the rules?",
+   "options": [
+    "A personal car",
+    "A construction vehicle",
+    "A rural mail carrier vehicle",
+    "A delivery truck"
+   ],
+   "correct_idx": 2,
+   "answer": "A rural mail carrier vehicle",
+   "quote": "School buses, snow removal equipment and rural mail carrier vehicles can use strobe lamps.",
+   "chip": "MN § 6.8 Mufflers",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0078",
+   "unit_id": "MN § 6.8",
+   "kind": "recall",
+   "prompt": "What should a driver do to ensure seat belts function properly and keep passengers safe in Minnesota?",
+   "options": [
+    "Use airbags as the sole method of occupant protection during a crash.",
+    "Remove all seat belts from the vehicle to reduce clutter.",
+    "Make sure seat belts are clean and in good condition for all occupants.",
+    "Allow passengers to keep personal items on the dashboard for easy access."
+   ],
+   "correct_idx": 2,
+   "answer": "Make sure seat belts are clean and in good condition for all occupants.",
+   "quote": "Seat belts and airbags\nMake sure seat belts are clean and in good condition for all occupants. In Minnesota, all vehicles must\nhave seat belts and everyone must use them.",
+   "chip": "MN § 6.8 Mufflers",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0079",
+   "unit_id": "MN § 5.8",
+   "kind": "recall",
+   "prompt": "How does alcohol affect a driver's ability to respond to traffic signals and other road events?",
+   "options": [
+    "It has no effect on reaction time but may cause confusion in complex situations, especially at low alcohol levels.",
+    "It increases reaction time by reducing distractions and enhancing concentration, though this effect is temporary and inconsistent.",
+    "It slows reaction time, making it harder to respond quickly to traffic signals and events around you.",
+    "It improves reaction time by increasing alertness and focus, but only in simple driving conditions."
+   ],
+   "correct_idx": 2,
+   "answer": "It slows reaction time, making it harder to respond quickly to traffic signals and events around you.",
+   "quote": "Reaction time\nAlcohol slows reaction time. When you are impaired, you cannot respond quickly to traffic signals,\nactions of other drivers and pedestrians, and events that take place on the road around you.",
+   "chip": "MN § 5.8 Drugs and driving",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0080",
+   "unit_id": "MN § 1.8",
+   "kind": "recall",
+   "prompt": "What is a requirement for someone under 18 who wants to practice driving with an instruction permit in Minnesota?",
+   "options": [
+    "They must be supervised by a driver who is a certified instructor.",
+    "They must be supervised by a driver aged 21 or older.",
+    "They must be supervised by a driver who has held a license for at least five years.",
+    "They must be supervised by a driver aged 18 or older."
+   ],
+   "correct_idx": 1,
+   "answer": "They must be supervised by a driver aged 21 or older.",
+   "quote": "If you are under 18\nYou must be supervised by a driver aged 21 or older. Everyone in the vehicle must wear a seat belt or\nuse a child passenger restraint system.",
+   "chip": "MN § 1.8 Be at least 15 years old",
+   "section": "license"
+  },
+  {
+   "id": "pm.0081",
+   "unit_id": "MN § 3.8",
+   "kind": "recall",
+   "prompt": "Under what condition is it allowed for a driver to pass on the right of another vehicle?",
+   "options": [
+    "When you are within 100 feet of an intersection.",
+    "When the vehicle you are overtaking is making or about to make a left turn.",
+    "When another driver is trying to pass you from the left.",
+    "When you are on a curve where you cannot see the road ahead for at least 700 feet."
+   ],
+   "correct_idx": 1,
+   "answer": "When the vehicle you are overtaking is making or about to make a left turn.",
+   "quote": "When the vehicle you are overtaking is making or about to make, a left turn.\nOn a street or highway with enough space to allow two or more lanes of moving vehicles to travel\nin each direction.",
+   "chip": "MN § 3.8 Passing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0082",
+   "unit_id": "MN § 3.8",
+   "kind": "recall",
+   "prompt": "When legally passing another vehicle on a two-lane highway with a posted speed limit of 55 mph or higher, what is the correct action regarding speed?",
+   "options": [
+    "You may increase your speed by 15 mph while passing, but only if the road is dry.",
+    "You may temporarily increase your speed by 10 mph while passing.",
+    "You must maintain the posted speed limit at all times, even while passing.",
+    "You may increase your speed by 10 mph only if passing at night."
+   ],
+   "correct_idx": 1,
+   "answer": "You may temporarily increase your speed by 10 mph while passing.",
+   "quote": "However, on two-lane highways with a posted speed limit of 55 mph or higher, the speed limit increases by 10 mph when\nyou are lawfully passing another vehicle in the same direction.",
+   "chip": "MN § 3.8 Passing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0083",
+   "unit_id": "MN § 6.9",
+   "kind": "recall",
+   "prompt": "You are getting out of your car at a gas station. What should you do to protect your vehicle from theft?",
+   "options": [
+    "Lock your doors and take your keys with you.",
+    "Leave the keys in the ignition so you can quickly return.",
+    "Place valuables on the front seat so they are visible.",
+    "Leave the engine running while you go inside the store."
+   ],
+   "correct_idx": 0,
+   "answer": "Lock your doors and take your keys with you.",
+   "quote": "Lock your doors and take your keys with you. Do not leave the vehicle\nrunning or leave the keys in the ignition or inside the vehicle. Do not leave valuables, or anything that\nlooks valuable, inside the vehicle.",
+   "chip": "MN § 6.9 MINNESOTA DRIVER'S MANUAL",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0084",
+   "unit_id": "MN § 5.9",
+   "kind": "recall",
+   "prompt": "What happens to your alcohol concentration if you drink more than one standard drink per hour?",
+   "options": [
+    "Drinking more than one standard drink per hour has no effect on your alcohol concentration.",
+    "Drinking more than one standard drink per hour can increase your alcohol concentration.",
+    "Drinking more than one standard drink per hour can only affect your alcohol concentration if you are under 21.",
+    "Drinking more than one standard drink per hour can decrease your alcohol concentration."
+   ],
+   "correct_idx": 1,
+   "answer": "Drinking more than one standard drink per hour can increase your alcohol concentration.",
+   "quote": "If you consume more than one\nstandard drink per hour, your alcohol concentration will increase. The effects of alcohol vary greatly\namong individuals due to factors such as age, gender, body weight, mood, food intake, metabolism\nand genetics.",
+   "chip": "MN § 5.9 Perception",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0085",
+   "unit_id": "MN § 5.9",
+   "kind": "recall",
+   "prompt": "What is the most effective way to reduce your blood alcohol concentration after drinking?",
+   "options": [
+    "Taking a cold shower to lower alcohol levels quickly.",
+    "Waiting for the body to naturally eliminate the alcohol over time.",
+    "Exercising vigorously to increase the rate of oxidation.",
+    "Drinking coffee to speed up the elimination process."
+   ],
+   "correct_idx": 1,
+   "answer": "Waiting for the body to naturally eliminate the alcohol over time.",
+   "quote": "The only way to reduce your alcohol concentration is to wait. Alcohol is generally eliminated at the rate\nof about one drink per hour, but many factors influence the amount of alcohol that is retained.",
+   "chip": "MN § 5.9 Perception",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0086",
+   "unit_id": "MN § 1.9",
+   "kind": "recall",
+   "prompt": "Under Minnesota law, how many passengers under 20 can a new driver have during the first six months of holding a provisional license, assuming no parent or guardian is present?",
+   "options": [
+    "Up to three passengers under 20 are allowed.",
+    "Only one passenger under 20 is allowed.",
+    "Up to two passengers under 20 are allowed.",
+    "No passengers under 20 are allowed."
+   ],
+   "correct_idx": 1,
+   "answer": "Only one passenger under 20 is allowed.",
+   "quote": "Chapter 1: Your license to drive\nMINNESOTA DRIVER'S MANUAL\nPassenger limitations:\nDuring the first six months, you may have only one passenger under 20 unless accompanied by\na parent or guardian.\nDuring the second six months, you may have no more than three passengers under 20 unless\naccompanied by a parent or guardian.",
+   "chip": "MN § 1.9 Chapter 1 Your license to drive",
+   "section": "license"
+  },
+  {
+   "id": "pm.0087",
+   "unit_id": "MN § 1.9",
+   "kind": "recall",
+   "prompt": "If a teenager in Minnesota is convicted of a crash-related moving violation while driving without a license, what must they do to eventually get a driver's license?",
+   "options": [
+    "They must wait until they are 18, pass the written test for a class D driver's license, and then apply for an instruction permit.",
+    "They can apply for a provisional license immediately after turning 18 without taking any tests, and skip the written test entirely.",
+    "They must wait until they are 18 and then take the road test without needing an instruction permit, even if they haven't passed the written test.",
+    "They can get a license as soon as they turn 17 if they complete a driver education course and avoid any further violations."
+   ],
+   "correct_idx": 0,
+   "answer": "They must wait until they are 18, pass the written test for a class D driver's license, and then apply for an instruction permit.",
+   "quote": "How this law applies to unlicensed teens\nIf you are convicted of a crash-related moving violation or an alcohol/controlled substance-related\nviolation (such as Driving While Impaired, Implied Consent, Open Bottle, or Underage Drinking and\nDriving/Not a Drop Law) while you are driving without a license as a teenager, you cannot get a license,\ninstruction permit or provisional license until you are 18.\nAfter turning 18, you must meet the reinstatement requirements listed on the withdrawal notice(s), pass\nthe written test for a class D driver's license and then apply for a Minnesota instruction permit.",
+   "chip": "MN § 1.9 Chapter 1 Your license to drive",
+   "section": "license"
+  },
+  {
+   "id": "pm.0088",
+   "unit_id": "MN § 1.9",
+   "kind": "recall",
+   "prompt": "If a provisional license holder has their license revoked due to a crash-related moving violation, when can they regain their license?",
+   "options": [
+    "They can regain their license when they turn 18 or after the withdrawal period has ended, whichever is longer.",
+    "They can regain their license after completing a driver education course and receiving approval from the court.",
+    "They can regain their license immediately after the violation is resolved and without any further requirements.",
+    "They can regain their license once they pay the fine for the violation and submit a written apology to the DMV."
+   ],
+   "correct_idx": 0,
+   "answer": "They can regain their license when they turn 18 or after the withdrawal period has ended, whichever is longer.",
+   "quote": "How this law applies to a provisional license holder\nIf you are a provisional license holder whose driving privilege is revoked due to a crash-related moving\nviolation or an alcohol/controlled substance-related violation, you cannot regain a license until age 18\nor until the withdrawal period has concluded, whichever is longer.",
+   "chip": "MN § 1.9 Chapter 1 Your license to drive",
+   "section": "license"
+  },
+  {
+   "id": "pm.0089",
+   "unit_id": "MN § 3.9",
+   "kind": "recall",
+   "prompt": "When parallel parking in Minnesota, how far should your vehicle's wheels closest to the side of the road be from the curb?",
+   "options": [
+    "No more than 12 inches from the curb",
+    "No more than 24 inches from the curb",
+    "No more than 18 inches from the curb",
+    "No more than 30 inches from the curb"
+   ],
+   "correct_idx": 0,
+   "answer": "No more than 12 inches from the curb",
+   "quote": "Parking\nWhen you parallel park, your vehicle's wheels closest to the side of the road should be no more than\n12 inches from the curb. Turn the front wheels toward the curb or shoulder, place the vehicle in park\nand engage the parking brake.",
+   "chip": "MN § 3.9 Backing up",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0090",
+   "unit_id": "MN § 3.9",
+   "kind": "recall",
+   "prompt": "When backing out of a driveway onto a public road, what should a driver do to ensure safety?",
+   "options": [
+    "Back up slowly until the vehicle is fully out of the driveway.",
+    "Back into the nearest traffic lane and drive forward from there.",
+    "Back up across two lanes of traffic to avoid other vehicles.",
+    "Back up while looking only at the rearview mirror and back-up camera."
+   ],
+   "correct_idx": 1,
+   "answer": "Back into the nearest traffic lane and drive forward from there.",
+   "quote": "If you must back out of a driveway onto a public road, back into the nearest lane and drive forward\nfrom there. Never back into or across lanes of traffic unless you are sure it is safe.",
+   "chip": "MN § 3.9 Backing up",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0091",
+   "unit_id": "MN § 3.9",
+   "kind": "recall",
+   "prompt": "When parked on the side of a road, what should a driver do before opening any doors?",
+   "options": [
+    "Check to make sure it is safe and will not interfere with other traffic.",
+    "Open the door immediately to unload passengers quickly.",
+    "Wait for a traffic light to turn green before opening the door.",
+    "Signal other drivers with hand signals before opening the door."
+   ],
+   "correct_idx": 0,
+   "answer": "Check to make sure it is safe and will not interfere with other traffic.",
+   "quote": "Exiting a parked vehicle\nWhen you are stopped or parked on the side of a road, do not open any doors until you have checked to\nmake sure it is safe and will not interfere with other traffic. Look for vehicles, motorcycles, bicyclists and\npedestrians that may be approaching your vehicle.",
+   "chip": "MN § 3.9 Backing up",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0092",
+   "unit_id": "MN § 6.10",
+   "kind": "recall",
+   "prompt": "What is the consequence for being convicted of two or more violations of using a wireless communication device to compose, read, or send messages while driving in Minnesota?",
+   "options": [
+    "You must attend a defensive driving course and receive a warning.",
+    "You will receive a warning and no fine, but your insurance rates may increase.",
+    "You will lose your driver's license for one year and be required to retake the driving test.",
+    "You must pay a $275 fine in addition to the court-specified fine."
+   ],
+   "correct_idx": 3,
+   "answer": "You must pay a $275 fine in addition to the court-specified fine.",
+   "quote": "Using the device in voice-activated or hands-free mode\nIf you are convicted of two or more violations of using a wireless communication device to compose,\nread or send messages while driving, you will be required to pay a $275 fine in addition to the court-specified fine.",
+   "chip": "MN § 6.10 Motorcycles",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0093",
+   "unit_id": "MN § 6.10",
+   "kind": "recall",
+   "prompt": "What must a motorcycle driver in Minnesota have to legally operate a motorcycle on public roads?",
+   "options": [
+    "Insurance that covers damage, loss, or theft of the motorcycle only",
+    "Liability insurance that covers property damage and injuries to other people",
+    "Uninsured driver coverage to protect against other drivers without insurance",
+    "No-fault insurance coverage to cover their own injuries"
+   ],
+   "correct_idx": 1,
+   "answer": "Liability insurance that covers property damage and injuries to other people",
+   "quote": "Motorcycle insurance\nMotorcycle drivers in this state must have liability insurance that covers property damage and injuries\nto other people. No-fault and uninsured driver insurance coverage is optional.",
+   "chip": "MN § 6.10 Motorcycles",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0094",
+   "unit_id": "MN § 5.10",
+   "kind": "recall",
+   "prompt": "Under Minnesota law, what is the lowest alcohol concentration that can lead to a DWI arrest if alcohol caused driving errors?",
+   "options": [
+    "An alcohol concentration of 0.08 percent or higher",
+    "An alcohol concentration of 0.10 percent or higher",
+    "An alcohol concentration as low as 0.04 percent",
+    "An alcohol concentration of 0.15 percent or higher"
+   ],
+   "correct_idx": 2,
+   "answer": "An alcohol concentration as low as 0.04 percent",
+   "quote": "If a law enforcement officer can prove that alcohol caused the driver to commit driving errors, the\ndriver can be arrested for DWI with an alcohol concentration as low as 0.04 percent.\nThis law also applies to the operation of off-road recreational vehicles and motorboats.",
+   "chip": "MN § 5.10 Manual excerpt 11",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0095",
+   "unit_id": "MN § 1.10",
+   "kind": "recall",
+   "prompt": "What must a person under 18 years old do to qualify for an under 21 Class D driver's license in Minnesota?",
+   "options": [
+    "Have held a provisional license for 12 consecutive months with no convictions, but this applies only to those who are 18 or older, not under 18.",
+    "Pay a $3.50 fee when upgrading from a provisional license with no violations, which is only applicable if you are 18 or older and have no violations on your record.",
+    "Certify that they have driven for at least 10 hours under the supervision of a licensed driver who is at least 21 years old.",
+    "Complete six hours of behind-the-wheel driver education before applying for a provisional license, not a Class D license."
+   ],
+   "correct_idx": 2,
+   "answer": "Certify that they have driven for at least 10 hours under the supervision of a licensed driver who is at least 21 years old.",
+   "quote": "If you are under 18, you must certify that you have driven\nfor at least 10 hours under the supervision of a licensed driver who is at least 21 years old. You must\ncomplete an application for a driver's license and pay the fee.",
+   "chip": "MN § 1.10 Chapter 1 Your license to drive",
+   "section": "license"
+  },
+  {
+   "id": "pm.0096",
+   "unit_id": "MN § 3.10",
+   "kind": "recall",
+   "prompt": "You are parking your vehicle uphill on a road with a curb. How should you position your wheels?",
+   "options": [
+    "Turn the wheels toward the shoulder of the road.",
+    "Turn the wheels toward the curb.",
+    "Turn the wheels away from the curb.",
+    "Keep the wheels straight and centered."
+   ],
+   "correct_idx": 2,
+   "answer": "Turn the wheels away from the curb.",
+   "quote": "When the front of a parked\nvehicle points uphill, and\nthere is a curb, wheels\nshould be turned away\nfrom the curb.",
+   "chip": "MN § 3.10 When the front of a parked",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0097",
+   "unit_id": "MN § 6.11",
+   "kind": "recall",
+   "prompt": "When following a firefighting vehicle on an emergency run, which of the following is correct?",
+   "options": [
+    "You may follow within 500 feet if you are a law enforcement officer.",
+    "Only vehicles on official emergency business may follow within 500 feet of a firefighting vehicle.",
+    "You may follow within 500 feet as long as you are not blocking traffic.",
+    "You may follow within 500 feet if you are in a hurry and need to reach your destination quickly."
+   ],
+   "correct_idx": 1,
+   "answer": "Only vehicles on official emergency business may follow within 500 feet of a firefighting vehicle.",
+   "quote": "Following firefighting vehicles\nOnly vehicles on official emergency business are allowed to follow within 500 feet of a firefighting vehicle\non an emergency run. Do not drive over an unprotected fire hose unless directed by a law enforcement\nofficer or fire department official.",
+   "chip": "MN § 6.11 Following Distance",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0098",
+   "unit_id": "MN § 6.11",
+   "kind": "recall",
+   "prompt": "You are driving on a two-way road when an ambulance with flashing red lights and a siren approaches. What must you do?",
+   "options": [
+    "Pull to the left and stop until the ambulance has passed.",
+    "Speed up to get out of the way of the ambulance.",
+    "Pull to the right and stop until the ambulance has passed.",
+    "Continue driving without changing lanes or slowing down."
+   ],
+   "correct_idx": 2,
+   "answer": "Pull to the right and stop until the ambulance has passed.",
+   "quote": "Yield to emergency vehicles\nWhen an emergency vehicle (such as an ambulance, fire truck or police car) with flashing red lights and\nsounding a siren or bell approaches your vehicle on a two-way road, you must pull to the right and stop.\nOn a one-way road, pull to the nearest side and stop.",
+   "chip": "MN § 6.11 Following Distance",
+   "section": "conditions"
+  }
+ ]
+}

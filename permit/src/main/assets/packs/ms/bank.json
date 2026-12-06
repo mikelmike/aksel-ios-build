@@ -1,0 +1,1104 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "ms_driver_handbook",
+ "sections": {
+  "freeway": 2,
+  "laws": 9,
+  "license": 8,
+  "rules": 18,
+  "signs": 5,
+  "vehicle": 5,
+  "conditions": 17
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "MS § 7.0",
+   "kind": "recall",
+   "prompt": "When entering an interstate interchange and unsure of the correct route, what should a driver do before proceeding?",
+   "options": [
+    "Try to enter the interstate immediately and adjust later if needed.",
+    "Continue driving slowly and look for signs while on the interstate.",
+    "Pull off the road and stop to check for the correct route.",
+    "Signal other drivers and proceed cautiously into the nearest ramp."
+   ],
+   "correct_idx": 2,
+   "answer": "Pull off the road and stop to check for the correct route.",
+   "quote": "If you are unsure how to enter the interstate, pull off\nthe road, and stop to check for the correct route.\nDo not proceed until you are sure how to use the ramp.",
+   "chip": "MS § 7.0 ACCIDENTS & BREAKDOWNS",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "MS § 7.0",
+   "kind": "recall",
+   "prompt": "If your vehicle breaks down on an interstate at night, what should you do to ensure your safety?",
+   "options": [
+    "Get out of the vehicle and stand near the side of the road to signal for help, even though it is unsafe to be outside on the interstate.",
+    "Move your vehicle to the extreme right shoulder, leave your lights on, and use your emergency flashers.",
+    "Turn off your lights and sit inside the vehicle with the doors unlocked, which may make it harder for others to see you and assist you.",
+    "Attempt to walk along the interstate to find help, which puts you in danger of being hit by passing vehicles."
+   ],
+   "correct_idx": 1,
+   "answer": "Move your vehicle to the extreme right shoulder, leave your lights on, and use your emergency flashers.",
+   "quote": "ACCIDENTS & BREAKDOWNS\nIf you are involved in an accident or your car breaks down, move your vehicle off the pavement onto\nthe extreme right shoulder or as far to the right as is practical. At night, leave your lights on and use\nyour emergency flashers.\nIf your vehicle breaks down, let others know that you need help by turning on your emergency\nflashers.",
+   "chip": "MS § 7.0 ACCIDENTS & BREAKDOWNS",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "MS § 5.0",
+   "kind": "recall",
+   "prompt": "If you are involved in an accident and are too injured to report it immediately, who can make the report on your behalf?",
+   "options": [
+    "Only the police can make the report.",
+    "The nearest hospital staff must make the report.",
+    "Any one of your passengers may do so.",
+    "You must wait until you are no longer injured to report it."
+   ],
+   "correct_idx": 2,
+   "answer": "Any one of your passengers may do so.",
+   "quote": "If you are injured so\nbadly that you cannot make an immediate report, any one of your passengers may do so.\nThese reports are confidential.",
+   "chip": "MS § 5.0 IN CASE OF AN ACCIDENT",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "MS § 1.0",
+   "kind": "recall",
+   "prompt": "Under Mississippi law, what is required to legally operate a motor vehicle on a street or highway?",
+   "options": [
+    "A valid Driver's License or proof of insurance",
+    "A valid Driver's License or Learner's Permit",
+    "A valid Learner's Permit and a licensed driver in the vehicle",
+    "A valid Driver's License and a parent in the vehicle"
+   ],
+   "correct_idx": 1,
+   "answer": "A valid Driver's License or Learner's Permit",
+   "quote": "LICENSE REQUIREMENTS\nUnder the laws of Mississippi, you must have a valid Driver's License or Learner's\nPermit to operate any motor vehicle (except road and farm equipment) on streets or\nhighways. Driving without a valid Driver's License or Learner's Permit is illegal, even if\nyou are accompanied by a parent or licensed driver.",
+   "chip": "MS § 1.0 MISSISSIPPI DEPARTMENT OF PUBLIC SAFETY COMMISSIONER",
+   "section": "license"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "MS § 3.0",
+   "kind": "recall",
+   "prompt": "When a driver is taking the computerized exam for a Mississippi driver's license, what is one of the requirements they must pass?",
+   "options": [
+    "A driving test with a licensed instructor",
+    "A multiple-choice question test",
+    "A vision test with a certified optometrist",
+    "A written essay on traffic laws"
+   ],
+   "correct_idx": 1,
+   "answer": "A multiple-choice question test",
+   "quote": "computerized exam- a multiple-choice question test you must pass as one of the\nrequirements for a Mississippi driver's license",
+   "chip": "MS § 3.0 COMPUTERIZED EXAM",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "MS § 2.0",
+   "kind": "recall",
+   "prompt": "What must you do when you see this sign?",
+   "options": [
+    "You must drive through the intersection without stopping.",
+    "You must stop and wait for the green light.",
+    "You must let other vehicles on the roadway have the right-of-way.",
+    "You must turn right immediately."
+   ],
+   "correct_idx": 2,
+   "answer": "You must let other vehicles on the roadway have the right-of-way.",
+   "quote": "The YIELD right-of-way sign is an\nequilateral\ntriangle. It means\nyou MUST let\nother vehicles on\nthe roadway have\nthe right-of-way.\nREGULATORY SIGNS",
+   "chip": "MS § 2.0 STANDARD SHAPES AND COLORS",
+   "section": "signs",
+   "image": "sign_yield.png"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "MS § 2.0",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'NO LEFT TURNS' at an intersection. What must you do?",
+   "options": [
+    "You may make a left turn if the light is green.",
+    "You may make a left turn if there is no traffic.",
+    "You must not make a left turn at this intersection.",
+    "You may make a left turn if you are in a hurry."
+   ],
+   "correct_idx": 2,
+   "answer": "You must not make a left turn at this intersection.",
+   "quote": "This sign means\nno LEFT turns\nare allowed at\nthis intersection.",
+   "chip": "MS § 2.0 STANDARD SHAPES AND COLORS",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "MS § 8.0",
+   "kind": "recall",
+   "prompt": "What is the correct limit on the number of spotlights and auxiliary lights a vehicle may have in Mississippi?",
+   "options": [
+    "A vehicle may have no more than two spotlights and no more than three auxiliary lights.",
+    "A vehicle may have no more than one spotlight and no more than five auxiliary lights.",
+    "A vehicle may have no more than three spotlights and no more than three auxiliary lights.",
+    "A vehicle may have no more than one spotlight and no more than three auxiliary lights."
+   ],
+   "correct_idx": 3,
+   "answer": "A vehicle may have no more than one spotlight and no more than three auxiliary lights.",
+   "quote": "In addition to two headlights, your vehicle may have no more than one spotlight and no more than\nthree auxiliary lights. It is against the law for any of these lights to be either red or blue.",
+   "chip": "MS § 8.0 BRAKES",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "MS § 6.1",
+   "kind": "recall",
+   "prompt": "Under what condition would a person be ineligible to obtain a driver's permit in Mississippi?",
+   "options": [
+    "You have a valid driver's license from another state.",
+    "You have a physical or mental condition incompatible with safe driving.",
+    "You have been convicted of a traffic violation within the past year.",
+    "You have not completed a high school diploma."
+   ],
+   "correct_idx": 1,
+   "answer": "You have a physical or mental condition incompatible with safe driving.",
+   "quote": "You have a physical or mental\ncondition incompatible with safe\ndriving.\nYou have been adjudged insane.",
+   "chip": "MS § 6.1 Mississippi driver's license if any of",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "MS § 6.1",
+   "kind": "recall",
+   "prompt": "Under what condition is a person exempt from needing a Mississippi driver's license?",
+   "options": [
+    "They are operating a vehicle belonging to the United States Armed Services.",
+    "They are a non-resident under sixteen with a valid out-of-state license.",
+    "They are operating a farm tractor on private property only.",
+    "They are under sixteen and have held a Learner's Permit for one year."
+   ],
+   "correct_idx": 0,
+   "answer": "They are operating a vehicle belonging to the United States Armed Services.",
+   "quote": "You are exempt from having a\nMississippi driver's license if any of\nthe following is true:\n\nYou are operating any vehicle\nbelonging to a branch of the\nUnited States Armed Services.",
+   "chip": "MS § 6.1 Mississippi driver's license if any of",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "MS § 5.1",
+   "kind": "recall",
+   "prompt": "What is the minimum amount of liability insurance required in Mississippi for property damage caused to others in a single accident?",
+   "options": [
+    "The minimum amount is $25,000 for property damage of others in any single accident.",
+    "The minimum amount is $50,000 for property damage of others in any single accident.",
+    "The minimum amount is $25,000 for property damage of the driver's own vehicle in any single accident.",
+    "The minimum amount is $100,000 for property damage of others in any single accident."
+   ],
+   "correct_idx": 0,
+   "answer": "The minimum amount is $25,000 for property damage of others in any single accident.",
+   "quote": "MINIMUM INSURANCE AMOUNTS\n$25,000 single person, single vehicle accident\n$50,000 two or more people, single vehicle accident\n$25,000 property damage of others in any single accident",
+   "chip": "MS § 5.1 MINIMUM INSURANCE AMOUNTS",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "MS § 5.1",
+   "kind": "recall",
+   "prompt": "If a driver in Mississippi is involved in an accident and wants to avoid having their permit suspended, which of the following actions must they take?",
+   "options": [
+    "Provide a certificate of deposit or securities valued at $10,000.00.",
+    "Show that they had an adequate insurance policy in effect at the time of the accident.",
+    "Deposit cash in an amount judged sufficient by the department to pay all damages.",
+    "Submit a Certificate of Self-Insurance for a fleet of 10 vehicles."
+   ],
+   "correct_idx": 1,
+   "answer": "Show that they had an adequate insurance policy in effect at the time of the accident.",
+   "quote": "To avoid suspension you must:\nShow that you had an adequate insurance policy in effect at the time of the accident; or\nShow that you have either a certificate of deposit or securities valuing $15,000.00; or\nShow that you have a Certificate of Self-Insurance supplemented by an agreement to pay the\nsame judgments in the same amounts as you would have had to pay under an owner's insurance\npolicy.",
+   "chip": "MS § 5.1 MINIMUM INSURANCE AMOUNTS",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "MS § 1.1",
+   "kind": "recall",
+   "prompt": "When renewing a driver's license in Mississippi, which document is required as proof of identity?",
+   "options": [
+    "Original Permanent Resident Card",
+    "Valid immigration papers without a passport",
+    "Birth certificate translated by a university",
+    "Photocopy of Permanent Resident Card"
+   ],
+   "correct_idx": 0,
+   "answer": "Original Permanent Resident Card",
+   "quote": "For RENEWALS, you must\npresent:\noriginal Permanent Resident Card\n(no photocopies allowed)\nOR\nvalid immigration papers + passport\nOR\nI-94 + passport\nAND\ndriver's license or identification card\nFor non-citizens, their regular license or identification card will be valid for four years\nor until your legal status expiration date [if less than four years away].",
+   "chip": "MS § 1.1 Manual excerpt 2",
+   "section": "license"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "MS § 1.1",
+   "kind": "recall",
+   "prompt": "If a Mississippi driver's license expires while the holder is out-of-state due to military service, what is the correct procedure for renewing the license?",
+   "options": [
+    "The license may be renewed at any time within ninety days of being discharged from military service or upon returning to the state, provided proof of service and return is submitted by affidavit.",
+    "The license can only be renewed if the holder pays a delinquent fee and passes a driving examination, and this must be done within thirty days of returning to the state.",
+    "The license must be renewed immediately upon returning to Mississippi, regardless of when it expired, and a delinquent fee must be paid even if the holder provides proof of military service.",
+    "The license must be renewed within thirty days of discharge from military service, or the holder will be ineligible for renewal, and no proof of service is required if the license was expired for less than six months."
+   ],
+   "correct_idx": 0,
+   "answer": "The license may be renewed at any time within ninety days of being discharged from military service or upon returning to the state, provided proof of service and return is submitted by affidavit.",
+   "quote": "If you are out-of-state due to military service at the time your valid license expires, you may renew the\nlicense at any time within ninety days of being discharged from military service or upon returning to\nthe state.\nYou must provide proof of your military service and of your discharge or return to the state by\naffidavit.",
+   "chip": "MS § 1.1 Manual excerpt 2",
+   "section": "license"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "MS § 1.1",
+   "kind": "recall",
+   "prompt": "Which of the following is a requirement for a non-citizen to obtain a regular driver's license in Mississippi?",
+   "options": [
+    "Paying a higher fee than citizens for the license application is required for non-citizens who do not have a valid immigration status",
+    "Having Permanent Resident/Green Card status or valid immigration papers showing legally permitted stay in the U.S.",
+    "Completing a driver's education course in Mississippi is mandatory for all new drivers, regardless of citizenship status",
+    "Providing a social security card and proof of U.S. citizenship is required for all applicants, including non-citizens"
+   ],
+   "correct_idx": 1,
+   "answer": "Having Permanent Resident/Green Card status or valid immigration papers showing legally permitted stay in the U.S.",
+   "quote": "To obtain a Regular Driver's License, you must have a\nPermanent Resident/Green Card status with the Immigration/Homeland Security Department OR\nvalid immigration papers indicating your legally permitted length of stay in the United States.",
+   "chip": "MS § 1.1 Manual excerpt 2",
+   "section": "license"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "MS § 3.1",
+   "kind": "recall",
+   "prompt": "You see a broken yellow line next to a solid yellow line on a two-lane road. If the broken line is closest to your lane, what may you do?",
+   "options": [
+    "You may pass with caution.",
+    "Passing is not allowed under any circumstances.",
+    "You must stop before passing.",
+    "You may only pass if the road is clear."
+   ],
+   "correct_idx": 0,
+   "answer": "You may pass with caution.",
+   "quote": "If the broken line is closest\nto your lane, you may pass\nwith caution. If the solid\nline is closest to your lane,\npassing is forbidden.",
+   "chip": "MS § 3.1 REMEMBER",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "MS § 3.1",
+   "kind": "recall",
+   "prompt": "When may a driver legally cross a broken yellow line on a highway?",
+   "options": [
+    "When the road has no other lane markings and it is assumed to be safe to cross",
+    "Only when passing another vehicle and it is safe to do so",
+    "To make a quick turn without signaling and without checking for oncoming traffic",
+    "At any time to change lanes for convenience even if it is not safe"
+   ],
+   "correct_idx": 1,
+   "answer": "Only when passing another vehicle and it is safe to do so",
+   "quote": "Crossing into the\noncoming lane is\npermissible ONLY for\npassing and only when it\nis safe to pass.",
+   "chip": "MS § 3.1 REMEMBER",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "MS § 2.1",
+   "kind": "recall",
+   "prompt": "You see a sign that says 'WORKERS AHEAD' with an orange background. What should you do next?",
+   "options": [
+    "Tailgate the vehicle in front of you to move through faster.",
+    "Reduce your speed and be prepared to stop suddenly.",
+    "Increase your speed to clear the area quickly.",
+    "Ignore the sign and continue at the same speed."
+   ],
+   "correct_idx": 1,
+   "answer": "Reduce your speed and be prepared to stop suddenly.",
+   "quote": "Give construction workers a \"brake.\" Reduce your speed in work zones and be\nprepared to stop suddenly. Do not tailgate in work zones.",
+   "chip": "MS § 2.1 North, toward Hattiesburg",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "MS § 8.1",
+   "kind": "recall",
+   "prompt": "Under Mississippi law, what modification to a vehicle's fenders would make it illegal to drive on the state's streets or highways?",
+   "options": [
+    "Raising the rear fender four or more inches above the front fender",
+    "Keeping both fenders at the same height",
+    "Raising the front fender four or more inches above the rear fender",
+    "Lowering the front fender two inches below the rear fender"
+   ],
+   "correct_idx": 2,
+   "answer": "Raising the front fender four or more inches above the rear fender",
+   "quote": "SQUATTED VEHICLE LAW\nIt shall be unlawful for any person to drive a passenger motor vehicle on the streets or\nhighways of Mississippi if, by alteration of the suspension, frame or chassis, the height of\nthe front fender is raised four or more inches greater than the height of the rear fender.",
+   "chip": "MS § 8.1 SQUATTED VEHICLE LAW",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "MS § 6.2",
+   "kind": "recall",
+   "prompt": "What must a person under 18 who is married provide instead of a School Certification of Attendance when applying for a driver's permit in Mississippi?",
+   "options": [
+    "A certified birth certificate",
+    "A marriage license",
+    "A notarized parent signature",
+    "A Driver's Education completion form"
+   ],
+   "correct_idx": 1,
+   "answer": "A marriage license",
+   "quote": "If you are\nunder eighteen years old and are married, you\nmay show a marriage license instead of a School\nCertification of Attendance.\nDRIVER'S EDUCATION\nBeginning July 1, 2027, you must provide signed\ndocumentation showing the completion of a\nDriver's Education and Training Program certified\nthe State Board of Education or the Department of\nPublic Safety.",
+   "chip": "MS § 6.2 CERTIFIED BIRTH CERTIFICATE",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "MS § 6.2",
+   "kind": "recall",
+   "prompt": "Which of the following is a requirement for taking the Mississippi driver's permit exam before July 1, 2027?",
+   "options": [
+    "Providing a notarized statement from a licensed mechanic about your vehicle's condition is not a requirement for the permit exam.",
+    "Passing a written exam on the rules of the road in another state is not a prerequisite for the Mississippi permit exam.",
+    "Submitting a certified Driver's Education course completion certificate is not required before July 1, 2027, as it becomes a requirement after that date.",
+    "Providing an affidavit from a parent, teacher, or guardian certifying that they have witnessed you operate a motor vehicle for at least fifty hours."
+   ],
+   "correct_idx": 3,
+   "answer": "Providing an affidavit from a parent, teacher, or guardian certifying that they have witnessed you operate a motor vehicle for at least fifty hours.",
+   "quote": "THE EXAMINATION\nBefore you can be issued an original Mississippi driver's license, you must meet three\nrequirements: pass the Vision Exam, pass the Computerized Exam, and provide the Affidavit\nfrom a parent, teacher, or guardian certifying that he or she has witnessed you operate a\nmotor vehicle for at least fifty hours and attesting to your proficiency in the proper and safe\noperation of a motor vehicle.",
+   "chip": "MS § 6.2 CERTIFIED BIRTH CERTIFICATE",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "MS § 5.2",
+   "kind": "recall",
+   "prompt": "Under Mississippi law, what is a direct consequence of driving while under the influence of medical cannabis?",
+   "options": [
+    "It is only a violation if the driver has a prior DUI conviction.",
+    "It is only a violation if the driver is under the age of 21.",
+    "It is only a violation if the driver is smoking the cannabis while driving.",
+    "It is a violation of Mississippi's laws and can result in arrest."
+   ],
+   "correct_idx": 3,
+   "answer": "It is a violation of Mississippi's laws and can result in arrest.",
+   "quote": "Smoking medical cannabis in a motor vehicle or operating or being in actual physical control of any\nmotor vehicle while under the influence is a violation of Mississippi's laws and can result in arrest.\nDriving under the influence of any drug - including medical cannabis and other prescription drugs -\nimpairs a driver's ability to operate a motor vehicle and can result in arrest.",
+   "chip": "MS § 5.2 DRIVING UNDER THE INFLUENCE & IMPLIED CONSENT",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "MS § 1.2",
+   "kind": "recall",
+   "prompt": "What is a requirement for being eligible to obtain a license to drive a school bus in Mississippi?",
+   "options": [
+    "You must pass a special driving test for school buses.",
+    "You must complete a driver education course.",
+    "You must be at least twenty-one years old.",
+    "You must have a valid commercial driver's license."
+   ],
+   "correct_idx": 2,
+   "answer": "You must be at least twenty-one years old.",
+   "quote": "You must be at least twenty-one years old\nbefore you are eligible for a license to drive a\nschool bus per the Mississippi Department of\nEducation.\nRESTRICTIONS",
+   "chip": "MS § 1.2 Motorcycles",
+   "section": "license"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "MS § 3.2",
+   "kind": "recall",
+   "prompt": "You are driving in a lane marked with a two-headed arrow pointing both straight and to the left. What must you do if you are in this lane?",
+   "options": [
+    "You must continue straight only.",
+    "You must not make any turn.",
+    "You may continue straight or turn left.",
+    "You must turn left only."
+   ],
+   "correct_idx": 2,
+   "answer": "You may continue straight or turn left.",
+   "quote": "A two-headed\narrow that\npoints both\nstraight AND to\nthe left means\nthat you may\ncontinue\nstraight OR\nturn to the left\nif you travel in\nthis lane.",
+   "chip": "MS § 3.2 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "MS § 3.2",
+   "kind": "recall",
+   "prompt": "When approaching a double white line on the road, what must a driver do according to the rules?",
+   "options": [
+    "You may cross the double white line at any time as long as there is no oncoming traffic.",
+    "You may cross the double white line only if there is a traffic signal indicating it is safe.",
+    "You must not cross the double white line unless it is safe and necessary to do so.",
+    "You must always stop before crossing the double white line, regardless of traffic conditions."
+   ],
+   "correct_idx": 2,
+   "answer": "You must not cross the double white line unless it is safe and necessary to do so.",
+   "quote": "TRAFFIC SIGNS AND SIGNALS\nYou must be able to recognize and obey traffic signs and signals. The U.S.",
+   "chip": "MS § 3.2 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "MS § 2.2",
+   "kind": "recall",
+   "prompt": "What should a driver do when they see a round yellow sign with a black 'cross buck' and two R's ahead on the road?",
+   "options": [
+    "Speed up to clear the crossing quickly.",
+    "Ignore the sign since it only applies to commercial vehicles.",
+    "Look, listen, and slow down because you may have to stop.",
+    "Change lanes to avoid the railroad tracks."
+   ],
+   "correct_idx": 2,
+   "answer": "Look, listen, and slow down because you may have to stop.",
+   "quote": "It tells you to look, listen,\nand slow down because you may\nhave to stop.\nThis white \"cross buck\" sign is\nposted at most railroad crossings.",
+   "chip": "MS § 2.2 SLOW-MOVING VEHICLES",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "MS § 2.2",
+   "kind": "recall",
+   "prompt": "When approaching a slow-moving vehicle on a rural highway, what should a driver do?",
+   "options": [
+    "Use caution and ensure it is safe before passing.",
+    "Honk repeatedly to signal the slow-moving vehicle to move aside.",
+    "Assume the driver of the slow-moving vehicle will move out of the way.",
+    "Speed up to pass quickly and avoid delays."
+   ],
+   "correct_idx": 0,
+   "answer": "Use caution and ensure it is safe before passing.",
+   "quote": "Use caution when\napproaching a slow-moving vehicle and be sure it is safe before you pass.\nFarm machinery--Watch for tractors, combines, and other farm equipment moving across the road and\ntraveling on state highways in rural areas.",
+   "chip": "MS § 2.2 SLOW-MOVING VEHICLES",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "MS § 8.2",
+   "kind": "recall",
+   "prompt": "Under what condition is farm machinery exempt from size, weight, and height limitations on state highways in Mississippi?",
+   "options": [
+    "When operated at night on any state highway",
+    "When operated on interstate highways within fifty miles of the point of origin",
+    "When operated during daylight hours within fifty miles of the point of origin",
+    "When operated during daylight hours more than fifty miles from the point of origin"
+   ],
+   "correct_idx": 2,
+   "answer": "When operated during daylight hours within fifty miles of the point of origin",
+   "quote": "EXEMPTIONS TO SIZE REGULATIONS\nFarm machinery is exempt from size, weight, and height limitations when operated during daylight\nhours on any state highway within fifty miles of the point of origin. Farm machinery cannot be moved\non interstate highways.",
+   "chip": "MS § 8.2 EXEMPTIONS TO SIZE REGULATIONS",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "MS § 8.2",
+   "kind": "recall",
+   "prompt": "When driving a truck on a roadway outside business or residential districts, how far must you stay from other trucks except when passing?",
+   "options": [
+    "You must stay at least five hundred feet away from other trucks.",
+    "You must maintain a distance of one hundred feet from other trucks.",
+    "You must not follow within three hundred feet of other trucks.",
+    "You must keep a minimum distance of two hundred feet from other trucks."
+   ],
+   "correct_idx": 2,
+   "answer": "You must not follow within three hundred feet of other trucks.",
+   "quote": "FOLLOWING DISTANCE\nIf you are driving a truck, truck-trailer, or other similar vehicle on a roadway outside business or\nresidential districts, you must not follow within three hundred feet of other trucks except when you\nare attempting to pass.",
+   "chip": "MS § 8.2 EXEMPTIONS TO SIZE REGULATIONS",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "MS § 8.2",
+   "kind": "recall",
+   "prompt": "Under Mississippi law, when must a driver use a tarpaulin and sideboards to secure a load in an open-topped vehicle?",
+   "options": [
+    "When the load reaches within six inches or fewer of the top of the bed",
+    "When the load is covered with plastic wrap instead of a tarpaulin",
+    "When the vehicle is carrying only liquids in sealed containers",
+    "When the vehicle is being driven on a private road"
+   ],
+   "correct_idx": 0,
+   "answer": "When the load reaches within six inches or fewer of the top of the bed",
+   "quote": "If you are driving a truck, truck-trailer, or any other open-topped vehicle on a highway or interstate in\nMississippi; or you are carrying sand, dirt, gravel, rocks, or any similar material; or your load reaches\nwithin six inches or fewer of the top of the bed, then you must:\nuse a tarpaulin, canvas, or other cover to contain the load, AND\nuse four, six-inch sideboards, one attached to the front, one to the back,\nand one to each side of the body.",
+   "chip": "MS § 8.2 EXEMPTIONS TO SIZE REGULATIONS",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "MS § 6.3",
+   "kind": "recall",
+   "prompt": "What should a driver do if another vehicle suddenly pulls out into their lane?",
+   "options": [
+    "Stop immediately and wait for the other vehicle to move.",
+    "Honk and continue at the same speed.",
+    "Speed up to pass quickly.",
+    "Get out of the way if possible."
+   ],
+   "correct_idx": 3,
+   "answer": "Get out of the way if possible.",
+   "quote": "Reckless drivers: Get out of their way if possible.",
+   "chip": "MS § 6.3 Fatigue",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "MS § 5.3",
+   "kind": "recall",
+   "prompt": "What is the minimum jail time for a person convicted of a third DUI offense within five years in Mississippi?",
+   "options": [
+    "Not less than 5 days",
+    "Not less than 2 years",
+    "Not less than 1 year",
+    "Not less than 6 months"
+   ],
+   "correct_idx": 2,
+   "answer": "Not less than 1 year",
+   "quote": "DUI--Third Offense within five\nyears (Felony)\n$2,000 - $5,000 Not less than 1\nyear, nor more\nthan 5 years,\ncustody of MDOC\nThe full period of the person's sentence, and\nupon release from incarceration, the person\nwill be eligible for only an interlock-restricted\nlicense for three years.",
+   "chip": "MS § 5.3 DUI--First Offense",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "MS § 1.3",
+   "kind": "recall",
+   "prompt": "What must a driver do when applying for a motorcycle endorsement in Mississippi?",
+   "options": [
+    "Attend a motorcycle safety course before the test.",
+    "Submit a completed application form and pay a $50 fee.",
+    "Advise the examiner so that the proper test will be administered.",
+    "Provide proof of at least two years of motorcycle experience."
+   ],
+   "correct_idx": 2,
+   "answer": "Advise the examiner so that the proper test will be administered.",
+   "quote": "When applying for a motorcycle endorsement,\nadvise the examiner so that the proper test will\nbe administered.",
+   "chip": "MS § 1.3 To receive the Motorcycle Endorsement, you",
+   "section": "license"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "MS § 1.3",
+   "kind": "recall",
+   "prompt": "If a person is sixteen years old when they begin the application process for a motorcycle endorsement in Mississippi, what type of permit will they be issued?",
+   "options": [
+    "A Temporary Permit",
+    "A Learner's Permit",
+    "A Full Motorcycle License",
+    "An Intermediate Permit"
+   ],
+   "correct_idx": 1,
+   "answer": "A Learner's Permit",
+   "quote": "OR\nYou have reached the age of seventeen or older, regardless of previous permits or licenses held.\nOR\nYou have held an out-of-state driver's license for at least six months.",
+   "chip": "MS § 1.3 To receive the Motorcycle Endorsement, you",
+   "section": "license"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "MS § 3.3",
+   "kind": "recall",
+   "prompt": "You see a sign showing Hattiesburg is 3 miles ahead and Jackson is 93 miles ahead. What does this sign primarily indicate?",
+   "options": [
+    "The direction to take for an upcoming exit",
+    "The location of the nearest gas station",
+    "The speed limit for the upcoming road segment",
+    "The distance to towns and cities along the route"
+   ],
+   "correct_idx": 3,
+   "answer": "The distance to towns and cities along the route",
+   "quote": "DESTINATION, DIRECTION, and DISTANCE MARKERS\nThese signs indicate travel distance to towns and cities.\nFor example, from the sign on the right, Hattiesburg is 3 miles ahead while Jackson\nis 93 miles ahead.",
+   "chip": "MS § 3.3 TRAVEL IN THE DIRECTION OF",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "MS § 6.4",
+   "kind": "recall",
+   "prompt": "Which action is allowed for a driver while operating a motor vehicle on a public highway?",
+   "options": [
+    "Texting on a cellphone while driving",
+    "Using a hand-held mobile telephone to post to a social networking site",
+    "Using a hands-free device to make a phone call",
+    "Reading a text message on a hand-held mobile telephone"
+   ],
+   "correct_idx": 2,
+   "answer": "Using a hands-free device to make a phone call",
+   "quote": "A hands-free device is recommended.\nTexting on your cellphone while driving is not allowed.\nWriting, sending or reading text messages is not allowed.",
+   "chip": "MS § 6.4 While Driving Long Distances",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "MS § 6.4",
+   "kind": "recall",
+   "prompt": "While driving long distances in Mississippi, which of the following actions is allowed when using a voice-operated or hands-free device?",
+   "options": [
+    "Using a voice-operated device to read a traffic alert while driving.",
+    "Reading a text message using a voice-operated device without using either hand.",
+    "Sending a text message using only one hand to operate the device.",
+    "Manually typing a text message while driving on a long-distance trip."
+   ],
+   "correct_idx": 1,
+   "answer": "Reading a text message using a voice-operated device without using either hand.",
+   "quote": "Voice operated or hands-free device- a device that allows the user to write, send, or read\na text message without the use of either hand except to activate, deactivate, or initiate a\nfeature or function.",
+   "chip": "MS § 6.4 While Driving Long Distances",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "MS § 5.4",
+   "kind": "recall",
+   "prompt": "Under Mississippi law, which of the following actions is considered unlawful when disposing of solid waste?",
+   "options": [
+    "Dumping solid waste into a state waterway from a boat",
+    "Throwing solid waste from a motor vehicle onto a public highway",
+    "Disposing of solid waste in a container provided on private property with the owner's consent",
+    "Leaving solid waste on a public park bench that is not designated for waste"
+   ],
+   "correct_idx": 1,
+   "answer": "Throwing solid waste from a motor vehicle onto a public highway",
+   "quote": "When solid waste is thrown or discarded from a motor vehicle, the\noperator or owner of the motor vehicle, or both, shall be deemed in violation.\nIn or on any waters of the state.",
+   "chip": "MS § 5.4 LITTERING",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "MS § 3.4",
+   "kind": "recall",
+   "prompt": "When you see a blue Emergency Notification System (ENS) sign at a railroad crossing, what is one specific situation you can report using the information on the sign?",
+   "options": [
+    "A pedestrian walking on the sidewalk near the crossing",
+    "A broken traffic light near the crossing",
+    "A construction crew working on the road ahead",
+    "A disabled vehicle blocking the railroad tracks at the crossing"
+   ],
+   "correct_idx": 3,
+   "answer": "A disabled vehicle blocking the railroad tracks at the crossing",
+   "quote": "disabled cars, trucks, or other vehicles blocking the\nrailroad tracks at the crossings",
+   "chip": "MS § 3.4 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "MS § 3.4",
+   "kind": "recall",
+   "prompt": "What should a driver do if they are stopped at a railroad crossing and the gates are still lowered?",
+   "options": [
+    "It is legal to drive around the lowered gates if you are certain no train is approaching and you can see both directions clearly.",
+    "You may proceed immediately if a traffic officer is not present, as long as you believe it is safe to do so.",
+    "Shifting gears while crossing the tracks can help you move more quickly if you are confident there is no oncoming train.",
+    "Wait until all tracks are clear, any gates are raised, and lights no longer flash before proceeding."
+   ],
+   "correct_idx": 3,
+   "answer": "Wait until all tracks are clear, any gates are raised, and lights no longer flash before proceeding.",
+   "quote": "You must remain stopped until all tracks are\nclear, any gates are raised, and lights no longer\nflash. It is against the law to drive around\nany lowered gates at a crossing.",
+   "chip": "MS § 3.4 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "MS § 6.5",
+   "kind": "recall",
+   "prompt": "When approaching a railroad crossing with flashing lights, which type of vehicle must stop even if the gates are not yet raised?",
+   "options": [
+    "A private car with no passengers",
+    "A school bus carrying even one child",
+    "A vehicle carrying non-hazardous cargo",
+    "A delivery truck with a full load"
+   ],
+   "correct_idx": 1,
+   "answer": "A school bus carrying even one child",
+   "quote": "Regardless of signage and whether lights are flashing, the following MUST STOP at\nALL RAILROAD CROSSINGS: a SCHOOL BUS carrying even one child, a VEHICLE FOR\nHIRE carrying passengers, or a vehicle carrying EXPLOSIVES OR FLAMMABLE\nLIQUIDS.",
+   "chip": "MS § 6.5 Railroad Crossings",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "MS § 6.5",
+   "kind": "recall",
+   "prompt": "When approaching a railroad crossing with more than one track, under what condition must all drivers stop within fifty to ten feet of the outer rail?",
+   "options": [
+    "When the railroad crossing has no stop sign or flashing lights",
+    "If you see a flashing electric signal or a lowered crossing gate",
+    "If the train is more than a mile away and not visible",
+    "Only if there is a flag person present and no train is approaching"
+   ],
+   "correct_idx": 1,
+   "answer": "If you see a flashing electric signal or a lowered crossing gate",
+   "quote": "ALL drivers must ALWAYS STOP WITHIN fifty\nto ten feet of the outer rail of any railroad\ncrossing when you see ANY of the following:\na lowered crossing gate, a flashing\nelectric signal, a posted STOP sign,\na flag person giving you a signal, or\na rapidly approaching train.",
+   "chip": "MS § 6.5 Railroad Crossings",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "MS § 5.5",
+   "kind": "recall",
+   "prompt": "What should a driver do if they have questions about the rules for using the Parkway?",
+   "options": [
+    "Use firearms for self-defense if needed.",
+    "Throw debris from the vehicle to clear the road.",
+    "Contact a Park Ranger for clarification.",
+    "Ignore the signs and make their own decisions."
+   ],
+   "correct_idx": 2,
+   "answer": "Contact a Park Ranger for clarification.",
+   "quote": "If you have any doubts about any regulation governing the use of the Parkway, do not hesitate to\ncontact a Park Ranger. Remember that if you violate any laws while on the roadway or while using\nany of the Parkway's facilities, you will be tried in a federal court.",
+   "chip": "MS § 5.5 APPENDIX B The Natchez Trace",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "MS § 5.5",
+   "kind": "recall",
+   "prompt": "If you are driving on the Natchez Trace Parkway and need to report an emergency, what should you do first?",
+   "options": [
+    "Report the incident to the nearest Ranger or call 1-800-300-PARK (7275).",
+    "Contact the Superintendent of the Natchez Trace Parkway directly.",
+    "Use your phone to call 911 and ask for a Ranger.",
+    "Drive to the nearest town and ask for help from local authorities."
+   ],
+   "correct_idx": 0,
+   "answer": "Report the incident to the nearest Ranger or call 1-800-300-PARK (7275).",
+   "quote": "Report all accidents, fires, or other emergencies to the nearest\nRanger or call 1-800-300-PARK (7275).\nIf you cannot locate the number and need assistance, dial \"0\" for the operator and ask to be\nconnected to the nearest Natchez Trace Park Ranger.",
+   "chip": "MS § 5.5 APPENDIX B The Natchez Trace",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "MS § 3.5",
+   "kind": "recall",
+   "prompt": "You are in a lane with a green arrow pointing left. What may you do?",
+   "options": [
+    "You may turn left only if the way is clear.",
+    "You must stop and wait for the light to change.",
+    "You may turn left from the turn lane.",
+    "You may continue straight through the intersection."
+   ],
+   "correct_idx": 2,
+   "answer": "You may turn left from the turn lane.",
+   "quote": "GREEN ARROW: You may turn\nleft from turn lane.\n+\nRED LIGHT: You may NOT\ncontinue straight through the\nintersection.",
+   "chip": "MS § 3.5 A GREEN ARROW means you",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "MS § 3.5",
+   "kind": "recall",
+   "prompt": "You approach an intersection where the traffic light is malfunctioning and shows flashing yellow lights. What should you do?",
+   "options": [
+    "Continue through the intersection without slowing down.",
+    "Stop completely and proceed with caution.",
+    "Yield to oncoming traffic and proceed immediately.",
+    "Slow down and exercise caution before crossing the intersection."
+   ],
+   "correct_idx": 3,
+   "answer": "Slow down and exercise caution before crossing the intersection.",
+   "quote": "If you approach a\nmalfunctioning traffic\nlight with FLASHING\n\nYELLOW LIGHTS, you\nshould SLOW DOWN\nand exercise caution\nbefore crossing the\nintersection.",
+   "chip": "MS § 3.5 A GREEN ARROW means you",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "MS § 6.6",
+   "kind": "recall",
+   "prompt": "When driving at night in fog, what type of headlights should you use?",
+   "options": [
+    "Use high beams to see farther ahead in the fog.",
+    "Turn off your headlights to avoid glare from other drivers.",
+    "Switch between high and low beams frequently to improve visibility.",
+    "Use the lower beam to maintain visibility and avoid blinding others."
+   ],
+   "correct_idx": 3,
+   "answer": "Use the lower beam to maintain visibility and avoid blinding others.",
+   "quote": "Using high beams while driving in fog reduces visibility.",
+   "chip": "MS § 6.6 DRIVING AT NIGHT",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "MS § 6.6",
+   "kind": "recall",
+   "prompt": "What should a driver do when approaching another vehicle within 500 feet at night?",
+   "options": [
+    "Use sunglasses to help see better in the bright headlights.",
+    "Turn off headlights to reduce glare for the oncoming vehicle.",
+    "Use low beams to avoid blinding the other driver.",
+    "Switch to high beams to improve visibility for both drivers."
+   ],
+   "correct_idx": 2,
+   "answer": "Use low beams to avoid blinding the other driver.",
+   "quote": "You are required by law to use your low beams when you approach within five hundred feet of an\noncoming vehicle or when you are following within five hundred feet of another vehicle. You should\nuse your lights between sunset and sunrise and at any other time when you cannot see clearly ahead\nfor a distance of five hundred feet.",
+   "chip": "MS § 6.6 DRIVING AT NIGHT",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "MS § 5.6",
+   "kind": "recall",
+   "prompt": "What is the primary purpose of the Share the Road tractor-trailer when it is used at safety and media events?",
+   "options": [
+    "To provide transportation for state officials during highway safety events",
+    "To display information about trucking industry job opportunities",
+    "To serve as the centerpiece for all safety and media events",
+    "To promote the construction of new highways in Mississippi"
+   ],
+   "correct_idx": 2,
+   "answer": "To serve as the centerpiece for all safety and media events",
+   "quote": "The Share the Road tractor-trailer serves as the centerpiece for all safety and media\nevents and is certainly an attraction while travelling on the highways.",
+   "chip": "MS § 5.6 APPENDIX C Share the Road",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "MS § 1.6",
+   "kind": "recall",
+   "prompt": "Under Mississippi law, what determines which organs and tissues can be donated at the time of death?",
+   "options": [
+    "The decision of the hospital where the individual is treated.",
+    "The legal next-of-kin's preference at the time of death.",
+    "The medical condition of the individual at the time of death.",
+    "The individual's age, race, or gender."
+   ],
+   "correct_idx": 2,
+   "answer": "The medical condition of the individual at the time of death.",
+   "quote": "Your medical\ncondition at the time of your death will determine what organs and tissues can be donated.\nIf you are not a registered organ donor at your time of death, your legal next-of-kin must\ngive consent for organ donation.",
+   "chip": "MS § 1.6 APPENDIX A Organ Donation",
+   "section": "license"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "MS § 3.6",
+   "kind": "recall",
+   "prompt": "What is the maximum speed limit for a school bus transporting children on regular routes in Mississippi?",
+   "options": [
+    "35 mph",
+    "55 mph",
+    "65 mph",
+    "45 mph"
+   ],
+   "correct_idx": 3,
+   "answer": "45 mph",
+   "quote": "The maximum speed for a SCHOOL BUS while transporting children to and from\nschool on regular routes is 45 mph.\nThe maximum speed for a SCHOOL BUS while on the interstate is 65 mph.",
+   "chip": "MS § 3.6 LIGHTS, you must STOP",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "MS § 3.5",
+   "kind": "recall",
+   "prompt": "You are driving through an intersection and see a pedestrian crossing the street. What must you do?",
+   "options": [
+    "Honk your horn and proceed with caution.",
+    "Continue through the intersection without slowing down.",
+    "Stop completely and yield to the pedestrian.",
+    "Speed up to clear the intersection quickly."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop completely and yield to the pedestrian.",
+   "quote": "REMEMBER: ANY TIME you travel through an intersection, you must YIELD TO PEDESTRIANS. You\nmust also YIELD TO ANY TRAFFIC ALREADY IN THE INTERSECTION.",
+   "chip": "MS § 3.5 A GREEN ARROW means you",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "MS § 3.6",
+   "kind": "recall",
+   "prompt": "You see a traffic officer holding up one hand with the palm toward you and then giving a long blast on the whistle. What should you do?",
+   "options": [
+    "Speed up to clear the intersection quickly.",
+    "Turn on your hazard lights and proceed cautiously.",
+    "Stop immediately and wait for further instructions.",
+    "Continue driving slowly through the intersection."
+   ],
+   "correct_idx": 2,
+   "answer": "Stop immediately and wait for further instructions.",
+   "quote": "An officer will\nusually signal you to stop by holding up one hand, palm toward you, and then giving a long blast on the whistle. The\nofficer will usually signal you to start or to continue by motioning with one hand and giving a series of short blasts on\nthe whistle.",
+   "chip": "MS § 3.6 LIGHTS, you must STOP",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "MS § 6.7",
+   "kind": "recall",
+   "prompt": "According to Mississippi law, what is the requirement for children under the age of four years old when riding in a motor vehicle?",
+   "options": [
+    "They must be seated in the back seat with an adult holding them, but this does not replace the requirement for a car seat.",
+    "They must be placed in a booster seat if they are under 4 feet 9 inches tall, regardless of their age or weight.",
+    "They must be properly secured in a child passenger restraint device (car seat) that meets applicable safety standards.",
+    "They must wear a seat belt but are not required to use a car seat, even though Mississippi law mandates the use of a car seat for children under four."
+   ],
+   "correct_idx": 2,
+   "answer": "They must be properly secured in a child passenger restraint device (car seat) that meets applicable safety standards.",
+   "quote": "Children under the age of four years old must be properly secured in a child passenger\nrestraint device (car seat) that meets applicable safety standards.\nChildren at least four years old but under seven years old who are less than 4 feet 9\ninches in height or who weigh less than sixty-five pounds must be properly secured in a\nbelt-positioning booster seat system that meets applicable safety standards.",
+   "chip": "MS § 6.7 SEAT BELTS, CAR SEATS, AND CHILD RESTRAINTS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "MS § 6.7",
+   "kind": "recall",
+   "prompt": "When rain first begins to fall, what should a driver do to stay safe?",
+   "options": [
+    "Increase speed to clear the road of water more quickly.",
+    "Slow down immediately because the road becomes dangerously slick.",
+    "Maintain the same speed as before the rain started.",
+    "Only reduce speed if the rain becomes heavy."
+   ],
+   "correct_idx": 1,
+   "answer": "Slow down immediately because the road becomes dangerously slick.",
+   "quote": "Slow down when rain begins to fall.\nWhen water is on the roadway, reduce your speed.",
+   "chip": "MS § 6.7 SEAT BELTS, CAR SEATS, AND CHILD RESTRAINTS",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "MS § 6.8",
+   "kind": "recall",
+   "prompt": "If your car becomes disabled on a highway in Mississippi, what should you do first?",
+   "options": [
+    "Walk on the right side of the highway facing away from traffic.",
+    "Call *HP only if you are on an interstate.",
+    "Pull over to the extreme right shoulder.",
+    "Use the brakes lightly before returning to the roadway."
+   ],
+   "correct_idx": 2,
+   "answer": "Pull over to the extreme right shoulder.",
+   "quote": "If your car becomes disabled, pull over to the extreme right shoulder. If you must walk to\nseek help, always walk on the left side of the highway, facing oncoming traffic.",
+   "chip": "MS § 6.8 Hydroplaning-",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "MS § 3.8",
+   "kind": "recall",
+   "prompt": "You are driving on a highway with multiple lanes in your direction. Which lane should you drive in unless you need to pass or turn left?",
+   "options": [
+    "The leftmost lane",
+    "The lane closest to the shoulder",
+    "The extreme right lane",
+    "The center lane"
+   ],
+   "correct_idx": 2,
+   "answer": "The extreme right lane",
+   "quote": "If you drive on a street or\nhighway with more than one\nlane for your direction, drive\nin the extreme RIGHT lane\nexcept to pass or turn left.\n(If there is no designated\nturn lane, use the lane next\nto the center for turning\nleft.)",
+   "chip": "MS § 3.8 MPH",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "MS § 3.8",
+   "kind": "recall",
+   "prompt": "On a two-way highway, under what condition may you cross the center line to pass another vehicle?",
+   "options": [
+    "If there is a single, broken, yellow line and the oncoming lane is clear and it is safe to pass",
+    "If there is a double yellow line and the oncoming lane is clear and it is safe to pass",
+    "If there is a solid yellow line and the oncoming lane is clear and it is safe to pass",
+    "If there is a single, broken, yellow line and the oncoming lane is clear but it is not safe to pass"
+   ],
+   "correct_idx": 0,
+   "answer": "If there is a single, broken, yellow line and the oncoming lane is clear and it is safe to pass",
+   "quote": "If\nthere is a single, broken, yellow line, you may cross that line for\npassing (if the oncoming lane is clear and it is safe to pass).",
+   "chip": "MS § 3.8 MPH",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "MS § 6.9",
+   "kind": "recall",
+   "prompt": "What should a driver do when a law enforcement officer gives instructions during a traffic stop?",
+   "options": [
+    "Follow all instructions the officer gives you or your passengers.",
+    "Only follow instructions if they are written down.",
+    "Ask for clarification before following any instructions.",
+    "Ignore instructions if they seem unnecessary or unclear."
+   ],
+   "correct_idx": 0,
+   "answer": "Follow all instructions the officer gives you or your passengers.",
+   "quote": "Follow all instructions the officer gives you or your passengers.",
+   "chip": "MS § 6.9 LAW ENFORCEMENT",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "MS § 6.9",
+   "kind": "recall",
+   "prompt": "You see emergency lights behind your vehicle and are asked to pull over. What should you do immediately after stopping?",
+   "options": [
+    "Keep your hands on the dashboard to show you are not a threat.",
+    "Turn on your headlights to the maximum brightness setting.",
+    "Immediately exit the vehicle and walk toward the officer.",
+    "Turn on your interior lights if it is night to improve visibility."
+   ],
+   "correct_idx": 3,
+   "answer": "Turn on your interior lights if it is night to improve visibility.",
+   "quote": "Turn on your interior lights if you are pulled over at night to assist with visibility. Officers may use a\nspotlight for additional visibility.",
+   "chip": "MS § 6.9 LAW ENFORCEMENT",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "MS § 3.9",
+   "kind": "recall",
+   "prompt": "You are driving on a two-lane highway where the center line consists of a solid yellow line and a broken yellow line. Which of the following is correct regarding passing?",
+   "options": [
+    "You may only pass if the vehicle ahead signals for you to do so.",
+    "You may cross the solid yellow line to pass if traffic is slow.",
+    "You may cross the broken yellow line to pass if it is safe to do so.",
+    "You must not cross the solid yellow line under any circumstances."
+   ],
+   "correct_idx": 2,
+   "answer": "You may cross the broken yellow line to pass if it is safe to do so.",
+   "quote": "Vehicle traveling alongside the BROKEN yellow\nline MAY cross the lines to pass.",
+   "chip": "MS § 3.9 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "MS § 3.9",
+   "kind": "recall",
+   "prompt": "You are driving on a highway divided by both a solid yellow line and a broken yellow line. Under what condition may you cross the lines to pass another vehicle?",
+   "options": [
+    "Only if the solid yellow line is closest to your travel lane and the oncoming lane is occupied.",
+    "Only if the broken yellow line is closest to your travel lane and the oncoming lane is clear.",
+    "Only if the broken yellow line is closest to your travel lane and the oncoming lane is occupied.",
+    "Only if the solid yellow line is closest to your travel lane and the oncoming lane is clear."
+   ],
+   "correct_idx": 1,
+   "answer": "Only if the broken yellow line is closest to your travel lane and the oncoming lane is clear.",
+   "quote": "If you are on a highway divided by BOTH one solid yellow line\nAND one broken yellow line, you may cross the lines for passing\nONLY if the broken yellow line is closest to your travel lane (and\nif the oncoming lane is clear, and it is safe to pass).",
+   "chip": "MS § 3.9 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "MS § 3.9",
+   "kind": "recall",
+   "prompt": "You are driving on a four-lane highway divided by double yellow lines. When is it acceptable to change lanes?",
+   "options": [
+    "To overtake a slow-moving vehicle in the same lane.",
+    "Only when passing another vehicle or preparing to turn left.",
+    "Whenever you feel it is safe, even if you are in the right lane.",
+    "To move into the left lane for faster travel."
+   ],
+   "correct_idx": 1,
+   "answer": "Only when passing another vehicle or preparing to turn left.",
+   "quote": "On a four-lane highway, drive in the right lane except when\npassing or preparing to turn left.\nTRAFFIC LANES",
+   "chip": "MS § 3.9 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "MS § 6.10",
+   "kind": "recall",
+   "prompt": "When an officer approaches your vehicle during a traffic stop, what should you do first to ensure proper communication?",
+   "options": [
+    "Ask the officer to show their credentials before doing anything else.",
+    "Tell the officer you have a weapon in the vehicle after they ask for your documents.",
+    "Immediately reach for your driver's license and show it to the officer.",
+    "Lower the corresponding window so you and the officer can better communicate."
+   ],
+   "correct_idx": 3,
+   "answer": "Lower the corresponding window so you and the officer can better communicate.",
+   "quote": "When the officer approaches the vehicle, remember\nto:\nLower the corresponding window so you and the officer can better communicate.\nLet the officer know if you have a weapon in the vehicle upon first contact.",
+   "chip": "MS § 6.10 Manual excerpt 11",
+   "section": "conditions"
+  }
+ ]
+}

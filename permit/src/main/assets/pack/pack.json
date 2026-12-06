@@ -1,0 +1,107 @@
+{
+ "id": "permit",
+ "name": "Permit Prep",
+ "evalSize": 10,
+ "passPct": 80,
+ "milesGoal": 800,
+ "mock": {
+  "size": 30,
+  "minutes": 0
+ },
+ "sections": [
+  {
+   "id": "laws",
+   "label": "Traffic laws",
+   "core": true,
+   "exam": 30,
+   "color": "58A6FF"
+  },
+  {
+   "id": "signs",
+   "label": "Signs & signals",
+   "core": true,
+   "exam": 30,
+   "color": "4ECDC4"
+  },
+  {
+   "id": "rules",
+   "label": "Rules of the road",
+   "core": true,
+   "exam": 30,
+   "color": "C77DFF"
+  },
+  {
+   "id": "driver",
+   "label": "The driver",
+   "core": true,
+   "exam": 30,
+   "color": "FF8C5A"
+  },
+  {
+   "id": "conditions",
+   "label": "Conditions",
+   "core": false,
+   "exam": 15,
+   "color": "7FD4F2"
+  },
+  {
+   "id": "freeway",
+   "label": "Freeways",
+   "core": false,
+   "exam": 10,
+   "color": "9B8AFB"
+  },
+  {
+   "id": "vehicle",
+   "label": "Vehicle & teen GDL",
+   "core": true,
+   "exam": 20,
+   "color": "66D9A3"
+  },
+  {
+   "id": "license",
+   "label": "License & points",
+   "core": false,
+   "exam": 15,
+   "color": "F48FB1"
+  }
+ ],
+ "books": [
+  {
+   "id": "alabama",
+   "label": "AL handbook",
+   "title": "AL Driver Handbook",
+   "sub": "official ALEA · 92 pages",
+   "asset": "pack/manuals/al_driver_manual.pdf",
+   "prefix": "AL §"
+  },
+  {
+   "id": "text",
+   "label": "Handbook text",
+   "default": true,
+   "prefix": "AL §"
+  }
+ ],
+ "strings": {
+  "exam_name": "the DMV",
+  "unit": "mi",
+  "unit_long": "miles",
+  "mascot": "🚗",
+  "setup_title": "Aksel",
+  "setup_tagline": "Every answer shows the public rule it comes from.",
+  "setup_sub": "Study offline for the learner's permit test. Right or wrong, every answer shows the exact handbook rule it comes from — and if the handbook doesn't say it, the app tells you straight.",
+  "setup_coverage": "The full permit test — signs, traffic laws, safe driving, teen GDL rules, and license penalties.",
+  "scope_prompt": "What are you testing for? — tap off what you don't need",
+  "scope_label": "Topics",
+  "doc_desc": "Driver handbook text",
+  "share_pitch": "Offline permit-test prep. Every answer shows the exact handbook quote it came from. No account, no ads, works fully offline.",
+  "terms": "This app is an independent study aid and does NOT represent a government entity. It is not affiliated with, endorsed by, or sponsored by the Alabama Law Enforcement Agency (ALEA) or any state licensing agency.\n\nOfficial Sources:\nOfficial Alabama Driver Handbook (Alabama Law Enforcement Agency (ALEA)): https://www.alea.gov/dps/driver-license/driver-license-manuals",
+  "pass_sub": "that's the real bar. One step closer to the license.",
+  "goal_line": "$goal cards today — the road keeps rolling",
+  "manual_prompt": "The handbook text itself — the source behind every answer",
+  "manual_hint": "or search the handbook text",
+  "disclaimer": "This app is an independent study aid and does NOT represent a government entity. It is not affiliated with, endorsed by, or sponsored by the Alabama Law Enforcement Agency (ALEA) or any state licensing agency.",
+  "sources": "Official Alabama Driver Handbook (Alabama Law Enforcement Agency (ALEA)): https://www.alea.gov/dps/driver-license/driver-license-manuals",
+  "footer_disclaimer": "Independent Alabama permit study aid · Does not represent any DMV or government entity"
+ }
+}

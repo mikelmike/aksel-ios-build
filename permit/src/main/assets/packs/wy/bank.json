@@ -1,0 +1,1155 @@
+{
+ "schema": "aksel.bank.v1",
+ "doc": "wy_driver_handbook",
+ "sections": {
+  "freeway": 2,
+  "laws": 7,
+  "license": 16,
+  "rules": 16,
+  "signs": 2,
+  "conditions": 12,
+  "vehicle": 12
+ },
+ "items": [
+  {
+   "id": "pm.0000",
+   "unit_id": "WY § 7.0",
+   "kind": "recall",
+   "prompt": "When making an emergency stop, what should a driver do to ensure safety and visibility?",
+   "options": [
+    "Park on a hill where your car can be easily seen.",
+    "Park with only two wheels off the pavement.",
+    "Park with all four wheels off the pavement, if possible.",
+    "Park on a curve where your car can be easily seen."
+   ],
+   "correct_idx": 2,
+   "answer": "Park with all four wheels off the pavement, if possible.",
+   "quote": "When you have to make an emergency stop, park with\nall four wheels off the pavement, if possible. Do not stop\non a hill or curve where your car cannot be easily seen.",
+   "chip": "WY § 7.0 Vehicle Control",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0001",
+   "unit_id": "WY § 7.0",
+   "kind": "recall",
+   "prompt": "You are merging onto an Interstate and notice a gap in traffic. What should you do before merging?",
+   "options": [
+    "Check over your shoulder for a gap in the traffic on the Interstate.",
+    "Accelerate quickly to match the speed of traffic on the Interstate.",
+    "Stop completely on the entrance ramp to ensure safety before merging.",
+    "Signal your intention to merge immediately, even if no gap is visible."
+   ],
+   "correct_idx": 0,
+   "answer": "Check over your shoulder for a gap in the traffic on the Interstate.",
+   "quote": "CHECK over your shoulder for a gap in the traffic\non the Interstate;\nADJUST your speed to meet that gap and signal;\nDO NOT STOP unless there is no gap in traffic; and",
+   "chip": "WY § 7.0 Vehicle Control",
+   "section": "freeway"
+  },
+  {
+   "id": "pm.0002",
+   "unit_id": "WY § 5.0",
+   "kind": "recall",
+   "prompt": "How long does it take for the body to fully absorb the alcohol from a single drink?",
+   "options": [
+    "45 to 60 minutes",
+    "15 to 30 minutes",
+    "30 to 40 minutes",
+    "10 to 20 minutes"
+   ],
+   "correct_idx": 2,
+   "answer": "30 to 40 minutes",
+   "quote": "The effects will increase with the\npassage of time since it takes 30 to 40 minutes to totally\nabsorb the alcohol contained in a single drink.",
+   "chip": "WY § 5.0 Fatigue & Sleep",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0003",
+   "unit_id": "WY § 1.0",
+   "kind": "recall",
+   "prompt": "At what age can a person in Wyoming first apply for an instruction permit?",
+   "options": [
+    "At the age of 16",
+    "At the age of 17",
+    "At the age of 15",
+    "At the age of 18"
+   ],
+   "correct_idx": 2,
+   "answer": "At the age of 15",
+   "quote": "An\ninstruction permit may be obtained at 15.\n-8-",
+   "chip": "WY § 1.0 A - Automatic transmission",
+   "section": "license"
+  },
+  {
+   "id": "pm.0004",
+   "unit_id": "WY § 1.0",
+   "kind": "recall",
+   "prompt": "What requirement must an applicant under 18 years of age meet in addition to providing proof of identification and residency when applying for a Wyoming driver license?",
+   "options": [
+    "Have a release signed by a legal parent or guardian.",
+    "Submit a medical examination report from a licensed physician.",
+    "Provide a certificate of completion from a driver education course.",
+    "Pass a driving skills test with a licensed instructor present."
+   ],
+   "correct_idx": 0,
+   "answer": "Have a release signed by a legal parent or guardian.",
+   "quote": "Applicants\nunder 18 years of age must also have a release signed by\na legal parent or guardian.\nAge requirements",
+   "chip": "WY § 1.0 A - Automatic transmission",
+   "section": "license"
+  },
+  {
+   "id": "pm.0005",
+   "unit_id": "WY § 1.0",
+   "kind": "recall",
+   "prompt": "When applying for a driver's permit in Wyoming, which of the following is an acceptable form of proof of residency that must show a residential address, not a P.O. Box?",
+   "options": [
+    "A bank statement that only shows a business address",
+    "A rental agreement that lists a P.O. Box as the mailing address",
+    "A property tax document that shows the applicant's residential address",
+    "A utility bill with a P.O. Box listed as the address"
+   ],
+   "correct_idx": 2,
+   "answer": "A property tax document that shows the applicant's residential address",
+   "quote": "Any two of the following are acceptable documents\nthat must be provided as proof that you are a Wyoming\nresident, and they must show a residential address, not\na P.O. Box:\nVehicle title and/or registration;\nProperty tax and/or mortgage documents;",
+   "chip": "WY § 1.0 A - Automatic transmission",
+   "section": "license"
+  },
+  {
+   "id": "pm.0006",
+   "unit_id": "WY § 3.0",
+   "kind": "recall",
+   "prompt": "When driving on Wyoming highways during winter conditions, what should a driver prioritize to ensure safety?",
+   "options": [
+    "Increase speed to clear the road quickly.",
+    "Ignore road conditions and follow the same driving pattern as in summer.",
+    "Move slowly and check the road surface when traffic permits.",
+    "Drive aggressively to maintain traffic flow."
+   ],
+   "correct_idx": 2,
+   "answer": "Move slowly and check the road surface when traffic permits.",
+   "quote": "That's why it's important to move slowly along\nwinter Wyoming\nroads and to\ncheck out the\nsurface you are\ndriving on, when\ntraffic permits.",
+   "chip": "WY § 3.0 Right of way",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0007",
+   "unit_id": "WY § 3.0",
+   "kind": "recall",
+   "prompt": "When approaching an intersection with no signs or signals, which rule must you follow regarding the right of way?",
+   "options": [
+    "You may proceed first if you are traveling on a larger road than the other driver.",
+    "You should always assume you have the right of way if you arrive at the intersection first.",
+    "You must yield to any driver coming from your right, even if you reach the intersection first.",
+    "You must stop completely and wait for all other vehicles to pass before proceeding."
+   ],
+   "correct_idx": 2,
+   "answer": "You must yield to any driver coming from your right, even if you reach the intersection first.",
+   "quote": "Where no signs or signals are in place, you must watch\nfor any driver coming from your right and yield the\nright of way regardless of who first reaches and enters\n-43-\nthe intersection.",
+   "chip": "WY § 3.0 Right of way",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0008",
+   "unit_id": "WY § 2.0",
+   "kind": "recall",
+   "prompt": "When facing a red light at an intersection, under what condition may you turn right?",
+   "options": [
+    "You may turn right after stopping and yielding to persons and other vehicles.",
+    "You may turn right without stopping if there is no traffic.",
+    "You may turn right only if the light is green.",
+    "You may turn right immediately if there is no sign prohibiting the turn."
+   ],
+   "correct_idx": 0,
+   "answer": "You may turn right after stopping and yielding to persons and other vehicles.",
+   "quote": "You may turn RIGHT only after\n\nSTOPPING AND YIELDING to persons\nand other vehicles. You may also, after\nstopping and yielding, turn left from a\none-way street onto a one-way street.",
+   "chip": "WY § 2.0 Traffic Signals",
+   "section": "signs"
+  },
+  {
+   "id": "pm.0009",
+   "unit_id": "WY § 2.0",
+   "kind": "recall",
+   "prompt": "What type of crossing does this sign warn about?",
+   "options": [
+    "A construction sign with orange background",
+    "A pennant-shaped sign",
+    "An emergency notification sign with black letters",
+    "A round sign"
+   ],
+   "correct_idx": 3,
+   "answer": "A round sign",
+   "quote": "A round sign warns of a railroad\ncrossing ahead. Instead, a stop line\nor an \"X\" with the letters \"RR\" may\nbe painted on the pavement before\na crossing.",
+   "chip": "WY § 2.0 Traffic Signals",
+   "section": "signs",
+   "image": "sign_railroad_advance.png"
+  },
+  {
+   "id": "pm.0010",
+   "unit_id": "WY § 6.1",
+   "kind": "recall",
+   "prompt": "Which of the following is a requirement for operating a vehicle that transports 16 or more passengers, including the driver, in Wyoming?",
+   "options": [
+    "A Class C CDL license is required.",
+    "A Class M license is required.",
+    "A non-commercial driver's license is sufficient.",
+    "A Class A license is required."
+   ],
+   "correct_idx": 0,
+   "answer": "A Class C CDL license is required.",
+   "quote": "In addition, the Class C CDL license\nallows operation of vehicles designed to transport 16\nor more passengers, including the driver, or which are\nplacarded for transportation of hazardous materials.",
+   "chip": "WY § 6.1 Those who do not need to",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0011",
+   "unit_id": "WY § 1.1",
+   "kind": "recall",
+   "prompt": "Under what condition may a driver under 21 in Wyoming renew their license as an 'adult'-type license?",
+   "options": [
+    "Within 90 days of their 21st birthday",
+    "Only after turning 21 and passing a skills test",
+    "Within 30 days of their 21st birthday",
+    "Within 120 days of their 21st birthday"
+   ],
+   "correct_idx": 2,
+   "answer": "Within 30 days of their 21st birthday",
+   "quote": "Licensees under\n21 may renew within 90 days of expiration. If licensee is\nunder 21 and wants an \"adult\"-type license, they can only\nrenew within 30 days of their 21st birthday. Applicants\nmust pass a vision screening.",
+   "chip": "WY § 1.1 Knowledge Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0012",
+   "unit_id": "WY § 1.1",
+   "kind": "recall",
+   "prompt": "When can a driver in Wyoming who is over 21 expect to receive a license renewal application by mail?",
+   "options": [
+    "60 days before their license expires",
+    "90 days before their license expires",
+    "120 days before their license expires",
+    "150 days before their license expires"
+   ],
+   "correct_idx": 2,
+   "answer": "120 days before their license expires",
+   "quote": "Applications are mailed 120 days prior\nto expiration to persons over 21 and 90 days prior to\nexpiration to persons under 21.",
+   "chip": "WY § 1.1 Knowledge Testing",
+   "section": "license"
+  },
+  {
+   "id": "pm.0013",
+   "unit_id": "WY § 3.1",
+   "kind": "recall",
+   "prompt": "You are driving on icy roads during a blowing ground blizzard and begin to lose your bearings. What should you do to determine your position on the road?",
+   "options": [
+    "Turn on your hazard lights and stop immediately to avoid further confusion, but this may make it harder to see the road markings clearly.",
+    "Roll down the window and look on the downwind side of the car to use the center stripe or edge of the road.",
+    "Use your phone to navigate and find your location, but this may distract you and delay your ability to react to changing road conditions.",
+    "Speed up slightly to regain control and look for landmarks, which could increase the risk of losing control further."
+   ],
+   "correct_idx": 1,
+   "answer": "Roll down the window and look on the downwind side of the car to use the center stripe or edge of the road.",
+   "quote": "If you do lose your bearings, roll down the window\nand look on the downwind side of the car to determine where you are on the road, by using either the\ncenter stripe or the edge of the road.",
+   "chip": "WY § 3.1 Braking & ABS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0014",
+   "unit_id": "WY § 3.1",
+   "kind": "recall",
+   "prompt": "At a four-way stop intersection, three vehicles (A, B, and C) arrive at the same time. Vehicle C is on the right. Who should yield to whom?",
+   "options": [
+    "A and B yield to C because C is on the right.",
+    "A yields to B because B is on the right.",
+    "All vehicles should wait until the traffic light changes.",
+    "C yields to A because A arrived first."
+   ],
+   "correct_idx": 0,
+   "answer": "A and B yield to C because C is on the right.",
+   "quote": "IF IN DOUBT, YIELD TO THE DRIVER\nON YOUR RIGHT. It's important to remember to never\ninsist on the right of way at the risk of a crash.",
+   "chip": "WY § 3.1 Braking & ABS",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0015",
+   "unit_id": "WY § 8.1",
+   "kind": "recall",
+   "prompt": "After a crash in which someone is injured, what should a driver do first?",
+   "options": [
+    "Give aid to any injured persons and send for an ambulance.",
+    "Take pictures of the crash scene and leave the area.",
+    "Call a tow truck to remove the damaged vehicles.",
+    "Move the injured person to a safer location immediately."
+   ],
+   "correct_idx": 0,
+   "answer": "Give aid to any injured persons and send for an ambulance.",
+   "quote": "Give aid to any injured persons and send for an ambulance.",
+   "chip": "WY § 8.1 Windshield & Visibility",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0016",
+   "unit_id": "WY § 8.1",
+   "kind": "recall",
+   "prompt": "If you damage an unattended vehicle and cannot find the owner, what must you do immediately after leaving contact information?",
+   "options": [
+    "Contact the nearest law enforcement agency.",
+    "Call a tow truck to move the damaged vehicle.",
+    "Post a notice on the damaged vehicle's windshield.",
+    "Report the damage to your insurance company."
+   ],
+   "correct_idx": 0,
+   "answer": "Contact the nearest law enforcement agency.",
+   "quote": "Then you must also contact the nearest law enforcement agency.",
+   "chip": "WY § 8.1 Windshield & Visibility",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0017",
+   "unit_id": "WY § 8.1",
+   "kind": "recall",
+   "prompt": "When checking tire pressure, what should you do if the pressure is below the recommended level listed on the driver's side door jamb?",
+   "options": [
+    "Add air until the pressure reaches the proper number.",
+    "Replace the tire immediately with a spare.",
+    "Let air out until the pressure matches the number listed.",
+    "Ignore the pressure and continue driving as usual."
+   ],
+   "correct_idx": 0,
+   "answer": "Add air until the pressure reaches the proper number.",
+   "quote": "If below, add air (or have a tire professional\nhelp you) until it reaches the proper number.",
+   "chip": "WY § 8.1 Windshield & Visibility",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0018",
+   "unit_id": "WY § 6.2",
+   "kind": "recall",
+   "prompt": "Which of the following is an acceptable form of proof of Wyoming residency for a driver's permit application?",
+   "options": [
+    "A copy of a Wyoming hunting license",
+    "A letter from a friend stating they live in Wyoming",
+    "A utility bill from a neighboring state showing a Wyoming phone number",
+    "A bank statement from a Wyoming bank or credit union"
+   ],
+   "correct_idx": 3,
+   "answer": "A bank statement from a Wyoming bank or credit union",
+   "quote": "Bank statements from a Wyoming bank or credit\nunion; or",
+   "chip": "WY § 6.2 Knowledge Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0019",
+   "unit_id": "WY § 6.2",
+   "kind": "recall",
+   "prompt": "If a first-time driver applicant in Wyoming fails a skills test, how long must they wait before retaking it?",
+   "options": [
+    "72 hours",
+    "24 hours",
+    "12 hours",
+    "48 hours"
+   ],
+   "correct_idx": 1,
+   "answer": "24 hours",
+   "quote": "Applicants who fail are required to wait 24 hours\nbefore testing again. Applicants who miss 13 or more questions must wait three days to be retested.",
+   "chip": "WY § 6.2 Knowledge Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0020",
+   "unit_id": "WY § 6.2",
+   "kind": "recall",
+   "prompt": "What is a requirement for taking the written driver's license test in Wyoming?",
+   "options": [
+    "The test is only available in Spanish and English.",
+    "An interpreter is required for all applicants who cannot read English.",
+    "The test can be taken in any language as long as the applicant requests it.",
+    "The test must be taken in English unless an interpreter is used."
+   ],
+   "correct_idx": 3,
+   "answer": "The test must be taken in English unless an interpreter is used.",
+   "quote": "All\ntests are given in English only, so if a person cannot speak\nor write the English language, an interpreter may be used.",
+   "chip": "WY § 6.2 Knowledge Testing",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0021",
+   "unit_id": "WY § 5.2",
+   "kind": "recall",
+   "prompt": "What effect does alcohol have on a driver's ability to execute driving actions, even if they appear sober?",
+   "options": [
+    "It increases their reaction time by less than one-tenth of a second, but only under certain conditions.",
+    "It improves their ability to judge distances and speeds accurately, though this effect is temporary.",
+    "It can cause them to perform actions incorrectly, such as turning left when intending to turn right.",
+    "It has no effect on their ability to execute driving actions correctly, even when alcohol is present."
+   ],
+   "correct_idx": 2,
+   "answer": "It can cause them to perform actions incorrectly, such as turning left when intending to turn right.",
+   "quote": "-36-\nEXECUTE: In demonstrations using driving simulators, test subjects often turn left when they think they\nare turning right. They jam on the accelerator when\nthey think they are applying the brakes.",
+   "chip": "WY § 5.2 Manual excerpt 3",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0022",
+   "unit_id": "WY § 1.2",
+   "kind": "recall",
+   "prompt": "What must a 16-year-old applicant do to be issued full driving privileges in Wyoming if they have an intermediate license that is at least six months old?",
+   "options": [
+    "Complete a defensive driving course approved by the Wyoming Department of Transportation that is separate from the required driver education course.",
+    "Provide proof of enrollment in a driver education course that has not yet been completed.",
+    "Submit a medical certificate from a licensed physician stating the applicant is physically capable of operating a motor vehicle safely.",
+    "Present a signed certificate of completion from an approved driver education course which includes behind-the-wheel driving."
+   ],
+   "correct_idx": 3,
+   "answer": "Present a signed certificate of completion from an approved driver education course which includes behind-the-wheel driving.",
+   "quote": "Present a signed certificate of completion from an\napproved driver education course which includes\nbehind-the-wheel driving;\nPresent proof of identity;\nPass a vision screening;\nHave a parent or legal guardian sign the Minor's\nRelease Form and pay the required fee.",
+   "chip": "WY § 1.2 At age 17",
+   "section": "license"
+  },
+  {
+   "id": "pm.0023",
+   "unit_id": "WY § 3.2",
+   "kind": "recall",
+   "prompt": "When entering a roundabout, what should a driver do before merging into the roundabout?",
+   "options": [
+    "Slow down and yield to pedestrians and traffic already in the roundabout.",
+    "Speed up to quickly merge into the roundabout, assuming no traffic is present.",
+    "Signal your intention to enter the roundabout immediately without checking for pedestrians or traffic.",
+    "Stop completely before entering the roundabout and wait for a long gap in traffic."
+   ],
+   "correct_idx": 0,
+   "answer": "Slow down and yield to pedestrians and traffic already in the roundabout.",
+   "quote": "Slow down as you approach the roundabout and yield\nto pedestrians and traffic already in the roundabout;",
+   "chip": "WY § 3.2 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0024",
+   "unit_id": "WY § 3.2",
+   "kind": "recall",
+   "prompt": "You are driving on a highway with two or more lanes and approach a parked emergency vehicle with flashing lights. What must you do?",
+   "options": [
+    "Merge into the lane farthest from the emergency vehicle.",
+    "Continue driving at the same speed without changing lanes.",
+    "Merge into the nearest lane to the emergency vehicle.",
+    "Stop completely and remain stopped until the vehicle moves."
+   ],
+   "correct_idx": 0,
+   "answer": "Merge into the lane farthest from the emergency vehicle.",
+   "quote": "Except when otherwise directed by a police officer,\nwhen you are driving on a highway with two or\nmore lanes, upon approaching an authorized emergency vehicle or municipal, public utility, highway\nconstruction or maintenance vehicle parked with\nlights flashing or visual signals, you must merge your\nvehicle into the lane farthest from the emergency\nvehicle. On roads with only one lane in each direction, you must reduce your speed to at least 20 mph\nbelow the speed limit when approaching a parked\nemergency vehicle.",
+   "chip": "WY § 3.2 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0025",
+   "unit_id": "WY § 3.2",
+   "kind": "recall",
+   "prompt": "You are stopped in a roundabout when an emergency vehicle approaches. What should you do?",
+   "options": [
+    "Pull over immediately to the right and stop before entering the roundabout, but do not enter the roundabout if you are already in it.",
+    "Continue to your exit, leave the roundabout, and then pull over to the right so the emergency vehicle can pass.",
+    "Stop in the center of the roundabout and wait for the emergency vehicle to pass, even if it means blocking traffic flow.",
+    "Drive through the roundabout quickly to clear the way for the emergency vehicle, but avoid stopping unless necessary."
+   ],
+   "correct_idx": 1,
+   "answer": "Continue to your exit, leave the roundabout, and then pull over to the right so the emergency vehicle can pass.",
+   "quote": "If you are already\nin a roundabout, continue to your exit, leave the\nroundabout and then pull over to the right so the\nemergency vehicle can pass.",
+   "chip": "WY § 3.2 Traffic Signals",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0026",
+   "unit_id": "WY § 8.2",
+   "kind": "recall",
+   "prompt": "You see an animal on or near the roadway. What should you do first?",
+   "options": [
+    "Reduce your speed and tap your brakes to warn other drivers.",
+    "Swerve sharply to the side to avoid hitting the animal.",
+    "Speed up to get past the animal quickly.",
+    "Flash your headlights immediately to startle the animal away."
+   ],
+   "correct_idx": 0,
+   "answer": "Reduce your speed and tap your brakes to warn other drivers.",
+   "quote": "When you see an animal on or near the roadway, reduce\nyour speed and tap your brakes, to warn other drivers,\nand sound your horn.",
+   "chip": "WY § 8.2 Scanning",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0027",
+   "unit_id": "WY § 6.3",
+   "kind": "recall",
+   "prompt": "Under what condition is a driver allowed to operate a vehicle without having a valid intermediate license?",
+   "options": [
+    "If the driver is transporting a child to or from a school activity, as certified by a parent or legal guardian",
+    "If the driver is driving to work during the day and does not have any exceptions listed in the manual",
+    "If the driver is driving to a local grocery store for groceries and is not involved in any of the specified exceptions",
+    "If the driver is traveling to a friend's house for a birthday party and is not transporting a child to a school-related event"
+   ],
+   "correct_idx": 0,
+   "answer": "If the driver is transporting a child to or from a school activity, as certified by a parent or legal guardian",
+   "quote": "Required to drive to or from school, a school activity,\norganized youth sports activity or a religious activity,\nas certified by parent or legal guardian; or",
+   "chip": "WY § 6.3 Manual excerpt 4",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0028",
+   "unit_id": "WY § 6.3",
+   "kind": "recall",
+   "prompt": "Under Wyoming's Amber Alert Plan, which of the following must be true for an Amber Alert to be activated?",
+   "options": [
+    "The child must be 18 years of age or younger.",
+    "The child must be 17 years of age or younger.",
+    "The child must be 16 years of age or younger.",
+    "The child must be 15 years of age or younger."
+   ],
+   "correct_idx": 1,
+   "answer": "The child must be 17 years of age or younger.",
+   "quote": "The child must be 17 years of age or younger.",
+   "chip": "WY § 6.3 Manual excerpt 4",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0029",
+   "unit_id": "WY § 6.3",
+   "kind": "recall",
+   "prompt": "Under what condition must a driver in Wyoming obtain a medical or vision statement from a physician before being issued a license?",
+   "options": [
+    "If the driver is under the age of 16 and has not completed a driver education course",
+    "If the driver is applying for a commercial driver's license and has not completed a medical examination",
+    "If the driver has a valid insurance policy but has not passed a driving test",
+    "If a physician, optometrist, or ophthalmologist recommends restrictions for safe driving"
+   ],
+   "correct_idx": 3,
+   "answer": "If a physician, optometrist, or ophthalmologist recommends restrictions for safe driving",
+   "quote": "It\nmay be necessary to have a medical and/or vision statement completed by a physician before a license is issued.",
+   "chip": "WY § 6.3 Manual excerpt 4",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0030",
+   "unit_id": "WY § 5.3",
+   "kind": "recall",
+   "prompt": "Which of the following is most likely to increase the number of driving errors, even in small amounts?",
+   "options": [
+    "Listening to music while driving",
+    "Driving during daylight hours with no traffic",
+    "Drinking alcohol, even in small amounts",
+    "Taking a short nap before driving"
+   ],
+   "correct_idx": 2,
+   "answer": "Drinking alcohol, even in small amounts",
+   "quote": "The poor or inexperienced driver will become a\nmuch worse driver quicker when drinking, and even\nsmall amounts of alcohol are likely to increase the\nnumber of errors dramatically.\nDRINKING EXPERIENCE: The same can be said\nof less experienced drinkers.",
+   "chip": "WY § 5.3 DRINKING EXPERIENCE The same can be said",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0031",
+   "unit_id": "WY § 1.3",
+   "kind": "recall",
+   "prompt": "Under what condition is a driver allowed to operate a vehicle between 11 p.m. and 5 a.m. without violating the rules?",
+   "options": [
+    "If the driver is under 18 and has an intermediate motorcycle permit",
+    "If the driver is wearing a seat belt and no other passengers are present",
+    "If the driver is required to drive to or from work, as certified by an employer",
+    "If the driver is transporting a passenger who is not an immediate family member"
+   ],
+   "correct_idx": 2,
+   "answer": "If the driver is required to drive to or from work, as certified by an employer",
+   "quote": "Required to drive to or from work, as certified by an\nemployer; or",
+   "chip": "WY § 1.3 Motorcycles",
+   "section": "license"
+  },
+  {
+   "id": "pm.0032",
+   "unit_id": "WY § 3.3",
+   "kind": "recall",
+   "prompt": "When backing up, what should a driver do to ensure they can see where they are going?",
+   "options": [
+    "Place your hand on the bottom of the steering wheel.",
+    "Turn your head and body to see where you are backing.",
+    "Rely only on your mirrors to check your path.",
+    "Back up quickly to avoid blocking traffic."
+   ],
+   "correct_idx": 1,
+   "answer": "Turn your head and body to see where you are backing.",
+   "quote": "Check behind your vehicle by walking behind it before\nyou back up. When you back up, do not depend upon\nyour mirrors. Turn your head and body so that you can\nsee where you are backing. Place your hand at the top\nof the steering wheel and back up slowly.",
+   "chip": "WY § 3.3 STOP",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0033",
+   "unit_id": "WY § 3.3",
+   "kind": "recall",
+   "prompt": "When a blind person is crossing the street with a white cane or guide dog, what must drivers do?",
+   "options": [
+    "Honk the horn to alert the blind person of your presence.",
+    "Stop and wait until the blind person has safely crossed the street.",
+    "Speed up to clear the intersection before the blind person reaches it.",
+    "Slow down but continue driving carefully through the intersection."
+   ],
+   "correct_idx": 1,
+   "answer": "Stop and wait until the blind person has safely crossed the street.",
+   "quote": "For blind persons attempting to cross a street who\nare carrying a white cane or guided by a guide dog;\nand\nIf you are in any way involved in a traffic crash.\n-51-\nSTOP",
+   "chip": "WY § 3.3 STOP",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0034",
+   "unit_id": "WY § 8.3",
+   "kind": "recall",
+   "prompt": "You begin to skid while driving on a wet road. What should you do first to regain control of your vehicle?",
+   "options": [
+    "Ease up on the brakes if you slammed on them.",
+    "Accelerate to regain traction quickly.",
+    "Steer sharply in the direction of the skid.",
+    "Apply the brakes firmly to stop immediately."
+   ],
+   "correct_idx": 0,
+   "answer": "Ease up on the brakes if you slammed on them.",
+   "quote": "Stop doing whatever you did to start the skid:\n1. If you slammed on the brakes, ease up on them.",
+   "chip": "WY § 8.3 Skids",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0035",
+   "unit_id": "WY § 8.3",
+   "kind": "recall",
+   "prompt": "You experience a tire blowout while driving on a highway. What should you do immediately after realizing the blowout has occurred?",
+   "options": [
+    "Immediately change the tire on the side of the highway without moving the car.",
+    "Hold the steering wheel tightly and keep the car going straight down the road.",
+    "Steer sharply to the left to avoid any obstacles on the road.",
+    "Sudden hard braking to quickly bring the car to a stop."
+   ],
+   "correct_idx": 1,
+   "answer": "Hold the steering wheel tightly and keep the car going straight down the road.",
+   "quote": "Hold the steering wheel tightly, and keep the car\ngoing straight down the road.",
+   "chip": "WY § 8.3 Skids",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0036",
+   "unit_id": "WY § 6.4",
+   "kind": "recall",
+   "prompt": "According to Wyoming law, where should the lap belt of a safety belt be positioned for proper use?",
+   "options": [
+    "Across the stomach",
+    "Over the shoulder",
+    "Under the seat",
+    "Across the hip bones"
+   ],
+   "correct_idx": 3,
+   "answer": "Across the hip bones",
+   "quote": "The lap belt should\nbe drawn snugly across the hip bones. It should never be\nworn across the stomach or soft part of the abdomen.",
+   "chip": "WY § 6.4 Manual excerpt 5",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0037",
+   "unit_id": "WY § 5.4",
+   "kind": "recall",
+   "prompt": "Which of the following is a reason why someone should not drive after taking certain allergy pills or cold remedies?",
+   "options": [
+    "They can improve alertness and reaction time significantly.",
+    "They can help a person stay calm and make better decisions.",
+    "They can increase energy levels and focus for several hours.",
+    "They can cause sleepiness and impair the ability to think clearly."
+   ],
+   "correct_idx": 3,
+   "answer": "They can cause sleepiness and impair the ability to think clearly.",
+   "quote": "They can cause a person to become\nsleepy and impair a person's ability to think clearly.\nTranquilizers: These pills are intended to help a\nperson calm down.",
+   "chip": "WY § 5.4 Fatigue & Sleep",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0038",
+   "unit_id": "WY § 5.4",
+   "kind": "recall",
+   "prompt": "Which of the following is a true statement about how certain drugs affect a driver's ability to operate a vehicle safely?",
+   "options": [
+    "Sleeping pills can make thinking difficult and affect a driver's ability to make quick decisions.",
+    "Sleeping pills only affect a driver's emotional state, not their ability to drive.",
+    "Sleeping pills help drivers stay focused for longer periods without needing rest.",
+    "Sleeping pills increase alertness and improve a driver's ability to identify critical objects."
+   ],
+   "correct_idx": 0,
+   "answer": "Sleeping pills can make thinking difficult and affect a driver's ability to make quick decisions.",
+   "quote": "Sleeping pills are intended to relax and help persons\nsleep. They can make thinking difficult, affect emotions and cause sleepiness. They can affect all of the\ndriving IPDE skills for several hours.",
+   "chip": "WY § 5.4 Fatigue & Sleep",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0039",
+   "unit_id": "WY § 1.4",
+   "kind": "recall",
+   "prompt": "What should a driver do if an Amber Alert is activated on the radio or television?",
+   "options": [
+    "Immediately pull over and stop the vehicle.",
+    "Turn off the radio and television to avoid distraction.",
+    "Ignore the alert and continue driving as usual.",
+    "Be aware of the information provided and stay alert."
+   ],
+   "correct_idx": 3,
+   "answer": "Be aware of the information provided and stay alert.",
+   "quote": "If an Amber Alert is activated, please do be aware of the information provided.",
+   "chip": "WY § 1.4 BUCKLE",
+   "section": "license"
+  },
+  {
+   "id": "pm.0040",
+   "unit_id": "WY § 1.4",
+   "kind": "recall",
+   "prompt": "According to Wyoming law, what is the Department of Transportation's policy regarding the release of personal information for marketing purposes?",
+   "options": [
+    "The release of personal information for marketing purposes is prohibited.",
+    "The release of personal information for marketing purposes is allowed only for minors.",
+    "The release of personal information for marketing purposes is required.",
+    "The release of personal information for marketing purposes is allowed only for adults."
+   ],
+   "correct_idx": 0,
+   "answer": "The release of personal information for marketing purposes is prohibited.",
+   "quote": "WYDOT from providing personal information to individuals and businesses for the purposes of surveys,\nmarketing and solicitations. Personal information\nincludes photographs and digital images, signatures,\ntelephone numbers and medical/disability information.",
+   "chip": "WY § 1.4 BUCKLE",
+   "section": "license"
+  },
+  {
+   "id": "pm.0041",
+   "unit_id": "WY § 8.4",
+   "kind": "recall",
+   "prompt": "In Wyoming, which of the following locations is the correct place to complete both titling and registration for a vehicle in the county of Goshen?",
+   "options": [
+    "Laramie at 525 Grand Ave.",
+    "Gillette at 500 S. Gillette Ave.",
+    "Rawlins at 415 W. Pine",
+    "Torrington at 2125 E. A St."
+   ],
+   "correct_idx": 3,
+   "answer": "Torrington at 2125 E. A St.",
+   "quote": "332-2405 (T)\n332-1104 (R)\nGoshen Torrington 2125 E. A St.\n532-4051 (T)\n532-5151 (R)\nHot",
+   "chip": "WY § 8.4 Distracted Driving",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0042",
+   "unit_id": "WY § 8.4",
+   "kind": "recall",
+   "prompt": "Under Wyoming law, what should a driver do if they have a medical condition that may affect their ability to drive safely?",
+   "options": [
+    "Ignore the condition and continue driving as usual.",
+    "Drive as long as they feel physically strong enough.",
+    "Decide to drive only if they are fully able to do so safely.",
+    "Consult a doctor only if they are involved in an accident."
+   ],
+   "correct_idx": 2,
+   "answer": "Decide to drive only if they are fully able to do so safely.",
+   "quote": "As a driver, you must judge your condition\nand decide to drive only if you are FULLY able.\n-90-",
+   "chip": "WY § 8.4 Distracted Driving",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0043",
+   "unit_id": "WY § 8.4",
+   "kind": "recall",
+   "prompt": "According to Wyoming law, what should a driver do if they need to make a phone call while driving on a road where cell phone use is allowed?",
+   "options": [
+    "Pull well off the highway and stop before making the call.",
+    "Make the call while driving but keep the phone on silent.",
+    "Dial the entire number while driving without pulling over.",
+    "Use hands-free technology to make the call while driving."
+   ],
+   "correct_idx": 0,
+   "answer": "Pull well off the highway and stop before making the call.",
+   "quote": "WYDOT recommends vehicle operators pull well off\nthe highway and STOP before making a cellular call\nor texting.",
+   "chip": "WY § 8.4 Distracted Driving",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0044",
+   "unit_id": "WY § 6.5",
+   "kind": "recall",
+   "prompt": "Under what condition is it allowed for a child to ride in the front seat of a vehicle in Wyoming?",
+   "options": [
+    "The vehicle was manufactured before 1967 and does not have safety belts, but the child is secured in a rear seat using a lap belt.",
+    "The child is under the age of 8 and weighs less than 40 pounds, and is being transported in a rear-facing car seat.",
+    "The child is being transported to a medical emergency and is under the care of a paramedic, but is not secured in a child restraint system.",
+    "A physician has provided a signed statement that the child should not be secured in a child restraint system."
+   ],
+   "correct_idx": 3,
+   "answer": "A physician has provided a signed statement that the child should not be secured in a child restraint system.",
+   "quote": "Physician's signed statement, carried in the car, certifying\nthat the child should not be secured in a child restraint\nsystem.",
+   "chip": "WY § 6.5 Restraint must conform to Federal Motor Vehicle Safety",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0045",
+   "unit_id": "WY § 5.5",
+   "kind": "recall",
+   "prompt": "If a driver hits an animal on the highway and the carcass remains on the road, what should they do immediately?",
+   "options": [
+    "Move the carcass to the side of the road and continue driving without reporting the crash.",
+    "Ignore the carcass and drive away as long as no other vehicles are nearby.",
+    "Call a tow truck to remove the carcass but do not report the crash to authorities.",
+    "Report the crash to local law enforcement because the carcass is a danger to other vehicles."
+   ],
+   "correct_idx": 3,
+   "answer": "Report the crash to local law enforcement because the carcass is a danger to other vehicles.",
+   "quote": "If a crash occurs, report it to local law enforcement,\nparticularly if the carcass of the struck animal is still on\nthe highway and thus a danger to other vehicles.\nSafe driving tips (IPDE)\nIDENTIFY: Defensive drivers scan for any person,\nvehicle, animal or anything else that could cause them\nto slow down, speed up or turn.",
+   "chip": "WY § 5.5 Manual excerpt 6",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0046",
+   "unit_id": "WY § 5.5",
+   "kind": "recall",
+   "prompt": "When driving, what should a driver do to identify critical objects that may require changing speed or lane position?",
+   "options": [
+    "Only check for traffic signals and ignore road conditions, such as weather or pedestrians.",
+    "Scan the roadsides and identify persons, vehicles, and animals that could move into your path.",
+    "Check for weather conditions but not for pedestrians or animals, failing to notice vehicles or other critical objects.",
+    "Focus on the vehicle ahead and ignore the sides of the road, missing potential hazards like animals or pedestrians."
+   ],
+   "correct_idx": 1,
+   "answer": "Scan the roadsides and identify persons, vehicles, and animals that could move into your path.",
+   "quote": "Identify as critical objects persons, vehicles, and animals\nthat could move into your path or that could cause you\nto change your speed or lane position. For example: if\nyou see a school sign, check for children and identify as\ncritical any child who could run into your path.",
+   "chip": "WY § 5.5 Manual excerpt 6",
+   "section": "laws"
+  },
+  {
+   "id": "pm.0047",
+   "unit_id": "WY § 3.5",
+   "kind": "recall",
+   "prompt": "When passing a heavy vehicle, what should a driver do before pulling back into their lane?",
+   "options": [
+    "Make sure both headlights and the entire cab of the truck are visible in the rearview mirror.",
+    "Check for pedestrians only after passing the vehicle completely, without looking back until fully clear.",
+    "Speed up quickly to get past the vehicle as soon as possible, assuming there is enough space.",
+    "Assume the truck driver will slow down to let them pass safely and rely on their reaction time."
+   ],
+   "correct_idx": 0,
+   "answer": "Make sure both headlights and the entire cab of the truck are visible in the rearview mirror.",
+   "quote": "Because it takes longer to pass a large vehicle, you should\nmaintain a consistent speed when passing and be sure\nyou can see both headlights and the entire cab of the\ntruck in your rearview mirror before pulling back into\nyour lane. Take into account the vehicle's total length,\nparticularly rigs with double trailers.",
+   "chip": "WY § 3.5 Bicycles",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0048",
+   "unit_id": "WY § 8.5",
+   "kind": "recall",
+   "prompt": "Under what condition may a minor who is not yet 18 years old obtain a Wyoming driver's license?",
+   "options": [
+    "If they have been emancipated by the district court",
+    "If they are employed full-time",
+    "If they complete a driver education course",
+    "If they have a parent's written permission"
+   ],
+   "correct_idx": 0,
+   "answer": "If they have been emancipated by the district court",
+   "quote": "United States, or who has been emancipated by the\ndistrict court. Emancipated minors may have this status\nput on their Wyoming licenses by making application to\nthe department and paying the required fee.",
+   "chip": "WY § 8.5 Motorized Bicycle Certificate",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0049",
+   "unit_id": "WY § 8.5",
+   "kind": "recall",
+   "prompt": "Which of the following is considered a moving violation under Wyoming law?",
+   "options": [
+    "Driving without properly adjusted outside mirrors as required by law.",
+    "Parking in a fire lane without displaying a valid permit.",
+    "Failing to yield to a pedestrian at a crosswalk.",
+    "Driving with a blood alcohol concentration above the legal limit."
+   ],
+   "correct_idx": 0,
+   "answer": "Driving without properly adjusted outside mirrors as required by law.",
+   "quote": "Moving Violation: an act of control or lack of control by\nthe driver of a motor vehicle while the vehicle is in motion, that results in a conviction, including a conviction\nfor driving in violation of the restriction for corrective\nlenses and/or outside mirrors.",
+   "chip": "WY § 8.5 Motorized Bicycle Certificate",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0050",
+   "unit_id": "WY § 8.5",
+   "kind": "recall",
+   "prompt": "According to the definition provided, which of the following is considered a motorcycle for the purpose of registration and titling?",
+   "options": [
+    "A vehicle with two wheels and no seat or saddle for the rider, which does not meet the criteria for being classified as a motorcycle.",
+    "A vehicle designed to travel on four wheels and primarily used for off-road recreation, with a seat or saddle for the rider.",
+    "A three-wheel vehicle used exclusively on public highways and not designed for off-road use, and therefore excluded from the motorcycle definition.",
+    "A vehicle powered solely by human muscle and used on public highways, which is not classified as a motor vehicle under the definition provided."
+   ],
+   "correct_idx": 1,
+   "answer": "A vehicle designed to travel on four wheels and primarily used for off-road recreation, with a seat or saddle for the rider.",
+   "quote": "For\nthe purpose of registration and titling, \"motorcycle\"\nincludes motorized bicycles, scooters and recreational\nvehicles primarily designed for off-road use and designed to be ridden astride upon a seat or saddle and to\ntravel on four wheels, but excludes mopeds and off-road\nthree-wheel recreational vehicles.",
+   "chip": "WY § 8.5 Motorized Bicycle Certificate",
+   "section": "vehicle"
+  },
+  {
+   "id": "pm.0051",
+   "unit_id": "WY § 6.6",
+   "kind": "recall",
+   "prompt": "When using a belt-positioning booster seat, what must a child do to ensure the seat belt fits properly?",
+   "options": [
+    "Place the shoulder belt behind the back for better support and to ensure it remains in the correct position.",
+    "Cross the legs over the edge of the vehicle seat to increase comfort and maintain proper posture during the trip.",
+    "Keep the shoulder belt on the shoulder resting snugly over the chest and lap belt low across the hip/upper thigh.",
+    "Allow the lap belt to rest across the stomach for a more relaxed position and to ensure comfort throughout the journey."
+   ],
+   "correct_idx": 2,
+   "answer": "Keep the shoulder belt on the shoulder resting snugly over the chest and lap belt low across the hip/upper thigh.",
+   "quote": "Keep the shoulder belt on the shoulder resting snugly over the\nchest and lap belt low across the hip/upper thigh.\nKeep knees completely bent over the edge of the vehicle seat.",
+   "chip": "WY § 6.6 HINTS FOR BOOSTER SEAT USE",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0052",
+   "unit_id": "WY § 1.6",
+   "kind": "recall",
+   "prompt": "If a driver is arrested for DWUI and has a blood alcohol concentration of 0.08% or higher, how long is the administrative per se suspension?",
+   "options": [
+    "60 days",
+    "180 days",
+    "120 days",
+    "90 days"
+   ],
+   "correct_idx": 3,
+   "answer": "90 days",
+   "quote": "Length of suspension: 90 days. (If you are convicted of\nthe DWUI in court, the time served for the Administrative Per Se suspension will be credited toward the DWUI\nsuspension.)\nLength of disqualification: One year if this is a first\nmajor offense and lifetime if this is a second or subsequent major offense.",
+   "chip": "WY § 1.6 Administrative Per Se Suspension",
+   "section": "license"
+  },
+  {
+   "id": "pm.0053",
+   "unit_id": "WY § 3.6",
+   "kind": "recall",
+   "prompt": "When parking on a hill with a curb facing uphill, how should you position your wheels?",
+   "options": [
+    "Leave the wheels straight ahead.",
+    "Turn the wheels away from the curb.",
+    "Turn the wheels toward the curb.",
+    "Turn the wheels to the right."
+   ],
+   "correct_idx": 1,
+   "answer": "Turn the wheels away from the curb.",
+   "quote": "If you park facing uphill where there is a curb, you\nshould set the parking brake and turn the wheels away\nfrom the curb. In any other situation, turn the wheels\ntowards the curb or edge of the road.",
+   "chip": "WY § 3.6 Intersections",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0054",
+   "unit_id": "WY § 6.7",
+   "kind": "recall",
+   "prompt": "You are pulled over by a police officer at night. What should you do immediately after stopping your vehicle?",
+   "options": [
+    "Immediately reach under the front seat to retrieve your documents.",
+    "Try to hide your driver's license in your pocket until the officer asks for it.",
+    "Turn on your interior lighting to help the officer see inside the vehicle.",
+    "Make sudden movements toward the passenger side of the vehicle to retrieve items."
+   ],
+   "correct_idx": 2,
+   "answer": "Turn on your interior lighting to help the officer see inside the vehicle.",
+   "quote": "Turn on your interior lighting if stopped at night.\nComply with the officer's request to see your driver's\nlicense, proof of insurance, and vehicle registration.",
+   "chip": "WY § 6.7 Manual excerpt 8",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0055",
+   "unit_id": "WY § 1.7",
+   "kind": "recall",
+   "prompt": "If a driver is convicted of DWUI in Wyoming for the first time within the past 10 years, how long is their driver's license suspended?",
+   "options": [
+    "The license is suspended for 1 year.",
+    "The license is suspended for 30 days.",
+    "The license is suspended for 90 days.",
+    "The license is suspended for 180 days."
+   ],
+   "correct_idx": 2,
+   "answer": "The license is suspended for 90 days.",
+   "quote": "7-13-301.)\n1st offense (within previous 10 years)\nLength of suspension: 90 days. (If you served or are serving a suspension for Administrative Per Se, the suspension\nperiod will be the same.)\nAm I eligible for limited driving privileges?",
+   "chip": "WY § 1.7 Manual excerpt 8",
+   "section": "license"
+  },
+  {
+   "id": "pm.0056",
+   "unit_id": "WY § 1.7",
+   "kind": "recall",
+   "prompt": "What happens to a Wyoming driver's eligibility for limited driving privileges after a second DWUI offense within 10 years?",
+   "options": [
+    "Limited driving privileges can be issued for a second DWUI offense if the driver completes a substance abuse program, even if the offense involves alcohol.",
+    "Limited driving privileges can be issued for any DWUI after the first offense, even if the offense does not involve alcohol.",
+    "Limited driving privileges can be issued for a second DWUI offense if the BAC was below .15%, regardless of the type of offense.",
+    "Limited driving privileges cannot be issued for any DWUI after the first offense, unless convicted of DWUI that includes alcohol."
+   ],
+   "correct_idx": 3,
+   "answer": "Limited driving privileges cannot be issued for any DWUI after the first offense, unless convicted of DWUI that includes alcohol.",
+   "quote": "Limited driving privileges cannot\nbe issued for any DWUI after the first offense, unless\nconvicted of DWUI that includes alcohol.\nIgnition Interlock Requirement: If convicted for DWUI\nwhich includes alcohol, you will be required to hold an\nignition interlock restricted driver license for a period\nof one year before you are eligible for any other type of\ndriver license.",
+   "chip": "WY § 1.7 Manual excerpt 8",
+   "section": "license"
+  },
+  {
+   "id": "pm.0057",
+   "unit_id": "WY § 1.7",
+   "kind": "recall",
+   "prompt": "If you are convicted of a third DWUI offense within 10 years, can you apply for limited driving privileges?",
+   "options": [
+    "Yes, if you install an ignition interlock device.",
+    "Yes, if you pay the reinstatement fee.",
+    "No, unless the DWUI conviction includes alcohol.",
+    "Yes, if you file an SR-22 form."
+   ],
+   "correct_idx": 2,
+   "answer": "No, unless the DWUI conviction includes alcohol.",
+   "quote": "Am I eligible for limited driving privileges? No, unless\nconvicted of DWUI that includes alcohol.\nIgnition Interlock Requirement: If convicted of 3rd",
+   "chip": "WY § 1.7 Manual excerpt 8",
+   "section": "license"
+  },
+  {
+   "id": "pm.0058",
+   "unit_id": "WY § 3.7",
+   "kind": "recall",
+   "prompt": "When leaving the Interstate, what should a driver do to safely prepare for exiting?",
+   "options": [
+    "Stop completely on the Interstate to look for the exit sign.",
+    "Slow down on the Interstate to check for traffic before exiting.",
+    "Use the deceleration lane to speed up before turning off the Interstate.",
+    "Signal and move into the proper lane a mile or more before the exit."
+   ],
+   "correct_idx": 3,
+   "answer": "Signal and move into the proper lane a mile or more before the exit.",
+   "quote": "Signal and move into\nthe proper lane a mile or more before the exit.\nNEVER slow on the Interstate.",
+   "chip": "WY § 3.7 Backing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0059",
+   "unit_id": "WY § 3.7",
+   "kind": "recall",
+   "prompt": "If your vehicle breaks down on a highway, what should you do first to ensure safety?",
+   "options": [
+    "Drive the vehicle as far onto the right shoulder as possible and make sure all four wheels are well off the road.",
+    "Stop in the middle of the lane and use flares to signal other drivers, even though this is not the safest place to be.",
+    "Leave the vehicle running with the engine on and the lights off until help arrives, without moving it off the road.",
+    "Turn on your hazard lights and immediately get out of the vehicle to check for damage, but avoid standing on the traffic side of the car."
+   ],
+   "correct_idx": 0,
+   "answer": "Drive the vehicle as far onto the right shoulder as possible and make sure all four wheels are well off the road.",
+   "quote": "In the event of a breakdown or other emergency, drive\nthe vehicle as far onto the right shoulder as possible.\nMake certain that all four wheels are well off the road.",
+   "chip": "WY § 3.7 Backing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0060",
+   "unit_id": "WY § 3.7",
+   "kind": "recall",
+   "prompt": "When driving on an Interstate highway, what should a driver do if they miss their exit?",
+   "options": [
+    "Stop on the shoulder and wait for assistance before proceeding.",
+    "Immediately pull over and back up to the missed exit.",
+    "Signal other drivers and make a U-turn on the Interstate.",
+    "Continue to the next exit and do not attempt to back up."
+   ],
+   "correct_idx": 3,
+   "answer": "Continue to the next exit and do not attempt to back up.",
+   "quote": "If you MISS your exit, go on to the next exit. Backing\nup on the Interstate is dangerous.\nDO NOT cross the median of an Interstate highway.",
+   "chip": "WY § 3.7 Backing",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0061",
+   "unit_id": "WY § 6.8",
+   "kind": "recall",
+   "prompt": "When approaching a blind intersection, what is the safest speed to drive according to road conditions?",
+   "options": [
+    "Drive at no more than 15 mph.",
+    "Drive at the same speed as traffic approaching from the side.",
+    "Drive slightly faster than 15 mph to maintain control.",
+    "Drive at the posted speed limit."
+   ],
+   "correct_idx": 0,
+   "answer": "Drive at no more than 15 mph.",
+   "quote": "Therefore\napproach a \"blind\" intersection at no more than 15 mph.",
+   "chip": "WY § 6.8 Tires",
+   "section": "conditions"
+  },
+  {
+   "id": "pm.0062",
+   "unit_id": "WY § 1.8",
+   "kind": "recall",
+   "prompt": "If a driver under 21 is suspended for DWUI with an alcohol concentration of 0.02% or more, what is one requirement they may face if eligible for limited driving privileges?",
+   "options": [
+    "They may be required to complete and pass a re-examination of the ability to safely operate a motor vehicle.",
+    "They must install an ignition interlock device in all vehicles they own.",
+    "They are automatically eligible for a full unrestricted license after 90 days of suspension.",
+    "They are not allowed to apply for limited driving privileges if they have a prior DWUI conviction."
+   ],
+   "correct_idx": 0,
+   "answer": "They may be required to complete and pass a re-examination of the ability to safely operate a motor vehicle.",
+   "quote": "Complete and pass a re-examination of the ability to\nsafely operate a motor vehicle. If you are re-licensed,\nyou may be restricted to \"No alcohol or substance\nabuse offenses,\" and must follow counselor's recommendations.",
+   "chip": "WY § 1.8 Manual excerpt 9",
+   "section": "license"
+  },
+  {
+   "id": "pm.0063",
+   "unit_id": "WY § 1.8",
+   "kind": "recall",
+   "prompt": "If a Wyoming driver is convicted of a fifth or subsequent DWUI involving alcohol, what is a requirement for reinstating their driving privileges?",
+   "options": [
+    "Hold an ignition interlock restricted driver license for life, unless a court removes the requirement after 5 years.",
+    "Complete an alcohol/drug evaluation and treatment program within 6 months of conviction.",
+    "File an SR-22 and pay a reinstatement fee, but not install an ignition interlock device.",
+    "Hold an ignition interlock restricted driver license for 2 years and the remainder of the revocation period."
+   ],
+   "correct_idx": 0,
+   "answer": "Hold an ignition interlock restricted driver license for life, unless a court removes the requirement after 5 years.",
+   "quote": "If convicted of 4th or subsequent DWUI which includes\nalcohol, you will be required to hold an ignition interlock restricted driver license for life, but you may petition to the court, 5 years from your conviction date, for\nremoval of the lifetime ignition interlock requirement.\nReinstatement requirements:\nCompletion of all suspension/revocation actions on\nrecord; or",
+   "chip": "WY § 1.8 Manual excerpt 9",
+   "section": "license"
+  },
+  {
+   "id": "pm.0064",
+   "unit_id": "WY § 1.8",
+   "kind": "recall",
+   "prompt": "If a driver is arrested with a BAC of .15% or higher for the first time, how long must they hold an ignition interlock restricted driver license before being eligible for any other type of license?",
+   "options": [
+    "For a period of 1 month",
+    "For a period of 6 months",
+    "For a period of 3 months",
+    "For a period of 12 months"
+   ],
+   "correct_idx": 1,
+   "answer": "For a period of 6 months",
+   "quote": "Ignition Interlock Requirement\nFirst offense:\nIf your BAC (blood alcohol content) at the time of arrest was .15% or greater, you will be required to hold an\nignition interlock restricted driver license for a period\nof 6 months before you are eligible for any other type\nof driver license.",
+   "chip": "WY § 1.8 Manual excerpt 9",
+   "section": "license"
+  },
+  {
+   "id": "pm.0065",
+   "unit_id": "WY § 3.8",
+   "kind": "recall",
+   "prompt": "When driving on a multilane road with three or more lanes going in one direction, which lane is typically used by drivers who want to go faster, pass, or turn left?",
+   "options": [
+    "The right lane",
+    "All lanes equally",
+    "The left lane",
+    "The middle lane"
+   ],
+   "correct_idx": 2,
+   "answer": "The left lane",
+   "quote": "The left lane is for drivers\nwho want to go faster, pass or turn left. Slower drivers\nand those turning right use the right lane.",
+   "chip": "WY § 3.8 Center Turn Lanes",
+   "section": "rules"
+  },
+  {
+   "id": "pm.0066",
+   "unit_id": "WY § 3.8",
+   "kind": "recall",
+   "prompt": "You are driving in the right lane on a two-lane road with no special left-turn lanes. The pavement markings show a broken white line. What should you do if you want to change lanes?",
+   "options": [
+    "You may change lanes if the way is clear.",
+    "You may only change lanes if there is a solid line ahead.",
+    "You must stay in your lane unless turning left.",
+    "You may not change lanes under any circumstances."
+   ],
+   "correct_idx": 0,
+   "answer": "You may change lanes if the way is clear.",
+   "quote": "Broken lines indicate passing or lane changing is permitted if the way is clear.",
+   "chip": "WY § 3.8 Center Turn Lanes",
+   "section": "rules"
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+name: AkselShelf
+options:
+  bundleIdPrefix: dev.aksel
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "16.0"
+
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    TARGETED_DEVICE_FAMILY: "1" # iPhone (portrait)
+    INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+    INFOPLIST_KEY_UILaunchScreen_Generation: YES
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    GENERATE_INFOPLIST_FILE: YES
+
+targets:
+  AkselCDL:
+    type: application
+    platform: iOS
+    sources:
+      - path: AkselCore
+      - path: ../app/src/main/assets/pack
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.cdl
+        INFOPLIST_KEY_CFBundleDisplayName: "CDL Prep"
+    scheme:
+      testTargets:
+        - AkselCDLUITests
+
+  AkselCDLUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: AkselCDLUITests
+    dependencies:
+      - target: AkselCDL
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.cdl.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: AkselCDL
+
+  AkselPermit:
+    type: application
+    platform: iOS
+    sources:
+      - path: AkselCore
+      - path: ../permit/src/main/assets/pack
+        type: folder
+        buildPhase: resources
+      - path: ../permit/src/main/assets/packs
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.permit
+        INFOPLIST_KEY_CFBundleDisplayName: "Permit Prep"
+  AkselCivics:
+    type: application
+    platform: iOS
+    sources:
+      - path: AkselCore
+      - path: ../civics/src/main/assets/pack
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.civics
+        INFOPLIST_KEY_CFBundleDisplayName: "Civics Prep"
+  AkselHamRadio:
+    type: application
+    platform: iOS
+    sources:
+      - path: AkselCore
+      - path: ../hamradio/src/main/assets/pack
+        type: folder
+        buildPhase: resources
+      - path: ../hamradio/src/main/assets/packs
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.hamradio
+        INFOPLIST_KEY_CFBundleDisplayName: "Ham Radio"
+  AkselFood:
+    type: application
+    platform: iOS
+    sources:
+      - path: AkselCore
+      - path: ../food/src/main/assets/pack
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.food
+        INFOPLIST_KEY_CFBundleDisplayName: "Food Handler"
+  AkselEPA608:
+    type: application
+    platform: iOS
+    sources:
+      - path: AkselCore
+      - path: ../epa608/src/main/assets/pack
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.epa608
+        INFOPLIST_KEY_CFBundleDisplayName: "EPA 608 Prep"
+  AkselOSHA:
+    type: application
+    platform: iOS
+    sources:
+      - path: AkselCore
+      - path: ../osha/src/main/assets/pack
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.osha
+        INFOPLIST_KEY_CFBundleDisplayName: "OSHA 10 Prep"
+  AkselDrone:
+    type: application
+    platform: iOS
+    sources:
+      - path: AkselCore
+      - path: ../drone/src/main/assets/pack
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.drone
+        INFOPLIST_KEY_CFBundleDisplayName: "Part 107 Prep"
+  AkselBoating:
+    type: application
+    platform: iOS
+    sources:
+      - path: AkselCore
+      - path: ../boating/src/main/assets/pack
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.boating
+        INFOPLIST_KEY_CFBundleDisplayName: "Boating Prep"
+  AkselSAT:
+    type: application
+    platform: iOS
+    sources:
+      - path: AkselCore
+      - path: ../sat/src/main/assets/pack
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.sat
+        INFOPLIST_KEY_CFBundleDisplayName: "SAT Prep"
+  AkselGED:
+    type: application
+    platform: iOS
+    sources:
+      - path: AkselCore
+      - path: ../ged/src/main/assets/pack
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.ged
+        INFOPLIST_KEY_CFBundleDisplayName: "GED Prep"
+  AkselACT:
+    type: application
+    platform: iOS
+    sources:
+      - path: AkselCore
+      - path: ../act/src/main/assets/pack
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.act
+        INFOPLIST_KEY_CFBundleDisplayName: "ACT Prep"
+  AkselRealEstate:
+    type: application
+    platform: iOS
+    sources:
+      - path: AkselCore
+      - path: ../realestate/src/main/assets/pack
+        type: folder
+        buildPhase: resources
+      - path: ../realestate/src/main/assets/packs
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.realestate
+        INFOPLIST_KEY_CFBundleDisplayName: "Real Estate"
+  AkselNursing:
+    type: application
+    platform: iOS
+    sources:
+      - path: AkselCore
+      - path: ../nursing/src/main/assets/pack
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.nursing
+        INFOPLIST_KEY_CFBundleDisplayName: "Nursing Prep"
+  AkselAsvab:
+    type: application
+    platform: iOS
+    sources:
+      - path: AkselCore
+      - path: ../asvab/src/main/assets/pack
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.asvab
+        INFOPLIST_KEY_CFBundleDisplayName: "ASVAB Prep"
+  AkselPtce:
+    type: application
+    platform: iOS
+    sources:
+      - path: AkselCore
+      - path: ../ptce/src/main/assets/pack
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.ptce
+        INFOPLIST_KEY_CFBundleDisplayName: "Pharmacy Tech"
+  AkselPilot:
+    type: application
+    platform: iOS
+    sources:
+      - path: AkselCore
+      - path: ../pilot/src/main/assets/pack
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.pilot
+        INFOPLIST_KEY_CFBundleDisplayName: "Pilot Prep"
+  AkselEmt:
+    type: application
+    platform: iOS
+    sources:
+      - path: AkselCore
+      - path: ../emt/src/main/assets/pack
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.emt
+        INFOPLIST_KEY_CFBundleDisplayName: "EMT Prep"
+  AkselSie:
+    type: application
+    platform: iOS
+    sources:
+      - path: AkselCore
+      - path: ../sie/src/main/assets/pack
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.sie
+        INFOPLIST_KEY_CFBundleDisplayName: "SIE Prep"
+
+schemes:
+  AkselPermit:
+    build:
+      targets:
+        AkselPermit: all
+  AkselCivics:
+    build:
+      targets:
+        AkselCivics: all
+  AkselHamRadio:
+    build:
+      targets:
+        AkselHamRadio: all
+  AkselFood:
+    build:
+      targets:
+        AkselFood: all
+  AkselEPA608:
+    build:
+      targets:
+        AkselEPA608: all
+  AkselOSHA:
+    build:
+      targets:
+        AkselOSHA: all
+  AkselDrone:
+    build:
+      targets:
+        AkselDrone: all
+  AkselBoating:
+    build:
+      targets:
+        AkselBoating: all
+  AkselSAT:
+    build:
+      targets:
+        AkselSAT: all
+  AkselGED:
+    build:
+      targets:
+        AkselGED: all
+  AkselACT:
+    build:
+      targets:
+        AkselACT: all
+  AkselRealEstate:
+    build:
+      targets:
+        AkselRealEstate: all
+  AkselNursing:
+    build:
+      targets:
+        AkselNursing: all
+  AkselAsvab:
+    build:
+      targets:
+        AkselAsvab: all
+  AkselPtce:
+    build:
+      targets:
+        AkselPtce: all
+  AkselPilot:
+    build:
+      targets:
+        AkselPilot: all
+  AkselEmt:
+    build:
+      targets:
+        AkselEmt: all
+  AkselSie:
+    build:
+      targets:
+        AkselSie: all
