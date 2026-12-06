@@ -110,7 +110,7 @@ jobs:
         working-directory: ios
         run: xcodegen generate
 
-      - name: Archive and export device IPA
+      - name: Archive and package device IPA
         if: ${{ inputs.target == 'all' || inputs.target == matrix.mod || inputs.target == matrix.scheme }}
         working-directory: ios
         env:
@@ -122,13 +122,19 @@ jobs:
           mkdir -p ~/.appstoreconnect/private_keys
           echo "$APP_STORE_CONNECT_PRIVATE_KEY" > ~/.appstoreconnect/private_keys/AuthKey_${APP_STORE_CONNECT_KEY_ID}.p8
           xcodebuild             -project AkselShelf.xcodeproj             -scheme "${{ matrix.scheme }}"             -sdk iphoneos             -configuration Release             -derivedDataPath build/derived             -archivePath "build/${{ matrix.scheme }}.xcarchive"             -destination 'generic/platform=iOS'             DEVELOPMENT_TEAM="$APPLE_TEAM_ID"             CURRENT_PROJECT_VERSION="${{ github.run_number }}"             CODE_SIGNING_ALLOWED=NO             CODE_SIGNING_REQUIRED=NO             CODE_SIGN_IDENTITY=""             archive
-          cat > ExportOptionsDev.plist << EOF
+          APP_PATH="build/${{ matrix.scheme }}.xcarchive/Products/Applications/${{ matrix.scheme }}.app"
+          test -d "$APP_PATH"
+          mkdir -p build/unsigned-ipa/Payload
+          cp -R "$APP_PATH" build/unsigned-ipa/Payload/
+          (cd build/unsigned-ipa && zip -qry "../${{ matrix.scheme }}-unsigned-device.ipa" Payload)
+          ls -la build/*.ipa
+          cat > ExportOptionsAppStore.plist << EOF
           <?xml version="1.0" encoding="UTF-8"?>
           <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
           <plist version="1.0">
           <dict>
               <key>method</key>
-              <string>development</string>
+              <string>app-store-connect</string>
               <key>destination</key>
               <string>export</string>
               <key>signingStyle</key>
@@ -138,13 +144,19 @@ jobs:
           </dict>
           </plist>
           EOF
-          xcodebuild -exportArchive             -archivePath "build/${{ matrix.scheme }}.xcarchive"             -exportOptionsPlist ExportOptionsDev.plist             -exportPath "build/export-dev"             -allowProvisioningUpdates             -authenticationKeyPath ~/.appstoreconnect/private_keys/AuthKey_${APP_STORE_CONNECT_KEY_ID}.p8             -authenticationKeyID "$APP_STORE_CONNECT_KEY_ID"             -authenticationKeyIssuerID "$APP_STORE_CONNECT_ISSUER_ID"
-          ls -la build/export-dev
+          if xcodebuild -exportArchive             -archivePath "build/${{ matrix.scheme }}.xcarchive"             -exportOptionsPlist ExportOptionsAppStore.plist             -exportPath "build/export-appstore"             -allowProvisioningUpdates             -authenticationKeyPath ~/.appstoreconnect/private_keys/AuthKey_${APP_STORE_CONNECT_KEY_ID}.p8             -authenticationKeyID "$APP_STORE_CONNECT_KEY_ID"             -authenticationKeyIssuerID "$APP_STORE_CONNECT_ISSUER_ID"; then
+            echo "distribution-signed local export succeeded"
+            ls -la build/export-appstore
+          else
+            echo "distribution export failed; unsigned IPA artifact is still available"
+          fi
 
       - name: Upload device IPA artifact
         if: ${{ inputs.target == 'all' || inputs.target == matrix.mod || inputs.target == matrix.scheme }}
         uses: actions/upload-artifact@v4
         with:
           name: ${{ matrix.scheme }}-device-ipa
-          path: ios/build/export-dev/*.ipa
+          path: |
+            ios/build/*-unsigned-device.ipa
+            ios/build/export-appstore/*.ipa
           if-no-files-found: error
