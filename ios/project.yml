@@ -87,7 +87,7 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.hamradio
-        INFOPLIST_KEY_CFBundleDisplayName: "Ham Radio"
+        INFOPLIST_KEY_CFBundleDisplayName: "Ham Radio Prep"
   AkselFood:
     type: application
     platform: iOS
@@ -99,7 +99,7 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.food
-        INFOPLIST_KEY_CFBundleDisplayName: "Food Handler"
+        INFOPLIST_KEY_CFBundleDisplayName: "Food Handler Prep"
   AkselEPA608:
     type: application
     platform: iOS
@@ -123,7 +123,7 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.osha
-        INFOPLIST_KEY_CFBundleDisplayName: "OSHA 10 Prep"
+        INFOPLIST_KEY_CFBundleDisplayName: "OSHA Prep"
   AkselDrone:
     type: application
     platform: iOS
@@ -198,7 +198,7 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.realestate
-        INFOPLIST_KEY_CFBundleDisplayName: "Real Estate"
+        INFOPLIST_KEY_CFBundleDisplayName: "Real Estate Prep"
   AkselNursing:
     type: application
     platform: iOS
@@ -234,7 +234,7 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: dev.aksel.ptce
-        INFOPLIST_KEY_CFBundleDisplayName: "Pharmacy Tech"
+        INFOPLIST_KEY_CFBundleDisplayName: "PTCE Prep"
   AkselPilot:
     type: application
     platform: iOS

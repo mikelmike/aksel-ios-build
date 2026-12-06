@@ -1,0 +1,150 @@
+name: Export iOS Device IPA
+
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "Target to export (one app module or scheme)"
+        required: true
+        default: "app"
+
+jobs:
+  export-ipa:
+    runs-on: macos-26
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - mod: app
+            scheme: AkselCDL
+            bundle_id: dev.aksel.cdl
+          - mod: permit
+            scheme: AkselPermit
+            bundle_id: dev.aksel.permit
+          - mod: civics
+            scheme: AkselCivics
+            bundle_id: dev.aksel.civics
+          - mod: hamradio
+            scheme: AkselHamRadio
+            bundle_id: dev.aksel.hamradio
+          - mod: food
+            scheme: AkselFood
+            bundle_id: dev.aksel.food
+          - mod: epa608
+            scheme: AkselEPA608
+            bundle_id: dev.aksel.epa608
+          - mod: osha
+            scheme: AkselOSHA
+            bundle_id: dev.aksel.osha
+          - mod: drone
+            scheme: AkselDrone
+            bundle_id: dev.aksel.drone
+          - mod: boating
+            scheme: AkselBoating
+            bundle_id: dev.aksel.boating
+          - mod: ged
+            scheme: AkselGED
+            bundle_id: dev.aksel.ged
+          - mod: sat
+            scheme: AkselSAT
+            bundle_id: dev.aksel.sat
+          - mod: act
+            scheme: AkselACT
+            bundle_id: dev.aksel.act
+          - mod: realestate
+            scheme: AkselRealEstate
+            bundle_id: dev.aksel.realestate
+          - mod: nursing
+            scheme: AkselNursing
+            bundle_id: dev.aksel.nursing
+          - mod: asvab
+            scheme: AkselAsvab
+            bundle_id: dev.aksel.asvab
+          - mod: ptce
+            scheme: AkselPtce
+            bundle_id: dev.aksel.ptce
+          - mod: pilot
+            scheme: AkselPilot
+            bundle_id: dev.aksel.pilot
+          - mod: emt
+            scheme: AkselEmt
+            bundle_id: dev.aksel.emt
+          - mod: sie
+            scheme: AkselSie
+            bundle_id: dev.aksel.sie
+
+    steps:
+      - name: Checkout repository
+        if: ${{ inputs.target == 'all' || inputs.target == matrix.mod || inputs.target == matrix.scheme }}
+        uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        if: ${{ inputs.target == 'all' || inputs.target == matrix.mod || inputs.target == matrix.scheme }}
+        run: brew install xcodegen
+
+      - name: Prepare AppIcon Asset Catalog for ${{ matrix.scheme }}
+        if: ${{ inputs.target == 'all' || inputs.target == matrix.mod || inputs.target == matrix.scheme }}
+        run: |
+          ICON_DIR="ios/AkselCore/Assets.xcassets/AppIcon.appiconset"
+          mkdir -p "$ICON_DIR"
+          cp "store/apple/icons/${{ matrix.mod }}_1024.png" "$ICON_DIR/icon_1024.png"
+          cat > "$ICON_DIR/Contents.json" << 'EOF'
+          {
+            "images" : [
+              {
+                "filename" : "icon_1024.png",
+                "idiom" : "universal",
+                "platform" : "ios",
+                "size" : "1024x1024"
+              }
+            ],
+            "info" : {
+              "author" : "xcode",
+              "version" : 1
+            }
+          }
+          EOF
+
+      - name: Generate Xcode Project
+        if: ${{ inputs.target == 'all' || inputs.target == matrix.mod || inputs.target == matrix.scheme }}
+        working-directory: ios
+        run: xcodegen generate
+
+      - name: Archive and export device IPA
+        if: ${{ inputs.target == 'all' || inputs.target == matrix.mod || inputs.target == matrix.scheme }}
+        working-directory: ios
+        env:
+          APP_STORE_CONNECT_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          APP_STORE_CONNECT_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: |
+          mkdir -p ~/.appstoreconnect/private_keys
+          echo "$APP_STORE_CONNECT_PRIVATE_KEY" > ~/.appstoreconnect/private_keys/AuthKey_${APP_STORE_CONNECT_KEY_ID}.p8
+          xcodebuild             -project AkselShelf.xcodeproj             -scheme "${{ matrix.scheme }}"             -sdk iphoneos             -configuration Release             -derivedDataPath build/derived             -archivePath "build/${{ matrix.scheme }}.xcarchive"             -destination 'generic/platform=iOS'             DEVELOPMENT_TEAM="$APPLE_TEAM_ID"             CURRENT_PROJECT_VERSION="${{ github.run_number }}"             CODE_SIGNING_ALLOWED=NO             CODE_SIGNING_REQUIRED=NO             CODE_SIGN_IDENTITY=""             archive
+          cat > ExportOptionsDev.plist << EOF
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0">
+          <dict>
+              <key>method</key>
+              <string>development</string>
+              <key>destination</key>
+              <string>export</string>
+              <key>signingStyle</key>
+              <string>automatic</string>
+              <key>teamID</key>
+              <string>${APPLE_TEAM_ID}</string>
+          </dict>
+          </plist>
+          EOF
+          xcodebuild -exportArchive             -archivePath "build/${{ matrix.scheme }}.xcarchive"             -exportOptionsPlist ExportOptionsDev.plist             -exportPath "build/export-dev"             -allowProvisioningUpdates             -authenticationKeyPath ~/.appstoreconnect/private_keys/AuthKey_${APP_STORE_CONNECT_KEY_ID}.p8             -authenticationKeyID "$APP_STORE_CONNECT_KEY_ID"             -authenticationKeyIssuerID "$APP_STORE_CONNECT_ISSUER_ID"
+          ls -la build/export-dev
+
+      - name: Upload device IPA artifact
+        if: ${{ inputs.target == 'all' || inputs.target == matrix.mod || inputs.target == matrix.scheme }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.scheme }}-device-ipa
+          path: ios/build/export-dev/*.ipa
+          if-no-files-found: error
